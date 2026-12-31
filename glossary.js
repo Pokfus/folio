@@ -23794,7 +23794,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mask_of_Sargon": "c. 2300 – 2159 BCE, possibly c. 2250 – 2220 BCE",
 "Victory_Stele_of_Naram-Sin": "c. 2254 – 2218 BCE",
 "Gudea_statue_B": "c. 2130 – 2110 or c. 2090 BCE",
-"Priest-King_(sculpture)": "c. 2000 BCE",
+"Priest-King_(sculpture)": "c. 2000–1900 BCE",
 "Spring_Fresco": "Late Cycladic I · painted c. 1600 – 1500 BCE",
 "Lioness_Devouring_a_Boy": "c. 900–700 BCE",
 "Discovery_of_Neptune": "1846",
@@ -41583,7 +41583,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Archaeology_of_Mesopotamia": ["Mesopotamian archaeology"],
 "Kuyunjik": ["Quyunjik"],
 "Division_of_finds": ["partage"],
-"Tell_(archaeology)": ["tell","tells"]
+"Tell_(archaeology)": ["tell","tells"],
+"Prokaryote": ["prokaryotes"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

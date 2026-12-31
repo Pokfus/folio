@@ -26197,36 +26197,56 @@
     ]
   },
   "Priest-King_(sculpture)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "29834462a76ad6f6af3c",
-    "cardDigest": "7d9aea0ae53b60ca5192",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "23f1be909c9f07513408",
+    "cardDigest": "3431cb4d6f9e27d132a2",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Harappa’s catalogue entry and Kenoyer’s caution with the two paired cards and Vidale’s approximate date for related figures. Kept the conventional title and Karachi photograph. No city pin.",
+    "notes": "Read the scanned Met catalogue, entry 272a and comparison 272b, the excavation account for DK 1909, Kenoyer, Green and Vidale sections 4–5. Applied the object estimate c. 2000–1900 BCE across the popup, art-055 and in-022, distinct from the upper levels c. 2200–1900 BCE. The lost lower part makes the pose a reconstruction. The ornaments do not establish royal or religious office. Compared the 17.5 cm height, four artwork facts and three interpretations. Verified the modern CC BY-SA 1.0 photograph by Mamoon Mengal and public domain survey views separately, article and aliases. Checked the card marker by the Indus in Sindh against UNESCO and removed an economics link. No separate site for the object.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "29834462a76ad6f6af3c",
+        "cardDigest": "7d9aea0ae53b60ca5192",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Harappa’s catalogue entry and Kenoyer’s caution with the two paired cards and Vidale’s approximate date for related figures. Kept the conventional title and Karachi photograph. No city pin.",
+        "issues": []
+      }
+    ]
   },
   "Prisse_Papyrus": {
     "reviewedOn": "2026-12-26",
@@ -26254,10 +26274,10 @@
     "issues": []
   },
   "Prokaryote": {
-    "reviewedOn": "2026-12-26",
-    "digest": "50145bb8be60ba3a70cb",
-    "cardDigest": "cd870d38c69b30120402",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "97afbaa8592a620e2db1",
+    "cardDigest": "9f21642bf817190e0ae4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26266,30 +26286,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the two textbooks with bio-094, Bacteria, Archaea and Nucleoid. Replaced the blocked Alberts link. Removed the misleading loose DNA caption and restricted the diagram to one bacterial example.",
+    "notes": "Compared the textbook descriptions of prokaryotes with the separate domains and nucleoid articles. Qualified the typical circular chromosome and distinguished membrane, wall, ribosomes and plasmids. Checked peptidoglycan and methanogens against both domain accounts. Inspected Ali Zifan’s CC BY-SA 4.0 diagram, a bacterium with a flagellum, and checked the article, plural alias and linked structures. No single origin date or geographic window for this grouping. Checked the cited stages of binary fission.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "50145bb8be60ba3a70cb",
+        "cardDigest": "cd870d38c69b30120402",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the two textbooks with bio-094, Bacteria, Archaea and Nucleoid. Replaced the blocked Alberts link. Removed the misleading loose DNA caption and restricted the diagram to one bacterial example.",
+        "issues": []
+      }
+    ]
   },
   "Protein": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3128932838c7223d2fff",
-    "cardDigest": "3c69495e24fae50a01af",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "7f328dac7fe2ab9b35b6",
+    "cardDigest": "cb6cd10c02c5015e7faf",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26298,24 +26338,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Used the NHGRI entry and OpenStax on sequence and function after a checking page and inaccessible paper. Compared bio-061 with the haemoglobin example. Explained the zipper illustration as two interacting helices.",
+    "notes": "Checked the 20 common amino acids, peptide bonds, folding, amylase, haem and the consequence of a beta chain substitution. Replaced the schematic zipper in both readers with Zephyris’s CC BY-SA 3.0 rendering of human haemoglobin. Verified the two alpha and two beta chains and four haems against RCSB 1GZX and the physiology text. Inspected caption, credit, article, alias and linked chemical and biological terms. No subject date or Earth window. Checked the cited stages of polypeptide synthesis, folding and assembly.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3128932838c7223d2fff",
+        "cardDigest": "3c69495e24fae50a01af",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Used the NHGRI entry and OpenStax on sequence and function after a checking page and inaccessible paper. Compared bio-061 with the haemoglobin example. Explained the zipper illustration as two interacting helices.",
+        "issues": []
+      }
+    ]
   },
   "Protoplanetary_disk": {
     "reviewedOn": "2026-12-26",
