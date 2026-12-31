@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2494 · ongoing.** 18,805 terms, 634 complete, 417 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2495 · ongoing.** 18,805 terms, 634 complete, 417 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1446,3 +1446,5 @@ Four definitions cite thirteen open references. Checked all four popups and card
 Of 18,805 entries, 634 are complete, 417 in research, 194 blocked and 17,560 screened only. Objects have 517 complete, 301 in research and 208 screened only. Restored 354 approvals with 543 reassessments left, including 126 blocked. Next in object-011 (27 complete, 12 in research and 1 screened only) are Mesophyll, Meteoroid and Metternich Stela.
 
 **31 December 2026 · 1.2494 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Phone study bar.** Integrated #1314 at `4592e6676`. Kept Undo above the card after reveal and both sets of changelog items. No register, card, map or source changes. Resume at Mesophyll.
+
+**31 December 2026 · 1.2495 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Study progress.** Integrated #1313 at `9315da7f9`, including daily totals, the next subject and deck progress. Preserved #1314, the glossary reader and all register data. Resume at Mesophyll.
