@@ -19156,7 +19156,8 @@ window.GLOSSARY = {
 "First_Militia": "",
 "Minin_and_Pozharsky": "",
 "Liberation_of_Moscow_in_1612": "",
-"Election_of_Michael_Romanov": ""
+"Election_of_Michael_Romanov": "",
+"Enserfment_of_the_Russian_peasants": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23588,14 +23589,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Truce_of_Yam-Zapolsky": "15 January 1582",
 "Union_of_Lublin": "1 July 1569",
 "House_of_Romanov": "1613–1917",
-"Michael_of_Russia": "1596–1645",
-"Patriarch_Filaret_of_Moscow": "c. 1553–1633",
+"Michael_of_Russia": "1596 – 12 July 1645",
+"Patriarch_Filaret_of_Moscow": "About 1550–1553 – 1 October 1633",
 "Smolensk_War": "1632–1634",
-"Alexis_of_Russia": "1629–1676",
-"Salt_Riot": "1648",
-"Sobornoye_Ulozheniye": "1649",
+"Alexis_of_Russia": "9 March 1629 – 29 January 1676",
+"Salt_Riot": "June 1648",
+"Sobornoye_Ulozheniye": "29 January 1649",
 "Urochnye_leta": "1590s–1649",
-"Copper_Riot": "1662",
+"Copper_Riot": "25 July 1662",
 "Patriarch_Nikon_of_Moscow": "1605–1681",
 "Great_Moscow_Synod": "1666–1667",
 "Avvakum": "c. 1620–1682",
@@ -28341,7 +28342,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Minin_and_Pozharsky": "1611–1612",
 "Liberation_of_Moscow_in_1612": "22 August – 27 October 1612",
 "Election_of_Michael_Romanov": "21 February 1613",
-"Pustosh": "16th–17th centuries"
+"Pustosh": "16th–17th centuries",
+"Enserfment_of_the_Russian_peasants": "1497–1649"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34118,10 +34120,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Saint_Basil's_Cathedral": ["St. Basil's Cathedral","Cathedral of the Intercession on the Moat","Pokrovsky Cathedral","Saint Basil's Cathedral"],
 "Duchy_of_Courland_and_Semigallia": ["Duchy of Courland","Courland and Semigallia"],
 "Truce_of_Yam-Zapolsky": ["Peace of Yam-Zapolsky","Treaty of Jam Zapolski","Truce of Jam Zapolski"],
-"House_of_Romanov": ["Romanovs","Romanov dynasty"],
-"Michael_of_Russia": ["Michael Romanov","Tsar Michael","Mikhail Fyodorovich","Michael I of Russia"],
-"Patriarch_Filaret_of_Moscow": ["Patriarch Filaret","Philaret","Fyodor Nikitich Romanov"],
-"Alexis_of_Russia": ["Alexis Mikhailovich","Tsar Alexis","Aleksei Mikhailovich"],
+"House_of_Romanov": ["Romanov dynasty","Romanovs"],
+"Michael_of_Russia": ["Michael I of Russia","Tsar Michael","Mikhail Fyodorovich Romanov"],
+"Patriarch_Filaret_of_Moscow": ["Fyodor Nikitich Romanov","Filaret Romanov","Philaret of Moscow"],
+"Alexis_of_Russia": ["Alexis I of Russia","Tsar Alexis","Aleksey Mikhailovich"],
 "Salt_Riot": ["Moscow uprising of 1648","Salt Revolt"],
 "Sobornoye_Ulozheniye": ["Ulozhenie of 1649","Council Code","Law Code of 1649","Sobornoe Ulozhenie"],
 "Urochnye_leta": ["urochnye leta","fixed years","urochnye gody"],
@@ -41758,7 +41760,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Zemsky_Sobor": ["Assembly of the Land","Zemskii Sobor"],
 "Election_of_Michael_Romanov": ["Zemsky Sobor of 1613"],
 "Truce_of_Deulino": ["Truce of Dywilino","Treaty of Deulino"],
-"Pustosh": ["pustoshi"]
+"Pustosh": ["pustoshi"],
+"Smolensk_War": ["Russo-Polish War of 1632–1634"],
+"Enserfment_of_the_Russian_peasants": ["enserfment of the peasants","enserfment in Russia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51269,11 +51273,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Duchy_of_Courland_and_Semigallia": ["state","politics","history","livonia","poland"],
 "Truce_of_Yam-Zapolsky": ["event","politics","diplomacy","history","russia","poland"],
 "Union_of_Lublin": ["event","politics","history","poland","lithuania"],
-"House_of_Romanov": ["dynasty","history","politics","russia"],
-"Michael_of_Russia": ["ruler","history","politics","russia"],
-"Patriarch_Filaret_of_Moscow": ["person","religion","politics","russia"],
+"House_of_Romanov": ["dynasty","history","russia","politics"],
+"Michael_of_Russia": ["ruler","history","russia","politics"],
+"Patriarch_Filaret_of_Moscow": ["person","religion","politics","history","russia"],
 "Smolensk_War": ["war","warfare","history","russia","poland"],
-"Alexis_of_Russia": ["ruler","history","politics","russia"],
+"Alexis_of_Russia": ["ruler","history","russia","politics"],
 "Salt_Riot": ["event","politics","history","russia"],
 "Sobornoye_Ulozheniye": ["text","law","history","russia"],
 "Urochnye_leta": ["institution","law","history","russia"],
@@ -61292,7 +61296,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "First_Militia": ["event","army","russia"],
 "Minin_and_Pozharsky": ["person","military-leader","russia"],
 "Liberation_of_Moscow_in_1612": ["battle","warfare","history","russia","poland"],
-"Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"]
+"Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"],
+"Enserfment_of_the_Russian_peasants": ["event","serfdom","law","history","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
