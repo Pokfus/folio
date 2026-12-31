@@ -19139,7 +19139,8 @@ window.GLOSSARY = {
 "Slave_trade_in_Kievan_Rus'": "",
 "Architecture_in_Kievan_Rus'": "",
 "Legacy_of_Kievan_Rus'": "",
-"Jōmon_burial": ""
+"Jōmon_burial": "",
+"Yayoi_people": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20143,7 +20144,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Liaoning_bronze_dagger": "c. 800 – 400 BCE",
 "Songgungni": "c. 800 – 400 BCE",
 "Bangudae": "Regional carving tradition, c. 5000 BCE – 9th century CE",
-"Yayoi_period": "c. 400 BCE – 300 CE",
+"Yayoi_period": "c. 900 BCE – 250 CE",
 "Gojoseon": "c. 300 – 108 BCE",
 "Dangun": "traditionally from 2333 BCE",
 "Yemaek": "c. 300 BCE – 300 CE in the records",
@@ -20274,9 +20275,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japanese_Paleolithic_hoax": "from at least 1976; exposed 2000",
 "Tachikawa_Loam": "earliest accepted occupation c. 38,000 years ago",
 "Mumun_pottery_culture": "c. 1500 – 300 BCE",
-"Yayoi_pottery": "Yayoi c. 800 BCE – 250 CE by the longer chronology",
-"Dōtaku": "c. 300 BCE – 300 CE",
-"Yoshinogari": "c. 300 BCE – 300 CE",
+"Yayoi_pottery": "c. 900 BCE – 250 CE",
+"Dōtaku": "c. 350 BCE – 300 CE",
+"Yoshinogari": "Occupied through the Yayoi period, deserted c. 300 CE",
 "Wa_(Japan)": "1st – 7th century CE",
 "Hou_Han_shu": "compiled 5th century CE",
 "Wajinden": "compiled 3rd century CE",
@@ -27468,7 +27469,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Toga": "Civic dress by the 2nd century BCE",
 "Vexillum": "Late Republic (2nd–1st centuries BCE) to at least the 4th century CE",
 "Wax_tablet": "Recorded in the 5th century BCE and still used in the 11th century CE",
-"Yayoi_metalwork": "Yayoi period (c. 800 BCE or 300 BCE to the 3rd century CE)",
+"Yayoi_metalwork": "from c. 400 BCE to c. 250 CE",
 "Ancient_Egyptian_statue": "Royal statues attested by the First Dynasty (c. 3100 – 2890 BCE)",
 "Ancient_Egyptian_stone_vessels": "Attested by c. 4000 – 3800 BCE and into the Roman period",
 "Ancile": "Festival of Mars beginning on 1 March",
@@ -28201,7 +28202,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Azuki_bean": "Domesticated c. 5,000 – 3,000 years ago",
 "Lacquer": "in Japan from c. 7000 BCE",
 "Stone_circle": "in Japan mostly c. 2500 – 300 BCE",
-"Jōmon_burial": "Jōmon period, to c. 400 BCE"
+"Jōmon_burial": "Jōmon period, to c. 400 BCE",
+"Wet-rice_agriculture": "in Japan by c. 900 BCE",
+"Yayoi_people": "c. 900 BCE – 250 CE",
+"Moated_settlement": "In Japan from c. 700 – 500 BCE",
+"Yayoi_chiefdom": "Leaders appear c. 200 – 100 BCE",
+"Yayoi_warfare": "c. 900 BCE – 250 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29910,11 +29916,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mumun_pottery_culture": ["Mumun","Mumun culture"],
 "Yayoi_pottery": ["Yayoi ware"],
 "Yayoi_metalwork": ["Yayoi bronze","Yayoi metalworking"],
-"Dōtaku": ["Dotaku"],
-"Moated_settlement": ["moated village","ditched settlement"],
-"Yoshinogari": ["Yoshinogari site"],
-"Yayoi_chiefdom": ["Yayoi chiefdoms"],
-"Yayoi_warfare": ["warfare in the Yayoi period"],
+"Dōtaku": ["Dotaku","dōtaku","Yayoi bronze bell"],
+"Moated_settlement": ["moated village","moated settlements","ditched settlement","kangō shūraku"],
+"Yoshinogari": ["Yoshinogari site","Yoshinogari ruins"],
+"Yayoi_chiefdom": ["Yayoi chiefdoms","Yayoi chief","Yayoi chiefs"],
+"Yayoi_warfare": ["warfare in the Yayoi period","Yayoi period warfare"],
 "Hou_Han_shu": ["Book of the Later Han"],
 "Wajinden": ["Gishi Wajinden","Account of the Wa people"],
 "Yamatai": ["Yamataikoku","Yamatai-koku"],
@@ -41559,7 +41565,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Church_of_the_Intercession_on_the_Nerl": ["Church of the Intercession on the Nerl","Pokrova na Nerli"],
 "Varangian_Guard": ["Varangian Guard"],
 "Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"],
-"Jōmon_burial": ["Jōmon burials","Jomon burial","Jōmon burial customs","Jōmon graves"]
+"Jōmon_burial": ["Jōmon burials","Jomon burial","Jōmon burial customs","Jōmon graves"],
+"Yayoi_people": ["Yayoi farmers"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44566,7 +44573,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Bangudae": ["place","korea","asia","archaeology","art","prehistory"],
 "Northeast_Asia": ["place","geography","asia","archaeology","prehistory"],
 "Liaodong": ["place","china","korea","geography","asia","archaeology"],
-"Yayoi_period": ["era","japan","korea","asia","archaeology","prehistory","migration"],
+"Yayoi_period": ["era","archaeology","prehistory","japan"],
 "Archaeological_culture": ["concept","archaeology","science","history","prehistory"],
 "Gojoseon": ["state","korea","history","asia","archaeology"],
 "Foundation_myth": ["concept","mythology","history","literature"],
@@ -44757,15 +44764,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Japanese_Paleolithic_hoax": ["event","archaeology","history","japan","theory"],
 "Tachikawa_Loam": ["place","geology","archaeology","prehistory","japan"],
 "Tephrochronology": ["concept","geology","science","archaeology","practice","palaeontology","dating"],
-"Wet-rice_agriculture": ["practice","agriculture","technology","history"],
+"Wet-rice_agriculture": ["practice","agriculture","archaeology","japan"],
 "Mumun_pottery_culture": ["culture","archaeology","prehistory","agriculture","korea"],
-"Yayoi_pottery": ["object","archaeology","art","prehistory","japan"],
-"Yayoi_metalwork": ["object","technology","archaeology","trade","japan"],
+"Yayoi_pottery": ["object","archaeology","art","japan"],
+"Yayoi_metalwork": ["object","technology","archaeology","japan"],
 "Dōtaku": ["object","religion","archaeology","art","japan"],
-"Moated_settlement": ["architecture","archaeology","settlement","history"],
-"Yoshinogari": ["place","archaeology","warfare","japan","history"],
-"Yayoi_chiefdom": ["concept","history","archaeology","trade","japan"],
-"Yayoi_warfare": ["event","warfare","archaeology","history","japan"],
+"Moated_settlement": ["place","settlement","archaeology","history","japan"],
+"Yoshinogari": ["place","archaeology","settlement","history","japan"],
+"Yayoi_chiefdom": ["concept","history","archaeology","politics","japan"],
+"Yayoi_warfare": ["practice","warfare","archaeology","history","japan"],
 "Hou_Han_shu": ["text","history","china","japan"],
 "Wajinden": ["text","history","china","japan","archaeology"],
 "Yamatai": ["place","history","china","japan","concept"],
@@ -61076,7 +61083,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"],
 "Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
 "Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
-"Jōmon_burial": ["practice","religion","archaeology","japan"]
+"Jōmon_burial": ["practice","religion","archaeology","japan"],
+"Yayoi_people": ["people","archaeology","prehistory","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
