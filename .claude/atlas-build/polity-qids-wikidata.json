@@ -11443,6 +11443,23 @@
    ],
    "state": true,
    "people": true
+  },
+  "Q231392": {
+   "label": "Kingdom of Asturias",
+   "desc": "former kingdom on the Iberian Peninsula",
+   "enwiki": "Kingdom of Asturias",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0718-01-01"
+   ],
+   "end": [
+    "0924-01-01"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }

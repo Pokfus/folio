@@ -8,12 +8,12 @@ Where this comes from. Cliopatria names a Wikidata item and an English Wikipedia
 
 | | entities |
 |---|---|
-| carry a QID (polities 672, peoples 8) | 680 |
+| carry a QID (polities 673, peoples 8) | 681 |
 | **corrected** (wrong item, the right one unambiguous) | 134 |
 | **unresolved** (wrong item, no unambiguous replacement; allowed by the check with a reason) | 17 |
 | right item, let through by the check with a reason | 57 |
 | doubtful, kept | 17 |
-| unchanged otherwise | 455 |
+| unchanged otherwise | 456 |
 
 Besides the 134 series whose main pair was replaced, 5 secondary pairs (“Also in the source” on the place card) were replaced. The check's two rules are in the header of `audit-polity-names.js`.
 

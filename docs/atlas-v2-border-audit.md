@@ -807,6 +807,12 @@ Keep the separate eastern component (11,946.49 km²) of §8.70 for Jimena follow
 
 Use the whole source component on the existing neutral series. This is a dated selection in `unlinked-series.json`, with no clipping rule in `geometry-fixes.json`. The point at (−5.57032, 42.60003) lies inside. The extent represents a composite realm across the 999 succession. Portuguese county autonomy, raids at Astorga and Compostela and uncertain recovery dates limit what the fill can show. The two endpoints follow the source row. Keep the 1199–1201 return separate and leave §8.70 on its own series. See [decision 6](atlas-year-audits/1000/decisions.md#6-france-low-countries-burgundies-and-iberia) and the [coast comparison](atlas-year-audits/1000/donor-area-leon.csv).
 
+### 8.73 Kingdom of Asturias (3342.0, 879–909)
+
+The [900 CE audit](atlas-year-audits/900.md) adds one neutral selection in northwestern Iberia. Use the complete Cliopatria component sampled at 879, omitting the two transition years of its 878–910 range. Ordinary coastal fitting gives four parts. The [measured donor differences](atlas-year-audits/900/donor-years.csv) include territory beyond the source line and omissions along it. Do not read the fitted line as a surveyed frontier. Oviedo (−5.84476, 43.36029) belongs to Asturias during the selected interval. The Atlas still leaves Pamplona and Córdoba blank in 900.
+
+The declaration in `unlinked-series.json` carries Q231392 with no seat or card. The Kingdom of León retains its separate Q175276 and its first step in 990. The normal builder handles the complete component without a clipping rule or a change to `geometry-fixes.json`.
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
