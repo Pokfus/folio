@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T19:20Z",
+ "generated": "2026-12-31T20:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12113,
-  "redirect-broader": 1159,
-  "redirect-variant": 652,
+  "ok": 12133,
+  "redirect-broader": 1162,
+  "redirect-variant": 653,
   "section-redirect": 325,
-  "none": 1861,
+  "none": 1877,
   "disambig-resolved": 118,
   "disambiguation": 120,
   "list-page": 11,
@@ -130094,6 +130094,290 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "me-101": {
+   "answer": "settlement pattern",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-102": {
+   "answer": "State Board of Antiquities and Heritage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-103": {
+   "answer": "sanctions against Iraq",
+   "title": "International sanctions against Iraq",
+   "url": "https://en.wikipedia.org/wiki/International_sanctions_against_Iraq",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sanctions against Iraq"
+  },
+  "me-104": {
+   "answer": "looting of the Iraq Museum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-105": {
+   "answer": "antiquities trade",
+   "title": "Antiquities trade",
+   "url": "https://en.wikipedia.org/wiki/Antiquities_trade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-106": {
+   "answer": "archaeological looting in Iraq",
+   "title": "Archaeological looting in Iraq",
+   "url": "https://en.wikipedia.org/wiki/Archaeological_looting_in_Iraq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-107": {
+   "answer": "destruction of Nimrud",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-108": {
+   "answer": "repatriation of antiquities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-109": {
+   "answer": "digital reconstruction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-110": {
+   "answer": "unexcavated sites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-131": {
+   "answer": "Neolithic demographic transition",
+   "title": "Neolithic demographic transition",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_demographic_transition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-132": {
+   "answer": "Tell el-Oueili",
+   "title": "Tell el-'Oueili",
+   "url": "https://en.wikipedia.org/wiki/Tell_el-'Oueili",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-133": {
+   "answer": "alluviation",
+   "title": "Aggradation",
+   "url": "https://en.wikipedia.org/wiki/Aggradation",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Alluviation"
+  },
+  "me-134": {
+   "answer": "Choga Mami Transitional",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-135": {
+   "answer": "Neolithic package",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Neolithic package"
+  },
+  "me-136": {
+   "answer": "Ubaid period",
+   "title": "Ubaid period",
+   "url": "https://en.wikipedia.org/wiki/Ubaid_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-137": {
+   "answer": "Eridu",
+   "title": "Eridu",
+   "url": "https://en.wikipedia.org/wiki/Eridu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-138": {
+   "answer": "E-abzu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-139": {
+   "answer": "Ubaid pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-140": {
+   "answer": "Tell al-Ubaid",
+   "title": "Tell al-'Ubaid",
+   "url": "https://en.wikipedia.org/wiki/Tell_al-'Ubaid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-111": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-112": {
+   "answer": "Neolithic Revolution",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-113": {
+   "answer": "domestication of cereals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-114": {
+   "answer": "domestication of animals",
+   "title": "Domestication of vertebrates",
+   "url": "https://en.wikipedia.org/wiki/Domestication_of_vertebrates",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Domestication of animals"
+  },
+  "me-115": {
+   "answer": "Göbekli Tepe",
+   "title": "Göbekli Tepe",
+   "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-116": {
+   "answer": "T-shaped pillars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-117": {
+   "answer": "Çayönü",
+   "title": "Çayönü",
+   "url": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-118": {
+   "answer": "Jarmo",
+   "title": "Jarmo",
+   "url": "https://en.wikipedia.org/wiki/Jarmo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-119": {
+   "answer": "Hassuna culture",
+   "title": "Hassuna culture",
+   "url": "https://en.wikipedia.org/wiki/Hassuna_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-120": {
+   "answer": "Samarra culture",
+   "title": "Samarra culture",
+   "url": "https://en.wikipedia.org/wiki/Samarra_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-121": {
+   "answer": "Choga Mami",
+   "title": "Choga Mami",
+   "url": "https://en.wikipedia.org/wiki/Choga_Mami",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-122": {
+   "answer": "Halaf culture",
+   "title": "Halaf culture",
+   "url": "https://en.wikipedia.org/wiki/Halaf_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-123": {
+   "answer": "Halaf pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-124": {
+   "answer": "Tell Arpachiyah",
+   "title": "Tell Arpachiyah",
+   "url": "https://en.wikipedia.org/wiki/Tell_Arpachiyah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-125": {
+   "answer": "exchange networks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-126": {
+   "answer": "obsidian",
+   "title": "Obsidian",
+   "url": "https://en.wikipedia.org/wiki/Obsidian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-127": {
+   "answer": "sedentism",
+   "title": "Sedentism",
+   "url": "https://en.wikipedia.org/wiki/Sedentism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-128": {
+   "answer": "Neolithic household",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-129": {
+   "answer": "intramural burial",
+   "title": "Intramural burial",
+   "url": "https://en.wikipedia.org/wiki/Intramural_burial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-130": {
+   "answer": "female figurines",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
   }
  }
 }
