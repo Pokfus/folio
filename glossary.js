@@ -25050,7 +25050,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Piye": "c. 747 – 716 BCE",
 "Victory_Stele_of_Piye": "c. 727 BCE",
 "Bakenranef": "c. 720 – 715 BCE",
-"Mahayana": "from the 1st century BCE",
+"Mahayana": "from about the start of the common era",
 "A_Defence_of_Common_Sense": "1925",
 "Bertrand_Russell": "1872–1970",
 "David_Lewis_(philosopher)": "1941–2001",
@@ -25613,7 +25613,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Major_Rock_Edicts": "c. 257 – 256 BCE",
 "Mahavira": "599–527 BCE, by tradition",
 "Hindush": "from c. 518 BCE",
-"Kanishka": "c. 127–150 CE",
+"Kanishka": "c. 127 – 150 CE",
 "Gautamiputra_Satakarni": "c. 106–130 CE",
 "Chandragupta_I": "reigned c. 319 – 335 CE",
 "Samudragupta": "reigned c. 335 – 375 CE",
@@ -28209,7 +28209,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sanchi_Stupa": "c. 300 BCE – 1200 CE",
 "Indo-Greek_coinage": "c. 190 BCE – 10 CE",
 "Indo-Scythians": "1st century BCE – c. 400 CE",
-"Indo-Parthian_Kingdom": "1st century CE"
+"Indo-Parthian_Kingdom": "1st century CE",
+"Fourth_Buddhist_council": "traditionally 2nd century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
