@@ -19151,7 +19151,8 @@ window.GLOSSARY = {
 "Ennin": "",
 "Engishiki": "",
 "Chihalgani": "",
-"Transfer_of_the_capital_to_Daulatabad": ""
+"Transfer_of_the_capital_to_Daulatabad": "",
+"Quwwat-ul-Islam_Mosque": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28368,7 +28369,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pandyan_Civil_War_(1308-1323)": "c. 1310 – c. 1319",
 "Chihalgani": "13th century CE",
 "Mongol_invasions_of_India": "1241 – 1329 CE",
-"Transfer_of_the_capital_to_Daulatabad": "1327 – c. 1336"
+"Transfer_of_the_capital_to_Daulatabad": "1327 – c. 1336",
+"Qutb_Minar": "Begun in the 1190s CE",
+"Quwwat-ul-Islam_Mosque": "Built in the 1190s CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41782,7 +41785,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Murasaki_Shikibu": ["Lady Murasaki"],
 "Sabha": ["mahasabha"],
 "Chihalgani": ["Chahalgani","Turkan-i Chihalgani","Turkan-e-Chahalgani"],
-"Transfer_of_the_capital_to_Daulatabad": ["Transfer of the capital to Daulatabad"]
+"Transfer_of_the_capital_to_Daulatabad": ["Transfer of the capital to Daulatabad"],
+"Quwwat-ul-Islam_Mosque": ["Quwwat-ul-Islam Mosque","Quwwat-ul-Islam","Quwwat ul-Islam","Qutb Mosque"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61311,7 +61315,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ennin": ["person","history","japan","heian","buddhism"],
 "Engishiki": ["text","history","japan","heian","law"],
 "Chihalgani": ["institution","slavery","delhi sultanate","india"],
-"Transfer_of_the_capital_to_Daulatabad": ["event","history","delhi sultanate","politics"]
+"Transfer_of_the_capital_to_Daulatabad": ["event","history","delhi sultanate","politics"],
+"Quwwat-ul-Islam_Mosque": ["building","mosque","architecture","religion","delhi sultanate","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
