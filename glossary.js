@@ -28597,7 +28597,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ninja": "14th–17th century",
 "Tōsei_gusoku": "16th–19th century",
 "Negoro-shū": "16th century",
-"Kunitomo": "16th – 19th century"
+"Kunitomo": "16th – 19th century",
+"Nagasaki": "opened to Portuguese ships 1570–1571",
+"Kirishitan": "from 1549",
+"Nanban_art": "late 16th – mid-17th century",
+"Nanbanjin": "16th – 17th centuries",
+"Christianity_in_Japan": "1549–present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -57879,10 +57884,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Alessandro_Valignano": ["person","religion","christianity","history","japan"],
 "Christianity_in_Japan": ["religion","christianity","history","japan"],
 "Ōtomo_Sōrin": ["person","history","japan","christianity","samurai"],
-"Tenshō_embassy": ["event","history","japan","christianity","diplomacy"],
-"Nagasaki": ["city","history","japan","trade"],
-"Kirishitan": ["people","history","japan","christianity","religion"],
-"Nanban_art": ["culture","art","history","japan"],
+"Tenshō_embassy": ["event","history","japan","sengoku","azuchi-momoyama","christianity"],
+"Nagasaki": ["city","history","japan","sengoku","azuchi-momoyama","edo"],
+"Kirishitan": ["people","history","japan","sengoku","edo","christianity"],
+"Nanban_art": ["art","history","japan","azuchi-momoyama","edo","christianity"],
 "Rakuichi-rakuza": ["practice","history","japan","sengoku","trade"],
 "Honnō-ji_Incident": ["event","history","japan","sengoku","politics"],
 "Akechi_Mitsuhide": ["person","history","japan","sengoku","samurai"],
@@ -57942,7 +57947,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Siege_of_Busanjin": ["battle","history","korea","japan"],
 "Yi_Sun-sin": ["person","warfare","navy","history","korea","joseon"],
 "Kirishitan_daimyō": ["people","history","japan","christianity","sengoku"],
-"Nanbanjin": ["concept","history","japan","trade","christianity"],
+"Nanbanjin": ["concept","history","japan","sengoku","azuchi-momoyama","edo"],
 "Ehime_Prefecture": ["place","japan","prefecture","shikoku"],
 "Fukui_Prefecture": ["place","japan","prefecture","chubu"],
 "Ishikawa_Prefecture": ["place","japan","prefecture","chubu"],
