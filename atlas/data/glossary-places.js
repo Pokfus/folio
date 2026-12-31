@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8c994970f058961f","counts":{"terms":1821,"points":1585,"countries":236,"windows":2903,"faces":463,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"61d88ac4c91b6164","counts":{"terms":1821,"points":1585,"countries":236,"windows":2904,"faces":463,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2428,7 +2428,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8c994970f058961f","counts":
 "Devon_Island":[-88,75.25,"coord",0,0,0],
 "Dhaba_(archaeological_site)":[82.01,24.499,"site",0,0,0],
 "Dhaka":[90.407,23.725,"capital",0,0,0],
-"Dharmarajika_Stupa":[72.829,33.758,"coord",0,0,0],
+"Dharmarajika_Stupa":[72.843,33.745,"coord",0,0,0],
 "Dholavira":[70.217,23.886,"site",0,0,0],
 "Dian_Lake":[102.671,24.801,"coord",0,0,0],
 "Didyma":[27.256,37.385,"site",0,0,0],
@@ -2771,6 +2771,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8c994970f058961f","counts":
 "Himalayas":[89.984,28.037,"range",0,0,0],
 "Himeji":[134.683,34.817,"coord",0,0,0],
 "Hindu_Kush":[73.702,35.864,"range",0,0,0],
+"Hindush":[68.85,26.35,"coord",0,0,0],
 "Hine-no-shō":[135.328,34.407,"coord",0,0,0],
 "Hiraizumi":[141.114,38.987,"coord",0,0,0],
 "Hirakata":[135.65,34.817,"coord",0,0,0],
