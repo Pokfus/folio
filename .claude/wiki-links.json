@@ -59013,20 +59013,20 @@
    "status": "ok"
   },
   "ru-178": {
-   "answer": "Mengli Giray",
-   "title": "Meñli I Giray",
-   "url": "https://en.wikipedia.org/wiki/Me%C3%B1li_I_Giray",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Mengli Giray"
+   "answer": "Crimean Khanate",
+   "title": "Crimean Khanate",
+   "url": "https://en.wikipedia.org/wiki/Crimean_Khanate",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-179": {
    "answer": "Judaisers",
-   "title": "Judaizers",
-   "url": "https://en.wikipedia.org/wiki/Judaizers",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Judaisers"
+   "title": "Heresy of the Judaizers",
+   "url": "https://en.wikipedia.org/wiki/Heresy_of_the_Judaizers",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-180": {
    "answer": "Joseph of Volokolamsk",

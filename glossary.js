@@ -21224,7 +21224,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sikhism": "Nanak lived 1469 – 1539",
 "Maratha_Empire": "1674 – 1818",
 "Military_revolution": "Debated, 1500 – 1800",
-"Crimean_Khanate": "1441 – 1783",
+"Crimean_Khanate": "1441–1783",
 "Ming_dynasty": "1368 – 1644",
 "Zheng_He": "c. 1371 – 1433 or 1435",
 "Forbidden_City": "1406 – 1420",
@@ -23062,8 +23062,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Shelon": "14 July 1471",
 "Great_Stand_on_the_Ugra_River": "October – 11 November 1480",
 "Sudebnik_of_1497": "September 1497",
-"Aristotele_Fioravanti": "c. 1415 – after 1485",
-"Joseph_Volotsky": "1439–1515",
+"Aristotele_Fioravanti": "c. 1415–c. 1486",
+"Joseph_Volotsky": "c. 1439–1515",
 "Nilus_of_Sora": "c. 1433–1508",
 "Non-possessors": "late 15th–16th century",
 "Moscow,_Third_Rome": "c. 1523",
@@ -28228,7 +28228,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pomeshchik": "late 15th century – 1714",
 "Service_class_people": "from about 1480 to 1762",
 "Moscow_Kremlin": "1147 – present; brick walls 1485–1516",
-"Dormition_Cathedral,_Moscow": "1475–1479"
+"Dormition_Cathedral,_Moscow": "1475–1479",
+"Muscovite–Lithuanian_Wars": "1487–1537",
+"Heresy_of_the_Judaizers": "1471–1504"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -50016,11 +50018,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pomeshchik": ["institution","society","history","russia","muscovy"],
 "Service_class_people": ["institution","society","history","russia","muscovy"],
 "Moscow_Kremlin": ["building","architecture","history","russia","muscovy","moscow"],
-"Aristotele_Fioravanti": ["person","architecture","history","italy","russia"],
-"Muscovite–Lithuanian_Wars": ["war","warfare","history","russia","lithuania"],
+"Aristotele_Fioravanti": ["person","architecture","history","russia","italy"],
+"Muscovite–Lithuanian_Wars": ["war","history","russia","muscovy","lithuania"],
 "Meñli_I_Giray": ["ruler","history","politics","crimea"],
-"Heresy_of_the_Judaizers": ["religion","history","heresy","russia"],
-"Joseph_Volotsky": ["person","religion","history","russia"],
+"Heresy_of_the_Judaizers": ["religion","history","heresy","russia","novgorod"],
+"Joseph_Volotsky": ["person","religion","history","russia","muscovy"],
 "Nilus_of_Sora": ["person","religion","history","russia","muscovy","monasticism"],
 "Non-possessors": ["concept","religion","history","politics","russia","muscovy"],
 "Moscow,_Third_Rome": ["concept","religion","politics","history","russia","muscovy"],
