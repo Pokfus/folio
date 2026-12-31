@@ -1,0 +1,11 @@
+id,cc,place,country,name,division,gn,lat,lon,pop,alias,source,status,precision,datum,why
+P063,IT,Brenta,IT,Brenta,09,6534911,45.89418,8.68373,1798,False,cities500 6534911,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P400,CN,Ganzhou,CN,Ganzhou,03,1810638,25.84664,114.9326,1977253,False,cities500 1810638,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P402,CN,Chang’an,CN,Chang’an,05,7536596,43.02719,129.66855,14400,False,cities500 7536596,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P405,CN,Fengxiang,CN,Fengxiang,23,13608002,30.85841,121.46779,1140872,False,cities500 13608002,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P418,CN,Bohai,CN,Bohai,22,2034967,40.41184,116.46838,0,False,cities500 2034967,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P419,CN,Balhae,CN,Ning’an,21,1784344,37.49753,105.6765,0,True,cities500 1784344,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P497,JP,Tsushima,JP,Tsushima,01,1849539,35.16667,136.71667,67658,False,cities500 1849539,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P535,ID,Medang,ID,Medang,07,8071048,-6.9136,111.4396,0,False,cities500 8071048,modern name match,published decimals,WGS84,geographical namesake or weaker locator
+P584,MX,Tula,MX,Tula,30,3824821,18.58689,-95.37671,1356,False,cities500 3824821,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator
+P606,US,Jamestown,US,Jamestown,NY,5122534,42.097,-79.23533,30075,False,cities500 5122534,ambiguous candidate,published decimals,WGS84,geographical namesake or weaker locator

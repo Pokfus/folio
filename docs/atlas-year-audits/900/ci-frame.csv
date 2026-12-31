@@ -132,3 +132,159 @@ run,attempt,job,name,text
 52858559238,1,163637104251,Atlas v2 frame gate,"2026-12-30T23:22:35.0718078Z   ok    India, Map (every state line of admin1.bin): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.7 / 16.6 / 16.6 ms, worst 233.4 ms"
 52858559238,1,163637104251,Atlas v2 frame gate,"2026-12-30T23:22:35.0725456Z   FAIL  India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (1731) — at most 0.50 % over 100 ms, none over 200 ms  14 over 100 (0.81 %); drag p90 16.8 worst 166.7, pinch p90 33.3 worst 200.0"
 52858559238,1,163637104251,Atlas v2 frame gate,"2026-12-30T23:22:35.0727863Z   ok    India, Personal (Uttar Pradesh discovered): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.7 / 16.8 / 16.8 ms, worst 166.6 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-30T23:52:14.3585213Z   ok    the old rule on CI's frames FAILS: 7 frames over 100 ms of 1172 = 0.60 % (limit 0.50 %), worst 150.1 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-30T23:52:14.3587836Z   ok    the new rule on the same frames PASSES: during the drag 0 of 1150 over 100 ms (0.00 %), worst 50.0 ms; release: first frame ≤ 150.1 ms, worst 150.1 ms (limit 300)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-30T23:52:14.3594366Z   ok    a synthetic 150 ms stall in ONE drag frame is counted (1 over 100 ms, 0.09 %) and is within the 0.5 % allowance, as before the split"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-30T23:52:14.3631334Z   ok    six 150 ms stalls DURING the drag FAIL the new rule (6 of 1150 = 0.52 %)
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-30T23:52:14.3632895Z   ok    one 210 ms stall DURING the drag FAILS the new rule (over the 200 ms cap, worst 210.1 ms)"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-30T23:52:14.3635797Z   ok    a release whose first full frame takes 310 ms FAILS the release rule (limit 300 ms)
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-30T23:52:14.3639017Z   ok    a later release frame over 300 ms FAILS the release rule
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-30T23:52:14.3640306Z   ok    no release recorded FAILS (the mark must be there)
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0571713Z   ok    drag: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (200 ms, deleted in Phase 5)  v2 49.9 ms vs v1 200.0 ms (25 %); per-repeat p95 median v2 50.0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0573636Z   ok    wheel: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (333.2 ms, deleted in Phase 5)  v2 16.8 ms vs v1 333.2 ms (5 %); per-repeat p95 median v2 33.3"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0575363Z   ok    pinch: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (350 ms, deleted in Phase 5)  v2 33.4 ms vs v1 350.0 ms (10 %); per-repeat p95 median v2 50.1"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0577375Z   ok    drag: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)  0 over 100 (0.00 %), worst 83.3 ms over 1241 frames (per repeat 66.7 / 83.3 / 66.7)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0580205Z   ok    drag: the first full frame after release ≤ 300 ms and no release frame over 300 ms (relief off)  first frames 16.6 / 16.7 / 16.7 ms, worst release frame 166.7 ms (166.7 / 150.0 / 150.0); the release frames over 100 ms, counted in the old pooled rule: 3 of 1297 frames"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0582815Z   ok    pinch: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)  1 over 100 (0.17 %), worst 116.7 ms over 587 frames (per repeat 100.0 / 116.7 / 100.1)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0585243Z   ok    pinch: v2 first full-screen frame after release ≤ 300 ms (relief off)  183.4 ms (183.4 / 150.0 / 183.4 / 150.0 / 183.4 / 149.9) — that frame: LOD 1, 132622 triangles + 39826 segments, 14305 lake triangles, 239 draw calls"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0586925Z   ok    globe: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0587897Z   ok    globe: triangles ≤ 107000  85358
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0588618Z   ok    globe: segments ≤ 25000  19917
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0589333Z   ok    globe: river segments ≤ 3400  2670
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0590192Z   ok    globe: lake-shore segments ≤ 3800  2968
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0590925Z   ok    globe: lake-fill triangles ≤ 3300  2703
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0591836Z   ok    Europe: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0592668Z   ok    Europe: triangles ≤ 334000  266506
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0593320Z   ok    Europe: segments ≤ 127000  101049
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0594033Z   ok    Europe: river segments ≤ 27700  22172
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0594776Z   ok    Europe: lake-shore segments ≤ 69900  58067
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0595542Z   ok    Europe: lake-fill triangles ≤ 63600  58956
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0596393Z   ok    Aegean: tiles, water and relief settled  1 drawn, 0 pending, water 2/1"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0597199Z   ok    Aegean: triangles ≤ 65000  51482
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0597910Z   ok    Aegean: segments ≤ 29000  22750
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0598532Z   ok    Aegean: river segments ≤ 5500  4390
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0599277Z   ok    Aegean: lake-shore segments ≤ 3000  1851
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0600111Z   ok    Aegean: lake-fill triangles ≤ 2700  1758
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0601039Z   ok    Aegean at the cap: tiles, water and relief settled  1 drawn, 0 pending, water 1/1"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0602197Z   ok    Aegean at the cap: triangles ≤ 51000  40760
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0602980Z   ok    Aegean at the cap: segments ≤ 23000  18297
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0603840Z   ok    Aegean at the cap: river segments ≤ 4100  3268
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0604681Z   ok    Aegean at the cap: lake-shore segments ≤ 2200  296
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0605689Z   ok    Aegean at the cap: lake-fill triangles ≤ 2000  273
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0606749Z   ok    Mediterranean, 1 CE: tiles, water and relief settled  0 drawn, 0 pending, water -5/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0607882Z   ok    Mediterranean, 1 CE: triangles ≤ 90000  47714"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0608755Z   ok    Mediterranean, 1 CE: segments ≤ 60000  24046"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0609811Z   ok    Mediterranean, 1 CE: river segments ≤ 13000  4957"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0610855Z   ok    Mediterranean, 1 CE: lake-shore segments ≤ 30000  10292"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0611752Z   ok    Mediterranean, 1 CE: lake-fill triangles ≤ 27000  9943"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0613333Z   ok    Mediterranean, 1 CE: historical fill triangles ≤ 13000  10811 in 36 faces; level 1, history settled true, 1259 meshes resident, 0 wanted, 0 pending, 16 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0614969Z   ok    Mediterranean, 1 CE: historical border segments ≤ 1600  1249"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0616062Z   ok    Europe, 1500: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0616984Z   ok    Europe, 1500: triangles ≤ 167000  133253"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0617758Z   ok    Europe, 1500: segments ≤ 127000  96933"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0618510Z   ok    Europe, 1500: river segments ≤ 27700  22172"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0619535Z   ok    Europe, 1500: lake-shore segments ≤ 69900  59662"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0620407Z   ok    Europe, 1500: lake-fill triangles ≤ 63600  60298"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0621935Z   ok    Europe, 1500: historical fill triangles ≤ 36000  30405 in 30 faces; level 2, history settled true, 1282 meshes resident, 0 wanted, 0 pending, 15 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0623298Z   ok    Europe, 1500: historical border segments ≤ 1400  1162"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0624366Z   ok    Europe, 1900: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0625227Z   ok    Europe, 1900: triangles ≤ 167000  133253"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0625952Z   ok    Europe, 1900: segments ≤ 127000  96933"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0626685Z   ok    Europe, 1900: river segments ≤ 27700  22172"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0627484Z   ok    Europe, 1900: lake-shore segments ≤ 69900  59662"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0628344Z   ok    Europe, 1900: lake-fill triangles ≤ 63600  60298"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0629907Z   ok    Europe, 1900: historical fill triangles ≤ 565000  451181 in 82 faces; level 2, history settled true, 953 meshes resident, 0 wanted, 0 pending, 27 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0631133Z   ok    Europe, 1900: historical border segments ≤ 9900  7892"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0632170Z   ok    Steppe, 450 CE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0633077Z   ok    Steppe, 450 CE: triangles ≤ 80000  62570"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0633893Z   ok    Steppe, 450 CE: segments ≤ 35000  27286"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0634771Z   ok    Steppe, 450 CE: river segments ≤ 9400  7438"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0635574Z   ok    Steppe, 450 CE: lake-shore segments ≤ 14600  13219"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0636482Z   ok    Steppe, 450 CE: lake-fill triangles ≤ 13500  12689"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0637572Z   ok    Steppe, 450 CE: presence (peoples and cultures) fill triangles ≤ 2100  1607 in 1 faces"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0638573Z   ok    Steppe, 450 CE: 1 presence face(s) drawn  1"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0640290Z   ok    Steppe, 450 CE: historical fill triangles ≤ 18100  14454 in 39 faces; level 1, history settled true, 904 meshes resident, 0 wanted, 0 pending, 21 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0641740Z   ok    Steppe, 450 CE: historical border segments ≤ 2200  1753"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0642871Z   ok    Black Sea, 450 BCE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0643986Z   ok    Black Sea, 450 BCE: triangles ≤ 209000  166496"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0644767Z   ok    Black Sea, 450 BCE: segments ≤ 111000  86832"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0645651Z   ok    Black Sea, 450 BCE: river segments ≤ 44900  35876"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0646482Z   ok    Black Sea, 450 BCE: lake-shore segments ≤ 98500  77851"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0647389Z   ok    Black Sea, 450 BCE: lake-fill triangles ≤ 92100  83498"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0648472Z   ok    Black Sea, 450 BCE: presence (peoples and cultures) fill triangles ≤ 2700  2091 in 1 faces"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0649688Z   ok    Black Sea, 450 BCE: 1 presence face(s) drawn  1"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0651356Z   ok    Black Sea, 450 BCE: historical fill triangles ≤ 33700  27551 in 19 faces; level 2, history settled true, 870 meshes resident, 0 wanted, 0 pending, 7 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0652574Z   ok    Black Sea, 450 BCE: historical border segments ≤ 800  650"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0653606Z   ok    Steppe, 660 CE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0654488Z   ok    Steppe, 660 CE: triangles ≤ 80000  63270"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0655294Z   ok    Steppe, 660 CE: segments ≤ 35000  27727"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0655837Z   ok    Steppe, 660 CE: river segments ≤ 9300  7410"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0656378Z   ok    Steppe, 660 CE: lake-shore segments ≤ 14800  13383"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0657061Z   ok    Steppe, 660 CE: lake-fill triangles ≤ 13700  12840"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0658038Z   ok    Steppe, 660 CE: presence (peoples and cultures) fill triangles ≤ 2100  1627 in 3 faces"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0659057Z   ok    Steppe, 660 CE: 3 presence face(s) drawn  3"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0660354Z   ok    Steppe, 660 CE: historical fill triangles ≤ 29300  23237 in 54 faces; level 1, history settled true, 752 meshes resident, 0 wanted, 0 pending, 36 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0661581Z   ok    Steppe, 660 CE: historical border segments ≤ 3500  2742"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0662367Z   ok    Western Europe, June 1944 (no front line): tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0663188Z   ok    Western Europe, June 1944 (no front line): triangles ≤ 167000  133253"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0663883Z   ok    Western Europe, June 1944 (no front line): segments ≤ 127000  96933"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0664604Z   ok    Western Europe, June 1944 (no front line): river segments ≤ 27700  22172"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0665339Z   ok    Western Europe, June 1944 (no front line): lake-shore segments ≤ 69900  58997"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0666074Z   ok    Western Europe, June 1944 (no front line): lake-fill triangles ≤ 63600  59871"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0667233Z   ok    Western Europe, June 1944 (no front line): historical fill triangles ≤ 111000  91401 in 10 faces; level 2, history settled true, 268 meshes resident, 0 wanted, 0 pending, 2 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0668275Z   ok    Western Europe, June 1944 (no front line): historical border segments ≤ 1950  1530"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0669106Z   ok    Mediterranean, 216 BCE (no war tint): tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0670258Z   ok    Mediterranean, 216 BCE (no war tint): triangles ≤ 90000  47714"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0670915Z   ok    Mediterranean, 216 BCE (no war tint): segments ≤ 60000  24046"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0671666Z   ok    Mediterranean, 216 BCE (no war tint): river segments ≤ 13000  4957"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0672353Z   ok    Mediterranean, 216 BCE (no war tint): lake-shore segments ≤ 30000  10292"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0673155Z   ok    Mediterranean, 216 BCE (no war tint): lake-fill triangles ≤ 27000  9943"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0674244Z   ok    Mediterranean, 216 BCE (no war tint): historical fill triangles ≤ 7900  7055 in 27 faces; level 1, history settled true, 260 meshes resident, 0 wanted, 0 pending, 17 faces on screen"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0675263Z   ok    Mediterranean, 216 BCE (no war tint): historical border segments ≤ 1300  1263"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0676494Z   FAIL  Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (1789) — at most 0.50 % over 100 ms  12 over 100 (0.67 %); drag 0 of 1196, worst 83.3 ms; pinch 12 of 593, worst 133.4 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0677762Z   ok    Full Atlas: no drag frame and no pinch frame over 200 ms during the gestures  drag worst 83.3 ms, pinch worst 133.4 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0678860Z   ok    Full Atlas: the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.5 / 16.7 / 16.6 ms, worst 133.4 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0680154Z   ok    Full Atlas: the marks' own pass costs under 4 ms at p95 on this runner (software canvas; reported per view above)  p95 1.20 ms, mean 0.59 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0681000Z   ok    globe: marks drawn in the Full Atlas ≤ 1300  670 drawn of 672 laid out
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0681760Z   ok    Europe: marks drawn in the Full Atlas ≤ 220  118 drawn of 297 laid out
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0682440Z   ok    Aegean: marks drawn in the Full Atlas ≤ 80  25 drawn of 55 laid out
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0683143Z   ok    Aegean at the cap: marks drawn in the Full Atlas ≤ 3  1 drawn of 1 laid out
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0683928Z   ok    Mediterranean, 1 CE: marks drawn in the Full Atlas ≤ 600  303 drawn of 328 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0684708Z   ok    Europe, 1500: marks drawn in the Full Atlas ≤ 150  73 drawn of 219 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0685432Z   ok    Europe, 1900: marks drawn in the Full Atlas ≤ 150  74 drawn of 219 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0686248Z   ok    Steppe, 450 CE: marks drawn in the Full Atlas ≤ 300  141 drawn of 321 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0687046Z   ok    Black Sea, 450 BCE: marks drawn in the Full Atlas ≤ 260  106 drawn of 227 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0687796Z   ok    Steppe, 660 CE: marks drawn in the Full Atlas ≤ 300  123 drawn of 316 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0688608Z   ok    Western Europe, June 1944 (no front line): marks drawn in the Full Atlas ≤ 140  79 drawn of 224 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0689702Z   ok    Mediterranean, 216 BCE (no war tint): marks drawn in the Full Atlas ≤ 600  283 drawn of 306 laid out"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0691215Z   ok    India, Map (every state line of admin1.bin): the file's layer is drawn at the still (33486 admin-1 segments, 0 faces marked; 69560 land triangles, 17266 segments; view map)  {""segs"":33486,""faces"":0,""triangles"":69560,""segments"":17266,""keep"":[],""ready"":true,""failed"":false,""study"":""map""}"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0693025Z   FAIL  India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (1699) — at most 0.50 % over 100 ms, none over 200 ms  18 over 100 (1.06 %); drag p90 16.7 worst 183.4, pinch p90 33.3 worst 200.0"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0694478Z   ok    India, Map (every state line of admin1.bin): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.6 / 16.7 / 16.6 ms, worst 200.1 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0696248Z   ok    India, Personal (Uttar Pradesh discovered): the file's layer is drawn at the still (4166 admin-1 segments, 1 faces marked; 69560 land triangles, 17266 segments; view personal)  {""segs"":4166,""faces"":1,""triangles"":69560,""segments"":17266,""keep"":[""adm1:ind:in-up""],""ready"":true,""failed"":false,""study"":""personal""}"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0698167Z   FAIL  India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (1682) — at most 0.50 % over 100 ms, none over 200 ms  11 over 100 (0.65 %); drag p90 16.7 worst 150.0, pinch p90 33.3 worst 166.7"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0699708Z   ok    India, Personal (Uttar Pradesh discovered): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.7 / 16.7 / 16.7 ms, worst 166.7 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0701093Z   ok    drag, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 33.4 ms on vs 49.9 ms off (per-repeat p95s on 33.4 / 33.5 / 49.9, off 50.0 / 50.0 / 50.0); v2 worst 133.4 ms (reported, not gated)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0702503Z   ok    wheel, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 16.8 ms on vs 16.8 ms off (per-repeat p95s on 33.3 / 33.4 / 33.4, off 33.3 / 33.3 / 33.3); v2 worst 383.3 ms (reported, not gated)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0703854Z   ok    pinch, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 33.4 ms on vs 33.4 ms off (per-repeat p95s on 50.0 / 50.0 / 50.1, off 50.0 / 50.1 / 50.1); v2 worst 200.0 ms (reported, not gated)"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0704840Z   ok    the frame is the 796 × 647 px every budget here was read on (within 8 px)  796 × 647
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0705864Z   ok    v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)  v2 87 MB of 98 (89 %)"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0706880Z   ok    relief first-use cost measured (fetch + compose + upload per patch; reported, not gated)  5 patches, worst 742 ms"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0707659Z   ok    v2 relief loaded (L0 and the view's L1 patches)  5 textures
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0708257Z   ok    globe, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0708817Z   ok    Europe, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0709363Z   ok    Aegean, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0710209Z   ok    Aegean at the cap, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0710957Z   ok    Mediterranean, 1 CE, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0711593Z   ok    Europe, 1500, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0712126Z   ok    Europe, 1900, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0712699Z   ok    Steppe, 450 CE, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0713241Z   ok    Black Sea, 450 BCE, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0713774Z   ok    Steppe, 660 CE, relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0714462Z   ok    Western Europe, June 1944 (no front line), relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0715171Z   ok    Mediterranean, 216 BCE (no war tint), relief on: tiles and relief settled"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0715884Z   ok    v2 pinch reached the globe (zoom rose during the spread)  zoom 1 → 3.50
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0716496Z   ok    v2 names the face under a tap (ID pass)  Niger
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0717379Z   ok    scrub: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (150 ms, deleted in Phase 5)  v2 16.8 ms vs v1 150.0 ms (11 %); worst v2 183.4"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0718247Z   ok    a year change costs at most 5 ms on the main thread at p95  1.80 ms over 174 changes
+52859036148,1,163657114082,Atlas v2 frame gate,"2026-12-31T00:02:29.0719335Z   ok    the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95  1.80 ms over 426 changes; frames p90 16.7 ms, worst 133.3 over 721; heap 87 MB"
+52859036148,1,163657114082,Atlas v2 frame gate,2026-12-31T00:02:29.0720281Z   ok    no page errors on #map

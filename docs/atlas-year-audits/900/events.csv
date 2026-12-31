@@ -1,0 +1,17 @@
+card,answer,first,timeline,places,battle_table,start,end,focal
+wh-472,Islamic Golden Age,era,"{""from"":""0750"",""to"":""1258""}",[],False,750,1258,"[899,900,901]"
+wh-486,Middle Ages,era,"{""from"":""0500"",""to"":""1500""}",[],False,500,1500,"[899,900,901]"
+wh-496,Carolingian Renaissance,era,"{""from"":""0780"",""to"":""0900""}",[],False,780,900,"[899,900]"
+wh-500,Alfred the Great,person,"{""from"":""871-04-23"",""to"":""899-10-26""}",[],False,871,899,[899]
+us-030,Athabaskan migration,event,"{""from"":""0800"",""to"":""1541""}",[],False,800,1541,"[899,900,901]"
+us-040,pre-Columbian era,era,"{""from"":""-12050"",""to"":""1492""}",[],False,-12050,1492,"[899,900,901]"
+wh-520,Reconquista,event,"{""from"":""0711"",""to"":""1492-01-02""}","[""pol:almohad_caliphate"",""pol:crown_of_aragon"",""pol:crown_of_castile"",""pol:emirate_of_granada"",""pol:kingdom_of_castile""]",False,711,1492,"[899,900,901]"
+wh-542,Heian period,era,"{""from"":""0794"",""to"":""1185""}","[""city:1159149967""]",False,794,1185,"[899,900,901]"
+wh-602,Classic Maya collapse,event,"{""from"":""0750"",""to"":""1000""}",[],False,750,1000,"[899,900,901]"
+ru-041,Oleg the Wise,person,"{""from"":""879"",""to"":""912""}","[""city:1159151495""]",False,879,912,"[899,900,901]"
+ru-045,Igor of Kiev,person,"{""from"":""913"",""to"":""945""}","[""pl:q158904""]",False,913,945,[]
+cnh-395,Huang Chao rebellion,event,"{""from"":""0875"",""to"":""0884""}","[""city:1159151363""]",False,875,884,[]
+cnh-396,Zhu Wen,person,"{""from"":""0907-06-01"",""to"":""0912-07-18""}","[""city:1159147063""]",False,907,912,[]
+cnh-397,Five Dynasties and Ten Kingdoms,era,"{""from"":""0907"",""to"":""0979""}",[],False,907,979,[]
+ko-135,Northern and Southern States period,era,"{""from"":""0698"",""to"":""0926""}",[],False,698,926,"[899,900,901]"
+jp-111,Heian period,era,"{""from"":""0794"",""to"":""1185""}",[],False,794,1185,"[899,900,901]"

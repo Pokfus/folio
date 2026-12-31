@@ -1,0 +1,636 @@
+id,cc,place,country,name,division,gn,lat,lon,pop,alias,source,status,precision,datum
+P001,FR,Paris,FR,Paris,11,2988507,48.85341,2.3488,2138551,False,cities500 2988507,modern name match,published decimals,WGS84
+P002,FR,Laon,FR,Laon,32,3007477,49.5631,3.62714,28688,False,cities500 3007477,modern name match,published decimals,WGS84
+P003,FR,Reims,FR,Reims,44,2984114,49.26526,4.02853,196565,False,cities500 2984114,modern name match,published decimals,WGS84
+P004,FR,Orléans,FR,Orléans,24,2989317,47.90248,1.90407,116344,False,cities500 2989317,modern name match,published decimals,WGS84
+P005,FR,Rouen,FR,Rouen,28,2982652,49.44313,1.09932,116331,False,cities500 2982652,modern name match,published decimals,WGS84
+P006,FR,Nantes,FR,Nantes,52,2990969,47.21725,-1.55336,325070,False,cities500 2990969,modern name match,published decimals,WGS84
+P007,FR,Rennes,FR,Rennes,53,2983990,48.11109,-1.67431,227830,False,cities500 2983990,modern name match,published decimals,WGS84
+P008,FR,Angers,FR,Angers,52,3037656,47.47156,-0.55202,168279,False,cities500 3037656,modern name match,published decimals,WGS84
+P009,FR,Poitiers,FR,Poitiers,75,2986495,46.58261,0.34348,85960,False,cities500 2986495,modern name match,published decimals,WGS84
+P010,FR,Toulouse,FR,Toulouse,76,2972315,43.60426,1.44367,511684,False,cities500 2972315,modern name match,published decimals,WGS84
+P011,FR,Bordeaux,FR,Bordeaux,75,3031582,44.84124,-0.58046,265328,False,cities500 3031582,modern name match,published decimals,WGS84
+P012,FR,Metz,FR,Metz,44,2994160,49.11911,6.17269,123914,False,cities500 2994160,modern name match,published decimals,WGS84
+P013,FR,Strasbourg,FR,Strasbourg,44,2973783,48.58392,7.74553,274845,False,cities500 2973783,modern name match,published decimals,WGS84
+P014,FR,Besançon,FR,Besançon,27,3033123,47.24878,6.01815,128426,False,cities500 3033123,modern name match,published decimals,WGS84
+P015,FR,Dijon,FR,Dijon,27,3021372,47.31344,5.01391,159941,False,cities500 3021372,modern name match,published decimals,WGS84
+P016,FR,Lyon,FR,Lyon,84,2996944,45.74906,4.84789,520774,False,cities500 2996944,modern name match,published decimals,WGS84
+P017,FR,Vienne,FR,Vienne,84,2969284,45.52569,4.87484,32293,False,cities500 2969284,modern name match,published decimals,WGS84
+P018,FR,Arles,FR,Arles,93,3036938,43.67681,4.63031,53431,False,cities500 3036938,ambiguous candidate,published decimals,WGS84
+P019,FR,Marseille,FR,Marseille,93,2995469,43.29695,5.38107,877215,False,cities500 2995469,modern name match,published decimals,WGS84
+P020,FR,Fraxinetum,FR,La Garde-Freinet,93,3009193,43.3171,6.46946,1777,True,cities500 3009193,proxy,published decimals,WGS84
+P021,FR,Seine,,,,,,,,,,unresolved,,
+P022,FR,Aquitaine,,,,,,,,,,unresolved,,
+P023,FR,Brittany,,,,,,,,,,unresolved,,
+P024,BE,Meuse,,,,,,,,,,unresolved,,
+P025,BE,Flanders,,,,,,,,,,unresolved,,
+P026,DE,Aachen,DE,Aachen,07,3247449,50.77664,6.08342,265208,False,cities500 3247449,modern name match,published decimals,WGS84
+P027,DE,Trier,DE,Trier,08,2821164,49.75565,6.63935,100129,False,cities500 2821164,modern name match,published decimals,WGS84
+P028,DE,Cologne,,,,,,,,,,unresolved,,
+P029,DE,Mainz,DE,Mainz,08,2874225,49.98185,8.28008,222889,False,cities500 2874225,modern name match,published decimals,WGS84
+P030,DE,Frankfurt,,,,,,,,,,unresolved,,
+P031,DE,Regensburg,DE,Regensburg,02,2849483,49.01513,12.10161,151389,False,cities500 2849483,modern name match,published decimals,WGS84
+P032,DE,Forchheim,DE,Forchheim,02,2925910,49.71754,11.05877,30442,False,cities500 2925910,ambiguous candidate,published decimals,WGS84
+P033,DE,Rhine,,,,,,,,,,unresolved,,
+P034,DE,Bavaria,,,,,,,,,,unresolved,,
+P035,CH,Saint-Maurice,CH,Saint-Maurice,VS,2658864,46.21826,7.0032,3701,False,cities500 2658864,modern name match,published decimals,WGS84
+P036,CH,Lausanne,CH,Lausanne,VD,2659994,46.516,6.63282,139111,False,cities500 2659994,modern name match,published decimals,WGS84
+P037,CH,Geneva,CH,Geneva,GE,2660646,46.20222,6.14569,201741,False,cities500 2660646,modern name match,published decimals,WGS84
+P038,IT,Pavia,IT,Pavia,09,3171366,45.19205,9.15917,65734,False,cities500 3171366,modern name match,published decimals,WGS84
+P039,IT,Milan,IT,Milan,09,3173435,45.46427,9.18951,1371498,False,cities500 3173435,modern name match,published decimals,WGS84
+P040,IT,Verona,IT,Verona,20,3164527,45.43854,10.9938,258031,False,cities500 3164527,modern name match,published decimals,WGS84
+P041,IT,Friuli,,,,,,,,,,unresolved,,
+P042,IT,Venice,IT,Venice,20,3164603,45.43713,12.33265,51298,False,cities500 3164603,modern name match,published decimals,WGS84
+P043,IT,Venice lagoon,,,,,,,,,,unresolved,,
+P044,IT,Ravenna,IT,Ravenna,05,3169561,44.41344,12.20121,80868,False,cities500 3169561,modern name match,published decimals,WGS84
+P045,IT,Lucca,IT,Lucca,16,3174530,43.84369,10.50447,81748,False,cities500 3174530,modern name match,published decimals,WGS84
+P046,IT,Spoleto,IT,Spoleto,18,3166236,42.74071,12.73899,19266,False,cities500 3166236,modern name match,published decimals,WGS84
+P047,IT,Rome,IT,Rome,07,3169070,41.89193,12.51133,2318895,False,cities500 3169070,modern name match,published decimals,WGS84
+P048,IT,Benevento,IT,Benevento,04,3182179,41.1307,14.77816,58418,False,cities500 3182179,modern name match,published decimals,WGS84
+P049,IT,Capua,IT,Capua,04,3180601,41.10519,14.21269,15438,False,cities500 3180601,modern name match,published decimals,WGS84
+P050,IT,Salerno,IT,Salerno,04,3168673,40.67545,14.79328,125797,False,cities500 3168673,modern name match,published decimals,WGS84
+P051,IT,Naples,IT,Naples,04,3172394,40.85216,14.26811,909048,False,cities500 3172394,modern name match,published decimals,WGS84
+P052,IT,Amalfi,IT,Amalfi,04,3183130,40.6349,14.60238,4933,False,cities500 3183130,modern name match,published decimals,WGS84
+P053,IT,Gaeta,IT,Gaeta,07,3176438,41.21408,13.57082,19936,False,cities500 3176438,modern name match,published decimals,WGS84
+P054,IT,Bari,IT,Bari,13,3182351,41.12066,16.86982,316491,False,cities500 3182351,modern name match,published decimals,WGS84
+P055,IT,Otranto,IT,Otranto,13,3171785,40.14789,18.48682,4914,False,cities500 3171785,modern name match,published decimals,WGS84
+P056,IT,Calabria,,,,,,,,,,unresolved,,
+P057,IT,Reggio Calabria,IT,Reggio Calabria,03,2523630,38.11047,15.66129,182455,False,cities500 2523630,modern name match,published decimals,WGS84
+P058,IT,Syracuse,,,,,,,,,,unresolved,,
+P059,IT,Palermo,IT,Palermo,15,2523920,38.1166,13.3636,648260,False,cities500 2523920,modern name match,published decimals,WGS84
+P060,IT,Messina,IT,Messina,15,2524170,38.19394,15.55256,219948,False,cities500 2524170,modern name match,published decimals,WGS84
+P061,IT,Taormina,IT,Taormina,15,2522975,37.85358,15.28851,5790,False,cities500 2522975,modern name match,published decimals,WGS84
+P062,IT,Sardinia,IT,Cagliari,14,2525473,39.23054,9.11917,149257,True,cities500 2525473,proxy,published decimals,WGS84
+P063,IT,Brenta,IT,Bassano del Grappa,20,3182297,45.76656,11.72739,38224,True,cities500 3182297,proxy,published decimals,WGS84
+P064,MT,Malta,,,,,,,,,,unresolved,,
+P065,FR,Corsica,FR,Ajaccio,94,3038334,41.91886,8.73812,54364,True,cities500 3038334,proxy,published decimals,WGS84
+P066,CZ,Mikulčice,CZ,Mikulčice,78,3070724,48.81643,17.05107,1973,False,cities500 3070724,modern name match,published decimals,WGS84
+P067,CZ,Staré Město,CZ,Staré Město,90,3065335,49.07515,17.43338,6585,False,cities500 3065335,ambiguous candidate,published decimals,WGS84
+P068,CZ,Prague,CZ,Prague,52,3067696,50.08804,14.42076,1165581,False,cities500 3067696,modern name match,published decimals,WGS84
+P069,CZ,Levý Hradec,,,,,,,,,,unresolved,,
+P070,CZ,Moravia,,,,,,,,,,unresolved,,
+P071,CZ,Bohemia,,,,,,,,,,unresolved,,
+P072,SK,Nitra,SK,Nitra,04,3058531,48.30763,18.08453,86329,False,cities500 3058531,modern name match,published decimals,WGS84
+P073,SK,Devín,SK,Devín,02,3077172,48.17444,16.98418,2124,False,cities500 3077172,modern name match,published decimals,WGS84
+P074,SK,Bratislava,SK,Bratislava,02,3060972,48.14816,17.10674,423737,False,cities500 3060972,modern name match,published decimals,WGS84
+P075,PL,Kraków,PL,Kraków,77,3094802,50.06143,19.93658,816614,False,cities500 3094802,modern name match,published decimals,WGS84
+P076,PL,Wawel,,,,,,,,,,unresolved,,
+P077,PL,Gniezno,PL,Gniezno,86,3099112,52.53481,17.58259,70269,False,cities500 3099112,modern name match,published decimals,WGS84
+P078,PL,Poznań,PL,Poznań,86,3088171,52.40692,16.92993,536151,False,cities500 3088171,modern name match,published decimals,WGS84
+P079,PL,Vistula,PL,Warsaw,78,756135,52.22977,21.01178,1702139,True,cities500 756135,proxy,published decimals,WGS84
+P080,PL,Truso,,,,,,,,,,unresolved,,
+P081,PL,Wolin,PL,Wolin,87,3081471,53.84214,14.61465,12438,False,cities500 3081471,modern name match,published decimals,WGS84
+P082,PL,Oder,,,,,,,,,,unresolved,,
+P083,SI,Carniola,,,,,,,,,,unresolved,,
+P084,AT,Vienna,AT,Vienna,09,2761369,48.20849,16.37208,1691468,False,cities500 2761369,modern name match,published decimals,WGS84
+P085,AT,Enns,AT,Enns,04,2780048,48.21346,14.47612,9621,False,cities500 2780048,modern name match,published decimals,WGS84
+P086,AT,Carantania,,,,,,,,,,unresolved,,
+P087,AT,Eastern march,AT,Melk,03,2771682,48.22737,15.33186,4276,True,cities500 2771682,proxy,published decimals,WGS84
+P088,UA,Verecke Pass,,,,,,,,,,unresolved,,
+P089,UA,Kyiv,UA,Kyiv,12,703448,50.45466,30.5238,2952301,False,cities500 703448,modern name match,published decimals,WGS84
+P090,UA,Chernihiv,UA,Chernihiv,02,710735,51.50541,31.28656,282747,False,cities500 710735,modern name match,published decimals,WGS84
+P091,UA,Dnieper rapids,,,,,,,,,,unresolved,,
+P092,UA,Crimea,UA,Simferopol,11,693805,44.95719,34.11079,336460,True,cities500 693805,proxy,published decimals,WGS84
+P093,UA,Kerch,UA,Kerch,11,706524,45.35675,36.47542,148932,False,cities500 706524,modern name match,published decimals,WGS84
+P094,UA,Cherson,UA,Sevastopol,20,694423,44.60795,33.52134,547820,True,cities500 694423,proxy,published decimals,WGS84
+P095,HU,Szolnok,HU,Szolnok,20,715126,47.18066,20.19835,71285,False,cities500 715126,modern name match,published decimals,WGS84
+P096,HU,Csepel,,,,,,,,,,unresolved,,
+P097,HU,Esztergom,HU,Esztergom,12,3053163,47.7928,18.74148,28785,False,cities500 3053163,modern name match,published decimals,WGS84
+P098,HU,Székesfehérvár,HU,Székesfehérvár,08,3044774,47.18995,18.41034,101600,False,cities500 3044774,modern name match,published decimals,WGS84
+P099,HU,Zalavár,,,,,,,,,,unresolved,,
+P100,HU,Lake Balaton,,,,,,,,,,unresolved,,
+P101,HU,Győr,HU,Győr,09,3052009,47.68333,17.63512,129301,False,cities500 3052009,modern name match,published decimals,WGS84
+P102,HU,Körös,HU,Gyomaendrőd,03,720364,46.93333,20.83333,15194,True,cities500 720364,proxy,published decimals,WGS84
+P103,HU,Tisza,HU,Szolnok,20,715126,47.18066,20.19835,71285,True,cities500 715126,proxy,published decimals,WGS84
+P104,HU,Pannonia,,,,,,,,,,unresolved,,
+P105,RO,Alba Iulia,RO,Alba Iulia,01,686578,46.06667,23.58333,64227,False,cities500 686578,modern name match,published decimals,WGS84
+P106,RO,lower Danube,RO,Giurgiu,42,677106,43.88664,25.9627,54551,True,cities500 677106,proxy,published decimals,WGS84
+P107,RO,Transylvania,,,,,,,,,,unresolved,,
+P108,GB,Wimborne,GB,Wimborne Minster,ENG,2633863,50.78333,-1.98333,15552,True,cities500 2633863,proxy,published decimals,WGS84
+P109,GB,Christchurch,GB,Christchurch,ENG,2653075,50.73583,-1.78129,31372,False,cities500 2653075,modern name match,published decimals,WGS84
+P110,GB,York,GB,York,ENG,2633352,53.95763,-1.08271,156135,False,cities500 2633352,modern name match,published decimals,WGS84
+P111,GB,East Anglia,,,,,,,,,,unresolved,,
+P112,GB,London,GB,London,ENG,2643743,51.50853,-0.12574,8961989,False,cities500 2643743,modern name match,published decimals,WGS84
+P113,GB,Chester,GB,Chester,ENG,2653228,53.1905,-2.89189,90524,False,cities500 2653228,modern name match,published decimals,WGS84
+P114,GB,Worcester,GB,Worcester,ENG,2633563,52.18935,-2.22001,101659,False,cities500 2633563,modern name match,published decimals,WGS84
+P115,GB,Gloucester,GB,Gloucester,ENG,2648404,51.86568,-2.2431,132416,False,cities500 2648404,modern name match,published decimals,WGS84
+P116,GB,Winchester,GB,Winchester,ENG,2633858,51.06513,-1.3187,46074,False,cities500 2633858,modern name match,published decimals,WGS84
+P117,GB,Exeter,GB,Exeter,ENG,2649808,50.7236,-3.52751,130709,False,cities500 2649808,modern name match,published decimals,WGS84
+P118,GB,Oxford,GB,Oxford,ENG,2640729,51.75222,-1.25596,162100,False,cities500 2640729,modern name match,published decimals,WGS84
+P119,GB,Watling Street,GB,St Albans,ENG,2638867,51.75,-0.33333,84561,True,cities500 2638867,proxy,published decimals,WGS84
+P120,GB,Five Boroughs,GB,Derby,ENG,2651347,52.92277,-1.47663,270468,True,cities500 2651347,proxy,published decimals,WGS84
+P121,GB,Derby,GB,Derby,ENG,2651347,52.92277,-1.47663,270468,False,cities500 2651347,modern name match,published decimals,WGS84
+P122,GB,Leicester,GB,Leicester,ENG,2644668,52.6386,-1.13169,368600,False,cities500 2644668,modern name match,published decimals,WGS84
+P123,GB,Lincoln,GB,Lincoln,ENG,2644487,53.22683,-0.53792,103813,False,cities500 2644487,modern name match,published decimals,WGS84
+P124,GB,Nottingham,GB,Nottingham,ENG,2641170,52.9536,-1.15047,323632,False,cities500 2641170,modern name match,published decimals,WGS84
+P125,GB,Stamford,GB,Stamford,ENG,2637104,52.65,-0.48333,20592,False,cities500 2637104,modern name match,published decimals,WGS84
+P126,GB,Thetford,GB,Thetford,ENG,2636032,52.41667,0.75,24833,False,cities500 2636032,modern name match,published decimals,WGS84
+P127,GB,Bamburgh,GB,Bamburgh,ENG,2656425,55.60652,-1.71704,279,False,cities500 2656425,modern name match,published decimals,WGS84
+P128,GB,Chester-le-Street,GB,Chester-le-Street,ENG,2653224,54.85862,-1.57408,36917,False,cities500 2653224,modern name match,published decimals,WGS84
+P129,GB,Gwynedd,,,,,,,,,,unresolved,,
+P130,GB,Powys,,,,,,,,,,unresolved,,
+P131,GB,Dyfed,,,,,,,,,,unresolved,,
+P132,GB,Seisyllwg,,,,,,,,,,unresolved,,
+P133,GB,Brycheiniog,GB,Brecon,WLS,2654817,51.94612,-3.38887,8250,True,cities500 2654817,proxy,published decimals,WGS84
+P134,GB,Gwent,GB,Chepstow,WLS,2653256,51.64087,-2.67683,11900,True,cities500 2653256,proxy,published decimals,WGS84
+P135,GB,Glywysing,,,,,,,,,,unresolved,,
+P136,GB,Anglesey,,,,,,,,,,unresolved,,
+P137,GB,Aberffraw,GB,Aberffraw,WLS,2657819,53.19223,-4.46543,620,False,cities500 2657819,modern name match,published decimals,WGS84
+P138,GB,Dinefwr,,,,,,,,,,unresolved,,
+P139,GB,St Davids,,,,,,,,,,unresolved,,
+P140,GB,Caerwent,GB,Caerwent,WLS,2654087,51.6112,-2.76865,1201,False,cities500 2654087,modern name match,published decimals,WGS84
+P141,GB,Fortriu,GB,Elgin,SCT,2650122,57.64947,-3.31843,25040,True,cities500 2650122,proxy,published decimals,WGS84
+P142,GB,Alba,GB,Perth,SCT,2640358,56.39522,-3.43139,47350,True,cities500 2640358,proxy,published decimals,WGS84
+P143,GB,Strathclyde,,,,,,,,,,unresolved,,
+P144,GB,Govan,,,,,,,,,,unresolved,,
+P145,GB,Dumbarton,GB,Dumbarton,SCT,2650802,55.94433,-4.57061,19950,False,cities500 2650802,modern name match,published decimals,WGS84
+P146,GB,Forth,GB,Forth,SCT,2649179,55.76502,-3.68874,2240,False,cities500 2649179,modern name match,published decimals,WGS84
+P147,GB,Scone,GB,Scone,SCT,2641577,56.41942,-3.40507,5030,False,cities500 2641577,modern name match,published decimals,WGS84
+P148,GB,Iona,,,,,,,,,,unresolved,,
+P149,GB,Hebrides,,,,,,,,,,unresolved,,
+P150,GB,Orkney,GB,Kirkwall,SCT,2645198,58.98479,-2.95873,7150,True,cities500 2645198,proxy,published decimals,WGS84
+P151,GB,Shetland,GB,Lerwick,SCT,2644605,60.15339,-1.14427,6760,True,cities500 2644605,proxy,published decimals,WGS84
+P152,GB,Wessex,,,,,,,,,,unresolved,,
+P153,GB,Mercia,,,,,,,,,,unresolved,,
+P154,GB,Northumbria,,,,,,,,,,unresolved,,
+P155,GB,Edington,GB,Edington,ENG,2650218,51.27583,-2.10639,734,False,cities500 2650218,modern name match,published decimals,WGS84
+P156,GB,Holme,GB,Holme,ENG,2646731,52.47585,-0.24535,636,False,cities500 2646731,modern name match,published decimals,WGS84
+P157,IM,Isle of Man,IM,Douglas,9782170,3042237,54.15,-4.48333,26218,True,cities500 3042237,proxy,published decimals,WGS84
+P158,IE,Tara,,,,,,,,,,unresolved,,
+P159,IE,Meath,,,,,,,,,,unresolved,,
+P160,IE,Ailech,,,,,,,,,,unresolved,,
+P161,IE,Cashel,IE,Cashel,M,2965664,52.51583,-7.88556,4422,False,cities500 2965664,modern name match,published decimals,WGS84
+P162,IE,Munster,,,,,,,,,,unresolved,,
+P163,IE,Leinster,,,,,,,,,,unresolved,,
+P164,IE,Connacht,,,,,,,,,,unresolved,,
+P165,IE,Dublin,IE,Dublin,L,2964574,53.33306,-6.24889,1024027,False,cities500 2964574,modern name match,published decimals,WGS84
+P166,IE,Waterford,IE,Waterford,M,2960992,52.25833,-7.11194,60079,False,cities500 2960992,modern name match,published decimals,WGS84
+P167,IE,Wexford,IE,Wexford,L,2960964,52.33417,-6.4575,21524,False,cities500 2960964,modern name match,published decimals,WGS84
+P168,IE,Cork,IE,Cork,M,2965140,51.89797,-8.47061,224004,False,cities500 2965140,modern name match,published decimals,WGS84
+P169,IE,Limerick,IE,Limerick,M,2962943,52.66472,-8.62306,102287,False,cities500 2962943,modern name match,published decimals,WGS84
+P170,GB,Armagh,GB,Armagh,NIR,2657060,54.35,-6.66667,14801,False,cities500 2657060,modern name match,published decimals,WGS84
+P171,DK,Ribe,DK,Ribe,21,2614813,55.33051,8.76966,8403,False,cities500 2614813,modern name match,published decimals,WGS84
+P172,DK,Jelling,DK,Jelling,21,2619340,55.75588,9.4258,4038,False,cities500 2619340,modern name match,published decimals,WGS84
+P173,DE,Hedeby,DE,Schleswig,10,2838634,54.52021,9.56829,24114,True,cities500 2838634,proxy,published decimals,WGS84
+P174,DE,Lechfeld,DE,Augsburg,02,2954172,48.37154,10.89851,301105,True,cities500 2954172,proxy,published decimals,WGS84
+P175,BE,Leuven,BE,Leuven,VLG,2792482,50.87959,4.70093,101032,False,cities500 2792482,modern name match,published decimals,WGS84
+P176,NO,Hafrsfjord,,,,,,,,,,unresolved,,
+P177,NO,Kaupang,NO,Larvik,20,3148129,59.05328,10.03517,23113,True,cities500 3148129,proxy,published decimals,WGS84
+P178,NO,Vestfold,,,,,,,,,,unresolved,,
+P179,NO,Trøndelag,NO,Trondheim,21,3133880,63.43049,10.39506,216518,True,cities500 3133880,proxy,published decimals,WGS84
+P180,NO,Oslo,NO,Oslo,12,3143244,59.91273,10.74609,1082575,False,cities500 3143244,modern name match,published decimals,WGS84
+P181,SE,Birka,,,,,,,,,,unresolved,,
+P182,SE,Uppsala,SE,Uppsala,21,2666199,59.85882,17.63889,177074,False,cities500 2666199,modern name match,published decimals,WGS84
+P183,SE,Gotland,,,,,,,,,,unresolved,,
+P184,SE,Stockholm,SE,Stockholm,26,2673730,59.32938,18.06871,1515017,False,cities500 2673730,modern name match,published decimals,WGS84
+P185,FI,Åland,,,,,,,,,,unresolved,,
+P186,FI,Finnish coast,FI,Turku,02,633679,60.45148,22.26869,206655,True,cities500 633679,proxy,published decimals,WGS84
+P187,FO,Faroes,FO,Tórshavn,ST,2611396,62.00973,-6.77164,13200,True,cities500 2611396,proxy,published decimals,WGS84
+P188,IS,Reykjavík,IS,Reykjavík,39,3413829,64.13548,-21.89541,118918,False,cities500 3413829,modern name match,published decimals,WGS84
+P189,IS,Þingvellir,,,,,,,,,,unresolved,,
+P190,IS,Iceland,IS,Reykjavík,39,3413829,64.13548,-21.89541,118918,True,cities500 3413829,proxy,published decimals,WGS84
+P191,GL,Greenland,GL,Qaqortoq,04,3420846,60.71839,-46.03561,3224,True,cities500 3420846,proxy,published decimals,WGS84
+P192,CA,Newfoundland,CA,St. John's,05,6324733,47.56494,-52.70931,110525,True,cities500 6324733,proxy,published decimals,WGS84
+P193,CA,Québec,CA,Québec,10,6325494,46.81228,-71.21454,531902,False,cities500 6325494,modern name match,published decimals,WGS84
+P194,CA,Dorset sites,,,,,,,,,,unresolved,,
+P195,LV,lower Daugava,LV,Riga,25,456172,56.946,24.10589,742572,True,cities500 456172,proxy,published decimals,WGS84
+P196,LV,Riga,LV,Riga,25,456172,56.946,24.10589,742572,False,cities500 456172,modern name match,published decimals,WGS84
+P197,RU,Ladoga,RU,Staraya Ladoga,42,489158,59.99872,32.29413,2000,True,cities500 489158,proxy,published decimals,WGS84
+P198,RU,Rurikovo Gorodishche,RU,Velikiy Novgorod,52,519336,58.52131,31.27104,222868,True,cities500 519336,proxy,published decimals,WGS84
+P199,RU,Novgorod,,,,,,,,,,unresolved,,
+P200,RU,Gnezdovo,,,,,,,,,,unresolved,,
+P201,RU,Smolensk,RU,Smolensk,69,491687,54.77826,32.05088,330025,False,cities500 491687,modern name match,published decimals,WGS84
+P202,RU,Sarkel,,,,,,,,,,unresolved,,
+P203,RU,Itil,RU,Astrakhan,07,580497,46.34968,48.04076,533925,True,cities500 580497,proxy,published decimals,WGS84
+P204,RU,Bolghar,RU,Bolgar,73,570990,54.97417,49.03083,8640,True,cities500 570990,proxy,published decimals,WGS84
+P205,RU,Don,,,,,,,,,,unresolved,,
+P206,RU,lower Volga,,,,,,,,,,unresolved,,
+P207,RU,Moscow,RU,Moscow,48,524901,55.75204,37.61781,10381222,False,cities500 524901,modern name match,published decimals,WGS84
+P208,RU,Saint Petersburg,RU,Saint Petersburg,66,498817,59.93863,30.31413,5351935,False,cities500 498817,modern name match,published decimals,WGS84
+P209,BY,Polotsk,BY,Polotsk,07,623317,55.4879,28.7856,79285,False,cities500 623317,modern name match,published decimals,WGS84
+P210,ES,Oviedo,ES,Oviedo,34,3114711,43.36029,-5.84476,220027,False,cities500 3114711,modern name match,published decimals,WGS84
+P211,ES,León,ES,León,55,3118532,42.60003,-5.57032,124772,False,cities500 3118532,ambiguous candidate,published decimals,WGS84
+P212,ES,Astorga,ES,Astorga,55,3129231,42.45879,-6.05601,12078,False,cities500 3129231,modern name match,published decimals,WGS84
+P213,ES,Lugo,ES,Lugo,58,3117814,43.00992,-7.55602,98025,False,cities500 3117814,modern name match,published decimals,WGS84
+P214,ES,Santiago de Compostela,ES,Santiago de Compostela,58,3109642,42.88052,-8.54569,99536,False,cities500 3109642,modern name match,published decimals,WGS84
+P215,ES,Zamora,ES,Zamora,55,3104342,41.50633,-5.74456,61827,False,cities500 3104342,modern name match,published decimals,WGS84
+P216,ES,Burgos,ES,Burgos,55,3127461,42.34106,-3.70184,176418,False,cities500 3127461,modern name match,published decimals,WGS84
+P217,ES,Amaya,,,,,,,,,,unresolved,,
+P218,ES,Duero,ES,Tordesillas,55,3107952,41.50202,-5.00146,8277,True,cities500 3107952,proxy,published decimals,WGS84
+P219,ES,Pamplona,ES,Pamplona,32,3114472,42.81687,-1.64323,208243,False,cities500 3114472,modern name match,published decimals,WGS84
+P220,ES,Aragón,ES,Jaca,52,3120211,42.56898,-0.54987,13396,True,cities500 3120211,proxy,published decimals,WGS84
+P221,ES,Tudela,ES,Tudela,32,3107418,42.06166,-1.60452,34717,False,cities500 3107418,modern name match,published decimals,WGS84
+P222,ES,Zaragoza,ES,Zaragoza,52,3104324,41.65606,-0.87734,686986,False,cities500 3104324,modern name match,published decimals,WGS84
+P223,ES,Huesca,ES,Huesca,52,3120514,42.13615,-0.4087,53956,False,cities500 3120514,modern name match,published decimals,WGS84
+P224,ES,Ribagorza,ES,Graus,52,3121135,42.18885,0.33749,3436,True,cities500 3121135,proxy,published decimals,WGS84
+P225,ES,Pallars,,,,,,,,,,unresolved,,
+P226,ES,Urgell,ES,La Seu d'Urgell,56,3109143,42.35877,1.46144,12041,True,cities500 3109143,proxy,published decimals,WGS84
+P227,ES,Cerdanya,ES,Puigcerdà,56,3112680,42.4316,1.92819,8845,True,cities500 3112680,proxy,published decimals,WGS84
+P228,ES,Girona,ES,Girona,56,3121456,41.98311,2.82493,100266,False,cities500 3121456,modern name match,published decimals,WGS84
+P229,ES,Barcelona,ES,Barcelona,56,3128760,41.38879,2.15899,1686208,False,cities500 3128760,modern name match,published decimals,WGS84
+P230,ES,Osona,,,,,,,,,,unresolved,,
+P231,ES,Córdoba,ES,Córdoba,51,2519240,37.89155,-4.77275,325708,False,cities500 2519240,modern name match,published decimals,WGS84
+P232,ES,Seville,,,,,,,,,,unresolved,,
+P233,ES,Toledo,ES,Toledo,54,2510409,39.8581,-4.02263,86526,False,cities500 2510409,modern name match,published decimals,WGS84
+P234,ES,Mérida,ES,Mérida,57,2513917,38.91802,-6.34292,59857,False,cities500 2513917,modern name match,published decimals,WGS84
+P235,ES,Badajoz,ES,Badajoz,57,2521420,38.87789,-6.97061,150530,False,cities500 2521420,modern name match,published decimals,WGS84
+P236,ES,Málaga,ES,Málaga,51,2514256,36.72016,-4.42034,592346,False,cities500 2514256,modern name match,published decimals,WGS84
+P237,ES,Bobastro,,,,,,,,,,unresolved,,
+P238,ES,Granada,ES,Granada,51,2517117,37.18817,-3.60667,233532,False,cities500 2517117,modern name match,published decimals,WGS84
+P239,ES,Pechina,ES,Pechina,51,2512842,36.91619,-2.43689,0,False,cities500 2512842,modern name match,published decimals,WGS84
+P240,ES,Valencia,ES,Valencia,60,2509954,39.47391,-0.37966,824340,False,cities500 2509954,modern name match,published decimals,WGS84
+P241,ES,Ebro,,,,,,,,,,unresolved,,
+P242,ES,Mallorca,ES,Palma,07,2512989,39.56939,2.65024,438234,True,cities500 2512989,proxy,published decimals,WGS84
+P243,ES,Menorca,,,,,,,,,,unresolved,,
+P244,ES,Ibiza,ES,Ibiza,07,2516479,38.90883,1.43296,49727,False,cities500 2516479,ambiguous candidate,published decimals,WGS84
+P245,ES,Ceuta,ES,Ceuta,CE,6362987,35.88919,-5.32042,83179,False,cities500 6362987,modern name match,published decimals,WGS84
+P246,ES,Canary Islands,,,,,,,,,,unresolved,,
+P247,ES,Asturias,,,,,,,,,,unresolved,,
+P248,ES,Besalú,ES,Besalú,56,3128096,42.19893,2.69953,2213,False,cities500 3128096,modern name match,published decimals,WGS84
+P249,ES,Berga,ES,Berga,56,3128201,42.10429,1.84628,17160,False,cities500 3128201,modern name match,published decimals,WGS84
+P250,PT,Coimbra,PT,Coimbra,07,2740637,40.20686,-8.41996,140796,False,cities500 2740637,modern name match,published decimals,WGS84
+P251,PT,Porto,PT,Porto,17,2735943,41.1485,-8.61097,252687,False,cities500 2735943,modern name match,published decimals,WGS84
+P252,PT,Lisbon,PT,Lisbon,14,2267057,38.72509,-9.1498,517802,False,cities500 2267057,modern name match,published decimals,WGS84
+P253,PT,Madeira,,,,,,,,,,unresolved,,
+P254,PT,Azores,,,,,,,,,,unresolved,,
+P255,MA,Tangier,MA,Tangier,01,2530335,35.76727,-5.79975,1035141,False,cities500 2530335,modern name match,published decimals,WGS84
+P256,MA,Fez,MA,Fes,03,2548885,34.03313,-5.00028,1191905,True,cities500 2548885,proxy,published decimals,WGS84
+P257,MA,Volubilis,,,,,,,,,,unresolved,,
+P258,MA,Sijilmasa,,,,,,,,,,unresolved,,
+P259,MA,Nekor,MA,Al Hoceïma,01,2558545,35.25165,-3.93723,395644,True,cities500 2558545,proxy,published decimals,WGS84
+P260,MA,Marrakesh,MA,Marrakesh,07,2542997,31.63416,-7.99994,995871,False,cities500 2542997,modern name match,published decimals,WGS84
+P261,GI,Strait of Gibraltar,,,,,,,,,,unresolved,,
+P262,TR,Constantinople,TR,Istanbul,34,745044,41.01384,28.94966,15701602,True,cities500 745044,proxy,published decimals,WGS84
+P263,TR,Adrianople,TR,Edirne,22,747712,41.67719,26.55597,180002,True,cities500 747712,proxy,published decimals,WGS84
+P264,TR,Trebizond,TR,Trabzon,61,738648,41.005,39.72694,244083,True,cities500 738648,proxy,published decimals,WGS84
+P265,TR,Nicaea,TR,İznik,16,745026,40.42861,29.72111,22230,True,cities500 745026,proxy,published decimals,WGS84
+P266,TR,Ancyra,TR,Ankara,68,323786,39.91987,32.85427,3517182,True,cities500 323786,proxy,published decimals,WGS84
+P267,TR,Amorion,,,,,,,,,,unresolved,,
+P268,TR,Tarsus,TR,Tarsus,32,299817,36.91766,34.89277,350732,False,cities500 299817,modern name match,published decimals,WGS84
+P269,TR,Melitene,TR,Malatya,44,304922,38.35018,38.31667,750491,True,cities500 304922,proxy,published decimals,WGS84
+P270,TR,Germanikeia,TR,Kahramanmaraş,46,310859,37.5847,36.92641,384953,True,cities500 310859,proxy,published decimals,WGS84
+P271,TR,Tephrike,TR,Divriği,58,316544,39.371,38.1137,13139,True,cities500 316544,proxy,published decimals,WGS84
+P272,TR,Theodosiopolis,TR,Erzurum,25,315368,39.90861,41.27694,767848,True,cities500 315368,proxy,published decimals,WGS84
+P273,TR,Kars,TR,Kars,84,743952,40.59825,43.08548,96915,False,cities500 743952,modern name match,published decimals,WGS84
+P274,TR,Ani,,,,,,,,,,unresolved,,
+P275,TR,Van,TR,Van,65,298117,38.49457,43.38323,525016,False,cities500 298117,modern name match,published decimals,WGS84
+P276,TR,Vaspurakan,,,,,,,,,,unresolved,,
+P277,TR,Tao,TR,Yusufeli,08,737140,40.82042,41.53743,6847,True,cities500 737140,proxy,published decimals,WGS84
+P278,TR,Klarjeti,,,,,,,,,,unresolved,,
+P279,TR,Harran,TR,Harran,63,312531,36.86,39.03139,13640,False,cities500 312531,modern name match,published decimals,WGS84
+P280,TR,Antioch,TR,Antakya,31,323779,36.20655,36.15722,399045,True,cities500 323779,proxy,published decimals,WGS84
+P281,TR,Bulgarophygon,,,,,,,,,,unresolved,,
+P282,BG,Pliska,BG,Pliska,54,728199,43.36667,27.11667,1263,False,cities500 728199,modern name match,published decimals,WGS84
+P283,BG,Preslav,BG,Veliki Preslav,54,727987,43.16667,26.81667,9425,True,cities500 727987,proxy,published decimals,WGS84
+P284,BG,Drastar,BG,Silistra,55,727221,44.1171,27.26056,29498,True,cities500 727221,proxy,published decimals,WGS84
+P285,BG,Varna,BG,Varna,61,726050,43.21912,27.91024,318737,False,cities500 726050,modern name match,published decimals,WGS84
+P286,BG,Sofia,BG,Sofia,42,727011,42.69751,23.32415,1152556,False,cities500 727011,modern name match,published decimals,WGS84
+P287,BG,Philippopolis,BG,Plovdiv,51,728193,42.15387,24.75001,329489,True,cities500 728193,proxy,published decimals,WGS84
+P288,BG,Achelous,,,,,,,,,,unresolved,,
+P289,MK,Ohrid,MK,Ohrid,E2,787487,41.11701,20.80175,42033,False,cities500 787487,modern name match,published decimals,WGS84
+P290,MK,Skopje,MK,Skopje,F6,785842,41.99646,21.43141,474889,False,cities500 785842,modern name match,published decimals,WGS84
+P291,GR,Thessaloniki,GR,Thessaloníki,ESYE12,734077,40.64072,22.93493,317778,False,cities500 734077,modern name match,published decimals,WGS84
+P292,GR,Athens,GR,Athens,ESYE31,264371,37.98376,23.72784,664046,False,cities500 264371,modern name match,published decimals,WGS84
+P293,GR,Corinth,,,,,,,,,,unresolved,,
+P294,GR,Peloponnese,GR,Trípoli,ESYE25,252601,37.50959,22.37883,26561,True,cities500 252601,proxy,published decimals,WGS84
+P295,GR,Crete,,,,,,,,,,unresolved,,
+P296,GR,Chandax,GR,Irákleion,ESYE43,261745,35.32787,25.14341,137154,True,cities500 261745,proxy,published decimals,WGS84
+P297,GR,Rhodes,GR,Rhodes,ESYE42,400666,36.43556,28.22199,56128,False,cities500 400666,modern name match,published decimals,WGS84
+P298,GR,Lesbos,GR,Mytilene,ESYE41,256866,39.10772,26.55529,28322,True,cities500 256866,proxy,published decimals,WGS84
+P299,GR,Chios,GR,Chios,ESYE41,259973,38.36875,26.13718,23953,False,cities500 259973,modern name match,published decimals,WGS84
+P300,GR,Samos,GR,Samos,ESYE41,254115,37.75427,26.97699,1885,False,cities500 254115,modern name match,published decimals,WGS84
+P301,GR,Lemnos,GR,Mýrina,ESYE41,256930,39.87483,25.06359,5406,True,cities500 256930,ambiguous candidate,published decimals,WGS84
+P302,HR,Nin,HR,Nin,19,3216446,44.24139,15.17833,1101,False,cities500 3216446,modern name match,published decimals,WGS84
+P303,HR,Knin,HR,Knin,13,3197986,44.04063,16.19662,8262,False,cities500 3197986,modern name match,published decimals,WGS84
+P304,HR,Zadar,HR,Zadar,19,3186952,44.11578,15.22514,67309,False,cities500 3186952,modern name match,published decimals,WGS84
+P305,HR,Split,HR,Split,15,3190261,43.50891,16.43915,149830,False,cities500 3190261,modern name match,published decimals,WGS84
+P306,HR,Ragusa,HR,Dubrovnik,03,3201047,42.64125,18.10909,26922,True,cities500 3201047,proxy,published decimals,WGS84
+P307,HR,Neretva,,,,,,,,,,unresolved,,
+P308,HR,Cres,HR,Cres,12,3202523,44.96092,14.41246,2185,False,cities500 3202523,modern name match,published decimals,WGS84
+P309,HR,Krk,HR,Krk,12,3197208,45.02744,14.57542,3935,False,cities500 3197208,modern name match,published decimals,WGS84
+P310,HR,Hvar,HR,Hvar,15,3199180,43.1725,16.44278,3519,False,cities500 3199180,modern name match,published decimals,WGS84
+P311,HR,Korčula,HR,Korčula,03,3197710,42.96038,17.13525,2659,False,cities500 3197710,modern name match,published decimals,WGS84
+P312,HR,Vis,HR,Vis,15,3187685,43.06194,16.18306,1582,False,cities500 3187685,modern name match,published decimals,WGS84
+P313,HR,Dalmatia,HR,Zadar,19,3186952,44.11578,15.22514,67309,True,cities500 3186952,proxy,published decimals,WGS84
+P314,ME,Kotor,ME,Kotor,10,3197538,42.42067,18.76825,5345,False,cities500 3197538,modern name match,published decimals,WGS84
+P315,ME,Duklja,ME,Podgorica,16,3193044,42.44124,19.26309,236852,True,cities500 3193044,proxy,published decimals,WGS84
+P316,RS,Ras,RS,Novi Pazar,SE,787595,43.13667,20.51222,85996,True,cities500 787595,proxy,published decimals,WGS84
+P317,BA,Zahumlje,BA,Stolac,01,3189823,43.084,17.95995,7733,True,cities500 3189823,proxy,published decimals,WGS84
+P318,BA,Travunia,,,,,,,,,,unresolved,,
+P319,CY,Cyprus,CY,Nicosia,04,146268,35.17284,33.35397,200452,True,cities500 146268,proxy,published decimals,WGS84
+P320,AM,Dvin,AM,Dvin,02,616741,40.01984,44.58376,2884,False,cities500 616741,modern name match,published decimals,WGS84
+P321,AM,Bagaran,AM,Bagaran,03,823803,40.14314,43.66018,645,False,cities500 823803,modern name match,published decimals,WGS84
+P322,AM,Syunik,AM,Syunik,08,13132983,39.20162,46.47158,645,False,cities500 13132983,modern name match,published decimals,WGS84
+P323,GE,Abkhazia,,,,,,,,,,unresolved,,
+P324,GE,Kartli,,,,,,,,,,unresolved,,
+P325,GE,Kakheti,,,,,,,,,,unresolved,,
+P326,GE,Tbilisi,GE,Tbilisi,51,611717,41.69143,44.83412,1331485,False,cities500 611717,modern name match,published decimals,WGS84
+P327,GE,Kutaisi,GE,Kutaisi,66,613607,42.26791,42.69459,135201,False,cities500 613607,modern name match,published decimals,WGS84
+P328,AZ,Caucasian Albania,AZ,Qabala,38,585231,40.98139,47.84583,11867,True,cities500 585231,proxy,published decimals,WGS84
+P329,AZ,Shirvan,,,,,,,,,,unresolved,,
+P330,RU,Derbent,RU,Derbent,17,566532,42.06622,48.28759,105965,False,cities500 566532,modern name match,published decimals,WGS84
+P331,DZ,Tlemcen,DZ,Tlemcen,15,2475687,34.87833,-1.315,173531,False,cities500 2475687,modern name match,published decimals,WGS84
+P332,DZ,Tahert,DZ,Tiaret,13,2476897,35.37103,1.31699,178915,True,cities500 2476897,proxy,published decimals,WGS84
+P333,DZ,Ikjan,,,,,,,,,,unresolved,,
+P334,DZ,Mila,DZ,Mila,48,2487452,36.45028,6.26444,63251,False,cities500 2487452,modern name match,published decimals,WGS84
+P335,TN,Kairouan,TN,Kairouan,03,2473449,35.6781,10.09633,139070,False,cities500 2473449,modern name match,published decimals,WGS84
+P336,TN,Raqqada,,,,,,,,,,unresolved,,
+P337,TN,Tunis,TN,Tunis,36,2464470,36.81897,10.16579,693210,False,cities500 2464470,modern name match,published decimals,WGS84
+P338,TN,Sousse,TN,Sousse,23,2464915,35.82539,10.63699,221715,False,cities500 2464915,modern name match,published decimals,WGS84
+P339,TN,Mahdia,TN,Mahdia,15,2473572,35.50472,11.06222,51803,False,cities500 2473572,modern name match,published decimals,WGS84
+P340,LY,Tripoli,LY,Tripoli,77,2210247,32.88743,13.18733,1302947,False,cities500 2210247,modern name match,published decimals,WGS84
+P341,EG,Fustat,EG,Cairo,11,360630,30.06263,31.24967,9606916,True,cities500 360630,proxy,published decimals,WGS84
+P342,EG,al-Qata’i,,,,,,,,,,unresolved,,
+P343,EG,Alexandria,EG,Alexandria,06,361058,31.20176,29.91582,5263542,False,cities500 361058,modern name match,published decimals,WGS84
+P344,EG,Aswan,EG,Aswān,16,359792,24.09082,32.89942,379774,False,cities500 359792,modern name match,published decimals,WGS84
+P345,EG,Cairo,EG,Cairo,11,360630,30.06263,31.24967,9606916,False,cities500 360630,modern name match,published decimals,WGS84
+P346,PS,Gaza,PS,Gaza,GZ,281133,31.50161,34.46672,410000,False,cities500 281133,modern name match,published decimals,WGS84
+P347,PS,Ramla,,,,,,,,,,unresolved,,
+P348,IL,Jerusalem,IL,Jerusalem,06,281184,31.76904,35.21633,971800,False,cities500 281184,modern name match,published decimals,WGS84
+P349,SY,Damascus,SY,Damascus,13,170654,33.5102,36.29128,1569394,False,cities500 170654,modern name match,published decimals,WGS84
+P350,SY,Homs,SY,Homs,11,169577,34.72405,36.72559,775404,False,cities500 169577,modern name match,published decimals,WGS84
+P351,SY,Aleppo,SY,Aleppo,09,170063,36.20124,37.16117,2098210,False,cities500 170063,modern name match,published decimals,WGS84
+P352,SY,Raqqa,,,,,,,,,,unresolved,,
+P353,IQ,Mosul,IQ,Mosul,15,99072,36.335,43.11889,1683000,False,cities500 99072,modern name match,published decimals,WGS84
+P354,IQ,Baghdad,IQ,Baghdad,07,98182,33.34058,44.40088,7216000,False,cities500 98182,modern name match,published decimals,WGS84
+P355,IQ,Basra,,,,,,,,,,unresolved,,
+P356,IQ,Kufa,IQ,Kufa,17,99135,32.05114,44.44017,110000,False,cities500 99135,modern name match,published decimals,WGS84
+P357,SA,Hajar,SA,Al Hufūf,06,109571,25.36467,49.58764,293179,True,cities500 109571,proxy,published decimals,WGS84
+P358,SA,al-Ahsa,,,,,,,,,,unresolved,,
+P359,SA,Qatif,,,,,,,,,,unresolved,,
+P360,SA,Mecca,,,,,,,,,,unresolved,,
+P361,SA,Medina,,,,,,,,,,unresolved,,
+P362,SA,Bahrayn,,,,,,,,,,unresolved,,
+P363,BH,Bahrain island,BH,Manama,16,290340,26.22787,50.58565,147074,True,cities500 290340,proxy,published decimals,WGS84
+P364,OM,Oman,,,,,,,,,,unresolved,,
+P365,OM,Sohar,OM,Sohar,11,286282,24.34745,56.70937,108274,False,cities500 286282,modern name match,published decimals,WGS84
+P366,YE,Zabid,YE,Zabīd,08,69500,14.1951,43.31518,52590,False,cities500 69500,modern name match,published decimals,WGS84
+P367,YE,Sana’a,YE,Sanaa,26,71137,15.35452,44.20646,1937451,False,cities500 71137,ambiguous candidate,published decimals,WGS84
+P368,YE,Sa’dah,YE,Sa'dah,15,71334,16.94021,43.76393,51870,False,cities500 71334,modern name match,published decimals,WGS84
+P369,YE,Aden,YE,Aden,02,415189,12.77957,45.03852,1079670,False,cities500 415189,modern name match,published decimals,WGS84
+P370,YE,Hadramawt,,,,,,,,,,unresolved,,
+P371,UZ,Bukhara,UZ,Bukhara,02,1217662,39.77026,64.43069,280187,False,cities500 1217662,modern name match,published decimals,WGS84
+P372,UZ,Samarkand,UZ,Samarkand,10,1216265,39.65456,66.96445,595200,False,cities500 1216265,modern name match,published decimals,WGS84
+P373,UZ,Khwarazm,,,,,,,,,,unresolved,,
+P374,AF,Balkh,AF,Balkh,30,1147290,36.75635,66.8972,114883,False,cities500 1147290,modern name match,published decimals,WGS84
+P375,AF,Herat,AF,Herāt,11,1140026,34.34817,62.19967,574300,False,cities500 1140026,modern name match,published decimals,WGS84
+P376,AF,Kabul,AF,Kabul,13,1138958,34.52813,69.17233,4434550,False,cities500 1138958,modern name match,published decimals,WGS84
+P377,AF,Ghazni,AF,Ghazni,08,1141269,33.55391,68.42096,141000,False,cities500 1141269,modern name match,published decimals,WGS84
+P378,AF,Bust,AF,Lashkar Gāh,10,1134720,31.59382,64.37161,43934,True,cities500 1134720,proxy,published decimals,WGS84
+P379,AF,Kandahar,AF,Kandahār,23,1138336,31.61332,65.71013,523300,False,cities500 1138336,modern name match,published decimals,WGS84
+P380,AF,Bamiyan,,,,,,,,,,unresolved,,
+P381,AF,Zarang,AF,Zaranj,19,1120985,30.95962,61.86037,49851,True,cities500 1120985,proxy,published decimals,WGS84
+P382,AF,Sistan,,,,,,,,,,unresolved,,
+P383,TM,Merv,TM,Mary,05,1218667,37.59378,61.83031,167027,True,cities500 1218667,proxy,published decimals,WGS84
+P384,IR,Nishapur,,,,,,,,,,unresolved,,
+P385,IR,Rayy,IR,Rey,26,9533872,35.59354,51.43997,0,True,cities500 9533872,proxy,published decimals,WGS84
+P386,IR,Isfahan,IR,Isfahan,28,418863,32.65246,51.67462,1547164,False,cities500 418863,modern name match,published decimals,WGS84
+P387,IR,Shiraz,IR,Shiraz,07,115019,29.61031,52.53113,1249942,False,cities500 115019,ambiguous candidate,published decimals,WGS84
+P388,IR,Gurgan,IR,Gonbad-e Kāvūs,37,132938,37.25004,55.16721,151910,True,cities500 132938,proxy,published decimals,WGS84
+P389,IR,Amol,IR,Āmol,35,143534,36.46961,52.35072,237528,False,cities500 143534,modern name match,published decimals,WGS84
+P390,IR,Daylam,,,,,,,,,,unresolved,,
+P391,IR,Tabaristan,IR,Sari,35,116996,36.56332,53.06009,255396,True,cities500 116996,proxy,published decimals,WGS84
+P392,KZ,Aral Sea,,,,,,,,,,unresolved,,
+P393,KZ,Syr Darya,,,,,,,,,,unresolved,,
+P394,KZ,Taraz,KZ,Taraz,17,1516905,42.89799,71.37334,358153,False,cities500 1516905,modern name match,published decimals,WGS84
+P395,KG,Balasagun,,,,,,,,,,unresolved,,
+P396,CN,Kashgar,CN,Kashgar,13,1280849,39.46718,75.98675,506640,False,cities500 1280849,modern name match,published decimals,WGS84
+P397,CN,Khotan,,,,,,,,,,unresolved,,
+P398,CN,Turfan,CN,Turpan,13,1529114,42.94769,89.17886,273385,True,cities500 1529114,proxy,published decimals,WGS84
+P399,CN,Qocho,CN,Turpan,13,1529114,42.94769,89.17886,273385,True,cities500 1529114,proxy,published decimals,WGS84
+P400,CN,Ganzhou,CN,Zhangye,15,1785036,38.93417,100.45167,507433,True,cities500 1785036,proxy,published decimals,WGS84
+P401,CN,Dunhuang,CN,Dunhuang,15,1529531,40.16667,94.68333,186027,False,cities500 1529531,modern name match,published decimals,WGS84
+P402,CN,Chang’an,CN,Xi’an,26,1790630,34.25833,108.92861,12952907,True,cities500 1790630,proxy,published decimals,WGS84
+P403,CN,Luoyang,CN,Luoyang,09,1801792,34.67345,112.43684,1390581,False,cities500 1801792,ambiguous candidate,published decimals,WGS84
+P404,CN,Kaifeng,CN,Kaifeng,09,1804879,34.7986,114.30742,1451741,False,cities500 1804879,modern name match,published decimals,WGS84
+P405,CN,Fengxiang,CN,Baoji,26,10942359,34.36775,107.23705,1437802,True,cities500 10942359,proxy,published decimals,WGS84
+P406,CN,Chengdu,CN,Chengdu,32,1815286,30.66667,104.06667,20937757,False,cities500 1815286,modern name match,published decimals,WGS84
+P407,CN,Yangzhou,CN,Yangzhou,04,1787227,32.39722,119.43583,4559797,False,cities500 1787227,ambiguous candidate,published decimals,WGS84
+P408,CN,Taiyuan,CN,Taiyuan,24,1793511,37.86944,112.56028,5305061,False,cities500 1793511,ambiguous candidate,published decimals,WGS84
+P409,CN,Youzhou,CN,Beijing,22,1816670,39.9075,116.39723,18960744,True,cities500 1816670,proxy,published decimals,WGS84
+P410,CN,Hangzhou,CN,Hangzhou,02,1808926,30.29365,120.16142,11936010,False,cities500 1808926,modern name match,published decimals,WGS84
+P411,CN,Fuzhou,CN,Fuzhou,07,1810821,26.06139,119.30611,4094491,False,cities500 1810821,ambiguous candidate,published decimals,WGS84
+P412,CN,Guangzhou,CN,Guangzhou,30,1809858,23.11667,113.25,18676605,False,cities500 1809858,modern name match,published decimals,WGS84
+P413,CN,Xiangyang,CN,Xiangyang,12,1790587,32.0422,112.14479,1294733,False,cities500 1790587,ambiguous candidate,published decimals,WGS84
+P414,CN,Ordos,CN,Ordos,20,8347664,39.6086,109.78157,2153638,False,cities500 8347664,modern name match,published decimals,WGS84
+P415,CN,Liao River,CN,Yingkou,19,2033370,40.66472,122.23176,591159,True,cities500 2033370,proxy,published decimals,WGS84
+P416,CN,Khitan,CN,Chifeng,20,2038067,42.26833,118.96361,346654,True,cities500 2038067,proxy,published decimals,WGS84
+P417,CN,Shiwei,CN,Shiwei,20,2034859,51.33333,119.9,0,False,cities500 2034859,modern name match,published decimals,WGS84
+P418,CN,Bohai,CN,Mudanjiang,08,2035715,44.54804,129.62594,665915,True,cities500 2035715,same proxy as P419,published decimals,WGS84
+P419,CN,Balhae,CN,Mudanjiang,08,2035715,44.54804,129.62594,665915,True,cities500 2035715,proxy,published decimals,WGS84
+P420,CN,Liaodong,,,,,,,,,,unresolved,,
+P421,CN,Amur,,,,,,,,,,unresolved,,
+P422,CN,Tibet,CN,Lhasa,14,1280737,29.65,91.1,867900,True,cities500 1280737,proxy,published decimals,WGS84
+P423,CN,Lhasa,CN,Lhasa,14,1280737,29.65,91.1,867900,False,cities500 1280737,modern name match,published decimals,WGS84
+P424,CN,Western Tibet,,,,,,,,,,unresolved,,
+P425,CN,Yunnan,,,,,,,,,,unresolved,,
+P426,CN,Dali,CN,Dali,29,1814093,25.58474,100.21229,235305,False,cities500 1814093,ambiguous candidate,published decimals,WGS84
+P427,CN,Dadu,CN,Beijing,22,1816670,39.9075,116.39723,18960744,True,cities500 1816670,proxy,published decimals,WGS84
+P428,CN,Shangdu,CN,Shangdu,20,8054418,42.25005,116.00798,0,False,cities500 8054418,modern name match,published decimals,WGS84
+P429,PK,Hund,,,,,,,,,,unresolved,,
+P430,PK,Peshawar,PK,Peshawar,03,1168197,34.008,71.57849,4758762,False,cities500 1168197,modern name match,published decimals,WGS84
+P431,PK,Multan,PK,Multan,04,1169825,30.19679,71.47824,2169915,False,cities500 1169825,modern name match,published decimals,WGS84
+P432,PK,Mansura,PK,Hyderabad,05,1176734,25.39689,68.37718,1921275,True,cities500 1176734,proxy,published decimals,WGS84
+P433,PK,Sindh,,,,,,,,,,unresolved,,
+P434,IN,Kashmir,,,,,,,,,,unresolved,,
+P435,IN,Srinagar,IN,Srinagar,12,1255634,34.08565,74.80555,1206419,False,cities500 1255634,ambiguous candidate,published decimals,WGS84
+P436,IN,Kangra,IN,Kangra,11,1268084,32.09135,76.26267,9528,False,cities500 1268084,modern name match,published decimals,WGS84
+P437,IN,Kannauj,IN,Kannauj,36,1268011,27.05524,79.9188,76714,False,cities500 1268011,modern name match,published decimals,WGS84
+P438,IN,Delhi,IN,Delhi,07,1273294,28.65195,77.23149,11034555,False,cities500 1273294,modern name match,published decimals,WGS84
+P439,IN,Gwalior,IN,Gwalior,35,1270583,26.22983,78.17337,1054420,False,cities500 1270583,modern name match,published decimals,WGS84
+P440,IN,Mathura,IN,Mathura,36,1263364,27.5035,77.67215,330511,False,cities500 1263364,modern name match,published decimals,WGS84
+P441,IN,Varanasi,IN,Varanasi,36,1253405,25.31668,83.01041,1164404,False,cities500 1253405,modern name match,published decimals,WGS84
+P442,IN,Nalanda,,,,,,,,,,unresolved,,
+P443,IN,Bodh Gaya,IN,Bodh Gaya,34,1275389,24.69808,84.9869,38439,False,cities500 1275389,modern name match,published decimals,WGS84
+P444,IN,Pataliputra,IN,Patna,34,1260086,25.59408,85.13563,1684297,True,cities500 1260086,proxy,published decimals,WGS84
+P445,IN,Monghyr,IN,Munger,34,1262482,25.37459,86.47455,213303,True,cities500 1262482,proxy,published decimals,WGS84
+P446,IN,Gauda,IN,Malda,28,1269723,25.00447,88.14573,170039,True,cities500 1269723,proxy,published decimals,WGS84
+P447,IN,Kamarupa,IN,Guwahati,03,1271476,26.1844,91.7458,962334,True,cities500 1271476,proxy,published decimals,WGS84
+P448,IN,Valabhi,,,,,,,,,,unresolved,,
+P449,IN,Ujjain,IN,Ujjain,35,1253914,23.18239,75.77643,515215,False,cities500 1253914,modern name match,published decimals,WGS84
+P450,IN,Anahilapataka,IN,Pātan,09,1260173,23.8507,72.12963,133737,True,cities500 1260173,ambiguous candidate,published decimals,WGS84
+P451,IN,Tripuri,,,,,,,,,,unresolved,,
+P452,IN,Khajuraho,,,,,,,,,,unresolved,,
+P453,IN,coastal Odisha,IN,Puri,21,1259184,19.79825,85.82494,200564,True,cities500 1259184,proxy,published decimals,WGS84
+P454,IN,Manyakheta,,,,,,,,,,unresolved,,
+P455,IN,Vengi,IN,Eluru,02,1272051,16.71311,81.10437,218020,True,cities500 1272051,proxy,published decimals,WGS84
+P456,IN,Kanchi,IN,Kanchipuram,25,1268159,12.83515,79.70006,221715,True,cities500 1268159,proxy,published decimals,WGS84
+P457,IN,Uraiyur,,,,,,,,,,unresolved,,
+P458,IN,Thanjavur,IN,Thanjavur,25,1254649,10.78523,79.13909,291067,False,cities500 1254649,modern name match,published decimals,WGS84
+P459,IN,Kaveri delta,IN,Thanjavur,25,1254649,10.78523,79.13909,291067,True,cities500 1254649,proxy,published decimals,WGS84
+P460,IN,Madurai,IN,Madurai,25,1264521,9.919,78.11953,1465625,False,cities500 1264521,modern name match,published decimals,WGS84
+P461,IN,Kongu,IN,Coimbatore,25,1273865,11.00555,76.96612,2136916,True,cities500 1273865,proxy,published decimals,WGS84
+P462,IN,Kodungallur,IN,Kodungallūr,13,1266385,10.23263,76.19513,60190,False,cities500 1266385,modern name match,published decimals,WGS84
+P463,IN,Kollam,IN,Kollam,13,1259091,8.88113,76.58469,367107,False,cities500 1259091,modern name match,published decimals,WGS84
+P464,IN,Malabar coast,,,,,,,,,,unresolved,,
+P465,IN,Pamban,IN,Pāmban,25,1260628,9.27904,79.21086,30926,False,cities500 1260628,modern name match,published decimals,WGS84
+P466,IN,Rameswaram,IN,Rameswaram,25,1258698,9.2885,79.31271,44856,False,cities500 1258698,ambiguous candidate,published decimals,WGS84
+P467,IN,Lakshadweep,,,,,,,,,,unresolved,,
+P468,IN,Bombay,IN,Mumbai,16,1275339,19.07283,72.88261,12691836,True,cities500 1275339,proxy,published decimals,WGS84
+P469,IN,Madras,IN,Chennai,25,1264527,13.08784,80.27847,4681087,True,cities500 1264527,proxy,published decimals,WGS84
+P470,IN,Calcutta,IN,Kolkata,28,1275004,22.56263,88.36304,4631392,True,cities500 1275004,proxy,published decimals,WGS84
+P471,IN,Puhar,,,,,,,,,,unresolved,,
+P472,BD,Pundravardhana,,,,,,,,,,unresolved,,
+P473,BD,Bengal,BD,Dhaka,81,1185241,23.7104,90.40744,10356500,True,cities500 1185241,proxy,published decimals,WGS84
+P474,NP,Kathmandu,NP,Kathmandu,3,1283240,27.70169,85.3206,1442271,False,cities500 1283240,modern name match,published decimals,WGS84
+P475,NP,Nepal Valley,,,,,,,,,,unresolved,,
+P476,LK,Anuradhapura,LK,Anuradhapura,30,1251081,8.31223,80.41306,60943,False,cities500 1251081,modern name match,published decimals,WGS84
+P477,LK,Mantai,,,,,,,,,,unresolved,,
+P478,LK,Jaffna,LK,Jaffna,38,1242833,9.66845,80.00742,169102,False,cities500 1242833,modern name match,published decimals,WGS84
+P479,MV,Maldives,MV,Male,38,1282027,4.17521,73.50916,103693,True,cities500 1282027,proxy,published decimals,WGS84
+P480,MN,Mongolian steppe,,,,,,,,,,unresolved,,
+P481,MN,Karakorum,,,,,,,,,,unresolved,,
+P482,KR,Gyeongju,KR,Gyeongju,14,1841603,35.84278,129.21167,245365,False,cities500 1841603,modern name match,published decimals,WGS84
+P483,KR,Wansanju,KR,Jeonju,03,1845457,35.82483,127.14796,638421,True,cities500 1845457,proxy,published decimals,WGS84
+P484,KR,Jeonju,KR,Jeonju,03,1845457,35.82483,127.14796,638421,False,cities500 1845457,modern name match,published decimals,WGS84
+P485,KR,Muju,KR,Gwangju,18,1841811,35.15472,126.91556,1401235,True,cities500 1841811,ambiguous candidate,published decimals,WGS84
+P486,KR,Cheorwon,KR,Cheorwon,06,1845388,38.20917,127.2175,40646,False,cities500 1845388,modern name match,published decimals,WGS84
+P487,KR,Naju,KR,Naju,16,1840536,35.0292,126.7175,42459,False,cities500 1840536,modern name match,published decimals,WGS84
+P488,KR,Han River,,,,,,,,,,unresolved,,
+P489,KR,Tamna,KR,Jeju City,01,1846266,33.50972,126.52194,488844,True,cities500 1846266,proxy,published decimals,WGS84
+P490,KP,Songak,KP,Kaesŏng,19,1876373,37.97083,126.55444,338155,True,cities500 1876373,proxy,published decimals,WGS84
+P491,KP,Pyongyang,KP,Pyongyang,12,1871859,39.03385,125.75432,3222000,False,cities500 1871859,modern name match,published decimals,WGS84
+P492,JP,Heian-kyō,JP,Kyoto,22,1857910,35.02107,135.75385,1463723,True,cities500 1857910,proxy,published decimals,WGS84
+P493,JP,Nara,JP,Nara-shi,28,1855612,34.68505,135.80485,367353,True,cities500 1855612,proxy,published decimals,WGS84
+P494,JP,Dazaifu,JP,Dazaifu,07,7422816,33.51278,130.52389,73164,False,cities500 7422816,modern name match,published decimals,WGS84
+P495,JP,northern Honshu,JP,Aomori,03,2130658,40.81667,140.73333,298394,True,cities500 2130658,proxy,published decimals,WGS84
+P496,JP,Hokkaido,JP,Sapporo,12,2128295,43.06667,141.35,1973832,True,cities500 2128295,proxy,published decimals,WGS84
+P497,JP,Tsushima,,,,,,,,,,unresolved,,
+P498,JP,Ryukyus,JP,Naha,47,1856035,26.213,127.67851,317625,True,cities500 1856035,proxy,published decimals,WGS84
+P499,JP,Tokyo,JP,Tokyo,40,1850147,35.6895,139.69171,9733276,False,cities500 1850147,modern name match,published decimals,WGS84
+P500,JP,Okinawa,JP,Okinawa,47,1894616,26.33583,127.80139,142752,False,cities500 1894616,modern name match,published decimals,WGS84
+P501,TW,Taiwan,TW,Tainan,04,1668355,22.99259,120.20507,1856642,True,cities500 1668355,proxy,published decimals,WGS84
+P502,VN,Đại La,VN,Hanoi,01,1581130,21.0245,105.84117,8053663,True,cities500 1581130,ambiguous candidate,published decimals,WGS84
+P503,VN,Indrapura,,,,,,,,,,unresolved,,
+P504,VN,Champa,,,,,,,,,,unresolved,,
+P505,VN,Red River delta,,,,,,,,,,unresolved,,
+P506,KH,Yasodharapura,KH,Siem Reap,24,1822214,13.36179,103.86056,139458,True,cities500 1822214,proxy,published decimals,WGS84
+P507,KH,Hariharalaya,KH,Roluos,22,1825322,11.44161,104.86707,3541,True,cities500 1825322,proxy,published decimals,WGS84
+P508,KH,Phnom Bakheng,,,,,,,,,,unresolved,,
+P509,KH,Tonle Sap,,,,,,,,,,unresolved,,
+P510,KH,Angkor,,,,,,,,,,unresolved,,
+P511,TH,Dvaravati,TH,Nakhon Pathom,53,1608534,13.8196,100.04427,117927,True,cities500 1608534,proxy,published decimals,WGS84
+P512,TH,Haripunjaya,TH,Lamphun,05,1152468,18.58054,99.00745,43196,True,cities500 1152468,proxy,published decimals,WGS84
+P513,TH,Ayutthaya,TH,Phra Nakhon Si Ayutthaya,36,1607532,14.35167,100.57739,50830,True,cities500 1607532,proxy,published decimals,WGS84
+P514,TH,Chiang Mai,TH,Chiang Mai,02,1153671,18.79038,98.98468,127240,False,cities500 1153671,modern name match,published decimals,WGS84
+P515,MM,Thaton,MM,Thaton,13,1292288,16.91867,97.37001,123727,False,cities500 1292288,modern name match,published decimals,WGS84
+P516,MM,Sri Ksetra,MM,Pyay,16,1299154,18.81996,95.21562,135308,True,cities500 1299154,proxy,published decimals,WGS84
+P517,MM,Bagan,MM,Nyaung-U,08,1303351,21.20056,94.90827,48528,True,cities500 1303351,proxy,published decimals,WGS84
+P518,MM,Irrawaddy,MM,Mandalay,08,1311874,21.97473,96.08359,1208099,True,cities500 1311874,proxy,published decimals,WGS84
+P519,MM,Mrauk U,MM,Mrauk U,01,1307658,20.59,93.19062,36139,False,cities500 1307658,modern name match,published decimals,WGS84
+P520,MM,Ava,,,,,,,,,,unresolved,,
+P521,MY,Kedah,MY,Alor Setar,02,1736309,6.12104,100.36014,417800,True,cities500 1736309,proxy,published decimals,WGS84
+P522,MY,Malay Peninsula,,,,,,,,,,unresolved,,
+P523,MY,Malacca,MY,Malacca,04,1734759,2.196,102.2405,579000,False,cities500 1734759,modern name match,published decimals,WGS84
+P524,SG,Singapore Strait,,,,,,,,,,unresolved,,
+P525,SG,Singapore,SG,Singapore,,1880252,1.28967,103.85007,5638700,False,cities500 1880252,modern name match,published decimals,WGS84
+P526,ID,Palembang,ID,Palembang,32,1633070,-2.91673,104.7458,1801367,False,cities500 1633070,modern name match,published decimals,WGS84
+P527,ID,Jambi,,,,,,,,,,unresolved,,
+P528,ID,Sunda,ID,Bogor,30,1648473,-6.59444,106.78917,1078351,True,cities500 1648473,proxy,published decimals,WGS84
+P529,ID,central Java,,,,,,,,,,unresolved,,
+P530,ID,eastern Java,ID,Surabaya,08,1625822,-7.24917,112.75083,3018022,True,cities500 1625822,proxy,published decimals,WGS84
+P531,ID,Prambanan,,,,,,,,,,unresolved,,
+P532,ID,Bali,,,,,,,,,,unresolved,,
+P533,ID,Borneo,,,,,,,,,,unresolved,,
+P534,ID,Sulawesi,,,,,,,,,,unresolved,,
+P535,ID,Medang,ID,Yogyakarta,10,1621177,-7.80139,110.36472,375699,True,cities500 1621177,proxy,published decimals,WGS84
+P536,ID,Batavia,ID,Jakarta,04,1642911,-6.21462,106.84513,8540121,True,cities500 1642911,proxy,published decimals,WGS84
+P537,ID,Sumatra,,,,,,,,,,unresolved,,
+P538,PH,Philippines,,,,,,,,,,unresolved,,
+P539,PH,Laguna de Bay,,,,,,,,,,unresolved,,
+P540,PH,Tundun,PH,Manila,NCR,1701668,14.6042,120.9822,1600000,True,cities500 1701668,proxy,published decimals,WGS84
+P541,PH,Pailah,PH,Pila,40,1693870,14.2325,121.3648,34383,True,cities500 1693870,proxy,published decimals,WGS84
+P542,PH,Puliran,PH,Pulilan,03,1692565,14.90167,120.84917,111384,True,cities500 1692565,proxy,published decimals,WGS84
+P543,PH,Binwangan,PH,Binangonan,40,1725094,14.4646,121.1929,219204,True,cities500 1725094,proxy,published decimals,WGS84
+P544,PH,Manila,PH,Manila,NCR,1701668,14.6042,120.9822,1600000,False,cities500 1701668,modern name match,published decimals,WGS84
+P545,MR,Awdaghust,,,,,,,,,,unresolved,,
+P546,MR,Koumbi Saleh,,,,,,,,,,unresolved,,
+P547,MR,Wagadu,,,,,,,,,,unresolved,,
+P548,ML,Gao,ML,Gao,09,2457163,16.27167,-0.04472,133110,False,cities500 2457163,modern name match,published decimals,WGS84
+P549,ML,Niger bend,,,,,,,,,,unresolved,,
+P550,ML,inland delta,,,,,,,,,,unresolved,,
+P551,ML,Timbuktu,ML,Timbuktu,08,2449067,16.77348,-3.00742,84208,False,cities500 2449067,modern name match,published decimals,WGS84
+P552,SN,Takrur,SN,Podor,14,6650652,16.64892,-14.96073,11608,True,cities500 6650652,proxy,published decimals,WGS84
+P553,TD,Kanem,TD,Mao,06,2428394,14.12286,15.31189,50681,True,cities500 2428394,proxy,published decimals,WGS84
+P554,TD,Lake Chad,,,,,,,,,,unresolved,,
+P555,NG,Igbo-Ukwu,NG,Igbo-Ukwu,25,2338640,6.01798,7.02027,75224,False,cities500 2338640,modern name match,published decimals,WGS84
+P556,SD,Nobadia,SD,Wadi Halfa,43,364132,21.79577,31.37129,15725,True,cities500 364132,proxy,published decimals,WGS84
+P557,SD,Makuria,,,,,,,,,,unresolved,,
+P558,SD,Alodia,,,,,,,,,,unresolved,,
+P559,SD,Faras,,,,,,,,,,unresolved,,
+P560,SD,Old Dongola,SD,Dongola,43,363417,19.18163,30.47689,56167,True,cities500 363417,proxy,published decimals,WGS84
+P561,SD,Soba,SD,Khartoum,29,379252,15.55177,32.53241,1974647,True,cities500 379252,proxy,published decimals,WGS84
+P562,ET,Aksum,ET,Aksum,53,344420,14.12109,38.72337,94500,False,cities500 344420,modern name match,published decimals,WGS84
+P563,ET,Ethiopian highlands,,,,,,,,,,unresolved,,
+P564,ER,Dahlak,,,,,,,,,,unresolved,,
+P565,SO,Zeila,,,,,,,,,,unresolved,,
+P566,SO,Berbera,SO,Berbera,20,64435,10.43959,45.01432,242344,False,cities500 64435,modern name match,published decimals,WGS84
+P567,KE,Lamu,KE,Lamu,30,189741,-2.27169,40.90201,25385,False,cities500 189741,modern name match,published decimals,WGS84
+P568,KE,Manda,,,,,,,,,,unresolved,,
+P569,KE,Shanga,KE,Lamu,30,189741,-2.27169,40.90201,25385,True,cities500 189741,proxy,published decimals,WGS84
+P570,TZ,Zanzibar,TZ,Zanzibar,25,148730,-6.16394,39.19793,709809,False,cities500 148730,modern name match,published decimals,WGS84
+P571,TZ,Kilwa,,,,,,,,,,unresolved,,
+P572,KM,Comoros,KM,Moroni,02,921772,-11.70216,43.25506,74749,True,cities500 921772,proxy,published decimals,WGS84
+P573,MG,Madagascar,MG,Antananarivo,11,1070940,-18.91368,47.53613,1349501,True,cities500 1070940,proxy,published decimals,WGS84
+P574,MZ,Chibuene,,,,,,,,,,unresolved,,
+P575,ZW,Great Zimbabwe,,,,,,,,,,unresolved,,
+P576,ZA,Mapungubwe,ZA,Musina,09,8030223,-22.34881,30.04074,51132,True,cities500 8030223,proxy,published decimals,WGS84
+P577,ZA,Cape Town,ZA,Cape Town,11,3369157,-33.92584,18.42322,4772846,False,cities500 3369157,modern name match,published decimals,WGS84
+P578,MX,Toniná,MX,Ocosingo,05,3522484,16.90634,-92.09349,41878,True,cities500 3522484,proxy,published decimals,WGS84
+P579,MX,Calakmul,,,,,,,,,,unresolved,,
+P580,MX,Palenque,MX,Palenque,05,3522164,17.50914,-91.98125,42947,False,cities500 3522164,modern name match,published decimals,WGS84
+P581,MX,Uxmal,,,,,,,,,,unresolved,,
+P582,MX,Chichén Itzá,MX,Chichén-Itzá,31,3530978,20.66667,-88.56667,18000,False,cities500 3530978,ambiguous candidate,published decimals,WGS84
+P583,MX,Coba,MX,Coba,23,3530506,20.48298,-87.73888,1167,False,cities500 3530506,modern name match,published decimals,WGS84
+P584,MX,Tula,MX,Tula de Allende,13,3515064,20.05561,-99.34398,28577,True,cities500 3515064,proxy,published decimals,WGS84
+P585,MX,Cholula,MX,Cholula,21,3530757,19.06406,-98.30352,292881,False,cities500 3530757,modern name match,published decimals,WGS84
+P586,MX,Teotihuacan,,,,,,,,,,unresolved,,
+P587,MX,El Tajín,,,,,,,,,,unresolved,,
+P588,MX,Monte Albán,,,,,,,,,,unresolved,,
+P589,MX,Gulf Coast,,,,,,,,,,unresolved,,
+P590,GT,Tikal,,,,,,,,,,unresolved,,
+P591,GT,Seibal,GT,Sayaxché,12,3588984,16.52446,-90.18801,9100,True,cities500 3588984,proxy,published decimals,WGS84
+P592,HN,Copán,HN,Copán Ruinas,05,3613230,14.83936,-89.15583,6336,True,cities500 3613230,proxy,published decimals,WGS84
+P593,BZ,Caracol,,,,,,,,,,unresolved,,
+P594,BZ,Lamanai,,,,,,,,,,unresolved,,
+P595,BZ,coastal Belize,BZ,Belize City,01,3582677,17.49952,-88.19756,65222,True,cities500 3582677,proxy,published decimals,WGS84
+P596,US,Chaco Canyon,,,,,,,,,,unresolved,,
+P597,US,Mesa Verde,US,Mesa Verde,CA,5372433,33.60586,-114.73107,1023,False,cities500 5372433,modern name match,published decimals,WGS84
+P598,US,Hohokam,,,,,,,,,,unresolved,,
+P599,US,Cahokia,US,Cahokia,IL,4234969,38.57088,-90.19011,14402,False,cities500 4234969,modern name match,published decimals,WGS84
+P600,US,lower Mississippi,,,,,,,,,,unresolved,,
+P601,US,Great Lakes,,,,,,,,,,unresolved,,
+P602,US,eastern woodlands,US,Columbus,OH,4509177,39.96118,-82.99879,913175,True,cities500 4509177,proxy,published decimals,WGS84
+P603,US,Alaska,,,,,,,,,,unresolved,,
+P604,US,Hawaiʻi,US,Hilo,HI,5855927,19.72991,-155.09073,43263,True,cities500 5855927,proxy,published decimals,WGS84
+P605,US,New Amsterdam,US,New York City,NY,5128581,40.71427,-74.00597,8804190,True,cities500 5128581,proxy,published decimals,WGS84
+P606,US,Jamestown,US,Williamsburg,NY,5144580,40.71427,-73.95347,33000,True,cities500 5144580,proxy,published decimals,WGS84
+P607,US,Philadelphia,US,Philadelphia,PA,4560349,39.95238,-75.16362,1573916,False,cities500 4560349,ambiguous candidate,published decimals,WGS84
+P608,PR,Caribbean,PR,San Juan,127,4568127,18.46633,-66.10572,418140,True,cities500 4568127,proxy,published decimals,WGS84
+P609,BR,Marajó,BR,Soure,16,3387204,-0.71667,-48.52333,25565,True,cities500 3387204,proxy,published decimals,WGS84
+P610,BR,Santarém,BR,Santarém,16,3389353,-2.44306,-54.70833,360871,False,cities500 3389353,modern name match,published decimals,WGS84
+P611,BR,Rio de Janeiro,BR,Rio de Janeiro,21,3451190,-22.90642,-43.18223,6747815,False,cities500 3451190,modern name match,published decimals,WGS84
+P612,BR,Salvador,BR,Salvador,05,3450554,-12.97563,-38.49096,2711840,False,cities500 3450554,modern name match,published decimals,WGS84
+P613,BR,Amazonia,,,,,,,,,,unresolved,,
+P614,PE,Huari,PE,Huari,02,3696372,-9.34718,-77.17072,4406,False,cities500 3696372,modern name match,published decimals,WGS84
+P615,PE,Pikillacta,,,,,,,,,,unresolved,,
+P616,PE,Chan Chan,PE,Trujillo,13,3691175,-8.11599,-79.02998,1067700,True,cities500 3691175,proxy,published decimals,WGS84
+P617,PE,Moche valley,PE,Moche,13,3694725,-8.17111,-79.00917,22581,True,cities500 3694725,proxy,published decimals,WGS84
+P618,PE,Lambayeque valley,PE,Lambayeque,14,3695754,-6.70111,-79.90611,43710,True,cities500 3695754,proxy,published decimals,WGS84
+P619,PE,northern Andes,,,,,,,,,,unresolved,,
+P620,BO,Tiwanaku,,,,,,,,,,unresolved,,
+P621,BO,Lake Titicaca,,,,,,,,,,unresolved,,
+P622,AR,Buenos Aires,AR,Buenos Aires,07,3435910,-34.61315,-58.37723,2891082,False,cities500 3435910,modern name match,published decimals,WGS84
+P623,PG,New Guinea,PG,Port Moresby,20,2088122,-9.47723,147.15089,283733,True,cities500 2088122,proxy,published decimals,WGS84
+P624,PG,Bismarck Archipelago,PG,Rabaul,10,2087894,-4.20037,152.16297,8074,True,cities500 2087894,proxy,published decimals,WGS84
+P625,FJ,Fiji,FJ,Suva,01,2198148,-18.13683,178.42531,77366,True,cities500 2198148,proxy,published decimals,WGS84
+P626,TO,Tonga,TO,Nuku‘alofa,02,4032402,-21.13683,-175.20114,22400,True,cities500 4032402,proxy,published decimals,WGS84
+P627,WS,Samoa,WS,Apia,10,4035413,-13.83333,-171.76666,40407,True,cities500 4035413,proxy,published decimals,WGS84
+P628,MP,Marianas,MP,Saipan,110,7828758,15.21233,145.7545,48220,True,cities500 7828758,proxy,published decimals,WGS84
+P629,PF,Society Islands,PF,Papeete,01,4033936,-17.5347,-149.56843,26357,True,cities500 4033936,proxy,published decimals,WGS84
+P630,CL,Rapa Nui,CL,Hanga Roa,01,4030754,-27.15253,-109.42438,7322,True,cities500 4030754,proxy,published decimals,WGS84
+P631,NZ,Aotearoa,NZ,Auckland,E7,2193733,-36.84853,174.76349,1547200,True,cities500 2193733,proxy,published decimals,WGS84
+P632,AU,Sydney,AU,Sydney,02,2147714,-33.86785,151.20732,5638830,False,cities500 2147714,modern name match,published decimals,WGS84
+P633,NL,Amsterdam,NL,Amsterdam,07,2759794,52.37403,4.88969,741636,False,cities500 2759794,modern name match,published decimals,WGS84
+P634,NL,Wieringermeer,NL,Middenmeer,07,2750850,52.80667,4.99861,4690,True,cities500 2750850,proxy,published decimals,WGS84
+P635,DE,Berlin,DE,Berlin,16,2950159,52.52437,13.41053,3426354,False,cities500 2950159,ambiguous candidate,published decimals,WGS84
