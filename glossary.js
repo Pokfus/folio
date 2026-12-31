@@ -20315,7 +20315,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ritsuryō": "7th – 10th centuries CE",
 "Taihō_Code": "701 CE",
 "Chang'an": "capital 583 – 904 CE",
-"Emperor_Shōmu": "724 – 749 CE",
+"Emperor_Shōmu": "701 – 756 CE; reigned 724 – 749 CE",
 "Empress_Jitō": "690 – 697 CE (reign)",
 "Hakusukinoe": "4–5 October 663 CE",
 "Heijō-kyō": "710 – 784 CE",
@@ -29938,7 +29938,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Prince_Shōtoku": ["Shōtoku Taishi","Umayado","Prince Shotoku","Shotoku Taishi"],
 "Hōryū-ji": ["Horyuji","Hōryūji","Ikaruga-dera"],
 "Empress_Suiko": ["Suiko","Suiko Tennō","Princess Nukatabe"],
-"Emperor_Shōmu": ["Shōmu"],
+"Emperor_Shōmu": ["Shōmu","Shōmu Tennō","Emperor Shomu"],
 "Empress_Jitō": ["Jitō","Jito","Empress Jito","Jitō Tennō","Princess Uno no Sarara"],
 "Emperor_Jinmu": ["Jinmu"],
 "Peiligang_culture": ["Peiligang","Peiligang Culture"],
@@ -32698,7 +32698,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Issus": ["Issus"],
 "Kansas_(state)": ["Kansas"],
 "Savanna": ["savannah"],
-"Heijō-kyō": ["Heijō"],
+"Heijō-kyō": ["Heijō","Heijo-kyo","Heijō capital"],
 "Bacteria": ["bacterium"],
 "European_rabbit": ["rabbit"],
 "Dalton_(unit)": ["dalton"],
@@ -41591,7 +41591,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hakusukinoe": ["Battle of Hakusukinoe","Battle of Baekgang","Battle of Baijiangkou","Hakusonkō","Battle of Hakusonko"],
 "Sōjō": ["Sojo","sōjō","Supreme Priest","archbishop (Japanese Buddhism)"],
 "Tori_Busshi": ["Kuratsukuri no Tori","Kuratsukuri-no-Tori","Tori the sculptor","Shiba no Tori"],
-"Japanese_missions_to_Tang_China": ["kentōshi","Kentoshi","Japanese embassies to Tang China","embassies to Tang","missions to Tang China"]
+"Japanese_missions_to_Tang_China": ["kentōshi","Kentoshi","Japanese embassies to Tang China","embassies to Tang","missions to Tang China"],
+"Nara_period": ["Nara era","Nara age"],
+"Tōdai-ji": ["Todai-ji","Tōdaiji","Todaiji"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
