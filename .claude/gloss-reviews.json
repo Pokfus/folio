@@ -28798,7 +28798,7 @@
   "Jupiter_(planet)": {
     "reviewedOn": "2026-12-26",
     "digest": "823feac89a597b04e5f7",
-    "cardDigest": "b009ce3a810e34c32d43",
+    "cardDigest": "82506c507c6ba1d3cd0a",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -28817,7 +28817,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble.",
+    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble. After the 31 December merge, checked the added references on the Greek counterpart row of rm-904. They still identify Zeus, and astro-143 is unchanged.",
     "issues": []
   },
   "Kamares_ware": {
