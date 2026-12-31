@@ -25149,8 +25149,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kinkaku-ji": "1397",
 "Ningbo_incident": "1523",
 "Japanese_missions_to_Ming_China": "1401–1547",
-"Ashikaga_Yoshimasa": "1436–1490",
-"Ginkaku-ji": "1482–1490",
+"Ashikaga_Yoshimasa": "20 January 1436 – 27 January 1490",
+"Ginkaku-ji": "1482",
 "Kantō_kubō": "1349–1455",
 "Ōei_Invasion": "1419",
 "Shinran": "1173 – 9 January 1263",
@@ -25167,8 +25167,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yishan_Yining": "1247–1317",
 "Ikkō-ikki": "c. 1466–1580",
 "Yamashiro_ikki": "1485–1493",
-"Ōnin_War": "1467–1477",
-"Meiō_incident": "1493",
+"Ōnin_War": "February 1467 – 16 December 1477",
+"Meiō_incident": "7 May 1493",
 "Sesshū_Tōyō": "1420–c. 1506",
 "Pogroms_during_the_Russian_Civil_War": "1918–1921",
 "Russian_famine_of_1921–1922": "1921–1922",
@@ -28384,7 +28384,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Genkō_Bōrui": "from 1276",
 "Takashima_Kōzaki_Site": "1281",
 "Taiheiki": "c. 1338–1374",
-"Shugo_daimyō": "14th–15th centuries"
+"Shugo_daimyō": "14th–15th centuries",
+"Yongle_Tongbao": "Early 15th century",
+"Higashiyama_culture": "Later 15th century",
+"Gekokujō": "12th–16th centuries",
+"Shugodai": "13th–16th centuries",
+"Ashigaru": "12th–19th centuries",
+"Yamajiro": "14th–16th centuries",
+"Za_(guilds)": "11th–16th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36184,8 +36191,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Bashaku": ["bashaku"],
 "Za_(guilds)": ["za"],
 "Yongle_Tongbao": ["Eiraku Tsūhō","Eiraku Tsuho","Yongle Tongbao"],
-"Ōnin_War": ["Onin War","Ōnin War"],
-"Meiō_incident": ["Meio incident","Meiō incident"],
+"Ōnin_War": ["Onin War"],
+"Meiō_incident": ["Meio incident","Meiō coup"],
 "Kyōgen": ["kyogen","kyōgen"],
 "Japanese_tea_ceremony": ["chanoyu","sadō","chadō","sado","chado","tea ceremony"],
 "Wabi-cha": ["wabicha","wabi-cha"],
@@ -41797,7 +41804,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Izumi_Shikibu": ["Lady Izumi"],
 "Murasaki_Shikibu": ["Lady Murasaki"],
 "Sabha": ["mahasabha"],
-"Taiheiki": ["Chronicle of Great Peace"]
+"Taiheiki": ["Chronicle of Great Peace"],
+"Ashikaga_Yoshimasa": ["Yoshimasa"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47854,7 +47862,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hongxi_Emperor": ["ruler","history","politics","china","ming dynasty"],
 "Tumu_Crisis": ["battle","warfare","history","china","ming dynasty","mongols"],
 "Ming_Great_Wall": ["building","warfare","architecture","history","china","ming dynasty"],
-"Wokou": ["people","warfare","history","china","japan"],
+"Wokou": ["people","warfare","history","china","japan","korea"],
 "Single_whip_law": ["institution","history","economy","china","ming dynasty"],
 "Tael": ["concept","history","economy","china"],
 "Huizhou_merchants": ["people","history","economy","trade","china"],
@@ -54151,7 +54159,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yamajiro": ["building","history","japan","warfare","architecture"],
 "Emperor_Go-Kashiwabara": ["ruler","history","japan","politics"],
 "Dōbōshū": ["institution","history","japan","art"],
-"Higashiyama_culture": ["culture","history","japan","art","buddhism"],
+"Higashiyama_culture": ["culture","art","history","japan","muromachi"],
 "Five_Mountain_System": ["institution","history","japan","buddhism","literature"],
 "Noh": ["practice","history","japan","art","literature"],
 "Zeami_Motokiyo": ["person","history","japan","art","literature"],
@@ -54195,11 +54203,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kinkaku-ji": ["building","religion","architecture","japan","muromachi","buddhism"],
 "Ningbo_incident": ["event","history","japan","muromachi","china","diplomacy"],
 "Japanese_missions_to_Ming_China": ["institution","history","japan","muromachi","china","trade"],
-"Ashikaga_Yoshimasa": ["person","ruler","history","japan","muromachi","art"],
+"Ashikaga_Yoshimasa": ["person","ruler","history","japan","muromachi"],
 "Ginkaku-ji": ["building","religion","architecture","japan","muromachi","buddhism"],
 "Shugo_daimyō": ["title","history","japan","muromachi","politics"],
 "Kantō_kubō": ["title","history","japan","muromachi","politics"],
-"Ōei_Invasion": ["battle","history","japan","muromachi","korea","warfare"],
+"Ōei_Invasion": ["battle","history","japan","korea","warfare","piracy"],
 "Shinran": ["person","religion","buddhism","japan","kamakura"],
 "Jōdo_Shinshū": ["religion","buddhism","japan","kamakura"],
 "Nichiren": ["person","religion","buddhism","japan","kamakura"],
