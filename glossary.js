@@ -19262,7 +19262,9 @@ window.GLOSSARY = {
 "Petrine_nobility": "",
 "Petrine_industry": "",
 "Cost_of_the_Petrine_reforms": "",
-"Image_of_Peter_the_Great": ""
+"Image_of_Peter_the_Great": "",
+"Ural_ironworks": "",
+"Petrine_cultural_reforms": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24002,8 +24004,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nikita_Demidov": "1656–1725",
 "Petrine_assemblies": "1718",
 "Civil_script": "1708–1710",
-"Russian_Academy_of_Sciences": "1724",
-"Kunstkamera": "1714",
+"Russian_Academy_of_Sciences": "founded 1724–1725",
+"Kunstkamera": "founded 1714",
 "Alexei_Petrovich,_Tsarevich_of_Russia": "18 February 1690 – 26 June 1718",
 "Law_of_succession_of_1722": "5 February 1722 – 5 April 1797",
 "Russo-Persian_War_(1722–1723)": "18 July 1722 – 12 September 1723",
@@ -28598,7 +28600,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Recruit_levy": "1699 – 1874",
 "Petrine_nobility": "early 18th century",
 "Petrine_industry": "early 18th century",
-"Cost_of_the_Petrine_reforms": "1700–1725"
+"Cost_of_the_Petrine_reforms": "1700–1725",
+"Ural_ironworks": "from about 1700",
+"Petrine_cultural_reforms": "1699 – 1725"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42128,7 +42132,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Petrine_nobility": ["shlyakhetstvo"],
 "Cost_of_the_Petrine_reforms": ["cost of the Petrine reforms","cost of Peter the Great's reforms"],
 "Image_of_Peter_the_Great": ["image of Peter the Great","Peter the Great in Russian memory"],
-"Supreme_Privy_Council": ["Supreme Privy Council"]
+"Supreme_Privy_Council": ["Supreme Privy Council"],
+"Civil_script": ["civil type","civil alphabet","Grazhdanka"],
+"Russian_Academy_of_Sciences": ["Academy of Sciences of the USSR","Saint Petersburg Academy of Sciences","Imperial Academy of Sciences"],
+"Kunstkamera": ["Peter the Great Museum of Anthropology and Ethnography"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52165,9 +52172,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Possessional_peasants": ["institution","economics","society","russia"],
 "Nikita_Demidov": ["person","industry","history","russia"],
 "Petrine_assemblies": ["practice","society","history","russia"],
-"Civil_script": ["technology","language","history","russia"],
-"Russian_Academy_of_Sciences": ["institution","science","history","russia"],
-"Kunstkamera": ["building","museum","history","russia"],
+"Civil_script": ["technology","language","writing","history","russia"],
+"Russian_Academy_of_Sciences": ["institution","science","education","history","russia"],
+"Kunstkamera": ["building","museum","science","history","russia"],
 "Alexei_Petrovich,_Tsarevich_of_Russia": ["person","politics","history","russia"],
 "Law_of_succession_of_1722": ["text","law","politics","history","russia"],
 "Russo-Persian_War_(1722–1723)": ["war","warfare","history","russia","persia"],
@@ -61768,7 +61775,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Petrine_nobility": ["people","nobility","society","history","russia"],
 "Petrine_industry": ["industry","economy","serfdom","history","russia"],
 "Cost_of_the_Petrine_reforms": ["concept","society","history","russia","taxation"],
-"Image_of_Peter_the_Great": ["concept","memory","history","russia"]
+"Image_of_Peter_the_Great": ["concept","memory","history","russia"],
+"Ural_ironworks": ["industry","technology","serfdom","history","russia"],
+"Petrine_cultural_reforms": ["practice","culture","society","history","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
