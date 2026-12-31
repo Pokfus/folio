@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2460 · ongoing.** 18,982 terms, 461 complete, 590 in research, 194 blocked, 17,737 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2462 · ongoing.** 19,052 terms, 461 complete, 590 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
+
+The heading for *Anachronism* stays undated because the error can occur in any period. The six headings for the Gauls, Gaulish agriculture, coinage, language, religion and wergild use periods because these practices and communities changed at different times across regions. Checked the dates on the new Lascaux and Chauvet cards against the earlier reviews. The Chauvet location issue remains open. The Le Moustier card distinguishes the two main shelters within the group of three and the entry now cites the origin of the term Mousterian.
+
+All 400 data rows have citations. Eleven cards have reviewed illustrations. Two searches left the other 89 without a verified image, including subjects with no direct depiction. To resume, run `node .claude/review-card-images.js fr-001:fr-100` for cards still missing pictures.
 
 Astronomy cards `astro-701`–`astro-800` each have one unambiguous glossary match. They add 98 terms and revise the descriptions and sources for *Big Bang* and *Cosmic microwave background*. All 100 remain at screening. The card and glossary links for *Quintessence* open the physics article.
 
