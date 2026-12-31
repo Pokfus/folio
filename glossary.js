@@ -2881,7 +2881,6 @@ window.GLOSSARY = {
 "Kokubunji": "",
 "Nihon_Shoki": "",
 "Shōsōin": "",
-"Shōsōin_medicines": "",
 "Vairocana": "",
 "Peiligang_culture": "",
 "Shang_royal_women": "",
@@ -19142,7 +19141,8 @@ window.GLOSSARY = {
 "Japanese_missions_to_Sui_China": "",
 "Tori_Busshi": "",
 "Japanese_missions_to_Tang_China": "",
-"Great_Buddha_of_Nara": ""
+"Great_Buddha_of_Nara": "",
+"Shōsōin_treasures": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20323,15 +20323,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nara_period": "710 – 794 CE",
 "Sōjō": "from 624 CE",
 "Tōdai-ji": "founded 8th century CE",
-"Emperor_Jinmu": "traditionally from 660 BCE",
+"Emperor_Jinmu": "legendary; accession 660 BCE by tradition",
 "Ganjin": "688–763 CE",
 "Gyōki": "668–749 CE",
 "Kegon": "in Japan from 740 CE",
 "Kojiki": "712 CE",
 "Kokubunji": "ordered 741 CE",
 "Nihon_Shoki": "720 CE",
-"Shōsōin": "8th century CE",
-"Shōsōin_medicines": "deposited 756 CE",
+"Shōsōin": "finished by 759 CE",
 "Peiligang_culture": "c. 7000 – 5000 BCE",
 "Shang_royal_women": "c. 1250 – 1046 BCE",
 "Di_Xin": "reigned to c. 1046 BCE",
@@ -28212,7 +28211,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tori_Busshi": "early 7th century CE (active)",
 "Japanese_missions_to_Tang_China": "630 – 838 CE",
 "Tennō": "Late 7th century CE – present",
-"Great_Buddha_of_Nara": "vowed 743 CE, eyes opened 752 CE"
+"Great_Buddha_of_Nara": "vowed 743 CE, eyes opened 752 CE",
+"Shōsōin_treasures": "main gift 756 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29942,7 +29942,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Empress_Suiko": ["Suiko","Suiko Tennō","Princess Nukatabe"],
 "Emperor_Shōmu": ["Shōmu","Shōmu Tennō","Emperor Shomu"],
 "Empress_Jitō": ["Jitō","Jito","Empress Jito","Jitō Tennō","Princess Uno no Sarara"],
-"Emperor_Jinmu": ["Jinmu"],
+"Emperor_Jinmu": ["Jinmu","Jimmu","Emperor Jimmu","Jinmu Tennō","Kamuyamato Iwarebiko"],
 "Peiligang_culture": ["Peiligang","Peiligang Culture"],
 "Shang_royal_women": ["Shang queens","Shang royal woman"],
 "Di_Xin": ["Zhou Xin","King Zhou","Emperor Xin"],
@@ -36571,7 +36571,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "British_Raj": ["British India"],
 "Jupiter_(planet)": ["Jupiter"],
 "Manchuria": ["Manchurian"],
-"Nihon_Shoki": ["Chronicle of Japan"],
+"Nihon_Shoki": ["Nihongi","Chronicle of Japan","Chronicles of Japan","Nihonshoki"],
 "Saturn_(planet)": ["Saturn"],
 "Vairocana": ["Rushana","Buddha Vairocana"],
 "Wiryeseong": ["Hanseong"],
@@ -41605,7 +41605,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kegon": ["Kegon school","Kegon sect","Kegon-shū","Kegonshu"],
 "Kokubunji": ["kokubunji","kokubun-ji","kokubunniji","provincial temples"],
 "Gyōki": ["Gyoki","Gyōgi","Gyogi","Gyōki Bosatsu"],
-"Ganjin": ["Jianzhen","Chien-chen","Ganjin Wajō","Ganjin Wajo"]
+"Ganjin": ["Jianzhen","Chien-chen","Ganjin Wajō","Ganjin Wajo"],
+"Shōsōin_treasures": ["Shosoin treasures","Shōsōin medicines","Shosoin medicines","treasures of the Shōsōin"],
+"Kojiki": ["Records of Ancient Matters","Record of Ancient Matters"],
+"Shōsōin": ["Shosoin","Shōsō-in","Shoso-in","Shōsōin Repository"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44860,11 +44863,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ganjin": ["person","history","japan","buddhism","china"],
 "Gyōki": ["person","history","japan","buddhism","society"],
 "Kegon": ["school of thought","concept","history","japan","buddhism"],
-"Kojiki": ["text","history","japan","mythology","literature"],
+"Kojiki": ["text","history","japan","mythology","literature","shinto"],
 "Kokubunji": ["institution","building","history","japan","buddhism"],
 "Nihon_Shoki": ["text","history","japan","mythology","literature"],
-"Shōsōin": ["building","institution","history","japan","art"],
-"Shōsōin_medicines": ["object","practice","history","japan","science"],
+"Shōsōin": ["building","history","japan","art","buddhism"],
 "Vairocana": ["concept","history","japan","buddhism"],
 "Peiligang_culture": ["culture","prehistory","archaeology","china","agriculture"],
 "Shang_royal_women": ["people","history","archaeology","china","bronze age","religion"],
@@ -61125,7 +61127,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Japanese_missions_to_Sui_China": ["event","history","japan","china","diplomacy"],
 "Tori_Busshi": ["person","history","japan","art","sculpture","buddhism"],
 "Japanese_missions_to_Tang_China": ["event","history","japan","china","diplomacy"],
-"Great_Buddha_of_Nara": ["object","history","japan","buddhism","art","sculpture"]
+"Great_Buddha_of_Nara": ["object","history","japan","buddhism","art","sculpture"],
+"Shōsōin_treasures": ["object","history","japan","art","buddhism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12098 | the title is the article |
+| `ok` | 12102 | the title is the article |
 | `redirect-variant` | 655 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1165 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 327 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 124 | only a disambiguation page; no link could be chosen |
-| `none` | 1862 | nothing matched; no link |
+| `section-redirect` | 326 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
+| `none` | 1861 | nothing matched; no link |
 
-**14056 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14061 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1164)
+## Redirected to a differently named article — check each (1165)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -541,6 +541,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-080` **tennō** → [Emperor of Japan](https://en.wikipedia.org/wiki/Emperor_of_Japan) (from `Tennō`)
 - `jp-091` **Great Buddha of Nara** → [Tōdai-ji](https://en.wikipedia.org/wiki/T%C5%8Ddai-ji) (from `Great Buddha of Nara`)
 - `jp-095` **Ganjin** → [Jianzhen](https://en.wikipedia.org/wiki/Jianzhen) (from `Ganjin`)
+- `jp-100` **Emperor Jinmu** → [Emperor Jimmu](https://en.wikipedia.org/wiki/Emperor_Jimmu) (from `Emperor Jinmu`)
 - `jp-131` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
 - `jp-151` **nikki bungaku** → [Poetic diary](https://en.wikipedia.org/wiki/Poetic_diary) (from `Nikki bungaku`)
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
@@ -1353,7 +1354,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (124)
+## Disambiguation pages that could not be settled (121)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1432,9 +1433,6 @@ Pick the right article by hand, or leave the card without a link.
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
-- `jp-038` **Yoshinogari** — `Yoshinogari` is a disambiguation page; its links: `Yoshinogari, Saga`, `Yoshinogari site`
-- `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
-- `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
 - `jp-216` **soryo** — `Soryo` is a disambiguation page; its links: `Fuyumi Soryo`, `Sōryō, Hiroshima`, `Soryo, Republic of Karelia`
 - `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
@@ -1498,7 +1496,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (327)
+## Section redirects — no dedicated page (326)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1672,7 +1670,6 @@ Wikipedia treats these as part of another article. No link.
 - `in-308` **Chihalgani** — `Chihalgani` only redirects into `Mamluk dynasty (Delhi)#Sultans`
 - `in-679` **Mountbatten Plan** — `Mountbatten Plan` only redirects into `Partition of India#Mountbatten Plan`
 - `in-800` **First Buddhist council** — `First Buddhist council` only redirects into `Buddhist councils#First Buddhist council`
-- `jp-012` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `jp-092` **Kegon** — `Kegon` only redirects into `Huayan#Japanese Kegon`
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
 - `jp-218` **Kamakura Buddhism** — `Kamakura Buddhism` only redirects into `Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism`
@@ -1830,7 +1827,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1862)
+## No article found (1861)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2713,10 +2710,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-053` **horse-rider theory** — search suggests `Jinba ittai`, `Horse symbolism`, `Mounted archery`, `Horse stance`, `Mongolian horse`
 - `jp-059` **Terminal Kofun period** — search suggests `Japanese art`, `Ebetsu Kofun Cluster`, `Itami`, `Hayama, Kanagawa`, `Kanda, Fukuoka`
 - `jp-062` **introduction of Buddhism to Japan**
-- `jp-075` **ritsuryō system** — search suggests `Ritsuryō`, `Forbidden colors (Japan)`, `Prime Minister of Japan`, `Japanese castes under the Ritsuryō`, `Prefectures of Japan`
 - `jp-077` **kokugunri system** — search suggests `Hizen Province`, `Ritsuryō`
-- `jp-081` **Hakusukinoe** — search suggests `Battle of Baekgang`, `Kaneda Castle`, `Naval history of Japan`, `Hakata Bay`, `List of Historic Sites of Japan (Fukuoka Prefecture)`
-- `jp-097` **Shosoin medicines** — search suggests `Kampo`, `Japanese units of measurement`, `List of National Treasures of Japan (temples)`, `Kombu`, `Korean influence on Japanese culture`
+- `jp-083` **sojo**
+- `jp-097` **Shōsōin treasures** — search suggests `Shōsōin`, `National Treasure (Japan)`, `List of national treasures of Japan (crafts: swords)`, `List of national treasures of Japan (temples)`, `Treasure house`
 - `jp-103` **soyocho** — search suggests `Land Tax Reform`, `Zu Yong Diao`, `Fukushima (city)`, `Ministry of Popular Affairs`, `Corvée`
 - `jp-104` **Konden Einen Shizai Ho** — search suggests `Shōen`
 - `jp-118` **Fujiwara no Shoshi** — search suggests `Empress Shōshi`, `Fujiwara no Michinaga`, `Fujiwara no Teishi`, `Fujiwara no Hiroko`, `Fujiwara no Kenshi (994–1027)`

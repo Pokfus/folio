@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T14:55Z",
+ "generated": "2026-12-31T15:05Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12098,
-  "redirect-broader": 1164,
+  "ok": 12102,
+  "redirect-broader": 1165,
   "redirect-variant": 655,
-  "section-redirect": 327,
-  "none": 1862,
+  "section-redirect": 326,
+  "none": 1861,
   "disambig-resolved": 118,
-  "disambiguation": 124,
+  "disambiguation": 121,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -19999,17 +19999,17 @@
    "status": "ok"
   },
   "jp-097": {
-   "answer": "Shosoin medicines",
+   "answer": "Shōsōin treasures",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Kampo",
-    "Japanese units of measurement",
-    "List of National Treasures of Japan (temples)",
-    "Kombu",
-    "Korean influence on Japanese culture"
+    "Shōsōin",
+    "National Treasure (Japan)",
+    "List of national treasures of Japan (crafts: swords)",
+    "List of national treasures of Japan (temples)",
+    "Treasure house"
    ]
   },
   "jp-098": {
@@ -20027,15 +20027,12 @@
    "status": "ok"
   },
   "jp-100": {
-   "answer": "Jinmu",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Jinmu",
-   "suggestions": [
-    "Jinmu Cape"
-   ]
+   "answer": "Emperor Jinmu",
+   "title": "Emperor Jimmu",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Jimmu",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Emperor Jinmu"
   },
   "cnh-042": {
    "answer": "Peiligang culture",
