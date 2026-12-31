@@ -373,6 +373,170 @@
     "withdrawal work"
   ).split(" "));
 
+  // Keep the catalogue and review keys unchanged. In a sentence, a range
+  // introduced by "from" needs "to" between its endpoints. Sometimes the
+  // day and month of the first date already appear in the question.
+  function ww2FromDate(source, question) {
+    return source.id.startsWith("ww2-") && /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question);
+  }
+
+  function ww2Range(text) {
+    return text.replace(/\s*–\s*/, " to ");
+  }
+
+  function reviewedText(text, title, mark, blank) {
+    return text.split(/(@|\[[^\]]+\]|_)/).map(part => {
+      if (part === "_") return blank;
+      if (part === "@") return mark(title);
+      if (part.startsWith("[")) return mark(part.slice(1, -1));
+      return esc(part);
+    }).join("");
+  }
+
+  function reviewKey(rows, row) {
+    let n = 0;
+    for (const other of rows) {
+      if (other.label === row.label) n++;
+      if (other.id === row.id) break;
+    }
+    return row.label + (n > 1 ? "#" + n : "");
+  }
+
+  function reviewedDate(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DATES, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const person = WW2_PEOPLE[id];
+    if (person && (row.label === "Birth" || row.label === "Death")) {
+      const born = row.label === "Birth";
+      const place = row.continuation || "";
+      const age = row.after.match(/age (\d+)/)?.[1];
+      if (!place && !age) return "";
+      const where = place ? (/^near /.test(place) ? " " : id === "ww2-774" && !born ? " at " : " in ") + esc(place.replace(/D\.C\./g, "DC")) : "";
+      const action = born ? "was born" : id === "ww2-527" ? "reportedly died" : id === "ww2-704" ? "probably died" : "died";
+      return mark(title) + ", who " + esc(person) + ", " + action +
+        (/^\d{4}$/.test(row.answer) ? " in " : " on ") + blank + (where || " at the age of " + age) + ".";
+    }
+    const action = WW2_ACTIONS[id];
+    if (action && row.label === "Date") {
+      const term = mark(title);
+      if (id === "ww2-170") return "The events of the " + term + " spanned " + blank + ", from the clash with British cruisers to the scuttling of the Admiral Graf Spee.";
+      if (id === "ww2-220") return "British fighters repelled major daylight attacks on London on " + blank + ", a date now commemorated each year as " + term + ".";
+      if (id === "ww2-553") return "German submarines attacked " + term + " from " + blank + " in the mid-ocean air gap, sinking 21 merchant ships at the cost of one submarine.";
+      if (id === "ww2-639") return "American troops landed at " + term + " on " + blank + " under heavy fire in one of the most difficult assaults of the Normandy invasion.";
+      const event = (title.startsWith("Operation ") ? "" : "the ") + term;
+      const date = /–/.test(row.answer) ? "from " : "on ";
+      return "In " + event + " " + date + blank + ", " + esc(action.replace(/^(A|The) /, s => s.toLowerCase())) + ".";
+    }
+    const entries = REVIEWED_DATES[id];
+    if (!entries) return "";
+    const rows = worldDateRows(source);
+    const key = reviewKey(rows, row);
+    for (const text of entries) {
+      let found = false;
+      const prompt = text.replace(/ ?\{(?:(on|in|from):)?([^}]+)\}/g, (slot, prep, label) => {
+        if (key === label) {
+          found = true;
+          return prep ? " " + prep + " _" : " _";
+        }
+        if (prep) return "";
+        const other = rows.find(r => reviewKey(rows, r) === label);
+        return other ? " " + historyDateText(other.answer) : slot;
+      });
+      if (found && !prompt.includes("{")) return reviewedText(prompt, title, mark, blank);
+    }
+    return "";
+  }
+
+  // Repair fragments left by splitting a figure from its date. Keep the
+  // existing row IDs, citation indices and review histories.
+  const DETAIL_FRAGMENTS = {
+    "rm-908": { "Mars Ultor, dedicated": "Mars Ultor, dedicated in 2 BCE" },
+    "cnh-005": { "another count": "another count puts the start of his legendary reign earlier" },
+    "cnh-006": { "reign began": "his legendary reign began", "one table": "one table gives this date, but other chronologies disagree" },
+    "cnh-015": { "told": "the story of her flight to the moon, told in the Huainanzi" },
+    "cnh-018": { "the Huainanzi, presented": "the Huainanzi, probably presented in 139 BCE" },
+    "cnh-034": { "Shenshu and Yulü, described": "Shenshu and Yulü, described around 76–84 CE" },
+    "cnh-039": { "Guan Yu, died": "Guan Yu, who died in 219 or early 220 CE" },
+    "eg-683": { "the image is as old": "the name is recorded around the 16th century BCE and the image is at least as old" },
+    "in-770": { "not later than the": "not later than the 9th century" },
+    "ww2-011": { "article 22, signed": "article 22, signed on 28 June 1919" },
+    "ww2-015": { "Hitler chancellor": "Hitler as chancellor" },
+    "ww2-021": { "Germany joined": "Germany joined the League" },
+    "ww2-027": { "and quit the League": "quit the League of Nations", "ended in an arms-traffic treaty": "an arms-traffic treaty" },
+    "ww2-030": { "Germany renounces to Japan": "Germany renounces its rights in favour of Japan" },
+    "ww2-046": { "5 years, under nine served": "5 years, under nine months served" },
+    "ww2-047": { "expired end": "expired at the end of 2015" },
+    "ww2-048": { "völkisch, and": "völkisch" },
+    "ww2-059": { "SS control of the police": "increased SS control of the police" },
+    "ww2-319": { end: "end of June 1942" },
+    "ww2-549": { end: "end of 1941" },
+    "ww2-831": { end: "end of 1944" },
+    "ww2-884": { end: "end of 1941" },
+    "ww2-704": { "probably (age 44)": "44" },
+    "ww2-872": { "for Series E": "the bonds issued for Series E" },
+  };
+  function hasDetailClues(source) {
+    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
+      source?.answerDate?.includes('class="dt-k">Domain</span>');
+  }
+  function normaliseDetails(source, rows) {
+    for (const row of rows) {
+      if (row.kind !== "detail") continue;
+      const fix = DETAIL_FRAGMENTS[source.id]?.[row.answer];
+      if (typeof fix === "string") row.answer = fix;
+      else row.answer = row.answer.replace(/,$/, "").replace(/^\((.*)\)$/, "$1");
+    }
+  }
+
+  function reviewedDetail(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DETAILS, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const details = REVIEWED_DETAILS[id];
+    if (details) {
+      const key = reviewKey(derivativeRows(source).filter(r => r.kind === "detail"), row);
+      const text = details[key];
+      if (typeof text === "string") {
+        return reviewedText(text, title, mark, blank) + (text.endsWith("?") ? "<br>" + blank : "");
+      }
+    }
+    if (!id.startsWith("ww2-")) return "";
+    const term = mark(title);
+    if (WW2_PEOPLE[id]) {
+      const event = worldDateRows(source).find(d => d.label === row.label);
+      if (!event) return "";
+      const when = (/^\d{4}$/.test(event.answer) ? " in " : " on ") + esc(event.answer);
+      if (row.label === "Birth") return "Where was " + term + " born" + when + "?<br>" + blank;
+      if (row.label === "Death") {
+        const verb = id === "ww2-527" ? " reportedly die" : id === "ww2-704" ? " probably die" : " die";
+        if (row.context) return "Where did " + term + verb + when + "?<br>" + blank;
+        if (id === "ww2-774") return "When in 1945 did " + term + " die at Bergen-Belsen, and how old was she?<br>" + blank;
+        return "How old was " + term + " at the time of death" + when + "?<br>" + blank;
+      }
+      if (/\(age $/.test(row.before || "")) {
+        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
+        return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
+      }
+    }
+    const dates = worldDateRows(source);
+    if (row.label === "Location" && WW2_ACTIONS[id] && dates.length) {
+      return mark(dates[0].answer) + "<br>" + esc(WW2_ACTIONS[id]) + ".<br>Where did this take place?<br>" + blank;
+    }
+    const battle = (/^(Operation |Convoys |Battle of Britain Day)/.test(title) ? "" : "the ") + term;
+    if (row.label === "Result") return "What was the outcome of " + battle + "?<br>" + blank;
+    if (row.label === "Troops") return "How many troops fought on each side in " + battle + "?<br>" + blank;
+    if (row.label === "Start" || row.label === "End") {
+      const date = dates.find(d => d.label === row.label);
+      if (!date) return "";
+      if (row.label === "End" && row.before) return "How long did " + battle + " last?<br>" + blank;
+      const event = row.label === "Start" ? "beginning" : "end";
+      return "What marked the " + event + " of " + battle + " " +
+        (/^\d+ /.test(date.answer) ? "on " : "in ") + esc(date.answer) + "?<br>" + blank;
+    }
+    return "";
+  }
+
   // The highs and lows on these cards belong to the index. The crash
   // itself took place in October, between the two closing prices.
   const WALL_STREET_CARDS = new Set(["ww2-033", "wh-907", "us-793"]);
@@ -380,1053 +544,6 @@
     Peak: "high", "Dow peak": "high",
     Bottom: "low", "Dow low": "low", "Lowest point": "low",
   };
-
-  // These rows need a connection that can't be inferred from a label
-  // alone, or a more specific clue to distinguish two dates on one card.
-  function historyDateClue(id, row, term, blank, plain) {
-    const { label, before, hint } = row;
-    const prefix = before.trim().toLowerCase();
-    if (id.startsWith("me-")) {
-      if (id === "me-001" && label === "Urban Uruk") return `By ${blank}, Uruk in southern ${term} had grown into a city with monumental buildings whose mud walls carried mosaics of coloured clay cones.`;
-      if (id === "me-002" && label === "Alexander") return `Arrian’s account of the campaign that brought Alexander to Babylon in ${blank} illustrates the narrower sense of ‘${term}’ in Greek historical writing.`;
-      if (id === "me-003" && label === "Trade network") return `During ${blank} merchants crossed ${term} with caravans carrying tin and textiles from the city of Ashur on the Tigris towards markets in Anatolia.`;
-      if (id === "me-004" && label === "Urban Uruk") return `By ${blank} Uruk, a city closely associated with the ${term}, had large public buildings and a growing demand for written records of goods.`;
-      if (id === "me-005" && label === "Persian Babylon") return `When Cyrus took Babylon in ${blank}, the Persian kings inherited an administrative world in which ${term} already connected communities speaking different local languages.`;
-      if (id === "me-006" && label === "Spoken decline") return `By ${blank} the ${term} was losing ground to Akkadian in everyday speech, though the precise timing of the change probably varied from town to town.`;
-      if (id === "me-007" && label === "Hammurabi") return `On the Middle Chronology, the Babylonian king Hammurabi ruled during ${blank} and used ${term} to set out examples of royal justice on a stone monument.`;
-      if (id === "me-008" && label === "Alexander enters") return `Alexander’s entry into Babylon in ${blank} marks a familiar dividing line in ${term} because it brought the city under a Macedonian king.`;
-      if (id === "me-009" && label === "Babylon I ends") return `In the conventional ${term} of Babylonia, the Hittite raid of ${blank} on the Middle Chronology marks the end of Babylon’s first dynasty.`;
-      if (id === "me-010" && label === "Persian conquest") return `In ${blank} Cyrus of Persia conquered ${term}, bringing the independent kingdom founded by Nabopolassar to an end while preserving Babylon as a major city.`;
-      if (id === "me-011" && label === "Phonetic signs") return `From ${blank} the regular use of signs for their sound in ${term} made it possible to represent much more of the language people spoke.`;
-      if (id === "me-012" && label === "Uruk accounts") return `During the period ${blank}, scribes using ${term} at Uruk recorded distributions of goods and compiled lists that helped organise a growing stock of signs.`;
-      if (id === "me-013" && label === "Urban Uruk") return `Uruk helped earn southern Mesopotamia the description ‘${term}’ because by ${blank} it had monumental buildings decorated with elaborate patterns of coloured clay cones.`;
-      if (id === "me-014" && label === "Early herding") return `At Ganj Dareh on the eastern side of the ${term}, evidence of goat herding dates to ${blank} in the foothills of the Zagros.`;
-      if (id === "me-015" && label === "Susa tablets") return `At Susa in the lowlands of ${term}, clay accounts dating to ${blank} show how quickly new forms of record keeping appeared beyond southern Mesopotamia.`;
-      if (id === "me-016" && label === "Conquest") return `The ${term} in ${blank} brought the great southern capital into a Persian empire that stretched far beyond the lands once ruled from the city.`;
-      if (id === "me-017" && label === "Ahwar listed") return `In ${blank} the southern marshes of ${term} joined the World Heritage List alongside the remains of the ancient settlements of Ur, Uruk and Eridu.`;
-      if (id === "me-018" && label === "Ur III kingdom") return `The cities ruled by the Third Dynasty of Ur during ${blank} kept much of their ${term} through local temples and distinct provincial administrations.`;
-      if (id === "me-019" && label === "Babylon I ends") return `The step beyond ${term} that puts the end of Babylon’s first dynasty in ${blank} depends on adopting the Middle Chronology for Mesopotamia.`;
-      if (id === "me-020" && label === "Nippur find") return `A tablet excavated at Nippur in ${blank} makes a particularly useful ${term} because its arrangement in rows and columns shows how a clerk organised information.`;
-      if (id === "me-021" && label === "Nineveh falls") return `In ${blank} the allies who captured Nineveh brought down the great Assyrian capital on the ${term} after laying siege to it for several months.`;
-      if (id === "me-022" && label === "Babylon taken") return `When Cyrus of Persia took Babylon in ${blank}, he gained a capital whose districts lay on both banks of the ${term} in southern Mesopotamia.`;
-      if (id === "me-023" && label === "Basin records") return `Records for ${blank} show large variations in annual flow across the basin where the ${term} bring much of the water available for irrigation.`;
-      if (id === "me-024" && label === "Urban Uruk") return `By ${blank} the southern ${term} supported the large city of Uruk, whose builders used the clay beneath their feet to make monumental buildings.`;
-      if (id === "me-025" && label === "Nineveh falls") return `The fall of Nineveh in ${blank} followed decades of drought that may have reduced the harvests from ${term} in the surrounding Assyrian heartland.`;
-      if (id === "me-026" && label === "Reflooding began") return `In ${blank} residents began breaking through the banks of drainage works in southern Iraq, allowing water to return to large parts of the ${term}.`;
-      if (id === "me-027" && label === "Nineveh falls") return `In the decades before Nineveh fell in ${blank}, a decline in ${term} may have put particular strain on cereal growers in the Assyrian heartland.`;
-      if (id === "me-028" && label === "Approximate age") return `Mineral deposits dating to ${blank} in an Iranian cave contain layers of dust that record the ${term} in western Asia.`;
-      if (id === "me-029" && label === "Eridu samples") return `Material from the waterways around Eridu spans ${blank} and offers evidence for the long history of ${term} in southern Iraq.`;
-      if (id === "me-030" && label === "Sennacherib") return `During his reign in ${blank}, the Assyrian king Sennacherib extended a ${term} to bring water from the hills to his capital at Nineveh.`;
-      if (id === "me-031" && label === "Sumerian records") return `Sumerian records from ${blank} have been used to investigate whether ${term} influenced the choice between growing wheat and barley on the southern plain.`;
-      if (id === "me-032" && label === "Records studied") return `The ${term} draws on records from ${blank} that appear to show a change in the balance between wheat and barley in Sumerian agriculture.`;
-      if (id === "me-033" && label === "Ur herds") return `Animal teeth from Early Dynastic Ur dating to ${blank} give a rare glimpse of the grazing grounds that supported livestock in ${term}.`;
-      if (id === "me-034" && label === "Ration texts") return `The ${term} ration texts of Mesopotamia dating to ${blank} record what institutions allotted to workers and provide evidence for one important part of their diet.`;
-      if (id === "me-035" && label === "Ur accounts") return `Under the Third Dynasty of Ur during ${blank}, accountants included the fruit of the ${term} among goods whose values they could compare using standard rates.`;
-      if (id === "me-036" && label === "Ur herds") return `Teeth from animals buried at Ur during ${blank} help reconstruct the grazing practices that supported ${term} in the surrounding region of southern Iraq.`;
-      if (id === "me-037" && label === "Gulf exchanges") return `During ${blank} merchants helped southern cities overcome ${term} by moving copper and hard stone across the Persian Gulf from the mountains of Oman.`;
-      if (id === "me-038" && label === "Gudea") return `The sculpture of Gudea, who ruled Lagash during ${blank}, illustrates the use of imported ${term} for images of rulers in southern Mesopotamia.`;
-      if (id === "me-039" && label === "Assyrian routes") return `During ${blank} the Assyrian branch of ${term} left thousands of records at Kanesh, where merchants dealt in textiles and tin in return for precious metals.`;
-      if (id === "me-040" && label === "Settlement") return `At Qal’at al-Bahrain, the ancient harbour associated with ${term}, evidence for the sequence of human occupation extends back to ${blank} on the island.`;
-      if (id === "me-041" && label === "Goat herding") return `At Ganj Dareh in the ${term}, evidence from a village dated to ${blank} places goat herding among the early farming practices of western Iran.`;
-      if (id === "me-042" && label === "Caravan trade") return `During ${blank} the northern margins of the ${term} lay beside caravan routes connecting merchants on the Tigris with the towns and markets of Anatolia.`;
-      if (id === "me-043" && label === "Assyrian trade") return `During ${blank} Assyrian traders in ${term} kept records of their purchases and shipments on clay tablets in the lower town at Kanesh.`;
-      if (id === "me-044" && label === "Ziggurat of Ur") return `At Ur in ${blank}, builders used ${term} between fired bricks on the outside of the great stepped tower dedicated to the moon god.`;
-      if (id === "me-045" && label === "Monumental Uruk") return `At Uruk by ${blank}, builders decorated monumental walls of ${term} with thousands of small clay cones whose coloured ends formed patterns across the surface.`;
-      if (id === "me-046" && label === "Uruk records") return `At Uruk during ${blank} a ${term} could carry numerical impressions alongside pictures of goods, giving a clerk a lasting record of a distribution.`;
-      if (id === "me-047" && label === "Wedge example") return `A comparison of early pictures with signs from ${blank} shows how the ${term} had turned curved outlines into combinations of straight wedges.`;
-      if (id === "me-048" && label === "Nineveh sacked") return `The sack of Nineveh in ${blank} illustrates one remarkable feature of ${term}, since thousands of fragments survived the destruction of the royal buildings.`;
-      if (id === "me-049" && label === "Ur III estimate") return `In ${blank} an estimate for the Ur III portion of the ${term} alone reached some 120,000 documents even before adding an uncertain number in the Iraq Museum.`;
-      if (id === "me-050" && label === "Ur III survey") return `A survey published in ${blank} counted about 15,000 ${term} among the records of the Third Dynasty of Ur and separated them from roughly 16,500 known only through catalogues.`;
-      if (id === "me-051" && label === "Barley records") return `Among the surviving ${term} are barley ration lists dating to ${blank} that document the distribution of food to people working for large institutions.`;
-      if (id === "me-052" && label === "Ur III records") return `Under the Third Dynasty of Ur during ${blank}, officials kept ${term} in labelled containers so they could retrieve the records needed to draw up larger accounts.`;
-      if (id === "me-053" && label === "Kanesh trade") return `At Kanesh in Anatolia, ${term} from the trading network active during ${blank} connect the households of Assyrian merchants with their partners back in Ashur.`;
-      if (id === "me-054" && label === "Kanesh archives") return `At Kanesh in Anatolia, ${term} from the Assyrian trading network of ${blank} show how merchants managed obligations over the course of long journeys.`;
-      if (id === "me-055" && label === "Sennacherib") return `Among the ${term} of Sennacherib, who ruled during ${blank}, are detailed accounts of his efforts to transform Nineveh into a fitting capital for Assyria.`;
-      if (id === "me-056" && label === "Ur excavations") return `Excavations at Ur during ${blank} showed how the search for a ${term} could lead ancient builders deep into the brickwork of an existing monument.`;
-      if (id === "me-057" && label === "Nineveh falls") return `One of the ${term} records the siege and capture of Nineveh in ${blank} by the armies of Babylonia and their allies from Media.`;
-      if (id === "me-058" && label === "Oxford prism") return `A clay prism dating to ${blank} preserves a particularly extensive version of the ${term} that brings the succession down to the rulers of Isin.`;
-      if (id === "me-059" && label === "Copy") return `The ${term} dates to ${blank} and probably came from Larsa in southern Iraq, although the exact setting in which it was found is uncertain.`;
-      if (id === "me-060" && label === "Gilgamesh copy") return `Among the surviving ${term} of the <i>Epic of Gilgamesh</i> is a late copy dated to ${blank}, many centuries after the hero appeared in Sumerian poems.`;
-      if (id === "me-061" && label === "Ur excavations") return `Excavations at Ur during ${blank} showed how widely the contents of a ${term} could become dispersed after the documents left their original setting.`;
-      if (id === "me-062" && label === "Nineveh sacked") return `When Nineveh fell in ${blank}, the buildings housing the ${term} were destroyed and thousands of broken pieces of the collection survived among the ruins.`;
-      if (id === "me-063" && label === "Nippur dig") return `The excavation that began at Nippur in ${blank} illustrates the importance of field records for establishing the ${term} of tablets now kept outside Iraq.`;
-      if (id === "me-064" && label === "Ur III survey") return `A survey of Ur III records in ${blank} illustrates ${term} through the extraordinary concentration of surviving accounts in a handful of southern administrative centres.`;
-      if (id === "me-065" && label === "Ration lists") return `Mesopotamian barley lists from ${blank} illustrate an ${term} because they record the amount issued to a worker while leaving its use largely unknown.`;
-      if (id === "me-066" && label === "Ur III system") return `Under the Third Dynasty of Ur during ${blank}, a common ${term} naming a royal achievement helped officials in different cities identify the same accounting period.`;
-      if (id === "me-067" && label === "Assyrian trade") return `In the Assyrian trading network of ${blank}, ${term} helped merchants at Kanesh place their business dealings within a sequence also known in their homeland.`;
-      if (id === "me-068" && label === "Hammurabi begins") return `The Middle Chronology used here for early ${term} places the beginning of Hammurabi’s reign at Babylon in ${blank}, a conventional point of reference for comparing rulers.`;
-      if (id === "me-069" && label === "Babylon I ends") return `The ${term} places the end of Babylon’s first dynasty in ${blank}, between the earlier date of the long scheme and the later date of the short scheme.`;
-      if (id === "me-070" && label === "Nineveh falls") return `The placement of the capture of Nineveh in ${blank} is an example of ${term} based on a chronicle arranged by the years of a Babylonian king.`;
-      if (id === "me-071" && label === "Akkadian test") return `On ${blank} a commission comparing four translations of an Assyrian inscription found broad agreement, providing a public test of the ${term} used for Akkadian.`;
-      if (id === "me-072" && label === "Main account") return `The main narrative of the ${term} took shape in ${blank}, after Darius had suppressed a series of revolts against his rule across the Persian empire.`;
-      if (id === "me-073" && label === "Names recognised") return `In ${blank} a comparison of the names and titles of kings at Persepolis gave readers of ${term} a way to identify several signs by their sounds.`;
-      if (id === "me-074" && label === "Akkadian test") return `On ${blank} the agreement of independent translations of an Assyrian inscription showed that readers could handle the ${term} of its signs with considerable success.`;
-      if (id === "me-075" && label === "Oxford pilot") return `The Oxford project begun with a pilot in ${blank} drew on the recovery of Sumerian through ${term} to make its literature accessible in translation.`;
-      if (id === "me-076" && label === "Spoken decline") return `By ${blank} Sumerian, a ${term} once spoken across much of southern Mesopotamia, was giving way to Akkadian as a language of everyday conversation.`;
-      if (id === "me-077" && label === "Translation test") return `A public test of the methods of ${term} took place on ${blank} when a commission compared independent translations of an inscription of Tiglath-Pileser I.`;
-      if (id === "me-078" && label === "Toronto edition") return `An edition of tablets in Toronto published on ${blank} illustrates how an ${term} can reconstruct a journey to Girsu from an account of provisions.`;
-      if (id === "me-079" && label === "Project launched") return `Work on the ${term} began in ${blank} with the aim of documenting the vocabulary of Akkadian over the whole span of its recorded history.`;
-      if (id === "me-080" && label === "Computer study") return `A study published on ${blank} tested how well a computer could choose sign readings and identify word boundaries in the ${term} of Akkadian texts.`;
-      if (id === "me-081" && label === "Gilgamesh study") return `A ${term} of the Babylonian epic of Gilgamesh published in ${blank} brought the surviving cuneiform manuscripts together in two volumes for comparison.`;
-      if (id === "me-082" && label === "Cylinder study") return `A study published on ${blank} demonstrated the use of ${term} to present a continuous view of a cylinder bearing laws associated with Ur-Namma.`;
-      if (id === "me-083" && label === "Early grant") return `Grants for the period ${blank} supported work by the ${term} on the digitisation of early collections of cuneiform tablets in several museums.`;
-      if (id === "me-084" && label === "Hymn edition") return `An edition published on ${blank} describes a ${term} between two pieces of a hymn to Babylon recovered from the library at Sippar.`;
-      if (id === "me-085" && label === "King list study") return `A study of the Sumerian King List published in ${blank} used ${term} with photographs to correct a drawing of the Weld-Blundell Prism.`;
-      if (id === "me-086" && label === "Public test") return `A commission that met on ${blank} tested the reliability of ${term} from Akkadian by comparing independent English versions of an Assyrian royal inscription.`;
-      if (id === "me-087" && label === "Prism copy") return `A copy of the Sumerian King List from ${blank} preserves the account of the rulers of Uruk that illustrates ${term} in descriptions of Gilgamesh.`;
-      if (id === "me-088" && label === "Archive survey") return `A survey published in ${blank} illustrates the scale of ${term} through an estimate of 120,000 documents from the period of the Third Dynasty of Ur alone.`;
-      if (id === "me-089" && label === "Akkadian study") return `A study published on ${blank} tested ${term} from Akkadian into English using both sequences of cuneiform signs and texts in Roman letters.`;
-      if (id === "me-090" && label === "Edition online") return `An edition of the ${term} published online on ${blank} brought together evidence from 20 manuscripts, including copies from the library at Sippar.`;
-      if (id === "me-091" && label === "Nippur dig") return `An American expedition began work at Nippur in ${blank}, extending the reach of ${term} into a major religious centre on the southern plain.`;
-      if (id === "me-092" && label === "Layard began") return `Austen Henry Layard began his ${term} in ${blank} under the impression that the ruins he had chosen to investigate belonged to Nineveh.`;
-      if (id === "me-093" && label === "Layard’s dig") return `Austen Henry Layard began work at ${term} in ${blank} and uncovered a royal palace at the site of the Assyrian capital.`;
-      if (id === "me-094" && label === "Iraqi law") return `An Iraqi antiquities law of ${blank} allowed a ${term} between the government and excavators during the years of the joint expedition to Ur.`;
-      if (id === "me-095" && label === "Work began") return `The ${term} began on ${blank} and continued for some 18 years as the expedition followed the lines of the ancient defences and monumental buildings.`;
-      if (id === "me-096" && label === "Joint expedition") return `The joint ${term} ran from ${blank} and supplied the museums with objects from the royal cemetery and deposits buried beneath religious buildings.`;
-      if (id === "me-097" && label === "Nineveh shaft") return `A shaft dug at Nineveh in ${blank} revealed the ${term} of the mound of Kuyunjik from its summit down to the soil beneath the earliest settlement.`;
-      if (id === "me-098" && label === "Ur fieldwork") return `A team returned to the ${term} at Ur in ${blank} to investigate an area of houses that had already been partly explored by an earlier expedition.`;
-      if (id === "me-099" && label === "Bahrain sequence") return `At the ancient capital of Dilmun on Bahrain the sequence of ${term} begins in ${blank} and continues into the sixteenth century CE.`;
-      if (id === "me-100" && label === "Lagash study") return `A study published on ${blank} combined an ${term} of the surface at Lagash with images from drones and investigations of structures buried beneath the ground.`;
-    }
-    if (WALL_STREET_CARDS.has(id)) {
-      if (DOW_EXTREMES[label] === "high") return "The Dow Jones Industrial Average closed at a record 381.17 points on " + blank + ", several weeks before the " + term + " in October.";
-      if (DOW_EXTREMES[label] === "low") return "On " + blank + ", nearly three years after the " + term + ", the Dow Jones Industrial Average closed at 41.22 points, 89% below its peak.";
-      if (label === "Black Monday" || label === "Black Tuesday") {
-        const loss = label === "Black Monday" ? "13%" : "12%";
-        return "During the " + term + ", the Dow Jones Industrial Average fell nearly " + loss + " on " + blank + ", the day known as " + label + ".";
-      }
-      if (label === "Black Thursday") return id === "us-793"
-        ? "On " + blank + ", the day known as Black Thursday, a record 12.9 million shares changed hands on the New York Stock Exchange during the " + term + "."
-        : "During the " + term + ", investors lost $9 billion in a single day on " + blank + ", which became known as Black Thursday.";
-      if (label === "Worst days") return "On " + blank + ", the two worst trading days of the " + term + ", the Dow Jones Industrial Average fell 12.8% and 11.7%, respectively.";
-    }
-    if (id === "us-789") {
-      if (label === "Share price peak") return prefix
-        ? "By September 1929, near the end of the " + term + ", the Dow Jones Industrial Average had risen to about six times its August " + blank + " level."
-        : "The Dow Jones Industrial Average peaked on " + blank + " near the end of the " + term + ", having risen about sixfold since 1921.";
-      if (label === "Crash") return "On " + blank + ", near the end of the " + term + ", the Dow Jones Industrial Average fell nearly 13% on the first day and nearly 12% on the second.";
-    }
-    switch (id) { // France — each clue follows its data row even if the rows move.
-      case "fr-001":
-        if (label === "Estates-General") return "Representatives of the clergy, nobility and the rest of the people of " + term + " met at Versailles on " + blank + " for the opening of the Estates-General.";
-        if (label === "European Union") return "The European Union dates the membership of " + term + " to " + blank + ", when the Treaty of Rome establishing the European Economic Community came into force.";
-        if (label === "Constitution") return "The constitution of " + blank + " established the institutions of the Fifth Republic in " + term + ", with a president who appoints the prime minister.";
-        break;
-      case "fr-002":
-        if (label === "Press example") return "On " + blank + " the French weekly <i>Le Nouvel Observateur</i> used the familiar nickname of the " + term + " in a discussion of customs barriers around metropolitan France.";
-        break;
-      case "fr-003":
-        if (label === "UNESCO listing") return "The Chaîne des Puys and the Limagne fault in the " + term + " joined the World Heritage List in " + blank + " for their record of continental rifting.";
-        break;
-      case "fr-004":
-        if (label === "Valley listed") return "In " + blank + " the valley of the " + term + " between Sully-sur-Loire and Chalonnes entered the World Heritage List for its landscape of towns, châteaux and cultivated land.";
-        break;
-      case "fr-005":
-        if (label === "First skeleton") return "The first Neanderthal skeleton found at " + term + " came to light in " + blank + " and belonged to an adolescent whose skull showed a strongly projecting face.";
-        break;
-      case "fr-006":
-        if (label === "Chauvet drawings") return "Radiocarbon measurements date most of the black drawings tested at Chauvet to " + blank + ", an early period in the history of French " + term + ".";
-        if (label === "Vézère listed") return "The Vézère valley in France, famous for Palaeolithic " + term + " at sites including Lascaux, joined the World Heritage List in " + blank + " with a group of prehistoric sites.";
-        break;
-      case "fr-007":
-        if (label === "Human visits") return "Radiocarbon dates on reindeer bones place people inside " + term + " " + blank + ", although the link between these visits and the paintings remains uncertain.";
-        if (label === "Found") return "Four teenagers entered " + term + " on " + blank + " and discovered an extraordinary collection of paintings and engravings in a cave near Montignac in the Dordogne.";
-        if (label === "Closed") return "The original cave of " + term + " closed to the public in " + blank + " after crowds of visitors altered conditions around the prehistoric paintings.";
-        break;
-      case "fr-008":
-        if (label === "Early visits") return "The first known human visits to " + term + " took place " + blank + ", when artists made most of the black drawings that have yielded radiocarbon dates.";
-        if (label === "Later visits") return "Charcoal traces show that people returned to " + term + " " + blank + ", long after artists had made most of the dated black drawings on its walls.";
-        if (label === "Found") return "Three cavers entered " + term + " on " + blank + " and found extraordinary drawings of lions and rhinoceroses in chambers that rockfalls had sealed for millennia.";
-        break;
-      case "fr-009":
-        if (label === "Southern farming") return "Charred grains dated to " + blank + " place some of the first farming communities of " + term + " near the Mediterranean coast of the Hérault.";
-        if (label === "Bury burial gap") return "At Bury in the Paris Basin, a break in burials dated to " + blank + " separates two groups who used the same stone tomb in " + term + ".";
-        break;
-      case "fr-010":
-        if (label === "Morbihan complex") return "The wider group of monuments around the Gulf of Morbihan that includes the " + term + " took shape during the period " + blank + " over many generations of building.";
-        if (label === "World Heritage") return "In " + blank + " the " + term + " and neighbouring monuments around the Gulf of Morbihan joined the World Heritage List as a single archaeological landscape.";
-        break;
-      case "fr-011":
-        if (label === "Pottery spreads") return "The distinctive pottery of the " + term + " spread across western and central Europe during the period " + blank + ", often accompanying copper objects in individual graves.";
-        if (label === "In France") return "By " + blank + " the characteristic vessels of the " + term + " had reached communities on both the Atlantic and the Mediterranean sides of present-day France.";
-        break;
-      case "fr-012":
-        if (label === "Iron Age phase") return "During the period " + blank + " the Iron Age communities of the " + term + " traded with the Mediterranean and buried some of their dead with costly imported goods.";
-        break;
-      case "fr-013":
-        if (label === "Active") return "The Greek geographer " + term + " was active in " + blank + " and left one of the earliest written references to the Celts near the port of Massalia.";
-        if (label === "Ionian Revolt") return "When the leaders of Miletus debated revolt against the Persian king in " + blank + ", " + term + " tried to dissuade them by listing the peoples under Persian rule.";
-        break;
-      case "fr-014":
-        if (label === "Founded") return "Settlers from the Greek city of Phocaea founded " + term + " in " + blank + " on the Mediterranean coast of Gaul at the site of modern Marseille.";
-        if (label === "Local wine jars") return "The Greek port of " + term + " began to produce its own wine jars in " + blank + " as Etruscan vessels became less common along the coast of southern Gaul.";
-        if (label === "Siege") return "After backing Pompey against Julius Caesar in the Roman civil war, " + term + " surrendered its warships and treasury in " + blank + " at the end of a siege.";
-        break;
-      case "fr-015":
-        if (label === "Verdun partition") return "The division of the Frankish empire at Verdun in " + blank + " helps explain why calling ancient Gaul France is an " + term + ".";
-        break;
-      case "fr-016":
-        if (label === "Narbo founded") return "Rome founded the colony of Narbo Martius in southern " + term + " in " + blank + " on the overland route between Italy and the Roman possessions in Spain.";
-        if (label === "Caesar’s wars") return "Julius Caesar used the lower Rhône valley as a base for his campaigns of " + blank + " to bring the independent peoples of " + term + " under Roman control.";
-        break;
-      case "fr-017":
-        if (label === "Caesar invaded") return "Among the " + term + " whom Julius Caesar encountered when he marched north in " + blank + " were the Aedui, who had already appealed to Rome for help.";
-        if (label === "Great revolt") return "Many of the " + term + " rose against Julius Caesar in " + blank + " under the leadership of Vercingetorix, who won support even among Rome’s longstanding allies the Aedui.";
-        break;
-      case "fr-018":
-        if (label === "Roman alliance") return "The alliance between Rome and the " + term + " dates back to " + blank + " and grew so close that the Romans called their Gallic allies brothers.";
-        if (label === "Joined revolt") return "The " + term + " turned against their Roman allies in " + blank + " and hosted the assembly at Bibracte that confirmed Vercingetorix as commander of the revolt.";
-        if (label === "Senate access") return "Leading men of the " + term + " won the right to enter the Roman Senate in " + blank + ", ahead of their neighbours in central Gaul.";
-        break;
-      case "fr-019":
-        if (label === "Caesar’s wars") return "In his account of the campaigns of " + blank + ", Julius Caesar singled out druids and horsemen as the two groups of men who enjoyed particular respect in " + term + ".";
-        break;
-      case "fr-020":
-        if (label === "Caesar’s wars") return "In his account of the wars he fought in Gaul during " + blank + ", Julius Caesar describes the " + term + " presiding over sacrifices for households and entire communities.";
-        if (label === "Claudius ruled") return "During the reign of Claudius, which spanned " + blank + ", the Roman government tried to suppress the religious practices of the " + term + " in Gaul.";
-        break;
-      case "fr-021":
-        if (label === "Caesar’s account") return "When Julius Caesar described " + term + " in his account of the campaigns of " + blank + ", he gave the god of war the familiar Roman name Mars.";
-        break;
-      case "fr-022":
-        if (label === "Expansion") return "‘" + term + "’ is the term archaeologists use for a type of large settlement that spread rapidly towards the end of the period " + blank + " in Iron Age Gaul.";
-        break;
-      case "fr-023":
-        if (label === "Helvetian defeat") return "Julius Caesar defeated the migrating Helvetii near " + term + " in " + blank + " after turning towards the capital of the Aedui in search of grain.";
-        if (label === "Gallic assembly") return "At an assembly held at " + term + " in " + blank + ", representatives of the Gallic peoples chose Vercingetorix to lead their revolt against Rome despite a rival bid from the Aedui.";
-        break;
-      case "fr-024":
-        if (label === "Avaricum siege") return term + " helped feed the Roman invaders after the siege of Avaricum in " + blank + ", when Caesar’s soldiers captured the grain stored inside the town.";
-        break;
-      case "fr-025":
-        if (label === "Revolt issues") return term + " from the uprising against Rome in " + blank + " includes gold pieces bearing the name of Vercingetorix, the Arvernian leader who united many of the Gallic peoples.";
-        break;
-      case "fr-026":
-        if (label === "Massalia founded") return term + " owed much to the Greek settlers who founded Massalia " + blank + " and planted vines near their port on the site of modern Marseille.";
-        if (label === "Lattara imports") return term + " left traces in the Etruscan jars of " + blank + " found at Lattara, where residues in the pottery reveal what merchants brought across the Mediterranean.";
-        if (label === "Lattara press") return term + " involved local production as well as imports, according to evidence from a limestone press dating to " + blank + " found at the coastal settlement of Lattara.";
-        break;
-      case "fr-027":
-        if (label === "Caesar’s wars") return "A clue to how people wrote the " + term + " comes from Caesar’s account of the campaigns of " + blank + ", which mentions the use of Greek letters for public records.";
-        break;
-      case "fr-028":
-        if (label === "Early Roman aid") return "Roman soldiers came to the region later called " + term + " in " + blank + " when the Greek city of Massalia appealed for help against its neighbours.";
-        if (label === "Coast annexed") return "Rome annexed part of the future province of " + term + " in " + blank + ", securing the coast between the area of modern Montpellier and the Pyrenees.";
-        if (label === "Narbo founded") return "The province of " + term + " took its name from Narbo Martius, a colony that Rome founded in " + blank + " at a river crossing on the Via Domitia.";
-        break;
-      case "fr-029":
-        if (label === "Start") return "The " + term + " began in " + blank + " when the migration of the Helvetii gave Julius Caesar a reason to take his army beyond the Roman frontier.";
-        if (label === "Alesia") return "The siege of Alesia marked a turning point in the " + term + " in " + blank + ", when the failure of a relief army forced Vercingetorix to surrender.";
-        if (label === "Uxellodunum") return "Late in the " + term + ", Roman soldiers besieging Uxellodunum in " + blank + " tunnelled into the hillside to divert the spring that supplied the defenders with drinking water.";
-        if (label === "End") return "The " + term + " ended with Caesar’s departure in " + blank + ", by which time formerly independent peoples across Gaul had become subjects of the Roman Republic.";
-        break;
-      case "fr-030":
-        if (label === "Gergovia victory") return term + " defeated Julius Caesar at Gergovia in " + blank + " by using the steep ground above the Roman camps to beat back an assault.";
-        if (label === "Surrender") return term + " surrendered to Julius Caesar at Alesia in " + blank + " after a Gallic relief army failed to break through the outer line of Roman fortifications.";
-        if (label === "Death") return "The Romans held " + term + " captive until " + blank + ", when Julius Caesar displayed the defeated Gallic commander at his triumph in Rome and had him put to death.";
-        break;
-      case "fr-031":
-        if (label === "Date") return "During the " + term + " in " + blank + ", Julius Caesar surrounded the forces of Vercingetorix and built a second line of defences to hold off a Gallic relief army.";
-        break;
-      case "fr-032":
-        if (label === "Gallic council") return "Julius Caesar summoned a council of Gallic peoples in " + blank + " to meet at Lutetia, a settlement of the " + term + " at a crossing of the Seine.";
-        if (label === "Joined revolt") return "The " + term + " joined the revolt against Rome in " + blank + " and faced an army under Titus Labienus, one of Caesar’s commanders, along the Seine.";
-        break;
-      case "fr-033":
-        if (label === "Erected") return "The " + term + " by Aimé Millet went up on Mont Auxois in " + blank + " at the command of Napoleon III, overlooking the site of the Gallic defeat at Alesia.";
-        break;
-      case "fr-034":
-        if (label === "Third Republic") return "The phrase ‘" + term + "’ became familiar to French schoolchildren under the Third Republic, which governed France during " + blank + " and held up Vercingetorix as a model of patriotism.";
-        if (label === "Illustrated text") return "In the schoolbook tradition of ‘" + term + "’, an illustration published in " + blank + " showed French pupils the moment when Vercingetorix threw down his weapons before Julius Caesar.";
-        break;
-      case "fr-035":
-        if (label === "Debut") return "The comic hero " + term + " made his debut on " + blank + " in the first issue of the French magazine Pilote, in an adventure that also introduced Obelix.";
-        break;
-      case "fr-036":
-        if (label === "Coast annexed") return "The Mediterranean province of " + term + " grew out of the annexation of coastal territory in " + blank + " that helped secure the route between Italy and Spain.";
-        if (label === "Caesar’s wars") return "The territory of " + term + " expanded far beyond the Mediterranean coast during the campaigns of " + blank + ", when Julius Caesar defeated a series of Gallic coalitions.";
-        break;
-      case "fr-037":
-        if (label === "Augustus ruled") return "The " + term + " took shape under the emperor Augustus, whose reign spanned " + blank + ", when Rome organised its conquests beyond the Alps into Aquitania, Lugdunensis and Belgica.";
-        break;
-      case "fr-038":
-        if (label === "Colony founded") return "Lucius Munatius Plancus founded the Roman colony of " + term + " in " + blank + " at the meeting of the Rhône and the Saône, on the site of modern Lyon.";
-        if (label === "Altar dedicated") return "Ancient accounts place the dedication of the altar to Rome and Augustus at " + term + " in " + blank + ", on the hill where representatives of the Three Gauls met.";
-        if (label === "Claudius born") return "The future emperor Claudius was born at " + term + " on " + blank + ", the day Suetonius associates with the dedication of the altar to Rome and Augustus.";
-        if (label === "Persecution") return "Christians living in " + term + " suffered persecution in " + blank + " during the reign of Marcus Aurelius, when the city was still a prosperous centre of Roman government.";
-        break;
-      case "fr-039":
-        if (label === "Founded") return "The foundation of " + term + " dates to " + blank + ", when the Aedui began to replace their old capital at Bibracte with a new town under Roman rule.";
-        if (label === "Revolt") return "Julius Sacrovir took control of " + term + " in " + blank + ", hoping that by seizing the pupils in its schools he could win their influential parents over to his revolt.";
-        if (label === "Theatre built") return "The Roman theatre at " + term + " dates to " + blank + ", when builders took advantage of a natural slope east of the town centre to lay out its curved seating.";
-        break;
-      case "fr-040":
-        if (label === "Coast annexed") return "Rome secured the approaches to the Pyrenees by annexing coastal territory in " + blank + ", clearing the way for the construction of the " + term + " across southern Gaul.";
-        if (label === "Road built") return "Construction of the " + term + " began " + blank + ", when Rome also founded the colony of Narbo Martius at a river crossing on the route to Spain.";
-        break;
-      case "fr-041":
-        if (label === "Built") return "Roman engineers probably built the " + term + " during the period " + blank + " to carry water from a spring near Uzès across the Gardon towards Nîmes.";
-        if (label === "World Heritage") return "The " + term + " joined the World Heritage List in " + blank + ", long after water ceased to flow across its three tiers of Roman arches.";
-        break;
-      case "fr-042":
-        if (label === "Arena cleared") return "Of the Roman arenas preserved in " + term + ", the one at Nîmes lost its interior buildings in " + blank + " after centuries of use as a fortress and residential quarter.";
-        break;
-      case "fr-043":
-        if (label === "Avitacum letter") return "In a letter dating to the period " + blank + ", Sidonius Apollinaris invited a friend to visit his " + term + " at Avitacum and described its lakeside dining room.";
-        break;
-      case "fr-044":
-        if (label === "Citizenship") return "The edict that Caracalla issued in " + blank + " gave almost all free " + term + " the legal status that some had previously gained by holding local office.";
-        break;
-      case "fr-045":
-        if (label === "South annexed") return "The establishment of a province in southern Gaul in " + blank + " encouraged " + term + " by bringing Roman soldiers and merchants along the route between Italy and Spain.";
-        if (label === "Caesar’s wars") return "The campaigns of Julius Caesar during " + blank + " extended the reach of " + term + " to communities of northern Gaul that retained many of their older political boundaries.";
-        if (label === "Citizenship") return "One legal milestone in the history of " + term + " came in " + blank + ", when the emperor Caracalla granted Roman citizenship to almost all free inhabitants of the empire.";
-        break;
-      case "fr-046":
-        if (label === "Boatmen’s pillar") return "An important monument of " + term + " dates to the years " + blank + ", when Parisian boatmen dedicated a pillar to Jupiter during the reign of Tiberius.";
-        break;
-      case "fr-047":
-        if (label === "Spread in Gaul") return "After the campaigns of Julius Caesar during " + blank + ", many inhabitants of Gaul learned " + term + " while continuing to speak the languages of their own communities.";
-        if (label === "Strasbourg Oaths") return "The Strasbourg Oaths of " + blank + " preserve an early attempt to write a Romance language of northern Gaul using spelling conventions inherited from " + term + ".";
-        break;
-      case "fr-048":
-        if (label === "Founded") return "The " + term + " began in " + blank + " when troops on the Rhine proclaimed Postumus emperor and his forces seized Cologne from the family of Gallienus.";
-        if (label === "Postumus killed") return "The first ruler of the " + term + " died in " + blank + " when his own troops killed him after he put down a challenge to his rule at Mainz.";
-        if (label === "Defeated") return "The " + term + " came to an end in " + blank + " when Aurelian defeated Tetricus in Gaul after recovering the eastern territories held by Palmyra.";
-        break;
-      case "fr-049":
-        if (label === "Lyon persecution") return term + " comes into view in a letter sent to Asia Minor after the persecution of " + blank + " by survivors from the churches of Lyon and Vienne.";
-        if (label === "Against Heresies") return term + " found a defender in Bishop Irenaeus of Lyon, whose work Against Heresies dates to " + blank + " and appeals to the authority of the apostles.";
-        break;
-      case "fr-050":
-        if (label === "Persecution") return "A letter preserved by Eusebius describes how the " + term + " faced persecution in " + blank + " under Marcus Aurelius, from attacks in the streets to questioning by the governor.";
-        break;
-      case "fr-051":
-        if (label === "Birth") return "The birth of " + term + " at Sabaria in Pannonia dates to " + blank + ", before his childhood in Italy and his service in the Roman army.";
-        if (label === "Became bishop") return "The townspeople who chose " + term + " as their bishop in " + blank + " drew him away from the community of monks he had gathered at Ligugé.";
-        if (label === "Death") return "After a journey to settle a quarrel among the clergy, " + term + " died on " + blank + " at Candes and his tomb later drew pilgrims to Tours.";
-        break;
-      case "fr-052":
-        if (label === "Lyon bishop") return "Among the earliest known " + term + " was Pothinus, who died during the persecution of " + blank + " at Lyon and was succeeded by the priest Irenaeus.";
-        if (label === "Nicaea council") return "The Council of Nicaea in " + blank + " recognised the authority of the bishop of each provincial capital over appointments such as those of the " + term + ".";
-        if (label === "Bourges election") return "Among the " + term + " was Sidonius Apollinaris, whom the citizens of Bourges called upon in " + blank + " to help settle a dispute over their choice of bishop.";
-        break;
-      case "fr-053":
-        if (label === "Began") return "Historians traditionally date the start of the " + term + " to " + blank + ", when Roman soldiers murdered Severus Alexander and opened a succession of short imperial reigns.";
-        if (label === "Valerian taken") return "During the " + term + " the Persian king Shapur captured Valerian in " + blank + ", leaving Gallienus to confront renewed threats along the Rhine.";
-        if (label === "Gaul recovered") return "Aurelian restored imperial rule over Gaul during the " + term + " by defeating Tetricus in " + blank + " at a battle near the town of Châlons.";
-        if (label === "Diocletian") return "The accession of Diocletian in " + blank + " marks the conventional end of the " + term + " and the beginning of a reorganisation of Roman government.";
-        break;
-      case "fr-054":
-        if (label === "Strasbourg") return "Leading troops of the " + term + " near Strasbourg in " + blank + ", Julian defeated the Alamanni and carried the fighting across the Rhine.";
-        if (label === "Paris") return "Soldiers of the " + term + " proclaimed Julian emperor at Paris in " + blank + " after orders to send troops east to fight the Persians provoked opposition.";
-        break;
-      case "fr-055":
-        if (label === "Visigoths") return "After campaigns in Spain, the Visigoths settled in Aquitaine in " + blank + " as " + term + " whose kings could supply fighting men to Roman commanders.";
-        if (label === "Against Attila") return "Among the " + term + " who joined the Roman general Aetius in " + blank + " were the Visigoths under Theodoric, who died fighting the forces of Attila.";
-        break;
-      case "fr-056":
-        if (label === "Settled in Gaul") return "The " + term + " grew from the settlement of a Gothic army in Aquitaine in " + blank + " after Roman commanders recalled the troops from Spain.";
-        if (label === "Vouillé") return "The " + term + " lost much of Aquitaine after the battle of Vouillé in " + blank + ", when Clovis defeated Alaric and the Gothic king died in the fighting.";
-        if (label === "Muslim conquest") return "The Muslim conquest of Spain began in " + blank + " and brought down the " + term + ", whose rulers had once governed from Toulouse in southern Gaul.";
-        break;
-      case "fr-057":
-        if (label === "Resettled") return "After losing their kingdom on the Rhine, the " + term + " received new lands from the Romans in " + blank + " in the district of Sapaudia near Lake Geneva.";
-        if (label === "Conquered") return "The Frankish kings Childebert and Chlotar completed their conquest of the " + term + " in " + blank + ", bringing the Rhône valley under Merovingian rule.";
-        break;
-      case "fr-058":
-        if (label === "Defeated") return "The defeat of " + term + " by Clovis dates to " + blank + ", when the Roman ruler fled from northern Gaul to the Visigothic court in Toulouse.";
-        break;
-      case "fr-059":
-        if (label === "Goths settled") return "One of the kingdoms that emerged during " + term + " grew from the Roman settlement of the Visigoths in " + blank + " in the province of Aquitaine.";
-        if (label === "Aetius killed") return "The Roman general Aetius, a leading figure of " + term + ", was killed in " + blank + " after bringing together an alliance strong enough to face Attila.";
-        if (label === "Provence ceded") return "One of the last Roman concessions during " + term + " came in " + blank + ", when the imperial government ceded its remaining possessions in Provence to the Visigoths.";
-        if (label === "Clovis died") return "By the death of Clovis in " + blank + ", Frankish conquests during " + term + " had brought much of Aquitaine as well as northern territories under Merovingian rule.";
-        break;
-      case "fr-060":
-        if (label === "Citizenship") return "Although Caracalla extended Roman citizenship to almost all free inhabitants in " + blank + ", the " + term + " remained an important unit of local government in Gaul.";
-        break;
-      case "fr-061":
-        if (label === "Salians settled") return "The future emperor Julian reached an agreement with the Salian " + term + " in " + blank + " after they moved into Roman territory west of the Rhine.";
-        if (label === "Clovis died") return "By the time Clovis died in " + blank + ", the " + term + " ruled enough of Gaul for each of his four sons to inherit a substantial kingdom.";
-        break;
-      case "fr-062":
-        if (label === "Birth") return "The birth of " + term + " dates to " + blank + ", when his father Childeric ruled a group of Salian Franks from Tournai in northern Gaul.";
-        if (label === "Accession") return "When " + term + " succeeded his father Childeric in " + blank + ", he inherited a kingdom centred on Tournai in what is now Belgium.";
-        if (label === "Beat Visigoths") return "Victory over the Visigoths at Vouillé in " + blank + " gave " + term + " control of much of Aquitaine and left his rivals a narrow strip along the Mediterranean coast.";
-        if (label === "Death") return "When " + term + " died in Paris on " + blank + ", his four surviving sons divided the lands he had brought together through his conquests in Gaul.";
-        break;
-      case "fr-063":
-        if (label === "Traditional date") return "The traditional date of " + blank + " for the " + term + " at Reims rests on a disputed sequence of events linking the king’s conversion with victory over the Alamanni.";
-        if (label === "Possible date") return "Some historians place the " + term + " as late as Christmas in " + blank + " on the evidence of a letter from Bishop Avitus of Vienne congratulating the king.";
-        break;
-      case "fr-064":
-        if (label === "Orléans council") return "The " + term + " brought bishops into royal government when Clovis summoned them in " + blank + " to a council in the city of Orléans.";
-        break;
-      case "fr-065":
-        if (label === "Clovis acceded") return "Clovis began his reign over the " + term + " in " + blank + " when he succeeded his father Childeric as ruler of the Salian Franks at Tournai.";
-        if (label === "Realm divided") return "After the death of Clovis in " + blank + ", his four sons divided the " + term + " among themselves and sometimes joined forces against their neighbours.";
-        if (label === "Pepin acceded") return "Pepin the Short became the first Carolingian ruler of the " + term + " in " + blank + " when he deposed the last king of the Merovingian dynasty.";
-        if (label === "Treaty of Verdun") return "The Treaty of Verdun in " + blank + " ended a war among the grandsons of Charlemagne by dividing the lands of the " + term + " into three shares.";
-        break;
-      case "fr-066":
-        if (label === "Probable origin") return "The Salian Franks probably first put the " + term + " into writing in " + blank + ", when Clovis was extending his rule across Gaul.";
-        if (label === "Royal dispute") return "When Louis X died in " + blank + ", the claim of his daughter to the French crown raised a question that later lawyers tried to settle by invoking the " + term + ".";
-        break;
-      case "fr-067":
-        if (label === "Clovis succeeds") return "Clovis of the " + term + " succeeded his father Childeric at Tournai in " + blank + " and went on to bring much of Gaul under Frankish rule.";
-        if (label === "First partition") return "Four brothers of the " + term + " shared the Frankish kingdom in " + blank + " after the death of their father Clovis left them his conquests in Gaul.";
-        if (label === "Supplanted") return "Pepin the Short ended the rule of the " + term + " in " + blank + " when he deposed Childeric and took the Frankish crown for himself.";
-        break;
-      case "fr-068":
-        if (label === "Division") return "The " + term + " in " + blank + " gave the Frankish king’s four sons separate courts at Reims, Orléans, Paris and Soissons after their father died.";
-        if (label === "Reunited") return "Chlothar outlived his brothers and in " + blank + " brought the lands they had shared at the " + term + " back under a single ruler.";
-        if (label === "Divided again") return "When Chlothar died in " + blank + ", his four sons shared the Frankish realm much as he and his brothers had done at the " + term + ".";
-        break;
-      case "fr-069":
-        if (label === "Eastern kingdom") return "Sigebert received the eastern lands known as " + term + " in " + blank + " when he and his brothers divided the kingdom of their father Chlothar.";
-        if (label === "Tertry victory") return "Pepin of Herstal led the forces of " + term + " to victory at Tertry in " + blank + ", extending his authority over the western kingdom of Neustria.";
-        break;
-      case "fr-070":
-        if (label === "Birth") return "Born in " + blank + ", probably at Clermont, " + term + " belonged to a prominent family in Gaul that had already supplied the church with several bishops.";
-        if (label === "Bishop") return "When " + term + " became a bishop in " + blank + ", he took charge of a city famous for the shrine of Saint Martin and the miracles attributed to him.";
-        if (label === "Trial") return "An accusation that " + term + " had slandered Queen Fredegund brought the bishop to trial in " + blank + " during the reign of her husband Chilperic.";
-        if (label === "Death") return "The bishop and historian " + term + " died probably on " + blank + " in the city where he had spent years recording the deeds of Frankish kings.";
-        break;
-      case "fr-071":
-        if (label === "Frankish code") return "The Salian Franks probably began writing down their laws in " + blank + ", giving us a record of how the " + term + " owed for a killing varied with social rank.";
-        break;
-      case "fr-072":
-        if (label === "Provence gained") return "The Frankish kings gained a Mediterranean port for " + term + " in " + blank + ", when the Ostrogoths handed over Provence and the harbour of Marseille.";
-        if (label === "Eastern conflict") return "An attack on Frankish merchants at the eastern limits of " + term + " led to a military campaign in " + blank + " against the Slavs under Samo.";
-        break;
-      case "fr-073":
-        if (label === "Founder exiled") return "After the expulsion of Columbanus in " + blank + ", Eustace took charge of " + term + " and continued the work of its Irish founder in eastern Gaul.";
-        break;
-      case "fr-074":
-        if (label === "Birth") return "Born in Leinster in " + blank + ", the Irish monk " + term + " trained at Bangor before crossing the sea to establish religious communities in Gaul.";
-        if (label === "Left Ireland") return "The abbot " + term + " left Ireland in " + blank + " with a company of 12 monks who helped him establish religious communities in Gaul.";
-        if (label === "Expelled") return "The expulsion of " + term + " from Luxeuil in " + blank + " followed disputes with Frankish bishops over the date of Easter and with the king over his conduct.";
-        if (label === "Death") return "The Irish abbot " + term + " died on " + blank + " at Bobbio in Italy, where a gift of land from the Lombard king had allowed him to found a monastery.";
-        break;
-      case "fr-075":
-        if (label === "Birth") return "Born in " + blank + ", " + term + " was a son of the Frankish king Chlothar and began his own reign in the eastern kingdom of Austrasia.";
-        if (label === "Austrasian king") return "Leading families in Austrasia wanted a ruler with a court of his own in their lands, and in " + blank + " the Frankish king sent his son " + term + " to govern them.";
-        if (label === "Frankish king") return "After the death of his father Chlothar in " + blank + ", " + term + " gained the wider Frankish kingship and moved his court west from Austrasia to Paris.";
-        if (label === "Death") return "The Frankish king " + term + " died on " + blank + " and was buried at the abbey of Saint-Denis near Paris, a house he had generously supported.";
-        break;
-      case "fr-076":
-        if (label === "Usual start") return "The period of the " + term + " is usually dated from the death of Dagobert in " + blank + ", when leading nobles governed on behalf of his young sons.";
-        if (label === "Last king ousted") return "Pepin the Short deposed the last of the " + term + " in " + blank + ", sending Childeric to a monastery and founding a new Frankish royal line.";
-        break;
-      case "fr-077":
-        if (label === "Tertry victory") return "Pepin of Herstal, the " + term + " in Austrasia, defeated his western rivals at Tertry in " + blank + " and extended his authority into Neustria.";
-        if (label === "Pepin elected") return "The Franks elected Pepin the Short as king in " + blank + ", giving the " + term + " the royal title to match the power he already held.";
-        break;
-      case "fr-078":
-        if (label === "Birth") return "Born in " + blank + ", " + term + " was a son of Pepin of Herstal who fought for control of the Frankish kingdoms after his father died.";
-        if (label === "Mayor") return "From " + blank + ", " + term + " held the office of mayor of the palace in Austrasia and fought to establish his authority over the other Frankish kingdoms.";
-        if (label === "Tours victory") return "The Franks under " + term + " defeated a Muslim army from Spain in " + blank + " between Poitiers and Tours, strengthening their influence in neighbouring Aquitaine.";
-        if (label === "Death") return "Before his death at Quierzy on " + blank + ", " + term + " arranged for his sons Pepin and Carloman to divide responsibility for governing the Frankish lands.";
-        break;
-      case "fr-079":
-        if (label === "Date") return "Charles Martel led the Franks to victory at the " + term + " in " + blank + " against an army that had marched north from the Umayyad territories in Spain.";
-        break;
-      case "fr-080":
-        if (label === "King of Franks") return "The last Merovingian king " + term + " ruled during the years " + blank + " until Pepin the Short deposed him and took the Frankish crown himself.";
-        if (label === "Death") return "The last Merovingian king " + term + " died in " + blank + " after Pepin the Short had stripped him of his crown and sent him to a monastery.";
-        break;
-      case "fr-081":
-        if (label === "Birth") return "Born in " + blank + ", " + term + " succeeded his father Charles Martel as one of the chief officers of the Frankish kingdom alongside his brother Carloman.";
-        if (label === "Accession") return "The Franks elected " + term + " as their king in " + blank + " after he removed Childeric, the last of the long-haired Merovingian rulers.";
-        if (label === "Papal anointing") return "At Saint-Denis in " + blank + ", Pope Stephen anointed " + term + " and his sons Charles and Carloman while seeking Frankish help against the Lombards in Italy.";
-        if (label === "Death") return "The death of " + term + " at Saint-Denis on " + blank + " left the Frankish kingdom to his two sons, Charles and his younger brother Carloman.";
-        break;
-      case "fr-082":
-        if (label === "Election") return "The election of Pepin the Short as king at Soissons in " + blank + " marked the " + term + " that ended Merovingian rule over the Franks.";
-        if (label === "Sons anointed") return "Pope Stephen strengthened the new dynasty after the " + term + " by anointing Pepin and both his sons in " + blank + " at the abbey of Saint-Denis.";
-        break;
-      case "fr-083":
-        if (label === "First meeting") return "The negotiations that led to the " + term + " began at Ponthion on " + blank + " when Pope Stephen met the Frankish king to seek help against the Lombards.";
-        if (label === "Promise") return "At Quierzy in " + blank + ", the Frankish king made the promise known as the " + term + " to secure territory in Italy for Pope Stephen.";
-        if (label === "Settlement") return "The settlement imposed on the Lombard king Aistulf in " + blank + " gave effect to the " + term + " and helped lay the foundations of the Papal States.";
-        break;
-      case "fr-084":
-        if (label === "Birth") return "The Frankish king " + term + " was born in " + blank + ", one of two sons of Pepin the Short who would inherit their father’s kingdom together.";
-        if (label === "Frankish king") return "After the death of Pepin the Short in " + blank + ", " + term + " became king of the Franks alongside his younger brother Carloman.";
-        if (label === "Emperor") return "Pope Leo placed an imperial crown on the head of " + term + " on " + blank + " in Rome as the assembled Romans acclaimed the Frankish king as emperor.";
-        if (label === "Death") return "The emperor " + term + " died at Aachen on " + blank + " and was buried in the church he had built beside his palace near the hot springs.";
-        break;
-      case "fr-085":
-        if (label === "Pope attacked") return "A violent attack on Pope Leo in Rome in " + blank + " sent him across the Alps to seek Frankish help before the " + term + ".";
-        if (label === "Coronation") return "At the " + term + " on " + blank + ", Pope Leo placed a crown on the Frankish king’s head in Saint Peter’s and the assembled Romans acclaimed him as emperor.";
-        if (label === "East recognises") return "Only in " + blank + ", after years of conflict following the " + term + ", did the emperor in Constantinople recognise his Frankish rival’s imperial title.";
-        break;
-      case "fr-086":
-        if (label === "School reforms") return "Charlemagne called for the establishment of schools in one of his " + term + " in " + blank + " as part of a wider effort to improve the education of the clergy.";
-        if (label === "Envoys’ orders") return "Among the " + term + " issued by Charlemagne in " + blank + " was an order to his envoys to stop counts from letting their relatives escape military service.";
-        break;
-      case "fr-087":
-        if (label === "Inspection rules") return "The emperor Charlemagne issued orders in " + blank + " for the " + term + " to investigate abuses by local officials and bring difficult cases to his attention.";
-        break;
-      case "fr-088":
-        if (label === "Flourished") return "The " + term + " flourished during the years " + blank + " as scholars at court and in monasteries improved the teaching of Latin and copied ancient texts.";
-        if (label === "Schools decree") return "A decree issued by Charlemagne in " + blank + " promoted the " + term + " by calling for schools where boys could learn to read the books of the church.";
-        if (label === "Alcuin at Tours") return "The scholar Alcuin helped spread the " + term + " through his work at Tours during the years " + blank + ", when he headed the abbey of Saint Martin.";
-        break;
-      case "fr-089":
-        if (label === "Example") return "The Gospels of Lothair, copied at Tours in " + blank + ", show how scribes at the abbey of Saint Martin used the clear script known as " + term + ".";
-        break;
-      case "fr-090":
-        if (label === "Assembly") return "Charlemagne called an assembly at " + term + " in " + blank + ", bringing leading figures in his empire to one of his favourite residences near the hot springs.";
-        if (label === "Charlemagne died") return "Charlemagne died at " + term + " on " + blank + " and was buried beside his palace in the octagonal church that still forms the heart of the cathedral.";
-        if (label === "Otto I crowned") return "The coronation of Otto at " + term + " in " + blank + " began a long series of ceremonies in which German kings laid claim to the legacy of Charlemagne.";
-        break;
-      case "fr-091":
-        if (label === "Birth") return "Born at Chasseneuil near Poitiers on " + blank + ", " + term + " became king of Aquitaine as a child and later inherited the Frankish empire.";
-        if (label === "Co-emperor") return "Charlemagne made " + term + " joint emperor at Aachen on " + blank + " after the deaths of two older sons left Louis as heir to the empire.";
-        if (label === "Sole emperor") return "On " + blank + " the death of Charlemagne left " + term + " sole ruler of the empire and free to begin reforms at the imperial court in Aachen.";
-        if (label === "Death") return "When " + term + " died on " + blank + " on the island of Petersau in the Rhine, his surviving sons renewed their struggle for control of the empire.";
-        break;
-      case "fr-092":
-        if (label === "Fontenoy") return "Before exchanging the " + term + ", Charles the Bald and Louis the German defeated their brother Lothar at Fontenoy on " + blank + " in a battle that Nithard witnessed.";
-        if (label === "Oaths sworn") return "Charles the Bald and Louis the German swore the " + term + " on " + blank + " to pledge their support for one another against their elder brother Lothar.";
-        break;
-      case "fr-093":
-        if (label === "Agreed") return "Three grandsons of Charlemagne agreed to the " + term + " in " + blank + ", dividing the empire into western, middle and eastern kingdoms under separate rulers.";
-        break;
-      case "fr-094":
-        if (label === "Partition") return "The division of the Frankish empire at Verdun in " + blank + " gave Charles the Bald control of " + term + ", including Aquitaine and the lands around Paris.";
-        if (label === "Odo elected") return "The leading men of " + term + " elected Odo king in " + blank + " after the count had distinguished himself by defending Paris against a Viking fleet.";
-        if (label === "New dynasty") return "Hugh Capet became king of " + term + " in " + blank + ", beginning a dynasty that would occupy the throne much longer than earlier rivals of the Carolingians.";
-        break;
-      case "fr-095":
-        if (label === "Paris attacked") return "During the " + term + ", a Scandinavian fleet rowed up the Seine to attack Paris in " + blank + ", revealing how vulnerable the inland city was to seaborne raiders.";
-        if (label === "Bridges built") return "To obstruct the passage of ships during the " + term + ", the Franks built bridges in " + blank + " linking the island at the heart of Paris to both riverbanks.";
-        if (label === "Siege begins") return "One of the longest sieges of the " + term + " began on " + blank + " when a large fleet reached the fortified bridges blocking the Seine at Paris.";
-        if (label === "Siege ends") return "In " + blank + " the emperor Charles the Fat paid silver to end the siege of Paris, one of the most sustained attacks of the " + term + ".";
-        break;
-      case "fr-096":
-        if (label === "Agreement") return "Under the " + term + " in " + blank + ", the West Frankish king Charles the Simple recognised Rollo’s control of lands along the lower Seine around Rouen.";
-        break;
-      case "fr-097":
-        if (label === "Birth") return "Born in " + blank + " as the youngest son of Louis the German, " + term + " eventually held kingdoms on both sides of the Rhine.";
-        if (label === "Emperor") return "During his imperial reign of " + blank + ", " + term + " briefly reunited most of Charlemagne’s former lands before a rebellion broke his hold on the eastern kingdom.";
-        if (label === "Deposed") return "A revolt in the eastern Frankish kingdom in " + blank + " brought down " + term + " and transferred power to his nephew Arnulf at the end of a brief imperial reunion.";
-        if (label === "Death") return "The deposed emperor " + term + " died at Neidingen on " + blank + ", shortly after a rebellion in the eastern kingdom had brought his nephew Arnulf to power.";
-        break;
-      case "fr-098":
-        if (label === "Baldwin I") return "Baldwin Iron Arm, the first known " + term + ", ruled during the years " + blank + " after marrying Judith, daughter of the West Frankish king Charles the Bald.";
-        if (label === "Baldwin II") return "Baldwin II held office as " + term + " during the years " + blank + " and extended the influence of the family that his father Baldwin Iron Arm had established.";
-        if (label === "Arnulf I") return "During the years " + blank + " Arnulf I held the title of " + term + " and used his patronage of monasteries to strengthen the position of his dynasty.";
-        break;
-      case "fr-099":
-        if (label === "Birth") return "Born in " + blank + " to Lothar and Emma, " + term + " became the last member of the Carolingian dynasty to rule the western Frankish kingdom.";
-        if (label === "Crowned") return "Lothar had his son " + term + " crowned on " + blank + " to give the boy a public claim to royal authority during his father’s lifetime.";
-        if (label === "Sole king") return "The death of Lothar on " + blank + " left " + term + " as sole ruler of the western Frankish kingdom after several years of shared kingship.";
-        if (label === "Death") return "A hunting accident led to the death of " + term + " on " + blank + " and opened the way for the election of Hugh Capet as king.";
-        break;
-      case "fr-100":
-        if (label === "Western division") return "The Latin word Francia, the source of the modern " + term + ", came to designate the western kingdom that Charles the Bald received in " + blank + " at Verdun.";
-        break;
-    }
-    if (id === "rm-335") {
-      if (label === "Jerusalem taken") return "In the course of " + term + ", Roman forces took Jerusalem in " + blank + " after a three-month siege of the Temple, whose treasure Pompey left untouched according to Josephus.";
-      if (label === "Syria annexed") return "The annexation of Syria in " + blank + " as part of " + term + " deposed Antiochus XIII after rival Seleucid princes proved unable to keep order.";
-      if (label === "Ratified") return "After delays in the Senate, a law passed in " + blank + " during Caesar’s consulship ratified all the decrees of " + term + " at once.";
-    }
-    if (id === "jp-721") {
-      if (label === "Exile government") return "After nationwide protests failed to win freedom from Japanese rule, the " + term + " established a provisional government in exile on " + blank + " in Shanghai.";
-      if (label === "Cairo pledge") return "The Allied pledge at Cairo on " + blank + " promised the " + term + " a free and independent Korea but left the timing open with the words ‘in due course’.";
-    }
-    if (id === "rm-369") {
-      if (label === "Amnesty") return "Two days after the assassination on the " + term + ", the Roman Senate granted Caesar’s killers an amnesty on " + blank + ", before his funeral turned the crowd against them.";
-      if (label === "Funeral") return "At the funeral of Julius Caesar on " + blank + ", the crowd turned against the men who had killed him on the " + term + ", despite the Senate’s amnesty.";
-    }
-    if (id === "ww2-705" && label === "First camps") return "In " + blank + " workers from Grenoble settled on a farm at Ambel, establishing the first camp of the Vercors " + term + " for men resisting forced labour in Germany.";
-    if (id === "jp-721" && label === "Itō shot") return "An Jung-geun struck an early blow for the " + term + " in " + blank + " when he shot Itō Hirobumi, the statesman who had led Japan’s takeover of Korea.";
-    if (id === "jp-061") {
-      if (label === "Era") return "During the " + term + ", conventionally dated to " + blank + ", Japan’s rulers adopted Buddhism, used writing to run the government and sent embassies to China.";
-      if (label === "First temple") return "Craftsmen sent by the Korean kingdom of Baekje helped build Japan’s first Buddhist temple during " + blank + ", around the beginning of the " + term + ".";
-    }
-    if (id === "jp-869" && label === "Peace treaty") return "The peace treaty signed in San Francisco on " + blank + " recognised the need for " + term + " but judged Japan’s resources insufficient, and most Allies waived their claims.";
-    if (id === "us-608") {
-      if (label === "Bureau created") return "On " + blank + " the War Department created a bureau to organise the Black regiments of the Union army that became known as the " + term + ".";
-      if (label === "Equal pay act") return "An act of " + blank + " granted equal pay to the " + term + ", but only men free before the war were owed it from enlistment.";
-    }
-    if (id === "rm-062" && label === "Replaced") return "Caesar’s new calendar replaced the " + term + " on " + blank + ", ending a system under which priests could add a month to lengthen an official’s term.";
-    if (id === "wh-589" && label === "Reached Europe") return "The " + term + " reached eastern Europe in " + blank + ", riding in from the steppe as mounted archers and herders who went on to build a short-lived empire.";
-    if (id === "us-667" && label === "Whose land") return "The Fort Laramie treaty of " + blank + " reserved for the Sioux the very land where Custer’s expedition later found gold and set off the " + term + ".";
-    if (id === "cnh-278" && label === "Heir") return "The warlord Cao Cao named " + term + " his heir in " + blank + " after hesitating between him and his younger brother Cao Zhi, a gifted poet.";
-    if (id === "rm-369" && label === "Caesar killed") return "The " + term + " became synonymous with assassination on " + blank + " when conspirators stabbed Julius Caesar at a Senate meeting in a hall beside Pompey’s theatre.";
-    if (id === "ww2-705" && label === "Vercors crushed") return "German forces crushed the " + term + " in the Vercors in " + blank + ", capturing a resistance cave hospital and killing wounded fighters, doctors and nurses.";
-    if (id === "cnh-770") {
-      if (label === "Chen Wangting") return "A historian traced the origins of " + term + " to Chen Wangting, who lived during " + blank + " and came from Chen Village in the Chinese province of Henan.";
-      if (label === "Simplified form") return "China’s state sports bureau devised a simplified form of " + term + " in " + blank + " so that members of the public could learn the routine.";
-      if (label === "UNESCO list") return "UNESCO added " + term + " to its list of humanity’s intangible cultural heritage on " + blank + ", tracing the practice to Wenxian county in the Chinese province of Henan.";
-    }
-    if (id === "wh-466" && label === "Roman") return "The Roman general Pompey made " + term + " part of a new province in " + blank + ", after the city had passed through Assyrian, Babylonian, Persian and Greek hands.";
-    if (id === "rm-480" && label === "Natural History") return "The Natural History of " + term + " appeared in " + blank + ", a work in 37 books dedicated to Titus that readers copied in full for over a thousand years.";
-    if (id === "us-411" && label === "San Francisco") return prefix.startsWith("nearly")
-      ? "The California gold rush turned San Francisco into a " + term + " that held nearly 25,000 people by the end of " + blank + ", many living in tents or wooden huts."
-      : "By " + blank + " the population of San Francisco, a " + term + " transformed by the California gold rush, had risen from nearly 25,000 to about 36,000.";
-    if (id === "ru-576") {
-      if (label === "Voting (OS)") return "By the Russian calendar, voting in the " + term + " was set for " + blank + ", less than three weeks after the Bolsheviks seized power.";
-      if (label === "Voting (NS)") return "By the Western calendar, voting in the " + term + " was set for " + blank + ", though some districts went to the polls later.";
-    }
-    if (id === "rm-926") {
-      if (label === "Julius Caesar") return "In an early example of Roman " + term + ", Julius Caesar officially became a god in " + blank + ", two years after his murder.";
-      if (label === "Augustus") return "After the funeral of Augustus in " + blank + ", a senator claimed to have seen him rise to heaven, supporting the emperor’s " + term + ".";
-      if (label === "Last on coins") return "The Roman emperor Constantine, who died in " + blank + " after receiving baptism, was the last ruler whose " + term + " was commemorated on coins.";
-    }
-    if (id === "us-638") {
-      if (label === "First opened") return "The first " + term + " opened in Alexandria, Virginia, in " + blank + ", when Union troops took the city and Black women who had taught in secret began teaching openly.";
-      if (label === "Recorded size") return "By " + blank + " the Freedmen’s Bureau counted 122,317 pupils in 2,571 " + term + ", with freed people paying some or all of the costs at over a thousand schools.";
-      if (label === "Bureau aid ended") return "Federal support for " + term + " dwindled as the Freedmen’s Bureau’s school work ended in " + blank + " and southern states set up segregated public schools.";
-    }
-    if (id === "us-921" && label === "Debate ended") return "After 60 working days of debate on the " + term + ", senators voted 71 to 29 on " + blank + " to end the debate, a first for a civil rights bill.";
-    if (id === "ru-897") {
-      if (label === "Decree") return "The decree that launched " + term + " on " + blank + " required illiterate people aged eight to fifty to learn to read and write in Russian or their native language.";
-      if (label === "Commission") return "To run the Soviet literacy campaign known as " + term + ", the education commissariat set up a commission in " + blank + " to oversee schools, train teachers and publish primers.";
-    }
-    if (id === "ru-704") {
-      if (label === "Cosmonaut") return "The Soviet pilot " + term + " served as a cosmonaut during " + blank + ", having been chosen for the first group of twenty and then for the first Vostok flights.";
-      if (label === "Vostok 1") return "On " + blank + " the Soviet pilot " + term + " became the first person to fly in space when he completed a single orbit of Earth aboard Vostok 1.";
-    }
-    if (id === "ru-036") {
-      if (label === "Founded") return "Tradition dates the founding of " + term + " to " + blank + ", when Oleg seized power in Kyiv, a centre of trade along the rivers of eastern Europe.";
-      if (label === "Rurikid polity") return "A study of the Rurikid princes who ruled from Kyiv during " + blank + " avoids the name " + term + " because it imposes modern ideas on a pagan society.";
-      if (label === "Kyiv chronicle") return "A lost chronicle composed in Kyiv in the " + blank + " placed the people of " + term + " in world history as a Christian people with a powerful state.";
-      if (label === "Ended") return "The Mongol siege of Kyiv in " + blank + " is often taken to mark the end of " + term + ", and the Novgorod Chronicle calls it the city’s final calamity.";
-    }
-    if (id === "ww2-903") {
-      if (label === "Purple in use") return "Japan began using the diplomatic cipher machine known as Purple in " + blank + ", providing the main source of the American intelligence codenamed " + term + ".";
-      if (label === "Purple broken") return "A pattern that Genevieve Grotjan spotted in " + blank + " helped American analysts read Japanese diplomatic messages sent in Purple, the main source of intelligence codenamed " + term + ".";
-      if (label === "Atlantic Wall") return "A message intercepted on " + blank + " as part of " + term + " described German positions along the Atlantic Wall and helped Eisenhower’s staff plan the invasion of Normandy.";
-    }
-    if (id === "us-411" && label === "Virginia City") return "The Nevada " + term + " of Virginia City grew so fast on silver and gold that by " + blank + " it and nearby Gold Hill had a combined population of 25,000.";
-    if (id === "wh-309") {
-      if (label === "First inscribed") return "The oldest inscriptions in " + term + " date to " + blank + ", including one on a stone from Tel Dan in Israel that mentions the house of David.";
-      if (label === "Egyptian papyri") return "Egypt’s dry climate preserved papyri written in " + term + " during " + blank + " by a Jewish community at Elephantine, where Greek later replaced the language.";
-      if (label === "Neo-Aramaic") return "Modern forms of " + term + " known as Neo-Aramaic have been spoken since " + blank + " by communities of Christians, Jews and Mandaeans and still have perhaps half a million speakers.";
-    }
-    if (id === "rm-508" && label === "Agrippa's temple") return "Marcus Agrippa built the first " + term + " in Rome during " + blank + ", a period inferred from an inscription naming his third consulship and a report by Cassius Dio.";
-    if (id === "jp-060") {
-      if (label === "Embassies") return "The " + term + " sent embassies to the southern Chinese court during " + blank + ", according to the Song shu, which calls the rulers Zan, Chin, Sei, Ko and Bu.";
-      if (label === "Recorded in") return "The Chinese Song shu recorded the " + term + " in the " + blank + ", naming five rulers who sent envoys from the Japanese archipelago to the southern court.";
-    }
-    if (id === "wh-311") {
-      if (label === "Archaic period") return "The Archaic period of " + term + " spanned roughly " + blank + ", when cities that governed themselves shared a language, gods and sacrifices with their neighbours.";
-      if (label === "Classical period") return "The Classical period of " + term + " spanned " + blank + ", encompassing the democracy of Athens and ending with the death of Alexander the Great.";
-      if (label === "Hellenistic") return "In the Hellenistic period of " + term + ", dated to " + blank + ", cities continued to exist under royal dynasties such as the Ptolemies and Seleucids.";
-    }
-    if (id === "wh-352") {
-      if (label === "Start") return "The " + term + " began in " + blank + " when gladiators escaped from a training school at Capua armed with kitchen knives and spits.";
-      if (label === "End") return "Spartacus died in the last battle of the " + term + " in " + blank + ", after which the Romans crucified thousands of captives along the road from Capua to Rome.";
-    }
-    if (id === "wh-764") {
-      if (label === "Drafted") return "Four lawyers drafted the " + term + " during " + blank + ", seeking a single set of civil laws for regions that had followed different legal traditions.";
-      if (label === "Promulgated") return "France promulgated the " + term + " on " + blank + ", giving the country a single set of written civil laws governing people, property and contracts.";
-    }
-    if (id === "wh-884") {
-      if (label === "Hague ban") return "The Hague agreement of " + blank + " restricted " + term + " by forbidding shells designed solely to spread choking gas among the opposing troops.";
-      if (label === "First big attack") return "The first large attack with deadly gas in modern " + term + " came on " + blank + " near Ypres, where German troops opened thousands of chlorine cylinders.";
-      if (label === "Geneva Protocol") return "The Geneva Protocol of " + blank + " restricted " + term + " by banning the use of gas in war, a weapon that had killed soldiers in the trenches.";
-    }
-    if (id === "wh-947") {
-      if (label === "Early use") return "Mrs Philip Snowden used the expression " + term + " in " + blank + " in an account of a Labour and trade union delegation’s journey to Russia.";
-      if (label === "Fulton speech") return "Winston Churchill made the phrase " + term + " famous in a speech on " + blank + " at Westminster College in Fulton, Missouri, where President Truman introduced him.";
-      if (label === "Berlin wired") return "Barbed wire divided Berlin on " + blank + ", turning the border between the two parts of the city into a physical barrier along the " + term + ".";
-      if (label === "Hungary opened") return "Hungary opened a gap in the " + term + " on " + blank + " by taking down the barbed wire that had helped to divide Europe into two blocs.";
-    }
-    if (id === "ru-391" && label === "End") return "The " + term + " ended on " + blank + " by the Gregorian calendar, when Russia and Sweden signed the peace at Fredrikshamn, now the Finnish town of Hamina.";
-    if (id === "ru-731") {
-      if (label === "Prices freed") return "As part of the " + term + ", the Russian government lifted price controls on " + blank + " for about 90% of final goods and services.";
-      if (label === "Gaidar in office") return "Yegor Gaidar served in the Russian government during " + blank + ", the period in which he launched the " + term + " to dismantle Soviet economic controls.";
-    }
-    if (id === "ko-780") {
-      if (label === "Start") return "The " + term + " began on " + blank + " as United Nations troops withdrew by sea from northeastern Korea and thousands of civilians followed them to the harbour.";
-      if (label === "End") return "The last ships of the " + term + " sailed on " + blank + " after naval guns helped to protect the troops defending the perimeter around the harbour.";
-    }
-    if (id === "us-971") {
-      if (label === "Break-in") return "The break-in that set off the " + term + " took place on " + blank + ", when police found five men carrying bugging equipment in Democratic National Committee offices.";
-      if (label === "Tapes ruling") return "The Supreme Court ruled unanimously on " + blank + " that President Nixon had to turn over recordings sought by investigators in the " + term + ".";
-      if (label === "Nixon resigned") return "Richard Nixon resigned on " + blank + " during the " + term + " after a recording revealed that he had agreed to use the CIA to block the FBI investigation.";
-    }
-    if (id === "in-469" && label === "Sikh Guru") return "The tenure of " + term + " as the tenth and last human Guru of the Sikhs spanned " + blank + ", during which he founded the Khalsa.";
-    if (id === "in-658" && label === "Congress chief") return "The Bengali nationalist " + term + " served as president of the Indian National Congress during " + blank + " before a break with Gandhi’s supporters pushed him out.";
-    if (id === "gr-822") {
-      if (label === "Birth") return "The mathematician " + term + " is said to have been born during " + blank + " at Perga in southern Turkey, when Ptolemy III ruled Egypt.";
-      if (label === "Active") return "The Greek mathematician " + term + " worked in the " + blank + ", studying the curves made by cutting a cone in his eight books on conics.";
-    }
-    if (id === "jp-766" && label === "Fight to the end") return "The " + term + " adopted a policy on " + blank + " in the emperor’s presence that called on the whole Japanese nation to fight to the end.";
-    if (id === "gr-006" && label === "New palaces") return "The New Palace phase of " + term + " spanned " + blank + ", when rebuilt palaces on Crete helped extend the island’s influence across the Aegean.";
-    if (id === "wh-737" && label === "Losses in 1892") return "The French invasion of the " + term + " in " + blank + " cost an estimated 2,000 to 4,000 Dahomean soldiers their lives in seven weeks of fighting.";
-    if (id === "ru-098" && label === "Date") return "The Mongol " + term + " lasted through the period " + blank + ", ending in the fall of the city that housed the metropolitan of all Rus’.";
-    if (id === "wh-838" && label === "Delhi stormed") return "British forces stormed Delhi on " + blank + " during the " + term + " and later exiled Bahadur Shah Zafar, the last Mughal emperor, to Burma.";
-    if (id === "wh-940") {
-      if (label === "Hiroshima bombed") return "The first of the " + term + " took place on " + blank + ", when the United States dropped a uranium bomb on Hiroshima.";
-      if (label === "Nagasaki bombed") return "The second of the " + term + " took place on " + blank + ", when cloud obscured Kokura and the American crew dropped its plutonium bomb on Nagasaki.";
-    }
-    if (id === "ww2-373" && label === "Gustloff sunk") return "The Wilhelm Gustloff sank on " + blank + " during the " + term + ", one of about 80 ships lost as civilians fled the Soviet advance.";
-    if (id === "ww2-455") {
-      if (label === "Moulmein taken") return "Advancing from Siam in the opening phase of the " + term + ", the 55th Division of the Japanese 15th Army took Moulmein on " + blank + " after crossing the frontier.";
-      if (label === "Mandalay taken") return "The Japanese 15th Army entered Mandalay on " + blank + " during the " + term + ", shortly after taking Lashio and cutting the Burma Road.";
-    }
-    if (id === "ww2-681" && label === "Rebuilding began") return "Reconstruction after the " + term + " began in " + blank + " near Prague, where German police and SS men had destroyed a Czech mining village in reprisal for Heydrich’s assassination.";
-    if (id === "ww2-687" && label === "Into action") return "The " + term + " went into action on the Eastern Front in " + blank + ", with volunteers from northern and western Europe fighting alongside German soldiers.";
-    if (id === "ww2-787" && label === "DP camps closed") return "By " + blank + " most of the camps that had housed Jewish " + term + " as displaced persons in Germany, Austria and Italy had closed.";
-    if (id === "ko-135" && label === "Term proposed") return "Yu Deuk-gong first argued for the " + term + " in " + blank + " in a preface that criticised Goryeo for neglecting to write the history of Balhae.";
-    if (id === "us-432" && label === "Written") return "Sarah Grimké wrote the 15 public " + term + " during " + blank + ", addressing the rights and condition of women in a series first printed in a newspaper.";
-    if (id === "us-496" && label === "Gabriel hanged") return "The leader of " + term + " was hanged in Richmond on " + blank + " after an enslaved crewman gave him away following his escape by ship to Norfolk.";
-    if (id === "us-804" && label === "Name spread") return "The name " + term + " caught on after Franklin Roosevelt used it in a radio address on " + blank + " to describe the rush of events early in his presidency.";
-    if (id === "ru-581" && label === "Mirbach killed") return "The assassination of Count Mirbach, the German ambassador, on " + blank + " set off the " + term + " in Moscow, an armed revolt by the Left Socialist-Revolutionaries.";
-    if (id === "ru-706" && label === "Anadyr approved") return "Moscow approved Operation Anadyr on " + blank + " before the " + term + ", intending to deter an American invasion of Cuba by stationing Soviet missiles there.";
-    if (id === "ru-724" && label === "Ceaușescu killed") return "During the Eastern European " + term + " that brought down communist governments, Nicolae Ceaușescu and his wife were executed on " + blank + " after a hasty trial in Romania.";
-    if (id === "ko-216" && label === "Goguryeo falls") return "Silla and Tang China brought down Goguryeo in " + blank + " during the " + term + ", having already defeated the kingdom of Baekje together.";
-    if (id === "in-662") {
-      if (label === "Leaders arrested") return "The government arrested Gandhi and other Congress leaders on " + blank + " at the start of the " + term + ", shortly after he urged his listeners to act as free people.";
-      if (label === "Gandhi released") return "After his arrest during the " + term + ", Gandhi remained a prisoner at the Aga Khan Palace in Poona until " + blank + " when the authorities released him.";
-    }
-    if (id === "in-682" && label === "Dominions formed") return "The " + term + " created the two independent dominions of India and Pakistan on " + blank + ", dividing the provinces of Bengal and Punjab between them.";
-    if (id === "jp-959" && label === "Kangien opened") return "The opening of Kangien in Kyushu in " + blank + " helped spread " + term + " beyond the samurai, drawing more than 4,800 students from almost every province over its lifetime.";
-    if (id === "ko-801" && label === "In power") return "The " + term + " grew during Kim Il-sung’s rule in " + blank + ", as he removed rivals who could challenge his account of how Korea won its independence.";
-    if (id === "wh-147") {
-      if (label === "Flourished") return "The " + term + " flourished during " + blank + " along the middle Yellow River in northern China, with more than 3,000 sites in Henan alone.";
-      if (label === "First dug") return "The geologist Johan Gunnar Andersson excavated the site that gave the " + term + " its name in " + blank + " at Yangshao in western Henan.";
-    }
-    if (id === "wh-334") {
-      if (label === "Wider view") return "One broader definition places the " + term + " in " + blank + ", from Alexander’s invasion of Persia to the defeat of Antony and Cleopatra at Actium.";
-      if (label === "Usual dates") return "Historians conventionally date the " + term + " to " + blank + ", from the death of Alexander the Great to that of Cleopatra VII of Egypt.";
-    }
-    if (id === "wh-812") {
-      if (label === "Began") return "The " + term + " began on " + blank + " when Confederate guns opened fire on Fort Sumter in South Carolina, prompting four more states to join the Confederacy.";
-      if (label === "Lee surrenders") return "Robert E Lee surrendered at Appomattox Court House in Virginia on " + blank + ", usually taken as the end of the " + term + " despite weeks of further fighting.";
-      if (label === "Slavery ended") return "After the " + term + ", the United States ratified the 13th Amendment on " + blank + ", abolishing slavery except as a punishment for crime.";
-    }
-    if (id === "bio-109") {
-      if (label === "First culture") return "The first successful experiment in " + term + " took place in " + blank + ", when researchers kept frog embryo cells alive in body fluid to study how nerve fibres grow.";
-      if (label === "HeLa line") return "Human " + term + " became more reliable in " + blank + " when tumour cells from Henrietta Lacks kept dividing in the laboratory and became the HeLa line.";
-    }
-    if (id === "astro-475" && label === "Pulses resolved") return "A high-speed recording of " + term + " made on " + blank + " revealed that its signal consisted of short pulses spaced about 1.34 seconds apart.";
-    if (id === "rm-289" && label === "Later uses" && hint) {
-      const opponent = hint.startsWith("date 1") ? "Saturninus" : hint.startsWith("date 2") ? "Catiline" : "Julius Caesar";
-      return "The Roman Senate invoked the " + term + " against " + opponent + " in " + blank + ", using its strongest emergency measure against someone it regarded as an enemy at home.";
-    }
-    if (id === "ru-077" && label === "Mayor killed") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of two recorded occasions when Novgorod’s " + term + " acted against a mayor came in " + blank + ", when the officeholder faced execution or proscription.";
-    if (id === "ru-373" && label === "New charters") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two new charters granted to the " + term + " came in " + blank + " and renewed its privileges in Russia’s Alaskan colonies.";
-    if (id === "ru-742" && label === "Ukraine cut-offs") return hint?.startsWith("date 1")
-      ? "A dispute over gas prices between " + term + " and Ukraine in " + blank + " reduced supplies to Central and Western Europe and raised doubts over Russia’s reliability."
-      : "In " + blank + " a dispute between " + term + " and Ukraine stopped gas deliveries to 18 European countries, leaving many people in the Balkans without heating.";
-    if (id === "ru-897" && label === "Census") return hint?.startsWith("date 1")
-      ? "During the Soviet literacy campaign known as " + term + ", the census of " + blank + " found that 76.3% of town dwellers could read, compared with 45.2% of rural residents."
-      : "Despite claims that " + term + " had made literacy nearly universal, the Soviet census of " + blank + " found that just 66% of women could read.";
-    if (id === "ru-969" && label === "Bell tower") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two dates given for the bell tower at the " + term + " is " + blank + ", alongside two wooden churches on an island in Lake Onega.";
-    if (id === "in-472" && label === "Bernier writes") return "François Bernier described the pressures behind the " + term + " in " + (hint?.startsWith("date 1") ? "the years " : "the ") + blank + ", explaining why officials squeezed peasants for money before their assignments expired.";
-    if (id === "wh-876" && label === "Allied attacks") return "The final Allied attacks on the " + term + " spanned " + blank + ", from the French-led attack that turned the tide to the armistice that ended the fighting.";
-    if (id === "us-566" && label === "First delay") return "During the " + term + ", McClellan spent the period " + blank + " besieging Yorktown, where Magruder marched his Confederate troops about to make his force look larger.";
-    if (id === "rm-577" && label === "Church council") return "At the Council of Nicaea in " + blank + ", the emperor " + term + " used his influence to persuade the assembled church leaders to agree on a creed.";
-    if (id === "ww2-363") {
-      if (label === "Bomb explodes") return "In the " + term + ", Stauffenberg’s bomb exploded on " + blank + " inside a briefing hut at the Wolf’s Lair, leaving the intended victim only lightly injured.";
-      if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
-      if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
-    }
-    // The party was founded and renamed. The card's term is the ideology.
-    if (id === "ww2-043") {
-      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in Munich on " + blank + ", several months before Adolf Hitler joined it.";
-      if (label === "Hitler joins") return "In " + blank + ", Adolf Hitler joined the German Workers’ Party, a small antisemitic group in Munich that gave rise to " + term + ".";
-      if (label === "Renamed") return "At a meeting of 2,000 people on " + blank + ", the German Workers’ Party, from which " + term + " grew, adopted the name National Socialist German Workers’ Party.";
-      if (label === "Programme") return "The Nazi Party’s 25-point programme, published in " + blank + ", reflected the antisemitism of " + term + " in its demand that Jews be denied German citizenship.";
-    }
-    if (id === "ww2-046" && label === "Party banned") return "The ban on the Nazi Party during the years " + blank + " followed the failure of the " + term + ", Hitler’s attempt to seize power in Bavaria.";
-    if (id === "us-375" && label === "Party formed") return "Opponents of the Freemasons formed the " + term + " in " + blank + " after a convention in the town of LeRoy in New York State.";
-    if (id === "ww2-028") {
-      if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
-      if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
-      if (label === "Parliament") return "The Italian parliament elected during the " + term + " sat during " + blank + " after the first election in which Italians voted under proportional representation.";
-    }
-    if (id === "ww2-191") {
-      if (label === "Began") return "The " + term + " began on " + blank + " as the German offensive drove millions of French, Belgian and Dutch civilians onto the roads of France.";
-      if (label === "Armistice") return "The armistice signed on " + blank + " required the French government to arrange the return of people displaced by the " + term + " to the occupied zone.";
-    }
-    if (id === "wh-659") {
-      if (label === "Gama sails") return "Vasco da Gama sailed from Lisbon on " + blank + " to find a way to India by the " + term + ", swinging far out into the Atlantic.";
-      if (label === "Off Calicut") return "After rounding the southern tip of Africa on the " + term + ", Vasco da Gama anchored off Calicut on " + blank + " on the west coast of India.";
-      if (label === "Losses") return "By " + blank + " the Portuguese had lost 237 ships in 1,930 voyages along the " + term + " around southern Africa to the monsoon seas.";
-    }
-    if (id === "cnh-826" && label === "Exam standard") return "During " + blank + " generations of future officials studied " + term + " through Zhu Xi’s reading of the classics, the standard for the state examinations.";
-    if (id === "us-943" && label === "Re-elected") return "The election of " + blank + " extended the " + term + " for a second term after a landslide victory by 520 electoral votes to 17.";
-    if (id === "wh-062") {
-      if (label === "Oldest found") return "Some of the oldest known " + term + " date back at least " + blank + " and come from Bizmoune Cave in Morocco, where researchers found 33 of them.";
-      if (label === "String marks") return "The " + term + " from Qafzeh in Israel date to " + blank + " and bear traces of ochre and marks left by a string through their holes.";
-      if (label === "Grave ornament") return "Among the earliest uses of " + term + " as grave ornaments is a cone shell found beside an infant buried " + blank + " at Border Cave in southern Africa.";
-    }
-    if (id === "ww2-413" && label === "Gas used, Shanxi") return "During the " + term + " campaign in North China, a Japanese brigade used mustard gas for eight days in " + blank + " against Communist forces in Shanxi.";
-    if (id === "us-246" && label === "Struck out") return "During the debates of " + blank + " Congress struck Jefferson’s charge against the king over the Atlantic slave trade from the " + term + ".";
-    if (id === "us-070" && label === "Grand River") return "Governor Frederick Haldimand granted land to " + term + " and Britain’s other Native allies on " + blank + " in a strip along both sides of the Grand River.";
-    if (id === "in-666" && label === "Left for Bihar") return "After the " + term + ", Gandhi left his camp at Haimchar on " + blank + " to help victims of the attacks on Muslims in Bihar.";
-    if (id === "wh-015" && label === "In use") return "Archaeologists trace the use of " + term + " over the span " + blank + ", from the earliest flaked stones in Kenya to modern experiments in making stone tools.";
-    if (id === "wh-836" && label === "Date") return "At the " + term + " on " + blank + ", near the village of Palashi north of Calcutta, Clive’s force of about 3,000 men faced an army many times its size.";
-    if (id === "ps-001") {
-      if (label === "As a science") return "In the " + blank + ", " + term + " gained recognition as an independent academic discipline, taking up questions about the mind that philosophers had long studied.";
-      if (label === "First institute") return "In " + blank + ", Wilhelm Wundt founded the world’s first institute for experimental " + term + " in Leipzig, four years after he began lecturing there.";
-    }
-    // An “As …” caption can date a career, a publication or even the first use of a name.
-    if (id === "gr-654") {
-      if (label === "As painter") return "During " + blank + ", " + term + " worked as a red-figure vase painter in Athens, where he painted a mixing bowl showing Herakles strangling the giant Antaios.";
-      if (label === "Sarpedon bowl") return "On a mixing bowl dating to " + blank + ", the Athenian vase painter " + term + " depicted Sleep and Death lifting the body of Sarpedon as the god Hermes watched.";
-      if (label === "As potter") return "After his career as a vase painter, " + term + " ran a pottery workshop in Athens during " + blank + ", signing cups decorated by younger artists.";
-    }
-    if (id === "cnh-286" && label === "As a god") return "In " + blank + ", the Ming court granted the rank of emperor to " + term + ", a general whom people across China worshipped as a god.";
-    if (id === "cnh-300" && label === "As a group") return "The earliest surviving texts to name the " + term + " date from the " + blank + ", although scholars doubt that the seven writers ever met as a group.";
-    if (id === "us-300" && label === "As a book") return "In " + blank + ", all 85 essays in the " + term + " were collected in two volumes titled The Federalist after most had appeared in newspapers.";
-    if (id === "us-523" && label === "As a book") return "On " + blank + ", a Boston publisher issued Harriet Beecher Stowe’s " + term + " in two volumes before the last instalment appeared in The National Era.";
-    if (id === "us-964" && label === "As a book") return "After appearing in three parts in The New Yorker, Rachel Carson’s " + term + " came out as a book on " + blank + ", warning readers about the dangers of pesticides.";
-    if (id === "eg-483" && label === "As pharaohs") return "Rulers from the " + term + " reigned as pharaohs of Egypt during " + blank + ", the period usually assigned to Egypt’s 25th Dynasty.";
-    if (id === "eg-532" && label === "As pharaoh") return "After defeating Psamtik III at Pelusium, the Persian king " + term + " ruled Egypt as pharaoh during " + blank + ", founding its 27th Dynasty.";
-    if (id === "wh-261" && label === "In China") return "The horse-drawn " + term + " first appeared in China in " + blank + ", arriving from the northern steppes towards the end of the Shang dynasty.";
-    if (id === "wh-261" && label === "Earliest") return "The earliest firm evidence for the " + term + " comes from Sintashta graves dating to " + blank + ", where archaeologists found traces of spoked wheels alongside pairs of horses.";
-    if (id === "in-875") {
-      if (label === "Anti-nautch") return "In " + blank + ", Christian missionaries in Madras began a campaign against temple and court dancing, including the dances a " + term + " performed before a deity.";
-      if (label === "Madras ban") return "A law passed in Madras in " + blank + " made it illegal to dedicate a girl to the service of a Hindu temple as a " + term + " dancer.";
-    }
-    if (id === "cnh-009" && label === "Classic telling") return "In " + blank + ", Sima Qian described the Yellow Emperor’s victory over Chiyou at the " + term + " in the first chapter of his Shiji.";
-    if (id === "gr-780") {
-      if (label === "Founding") return "In " + blank + ", Seleucus I founded " + term + " on the banks of the Orontes in northern Syria and settled it with people from nearby Antigonia.";
-      if (label === "Capital") return "By " + blank + ", " + term + " was the capital of the Seleucid empire, home to the royal court and the largest mint in the kingdom.";
-      if (label === "Roman rule") return "When the Roman general Pompey took control of Syria in " + blank + ", the Greek city of " + term + " became the capital of the new province.";
-    }
-    if (id === "ru-340" && label === "Coup") return "On " + blank + " by the Julian calendar, the guards of Saint Petersburg staged the " + term + " that replaced Emperor Peter III with his wife Catherine II.";
-    if (id === "ru-340" && label === "Gregorian") return "On " + blank + " by the Gregorian calendar, guards in Saint Petersburg overthrew Peter III in the " + term + " that brought Catherine II to the throne.";
-    if (id === "jp-956" && label === "Inoue lectures") return "In lectures published during " + blank + ", the Buddhist philosopher Inoue Enryō examined more than 400 mysteries and helped popularise the word " + term + " in Japan.";
-    if (id === "jp-358" && label === "Counted") return "In " + blank + ", Alessandro Valignano estimated that the " + term + " numbered 150,000 in Japan, roughly a quarter of all the Christians in Asia.";
-    if (id === "jp-358" && label === "At the ban") return "When the Tokugawa government banned Christianity in " + blank + ", Japan had nearly 300,000 " + term + ", many of whom continued to practise their faith in secret.";
-    if (id === "jp-358" && label === "Claimed") return "By the time Francis Xavier left Japan in " + blank + ", the Jesuits claimed that the " + term + ", Japan’s converts to Catholicism, numbered 1,000.";
-    if (id === "wh-738") {
-      if (label === "Denkyira beaten") return "Dutch reports date Osei Tutu’s victory over Denkyira at Feyiase to " + blank + ", a turning point in the rise of the " + term + " in present-day Ghana.";
-      if (label === "Governor slain") return "In " + blank + ", the army of the " + term + " killed the British governor Sir Charles MacCarthy, two years before its defeat at Dodowa.";
-      if (label === "Palace burned") return "British troops burned the royal palace of the " + term + " in " + blank + " after taking Kumasi during the war over the port of Elmina.";
-    }
-    if (id === "rm-246" && label === "Date") return "The " + term + " in " + blank + " ended the Greek campaign of Antiochus III at the pass where Leonidas and his Spartans had faced the Persians.";
-    if (id === "rm-261") {
-      if (label === "First landing") return "The " + term + " began in " + blank + " when Gnaeus Scipio landed at Emporium during the war against Hannibal and secured the coast as far as the Ebro.";
-      if (label === "Two provinces") return "During the " + term + ", two praetors drew lots in " + blank + " to decide who would govern Hispania Citerior and who would govern Hispania Ulterior.";
-      if (label === "Numantia fell") return "During the " + term + ", Scipio Aemilianus forced Numantia to surrender in " + blank + " by cutting off the food supply to the town.";
-      if (label === "Cantabrian wars") return "The Cantabrian Wars of " + blank + " completed the " + term + " by bringing the northern mountains under Roman rule in campaigns led in part by Augustus.";
-    }
-    if (id === "rm-629" && label === "Checked Attila") return "When Attila invaded Gaul in " + blank + ", " + term + " joined forces with the Visigoths to face the Huns on the Catalaunian Plains.";
-    if (id === "gr-849" && label === "First treaty") return "Under the first treaty of the " + term + ", signed in " + blank + ", Queen Teuta agreed to pay tribute to Rome and give up most of Illyria.";
-    if (id === "astro-569" && label === "Detected") return "On " + blank + ", the Big Ear radio telescope in Ohio picked up the " + term.replace("Wow!", "“Wow!”") + ", a burst of radio emission that lasted about 72 seconds.";
-    if (id === "ps-278" && label === "Operation") return "To control his epileptic seizures, " + term + " underwent an operation on " + blank + " that left him unable to form new memories of facts and events.";
-    if (id === "jp-583" && label === "Six-year course") return "Under the school system created by the " + term + ", the Japanese government decided in " + blank + " to extend compulsory schooling from four years to six.";
-    if (id === "ps-064" && label === "Chomsky's review") return "Noam Chomsky challenged " + term + " in a review published in " + blank + ", arguing that reinforcement could not explain how children learn language.";
-    if (id === "gr-111" && label === "Low point") return `One estimate puts the population of Greece at just 250,000 to 350,000 in ${blank} during the ${term}, roughly half the number under the Mycenaean palaces.`;
-    if (id === "us-062" && label === "Debt bondage ban") return `Forced labour linked to the ${term} persisted in New Mexico under American rule until ${blank} when the United States Congress outlawed debt bondage there.`;
-    if (id === "wh-518" && label === "Agincourt") return `Henry V won the battle of Agincourt in ${blank} during the ${term}, taking advantage of civil war in France before going on to conquer Normandy.`;
-    if (id === "ru-016" && label === "Broken by Rus'") return `According to a Rus’ chronicler, Sviatoslav defeated the ${term} and their khagan in ${blank} and captured their town of Belaya Vezha.`;
-    if (id === "cnh-651" && label === "Famine") return `The ${term} struck Henan during ${blank}, when drought, locusts and grain levies by rival armies drove millions of people from their homes.`;
-    if (id === "ww2-179") {
-      if (label === "Birth") return `The German field marshal ${term} was born Fritz Erich von Lewinski in Berlin on ${blank} and was adopted by his aunt and her husband.`;
-      if (label === "Imprisoned") return `A British military court in Hamburg sentenced ${term} to 18 years for war crimes, but he served only the period ${blank} before his release.`;
-      if (label === "Death") return `The German field marshal ${term}, who commanded an army in Crimea and army groups in southern Russia, died on ${blank} at the age of 85.`;
-    }
-    if (id === "ww2-349") {
-      if (label === "Field Regulations") return `The Red Army’s Provisional Field Regulations of ${blank} set out a principle of the ${term}, striking enemy forces at every level simultaneously.`;
-      if (label === "Purges begin") return `The purges of the Red Army began in ${blank} and nearly wiped out the Soviet theory of the ${term} by killing many of its architects.`;
-      if (label === "In Belorussia") return `Soviet forces put the ${term} into practice in Belorussia during ${blank}, encircling German troops at Minsk in their offensive against Army Group Centre.`;
-    }
-    if (id === "ru-138" && label === "Reigned") return `The reign of ${term} spanned ${blank}, when Moscow won its first field victories over the Horde, most famously against Mamai at Kulikovo.`;
-    if (id === "ww2-731" && label === "Mass murder") return `The mass murder of European Jews by Nazi Germany and its allies took place during ${blank}, the deadliest phase of the ${term}, known in Hebrew as the Shoah.`;
-    if (id === "ru-234") {
-      if (label === "Start") return `The ${term} began in ${blank} when King Sigismund used Tsar Vasily Shuisky’s alliance with Sweden as a reason to intervene in Russia.`;
-      if (label === "End") return `The Truce of Deulino ended the ${term} in ${blank}, leaving Smolensk and other captured towns in the hands of the Polish–Lithuanian Commonwealth.`;
-    }
-    if (id === "us-446" && label === "First captives") return `The first recorded captives in the history of ${term} were 22 Africans landed on Manhattan on ${blank} by a Dutch West India Company ship.`;
-    if (id === "us-670" && label === "Ended by") return `The drought of the ${blank} discredited the belief that ${term} as crops failed and settlers abandoned parts of the High Plains.`;
-    if (id === "us-700") {
-      if (label === "Took its name") return `Nine Philadelphia garment cutters chose the name ${term} on ${blank} for their secret society, hoping to keep employers from punishing members.`;
-      if (label === "Peak") return `Reported membership of the ${term} reached its peak in ${blank}, when successful railway strikes and hopes of a shorter working day drew more than 700,000 members.`;
-    }
-    if (id === "ru-420" && label === "Decembrists") return `The first years of Decembrist imprisonment in the ${term} spanned ${blank}, from the commutation of death sentences to the transfer from Chita prison.`;
-    if (id === "us-920" && label === "Federal trial") return `In the federal trial over the ${term}, a jury convicted seven men on ${blank} of conspiring to violate the civil rights of the victims.`;
-    if (id === "us-936") {
-      if (label === "First big march") return `The first large march expressing ${term} took place in Washington on ${blank} at the call of Students for a Democratic Society.`;
-      if (label === "Majority view") return `A Gallup poll in ${blank} showed that ${term} had become the majority view, with 53% of respondents calling the war a mistake.`;
-      if (label === "Student strike") return `The student strike of ${blank} spread ${term} across American colleges and universities, with students at 883 campuses taking part by one count.`;
-    }
-    if (id === "us-958" && label === "Office seized") return `Protesters in the ${term} reached Washington on the Trail of Broken Treaties and seized the Bureau of Indian Affairs on ${blank}, holding it for a week.`;
-    if (id === "us-984" && label === "Prisoners") return `During the American ${term}, drug offences accounted for 45% of federal prisoners in ${blank}, compared with 13% of state prisoners a year earlier.`;
-    if (id === "us-987") {
-      if (label === "Budget") return `An economic expansion during the ${term} helped the federal government run budget surpluses in ${blank}, four consecutive years in which revenue exceeded spending.`;
-      if (label === "Impeached") return `On ${blank} the House voted to impeach the president for perjury and obstruction of justice, setting up a Senate trial during the ${term}.`;
-    }
-    if (id === "ru-749") {
-      if (label === "First imposed") return `In ${blank} the European Union and the United States first imposed ${term} over the annexation of Crimea, freezing assets and restricting travel.`;
-      if (label === "Oil price cap") return `The price cap on Russian crude oil took effect on ${blank} as part of the ${term} aimed at weakening Moscow’s ability to finance the war.`;
-    }
-    if (id === "ru-882" && label === "First revision") return `Officials compiled the first Russian ${term} during ${blank}, recording a corrected total of 5,710,715 male souls for purposes of taxation.`;
-    if (id === "ru-913") {
-      if (label === "First groups") return `Jewish intellectuals and artisans in Białystok formed the first groups of ${term} inside the empire in ${blank} with the aim of abolishing the state.`;
-      if (label === "Peak") return `At the peak of ${term} in ${blank}, the movement counted 255 groups in 180 towns, with strong support among shoemakers, tailors and other craftsmen.`;
-      if (label === "Moscow raid") return `The Cheka raided Moscow mansions on ${blank} in an attack on armed groups that had made the city a centre of ${term}.`;
-      if (label === "Mass arrests") return `A Bolshevik circular issued in ${blank} after the Kronstadt rising set off mass arrests of supporters of every branch of ${term}.`;
-    }
-    if (id === "in-447" && label === "Reigned") return `The reign of ${term} as the fifth Mughal emperor spanned ${blank} and ended when his son Aurangzeb removed him from power.`;
-    if (id === "in-481" && label === "Panipat") return `At Panipat on ${blank}, ${term} destroyed the Maratha army in a battle that left nearly 40,000 prisoners by one eyewitness account.`;
-    if (id === "in-573" && label === "Gift to Britain") return `India helped Britain with the cost of the war in ${blank} by giving £100 million, in addition to the overseas service of the ${term}.`;
-    if (id === "jp-667") {
-      if (label === "Socialist League") return `During the revival of ${term}, Sakai Toshihiko, Yamakawa Hitoshi and Ōsugi Sakae joined forces in ${blank} to found the Japan Socialist League.`;
-      if (label === "Ana-boru split") return `At a labour conference in Osaka in ${blank}, the ana-boru debate within ${term} led to an open split between anarchists and Bolsheviks.`;
-    }
-    if (id === "jp-772" && label === "SCAP in Japan") return `After accepting Japan’s surrender, ${term} oversaw the occupation of Japan during ${blank}, serving as Supreme Commander for the Allied Powers.`;
-    if (id === "jp-854") {
-      if (label === "1.57 Shock") return `Public concern about ${term} grew in ${blank} when the announcement of a fertility rate of just 1.57 children per woman shocked Japan.`;
-      if (label === "Decline began") return `Japan’s population began to shrink in ${blank}, as the falling birth rate and ageing population together known as ${term} changed the country’s demographics.`;
-    }
-    if (id === "ko-812" && label === "UN inquiry") return `The UN Human Rights Council set up a commission of inquiry into ${term} in ${blank} that later found evidence of crimes against humanity.`;
-    if (id === "ko-854" && label === "UN membership") return `A milestone for ${term} came in ${blank} when both Korean states joined the United Nations, the organisation that had helped Seoul resist the invasion.`;
-    if (id === "wh-879") {
-      if (label === "Start") return `The ${term} opened on ${blank} with a German bombardment by some 1,200 guns aimed at the French defences above the Meuse.`;
-      if (label === "End") return `By the end of the ${term} on ${blank}, French troops had regained most of the ground they had lost east of the Meuse.`;
-    }
-    if (id === "wh-124") {
-      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers stayed at an oasis in the Jordan Valley just north of the Dead Sea.";
-      if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
-      if (label === "First city walls") return "The first city walls at " + term + " rose in " + blank + ", long after villagers built a much earlier wall beside the settlement’s stone tower.";
-    }
-    if (id === "rm-091") {
-      if (label === "Began") return "According to Roman tradition, the " + term + " began in " + blank + " when two consuls elected for a year replaced the last king of Rome.";
-      if (label === "Conventional end") return "The Senate gave Octavian the name Augustus in " + blank + ", the year conventionally taken to mark the end of the " + term + ".";
-    }
-    if (id === "wh-353" || id === "rm-343") {
-      if (label === "Consul") return "An alliance with Pompey and Crassus helped " + term + " become consul in " + blank + ", an office he used to advance their shared aims.";
-      if (label === "Conquered Gaul" || label === "In Gaul") return "The campaigns of " + term + " in Gaul spanned the years " + blank + ", before he crossed the Rubicon into Italy and started a civil war.";
-      if (label === "Dictator") return "In " + blank + " the Roman general " + term + " became dictator for life, shortly before conspirators led by Cassius and Brutus killed him at a senate meeting.";
-      if (label === "Death") return "The Roman dictator " + term + ", who died on " + blank + ", was stabbed at a senate meeting by conspirators led by Cassius and Brutus.";
-    }
-    if (id === "astro-467") {
-      if (label === "Neutrinos") return "On " + blank + " detectors in Japan and the United States registered a brief burst of neutrinos escaping from the collapsing core of " + term + ".";
-      if (label === "Sighted in Chile") return "Before dawn on " + blank + " an observer in Chile noticed " + term + " on a photographic plate and could also see it with the naked eye.";
-    }
-    if (id === "in-882") {
-      if (label === "Urban share" && before.includes("9.3%")) return "Under British rule, " + term + " was still limited in " + blank + ", when just 9.3% of the population lived in towns and cities.";
-      if (label === "Urban share" && before.includes("31.2%")) return "The census of " + blank + " showed how far " + term + " had advanced, counting 377.1 million urban residents, or 31.2% of the population.";
-      if (label === "Million-plus") return "Only two Indian cities had more than a million residents in " + blank + ", before the rapid growth of large cities accelerated " + term + ".";
-    }
-    if (id === "us-884" && label === "First debate") return "Chicago hosted the first of the televised " + term + " on " + blank + ", bringing the two presidential candidates face to face before a national audience.";
-    if (id === "bio-369" && label === "Publication") return "John Murray published Charles Darwin’s " + term + " in London on " + blank + ", presenting his argument for descent with modification through natural selection.";
-    if (id === "ps-415" && label === "Published") return "Mario Ponzo published the " + term + " in " + blank + ", giving psychologists a way to test how perceived distance affects judgments of size.";
-    if (id === "ps-080" && label === "Emigrated") return "The German-born psychologist " + term + " emigrated to the United States in " + blank + " after working closely with the Gestalt psychologists Wertheimer, Köhler and Koffka.";
-    if (id === "wh-340") {
-      if (label === "Traditionally") return "The traditional dates of the " + term + " are " + blank + ", from the replacement of Rome’s last king by two consuls to Octavian’s rise as Augustus.";
-      if (label === "Caesar dictator") return "During the civil wars of the " + term + ", Julius Caesar first held the dictatorship briefly in " + blank + ", before eventually becoming dictator for life.";
-    }
-    if (id === "gr-484") {
-      if (label === "Mocked") return "Aristophanes mocked the " + term + " in " + blank + " by having a salesman in his comedy Birds offer a city in the clouds another town’s weights and measures.";
-      if (label === "Date" && prefix) return "One proposed date for the Athenian " + term + " is " + blank + ", close to the staging of Aristophanes’ comedy Birds with its joke about weights and measures.";
-      if (label === "Date" && hint?.startsWith("date 1")) return "An old form of the Greek letter sigma on one copy once led scholars to place the " + term + " in the " + blank + ", the earlier of two proposed decades.";
-      if (label === "Date") return "Some copies of the " + term + " come from cities that joined the Athenian empire later, supporting the later proposed decade of the " + blank + " for the law.";
-    }
-    if (id === "wh-499") {
-      if (label === "Abbey founded") return "Irish monks founded the monastery targeted in the " + term + " in " + blank + ", on an island off the coast of Northumbria that became a place of pilgrimage.";
-      if (label === "Raid") return "The " + term + " took place on " + blank + " when Vikings attacked a monastery on Holy Island, shocking Christian scholars as far away as Charlemagne’s court.";
-      if (label === "Monks left") return "Long after the " + term + ", the monks finally left the island in " + blank + ", taking the body of Saint Cuthbert with them.";
-    }
-    if (id === "ko-597" && label === "Danseong data") return "Household registers from Danseong covering " + blank + " shed light on " + term + " by showing how people once identified by personal names alone acquired family names.";
-    if (id === "ww2-484" && label === "Prime minister") return "The premiership of " + term + " spanned " + blank + " and saw Japan go to war with both the United States and Britain.";
-    if (id === "ww2-607" && label === "Bomber Command") return "The British air officer " + term + " led RAF Bomber Command during " + blank + " and became closely associated with the bombing of German cities.";
-    if (id === "ww2-654") {
-      if (label === "commander") return "As Supreme Commander of the Allied Expeditionary Force during " + blank + ", " + term + " directed the invasion of north-west Europe and the subsequent campaigns against Germany.";
-      if (label === "President") return "After directing the Allied invasion of north-west Europe, " + term + " served two terms during " + blank + " as the 34th president of the United States.";
-    }
-    if (id === "ww2-779") {
-      if (label === "Reich Leader SS") return "The tenure of " + term + " as Reich Leader of the SS spanned " + blank + ", beginning when the organisation had only 280 men.";
-      if (label === "Death") return "After being captured under a false name and handed over to the British, " + term + " died on " + blank + " by swallowing hidden cyanide.";
-    }
-    if (id === "us-456" && label === "Average price") return "Under " + term + " in the United States, the average price paid for an enslaved person was about $400 in " + blank + " before doubling over the following decade.";
-    if (id === "us-906") {
-      if (label === "Manifesto") return "As part of " + term + ", 101 members of Congress signed the Southern Manifesto on " + blank + ", denouncing the Supreme Court’s ruling in Brown as an abuse of judicial power.";
-      if (label === "Schools closed") return "Virginia’s policy of " + term + " kept nearly 13,000 students out of school in " + blank + ", when Governor Almond closed nine white schools, six of them in Norfolk.";
-    }
-    if (id === "us-936" && label === "Famous speech") return "Martin Luther King Jr spoke out on " + blank + " against the war, joining the movement known as " + term + " alongside students, clergy and veterans.";
-    if (id === "us-943" && label === "In office") return "The " + term + " spanned " + blank + " and ended with a resignation, the first by a sitting president of the United States.";
-    if (id === "in-631") {
-      if (label === "TS president") return "The presidency of " + term + " at the Theosophical Society spanned " + blank + ", long after her review of The Secret Doctrine had drawn her to Theosophy.";
-      if (label === "INC president") return "Released after internment by the Madras government, " + term + " presided over the Indian National Congress in " + blank + " at its December meeting in Calcutta.";
-    }
-    if (id === "wh-122" && /^(PPNA|PPNB)$/.test(label)) {
-      return "Archaeologists date the " + (label === "PPNA" ? "earlier" : "later") + " phase of the " + term + ", known as the " + label + ", to " + blank + " on evidence that includes changes in house building and stone tools.";
-    }
-    if (id === "bio-196") {
-      if (label === "Onset") return "Rocks in southern Africa suggest that the " + term + " began " + blank + ", when oxygen first started to accumulate on a large scale in Earth’s atmosphere.";
-      if (label === "Build-up ended") return "Oxygen continued to build up in Earth’s atmosphere during the " + term + " until " + blank + ", according to evidence from rocks in southern Africa.";
-    }
-    if (id === "astro-099" && label === "Proposed spike") {
-      return "The " + term + " takes its name from a proposed spike in impacts " + blank + ", when the Moon and the inner planets may have come under intense bombardment.";
-    }
-    if (id === "pal-636") {
-      if (label === "First skeletons") return "The oldest known " + term + " skeletons date to " + blank + " and come from rocks in southern Brazil, where some of the earliest members of this reptile group lived.";
-      if (label === "Named") return "The name " + term + " was introduced in " + blank + " for a group of reptiles originally known from just a few giant fossil animals from England.";
-      if (label === "Non-avians end") return "The extinction that wiped out every non-avian " + term + " occurred " + blank + ", leaving birds as the only surviving branch of the group.";
-    }
-    if (id === "ps-182") {
-      if (label === "Cohen's survey") return "Jacob Cohen surveyed 70 psychology articles in " + blank + " and found a median " + term + " of only 0.46 for detecting a medium-sized effect.";
-      if (label === "Re-surveyed" && hint?.startsWith("date 1")) return "In " + blank + " Peter Sedlmeier and Gerd Gigerenzer published a repeat survey that put median " + term + " for medium effects at 0.44, close to Cohen’s estimate.";
-      if (label === "Re-surveyed" && hint?.startsWith("date 2")) return "An analysis of 3,801 cognitive neuroscience and psychology papers published in " + blank + " found little improvement in " + term + " because sample sizes had remained small.";
-    }
-    if (id === "gr-231") {
-      if (label === "Settled") return term + ", settled in " + blank + ", held two-fifths of the Peloponnese long before its first city walls were built in late Hellenistic times.";
-      if (label === "Empire") return "After defeating Athens, " + term + " ruled an empire during the years " + blank + " and was known for the common meals it credited to Lycurgus.";
-      if (label === "Lost freedom") return "The city of " + term + " lost its freedom to the Achaean League in " + blank + " after once controlling two-fifths of the Peloponnese.";
-    }
-    if (id === "gr-001") {
-      if (label === "First palaces") return "The first palaces of the " + term + " appeared on Crete in " + blank + ", as communities around the Aegean developed long-distance trade by sea.";
-      if (label === "Palaces fall") return "The mainland palaces of the " + term + " fell in " + blank + ", long after the first palaces had appeared on the island of Crete.";
-    }
-    if (id === "wh-001") {
-      if (label === "Began") return prefix
-        ? "Flaked stones found at Lomekwi in Kenya may push the beginning of " + term + " back to " + blank + ", earlier than the usual estimate based on stone tools."
-        : "The conventional start of " + term + " is " + blank + ", based on the earliest stone tools generally accepted as evidence of human activity.";
-      if (label === "Ended") return "Writing brought " + term + " to an end at different times in different parts of the world, beginning in " + blank + " with Mesopotamia.";
-      if (label === "English word") return "Daniel Wilson used the English word ‘prehistoric’ in " + blank + " to describe the time before written records that we now call " + term + ".";
-    }
-    if (id === "wh-961") {
-      if (label === "13 days") return "The 13 days of the " + term + " spanned " + blank + " and ended with a secret understanding that American Jupiter missiles would leave Turkey.";
-      if (label === "Warheads in Cuba") return "Soviet warheads were in Cuba during the period " + blank + ", a longer interval than the 13 days of the " + term + ".";
-      if (label === "Quarantine") return "The quarantine of Cuba during the " + term + " lasted through the period " + blank + ", extending beyond the 13 days of the confrontation.";
-    }
-    if (id === "wh-879" && label === "Fort Douaumont" && /^(lost|retaken)$/.test(prefix)) {
-      return "During the " + term + ", France " + (prefix === "lost" ? "lost" : "retook") + " Fort Douaumont on " + blank + " in the struggle over the ring of forts around the city.";
-    }
-    if (id === "ru-734") {
-      if (label === "Decree 1400") return "Decree 1400 was issued on " + blank + " during the " + term + ", which pitted Yeltsin against a parliament that resisted his economic reforms.";
-      if (label === "Shelling") return "Tanks shelled the White House on " + blank + " during the " + term + ", a struggle between Yeltsin and opponents of his economic reforms in parliament.";
-      if (label === "Referendum") return "In a referendum on " + blank + " following the " + term + ", voters approved a new basic law that greatly strengthened the presidency.";
-    }
-    if (id === "ko-849" && /^(Conservative|Liberal) win$/.test(label) && hint) {
-      const side = label.split(" ")[0].toLowerCase();
-      return "The " + (hint.startsWith("date 1") ? "earlier" : "later") + " of the two " + side + " presidential victories in this sequence of " + term +
-        " came in " + blank + " under a constitution limiting presidents to one term.";
-    }
-    if (id === "in-001" && label === "Population" && before.endsWith(" people in ")) {
-      return "The population of the " + term + " reached " + plain(before.slice(0, -4)) + " in " + blank + " across a region that includes India, Pakistan and Bangladesh.";
-    }
-    if (id === "jp-001" && label === "Settled") {
-      return "People first settled the islands of " + term + " at least " + blank + ", long before the population of the archipelago reached about 124 million.";
-    }
-    if (id === "ww2-001") {
-      if (label === "Start") return "The " + term + " began in Asia on " + blank + " when Japan invaded China, well before the German invasion of Poland opened the war in Europe.";
-      if (label === "In Europe") return "The invasion of Poland by Germany on " + blank + " marked the beginning of the " + term + " in Europe, after fighting had already begun in Asia.";
-      if (label === "Europe ends") return "Known as VE Day, the date " + blank + " marked the end of the " + term + " in Europe, though the war against Japan continued.";
-      if (label === "End") return "The " + term + " ended on " + blank + ", after the fighting in Europe had already ended with the Allied victory over Germany.";
-    }
-    if (id === "us-001") {
-      if (label === "US citizens") return "In " + blank + " the United States extended citizenship to all " + term + " born in the country, including members of the Cherokee, Lakota and Hopi nations.";
-      if (/^Census,/.test(label)) return "In the United States census of " + blank + ", 3.7 million people identified as " + term + " alone and 9.7 million did so alone or in combination.";
-      if (/^Tribes,/.test(label)) return "The federal government of the United States recognised 575 tribes in " + blank + " among the many distinct nations of " + term + ".";
-    }
-    return "";
-  }
 
   // Recognise the date as written in the explanatory text. A range must
   // match both endpoints, and a stand-alone year must not match a range.
@@ -1692,7 +809,10 @@
         !/[.!?]\s/.test(text) && !q.endsWith(blank + ".");
     };
 
-    const clue = historyDateClue(source.id, row, term, blank, plain);
+    const reviewed = reviewedDate(source, row, title, blank, dateTerm);
+    if (reviewed && fits(reviewed)) return reviewed;
+    const dowEvent = WALL_STREET_CARDS.has(source.id) ? DOW_EXTREMES[row.label] || "crash" : "";
+    const clue = window.FolioDerivativeClues?.historyDateClue(source.id, row, term, blank, plain, dowEvent);
     if (clue && fits(clue)) return clue;
     const context = (lead + title + rest).replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "").replace(/\.$/, "");
     const sentences = dateSentences(source);
@@ -2253,6 +1373,7 @@
       }
       context = context ? context + " · " + text : text;
     }
+    if (hasDetailClues(source)) normaliseDetails(source, rows);
     derivativeCache.set(source, { html: source.answerDate, facts: source.facts, alt, rows });
     return rows;
   }
@@ -2281,9 +1402,14 @@
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
     const answer = factText(row.answer);
+    if (row.kind === "detail" && hasDetailClues(source)) {
+      const reviewed = reviewedDetail(source, row, subject, blank, marked);
+      if (reviewed) return reviewed;
+    }
     if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
-      const event = DOW_EXTREMES[label] === "high" ? "Closing high before the " : "Closing low after the ";
-      return "Dow Jones Industrial Average<br>" + event + term + " · " + before + blank + after;
+      const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
+      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank;
     }
     if (source.id === "ww2-043") {
       if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
@@ -2349,8 +1475,9 @@
     const row = unlockedDerivatives(parent).find((r) => r.id === id);
     if (!row) return null;
     const source = CARD_BY_ID[parent];
-    const answer = row.kind ? factText(row.answer) : historyDateText(row.answer);
     const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
+    const answer = row.kind ? factText(row.answer) :
+      historyDateText(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
     return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
@@ -15872,6 +14999,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    derivativeClues: { files: ["derivative-clues.js"] },
     /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
        the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
        here" only; a book's own lexicon is its own bundle (`pronBundle`). */
@@ -33368,6 +32496,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt: "pyramid",
     ww2: "plane",
     ww1: "wire",
+    greatbritain: "crown",
+    middleages: "castle",
+    netherlands: "ship",
     arch: "arch",
     middleearth: "ring",
     westeros: "raven",
@@ -33747,6 +32878,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const COLLECTION_SETS = {
     "col-40": ["rome"], "col-13": ["greece"], egypt: ["egypt"], mesopotamia: ["neareast"], china: ["china"],
     japan: ["eastasia"], korea: ["eastasia"], "col-43": ["india"], vikingage: ["medieval"], france: ["medieval", "modern"],
+    greatbritain: ["medieval", "modern"], netherlands: ["medieval", "modern"],
     "col-41": ["americas", "modern"], "col-42": ["medieval", "modern"], ww1: ["modern"], ww2: ["modern"], coldwar: ["modern"],
   };
   const _artefactSetMemo = new WeakMap();   // keyed by the pool's own objects, which refreshArtefacts replaces
@@ -40211,6 +39343,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "col-8": 1000, "col-13": 1000, "col-40": 1000, "col-41": 1000, "col-42": 1000, "col-43": 1000,
     china: 1000, egypt: 1000, ww2: 1000, japan: 1000, psych: 1000, phil: 1000, bio: 1000,
     paleo: 1000, korea: 1000, art: 1000,
+    greatbritain: 1000, middleages: 1000, netherlands: 1000,
     /* World Geography's 471 is 233 countries + 238 capitals. Flags' 466 is the 233 FLAGS and the 233
        DRAW cards — two decks that were World Geography's for a week and are a collection of their own
        again (Sep 2026, on request). See docs/flags-card-plan.md and docs/flags-draw-card-plan.md. */
@@ -41003,6 +40136,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        means nothing is worse than a crowded one that means something. Looked at as a banner and as its
        20% wash beside its neighbours. */
     ww1:      { bg: "#686E52" },
+    greatbritain: { bg: "#355985" }, // indigo
+    middleages:   { bg: "#823C3F" }, // madder
+    netherlands:  { bg: "#BA501A" }, // burnt orange
     /* cyanotype blue (Architecture) — MEASURED against the 32 hues then on the shelf, and the collection
        whose two OBVIOUS colours were both refused on the numbers. STONE first: a warm limestone or
        travertine is what a reader would expect an architecture banner to wear, and the best mid-toned
@@ -41717,6 +40853,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
+    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
+      extras.push(offlineUrl("derivative-clues.js"));
+    }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
     onStep();
@@ -47977,7 +47116,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   // Dates have no spelling near misses. A single digit can change the event.
   function worldDateKey(s) {
-    return eraText(historyDateText(s).trim().toUpperCase().replace(/^C\.?\s*/, "").replace(/,/g, ""))
+    return eraText(historyDateText(s).trim().toUpperCase().replace(/\bTO\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
       .replace(_SY_DASH, "-").replace(/\s+/g, "");
   }
 
@@ -47985,7 +47124,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Similar precision matters: a lone range among three years gives itself away.
   function worldDateChoices(card, rng) {
     const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
-    const pattern = shape(card.answer);
+    const useRange = ww2FromDate(card.derivativeSource, card.question);
+    const pattern = shape(useRange ? card.derivative.answer : card.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
     for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
@@ -48005,7 +47145,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (others.length === 3) break;
       others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
     }
-    const choices = others.map(r => ({ ...r, answer: historyDateText(r.answer) }));
+    const choices = others.map(r => ({ ...r, answer: historyDateText(useRange ? ww2Range(r.answer) : r.answer) }));
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
   }
 
@@ -48616,10 +47756,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          Checked here, at the one place every card passes, rather than at each place that adds one. */
       // A derivative question can draw its clue from the same background as its
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
-      if (derivativeSource(id) !== id && !cardExtraLoaded(id)) {
-        root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
-        withCardExtra(id, () => { if (root.isConnected && current?.name === "study" && queue[0] === id) renderCard(); });
-        return;
+      const parent = derivativeSource(id);
+      if (parent !== id) {
+        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
+        if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
+          root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
+          // Do not show a guessed sentence if the authored clues failed to load.
+          Promise.all([ensureCardExtra(id), needsClues ? ensureData("derivativeClues") : true]).then(([, ok]) => {
+            if (!root.isConnected || current?.name !== "study" || queue[0] !== id) return;
+            if (ok) return renderCard();
+            root.innerHTML = '<div class="data-loading dl-fail" role="alert">This question could not load.' +
+              '<button class="btn" data-retry-question>Try again</button></div>';
+            root.querySelector("[data-retry-question]").addEventListener("click", renderCard);
+          });
+          return;
+        }
       }
       if (!uWarmed(queue)) {
         root.innerHTML = '<div class="page-head"><span class="eyebrow">' + t("Study") + '</span><h1>' + esc(sess.where || "") + "</h1></div>" +

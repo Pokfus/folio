@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Card plans ↔ data.js — the check that keeps "generate the next <collection> card" working.
  *
- * Thirty collections are grown from a running order in docs/<name>-card-plan.md: the next card is the
+ * Collections are grown from a running order in docs/<name>-card-plan.md: the next card is the
  * lowest id not yet in data.js, and its deck comes from the plan. That workflow rests on agreements
  * nothing else verifies, and every one of them fails SILENTLY:
  *
@@ -73,6 +73,9 @@ const PLANS = {
   egypt: ["egypt", "eg-", 1000],
   ww2: ["ww2", "ww2-", 1000],
   ww1: ["ww1", "ww1-", 1000],
+  "great-britain": ["greatbritain", "gb-", 1000],
+  "middle-ages": ["middleages", "ma-", 1000],
+  netherlands: ["netherlands", "nl-", 1000],
   architecture: ["arch", "arch-", 1000],
   middleearth: ["middleearth", "mid-", 1000],
   westeros: ["westeros", "wes-", 1000],

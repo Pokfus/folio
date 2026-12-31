@@ -133,6 +133,9 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `egypt-card-plan.md` | Ancient Egypt (`egypt`) | `eg-` |
 | `ww2-card-plan.md` | The Second World War (`ww2`) | `ww2-` |
 | `ww1-card-plan.md` | The First World War (`ww1`) | `ww1-` |
+| `great-britain-card-plan.md` | Great Britain (`greatbritain`) | `gb-` |
+| `middle-ages-card-plan.md` | The Middle Ages (`middleages`) | `ma-` |
+| `netherlands-card-plan.md` | The Netherlands (`netherlands`) | `nl-` |
 | `architecture-card-plan.md` | Architecture (`arch`) | `arch-` |
 | `middleearth-card-plan.md` | Middle-earth (`middleearth`) — the first whose subject is fiction | `mid-` |
 | `westeros-card-plan.md` | Westeros (`westeros`) — the second whose subject is fiction | `wes-` |

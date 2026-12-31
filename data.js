@@ -972,7 +972,7 @@ window.CARD_DATA = [
 {"id":"cnh-074","num":74,"category":"Shang","question":"A war leader who also took part in rites usually kept for men, the royal consort <span class=\"blank\">_____</span> is known from hundreds of oracle bone inscriptions about her campaigns, illnesses and pregnancies.","answer":"Fu Hao","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Husband</span><span class=\"dt-v\">King Wu Ding of the Shang</span><span class=\"dt-k\">Died</span><span class=\"dt-v\">c. 1200 BCE</span><span class=\"dt-k\">Worshipped as</span><span class=\"dt-v\">Mother Xin (Mu Xin)</span><span class=\"dt-k\">Tomb</span><span class=\"dt-v\">found unlooted at Anyang, 1976</span></div>","traditional":"婦好","hanzi":"妇好","pinyin":"Fù Hǎo","translations":"","citation":"","answerText":"Fu Hao","tags":["person","history","archaeology","china","bronze age"],"difficulty":3},
 {"id":"cnh-075","num":75,"category":"Shang","question":"At Xiaotun near Anyang, the <span class=\"blank\">_____</span> preserved vessels cast with the name of a warrior consort of Wu Ding, and gives a vivid picture of his court’s wealth at its height.","answer":"tomb of Fu Hao","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Buried</span><span class=\"dt-v\">c. 1200 BCE</span><span class=\"dt-k\">Contents</span><span class=\"dt-v\">468 bronzes and 755 jades</span><span class=\"dt-k\">Buried with her</span><span class=\"dt-v\">16 people and six dogs</span><span class=\"dt-k\">Found</span><span class=\"dt-v\">1976, the only known unlooted Shang royal tomb</span></div>","traditional":"婦好墓","hanzi":"妇好墓","pinyin":"Fù Hǎo mù","translations":"","citation":"","answerText":"tomb of Fu Hao","tags":["place","archaeology","history","china","bronze age"],"difficulty":3,"locator":{"name":"Xiaotun","at":[114.3162,36.121]}},
 {"id":"cnh-076","num":76,"category":"Shang","question":"Resting on a special tie to royal ancestors and on allied lords who sent warriors when needed, <span class=\"blank\">_____</span> joined worship to government in a Bronze Age state with no firm borders.","answer":"Shang kingship","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Dynasty</span><span class=\"dt-v\">c. 1600 – 1046 BCE</span><span class=\"dt-k\">King’s title</span><span class=\"dt-v\">Wang; also ‘I, the one man’</span><span class=\"dt-k\">Roles</span><span class=\"dt-v\">War leader, chief diviner and high priest</span><span class=\"dt-k\">Throne passed to</span><span class=\"dt-v\">a younger brother, a son or a nephew</span></div>","traditional":"商代王權","hanzi":"商代王权","pinyin":"Shāngdài wángquán","translations":"","citation":"","answerText":"Shang kingship","tags":["institution","history","china","bronze age","politics"],"difficulty":3},
-{"id":"cnh-077","num":77,"category":"Shang","question":"Highest of the spirits named on the Shang oracle bones, <span class=\"blank\">_____</span> seldom if ever received offerings of his own, so kings courted their dead ancestors instead and only asked what he intended.","answer":"Shangdi","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘High Lord’ or ‘Lord on High’</span><span class=\"dt-k\">First attested</span><span class=\"dt-v\">c. 1250 BCE</span><span class=\"dt-k\">Commanded</span><span class=\"dt-v\">rain, wind, harvests, war and disaster</span><span class=\"dt-k\">Joined with</span><span class=\"dt-v\">Tian, ‘Heaven’, by the Zhou</span></div>","traditional":"上帝","hanzi":"上帝","pinyin":"Shàngdì","translations":"","citation":"","answerText":"Shangdi","tags":["deity","religion","history","china","bronze age"],"difficulty":4},
+{"id":"cnh-077","num":77,"category":"Shang","question":"Highest of the spirits named on the Shang oracle bones, <span class=\"blank\">_____</span> seldom if ever received offerings of his own, so kings courted their dead ancestors instead and only asked what he intended.","answer":"Shangdi","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘High Lord’ or ‘Lord on High’</span><span class=\"dt-k\">First attested</span><span class=\"dt-v\">c. 1250 BCE</span><span class=\"dt-k\">Commanded</span><span class=\"dt-v\">rain, wind, harvests, war and disaster</span><span class=\"dt-k\">Joined with</span><span class=\"dt-v\">Tian, ‘Heaven’, by the Zhou</span></div>","traditional":"上帝","hanzi":"上帝","pinyin":"Shàngdì","translations":"","citation":"","answerText":"Shangdi","tags":["deity","religion","history","china","bronze age"],"difficulty":4,"dateCites":[[2,7],null,null,null]},
 {"id":"cnh-078","num":78,"category":"Shang","question":"Because departed kin were thought to sway battles, births and the weather, <span class=\"blank\">_____</span> kept them content with regular feeding, and by leading it a ruler strengthened his own authority.","answer":"Shang ancestor worship","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Recorded</span><span class=\"dt-v\">c. 1250 – 1046 BCE</span><span class=\"dt-k\">Honoured</span><span class=\"dt-v\">Forebears, dead kings and their chief consorts</span><span class=\"dt-k\">Offerings</span><span class=\"dt-v\">Animals, ale and human victims</span><span class=\"dt-k\">Ritual year</span><span class=\"dt-v\">five rites for each, over 36 or 37 ten-day weeks</span></div>","traditional":"商代祖先崇拜","hanzi":"商代祖先崇拜","pinyin":"Shāngdài zǔxiān chóngbài","translations":"","citation":"","answerText":"Shang ancestor worship","tags":["practice","religion","history","china","bronze age"],"difficulty":3},
 {"id":"cnh-079","num":79,"category":"Shang","question":"Already practised in Neolithic China, <span class=\"blank\">_____</span> stood at the heart of Shang royal ritual and lived on in noble funerals, where followers died with their lord, a custom that Mozi condemned.","answer":"human sacrifice","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Late Shang</span><span class=\"dt-v\">c. 1250 – 1046 BCE</span><span class=\"dt-k\">Main victims</span><span class=\"dt-v\">Qiang people captured in war</span><span class=\"dt-k\">Offered to</span><span class=\"dt-v\">mostly former kings and queens</span><span class=\"dt-k\">Key find</span><span class=\"dt-v\">191 pits at Xibeigang, over 1,000 skeletons</span></div>","traditional":"人祭","hanzi":"人祭","pinyin":"rénjì","translations":"","citation":"","answerText":"human sacrifice","tags":["practice","religion","archaeology","history","china"],"difficulty":2,"undatable":true},
 {"id":"cnh-080","num":80,"category":"Shang","question":"Set apart from the palaces of the last Shang capital, <span class=\"blank\">_____</span> is the cemetery where the kings lay in deep shafts, robbed long since, and where their heirs kept up rites for the dead.","answer":"Xibeigang","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Main use</span><span class=\"dt-v\">c. 1250 – 1046 BCE</span><span class=\"dt-k\">Where</span><span class=\"dt-v\">Anyang, north of the Huan River</span><span class=\"dt-k\">Largest tombs</span><span class=\"dt-v\">nine, matching the number of late Shang kings</span><span class=\"dt-k\">Small graves</span><span class=\"dt-v\">at least 1,483, mostly sacrificial pits</span></div>","traditional":"西北岡","hanzi":"西北冈","pinyin":"Xīběigāng","translations":"","citation":"","answerText":"Xibeigang","tags":["place","archaeology","history","china","bronze age"],"difficulty":5},
@@ -4446,10 +4446,10 @@ window.CARD_DATA = [
 {"id":"gr-894","num":894,"category":"Ancient Greece","question":"Eldest child of Cronus and Rhea, <span class=\"blank\">_____</span> refused both Poseidon and Apollo as husbands, vowed to stay a maiden, and was honoured at the hearth of every house and city.","answer":"Hestia","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Theogony</span><span class=\"dt-v\">c. 700 – 650 BCE, Hesiod’s poem</span><span class=\"dt-k\">Aphrodite hymn</span><span class=\"dt-v\">c. 675 BCE, by one estimate</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Cronus and Rhea</span><span class=\"dt-k\">Honour</span><span class=\"dt-v\">First and last offering at banquets</span></div>","traditional":"","hanzi":"Ἑστία","pinyin":"Hestia","translations":"","citation":"","answerText":"Hestia","tags":["deity","mythology","religion","greece","archaeology"],"difficulty":2,"family":"greek-gods:hestia"},
 {"id":"gr-895","num":895,"category":"Ancient Greece","question":"Son of Cronus and lord of the dead, <span class=\"blank\">_____</span> carried off Persephone to be his queen, was also called Plouton, and shared his name with the underworld that he ruled.","answer":"Hades","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Theogony</span><span class=\"dt-v\">c. 700 – 650 BCE, Hesiod’s poem</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Cronus and Rhea</span><span class=\"dt-k\">Wife</span><span class=\"dt-v\">Persephone</span><span class=\"dt-k\">Other names</span><span class=\"dt-v\">Plouton, the giver of wealth</span></div>","traditional":"","hanzi":"ᾍδης","pinyin":"Hades","translations":"","citation":"","answerText":"Hades","tags":["deity","mythology","religion","greece","literature"],"difficulty":1,"locator":{"name":"Elis","at":[21.3749,37.8913],"frame":[21,36.1,23.6,38.2],"note":"Elis, whose people alone worshipped Hades, according to Pausanias; Pylos, where Homer has Heracles shoot him, though Pausanias means another Pylus, in Elis; Taenarum, with its cave to the underworld; Hermione, thought to have a short cut to Hades.","also":[{"name":"Pylos","at":[21.695,37.0272]},{"name":"Taenarum","at":[22.4831,36.3855]},{"name":"Hermione","at":[23.2483,37.3844]}]},"family":"greek-gods:hades"},
 {"id":"gr-896","num":896,"category":"Ancient Greece","question":"Goddess of wisdom, war and the crafts, the virgin <span class=\"blank\">_____</span> sprang from the head of Zeus, won Athens in a contest with Poseidon and had the Parthenon built in her honour.","answer":"Athena","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Panathenaia</span><span class=\"dt-v\">Enlarged in 566 BCE, the usual date</span><span class=\"dt-k\">Parthenon</span><span class=\"dt-v\">447 – 432 BCE, her temple in Athens</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">Crafts and war, says a Homeric hymn</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus, from whose head she sprang, and Metis</span></div>","traditional":"","hanzi":"Ἀθηνᾶ","pinyin":"Athena","translations":"","citation":"","answerText":"Athena","tags":["deity","mythology","religion","greece","athens"],"difficulty":1,"locator":{"name":"Athens","at":[23.7222,37.9722],"frame":[21.9,36.9,24.1,38.7],"note":"Athens, her chief city; Sparta, Argos, Tegea, Delphi, Stymphalos and Coronea, where she was worshipped under other titles.","also":[{"name":"Sparta","at":[22.4236,37.0819]},{"name":"Argos","at":[22.7167,37.6167]},{"name":"Tegea","at":[22.4205,37.4553]},{"name":"Delphi","at":[22.5013,38.4823]},{"name":"Stymphalos","at":[22.4593,37.8593]},{"name":"Coronea","at":[22.9667,38.35]}]},"undatable":true,"family":"greek-gods:athena"},
-{"id":"gr-897","num":897,"category":"Ancient Greece","question":"Archer, healer, musician and god of prophecy, <span class=\"blank\">_____</span> was the son of Zeus and Leto, had his birthplace on Delos and answered the Greeks’ questions through a priestess at Delphi.","answer":"Apollo","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Mantiklos bronze</span><span class=\"dt-v\">c. 700 – 675 BCE, an early gift to him</span><span class=\"dt-k\">Delphi temple</span><span class=\"dt-v\">c. 600 BCE, destroyed in 548 BCE</span><span class=\"dt-k\">Temple in Rome</span><span class=\"dt-v\">431 BCE</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Leto</span></div>","traditional":"","hanzi":"Ἀπόλλων","pinyin":"Apollon","translations":"","citation":"","answerText":"Apollo","tags":["deity","mythology","religion","greece","delphi"],"difficulty":1,"locator":{"name":"Delphi","at":[22.5013,38.4823],"frame":[21.9,34.9,27.8,38.9],"note":"Delphi, his chief oracle; Delos, where the hymn has him born; Thebes, where Mantiklos dedicated his bronze; the oracles of Didyma and Claros; Knossos, home of the hymn’s Cretan priests.","also":[{"name":"Delos","at":[25.2711,37.3933]},{"name":"Thebes","at":[23.3178,38.3208]},{"name":"Didyma","at":[27.2564,37.385]},{"name":"Claros","at":[27.1931,38.005]},{"name":"Knossos","at":[25.1631,35.2981]}]},"undatable":true,"family":"greek-gods:apollo"},
-{"id":"gr-898","num":898,"category":"Ancient Greece","question":"Goddess of the hunt, wild animals and childbirth, the virgin archer <span class=\"blank\">_____</span> was the daughter of Zeus and Leto and sister of Apollo, with famous shrines at Ephesus and Brauron.","answer":"Artemis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Ephesus temple</span><span class=\"dt-v\">Burnt 356 BCE, then rebuilt more splendidly</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">The hunt, wild animals and childbirth</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Leto</span><span class=\"dt-k\">Great shrines</span><span class=\"dt-v\">Ephesus, Brauron and Sparta</span></div>","traditional":"","hanzi":"Ἄρτεμις","pinyin":"Artemis","translations":"","citation":"","answerText":"Artemis","tags":["deity","mythology","religion","greece","archaeology"],"difficulty":1,"locator":{"name":"Ephesus","at":[27.3408,37.9397],"frame":[21.2,36.8,27.6,38.8],"note":"Ephesus, with her great temple; Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae, where she was also worshipped.","also":[{"name":"Brauron","at":[23.9937,37.9262]},{"name":"Athens","at":[23.7222,37.9722]},{"name":"Sparta","at":[22.4236,37.0819]},{"name":"Delphi","at":[22.5013,38.4823]},{"name":"Calydon","at":[21.5333,38.3725]},{"name":"Samos","at":[26.95,37.7]},{"name":"Bassae","at":[21.9004,37.4297]}]},"undatable":true,"family":"greek-gods:artemis"},
-{"id":"gr-899","num":899,"category":"Ancient Greece","question":"Son of Zeus and Hera and lover of Aphrodite, <span class=\"blank\">_____</span> was the Greek god of war at its most violent and bloody, called the most hateful of the gods by his own father.","answer":"Ares","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Acharnae altars</span><span class=\"dt-v\">c. 335 – 325 BCE, to Ares and Athena</span><span class=\"dt-k\">God of</span><span class=\"dt-v\">War, especially its violence and bloodshed</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Hera</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Panic, Fear and Harmonia, by Aphrodite</span></div>","traditional":"","hanzi":"Ἄρης","pinyin":"Ares","translations":"","citation":"","answerText":"Ares","tags":["deity","mythology","religion","greece","warfare"],"difficulty":1,"locator":{"name":"Athens","at":[23.7222,37.9722],"frame":[21.4,37.2,24,38.2],"note":"Athens, Argos and Tegea, where he was worshipped or had an image; Olympia, where his son Oenomaus belonged to the founding myth of the Games.","also":[{"name":"Argos","at":[22.7167,37.6167]},{"name":"Tegea","at":[22.4205,37.4553]},{"name":"Olympia","at":[21.63,37.6383]}]},"undatable":true,"family":"greek-gods:ares"},
-{"id":"gr-900","num":900,"category":"Ancient Greece","question":"Goddess of love, beauty and desire, <span class=\"blank\">_____</span> rose from the sea foam in one story and was the child of Zeus and Dione in another, with her greatest shrine near Paphos on Cyprus.","answer":"Aphrodite","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Paphos temple</span><span class=\"dt-v\">c. 1200 – 1100 BCE, on Cyprus</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">Love, beauty and desire</span><span class=\"dt-k\">Origin</span><span class=\"dt-v\">Sea foam, or in Homer Zeus and Dione</span><span class=\"dt-k\">Also called</span><span class=\"dt-v\">Cytherea and the Cyprian</span></div>","traditional":"","hanzi":"Ἀφροδίτη","pinyin":"Aphrodite","translations":"","citation":"","answerText":"Aphrodite","tags":["deity","mythology","religion","greece","cyprus"],"difficulty":1,"locator":{"name":"Palaepaphos","at":[32.572,34.707],"frame":[22,34.4,33.2,38.3],"note":"Palaepaphos, her chief sanctuary on Cyprus; Cythera, which Hesiod’s goddess drew near first; and the Greek cities whose cults of her the table names.","also":[{"name":"Cythera","at":[22.9975,36.2575]},{"name":"Knidos","at":[27.375,36.6858]},{"name":"Athens","at":[23.7222,37.9722]},{"name":"Corinth","at":[22.8786,37.9056]},{"name":"Sparta","at":[22.4236,37.0819]},{"name":"Argos","at":[22.7167,37.6167]},{"name":"Tegea","at":[22.4205,37.4553]}]},"undatable":true,"family":"greek-gods:aphrodite"},
+{"id":"gr-897","num":897,"category":"Ancient Greece","question":"Archer, healer, musician and god of prophecy, <span class=\"blank\">_____</span> was the son of Zeus and Leto, had his birthplace on Delos and answered the Greeks’ questions through a priestess at Delphi.","answer":"Apollo","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Mantiklos bronze</span><span class=\"dt-v\">c. 700 – 675 BCE, an early gift to him</span><span class=\"dt-k\">Delphi temple</span><span class=\"dt-v\">c. 600 BCE, destroyed in 548 BCE</span><span class=\"dt-k\">Temple in Rome</span><span class=\"dt-v\">431 BCE</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Leto</span></div>","traditional":"","hanzi":"Ἀπόλλων","pinyin":"Apollon","translations":"","citation":"","answerText":"Apollo","tags":["deity","mythology","religion","greece","delphi"],"difficulty":1,"locator":{"name":"Delphi","at":[22.5013,38.4823],"frame":[21.9,34.9,27.8,38.9],"note":"Delphi, his chief oracle; Delos, where the hymn has him born; Thebes, where Mantiklos dedicated his bronze; the oracles of Didyma and Claros; Knossos, home of the hymn’s Cretan priests.","also":[{"name":"Delos","at":[25.2711,37.3933]},{"name":"Thebes","at":[23.3178,38.3208]},{"name":"Didyma","at":[27.2564,37.385]},{"name":"Claros","at":[27.1931,38.005]},{"name":"Knossos","at":[25.1631,35.2981]}]},"undatable":true,"family":"greek-gods:apollo","dateCites":[null,null,null,[2,8]]},
+{"id":"gr-898","num":898,"category":"Ancient Greece","question":"Goddess of the hunt, wild animals and childbirth, the virgin archer <span class=\"blank\">_____</span> was the daughter of Zeus and Leto and sister of Apollo, with famous shrines at Ephesus and Brauron.","answer":"Artemis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Ephesus temple</span><span class=\"dt-v\">Burnt 356 BCE, then rebuilt more splendidly</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">The hunt, wild animals and childbirth</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Leto</span><span class=\"dt-k\">Great shrines</span><span class=\"dt-v\">Ephesus, Brauron and Sparta</span></div>","traditional":"","hanzi":"Ἄρτεμις","pinyin":"Artemis","translations":"","citation":"","answerText":"Artemis","tags":["deity","mythology","religion","greece","archaeology"],"difficulty":1,"locator":{"name":"Ephesus","at":[27.3408,37.9397],"frame":[21.2,36.8,27.6,38.8],"note":"Ephesus, with her great temple; Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae, where she was also worshipped.","also":[{"name":"Brauron","at":[23.9937,37.9262]},{"name":"Athens","at":[23.7222,37.9722]},{"name":"Sparta","at":[22.4236,37.0819]},{"name":"Delphi","at":[22.5013,38.4823]},{"name":"Calydon","at":[21.5333,38.3725]},{"name":"Samos","at":[26.95,37.7]},{"name":"Bassae","at":[21.9004,37.4297]}]},"undatable":true,"family":"greek-gods:artemis","dateCites":[null,null,[3,7],null]},
+{"id":"gr-899","num":899,"category":"Ancient Greece","question":"Son of Zeus and Hera and lover of Aphrodite, <span class=\"blank\">_____</span> was the Greek god of war at its most violent and bloody, called the most hateful of the gods by his own father.","answer":"Ares","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Acharnae altars</span><span class=\"dt-v\">c. 335 – 325 BCE, to Ares and Athena</span><span class=\"dt-k\">God of</span><span class=\"dt-v\">War, especially its violence and bloodshed</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Hera</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Panic, Fear and Harmonia, by Aphrodite</span></div>","traditional":"","hanzi":"Ἄρης","pinyin":"Ares","translations":"","citation":"","answerText":"Ares","tags":["deity","mythology","religion","greece","warfare"],"difficulty":1,"locator":{"name":"Athens","at":[23.7222,37.9722],"frame":[21.4,37.2,24,38.2],"note":"Athens, Argos and Tegea, where he was worshipped or had an image; Olympia, where his son Oenomaus belonged to the founding myth of the Games.","also":[{"name":"Argos","at":[22.7167,37.6167]},{"name":"Tegea","at":[22.4205,37.4553]},{"name":"Olympia","at":[21.63,37.6383]}]},"undatable":true,"family":"greek-gods:ares","dateCites":[null,null,[3,6],null]},
+{"id":"gr-900","num":900,"category":"Ancient Greece","question":"Goddess of love, beauty and desire, <span class=\"blank\">_____</span> rose from the sea foam in one story and was the child of Zeus and Dione in another, with her greatest shrine near Paphos on Cyprus.","answer":"Aphrodite","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Paphos temple</span><span class=\"dt-v\">c. 1200 – 1100 BCE, on Cyprus</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">Love, beauty and desire</span><span class=\"dt-k\">Origin</span><span class=\"dt-v\">Sea foam, or in Homer Zeus and Dione</span><span class=\"dt-k\">Also called</span><span class=\"dt-v\">Cytherea and the Cyprian</span></div>","traditional":"","hanzi":"Ἀφροδίτη","pinyin":"Aphrodite","translations":"","citation":"","answerText":"Aphrodite","tags":["deity","mythology","religion","greece","cyprus"],"difficulty":1,"locator":{"name":"Palaepaphos","at":[32.572,34.707],"frame":[22,34.4,33.2,38.3],"note":"Palaepaphos, her chief sanctuary on Cyprus; Cythera, which Hesiod’s goddess drew near first; and the Greek cities whose cults of her the table names.","also":[{"name":"Cythera","at":[22.9975,36.2575]},{"name":"Knidos","at":[27.375,36.6858]},{"name":"Athens","at":[23.7222,37.9722]},{"name":"Corinth","at":[22.8786,37.9056]},{"name":"Sparta","at":[22.4236,37.0819]},{"name":"Argos","at":[22.7167,37.6167]},{"name":"Tegea","at":[22.4205,37.4553]}]},"undatable":true,"family":"greek-gods:aphrodite","dateCites":[[8,9,11,12],null,null,[1]]},
 {"id":"gr-901","num":901,"category":"Ancient Greece","question":"Lame god of the forge, thrown down from the home of the gods, <span class=\"blank\">_____</span> made the shield of Achilles and was honoured at Athens as the patron of its craftspeople.","answer":"Hephaestus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Athens temple</span><span class=\"dt-v\">Its statues of him and Athena, 421 – 415 BCE</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Hera in Homer; Hera alone in Hesiod</span><span class=\"dt-k\">Fell to</span><span class=\"dt-v\">Lemnos, thrown by Zeus in one Homeric story</span><span class=\"dt-k\">Famous work</span><span class=\"dt-v\">The shield of Achilles, made for Thetis</span></div>","traditional":"","hanzi":"Ἥφαιστος","pinyin":"Hephaistos","translations":"","citation":"","answerText":"Hephaestus","tags":["deity","mythology","religion","greece","archaeology"],"difficulty":1,"locator":{"name":"Lemnos","at":[25.25,39.9167],"frame":[22.8,37.5,26.6,40.6],"note":"Lemnos, where Zeus threw him down in one story, and Athens, where he shared a temple with Athena above the Agora.","also":[{"name":"Athens","at":[23.7222,37.9722]}]},"undatable":true,"family":"greek-gods:hephaestus"},
 {"id":"gr-902","num":902,"category":"Ancient Greece","question":"Messenger of the gods and guide of the dead, the trickster <span class=\"blank\">_____</span> was the son of Zeus and Maia, and his bearded head topped the stone pillars at Athenian doors.","answer":"Hermes","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Herms damaged</span><span class=\"dt-v\">415 BCE, at Athens, in one night</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and the nymph Maia</span><span class=\"dt-k\">Birthplace</span><span class=\"dt-v\">A cave on Mount Cyllene in Arcadia</span><span class=\"dt-k\">First deeds</span><span class=\"dt-v\">Made the lyre and stole Apollo’s cattle</span></div>","traditional":"","hanzi":"Ἑρμῆς","pinyin":"Hermes","translations":"","citation":"","answerText":"Hermes","tags":["deity","mythology","religion","greece","archaeology"],"difficulty":1,"locator":{"name":"Mount Cyllene","at":[22.3969,37.9397],"frame":[21.2,36.7,24.3,40.6],"note":"Mount Cyllene, where he was born; Pieria, Onchestus and Pylos on the road of the stolen cattle; Parnassus, home of the three winged sisters; and Athens, whose herms were damaged in 415 BCE.","also":[{"name":"Pieria","at":[22.4167,40.25]},{"name":"Onchestus","at":[23.147,38.3649]},{"name":"Pylos","at":[21.695,37.0272]},{"name":"Mount Parnassus","at":[22.6242,38.5358]},{"name":"Athens","at":[23.7222,37.9722]}]},"undatable":true,"family":"greek-gods:hermes"},
 {"id":"gr-903","num":903,"category":"Ancient Greece","question":"Son of Zeus and the mortal Semele, <span class=\"blank\">_____</span> was the god of wine, followed in myth by satyrs and maenads and honoured at Athens with plays.","answer":"Dionysus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First named</span><span class=\"dt-v\">c. 1400 – 1200 BCE, on Linear B tablets</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Zeus and Semele, a mortal woman of Thebes</span><span class=\"dt-k\">God of</span><span class=\"dt-v\">Wine, wild joy and the theatre</span><span class=\"dt-k\">Followers</span><span class=\"dt-v\">Satyrs, and maenads who dance on the mountains</span></div>","traditional":"","hanzi":"Διόνυσος","pinyin":"Dionysos","translations":"","citation":"","answerText":"Dionysus","tags":["deity","mythology","religion","greece","literature"],"difficulty":1,"locator":{"name":"Thebes","at":[23.3178,38.3208],"frame":[21,35.2,26.6,40.2],"note":"Thebes, home of his mother Semele; Khania and Pylos, whose tablets name him; and Athens, whose festivals honoured him with plays.","also":[{"name":"Khania","at":[24.017,35.517]},{"name":"Pylos","at":[21.695,37.0272]},{"name":"Athens","at":[23.7222,37.9722]}]},"undatable":true,"family":"greek-gods:dionysus"},
@@ -5627,8 +5627,8 @@ window.CARD_DATA = [
 {"id":"rm-901","num":"901","category":"Ancient Rome","question":"Taken from her family as a girl, a <span class=\"blank\">_____</span> gained the right to make her own will, guarded sacred objects that no outsider might see, and had a reserved place at the gladiator shows.","answer":"Vestal Virgin","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Served</span><span class=\"dt-v\">Vesta, keeping her undying fire</span><span class=\"dt-k\">Number</span><span class=\"dt-v\">six at a time</span><span class=\"dt-k\">Vow</span><span class=\"dt-v\">chastity for 30 years</span><span class=\"dt-k\">Penalty</span><span class=\"dt-v\">burial alive, for unchastity</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Vestal Virgin","tags":["title","religion","institution","history","rome"],"difficulty":2,"locator":{"name":"Rome","at":[12.481,41.898],"zoom":10},"undatable":true},
 {"id":"rm-902","num":"902","category":"Ancient Rome","question":"Forbidden to ride a horse, swear an oath or touch a corpse, Jupiter’s own <span class=\"blank\">_____</span> was the most honoured of a group of Roman priests whose title later passed to men serving deified emperors.","answer":"flamen","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Office</span><span class=\"dt-v\">one god’s own priest, held for life</span><span class=\"dt-k\">Chief three</span><span class=\"dt-v\">for Jupiter, Mars and Quirinus</span><span class=\"dt-k\">Number</span><span class=\"dt-v\">15 in all, says Festus</span><span class=\"dt-k\">Badge</span><span class=\"dt-v\">a close-fitting cap, the apex</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"flamen","tags":["title","religion","history","rome","republic"],"difficulty":3},
 {"id":"rm-903","num":"903","category":"Ancient Rome","question":"Leading nobles, with the emperor always among them, made up the <span class=\"blank\">_____</span>, who prayed in a grove outside Rome for the grain to ripen and had an account of their ceremonies carved on marble.","answer":"Arval Brethren","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Worshipped</span><span class=\"dt-v\">Dea Dia, a goddess of daylight</span><span class=\"dt-k\">Badge</span><span class=\"dt-v\">a wreath of wheat ears</span><span class=\"dt-k\">Restored</span><span class=\"dt-v\">c. 28 BCE, by the future Augustus</span><span class=\"dt-k\">Records cover</span><span class=\"dt-v\">21 BCE – 304 CE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Arval Brethren","tags":["institution","religion","history","rome","principate"],"difficulty":4,"locator":{"name":"Grove of Dea Dia","at":[12.4017,41.8311],"note":"Grove of Dea Dia — the priesthood’s sacred grove"}},
-{"id":"rm-904","num":"904","category":"Ancient Rome","question":"Consuls sacrificed to <span class=\"blank\">_____</span> as they entered office, generals ended their triumphs at his shrine, and priests read lightning and birds for the will of this king of the Roman gods.","answer":"Jupiter","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Domain</span><span class=\"dt-v\">the sky, light, rain and thunder</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Zeus</span><span class=\"dt-k\">Emblems</span><span class=\"dt-v\">thunderbolt, staff and eagle</span><span class=\"dt-k\">Main temple</span><span class=\"dt-v\">on the Capitol, with Juno and Minerva</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Jupiter","tags":["deity","religion","history","rome"],"difficulty":1,"undatable":true,"family":"roman-gods:jupiter"},
-{"id":"rm-905","num":"905","category":"Ancient Rome","question":"Queen of the Roman gods, <span class=\"blank\">_____</span> shared the great Capitoline temple with her husband and Minerva, was brought to Rome from captured Veii, and drives Aeneas’s ships through storms in Virgil’s poem.","answer":"Juno","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Domain</span><span class=\"dt-v\">women, marriage and childbirth</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Hera</span><span class=\"dt-k\">Sacred days</span><span class=\"dt-v\">the Kalends, the first of each month</span><span class=\"dt-k\">Famous temple</span><span class=\"dt-v\">Juno Moneta’s, where Rome made coins</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Juno","tags":["deity","religion","history","rome","women"],"difficulty":2,"undatable":true,"family":"roman-gods:juno"},
+{"id":"rm-904","num":"904","category":"Ancient Rome","question":"Consuls sacrificed to <span class=\"blank\">_____</span> as they entered office, generals ended their triumphs at his shrine, and priests read lightning and birds for the will of this king of the Roman gods.","answer":"Jupiter","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Domain</span><span class=\"dt-v\">the sky, light, rain and thunder</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Zeus</span><span class=\"dt-k\">Emblems</span><span class=\"dt-v\">thunderbolt, staff and eagle</span><span class=\"dt-k\">Main temple</span><span class=\"dt-v\">on the Capitol, with Juno and Minerva</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Jupiter","tags":["deity","religion","history","rome"],"difficulty":1,"undatable":true,"family":"roman-gods:jupiter","dateCites":[null,[3,1],null,null]},
+{"id":"rm-905","num":"905","category":"Ancient Rome","question":"Queen of the Roman gods, <span class=\"blank\">_____</span> shared the great Capitoline temple with her husband and Minerva, was brought to Rome from captured Veii, and drives Aeneas’s ships through storms in Virgil’s poem.","answer":"Juno","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Domain</span><span class=\"dt-v\">women, marriage and childbirth</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Hera</span><span class=\"dt-k\">Sacred days</span><span class=\"dt-v\">the Kalends, the first of each month</span><span class=\"dt-k\">Famous temple</span><span class=\"dt-v\">Juno Moneta’s, where Rome made coins</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Juno","tags":["deity","religion","history","rome","women"],"difficulty":2,"undatable":true,"family":"roman-gods:juno","dateCites":[null,[1,3],null,null]},
 {"id":"rm-906","num":"906","category":"Ancient Rome","question":"Shown in a helmet with an owl as her companion, <span class=\"blank\">_____</span> watched over weavers, doctors, teachers and poets, was said to have invented numbers, and was specially honoured by the emperor Domitian.","answer":"Minerva","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Realm</span><span class=\"dt-v\">crafts, learning and war</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Athena</span><span class=\"dt-k\">Festival</span><span class=\"dt-v\">19 March, the Quinquatrus</span><span class=\"dt-k\">Main temple</span><span class=\"dt-v\">the Capitol, with Jupiter and Juno</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Minerva","tags":["deity","religion","history","rome"],"difficulty":2,"undatable":true,"family":"roman-gods:minerva"},
 {"id":"rm-907","num":"907","category":"Ancient Rome","question":"Said to have been brought together under Rome’s Etruscan kings, the <span class=\"blank\">_____</span> shared one great temple as chief gods of the state, and towns from Italy to Africa raised copies of it.","answer":"Capitoline Triad","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Temple dedicated</span><span class=\"dt-v\">509 BCE, by tradition</span><span class=\"dt-k\">Members</span><span class=\"dt-v\">Jupiter, Juno and Minerva</span><span class=\"dt-k\">Older shrine</span><span class=\"dt-v\">on the Quirinal Hill</span><span class=\"dt-k\">Copies</span><span class=\"dt-v\">Capitolia, mainly in Italy and Africa</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Capitoline Triad","tags":["deity","religion","history","rome"],"difficulty":3},
 {"id":"rm-908","num":"908","category":"Ancient Rome","question":"Honoured next after Jupiter and matched with the Greek Ares, <span class=\"blank\">_____</span> was served by dancing priests who clashed his sacred shields, and gave his name to the month when the war season opened.","answer":"Mars","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Early dedication</span><span class=\"dt-v\">late 6th century BCE, at Satricum</span><span class=\"dt-k\">Main temple</span><span class=\"dt-v\">Mars Ultor, dedicated 2 BCE</span><span class=\"dt-k\">Realm</span><span class=\"dt-v\">war, and the fields and flocks</span><span class=\"dt-k\">Sons</span><span class=\"dt-v\">Romulus and Remus, in legend</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Mars","tags":["deity","religion","warfare","history","rome"],"difficulty":1,"undatable":true,"family":"roman-gods:mars"},
@@ -5637,7 +5637,7 @@ window.CARD_DATA = [
 {"id":"rm-911","num":"911","category":"Ancient Rome","question":"First of the gods to be called on at a Roman sacrifice, <span class=\"blank\">_____</span> had, in Ovid’s view, no Greek counterpart, and shared the bronze coins of the Republic with a ship’s prow.","answer":"Janus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">God of</span><span class=\"dt-v\">doors, gateways and beginnings</span><span class=\"dt-k\">Shown with</span><span class=\"dt-v\">two faces, a staff and a key</span><span class=\"dt-k\">Shrine doors</span><span class=\"dt-v\">open in war, shut in peace</span><span class=\"dt-k\">Named after him</span><span class=\"dt-v\">January</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Janus","tags":["deity","religion","history","rome"],"difficulty":3,"undatable":true},
 {"id":"rm-912","num":"912","category":"Ancient Rome","question":"Driven out by his own son Jupiter, <span class=\"blank\">_____</span> was said to have ruled Latium in a golden age of peace, and a planet and a day of the week still bear his name.","answer":"Saturn","answerDate":"<div class=\"dt\"><span class=\"dt-k\">God of</span><span class=\"dt-v\">sowing and farming</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Kronos</span><span class=\"dt-k\">Festival</span><span class=\"dt-v\">the Saturnalia, from 17 December</span><span class=\"dt-k\">Temple</span><span class=\"dt-v\">by the Forum, holding the state treasury</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Saturn","tags":["deity","religion","history","mythology","rome"],"difficulty":1,"locator":{"name":"Temple of Saturn, Rome","at":[12.4842,41.8925],"note":"Temple of Saturn, Rome — a centre of worship"},"undatable":true,"family":"roman-gods:saturn"},
 {"id":"rm-913","num":"913","category":"Ancient Rome","question":"Honoured with wine, garlands and a share of the family meal, the <span class=\"blank\">_____</span> guarded Roman homes and street corners, and one of them speaks the opening lines of a comedy by Plautus.","answer":"Lares","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a pair of dancing young men</span><span class=\"dt-k\">House shrine</span><span class=\"dt-v\">the lararium, often near the kitchen</span><span class=\"dt-k\">Festival</span><span class=\"dt-v\">the Compitalia, around 1 January</span><span class=\"dt-k\">Worshipped with</span><span class=\"dt-v\">the Penates, gods of the food store</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Lares","tags":["deity","religion","history","rome"],"difficulty":4,"undatable":true},
-{"id":"rm-914","num":"914","category":"Ancient Rome","question":"Every Roman man was thought to have a <span class=\"blank\">_____</span>, a god who was born with him and watched over his life, as did places, army units and even the Roman people as a whole.","answer":"Genius","answerDate":"<div class=\"dt\"><span class=\"dt-k\">For women</span><span class=\"dt-v\">a Juno instead</span><span class=\"dt-k\">Honoured with</span><span class=\"dt-v\">unmixed wine on birthdays</span><span class=\"dt-k\">In paintings</span><span class=\"dt-v\">a man in a toga pouring an offering</span><span class=\"dt-k\">The emperor’s</span><span class=\"dt-v\">oaths were sworn by it</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Genius","tags":["deity","religion","history","rome"],"difficulty":4,"undatable":true},
+{"id":"rm-914","num":"914","category":"Ancient Rome","question":"Every Roman man was thought to have a <span class=\"blank\">_____</span>, a god who was born with him and watched over his life, as did places, army units and even the Roman people as a whole.","answer":"Genius","answerDate":"<div class=\"dt\"><span class=\"dt-k\">For women</span><span class=\"dt-v\">a Juno instead</span><span class=\"dt-k\">Honoured with</span><span class=\"dt-v\">unmixed wine on birthdays</span><span class=\"dt-k\">In paintings</span><span class=\"dt-v\">a man in a toga pouring an offering</span><span class=\"dt-k\">The emperor’s</span><span class=\"dt-v\">oaths were sworn by it</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Genius","tags":["deity","religion","history","rome"],"difficulty":4,"undatable":true,"dateCites":[null,[1],null,null]},
 {"id":"rm-915","num":"915","category":"Ancient Rome","question":"Set in a kitchen wall or a main hall, the <span class=\"blank\">_____</span> was where a Roman household honoured its guardian gods, often with a painting of two dancing youths and a snake or two below.","answer":"lararium","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Usual place</span><span class=\"dt-v\">in or near the kitchen, or in the atrium</span><span class=\"dt-k\">Forms</span><span class=\"dt-v\">a painting, a niche or a built shrine</span><span class=\"dt-k\">Offerings</span><span class=\"dt-v\">wine, incense, cakes, fruit and flowers</span><span class=\"dt-k\">At Pompeii</span><span class=\"dt-v\">about 570 known</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"lararium","tags":["object","religion","history","rome","archaeology"],"difficulty":4,"undatable":true},
 {"id":"rm-916","num":"916","category":"Ancient Rome","question":"When the Roman <span class=\"blank\">_____</span> came round, law courts shut, even slaves were meant to rest, and a herald gave warning so that certain priests should see nobody at work.","answer":"feriae","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">holy days set aside for the gods</span><span class=\"dt-k\">Kinds</span><span class=\"dt-v\">fixed, movable or specially ordered</span><span class=\"dt-k\">Number</span><span class=\"dt-v\">about 45 named days, plus every Ides</span><span class=\"dt-k\">Penalty</span><span class=\"dt-v\">a fine, or a pig for a slip</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"feriae","tags":["practice","religion","history","rome"],"difficulty":5,"undatable":true},
 {"id":"rm-917","num":"917","category":"Ancient Rome","question":"Friends exchanged candles, gambling was allowed and masters might wait on their own slaves at the Roman <span class=\"blank\">_____</span>, a midwinter holiday said to recall a lost golden age.","answer":"Saturnalia","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Honoured</span><span class=\"dt-v\">the god Saturn</span><span class=\"dt-k\">First held</span><span class=\"dt-v\">497 BCE, by tradition</span><span class=\"dt-k\">Public banquet</span><span class=\"dt-v\">217 BCE, during Hannibal’s war</span><span class=\"dt-k\">Held</span><span class=\"dt-v\">from 17 December, for up to 7 days</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Saturnalia","tags":["event","religion","history","rome"],"difficulty":3},
@@ -10455,7 +10455,7 @@ window.CARD_DATA = [
 {"id":"gin-019","num":"019","category":"Geography","question":"The state or union territory shaded on the map is <span class=\"blank\">_____</span>.","answer":"Delhi","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Capital moved here</span><span class=\"dt-v\">1911</span><span class=\"dt-k\">Named NCT</span><span class=\"dt-v\">1 February 1992</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Delhi","tags":["place","geography","india","union territory","north india"],"difficulty":2,"map":{"layer":"india-states"},"facts":[["Kind","Union territory"],["Capital","New Delhi"],["Population","16.8M (2011)"],["Area","1.48k km² (573 sq mi)"]]},
 {"id":"gin-701","num":"701","category":"Geography","question":"The city marked on the map is <span class=\"blank\">_____</span>.","answer":"Ahmedabad","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">1411</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Ahmedabad","tags":["place","geography","india","city"],"difficulty":3,"locator":{"name":"Ahmedabad","at":[72.5714,23.0225],"zoom":6,"ask":true},"facts":[["Population","5.63M (2011)"],["Area","519 km² (200 sq mi)"],["State","Gujarat"],["Known for","Walled old city, cotton mills"]],"notes":["Population and area are the census entry ‘(a) Ahmadabad’ of table A-04 (the municipal corporation with its outgrowths), the city line under the urban agglomeration of 6.36 million.","The Sabarmati Riverfront sentence rests on Pessina's abstract; the heavy-metal sentence on Mohanty et al.'s; the semi-arid catchment on Sonam et al.'s."]},
 {"id":"eg-401","num":"401","category":"Ancient Egypt","question":"Built around a horseshoe-shaped lake at the southern end of Karnak, the <span class=\"blank\">_____</span> was the chief home of Amun’s wife, where worshippers drank themselves to sleep to meet a dangerous goddess.","answer":"Precinct of Mut","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Oldest ruins</span><span class=\"dt-v\">c. 1479–1425 BCE, first temple walls still standing</span><span class=\"dt-k\">Enlarged</span><span class=\"dt-v\">c. 690–664 BCE, land to the north added by Taharqa</span><span class=\"dt-k\">Outer walls</span><span class=\"dt-v\">4th century BCE, great walls round the whole site</span><span class=\"dt-k\">Size</span><span class=\"dt-v\">Over 8 hectares (20 acres), with three major temples</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Precinct of Mut","tags":["building","religion","egypt","thebes","karnak","new kingdom"],"difficulty":4,"locator":{"name":"Karnak","at":[32.6583,25.7183],"zoom":10}},
-{"id":"eg-402","num":"402","category":"Ancient Egypt","question":"Chief god of the Theban region until Amun overshadowed him, <span class=\"blank\">_____</span> gave his name to the Mentuhotep kings and remained the model to whom warrior pharaohs were compared in battle.","answer":"Montu","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Bull cemetery</span><span class=\"dt-v\">360–343 BCE, opened for the Buchis bulls</span><span class=\"dt-k\">Role</span><span class=\"dt-v\">War, and the king as conqueror</span><span class=\"dt-k\">Appearance</span><span class=\"dt-v\">Falcon’s head, two tall feathers and a sun disc</span><span class=\"dt-k\">Temples</span><span class=\"dt-v\">Armant, Tod, Medamud and Karnak</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Montu","tags":["deity","religion","warfare","egypt","thebes"],"difficulty":4},
+{"id":"eg-402","num":"402","category":"Ancient Egypt","question":"Chief god of the Theban region until Amun overshadowed him, <span class=\"blank\">_____</span> gave his name to the Mentuhotep kings and remained the model to whom warrior pharaohs were compared in battle.","answer":"Montu","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Bull cemetery</span><span class=\"dt-v\">360–343 BCE, opened for the Buchis bulls</span><span class=\"dt-k\">Role</span><span class=\"dt-v\">War, and the king as conqueror</span><span class=\"dt-k\">Appearance</span><span class=\"dt-v\">Falcon’s head, two tall feathers and a sun disc</span><span class=\"dt-k\">Temples</span><span class=\"dt-v\">Armant, Tod, Medamud and Karnak</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Montu","tags":["deity","religion","warfare","egypt","thebes"],"difficulty":4,"dateCites":[null,[1],null,null]},
 {"id":"eg-403","num":"403","category":"Ancient Egypt","question":"Facing the temples of the living across the Nile, the <span class=\"blank\">_____</span> was a city of the dead where pharaohs lay in hidden desert valleys and officials in rock-cut tombs along the slopes.","answer":"Theban Necropolis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Royal burials</span><span class=\"dt-v\">c. 1504–1069 BCE, in hidden desert valleys</span><span class=\"dt-k\">Area</span><span class=\"dt-v\">About 10 square km (3.9 square miles)</span><span class=\"dt-k\">Private tombs</span><span class=\"dt-v\">412 have official numbers</span><span class=\"dt-k\">Later reuse</span><span class=\"dt-v\">190 private tombs show signs of it</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Theban Necropolis","tags":["place","archaeology","religion","egypt","thebes","new kingdom"],"difficulty":4,"locator":{"name":"Theban Necropolis","at":[32.6,25.7333],"zoom":11}},
 {"id":"eg-404","num":"404","category":"Ancient Egypt","question":"Beneath a peak shaped like a natural pyramid, the <span class=\"blank\">_____</span> hid Egypt’s rulers in deep rock-cut tombs whose walls guided them through the underworld, yet robbers still broke into nearly all of them.","answer":"Valley of the Kings","answerDate":"<div class=\"dt\"><span class=\"dt-k\">In use</span><span class=\"dt-v\">c. 1504–1069 BCE, over four centuries of royal burials</span><span class=\"dt-k\">Greatest find</span><span class=\"dt-v\">1922, Tutankhamun’s nearly intact tomb</span><span class=\"dt-k\">Tombs</span><span class=\"dt-v\">Over 60 and about 20 unfinished pits</span><span class=\"dt-k\">Location</span><span class=\"dt-v\">Desert valley west of the Nile at Thebes</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Valley of the Kings","tags":["place","history","egypt","thebes","religion","new kingdom"],"difficulty":1,"locator":{"name":"Valley of the Kings","at":[32.6024,25.7403],"zoom":10}},
 {"id":"eg-405","num":"405","category":"Ancient Egypt","question":"Thanks to an ancient papyrus plan with room sizes written in, the <span class=\"blank\">_____</span> shows how designers laid out a pharaoh’s last home and what changed when he died early.","answer":"Tomb of Ramesses IV","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Date</span><span class=\"dt-v\">c. 1153–1147 BCE, finished in haste</span><span class=\"dt-k\">Mummy found</span><span class=\"dt-v\">1898, in the tomb of Amenhotep II</span><span class=\"dt-k\">Layout</span><span class=\"dt-v\">Three corridors, antechamber, burial chamber, annexe</span><span class=\"dt-k\">Sarcophagus</span><span class=\"dt-v\">Pink granite, 3.55 metres (11.6 feet) long</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tomb of Ramesses IV","tags":["building","religion","architecture","egypt","thebes","new kingdom"],"difficulty":4,"locator":{"name":"Valley of the Kings","at":[32.6024,25.7403],"zoom":10}},
@@ -10526,7 +10526,7 @@ window.CARD_DATA = [
 {"id":"eg-430","num":"430","category":"Ancient Egypt","question":"Hidden in the cliffs near Deir el-Bahari, the <span class=\"blank\">_____</span> preserved the damaged mummies of great pharaohs such as Thutmose III, Seti I and Ramesses II long after their own tombs had been robbed.","answer":"Royal Cache","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Family tomb</span><span class=\"dt-v\">c. 978–959 BCE, for the high priest Pinedjem II</span><span class=\"dt-k\">Kings moved in</span><span class=\"dt-v\">c. 945–924 BCE at the earliest</span><span class=\"dt-k\">Emptied</span><span class=\"dt-v\">1881 in only two days</span><span class=\"dt-k\">Held</span><span class=\"dt-v\">at least 40 bodies, many of them royal</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Royal Cache","tags":["building","history","religion","egypt","thebes","third intermediate period"],"difficulty":4,"locator":{"name":"Deir el-Bahari","at":[32.6075,25.7375],"zoom":12}},
 {"id":"eg-431","num":"431","category":"Ancient Egypt","question":"Walled up in a side room of the <span class=\"blank\">_____</span> by officials of a later age, the rescued mummies of Thutmose IV, Merneptah and other pharaohs lay hidden until modern times.","answer":"Tomb of Amenhotep II","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Built</span><span class=\"dt-v\">c. 1427–1400 BCE</span><span class=\"dt-k\">Reused</span><span class=\"dt-v\">c. 1069–945 BCE</span><span class=\"dt-k\">Opened</span><span class=\"dt-v\">1898, its owner still in his sarcophagus</span><span class=\"dt-k\">Burial chamber</span><span class=\"dt-v\">six pillars, a sunken crypt and a starry ceiling</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tomb of Amenhotep II","tags":["building","religion","history","egypt","thebes","new kingdom","valley of the kings"],"difficulty":4,"locator":{"name":"Valley of the Kings","at":[32.6024,25.7403],"zoom":10}},
 {"id":"eg-432","num":"432","category":"Ancient Egypt","question":"Egyptian scribes hid the real name of <span class=\"blank\">_____</span>, a prince whose mother Tiye drew palace women and high officials into her scheme, by recording him as one ‘who bore that other name’.","answer":"Pentawere","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Father</span><span class=\"dt-v\">Ramesses III</span><span class=\"dt-k\">Plot</span><span class=\"dt-v\">harem conspiracy to put him on the throne</span><span class=\"dt-k\">Fate</span><span class=\"dt-v\">found guilty and allowed to take his own life</span><span class=\"dt-k\">Possible mummy</span><span class=\"dt-v\">Unknown Man E, in a plain coffin</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Pentawere","tags":["person","history","politics","egypt","thebes","new kingdom"],"difficulty":5},
-{"id":"eg-433","num":"433","category":"Ancient Egypt","question":"Lord of a barren kingdom of sand that the sun must cross each night, the god <span class=\"blank\">_____</span> was also honoured by metalworkers and carried around temple walls in a sacred boat.","answer":"Sokar","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Aspect</span><span class=\"dt-v\">god of the dead and of rebirth</span><span class=\"dt-k\">Cult centre</span><span class=\"dt-v\">Memphis</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a falcon and a man with a falcon’s head</span><span class=\"dt-k\">Joined with</span><span class=\"dt-v\">Ptah and Osiris, as Ptah-Sokar-Osiris</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sokar","tags":["deity","religion","history","egypt","thebes","memphis"],"difficulty":4},
+{"id":"eg-433","num":"433","category":"Ancient Egypt","question":"Lord of a barren kingdom of sand that the sun must cross each night, the god <span class=\"blank\">_____</span> was also honoured by metalworkers and carried around temple walls in a sacred boat.","answer":"Sokar","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Aspect</span><span class=\"dt-v\">god of the dead and of rebirth</span><span class=\"dt-k\">Cult centre</span><span class=\"dt-v\">Memphis</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a falcon and a man with a falcon’s head</span><span class=\"dt-k\">Joined with</span><span class=\"dt-v\">Ptah and Osiris, as Ptah-Sokar-Osiris</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sokar","tags":["deity","religion","history","egypt","thebes","memphis"],"difficulty":4,"dateCites":[[1,2,3],null,null,null]},
 {"id":"eg-434","num":"434","category":"Ancient Egypt","question":"Bringing people to the tombs of their ancestors and a god’s statue to the temples of dead kings, the <span class=\"blank\">_____</span> was a great yearly celebration on the west bank at Thebes.","answer":"Beautiful Festival of the Valley","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Likely beginning</span><span class=\"dt-v\">c. 2055–2004 BCE, under Mentuhotep II</span><span class=\"dt-k\">God</span><span class=\"dt-v\">Amun, ferried over from Karnak</span><span class=\"dt-k\">Season</span><span class=\"dt-v\">second month of the harvest season</span><span class=\"dt-k\">Length</span><span class=\"dt-v\">two days, starting at a new moon</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Beautiful Festival of the Valley","tags":["event","religion","history","egypt","thebes","new kingdom"],"difficulty":4},
 {"id":"eg-435","num":"435","category":"Ancient Egypt","question":"From the forts of the Delta to the temple of a pharaoh at Thebes, the <span class=\"blank\">_____</span> let Egyptians guard an entrance in a style probably learned from the lands they fought over in Syria.","answer":"Migdol","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Famous example</span><span class=\"dt-v\">c. 1184–1153 BCE</span><span class=\"dt-v dt-sub\">at Medinet Habu</span><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">a fortified tower-gate</span><span class=\"dt-k\">Word</span><span class=\"dt-v\">Semitic, borrowed into Egyptian</span><span class=\"dt-k\">Plan</span><span class=\"dt-v\">a passage between two projecting towers</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Migdol","tags":["building","warfare","history","egypt","thebes","new kingdom"],"difficulty":5},
 {"id":"eg-436","num":"436","category":"Ancient Egypt","question":"Built inside the walls of a pharaoh’s temple, the town of <span class=\"blank\">_____</span> had tall houses on narrow alleys, farmers who also worked for nearby monasteries, and a church in an old temple court.","answer":"Djeme","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Christian town</span><span class=\"dt-v\">c. 600–800 CE, called Jeme in Coptic</span><span class=\"dt-k\">Abandoned</span><span class=\"dt-v\">9th century CE at the latest</span><span class=\"dt-k\">Location</span><span class=\"dt-v\">Medinet Habu, on the west bank at Thebes</span><span class=\"dt-k\">Sacred as</span><span class=\"dt-v\">Resting place of Amun and eight early gods</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Djeme","tags":["place","history","religion","egypt","thebes","coptic"],"difficulty":5,"locator":{"name":"Djeme","at":[32.6008,25.7197],"zoom":11}},
@@ -10622,7 +10622,7 @@ window.CARD_DATA = [
 {"id":"eg-566","num":"566","category":"Ancient Egypt","question":"In an enclosure among the palaces of a great port, the <span class=\"blank\">_____</span> drew visiting Roman rulers and gave a new line of kings a famous conqueror to claim as their own.","answer":"Tomb of Alexander the Great","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Death</span><span class=\"dt-v\">323 BCE</span><span class=\"dt-v dt-sub\">at Babylon</span><span class=\"dt-k\">Body taken</span><span class=\"dt-v\">321 BCE, by Ptolemy</span><span class=\"dt-k\">First burial</span><span class=\"dt-v\">probably Memphis, before the move to Alexandria</span><span class=\"dt-k\">Fate</span><span class=\"dt-v\">never found by archaeologists</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tomb of Alexander the Great","tags":["building","history","archaeology","egypt","alexandria","hellenistic","ptolemaic"],"difficulty":3,"locator":{"name":"Alexandria","at":[29.8925,31.1975],"zoom":9}},
 {"id":"eg-567","num":"567","category":"Ancient Egypt","question":"Rival generals created <span class=\"blank\">_____</span>, a form of rule that rested on victory in war, treated conquered land as family property and surrounded the throne with chosen friends.","answer":"Hellenistic kingship","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First kings</span><span class=\"dt-v\">306 BCE, Antigonus and his son Demetrius</span><span class=\"dt-k\">Greek title</span><span class=\"dt-v\">basileus, with no country named</span><span class=\"dt-k\">Royal emblem</span><span class=\"dt-v\">the diadem</span><span class=\"dt-k\">Second role</span><span class=\"dt-v\">pharaoh of Egypt, crowned at Memphis</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hellenistic kingship","tags":["concept","politics","history","egypt","hellenistic","ptolemaic"],"difficulty":4},
 {"id":"eg-568","num":"568","category":"Ancient Egypt","question":"Drawn from one powerful family for generations, the <span class=\"blank\">_____</span> led an ancient priesthood and put the crown on Macedonian kings who wished to be accepted as pharaohs.","answer":"High Priest of Ptah","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Famous holder</span><span class=\"dt-v\">41 BCE, death of Psherenptah</span><span class=\"dt-k\">Seat</span><span class=\"dt-v\">the temple of Ptah at Memphis</span><span class=\"dt-k\">Egyptian title</span><span class=\"dt-v\">greatest of the directors of craftsmen</span><span class=\"dt-k\">Dress</span><span class=\"dt-v\">a panther skin and jackal collar</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"High Priest of Ptah","tags":["title","religion","politics","egypt","memphis","ptolemaic"],"difficulty":4,"locator":{"name":"Memphis","at":[31.255,29.8494],"zoom":9}},
-{"id":"eg-569","num":"569","category":"Ancient Egypt","question":"Favoured by a Macedonian dynasty in its new capital, <span class=\"blank\">_____</span> blended the traits of Greek gods with an older Egyptian cult, and his worship later spread across the Roman world.","answer":"Serapis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Origin</span><span class=\"dt-v\">Osiris-Apis, the dead bull of Memphis</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">bearded and enthroned, with Cerberus beside him</span><span class=\"dt-k\">Partner</span><span class=\"dt-v\">the goddess Isis</span><span class=\"dt-k\">Power</span><span class=\"dt-v\">healing the sick</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Serapis","tags":["deity","religion","egypt","alexandria","hellenistic","ptolemaic"],"difficulty":3,"undatable":true},
+{"id":"eg-569","num":"569","category":"Ancient Egypt","question":"Favoured by a Macedonian dynasty in its new capital, <span class=\"blank\">_____</span> blended the traits of Greek gods with an older Egyptian cult, and his worship later spread across the Roman world.","answer":"Serapis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Origin</span><span class=\"dt-v\">Osiris-Apis, the dead bull of Memphis</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">bearded and enthroned, with Cerberus beside him</span><span class=\"dt-k\">Partner</span><span class=\"dt-v\">the goddess Isis</span><span class=\"dt-k\">Power</span><span class=\"dt-v\">healing the sick</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Serapis","tags":["deity","religion","egypt","alexandria","hellenistic","ptolemaic"],"difficulty":3,"undatable":true,"dateCites":[null,null,null,[1,2,6]]},
 {"id":"eg-570","num":"570","category":"Ancient Egypt","question":"With splendid columned halls and a library of its own, the <span class=\"blank\">_____</span> was the chief sanctuary of a god whose worship spread from Egypt across the Mediterranean world.","answer":"Serapeum of Alexandria","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Column raised</span><span class=\"dt-v\">297–302 CE, for the emperor Diocletian</span><span class=\"dt-k\">Worship ended</span><span class=\"dt-v\">391–392 CE, amid riots with Christians</span><span class=\"dt-k\">Founder</span><span class=\"dt-v\">Ptolemy III</span><span class=\"dt-k\">Style</span><span class=\"dt-v\">Greek, not Egyptian</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Serapeum of Alexandria","tags":["building","religion","egypt","alexandria","hellenistic","ptolemaic"],"difficulty":3,"locator":{"name":"Serapeum of Alexandria","at":[29.8969,31.1819],"zoom":9}},
 {"id":"eg-581","num":"581","category":"Ancient Egypt","question":"First a kind of settlement overseas, the <span class=\"blank\">_____</span> gave the Ptolemies an army of reservists who lived off the land in peacetime and fought only when the king called.","answer":"cleruchy","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First known</span><span class=\"dt-v\">late 6th century BCE, among Athenian settlers</span><span class=\"dt-k\">In battle</span><span class=\"dt-v\">217 BCE, some 36,000 foot soldiers at Raphia</span><span class=\"dt-k\">Largest plots</span><span class=\"dt-v\">100 arouras, for a cavalryman</span><span class=\"dt-k\">Main region</span><span class=\"dt-v\">the Faiyum</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"cleruchy","tags":["institution","practice","economy","warfare","egypt","ptolemaic","hellenistic"],"difficulty":4},
 {"id":"eg-582","num":"582","category":"Ancient Egypt","question":"Praised by the poet Theocritus as lord of countless cities, the pharaoh <span class=\"blank\">_____</span> helped to make Alexandria a great centre of culture and founded Red Sea harbours to bring elephants for his army.","answer":"Ptolemy II Philadelphus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Reigned</span><span class=\"dt-v\">285 – 246 BCE</span><span class=\"dt-k\">Revenue laws</span><span class=\"dt-v\">259 – 258 BCE</span><span class=\"dt-k\">Father</span><span class=\"dt-v\">Ptolemy I Soter</span><span class=\"dt-k\">Queen</span><span class=\"dt-v\">Arsinoe, his full sister</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Ptolemy II Philadelphus","tags":["ruler","person","history","politics","egypt","ptolemaic","hellenistic"],"difficulty":3,"timeline":{"from":"-0285","to":"-0246"}},
@@ -10959,14 +10959,14 @@ window.CARD_DATA = [
 {"id":"eg-659","num":"659","category":"Ancient Egypt","question":"Led by Amr ibn al-As with a small army, the <span class=\"blank\">_____</span> took the fortress of Babylon by siege and Alexandria by treaty, turning Roman territory into a land of the caliphs.","answer":"Muslim conquest of Egypt","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Invaded</span><span class=\"dt-v\">12 December 639 CE, under Amr ibn al-As</span><span class=\"dt-k\">Fortress falls</span><span class=\"dt-v\">9 April 641 CE, Babylon, in Old Cairo</span><span class=\"dt-k\">Treaty</span><span class=\"dt-v\">8 November 641 CE, giving up Alexandria</span><span class=\"dt-k\">Romans leave</span><span class=\"dt-v\">17 September 642 CE, by sea</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Muslim conquest of Egypt","tags":["war","history","egypt","islam","byzantine","alexandria"],"difficulty":3,"timeline":{"from":"0639-12-12","to":"0642-09-17"},"locator":{"name":"Cairo","at":[31.248,30.052],"zoom":9}},
 {"id":"eg-660","num":"660","category":"Ancient Egypt","question":"Ascribed to Horapollo, the <span class=\"blank\">_____</span> is a Greek guide to Egyptian signs that sometimes gives a right meaning for a false reason, and it taught Renaissance readers to see hieroglyphs as allegories.","answer":"Hieroglyphica","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Written</span><span class=\"dt-v\">probably 5th century CE, author disputed</span><span class=\"dt-k\">Rediscovered</span><span class=\"dt-v\">1419</span><span class=\"dt-v dt-sub\">the island of Andros</span><span class=\"dt-k\">First printed</span><span class=\"dt-v\">1505</span><span class=\"dt-v dt-sub\">Venice</span><span class=\"dt-k\">Contents</span><span class=\"dt-v\">189 signs explained, in two books</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hieroglyphica","tags":["text","history","egypt","writing","literature","hieroglyphs"],"difficulty":4},
 {"id":"eg-661","num":"661","category":"Ancient Egypt","question":"Shaped like a cross with a loop at the top, the <span class=\"blank\">_____</span> was the Egyptian hieroglyph for life that gods held to the noses of kings.","answer":"ankh","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">Life</span><span class=\"dt-k\">Shape</span><span class=\"dt-v\">A cross with a loop at the top</span><span class=\"dt-k\">In art</span><span class=\"dt-v\">A god offers life to the king</span><span class=\"dt-k\">Personal use</span><span class=\"dt-v\">Worn as an amulet</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"ankh","tags":["symbol","religion","history","egypt","writing"],"difficulty":2,"dateCites":[[4],[2],[1],[1,6]],"undatable":true},
-{"id":"eg-662","num":"662","category":"Ancient Egypt","question":"Shown as people, animals or a mixture of the two, the <span class=\"blank\">_____</span> included a chief god for every large town, and two could be joined in one name, as with Sobek-Ra.","answer":"ancient Egyptian deities","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Early statues</span><span class=\"dt-v\">c. 3300 BCE, three giant figures of Min</span><span class=\"dt-k\">Forms</span><span class=\"dt-v\">humans, animals and mixtures of the two</span><span class=\"dt-k\">Local gods</span><span class=\"dt-v\">each large town had its own main god</span><span class=\"dt-k\">Joined gods</span><span class=\"dt-v\">two in one, such as Amun-Ra</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"ancient Egyptian deities","tags":["deity","religion","history","egypt","mythology"],"difficulty":2,"undatable":true},
+{"id":"eg-662","num":"662","category":"Ancient Egypt","question":"Shown as people, animals or a mixture of the two, the <span class=\"blank\">_____</span> included a chief god for every large town, and two could be joined in one name, as with Sobek-Ra.","answer":"ancient Egyptian deities","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Early statues</span><span class=\"dt-v\">c. 3300 BCE, three giant figures of Min</span><span class=\"dt-k\">Forms</span><span class=\"dt-v\">humans, animals and mixtures of the two</span><span class=\"dt-k\">Local gods</span><span class=\"dt-v\">each large town had its own main god</span><span class=\"dt-k\">Joined gods</span><span class=\"dt-v\">two in one, such as Amun-Ra</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"ancient Egyptian deities","tags":["deity","religion","history","egypt","mythology"],"difficulty":2,"undatable":true,"dateCites":[null,null,null,[4,5]]},
 {"id":"eg-663","num":"663","category":"Ancient Egypt","question":"Said to sail by boat through the underworld each night, the sun god <span class=\"blank\">_____</span> was called the father of the pharaohs and was joined with Amun of Thebes in a single mighty god.","answer":"Ra","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Sun temples</span><span class=\"dt-v\">c. 2494 – 2345 BCE, built by kings</span><span class=\"dt-k\">Role</span><span class=\"dt-v\">sun god, creator, king of the gods</span><span class=\"dt-k\">Main cult centre</span><span class=\"dt-v\">Heliopolis, ‘city of the sun’</span><span class=\"dt-k\">Night journey</span><span class=\"dt-v\">12 hours by boat through the underworld</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Ra","tags":["deity","religion","history","egypt","mythology","heliopolis"],"difficulty":2,"undatable":true},
-{"id":"eg-664","num":"664","category":"Ancient Egypt","question":"Little known until the rise of Thebes, <span class=\"blank\">_____</span> became ‘King of the Gods’, answered questions through oracles at the vast temple of Karnak, and was matched by the Greeks with Zeus.","answer":"Amun","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Early temple</span><span class=\"dt-v\">c. 2112 – 2063 BCE, under Intef II</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the hidden one’</span><span class=\"dt-k\">Rank</span><span class=\"dt-v\">King of the Gods, joined with the sun</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Zeus, worshipped as Zeus Ammon at Siwa</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Amun","tags":["deity","religion","history","egypt","thebes","mythology"],"difficulty":3,"undatable":true},
-{"id":"eg-665","num":"665","category":"Ancient Egypt","question":"Carried in sacred boats from Karnak to Luxor at the Opet Festival, the <span class=\"blank\">_____</span> was a divine family of father, mother and moon-god son, worshipped together in a southern city.","answer":"Theban Triad","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Promoted</span><span class=\"dt-v\">c. 1473 – 1458 BCE, apparently first by Hatshepsut</span><span class=\"dt-k\">Father</span><span class=\"dt-v\">Amun, chief god of the city</span><span class=\"dt-k\">Mother</span><span class=\"dt-v\">Mut, who wears the double crown</span><span class=\"dt-k\">Son</span><span class=\"dt-v\">Khonsu, god of the moon</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Theban Triad","tags":["deity","religion","history","egypt","thebes","mythology"],"difficulty":4,"undatable":true},
+{"id":"eg-664","num":"664","category":"Ancient Egypt","question":"Little known until the rise of Thebes, <span class=\"blank\">_____</span> became ‘King of the Gods’, answered questions through oracles at the vast temple of Karnak, and was matched by the Greeks with Zeus.","answer":"Amun","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Early temple</span><span class=\"dt-v\">c. 2112 – 2063 BCE, under Intef II</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the hidden one’</span><span class=\"dt-k\">Rank</span><span class=\"dt-v\">King of the Gods, joined with the sun</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Zeus, worshipped as Zeus Ammon at Siwa</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Amun","tags":["deity","religion","history","egypt","thebes","mythology"],"difficulty":3,"undatable":true,"dateCites":[null,null,null,[7,8]]},
+{"id":"eg-665","num":"665","category":"Ancient Egypt","question":"Carried in sacred boats from Karnak to Luxor at the Opet Festival, the <span class=\"blank\">_____</span> was a divine family of father, mother and moon-god son, worshipped together in a southern city.","answer":"Theban Triad","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Promoted</span><span class=\"dt-v\">c. 1473 – 1458 BCE, apparently first by Hatshepsut</span><span class=\"dt-k\">Father</span><span class=\"dt-v\">Amun, chief god of the city</span><span class=\"dt-k\">Mother</span><span class=\"dt-v\">Mut, who wears the double crown</span><span class=\"dt-k\">Son</span><span class=\"dt-v\">Khonsu, god of the moon</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Theban Triad","tags":["deity","religion","history","egypt","thebes","mythology"],"difficulty":4,"undatable":true,"dateCites":[null,[1],null,null]},
 {"id":"eg-666","num":"666","category":"Ancient Egypt","question":"Patron of craftsmen, <span class=\"blank\">_____</span> was the mummy-wrapped, blue-capped god of Memphis, whose own temple taught that he made the world with heart and tongue, and whose living image was the Apis bull.","answer":"Ptah","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Home</span><span class=\"dt-v\">Memphis, the old royal city</span><span class=\"dt-k\">Patron of</span><span class=\"dt-v\">craftsmen and tomb builders</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a mummy-wrapped man in a close blue cap</span><span class=\"dt-k\">Living image</span><span class=\"dt-v\">the Apis bull, kept at his temple</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Ptah","tags":["deity","religion","history","egypt","memphis"],"difficulty":3,"undatable":true},
 {"id":"eg-667","num":"667","category":"Ancient Egypt","question":"Murdered in myth by his brother and revived long enough to father an heir, <span class=\"blank\">_____</span> became ruler of the dead, shown as a mummy with crook and flail and honoured above all at Abydos.","answer":"Osiris","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First attested</span><span class=\"dt-v\">c. 2494 – 2345 BCE, mostly around Memphis</span><span class=\"dt-k\">Realm</span><span class=\"dt-v\">the underworld, as king of the dead</span><span class=\"dt-k\">Family</span><span class=\"dt-v\">husband of Isis, father of Horus</span><span class=\"dt-k\">Cult centre</span><span class=\"dt-v\">Abydos, where his tomb was shown</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Osiris","tags":["deity","religion","history","egypt","afterlife"],"difficulty":2,"undatable":true},
 {"id":"eg-668","num":"668","category":"Ancient Egypt","question":"Sister and wife of Osiris, <span class=\"blank\">_____</span> was the goddess of magic who revived him to conceive Horus, and her worship spread from Egypt across the Greek and Roman world.","answer":"Isis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First attested</span><span class=\"dt-v\">c. 2494 – 2345 BCE, in Egyptian texts</span><span class=\"dt-k\">Temple closed</span><span class=\"dt-v\">535 – 537 CE</span><span class=\"dt-v dt-sub\">at Philae</span><span class=\"dt-k\">Family</span><span class=\"dt-v\">wife of Osiris, mother of Horus</span><span class=\"dt-k\">Power</span><span class=\"dt-v\">magic, used to heal and protect</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Isis","tags":["deity","religion","history","egypt","magic"],"difficulty":2,"undatable":true},
-{"id":"eg-669","num":"669","category":"Ancient Egypt","question":"Falcon god of the sky, <span class=\"blank\">_____</span> was embodied on earth by every living king of Egypt, while myth made him the son who won back the throne of Osiris from Seth.","answer":"Horus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Temple built</span><span class=\"dt-v\">237 – 57 BCE</span><span class=\"dt-v dt-sub\">at Edfu</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a falcon, often a falcon-headed man</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the far-away one’</span><span class=\"dt-k\">Stood for</span><span class=\"dt-v\">the living king of Egypt</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Horus","tags":["deity","religion","history","egypt","kingship"],"difficulty":2,"undatable":true},
+{"id":"eg-669","num":"669","category":"Ancient Egypt","question":"Falcon god of the sky, <span class=\"blank\">_____</span> was embodied on earth by every living king of Egypt, while myth made him the son who won back the throne of Osiris from Seth.","answer":"Horus","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Temple built</span><span class=\"dt-v\">237 – 57 BCE</span><span class=\"dt-v dt-sub\">at Edfu</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a falcon, often a falcon-headed man</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the far-away one’</span><span class=\"dt-k\">Stood for</span><span class=\"dt-v\">the living king of Egypt</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Horus","tags":["deity","religion","history","egypt","kingship"],"difficulty":2,"undatable":true,"dateCites":[null,null,[1],null]},
 {"id":"eg-670","num":"670","category":"Ancient Egypt","question":"Defender of the sun’s boat and namesake of several kings, <span class=\"blank\">_____</span> was also the desert and storm god who in myth murdered his brother Osiris, and he was later recast as evil.","answer":"Seth","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First sure image</span><span class=\"dt-v\">c. 3100 – 3000 BCE, on a king’s mace head</span><span class=\"dt-k\">Realm</span><span class=\"dt-v\">desert, storms and foreign lands</span><span class=\"dt-k\">In myth</span><span class=\"dt-v\">murdered his brother Osiris</span><span class=\"dt-k\">Defended</span><span class=\"dt-v\">the sun’s boat from the serpent Apophis</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Seth","tags":["deity","religion","history","egypt","kingship"],"difficulty":3,"undatable":true},
 {"id":"eg-671","num":"671","category":"Ancient Egypt","question":"Paired with her sister Isis as a mourning bird at the side of the dead, the goddess <span class=\"blank\">_____</span> is often called the wife of Seth and guarded the lungs of the mummified.","answer":"Nephthys","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Geb and Nut, in the family of Heliopolis</span><span class=\"dt-k\">Husband</span><span class=\"dt-v\">Seth, in many texts</span><span class=\"dt-k\">Role</span><span class=\"dt-v\">mourner and guardian of the dead</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘lady of the house’</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nephthys","tags":["deity","religion","mythology","history","egypt"],"difficulty":4,"undatable":true},
 {"id":"eg-672","num":"672","category":"Ancient Egypt","question":"Shown as a black jackal or as a man with its head, the god <span class=\"blank\">_____</span> embalmed the murdered Osiris in myth and checked the scales when the hearts of the dead were weighed.","answer":"Anubis","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Form</span><span class=\"dt-v\">a black jackal; a man with a jackal’s head</span><span class=\"dt-k\">Role</span><span class=\"dt-v\">god of embalming, guardian of the dead</span><span class=\"dt-k\">Cult centre</span><span class=\"dt-v\">Cynopolis, modern el-Qeis</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Osiris and Isis in most accounts</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Anubis","tags":["deity","religion","mythology","history","egypt"],"difficulty":2,"locator":{"name":"Cynopolis","at":[30.7833,28.4833],"zoom":8},"undatable":true,"family":"egyptian-gods:anubis"},
@@ -10975,10 +10975,10 @@ window.CARD_DATA = [
 {"id":"eg-675","num":"675","category":"Ancient Egypt","question":"Lioness-headed wife of Ptah at Memphis, the goddess <span class=\"blank\">_____</span> was thought both to send plague and to cure it, and Amenhotep III had hundreds of statues of her carved.","answer":"Sekhmet","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Statues</span><span class=\"dt-v\">c. 1390–1352 BCE, under Amenhotep III</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the powerful one’</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a woman with a lioness’s head</span><span class=\"dt-k\">Family</span><span class=\"dt-v\">wife of Ptah, mother of Nefertem</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sekhmet","tags":["deity","religion","mythology","medicine","history","egypt"],"difficulty":3,"locator":{"name":"Karnak","at":[32.6583,25.7183],"zoom":9},"undatable":true},
 {"id":"eg-676","num":"676","category":"Ancient Egypt","question":"Shown at first as a fierce lioness and later as a gentler cat, the goddess <span class=\"blank\">_____</span> was worshipped above all at Bubastis in the Nile Delta, where Herodotus called her Artemis.","answer":"Bastet","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First known</span><span class=\"dt-v\">c. 2800 BCE, on stone vessels at Saqqara</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a lioness, later also a cat</span><span class=\"dt-k\">Main temple</span><span class=\"dt-v\">Bubastis, in the south-eastern Nile Delta</span><span class=\"dt-k\">Greek match</span><span class=\"dt-v\">Artemis, according to Herodotus</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Bastet","tags":["deity","religion","mythology","history","egypt"],"difficulty":2,"locator":{"name":"Bubastis","at":[31.51,30.5728],"zoom":9},"undatable":true},
 {"id":"eg-677","num":"677","category":"Ancient Egypt","question":"Tame reptiles fed by priests in the Faiyum belonged to <span class=\"blank\">_____</span>, a god joined with Ra as a creator, worshipped in 52 towns and given one half of a double temple at Kom Ombo.","answer":"Sobek","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First known</span><span class=\"dt-v\">crocodiles on a sealing of King Narmer</span><span class=\"dt-k\">Form</span><span class=\"dt-v\">a man with a crocodile’s head</span><span class=\"dt-k\">Main homes</span><span class=\"dt-v\">Shedet in the Faiyum, and Kom Ombo</span><span class=\"dt-k\">Joined with</span><span class=\"dt-v\">the sun god, as the creator Sobek-Ra</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Sobek","tags":["deity","religion","mythology","history","egypt","faiyum"],"difficulty":3,"locator":{"name":"Faiyum","at":[30.8441,29.3084],"zoom":9},"undatable":true},
-{"id":"eg-678","num":"678","category":"Ancient Egypt","question":"Ram-headed lord of the First Cataract, <span class=\"blank\">_____</span> was worshipped at Elephantine and Esna, shaped people on a potter’s wheel, and in the Famine Stela promises King Djoser that the Nile will rise again.","answer":"Khnum","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Form</span><span class=\"dt-v\">a man with a ram’s head</span><span class=\"dt-k\">Main temples</span><span class=\"dt-v\">Elephantine and Esna</span><span class=\"dt-k\">Companions</span><span class=\"dt-v\">the goddesses Satet and Anuket, at Elephantine</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">shaping people on a potter’s wheel</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Khnum","tags":["deity","religion","mythology","history","egypt","aswan"],"difficulty":4,"locator":{"name":"Elephantine","at":[32.89,24.09],"zoom":9},"undatable":true},
-{"id":"eg-679","num":"679","category":"Ancient Egypt","question":"Arched over the earth god Geb, the goddess <span class=\"blank\">_____</span> was said to swallow the sun each evening and give birth to it at dawn, and was painted inside coffin lids above the dead.","answer":"Nut","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">the sky</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Shu and Tefnut, in the Heliopolis story</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Osiris, Isis, Seth and Nephthys</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">swallowing the sun and giving birth to it at dawn</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nut","tags":["deity","religion","mythology","history","egypt"],"difficulty":4,"undatable":true},
-{"id":"eg-680","num":"680","category":"Ancient Egypt","question":"Spat out by the creator Atum along with her brother Shu, the goddess <span class=\"blank\">_____</span> is the angry lioness of a later myth, who leaves the sun god for Nubia and is coaxed home.","answer":"Tefnut","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Made by</span><span class=\"dt-v\">Atum, in the Heliopolis story</span><span class=\"dt-k\">Brother</span><span class=\"dt-v\">Shu, god of the air</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Geb, the earth, and Nut, the sky</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">the angry lioness of the Distant Goddess myth</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tefnut","tags":["deity","religion","mythology","history","egypt"],"difficulty":4,"undatable":true},
-{"id":"eg-681","num":"681","category":"Ancient Egypt","question":"Shown as a goddess wearing an ostrich plume, <span class=\"blank\">_____</span> was also the right order of the world, which kings had to uphold and against which the hearts of the dead were weighed.","answer":"Maat","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">order, justice and truth</span><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a woman with an ostrich plume on her head</span><span class=\"dt-k\">Daughter of</span><span class=\"dt-v\">the sun god Ra</span><span class=\"dt-k\">Judgement</span><span class=\"dt-v\">her feather was weighed against the heart</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Maat","tags":["concept","deity","religion","law","kingship","history","egypt"],"difficulty":3},
+{"id":"eg-678","num":"678","category":"Ancient Egypt","question":"Ram-headed lord of the First Cataract, <span class=\"blank\">_____</span> was worshipped at Elephantine and Esna, shaped people on a potter’s wheel, and in the Famine Stela promises King Djoser that the Nile will rise again.","answer":"Khnum","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Form</span><span class=\"dt-v\">a man with a ram’s head</span><span class=\"dt-k\">Main temples</span><span class=\"dt-v\">Elephantine and Esna</span><span class=\"dt-k\">Companions</span><span class=\"dt-v\">the goddesses Satet and Anuket, at Elephantine</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">shaping people on a potter’s wheel</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Khnum","tags":["deity","religion","mythology","history","egypt","aswan"],"difficulty":4,"locator":{"name":"Elephantine","at":[32.89,24.09],"zoom":9},"undatable":true,"dateCites":[[1,3],null,null,null]},
+{"id":"eg-679","num":"679","category":"Ancient Egypt","question":"Arched over the earth god Geb, the goddess <span class=\"blank\">_____</span> was said to swallow the sun each evening and give birth to it at dawn, and was painted inside coffin lids above the dead.","answer":"Nut","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">the sky</span><span class=\"dt-k\">Parents</span><span class=\"dt-v\">Shu and Tefnut, in the Heliopolis story</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Osiris, Isis, Seth and Nephthys</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">swallowing the sun and giving birth to it at dawn</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Nut","tags":["deity","religion","mythology","history","egypt"],"difficulty":4,"undatable":true,"dateCites":[[2],null,null,null]},
+{"id":"eg-680","num":"680","category":"Ancient Egypt","question":"Spat out by the creator Atum along with her brother Shu, the goddess <span class=\"blank\">_____</span> is the angry lioness of a later myth, who leaves the sun god for Nubia and is coaxed home.","answer":"Tefnut","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Made by</span><span class=\"dt-v\">Atum, in the Heliopolis story</span><span class=\"dt-k\">Brother</span><span class=\"dt-v\">Shu, god of the air</span><span class=\"dt-k\">Children</span><span class=\"dt-v\">Geb, the earth, and Nut, the sky</span><span class=\"dt-k\">Known for</span><span class=\"dt-v\">the angry lioness of the Distant Goddess myth</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tefnut","tags":["deity","religion","mythology","history","egypt"],"difficulty":4,"undatable":true,"dateCites":[null,[1,2],null,null]},
+{"id":"eg-681","num":"681","category":"Ancient Egypt","question":"Shown as a goddess wearing an ostrich plume, <span class=\"blank\">_____</span> was also the right order of the world, which kings had to uphold and against which the hearts of the dead were weighed.","answer":"Maat","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">order, justice and truth</span><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a woman with an ostrich plume on her head</span><span class=\"dt-k\">Daughter of</span><span class=\"dt-v\">the sun god Ra</span><span class=\"dt-k\">Judgement</span><span class=\"dt-v\">her feather was weighed against the heart</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Maat","tags":["concept","deity","religion","law","kingship","history","egypt"],"difficulty":3,"dateCites":[null,null,[1,2],null]},
 {"id":"eg-682","num":"682","category":"Ancient Egypt","question":"Combining the body of a pregnant hippopotamus with the limbs of a lion and a crocodile’s tail, <span class=\"blank\">_____</span> was called on at home to protect women in childbirth.","answer":"Taweret","answerDate":"<div class=\"dt\"><span class=\"dt-k\">On ivory knives</span><span class=\"dt-v\">c. 1985 – 1773 BCE, with other birth guardians</span><span class=\"dt-k\">Salve jars</span><span class=\"dt-v\">c. 1550 – 1295 BCE, made in her shape</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">‘the great one’</span><span class=\"dt-k\">Protected</span><span class=\"dt-v\">women in childbirth and young children</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Taweret","tags":["deity","religion","childbirth","magic","history","egypt"],"difficulty":4},
 {"id":"eg-683","num":"683","category":"Ancient Egypt","question":"Shown face on with a lion’s mane, a stuck-out tongue and a crown of tall feathers, the dwarf god <span class=\"blank\">_____</span> was trusted to frighten danger away from sleepers and women in childbirth.","answer":"Bes","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First named</span><span class=\"dt-v\">c. 16th century BCE; the image is as old</span><span class=\"dt-k\">Widely popular</span><span class=\"dt-v\">from c. 700 BCE, across Egypt</span><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a dwarf with a lion’s mane and feather crown</span><span class=\"dt-k\">Guarded</span><span class=\"dt-v\">sleepers, mothers and newborn children</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Bes","tags":["deity","religion","household","magic","childbirth","history","egypt"],"difficulty":3},
 {"id":"eg-684","num":"684","category":"Ancient Egypt","question":"House of a god more than a place for crowds, an <span class=\"blank\">_____</span> led from a great gateway through an open court and columned halls to the dark shrine where the statue was kept.","answer":"Egyptian temple","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Late example</span><span class=\"dt-v\">Edfu, very well preserved, built 237 – 57 BCE</span><span class=\"dt-k\">Egyptian name</span><span class=\"dt-v\">‘house of the god’</span><span class=\"dt-k\">Usual order</span><span class=\"dt-v\">gateway, court, columned halls, dark shrine</span><span class=\"dt-k\">Lived on</span><span class=\"dt-v\">its own fields, herds and workshops</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Egyptian temple","tags":["building","religion","architecture","economy","history","egypt"],"difficulty":2,"undatable":true},
@@ -11003,8 +11003,8 @@ window.CARD_DATA = [
 {"id":"eg-703","num":"703","category":"Ancient Egypt","question":"Expressed in small gifts, carved ears and prayers that own up to a wrong and beg for mercy, <span class=\"blank\">_____</span> is the modern name for an ordinary Egyptian’s direct bond with a chosen god.","answer":"personal piety","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Meaning</span><span class=\"dt-v\">one person’s own bond with a god</span><span class=\"dt-k\">Shown by</span><span class=\"dt-v\">gifts, prayers and stelae with carved ears</span><span class=\"dt-k\">Gods’ title</span><span class=\"dt-v\">‘the one who hears petitions’</span><span class=\"dt-k\">Richest evidence</span><span class=\"dt-v\">the tomb builders’ village, Deir el-Medina</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"personal piety","tags":["concept","religion","history","egypt","new kingdom","deir el-medina"],"difficulty":3,"undatable":true},
 {"id":"eg-704","num":"704","category":"Ancient Egypt","question":"Surviving only as the last two pages of a book, the <span class=\"blank\">_____</span> praises quiet, careful conduct and moderate eating, then tells how a vizier’s children bowed to the ground and read his words.","answer":"Instruction of Kagemni","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Copied</span><span class=\"dt-v\">c. 1800 BCE</span><span class=\"dt-k\">Speaker</span><span class=\"dt-v\">an unnamed vizier, to his children</span><span class=\"dt-k\">Advice</span><span class=\"dt-v\">stay modest and quiet, and eat with restraint</span><span class=\"dt-k\">Ending</span><span class=\"dt-v\">Sneferu becomes king and names a new vizier</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Instruction of Kagemni","tags":["text","literature","philosophy","history","egypt","middle kingdom"],"difficulty":4},
 {"id":"eg-705","num":"705","category":"Ancient Egypt","question":"Recalling the reeds around the first land of creation, the <span class=\"blank\">_____</span> of an Egyptian temple was a roofed room crowded with plant-shaped columns, between the open court and the god’s dark sanctuary.","answer":"hypostyle hall","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Position</span><span class=\"dt-v\">between the open court and the sanctuary</span><span class=\"dt-k\">Columns</span><span class=\"dt-v\">often shaped like papyrus plants</span><span class=\"dt-k\">Stood for</span><span class=\"dt-v\">perhaps the marsh around the mound of creation</span><span class=\"dt-k\">Famous example</span><span class=\"dt-v\">Karnak, with 134 columns</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"hypostyle hall","tags":["building","architecture","religion","history","egypt"],"difficulty":3,"undatable":true},
-{"id":"eg-706","num":"706","category":"Ancient Egypt","question":"Pictured as a dung beetle or as a man with a beetle for a head, the god <span class=\"blank\">_____</span> was the newborn sun of dawn, said to come into being by himself each day.","answer":"Khepri","answerDate":"<div class=\"dt\"><span class=\"dt-k\">God of</span><span class=\"dt-v\">the morning sun, newly born at dawn</span><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a scarab beetle and a beetle-headed man</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">the one who comes into being</span><span class=\"dt-k\">Sunset form</span><span class=\"dt-v\">Atum, in the dress of a king</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Khepri","tags":["deity","religion","history","egypt","sun"],"difficulty":3,"undatable":true},
-{"id":"eg-707","num":"707","category":"Ancient Egypt","question":"Ra and Amun became one figure through <span class=\"blank\">_____</span>, the practice by which Egyptians joined separate gods under a double name while each could still keep its own form and worship.","answer":"syncretism","answerDate":"<div class=\"dt\"><span class=\"dt-k\">What it does</span><span class=\"dt-v\">joins separate gods in one figure</span><span class=\"dt-k\">Best-known case</span><span class=\"dt-v\">Amun-Ra, ‘King of the Gods’</span><span class=\"dt-k\">Each god keeps</span><span class=\"dt-v\">its own name, form and worship</span><span class=\"dt-k\">Often joined</span><span class=\"dt-v\">Ra, the sun god</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"syncretism","tags":["concept","religion","history","egypt","deity"],"difficulty":4,"undatable":true},
+{"id":"eg-706","num":"706","category":"Ancient Egypt","question":"Pictured as a dung beetle or as a man with a beetle for a head, the god <span class=\"blank\">_____</span> was the newborn sun of dawn, said to come into being by himself each day.","answer":"Khepri","answerDate":"<div class=\"dt\"><span class=\"dt-k\">God of</span><span class=\"dt-v\">the morning sun, newly born at dawn</span><span class=\"dt-k\">Shown as</span><span class=\"dt-v\">a scarab beetle and a beetle-headed man</span><span class=\"dt-k\">Name means</span><span class=\"dt-v\">the one who comes into being</span><span class=\"dt-k\">Sunset form</span><span class=\"dt-v\">Atum, in the dress of a king</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Khepri","tags":["deity","religion","history","egypt","sun"],"difficulty":3,"undatable":true,"dateCites":[null,null,null,[4]]},
+{"id":"eg-707","num":"707","category":"Ancient Egypt","question":"Ra and Amun became one figure through <span class=\"blank\">_____</span>, the practice by which Egyptians joined separate gods under a double name while each could still keep its own form and worship.","answer":"syncretism","answerDate":"<div class=\"dt\"><span class=\"dt-k\">What it does</span><span class=\"dt-v\">joins separate gods in one figure</span><span class=\"dt-k\">Best-known case</span><span class=\"dt-v\">Amun-Ra, ‘King of the Gods’</span><span class=\"dt-k\">Each god keeps</span><span class=\"dt-v\">its own name, form and worship</span><span class=\"dt-k\">Often joined</span><span class=\"dt-v\">Ra, the sun god</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"syncretism","tags":["concept","religion","history","egypt","deity"],"difficulty":4,"undatable":true,"dateCites":[[1,2],[3],null,[2]]},
 {"id":"eg-708","num":"708","category":"Ancient Egypt","question":"Performed at dawn in the king’s name, the <span class=\"blank\">_____</span> was the round of acts in which an Egyptian priest opened a god’s shrine, then washed, dressed and fed the statue inside.","answer":"daily temple ritual","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Performed</span><span class=\"dt-v\">at dawn, before the god’s statue</span><span class=\"dt-k\">Led by</span><span class=\"dt-v\">a priest standing in for the king</span><span class=\"dt-k\">Main acts</span><span class=\"dt-v\">washing, dressing and feeding the statue</span><span class=\"dt-k\">Purpose</span><span class=\"dt-v\">to uphold maat, the order of the world</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"daily temple ritual","tags":["practice","religion","history","egypt"],"difficulty":4,"undatable":true},
 {"id":"eg-709","num":"709","category":"Ancient Egypt","question":"Brought to Egypt from Syria, the goddess <span class=\"blank\">_____</span> rode on horseback with shield and spear, was called a daughter of Ptah, and was linked with the Greek goddess Aphrodite.","answer":"Astarte","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First recorded</span><span class=\"dt-v\">c. 1427 – 1400 BCE, in Egyptian royal texts</span><span class=\"dt-k\">Goddess of</span><span class=\"dt-v\">war, love and horses</span><span class=\"dt-k\">Came from</span><span class=\"dt-v\">Syria and the coast of the Levant</span><span class=\"dt-k\">Egyptian family</span><span class=\"dt-v\">daughter of Ptah and partner of Seth</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Astarte","tags":["deity","religion","history","egypt","new kingdom","near east"],"difficulty":4},
 {"id":"eg-710","num":"710","category":"Ancient Egypt","question":"Now widely doubted, the theory called the <span class=\"blank\">_____</span> held that a blessed eternity among the gods belonged at first to Egypt’s kings alone and passed to other people as royal power weakened.","answer":"democratisation of the afterlife","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Older view</span><span class=\"dt-v\">officials took over a privilege of kings</span><span class=\"dt-k\">Spells moved</span><span class=\"dt-v\">from royal pyramids to private coffins</span><span class=\"dt-k\">Evidence against</span><span class=\"dt-v\">earlier officials already had such spells read</span><span class=\"dt-k\">Now seen as</span><span class=\"dt-v\">a change of custom more than of belief</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"democratisation of the afterlife","tags":["theory","religion","history","egypt","afterlife","old kingdom"],"difficulty":4,"undatable":true},
@@ -36986,6 +36986,936 @@ window.COLLECTION_TREE = {
               "id": "ww1-memory",
               "title": "Memory and meaning",
               "total": 30,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greatbritain",
+      "title": "Great Britain",
+      "total": 0,
+      "children": [
+        {
+          "id": "gb-early",
+          "title": "Early Britain",
+          "total": 150,
+          "children": [
+            {
+              "id": "gb-islands",
+              "title": "The island and its evidence",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-prehistory",
+              "title": "The first settlements and monuments",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-conquest",
+              "title": "Rome, resistance and the northern frontier",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-britannia",
+              "title": "Life in Roman Britain",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-kingdoms",
+              "title": "The kingdoms after Rome",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-vikings",
+              "title": "The Vikings and the making of England",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-medieval",
+          "title": "Medieval Britain",
+          "total": 150,
+          "children": [
+            {
+              "id": "gb-normans",
+              "title": "The Norman Conquest",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-law",
+              "title": "Land, law and Magna Carta",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-parliament",
+              "title": "Parliament, Wales and Scottish independence",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-worship",
+              "title": "Trade, famine and faith",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-plague",
+              "title": "The Black Death and revolt",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-dynasties",
+              "title": "Wars and rival dynasties",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-tudors-stuarts",
+          "title": "Tudors and Stuarts",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-reformation",
+              "title": "Tudor rule and the Reformations",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-elizabeth",
+              "title": "Elizabethan politics and society",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-crowns",
+              "title": "The union of the crowns and royal power",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-civilwar",
+              "title": "Civil wars and the Commonwealth",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-union",
+          "title": "Monarchy and Union",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-restoration",
+              "title": "The Restoration and the new science",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-settlement",
+              "title": "Revolution, finance and the union of 1707",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-georgians",
+              "title": "Hanoverian Britain and the Jacobites",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-enlightenment",
+              "title": "Enlightenment, belief and rural change",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-industry",
+          "title": "Industry and Empire",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-slavery",
+              "title": "Atlantic slavery, resistance and abolition",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-revolutions",
+              "title": "Revolution, union with Ireland and global war",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-factories",
+              "title": "Textiles, coal and steam",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-cities",
+              "title": "Transport and the industrial city",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-victorian",
+          "title": "Victorian Britain",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-protest",
+              "title": "Reform and working-class protest",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-reform",
+              "title": "Parliament, public health and Ireland",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-imperial",
+              "title": "Victorian society and empire",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-critics",
+              "title": "Imperial wars and critics of empire",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-twentieth",
+          "title": "The Early 20th Century",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-suffrage",
+              "title": "Votes and welfare",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-greatwar",
+              "title": "Britain in the First World War",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-aftermath",
+              "title": "Peace, votes and Irish partition",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-interwar",
+              "title": "The Depression and the road to war",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-reconstruction",
+          "title": "War and Reconstruction",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-blitz",
+              "title": "Invasion fears and the Blitz",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-worldwar",
+              "title": "The global war and its human cost",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-welfare",
+              "title": "The welfare state and rebuilding",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-decolonisation",
+              "title": "Decolonisation, migration and the Cold War",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-modern",
+          "title": "Modern Britain",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-rights",
+              "title": "Social change and the Troubles",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-thatcher",
+              "title": "Industry, protest and Thatcherism",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-devolution",
+              "title": "The peace process and devolution",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-brexit",
+              "title": "Financial crisis, Brexit and the pandemic",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middleages",
+      "title": "The Middle Ages",
+      "total": 0,
+      "children": [
+        {
+          "id": "ma-early",
+          "title": "The Early Middle Ages",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-evidence",
+              "title": "Dating the period and reading the evidence",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-rome",
+              "title": "Rome and its successor kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-justinian",
+              "title": "Constantinople and Justinian",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-byzantium",
+              "title": "Byzantium, faith and survival",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-islam",
+              "title": "Muhammad and the beginnings of Islam",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-caliphates",
+              "title": "Caliphs, scholars and cities",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-kingdoms",
+          "title": "The Rise of New Kingdoms",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-franks",
+              "title": "Monasteries and the Carolingians",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-realms",
+              "title": "Divided empires and island kingdoms",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-norse",
+              "title": "Viking expansion and Scandinavian kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-rus",
+              "title": "Rus’ and Central Europe",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-society",
+          "title": "Medieval Society",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-land",
+              "title": "Lords, tenants and manors",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-village",
+              "title": "Village life and customary law",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-castles",
+              "title": "Knights, nobles and castles",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-warfare",
+              "title": "Armies, sieges and chivalry",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-power",
+          "title": "Religion and Power",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-devotion",
+              "title": "Parishes, religious orders and pilgrimage",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-communities",
+              "title": "Church authority and Jewish communities",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-britain",
+              "title": "Conquest, law and the British Isles",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-empire",
+              "title": "France and the Holy Roman Empire",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-crusades",
+              "title": "Crusades in the eastern Mediterranean",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-iberia",
+              "title": "Iberia and the Baltic frontiers",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-towns",
+          "title": "Towns and Learning",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-guilds",
+              "title": "Towns, guilds and northern trade",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-credit",
+              "title": "Mediterranean shipping and finance",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-schools",
+              "title": "Universities, scholarship and books",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-arts",
+              "title": "Cathedrals, music and storytelling",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-africa-asia",
+          "title": "Africa and Southern Asia",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-sahel",
+              "title": "The Sahara and West African empires",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-africa",
+              "title": "The Nile, Indian Ocean ports and African kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-southasia",
+              "title": "South Asian kingdoms and the Delhi Sultanate",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-monsoon",
+              "title": "Indian Ocean trade and Southeast Asia",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-east",
+          "title": "East Asia and the Mongols",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-china",
+              "title": "Imperial China, commerce and invention",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-islands",
+              "title": "Korea and Japan",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-steppe",
+              "title": "The Silk Roads and Mongol conquest",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-exchange",
+              "title": "Travel and the successor states",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-pacific",
+          "title": "The Americas and Pacific",
+          "total": 50,
+          "children": [
+            {
+              "id": "ma-mesoamerica",
+              "title": "Maya and Mexica cities",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-oceans",
+              "title": "The Andes, North America and Oceania",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-late",
+          "title": "The Late Middle Ages",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-mortality",
+              "title": "Famine, plague and medicine",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-revolt",
+              "title": "Labour, revolt and church reform",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-dynasties",
+              "title": "The Hundred Years’ War and dynastic conflicts",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-ottomans",
+              "title": "Ottoman expansion and changing states",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-renaissance",
+              "title": "Renaissance art and printing",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-voyages",
+              "title": "Iberia, ocean voyages and new connections",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netherlands",
+      "title": "The Netherlands",
+      "total": 0,
+      "children": [
+        {
+          "id": "nl-early",
+          "title": "The Early Low Countries",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-delta",
+              "title": "The delta and the first inhabitants",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-farmers",
+              "title": "Farmers, monuments and coastal life",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-rome",
+              "title": "The Roman frontier and the Batavians",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-franks",
+              "title": "Frisians, Franks and Vikings",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-medieval",
+          "title": "The Medieval Netherlands",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-provinces",
+              "title": "Counties, bishops and Friesland",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-water",
+              "title": "Dikes, polders and chartered towns",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-burgundy",
+              "title": "Burgundy and the Habsburgs",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-reform",
+              "title": "Humanism and religious change",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-republic",
+          "title": "Revolt and Republic",
+          "total": 150,
+          "children": [
+            {
+              "id": "nl-revolt",
+              "title": "The Dutch Revolt",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-orange",
+              "title": "William of Orange",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-eighty",
+              "title": "The Eighty Years’ War",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-government",
+              "title": "Government of the Republic",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-commerce",
+              "title": "The Commercial Revolution",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-culture",
+              "title": "Art and Science",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-empire",
+          "title": "Trade and Overseas Empire",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-voc",
+              "title": "The VOC, Asian trade and conquest",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-ports",
+              "title": "Batavia, the Cape and Asian trading ports",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-atlantic",
+              "title": "The West India Company and the Atlantic",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-slavery",
+              "title": "Slavery, resistance and emancipation",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-revolution",
+          "title": "Revolution and Monarchy",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-rivalry",
+              "title": "Naval wars and the House of Orange",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-patriots",
+              "title": "The eighteenth century and the Patriots",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-batavian",
+              "title": "The Batavian Republic and French rule",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-kingdom",
+              "title": "A new kingdom, Belgium and the constitution",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-industry",
+          "title": "Industry and Colonial Rule",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-industrial",
+              "title": "Railways, factories and urban life",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-votes",
+              "title": "Pillarisation, labour and the vote",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-java",
+              "title": "Conquest and forced cultivation in Java",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-indonesia",
+              "title": "Colonial society and Indonesian nationalism",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-wars",
+          "title": "The World Wars",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-neutrality",
+              "title": "Neutrality and the First World War",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-interwar",
+              "title": "The interwar years and the Zuiderzee Works",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-occupation",
+              "title": "Invasion, occupation and the Holocaust",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-liberation",
+              "title": "Collaboration, resistance and liberation",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-reconstruction",
+          "title": "Reconstruction and Decolonisation",
+          "total": 150,
+          "children": [
+            {
+              "id": "nl-independence",
+              "title": "Japanese occupation and Indonesian independence",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-sovereignty",
+              "title": "War, sovereignty and migration",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-rebuilding",
+              "title": "Rebuilding, welfare and European cooperation",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-flood",
+              "title": "The North Sea flood and the Delta Works",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-suriname",
+              "title": "Suriname from indenture to independence",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-caribbean",
+              "title": "The Caribbean and the Charter for the Kingdom",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-modern",
+          "title": "Modern Netherlands",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-rights",
+              "title": "Secularisation, protest and equal rights",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-migration",
+              "title": "Migration, work and economic change",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-europe",
+              "title": "European integration and political change",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-memory",
+              "title": "Water, energy and public memory",
+              "total": 25,
               "cardIds": []
             }
           ]

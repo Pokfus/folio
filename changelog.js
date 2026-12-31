@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2467", released: "2026-12-31T04:19Z" };
+window.FOLIO_VERSION = { v: "1.2467", released: "2026-12-31T04:23Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-31",
-    t: "Ancient Mesopotamia, France, Astronomy and Biology",
+    t: "New history and science cards and three planned collections",
     items: [
+      "Great Britain, the Middle Ages and the Netherlands join Planned, each with nine decks and 40 subdecks.",
       "<b>Ancient Mesopotamia</b> opens with 100 cards, 400 derivative questions and 73 new glossary entries.",
       "<b>France</b> opens with 100 cards in <b>Gaul and the Franks</b>, 466 derivative questions and 70 new glossary entries.",
       "<b>Astronomy</b> gains 100 cards with 403 derivative questions, 98 new glossary entries and two revised definitions.",
@@ -49,7 +50,7 @@ window.CHANGELOG = [
       "Cards that compared related terms now show a short, cited history of the topic.",
       "Dates now spell out millions and billions of years ago and show thousands in full, as in 625.000 years ago.",
       "The card and glossary editors now expand abbreviated prehistoric dates as you write.",
-      "History questions now name the German Workers’ Party and distinguish the Dow’s September high from the October crash.",
+      "Derivative questions now ask directly about deities, battle locations and ages, and give clearer clues for dates in <b>World War II</b> and <b>World History</b>.",
       "You can now practise the facts that used to appear in the data section as <b>Derivative questions</b> after three days of correct recall.",
       "New readers start in <b>Write</b> mode with derivative questions on in every subject except languages.",
       "One <b>World History</b> card now links to 12 new glossary entries and shows the empire at its greatest extent.",
