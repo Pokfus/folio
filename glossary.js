@@ -2853,7 +2853,6 @@ window.GLOSSARY = {
 "Prince_Shōtoku": "",
 "Seventeen-article_constitution": "",
 "Hōryū-ji": "",
-"Kenzuishi": "",
 "Empress_Suiko": "",
 "Taika_Reform": "",
 "Emperor_Tenji": "",
@@ -19141,7 +19140,8 @@ window.GLOSSARY = {
 "Yayoi_people": "",
 "Book_of_the_Later_Han": "",
 "Introduction_of_Buddhism_to_Japan": "",
-"Kabane": ""
+"Kabane": "",
+"Japanese_missions_to_Sui_China": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20301,11 +20301,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mononobe_clan": "defeated 587 CE",
 "Soga_clan": "536 – 645 CE (in power)",
 "Prince_Shōtoku": "574 – 622 CE",
-"Seventeen-article_constitution": "604 CE",
-"Hōryū-ji": "founded c. 601 – 607 CE",
-"Kenzuishi": "600 – 614 CE",
-"Empress_Suiko": "593 – 628 CE",
-"Taika_Reform": "646 CE",
+"Seventeen-article_constitution": "604 CE, by tradition",
+"Hōryū-ji": "founded 607 CE, by tradition; rebuilt c. 680 – 710 CE",
+"Empress_Suiko": "554 – 628 CE",
+"Taika_Reform": "646 CE, by tradition",
 "Emperor_Tenji": "668 – 671 CE",
 "Emperor_Tenmu": "673 – 686 CE",
 "Fujiwara-kyō": "694 – 710 CE",
@@ -28210,7 +28209,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Book_of_the_Later_Han": "written in the first half of the 5th century CE",
 "Yamatai_debate": "Argued for more than 280 years",
 "Introduction_of_Buddhism_to_Japan": "538 or 552 CE",
-"Kabane": "5th century CE – 1872"
+"Kabane": "5th century CE – 1872",
+"Japanese_missions_to_Sui_China": "600 – 614 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29936,9 +29936,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Inariyama_sword": ["Inariyama Sword","Inariyama tekken","Kinsakumei tekken"],
 "Asukadera": ["Hōkō-ji"],
 "Prince_Shōtoku": ["Shōtoku Taishi","Umayado","Prince Shotoku","Shotoku Taishi"],
-"Hōryū-ji": ["Horyuji"],
-"Kenzuishi": ["embassies to Sui"],
-"Empress_Suiko": ["Suiko"],
+"Hōryū-ji": ["Horyuji","Hōryūji","Ikaruga-dera"],
+"Empress_Suiko": ["Suiko","Suiko Tennō","Princess Nukatabe"],
 "Emperor_Shōmu": ["Shōmu"],
 "Empress_Jitō": ["Jitō"],
 "Kuratsukuri_no_Tori": ["Tori Busshi"],
@@ -41581,7 +41580,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kanji": ["kanji","Chinese characters in Japanese","Japanese kanji"],
 "Kabane": ["kabane","Kabane system","Uji-kabane system","Yakusa no kabane"],
 "Terminal_Kofun_period": ["Final Kofun period","Shūmatsuki Kofun period","End of the Kofun period"],
-"Five_kings_of_Wa": ["five kings of Wa","Five Kings of Wa","Wa no goō","San, Chin, Sai, Kō and Bu"]
+"Five_kings_of_Wa": ["five kings of Wa","Five Kings of Wa","Wa no goō","San, Chin, Sai, Kō and Bu"],
+"Seventeen-article_constitution": ["Seventeen-Article Constitution","Constitution of Prince Shōtoku","Jūshichijō kenpō"],
+"Japanese_missions_to_Sui_China": ["Kenzuishi","Japanese embassies to Sui China","embassies to Sui","missions to Sui China"],
+"Taika_Reform": ["Taika Reforms","Taika reforms","Taika Reform Edict","Taika no kaishin"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44811,9 +44813,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Soga_clan": ["institution","history","japan","politics","buddhism"],
 "Prince_Shōtoku": ["person","history","japan","buddhism","politics"],
 "Seventeen-article_constitution": ["text","history","japan","politics","buddhism"],
-"Hōryū-ji": ["building","history","architecture","japan","buddhism"],
-"Kenzuishi": ["event","history","diplomacy","japan","china"],
-"Empress_Suiko": ["ruler","history","japan","politics","buddhism"],
+"Hōryū-ji": ["building","history","japan","buddhism","architecture"],
+"Empress_Suiko": ["ruler","person","history","japan","buddhism"],
 "Taika_Reform": ["event","history","japan","politics","law"],
 "Emperor_Tenji": ["ruler","person","history","japan","politics"],
 "Emperor_Tenmu": ["ruler","person","history","japan","politics"],
@@ -61100,7 +61101,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yayoi_people": ["people","archaeology","prehistory","japan"],
 "Book_of_the_Later_Han": ["text","history","china","japan"],
 "Introduction_of_Buddhism_to_Japan": ["event","history","religion","japan","buddhism"],
-"Kabane": ["concept","title","history","japan"]
+"Kabane": ["concept","title","history","japan"],
+"Japanese_missions_to_Sui_China": ["event","history","japan","china","diplomacy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
