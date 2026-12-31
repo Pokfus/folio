@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2472 · ongoing.** 19,147 terms, 461 complete, 590 in research, 194 blocked, 17,902 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2475 · ongoing.** 19,226 terms, 450 complete, 580 in research, 190 blocked, 24 stale, 17,982 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Ancient Mesopotamia cards `me-101`–`me-200` each match one glossary entry. The batch adds 77 terms to screening, revises nine descriptions and retains 14 others. The revised entries are *Neolithic Revolution*, *Cereal domestication*, *Animal domestication*, *Eridu*, *Archaeological culture*, *Chiefdom*, *State formation*, *Reed boat* and *Persian Gulf*. Of the 77 new headings, 26 carry dates. The others name methods, institutions, objects and ideas without a single defining date. The pairings with *Choga Mami*, *Cylinder seal*, *Göbekli Tepe* and *Obsidian* were compared with their existing reviews.
+
+49 of the cards `me-101`–`me-200` carry a picture whose licence and subject were checked. Wikimedia Commons limited searches during the batch, so these cards still need one: `me-101`, `me-102`, `me-103`, `me-104`, `me-105`, `me-107`, `me-108`, `me-109`, `me-110`, `me-131`, `me-132`, `me-134`, `me-138`, `me-140`, `me-114`, `me-116`, `me-119`, `me-121`, `me-129`, `me-151`, `me-153`, `me-154`, `me-141`, `me-142`, `me-143`, `me-144`, `me-145`, `me-146`, `me-148`, `me-149`, `me-157`, `me-160`, `me-162`, `me-169`, `me-175`, `me-178`, `me-179`, `me-180`, `me-184`, `me-185`, `me-187`, `me-188`, `me-189`, `me-190`, `me-191`, `me-194`, `me-195`, `me-197`, `me-198`, `me-199`, `me-200`.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
