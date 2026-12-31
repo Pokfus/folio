@@ -37191,7 +37191,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nataraja": ["Nataraj","Natarajar","Shiva Nataraja"],
 "Chola_government": ["Chola administration","Cola administration"],
 "Uttaramerur": ["Uttiramerur","Uthiramerur","Uttaramallur","Uttiramerur inscriptions","Uttaramerur inscriptions"],
-"Devadana": ["devadanam"],
+"Devadana": ["devadanam","devadeya"],
 "Meikeerthi": ["Meykkirti","Meykkirtti","Meykirti","Meikirti"],
 "Nagaram": ["nagarattar","Managaram"],
 "Ainnurruvar": ["Five Hundred of Ayyavole","Ayyavole guild","Nanadesis","Ainurruvar"],
@@ -41666,7 +41666,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ganjin": ["Jianzhen","Chien-chen","Ganjin Wajō","Ganjin Wajo"],
 "Shōsōin_treasures": ["Shosoin treasures","Shōsōin medicines","Shosoin medicines","treasures of the Shōsōin"],
 "Kojiki": ["Records of Ancient Matters","Record of Ancient Matters"],
-"Shōsōin": ["Shosoin","Shōsō-in","Shoso-in","Shōsōin Repository"]
+"Shōsōin": ["Shosoin","Shōsō-in","Shoso-in","Shōsōin Repository"],
+"Sabha": ["mahasabha"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
