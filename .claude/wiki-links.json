@@ -59053,11 +59053,11 @@
   },
   "ru-183": {
    "answer": "Third Rome",
-   "title": "Succession of the Roman Empire",
-   "url": "https://en.wikipedia.org/wiki/Succession_of_the_Roman_Empire",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Third Rome"
+   "title": "Moscow, third Rome",
+   "url": "https://en.wikipedia.org/wiki/Moscow,_third_Rome",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-184": {
    "answer": "Vasily III",
