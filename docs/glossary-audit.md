@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2490 · ongoing.** 18,793 terms, 626 complete, 425 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2491 · ongoing.** 18,793 terms, 630 complete, 421 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Mars (planet), Martian surface and Mask of Sargon. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Membrane protein, Menkaure and His Queen and Mercury (planet). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1422,3 +1422,11 @@ Of 18,793 entries, 626 are complete, 425 in research, 194 blocked and 17,548 scr
 **31 December 2026 · 1.2490 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through 6f2a3fce9.** Integrated the date questions from #1309 and the Atlas year 1000 changes from #1310. Kept both sets of changelog entries and regenerated the places report. The 1.2489 reader check covered all 1,245 reviewed entries on desktop and phone, with 687 dates and 8,816 citation markers at each width. All 237 date and detail rows on the 72 cards paired with the 86 reassessments since Baekje and the additional Amber card passed both citation checks. The next entry remains Mars (planet) in object-011.
 
 The report was rebuilt with `--keep-existing` to retain places referenced by `place-years.json`. All 26,338 History and Science date questions passed with study and phone checks. In PR run 52852928979 all 26 failing browser suites, the phone year labels, citation ceiling and difficulty flags also failed on main f2f67de70 in run 52840078116. Main additionally failed test-atlas-fallbacks and the frame gate.
+
+**31 December 2026 · 1.2491 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Mars, its surface and two Mesopotamian sculptures.** Mars turns relative to the stars in about 24 hours 37 minutes. Its solar day is nearly 24 hours 40 minutes. Kept both headings undated. The Satricum inscription is dated 530–503 BCE in Heidelberg and to the last quarter of the sixth century in Amsterdam. For the temple of Mars Ultor, Platner and Ashby give 1 August 2 BCE and flag 12 May in Ovid. Fixed links from thought to a concept and from the Viking landers to the Vikings.
+
+For the Nineveh head, retained c. 2300–2159 BCE alongside the narrower c. 2250–2220 BCE dating. The identification is uncertain. Replaced the anonymous photograph with a licensed profile. For Warka the Late Uruk catalogue gives c. 3300–3000 BCE, with inconsistent names for the stone. The previous 1938 discovery date could not be reconciled with the 1939 claim. Left it out. Separated the recovery on 16 September 2003 from the return on 23 September. Suppressed links from the king to a language and the whites of the eyes to the White movement.
+
+Four definitions cite fifteen open references. Verified seven date and detail rows on the five paired cards both ways and checked both reader widths and themes, family citations, controls, links and images.
+
+Of 18,793 entries, 630 are complete, 421 in research, 194 blocked and 17,548 screened only. Objects have 513 complete, 305 in research and 208 screened only. Restored 350 approvals with 547 reassessments left, including 126 blocked. Next in object-011 (23 complete, 16 in research and 1 screened only) are Membrane protein, Menkaure and His Queen and Mercury (planet).
