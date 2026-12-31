@@ -314,6 +314,17 @@ const probe = `
     }, historyOnly);
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
+    // Separate visits from discovery, disputed dates from one another and joint from sole rule.
+    const chauvet = questionsFor("fr-008");
+    assert.match(chauvet[0], /first known human visits to Chauvet Cave took place _____/);
+    assert.match(chauvet[1], /returned to Chauvet Cave _____/);
+    assert.match(chauvet[2], /Three cavers entered Chauvet Cave on _____/);
+    const baptism = questionsFor("fr-063");
+    assert.match(baptism[0], /traditional date of _____ for the baptism of Clovis/);
+    assert.match(baptism[1], /as late as Christmas in _____/);
+    const louis = questionsFor("fr-091");
+    assert.match(louis[1], /Louis the Pious joint emperor at Aachen on _____/);
+    assert.match(louis[2], /On _____ the death of Charlemagne left Louis the Pious sole ruler/);
     const sparta = questionsFor("gr-231");
     assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
     assert.match(sparta[1], /empire during the years _____/);
