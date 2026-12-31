@@ -1959,6 +1959,12 @@ const SETTINGS = {
       JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "1 card learned" : "1 new card"])),
       JSON.stringify(rows));
     const progress = page.locator(".sc-progress");
+    const centred = (el) => {
+      const left = el.querySelector(".sc-ring").getBoundingClientRect().left;
+      const right = el.querySelector(".sc-coverage").getBoundingClientRect().right;
+      return Math.abs((left + right) / 2 - document.documentElement.clientWidth / 2) < 1;
+    };
+    check("the ring and subject text are centred together on desktop", await progress.evaluate(centred));
     const layout = await progress.evaluate((el) => {
       const tiles = [...el.querySelectorAll(".sc-metrics b")], ring = el.querySelector(".sc-ring");
       return {
@@ -2041,6 +2047,7 @@ const SETTINGS = {
       await again.locator(".ss-hard a").getAttribute("data-card") === group.cards[0], JSON.stringify(day));
     check("the earlier learned card and all three introductions appear in today's progress",
       (await again.locator(".sc-metrics b").allTextContents()).join() === "3,1");
+    check("the ring and subject text are centred together on a phone", await again.locator(".sc-progress").evaluate(centred));
     check("progress fits on the phone without horizontal scrolling", await again.locator(".sc-progress").evaluate((el) =>
       el.scrollWidth <= el.clientWidth && [...el.querySelectorAll("button")].every((b) => b.scrollWidth <= b.clientWidth)));
     check("Continue with uses the same phone row as Home", JSON.stringify(await egypt.evaluate(rowLook)) === JSON.stringify(homeLook));
