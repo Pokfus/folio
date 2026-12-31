@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T21:59Z",
+ "generated": "2026-12-31T22:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12110,
-  "redirect-broader": 1157,
-  "redirect-variant": 647,
-  "section-redirect": 325,
-  "none": 1873,
+  "ok": 12158,
+  "redirect-broader": 1164,
+  "redirect-variant": 651,
+  "section-redirect": 328,
+  "none": 1909,
   "disambig-resolved": 118,
   "disambiguation": 118,
   "list-page": 11,
@@ -91219,7 +91219,7 @@
    "status": "ok"
   },
   "in-333": {
-   "answer": "Timur's invasion of India",
+   "answer": "Timur’s invasion of India",
    "title": null,
    "url": null,
    "via": null,
@@ -91228,22 +91228,22 @@
     "Mongol invasions of India",
     "Timurid conquests and invasions",
     "Muslim conquests in the Indian subcontinent",
-    "Sack of Delhi (1398)",
-    "History of India"
+    "Delhi",
+    "Timur"
    ]
   },
   "in-334": {
-   "answer": "Timur's sack of Delhi",
+   "answer": "Timur’s sack of Delhi",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Sack of Delhi (1398)",
-    "Timur",
     "Sack of Delhi (1757)",
     "Delhi",
-    "History of Delhi"
+    "History of Delhi",
+    "Timur"
    ]
   },
   "in-335": {
@@ -91421,7 +91421,7 @@
    "status": "ok"
   },
   "in-356": {
-   "answer": "Niccolo de' Conti",
+   "answer": "Niccolo de’ Conti",
    "title": "Niccolò de' Conti",
    "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_de'_Conti",
    "via": "glossary",
@@ -130085,6 +130085,789 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "me-101": {
+   "answer": "settlement pattern",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-102": {
+   "answer": "State Board of Antiquities and Heritage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-103": {
+   "answer": "sanctions against Iraq",
+   "title": "International sanctions against Iraq",
+   "url": "https://en.wikipedia.org/wiki/International_sanctions_against_Iraq",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sanctions against Iraq"
+  },
+  "me-104": {
+   "answer": "looting of the Iraq Museum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-105": {
+   "answer": "antiquities trade",
+   "title": "Antiquities trade",
+   "url": "https://en.wikipedia.org/wiki/Antiquities_trade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-106": {
+   "answer": "archaeological looting in Iraq",
+   "title": "Archaeological looting in Iraq",
+   "url": "https://en.wikipedia.org/wiki/Archaeological_looting_in_Iraq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-107": {
+   "answer": "destruction of Nimrud",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-108": {
+   "answer": "repatriation of antiquities",
+   "title": "Repatriation (cultural property)",
+   "url": "https://en.wikipedia.org/wiki/Repatriation_(cultural_property)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-109": {
+   "answer": "digital reconstruction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-110": {
+   "answer": "unexcavated sites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-131": {
+   "answer": "Neolithic demographic transition",
+   "title": "Neolithic demographic transition",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_demographic_transition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-132": {
+   "answer": "Tell el-Oueili",
+   "title": "Tell el-'Oueili",
+   "url": "https://en.wikipedia.org/wiki/Tell_el-'Oueili",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-133": {
+   "answer": "alluviation",
+   "title": "Aggradation",
+   "url": "https://en.wikipedia.org/wiki/Aggradation",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Alluviation"
+  },
+  "me-134": {
+   "answer": "Choga Mami Transitional",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-135": {
+   "answer": "Neolithic package",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Neolithic package"
+  },
+  "me-136": {
+   "answer": "Ubaid period",
+   "title": "Ubaid period",
+   "url": "https://en.wikipedia.org/wiki/Ubaid_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-137": {
+   "answer": "Eridu",
+   "title": "Eridu",
+   "url": "https://en.wikipedia.org/wiki/Eridu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-138": {
+   "answer": "E-abzu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-139": {
+   "answer": "Ubaid pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-140": {
+   "answer": "Tell al-Ubaid",
+   "title": "Tell al-'Ubaid",
+   "url": "https://en.wikipedia.org/wiki/Tell_al-'Ubaid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-111": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-112": {
+   "answer": "Neolithic Revolution",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-113": {
+   "answer": "domestication of cereals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-114": {
+   "answer": "domestication of animals",
+   "title": "Domestication of vertebrates",
+   "url": "https://en.wikipedia.org/wiki/Domestication_of_vertebrates",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Domestication of animals"
+  },
+  "me-115": {
+   "answer": "Göbekli Tepe",
+   "title": "Göbekli Tepe",
+   "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-116": {
+   "answer": "T-shaped pillars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-117": {
+   "answer": "Çayönü",
+   "title": "Çayönü",
+   "url": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-118": {
+   "answer": "Jarmo",
+   "title": "Jarmo",
+   "url": "https://en.wikipedia.org/wiki/Jarmo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-119": {
+   "answer": "Hassuna culture",
+   "title": "Hassuna culture",
+   "url": "https://en.wikipedia.org/wiki/Hassuna_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-120": {
+   "answer": "Samarra culture",
+   "title": "Samarra culture",
+   "url": "https://en.wikipedia.org/wiki/Samarra_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-121": {
+   "answer": "Choga Mami",
+   "title": "Choga Mami",
+   "url": "https://en.wikipedia.org/wiki/Choga_Mami",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-122": {
+   "answer": "Halaf culture",
+   "title": "Halaf culture",
+   "url": "https://en.wikipedia.org/wiki/Halaf_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-123": {
+   "answer": "Halaf pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-124": {
+   "answer": "Tell Arpachiyah",
+   "title": "Tell Arpachiyah",
+   "url": "https://en.wikipedia.org/wiki/Tell_Arpachiyah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-125": {
+   "answer": "exchange networks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-126": {
+   "answer": "obsidian",
+   "title": "Obsidian",
+   "url": "https://en.wikipedia.org/wiki/Obsidian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-127": {
+   "answer": "sedentism",
+   "title": "Sedentism",
+   "url": "https://en.wikipedia.org/wiki/Sedentism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-128": {
+   "answer": "Neolithic household",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-129": {
+   "answer": "intramural burial",
+   "title": "Intramural burial",
+   "url": "https://en.wikipedia.org/wiki/Intramural_burial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-130": {
+   "answer": "female figurines",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-151": {
+   "answer": "ophidian figurines",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Ophidian figurines",
+   "target": "Ubaid period#Figurines"
+  },
+  "me-152": {
+   "answer": "Late Chalcolithic",
+   "title": "Chalcolithic",
+   "url": "https://en.wikipedia.org/wiki/Chalcolithic",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Late Chalcolithic"
+  },
+  "me-153": {
+   "answer": "radiocarbon dating",
+   "title": "Radiocarbon dating",
+   "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-154": {
+   "answer": "social complexity",
+   "title": "Social complexity",
+   "url": "https://en.wikipedia.org/wiki/Social_complexity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-155": {
+   "answer": "archaeological culture",
+   "title": "Archaeological culture",
+   "url": "https://en.wikipedia.org/wiki/Archaeological_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-141": {
+   "answer": "tripartite house",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prehistory of Mesopotamia",
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "Ubaid period",
+    "Uruk"
+   ]
+  },
+  "me-142": {
+   "answer": "natural levee",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Natural levee",
+   "target": "Levee#Natural levee"
+  },
+  "me-143": {
+   "answer": "chiefdom",
+   "title": "Chiefdom",
+   "url": "https://en.wikipedia.org/wiki/Chiefdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-144": {
+   "answer": "social inequality",
+   "title": "Social inequality",
+   "url": "https://en.wikipedia.org/wiki/Social_inequality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-145": {
+   "answer": "Tepe Gawra",
+   "title": "Tepe Gawra",
+   "url": "https://en.wikipedia.org/wiki/Tepe_Gawra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-146": {
+   "answer": "Ubaid expansion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ubaid period",
+    "History of Mesopotamia",
+    "Late Neolithic",
+    "Sumer",
+    "Prehistory of Mesopotamia"
+   ]
+  },
+  "me-147": {
+   "answer": "Persian Gulf",
+   "title": "Persian Gulf",
+   "url": "https://en.wikipedia.org/wiki/Persian_Gulf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-148": {
+   "answer": "reed boat",
+   "title": "Reed boat",
+   "url": "https://en.wikipedia.org/wiki/Reed_boat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-149": {
+   "answer": "Eridu cemetery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eridu",
+    "Ubaid period",
+    "Sumer",
+    "Prehistory of Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-150": {
+   "answer": "artificial cranial deformation",
+   "title": "Artificial cranial deformation",
+   "url": "https://en.wikipedia.org/wiki/Artificial_cranial_deformation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-156": {
+   "answer": "Uruk period",
+   "title": "Uruk period",
+   "url": "https://en.wikipedia.org/wiki/Uruk_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-157": {
+   "answer": "Uruk",
+   "title": "Uruk",
+   "url": "https://en.wikipedia.org/wiki/Uruk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-158": {
+   "answer": "primate city",
+   "title": "Primate city",
+   "url": "https://en.wikipedia.org/wiki/Primate_city",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-159": {
+   "answer": "Eanna",
+   "title": "Eanna",
+   "url": "https://en.wikipedia.org/wiki/Eanna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-160": {
+   "answer": "monumental architecture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "Architecture",
+    "Upper Mesopotamia",
+    "Vestibule (architecture)"
+   ]
+  },
+  "me-161": {
+   "answer": "clay cone mosaic",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-162": {
+   "answer": "White Temple",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-163": {
+   "answer": "potter's wheel",
+   "title": "Potter's wheel",
+   "url": "https://en.wikipedia.org/wiki/Potter's_wheel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-164": {
+   "answer": "bevelled-rim bowl",
+   "title": "Beveled rim bowl",
+   "url": "https://en.wikipedia.org/wiki/Beveled_rim_bowl",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-165": {
+   "answer": "bread mould",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "History of beer",
+    "Cottage cheese",
+    "Easter egg",
+    "Ancient Israelite cuisine"
+   ]
+  },
+  "me-166": {
+   "answer": "ration system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Proto-cuneiform",
+    "History of Mesopotamia",
+    "Military rations",
+    "Beveled rim bowl",
+    "Jemdet Nasr period"
+   ]
+  },
+  "me-167": {
+   "answer": "clay sealing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "Jemdet Nasr period",
+    "History of Mesopotamia",
+    "Indo-Mesopotamia relations",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-168": {
+   "answer": "clay tokens",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clay tablet",
+    "Uruk period",
+    "Prehistory of Mesopotamia",
+    "Proto-cuneiform",
+    "Bulla (seal)"
+   ]
+  },
+  "me-169": {
+   "answer": "token theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of ancient numeral systems",
+    "Uruk period",
+    "Egypt–Mesopotamia relations",
+    "Ubaid period",
+    "Bulla (seal)"
+   ]
+  },
+  "me-170": {
+   "answer": "clay bulla",
+   "title": "Bulla (seal)",
+   "url": "https://en.wikipedia.org/wiki/Bulla_(seal)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-171": {
+   "answer": "stamp seal",
+   "title": "Stamp seal",
+   "url": "https://en.wikipedia.org/wiki/Stamp_seal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-172": {
+   "answer": "cylinder seal",
+   "title": "Cylinder seal",
+   "url": "https://en.wikipedia.org/wiki/Cylinder_seal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-173": {
+   "answer": "priest-king of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-174": {
+   "answer": "logogram",
+   "title": "Logogram",
+   "url": "https://en.wikipedia.org/wiki/Logogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-175": {
+   "answer": "Uruk IV tablets",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-176": {
+   "answer": "Kushim",
+   "title": "Kushim (Uruk period)",
+   "url": "https://en.wikipedia.org/wiki/Kushim_(Uruk_period)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-177": {
+   "answer": "lexical lists",
+   "title": "Lexical lists",
+   "url": "https://en.wikipedia.org/wiki/Lexical_lists",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-178": {
+   "answer": "Uruk expansion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-179": {
+   "answer": "Hacinebi",
+   "title": "Hacınebi Tepe",
+   "url": "https://en.wikipedia.org/wiki/Hac%C4%B1nebi_Tepe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-180": {
+   "answer": "Habuba Kabira",
+   "title": "Habuba Kabira",
+   "url": "https://en.wikipedia.org/wiki/Habuba_Kabira",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-181": {
+   "answer": "world-systems theory",
+   "title": "World-systems theory",
+   "url": "https://en.wikipedia.org/wiki/World-systems_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-182": {
+   "answer": "Uruk collapse",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-183": {
+   "answer": "Jemdet Nasr period",
+   "title": "Jemdet Nasr period",
+   "url": "https://en.wikipedia.org/wiki/Jemdet_Nasr_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-184": {
+   "answer": "state formation",
+   "title": "State formation",
+   "url": "https://en.wikipedia.org/wiki/State_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-185": {
+   "answer": "Urban Revolution",
+   "title": "Urban revolution",
+   "url": "https://en.wikipedia.org/wiki/Urban_revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-186": {
+   "answer": "Tell Brak",
+   "title": "Tell Brak",
+   "url": "https://en.wikipedia.org/wiki/Tell_Brak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-187": {
+   "answer": "urbanism",
+   "title": "Urbanism",
+   "url": "https://en.wikipedia.org/wiki/Urbanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-188": {
+   "answer": "water transport",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-189": {
+   "answer": "water management",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Water management",
+   "target": "Water resources#Water resource management"
+  },
+  "me-190": {
+   "answer": "hydraulic hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-191": {
+   "answer": "small-scale irrigation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-192": {
+   "answer": "agricultural surplus",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-193": {
+   "answer": "craft specialisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-194": {
+   "answer": "social stratification",
+   "title": "Social stratification",
+   "url": "https://en.wikipedia.org/wiki/Social_stratification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-195": {
+   "answer": "great organisations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-196": {
+   "answer": "temple household",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-197": {
+   "answer": "urban planning",
+   "title": "Urban planning",
+   "url": "https://en.wikipedia.org/wiki/Urban_planning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-198": {
+   "answer": "city walls",
+   "title": "Defensive wall",
+   "url": "https://en.wikipedia.org/wiki/Defensive_wall",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "City walls"
+  },
+  "me-199": {
+   "answer": "hinterland",
+   "title": "Hinterland",
+   "url": "https://en.wikipedia.org/wiki/Hinterland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-200": {
+   "answer": "population density",
+   "title": "Population density",
+   "url": "https://en.wikipedia.org/wiki/Population_density",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

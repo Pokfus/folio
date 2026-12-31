@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12110 | the title is the article |
-| `redirect-variant` | 647 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12158 | the title is the article |
+| `redirect-variant` | 651 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1157 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 325 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 118 | only a disambiguation page; no link could be chosen |
-| `none` | 1873 | nothing matched; no link |
+| `section-redirect` | 328 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 1909 | nothing matched; no link |
 
-**14053 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14112 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1157)
+## Redirected to a differently named article — check each (1164)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -546,7 +546,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
 - `jp-231` **Great Buddha of Kamakura** → [Kōtoku-in](https://en.wikipedia.org/wiki/K%C5%8Dtoku-in) (from `Great Buddha of Kamakura`)
 - `jp-250` **Issan Ichinei** → [Yishan Yining](https://en.wikipedia.org/wiki/Yishan_Yining) (from `Issan Ichinei`)
-- `jp-296` **Japanese rock garden** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Japanese rock garden`)
+- `jp-292` **chanoyu** → [Japanese tea ceremony](https://en.wikipedia.org/wiki/Japanese_tea_ceremony) (from `Chanoyu`)
+- `jp-296` **karesansui** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Karesansui`)
+- `jp-298` **suibokuga** → [Ink wash painting](https://en.wikipedia.org/wiki/Ink_wash_painting) (from `Suibokuga`)
 - `jp-305` **Ise Grand Shrine** → [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine) (from `Ise Grand Shrine`)
 - `jp-341` **Iwami Ginzan** → [Iwami Ginzan Silver Mine](https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine) (from `Iwami Ginzan`)
 - `jp-364` **Twenty-Six Martyrs of Japan** → [26 Martyrs of Japan](https://en.wikipedia.org/wiki/26_Martyrs_of_Japan) (from `Twenty-Six Martyrs of Japan`)
@@ -727,6 +729,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `me-064` **survival bias** → [Survivorship bias](https://en.wikipedia.org/wiki/Survivorship_bias) (from `Survival bias`)
 - `me-068` **Mesopotamian chronology** → [Chronology of the ancient Near East](https://en.wikipedia.org/wiki/Chronology_of_the_ancient_Near_East) (from `Mesopotamian chronology`)
 - `me-078` **Assyriologist** → [Assyriology](https://en.wikipedia.org/wiki/Assyriology) (from `Assyriologist`)
+- `me-114` **domestication of animals** → [Domestication of vertebrates](https://en.wikipedia.org/wiki/Domestication_of_vertebrates) (from `Domestication of animals`)
+- `me-133` **alluviation** → [Aggradation](https://en.wikipedia.org/wiki/Aggradation) (from `Alluviation`)
+- `me-135` **Neolithic package** → [Neolithic Revolution](https://en.wikipedia.org/wiki/Neolithic_Revolution) (from `Neolithic package`)
+- `me-152` **Late Chalcolithic** → [Chalcolithic](https://en.wikipedia.org/wiki/Chalcolithic) (from `Late Chalcolithic`)
+- `me-198` **city walls** → [Defensive wall](https://en.wikipedia.org/wiki/Defensive_wall) (from `City walls`)
 - `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -1346,7 +1353,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (118)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1425,6 +1432,8 @@ Pick the right article by hand, or leave the card without a link.
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
+- `jp-216` **soryo** — `Soryo` is a disambiguation page; its links: `Fuyumi Soryo`, `Sōryō, Hiroshima`, `Soryo, Republic of Karelia`
+- `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
 - `jp-288` **Gozan** — `Gozan` is a disambiguation page
 - `jp-413` **han** — `Han` is a disambiguation page; its links: `Hán`, `Hän`, `BYD Han`, `Chen Han`, `Han, Eskişehir`, `Han, Iran`
@@ -1485,7 +1494,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (325)
+## Section redirects — no dedicated page (328)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1663,8 +1672,8 @@ Wikipedia treats these as part of another article. No link.
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
 - `jp-218` **Kamakura Buddhism** — `Kamakura Buddhism` only redirects into `Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism`
 - `jp-243` **shinkoku** — `Shinkoku` only redirects into `History of Shinto#Shinto-Buddhist doctrine and Shinkoku thought`
-- `jp-267` **shugo daimyō** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
-- `jp-277` **Eiraku Tsūhō** — `Eiraku Tsūhō` only redirects into `Yongle Tongbao#In Japan`
+- `jp-267` **shugo daimyo** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
+- `jp-277` **Eiraku Tsuho** — `Eiraku Tsuho` only redirects into `Yongle Tongbao#In Japan`
 - `jp-455` **mabiki** — `Mabiki` only redirects into `Infanticide#Japan`
 - `jp-517` **Kansei Reforms** — `Kansei Reforms` only redirects into `Emperor Kōkaku#Kansei Reforms`
 - `jp-582` **Gakusei** — `Gakusei` only redirects into `History of education in Japan#Meiji period`
@@ -1687,6 +1696,9 @@ Wikipedia treats these as part of another article. No link.
 - `me-081` **critical edition** — `Critical edition` only redirects into `Textual criticism#Critical edition`
 - `me-087` **lexical ambiguity** — `Lexical ambiguity` only redirects into `Ambiguity#Lexical ambiguity`
 - `me-099` **occupation layers** — `Occupation layers` only redirects into `Glossary of archaeology#occupation earth`
+- `me-142` **natural levee** — `Natural levee` only redirects into `Levee#Natural levee`
+- `me-151` **ophidian figurines** — `Ophidian figurines` only redirects into `Ubaid period#Figurines`
+- `me-189` **water management** — `Water management` only redirects into `Water resources#Water resource management`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
 - `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
@@ -1815,7 +1827,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1873)
+## No article found (1909)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2637,8 +2649,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-321` **Token currency of Muhammad bin Tughlaq** — search suggests `Tughlaq dynasty`, `Muhammad bin Tughluq`, `History of the taka`, `Madurai Sultanate`, `Coinage of India`
 - `in-324` **Administration of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Muslim period in the Indian subcontinent`, `Mamluk dynasty (Delhi)`, `Golconda Sultanate`, `Gujarat Sultanate`
 - `in-325` **Army of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Malwa Sultanate`, `Mongol invasion of India (1306)`, `Jaunpur Sultanate`, `Gujarat Sultanate`
-- `in-333` **Timur's invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Sack of Delhi (1398)`, `History of India`
-- `in-334` **Timur's sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Timur`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`
+- `in-333` **Timur’s invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Delhi`, `Timur`
+- `in-334` **Timur’s sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`, `Timur`
 - `in-347` **Vittala Temple** — search suggests `Vithoba`, `Vishnu`, `Sri Lakshmi Narasimha Temple, Thalassery`, `Hampi`, `Vaishnava Nambi and Thirukurungudivalli Nachiar temple`
 - `in-349` **Nayankara system** — search suggests `Nayaka dynasties`, `Harihara I`, `Vijayanagara Army`, `Balija`
 - `in-350` **Amaranayaka** — search suggests `Vijayanagara Army`, `Philadelphia`, `Pennsylvania`
@@ -2715,13 +2727,12 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-179` **bushidan** — search suggests `Orient (manga)`, `Hōjō Tokimasa`, `Revenge of the Soga Brothers`, `Taira no Yoshifumi`, `Kikuchi clan`
 - `jp-182` **hokumen no bushi** — search suggests `Saitō Dōsan`, `Cloistered rule`, `Minamoto clan`, `Minamoto no Yoshiie`, `Kyushin-ryū`
 - `jp-184` **Johei-Tengyo Rebellion** — search suggests `Tengyō`, `Jōhei`, `Tengyō no Ran`, `Emperor Suzaku`, `Taira no Masakado`
-- `jp-215` **shitaji chūbun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
-- `jp-216` **sōryō** — search suggests `Fuyumi Soryo`, `Soryo`, `Tomoko Soryo`, `Sōryō, Hiroshima`, `List of cities in Japan`
+- `jp-215` **shitaji chubun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
 - `jp-217` **ichigobun**
 - `jp-241` **Southern Route Army** — search suggests `Eighth Route Army`, `Route Army`, `New Fourth Army`, `Eighteenth Army (Japan)`, `New Fourth Army Incident`
 - `jp-246` **ikoku keigo banyaku**
-- `jp-248` **Hachiman Gudōkun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `History of Shinto`, `Ushi-oni`
-- `jp-286` **dōbōshū** — search suggests `Taikomochi`, `Nōami`, `Maeda Toshiie`, `Hon'ami Kōetsu`, `Shingei`
+- `jp-248` **Hachiman Gudokun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `Ushi-oni`, `History of Shinto`
+- `jp-286` **doboshu** — search suggests `Taikomochi`, `Hon'ami Kōetsu`, `Nōami`, `Maeda Toshiie`, `Shingei`
 - `jp-312` **sengoku daimyo** — search suggests `Sengoku period`, `Daimyo`, `List of daimyo from the Sengoku period`, `Takeda Shingen`, `Jidaigeki`
 - `jp-313` **kenka ryoseibai** — search suggests `Law of Japan`, `Furuichi clan`
 - `jp-314` **bunkokuho** — search suggests `Law of Japan`
@@ -3227,6 +3238,43 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-094` **division of finds** — search suggests `Mesopotamia`, `Prehistory of Mesopotamia`, `Cavalry Division (India)`, `Architecture of Mesopotamia`, `Murder in Mesopotamia`
 - `me-095` **German excavations at Babylon** — search suggests `Babylon`, `Ishtar Gate`, `List of kings of Babylon`, `Early Dynastic Period (Mesopotamia)`, `Art of Mesopotamia`
 - `me-096` **excavations at Ur** — search suggests `Ur`, `Ziggurat of Ur`, `Lyres of Ur`, `Early Dynastic Period (Mesopotamia)`, `Royal Cemetery at Ur`
+- `me-101` **settlement pattern**
+- `me-102` **State Board of Antiquities and Heritage**
+- `me-104` **looting of the Iraq Museum**
+- `me-107` **destruction of Nimrud**
+- `me-109` **digital reconstruction**
+- `me-110` **unexcavated sites**
+- `me-113` **domestication of cereals**
+- `me-116` **T-shaped pillars**
+- `me-123` **Halaf pottery**
+- `me-125` **exchange networks**
+- `me-128` **Neolithic household**
+- `me-130` **female figurines**
+- `me-134` **Choga Mami Transitional**
+- `me-138` **E-abzu**
+- `me-139` **Ubaid pottery**
+- `me-141` **tripartite house** — search suggests `Prehistory of Mesopotamia`, `Architecture of Mesopotamia`, `Uruk period`, `Ubaid period`, `Uruk`
+- `me-146` **Ubaid expansion** — search suggests `Ubaid period`, `History of Mesopotamia`, `Late Neolithic`, `Sumer`, `Prehistory of Mesopotamia`
+- `me-149` **Eridu cemetery** — search suggests `Eridu`, `Ubaid period`, `Sumer`, `Prehistory of Mesopotamia`, `Early Dynastic Period (Mesopotamia)`
+- `me-160` **monumental architecture** — search suggests `Architecture of Mesopotamia`, `Uruk period`, `Architecture`, `Upper Mesopotamia`, `Vestibule (architecture)`
+- `me-161` **clay cone mosaic**
+- `me-162` **White Temple**
+- `me-165` **bread mould** — search suggests `Uruk period`, `History of beer`, `Cottage cheese`, `Easter egg`, `Ancient Israelite cuisine`
+- `me-166` **ration system** — search suggests `Proto-cuneiform`, `History of Mesopotamia`, `Military rations`, `Beveled rim bowl`, `Jemdet Nasr period`
+- `me-167` **clay sealing** — search suggests `Uruk period`, `Jemdet Nasr period`, `History of Mesopotamia`, `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`
+- `me-168` **clay tokens** — search suggests `Clay tablet`, `Uruk period`, `Prehistory of Mesopotamia`, `Proto-cuneiform`, `Bulla (seal)`
+- `me-169` **token theory** — search suggests `History of ancient numeral systems`, `Uruk period`, `Egypt–Mesopotamia relations`, `Ubaid period`, `Bulla (seal)`
+- `me-173` **priest-king of Uruk**
+- `me-175` **Uruk IV tablets**
+- `me-178` **Uruk expansion**
+- `me-182` **Uruk collapse**
+- `me-188` **water transport**
+- `me-190` **hydraulic hypothesis**
+- `me-191` **small-scale irrigation**
+- `me-192` **agricultural surplus**
+- `me-193` **craft specialisation**
+- `me-195` **great organisations**
+- `me-196` **temple household**
 - `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
 - `pal-013` **actualism**
 - `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`

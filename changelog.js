@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2475", released: "2026-12-31T21:20Z" };
+window.FOLIO_VERSION = { v: "1.2478", released: "2026-12-31T22:12Z" };
 
 window.CHANGELOG = [
   {
@@ -47,7 +47,7 @@ window.CHANGELOG = [
       "97 <b>World History</b> cards gain a picture.",
       "74 glossary entries on the world since 1918 are rewritten with more sources.",
       "Great Britain, the Middle Ages and the Netherlands join Planned, each with nine decks and 40 subdecks.",
-      "<b>Ancient Mesopotamia</b> opens with 100 cards, 400 derivative questions and 73 new glossary entries.",
+      "<b>Ancient Mesopotamia</b> opens with 200 cards, 807 derivative questions, 150 new glossary entries.",
       "<b>France</b> opens with 100 cards in <b>Gaul and the Franks</b>, 466 derivative questions and 70 new glossary entries.",
       "<b>Astronomy</b> gains 100 cards with 403 derivative questions, 98 new glossary entries and two revised definitions.",
       "<b>Historical States</b> gains five classical world cards and <b>Biology</b> gains 100 Animal Form and Function cards, 79 new glossary entries and 19 revised definitions.",
@@ -63,10 +63,10 @@ window.CHANGELOG = [
       "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck.",
       "The table on each card now closes and reopens with the <b>Background</b> section.",
       "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table.",
+      "Rechecked <b>India</b> cards 101 to 400 against their sources, correcting facts and dates and adding a table to every one.",
+      "125 more <b>India</b> cards now have a picture.",
       "Rechecked the first 300 <b>Russia</b> cards against their sources, correcting facts and dates and adding a table to every one.",
-      "Rechecked <b>India</b> cards 101 to 300 against their sources, correcting facts and dates and adding a table to every one.",
-      "78 more <b>India</b> cards now have a picture.",
-      "Rewrote and rechecked the first 200 <b>Japan</b> cards, from the Old Stone Age to the Genpei War, correcting facts and dates and adding tables, pictures and maps."
+      "Rewrote and rechecked the first 300 <b>Japan</b> cards, from the Old Stone Age to the Muromachi age, correcting facts and dates and adding tables, pictures and maps."
     ]
   },
   {

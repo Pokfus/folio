@@ -204,11 +204,12 @@ const probe = `
           !jupiter[3].includes("two goddesses")) throw Error(jupiter);
       if (!detailsFor("gjp-037").some(q => q.includes("Toyama domain established")) ||
           !detailsFor("ps-619").some(q => q.includes("without counting?"))) throw Error("Ambiguous domain");
-      for (let n = 1; n <= 100; n++) {
+      for (let n = 1; n <= 200; n++) {
+        // Two dated rows on one card can also ask for the rest of the row, so later cards may have a fifth.
         const id = "me-" + String(n).padStart(3, "0");
         const questions = rows(id);
         const covered = new Set(questions.map(row => row.citeIndex));
-        if (questions.length !== 4 || covered.size !== 4 ||
+        if ((n <= 100 ? questions.length !== 4 : questions.length < 4) || covered.size !== 4 ||
             questions.some(row => !CARD_BY_ID[id].dateCites?.[row.citeIndex]?.length)) {
           throw Error(id + " needs four cited derivative questions");
         }
@@ -385,6 +386,8 @@ const probe = `
     }
     assert.match(questionsFor("me-001")[0], /^By _____, Uruk in southern Mesopotamia/);
     assert.match(questionsFor("me-100")[0], /published on _____ combined an archaeological survey/);
+    assert.match(questionsFor("me-140")[0], /_____.*painted pottery they found there later gave a name/);
+    assert.equal(questionsFor("me-197").length, 2);
     const sparta = questionsFor("gr-231");
     assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
     assert.match(sparta[1], /empire during the years _____/);
