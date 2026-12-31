@@ -1,6 +1,14 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2508 · ongoing.** 18,805 terms, 662 complete, 389 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2509 · ongoing.** 18,884 terms, 662 complete, 389 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
+
+The heading for *Sliding filament theory* dates the two papers published on 22 May 1954. The other 99 subjects have no single defining date. All 400 data rows have explicit citations. Fourteen subjects lack a dedicated article link. A second reader checked 20 randomly selected cards and entries against their sources.
+
+Eighty-three cards share an illustration with the corresponding entry. Repeat searches and checks of open textbooks left 17 without a suitable image because of search limits, licensing, resolution or subject mismatches. The open numbers are 737–739, 745, 749, 751, 765, 770, 777–778, 780–782, 785–786 and 788–789.
+
+Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1508,3 +1516,9 @@ Of 18,805 entries, 662 are complete, 389 in research, 194 blocked and 17,560 scr
 **Validation through Nucleotide.** The 36 restorations since `97c0655b0` have 151 open glossary references, 36 illustrations, 19 heading dates and 29 paired cards. Both citation checks cover all 70 date and detail rows on those cards. Verified the 73 resulting answers at desktop and phone widths, including their markers. The question suite passed 69,185 derivative questions, including 26,359 History and Science date questions, and its study and mobile checks. Version 1.2507 has 2,373 inferred uncited rows and 1,866 with explicit citations counted. Unchanged main at `44c86d023` has 2,409 and 1,903 respectively. The inference ceiling remains 1,553. PR run 52883761701 on `dc8793b8f` and main run 52880008109 both failed the date and difficulty checks. The local baseline also reproduces the Zakros unit, unrecognised brackets (four here and seven on main), the 33 Psychology flags and the absent Who is this tile. The manual Wikipedia decisions are intact, with 13,771 linked cards of 15,982. Keep Comet tail screened only and finish prior reviews before animal-001.
 
 **31 December 2026 · 1.2508 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Reader update.** Integrated #1317 at `43b898785` after the glossary group at `70d63abd3`. Card tables now collapse with Background, and readers can turn on automatic question and answer reading. No card data, glossary entries, reviews or assignments changed. Resume at Olympus Mons in object-012.
+
+**31 December 2026 · 1.2509 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Biology 701–800.** Integrated #1319 at `2db5a3a12` after `f55aa380b`. Checked 15,982 existing cards and 100 incoming cards against their respective parents, all 18,884 entries and all 1,245 reviews and histories. Preserved the manual Wikipedia decisions. The register has 13,857 linked cards out of 16,082. The 79 new terms enter screening. Regeneration across 495 batches left the register unchanged and the independent comparison found zero drift.
+
+All 102 affected popups passed on desktop and phone with one heading date and 730 citation markers at each width. All 400 incoming data rows showed citations at both widths. The older checker missed 37 of them. Across all cards it reports 2,410 uncited rows here and 2,446 on unchanged main against the 1,553 ceiling. Including explicit citations leaves 1,866 here and 1,903 on main. The same 39 false undatable flags fail the difficulty check on both branches, 33 in Psychology and six in Economics. The question suite passed 69,585 derivative questions, including 26,360 History and Science date questions, and the study and mobile checks.
+
+Of 18,884 entries, 662 are complete, 389 in research, 194 blocked and 17,639 screened only. The 382 restored approvals leave 515 individual reassessments, including 126 blocked. Object-012 has 23 complete, 16 in research and Comet tail screened only. Continue with **Olympus Mons** (`Olympus_Mons`), Onion dome and Oolite. Finish previous reviews before restarting animal-001.
