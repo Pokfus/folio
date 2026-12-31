@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T02:47Z",
+ "generated": "2026-12-31T03:13Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11932,
+  "ok": 11993,
   "redirect-broader": 1153,
-  "redirect-variant": 648,
-  "section-redirect": 316,
-  "none": 1771,
+  "redirect-variant": 650,
+  "section-redirect": 321,
+  "none": 1808,
   "disambig-resolved": 117,
   "disambiguation": 123,
   "list-page": 11,
@@ -127338,6 +127338,1018 @@
    "via": "glossary",
    "status": "redirect-variant",
    "from": "Embryonic development"
+  },
+  "astro-701": {
+   "answer": "cosmological parameters",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lambda-CDM model",
+    "Age of the universe",
+    "Observable universe",
+    "Physical cosmology",
+    "Cosmological constant problem"
+   ]
+  },
+  "astro-703": {
+   "answer": "luminosity distance",
+   "title": "Luminosity distance",
+   "url": "https://en.wikipedia.org/wiki/Luminosity_distance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-705": {
+   "answer": "distance ladder calibration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pleiades",
+    "Cosmic distance ladder",
+    "Parallax in astronomy",
+    "Astronomy",
+    "Length measurement"
+   ]
+  },
+  "astro-702": {
+   "answer": "ΛCDM model",
+   "title": "Lambda-CDM model",
+   "url": "https://en.wikipedia.org/wiki/Lambda-CDM_model",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-704": {
+   "answer": "supernova standardisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cassiopeia (constellation)",
+    "Large Magellanic Cloud",
+    "Coma Berenices",
+    "Brian Schmidt",
+    "Antares"
+   ]
+  },
+  "astro-706": {
+   "answer": "Big Bang",
+   "title": "Big Bang",
+   "url": "https://en.wikipedia.org/wiki/Big_Bang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-707": {
+   "answer": "centre of the universe",
+   "title": "Center of the universe",
+   "url": "https://en.wikipedia.org/wiki/Center_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-708": {
+   "answer": "radiation era",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Radiation era",
+   "target": "Scale factor (cosmology)#Radiation-dominated era"
+  },
+  "astro-709": {
+   "answer": "Planck epoch",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Planck epoch",
+   "target": "Chronology of the universe#Planck epoch"
+  },
+  "astro-710": {
+   "answer": "cosmic inflation",
+   "title": "Cosmic inflation",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-711": {
+   "answer": "inflationary stretching",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic inflation",
+    "Chronology of the universe",
+    "Big Bang",
+    "Cosmic microwave background",
+    "Fred Hoyle"
+   ]
+  },
+  "astro-713": {
+   "answer": "baryogenesis",
+   "title": "Baryogenesis",
+   "url": "https://en.wikipedia.org/wiki/Baryogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-714": {
+   "answer": "baryon asymmetry",
+   "title": "Baryon asymmetry",
+   "url": "https://en.wikipedia.org/wiki/Baryon_asymmetry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-715": {
+   "answer": "quark epoch",
+   "title": "Quark epoch",
+   "url": "https://en.wikipedia.org/wiki/Quark_epoch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-716": {
+   "answer": "Big Bang nucleosynthesis",
+   "title": "Big Bang nucleosynthesis",
+   "url": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-717": {
+   "answer": "primordial abundances",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Big Bang nucleosynthesis",
+    "Primordial black hole",
+    "Abundance of the chemical elements",
+    "Cosmological lithium problem",
+    "Void (astronomy)"
+   ]
+  },
+  "astro-718": {
+   "answer": "cosmological recombination",
+   "title": "Recombination (cosmology)",
+   "url": "https://en.wikipedia.org/wiki/Recombination_(cosmology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-719": {
+   "answer": "surface of last scattering",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-720": {
+   "answer": "cosmic microwave background",
+   "title": "Cosmic microwave background",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-721": {
+   "answer": "relic radiation prediction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Cosmic neutrino background",
+    "Gravitational wave",
+    "Redshift",
+    "Supermassive black hole"
+   ]
+  },
+  "astro-722": {
+   "answer": "Far Infrared Absolute Spectrophotometer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Spectrophotometry",
+    "Cosmic Background Explorer",
+    "Photometry (astronomy)",
+    "Optical spectrometer",
+    "List of astronomy acronyms"
+   ]
+  },
+  "astro-723": {
+   "answer": "microwave background anisotropy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic background radiation",
+    "Cosmic microwave background",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Discovery of cosmic microwave background radiation",
+    "Cosmic Background Explorer"
+   ]
+  },
+  "astro-724": {
+   "answer": "acoustic peaks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Daniel Eisenstein",
+    "Baryon acoustic oscillations",
+    "Sound",
+    "Amplitude"
+   ]
+  },
+  "astro-725": {
+   "answer": "microwave background satellites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Submillimeter Wave Astronomy Satellite",
+    "Discovery of cosmic microwave background radiation",
+    "Cosmic background radiation",
+    "Cosmic Background Explorer",
+    "Cosmic microwave background"
+   ]
+  },
+  "astro-727": {
+   "answer": "cosmic dark ages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic ray astronomy",
+    "Age of the universe",
+    "Dark energy",
+    "Chronology of the universe",
+    "Cosmic microwave background"
+   ]
+  },
+  "astro-728": {
+   "answer": "cosmic dawn",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Niels Bohr Institute",
+    "Cosmic dust",
+    "List of unsolved problems in astronomy",
+    "X-ray astronomy",
+    "Astronomer"
+   ]
+  },
+  "astro-729": {
+   "answer": "21 cm cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hydrogen line",
+    "Astronomy",
+    "Cosmic microwave background",
+    "Physical cosmology",
+    "History of astronomy"
+   ]
+  },
+  "astro-730": {
+   "answer": "cosmic neutrino background",
+   "title": "Cosmic neutrino background",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_neutrino_background",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-712": {
+   "answer": "primordial power spectrum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Matter power spectrum",
+    "Primordial fluctuations",
+    "Primordial black hole",
+    "Lambda-CDM model"
+   ]
+  },
+  "astro-726": {
+   "answer": "microwave background polarisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "List of astronomy acronyms",
+    "Polarization (waves)",
+    "List of cosmic microwave background experiments",
+    "Astrophysical maser"
+   ]
+  },
+  "astro-731": {
+   "answer": "dark matter",
+   "title": "Dark matter",
+   "url": "https://en.wikipedia.org/wiki/Dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-732": {
+   "answer": "flat rotation curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy rotation curve",
+    "Modern flat Earth beliefs",
+    "Phase curve (astronomy)",
+    "Glossary of astronomy",
+    "Flat Earth"
+   ]
+  },
+  "astro-733": {
+   "answer": "cluster mass discrepancy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Milky Way",
+    "Bullet Cluster",
+    "Sigma Orionis",
+    "Sun"
+   ]
+  },
+  "astro-734": {
+   "answer": "weak gravitational lensing",
+   "title": "Weak gravitational lensing",
+   "url": "https://en.wikipedia.org/wiki/Weak_gravitational_lensing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-735": {
+   "answer": "third acoustic peak",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "CoRoT",
+    "Dark Energy Spectroscopic Instrument",
+    "Nancy Grace Roman Space Telescope",
+    "Dark matter"
+   ]
+  },
+  "astro-736": {
+   "answer": "dark matter fraction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Dark energy",
+    "Lambda-CDM model",
+    "Void (astronomy)",
+    "Cold dark matter"
+   ]
+  },
+  "astro-737": {
+   "answer": "cold dark matter",
+   "title": "Cold dark matter",
+   "url": "https://en.wikipedia.org/wiki/Cold_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-739": {
+   "answer": "dark matter halo",
+   "title": "Dark matter halo",
+   "url": "https://en.wikipedia.org/wiki/Dark_matter_halo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-740": {
+   "answer": "missing satellites problem",
+   "title": "Dwarf galaxy problem",
+   "url": "https://en.wikipedia.org/wiki/Dwarf_galaxy_problem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-738": {
+   "answer": "dark matter halo assembly",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Vera Rubin",
+    "Milky Way",
+    "Glossary of astronomy",
+    "List of astronomy acronyms"
+   ]
+  },
+  "astro-741": {
+   "answer": "core–cusp problem",
+   "title": "Cuspy halo problem",
+   "url": "https://en.wikipedia.org/wiki/Cuspy_halo_problem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-742": {
+   "answer": "weakly interacting massive particle",
+   "title": "Weakly interacting massive particle",
+   "url": "https://en.wikipedia.org/wiki/Weakly_interacting_massive_particle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-743": {
+   "answer": "axion",
+   "title": "Axion",
+   "url": "https://en.wikipedia.org/wiki/Axion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-744": {
+   "answer": "direct detection of dark matter",
+   "title": "Direct detection of dark matter",
+   "url": "https://en.wikipedia.org/wiki/Direct_detection_of_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-745": {
+   "answer": "indirect detection of dark matter",
+   "title": "Indirect detection of dark matter",
+   "url": "https://en.wikipedia.org/wiki/Indirect_detection_of_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-746": {
+   "answer": "collider searches for dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Indirect detection of dark matter",
+    "Physics",
+    "CERN Axion Solar Telescope",
+    "Big Bang"
+   ]
+  },
+  "astro-747": {
+   "answer": "modified Newtonian dynamics",
+   "title": "Modified Newtonian dynamics",
+   "url": "https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-748": {
+   "answer": "mass–gas separation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Glossary of astronomy",
+    "Star",
+    "Outline of astrophysics",
+    "WISPIT 2",
+    "X-ray astronomy"
+   ]
+  },
+  "astro-749": {
+   "answer": "non-baryonic dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Baryonic dark matter",
+    "Cold dark matter",
+    "Dark matter halo",
+    "Dark energy"
+   ]
+  },
+  "astro-750": {
+   "answer": "electromagnetic invisibility of dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Electromagnetic radiation",
+    "Milky Way",
+    "Physics",
+    "Gravity"
+   ]
+  },
+  "astro-751": {
+   "answer": "dark energy",
+   "title": "Dark energy",
+   "url": "https://en.wikipedia.org/wiki/Dark_energy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-752": {
+   "answer": "accelerated expansion of the universe",
+   "title": "Accelerating expansion of the universe",
+   "url": "https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-753": {
+   "answer": "supernova Hubble diagram",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hertzsprung–Russell diagram",
+    "Type Ia supernova",
+    "Outline of astronomy",
+    "Hubble's law",
+    "Supernova"
+   ]
+  },
+  "astro-754": {
+   "answer": "cosmological constant",
+   "title": "Cosmological constant",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_constant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-755": {
+   "answer": "cosmological constant problem",
+   "title": "Cosmological constant problem",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_constant_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-756": {
+   "answer": "quintessence",
+   "title": "Quintessence (physics)",
+   "url": "https://en.wikipedia.org/wiki/Quintessence_(physics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-757": {
+   "answer": "dark energy equation of state",
+   "title": "Equation of state (cosmology)",
+   "url": "https://en.wikipedia.org/wiki/Equation_of_state_(cosmology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-758": {
+   "answer": "dark energy constraints",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Dark energy",
+    "Dark Energy Survey",
+    "Dark fluid",
+    "Baryon acoustic oscillations"
+   ]
+  },
+  "astro-759": {
+   "answer": "geometrical degeneracy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Void (astronomy)",
+    "Stellar evolution",
+    "Black hole",
+    "Cosmic distance ladder",
+    "Chirp mass"
+   ]
+  },
+  "astro-760": {
+   "answer": "cosmic energy budget",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nancy Grace Roman Space Telescope",
+    "Cosmic Vision",
+    "Compton Gamma Ray Observatory",
+    "Spherical Earth",
+    "European Space Agency Science Programme"
+   ]
+  },
+  "astro-761": {
+   "answer": "ultimate fate of the universe",
+   "title": "Ultimate fate of the universe",
+   "url": "https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-762": {
+   "answer": "heat death of the universe",
+   "title": "Heat death of the universe",
+   "url": "https://en.wikipedia.org/wiki/Heat_death_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-763": {
+   "answer": "Big Rip",
+   "title": "Big Rip",
+   "url": "https://en.wikipedia.org/wiki/Big_Rip",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-764": {
+   "answer": "Big Crunch",
+   "title": "Big Crunch",
+   "url": "https://en.wikipedia.org/wiki/Big_Crunch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-765": {
+   "answer": "stelliferous era",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stelliferous era",
+   "target": "Future of an expanding universe#The Stelliferous Era"
+  },
+  "astro-766": {
+   "answer": "galactic evaporation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Astronomical radio source",
+    "Open cluster",
+    "Supermassive black hole",
+    "Stellar kinematics"
+   ]
+  },
+  "astro-767": {
+   "answer": "proton decay",
+   "title": "Proton decay",
+   "url": "https://en.wikipedia.org/wiki/Proton_decay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-768": {
+   "answer": "cosmological event horizon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmological horizon",
+    "Event horizon",
+    "Glossary of astronomy",
+    "Observable universe",
+    "Cosmic inflation"
+   ]
+  },
+  "astro-769": {
+   "answer": "cosmic isolation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic Background Explorer",
+    "Archaeoastronomy",
+    "George Darwin Lectureship",
+    "Frank Drake",
+    "Star formation"
+   ]
+  },
+  "astro-770": {
+   "answer": "future evolution of dark energy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark energy",
+    "Void (astronomy)",
+    "Astronomy",
+    "Dark matter",
+    "Chronology of the universe"
+   ]
+  },
+  "astro-771": {
+   "answer": "horizon problem",
+   "title": "Horizon problem",
+   "url": "https://en.wikipedia.org/wiki/Horizon_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-772": {
+   "answer": "flatness problem",
+   "title": "Flatness problem",
+   "url": "https://en.wikipedia.org/wiki/Flatness_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-773": {
+   "answer": "monopole problem",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Monopole problem",
+   "target": "Cosmic inflation#Magnetic-monopole problem"
+  },
+  "astro-774": {
+   "answer": "initial singularity",
+   "title": "Initial singularity",
+   "url": "https://en.wikipedia.org/wiki/Initial_singularity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-775": {
+   "answer": "Big Bounce",
+   "title": "Big Bounce",
+   "url": "https://en.wikipedia.org/wiki/Big_Bounce",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-776": {
+   "answer": "multiverse",
+   "title": "Multiverse",
+   "url": "https://en.wikipedia.org/wiki/Multiverse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-777": {
+   "answer": "eternal inflation",
+   "title": "Eternal inflation",
+   "url": "https://en.wikipedia.org/wiki/Eternal_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-778": {
+   "answer": "anthropic principle",
+   "title": "Anthropic principle",
+   "url": "https://en.wikipedia.org/wiki/Anthropic_principle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-779": {
+   "answer": "fine-tuning of the universe",
+   "title": "Fine-tuned universe",
+   "url": "https://en.wikipedia.org/wiki/Fine-tuned_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-780": {
+   "answer": "quantum gravity",
+   "title": "Quantum gravity",
+   "url": "https://en.wikipedia.org/wiki/Quantum_gravity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-782": {
+   "answer": "loop quantum cosmology",
+   "title": "Loop quantum cosmology",
+   "url": "https://en.wikipedia.org/wiki/Loop_quantum_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-783": {
+   "answer": "cosmic topology",
+   "title": "Shape of the universe",
+   "url": "https://en.wikipedia.org/wiki/Shape_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-784": {
+   "answer": "microwave background anomalies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Void (astronomy)",
+    "CMB cold spot",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Chronology of the universe"
+   ]
+  },
+  "astro-785": {
+   "answer": "cosmological lithium problem",
+   "title": "Cosmological lithium problem",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_lithium_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-786": {
+   "answer": "S8 tension",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "S8 tension",
+   "target": "Lambda-CDM model#S8 tension"
+  },
+  "astro-787": {
+   "answer": "growth rate of structure",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Void (astronomy)",
+    "Meter-size barrier",
+    "Outline of astrophysics",
+    "Sun",
+    "List of unsolved problems in astronomy"
+   ]
+  },
+  "astro-789": {
+   "answer": "historical inference in cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inhomogeneous cosmology",
+    "Universe",
+    "Copernican principle",
+    "Dark matter",
+    "Kalam cosmological argument"
+   ]
+  },
+  "astro-790": {
+   "answer": "multi-probe cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Outline of astronomy",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Lambda-CDM model",
+    "Astronomy",
+    "Physical cosmology"
+   ]
+  },
+  "astro-788": {
+   "answer": "cosmic variance",
+   "title": "Cosmic variance",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_variance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-781": {
+   "answer": "string cosmology",
+   "title": "String cosmology",
+   "url": "https://en.wikipedia.org/wiki/String_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-791": {
+   "answer": "electromagnetic radiation",
+   "title": "Electromagnetic radiation",
+   "url": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-792": {
+   "answer": "electromagnetic spectrum",
+   "title": "Electromagnetic spectrum",
+   "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-793": {
+   "answer": "Planck relation",
+   "title": "Planck relation",
+   "url": "https://en.wikipedia.org/wiki/Planck_relation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-794": {
+   "answer": "photon",
+   "title": "Photon",
+   "url": "https://en.wikipedia.org/wiki/Photon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-795": {
+   "answer": "Planck’s law",
+   "title": "Planck's law",
+   "url": "https://en.wikipedia.org/wiki/Planck's_law",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Planck’s law"
+  },
+  "astro-796": {
+   "answer": "Wien’s displacement law",
+   "title": "Wien's displacement law",
+   "url": "https://en.wikipedia.org/wiki/Wien's_displacement_law",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Wien’s displacement law"
+  },
+  "astro-797": {
+   "answer": "Stefan–Boltzmann law",
+   "title": "Stefan–Boltzmann law",
+   "url": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-798": {
+   "answer": "inverse-square law of light",
+   "title": "Inverse-square law",
+   "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-799": {
+   "answer": "bound–bound transition",
+   "title": "Atomic electron transition",
+   "url": "https://en.wikipedia.org/wiki/Atomic_electron_transition",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-800": {
+   "answer": "spectral line",
+   "title": "Spectral line",
+   "url": "https://en.wikipedia.org/wiki/Spectral_line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-105": {
+   "answer": "Seleucid Empire",
+   "title": "Seleucid Empire",
+   "url": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-106": {
+   "answer": "Qin dynasty",
+   "title": "Qin dynasty",
+   "url": "https://en.wikipedia.org/wiki/Qin_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-107": {
+   "answer": "Greco-Bactrian Kingdom",
+   "title": "Greco-Bactrian Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-108": {
+   "answer": "Indo-Greek Kingdom",
+   "title": "Indo-Greek Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-109": {
+   "answer": "Nanyue",
+   "title": "Nanyue",
+   "url": "https://en.wikipedia.org/wiki/Nanyue",
+   "via": "glossary",
+   "status": "ok"
   },
   "gin-020": {
    "answer": "Jammu and Kashmir",
