@@ -934,6 +934,16 @@
     "me-158": ["During {Uruk's lead}, Uruk counted as a @, because it far outgrew every other settlement on the southern Mesopotamian plain and drew people and power towards itself.","The idea of the @ was put forward in {Term coined} by a geographer who noticed that a country's leading place is often out of all proportion to the rest."],
     "me-159": ["Builders at Uruk filled the @ with enormous halls and courts during {Main early halls}, sweeping away older structures to make room for each new design."],
     "me-160": ["The @ put up at Uruk during {At Uruk} enlarged the plan of an ordinary house into huge mud-brick halls, a task for skilled builders and crowds of labourers."],
+    "me-161": ["Around {Used from} Mesopotamian builders began to decorate important walls with the @, whose painted ends formed zigzags, diamonds and stripes like those of woven mats and textiles."],
+    "me-162": ["Builders at Uruk raised the @ during {Built} on a tall terrace that earlier generations had already enlarged many times, and then coated the whole building with whitewash."],
+    "me-163": ["Specialists in Mesopotamia began to join and smooth coils of clay on the @ around {In Mesopotamia}, many centuries before stone parts of such turning devices are known there."],
+    "me-164": ["Workers without special training pressed the @ out of coarse clay in huge numbers during {In use}, and its broken pieces now help archaeologists to recognise settlements of the Uruk period."],
+    "me-165": ["Archaeologists working near the Egyptian pyramids found two ancient bakeries in {Bakeries found}, where rows of hollows in the floor had held one @ after another while the loaves baked."],
+    "me-166": ["Scribes in Mesopotamia wrote the thousands of surviving lists that show the @ at work during {Ration lists}, naming people or their jobs beside a monthly share of grain."],
+    "me-167": ["Villagers at Tell Sabi Abyad in northern Syria left hundreds of examples of the @ behind around {Early group}, when fire swept through the storerooms where baskets and jars had been kept."],
+    "me-168": ["People in a few early farming villages of the Near East were already shaping @ around {First appear}, thousands of years before anyone sealed such little objects inside hollow balls of clay."],
+    "me-169": ["In a book published in {Major study}, Denise Schmandt-Besserat set out the @ at length and argued that small clay counters from ancient villages had gradually turned into the first written signs."],
+    "me-170": ["Officials at Uruk began to seal small counting tokens inside the hollow @ around {First made}, at about the same time as numbers were first pressed into flat clay tablets."],
   };
 
   const WW2_PEOPLE = {

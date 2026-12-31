@@ -19191,7 +19191,16 @@ window.GLOSSARY = {
 "Uruk_period": "",
 "Primate_city": "",
 "Eanna": "",
-"Monumental_architecture": ""
+"Monumental_architecture": "",
+"Clay_cone_mosaic": "",
+"White_Temple_(Uruk)": "",
+"Beveled_rim_bowl": "",
+"Bread_mould": "",
+"Ration_system": "",
+"Clay_sealing": "",
+"Clay_token": "",
+"Token_theory": "",
+"Bulla_(seal)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28422,7 +28431,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tell_Arpachiyah": "c. 6000 – 5000 BCE",
 "Late_Chalcolithic": "c. 4500 – 3100 BCE",
 "Ubaid_expansion": "c. 5300 – 4300 BCE",
-"Uruk_period": "c. 4000 – 3100 BCE"
+"Uruk_period": "c. 4000 – 3100 BCE",
+"White_Temple_(Uruk)": "c. 3500 – 3350 BCE",
+"Beveled_rim_bowl": "c. 3900 – 3100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41877,7 +41888,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Uruk_period": ["Uruk Period","Uruk culture"],
 "Primate_city": ["primate cities","urban primacy"],
 "Eanna": ["Eana","E-anna","Eanna precinct"],
-"Monumental_architecture": ["monumental building","monumentality"]
+"Monumental_architecture": ["monumental building","monumentality"],
+"Clay_cone_mosaic": ["Clay cone mosaics","Cone mosaic","Cone mosaics","Clay-cone mosaic","Clay-cone mosaics","Clay cone mosaic"],
+"White_Temple_(Uruk)": ["White Temple","White Temple of Uruk","White Temple at Uruk"],
+"Beveled_rim_bowl": ["Bevelled-rim bowl","Bevelled-rim bowls","Beveled-rim bowl","Beveled-rim bowls","Bevelled rim bowl","Bevelled rim bowls","Beveled rim bowls","Bevel-rim bowl","Bevel-rim bowls"],
+"Bread_mould": ["Bread moulds","Bread mold","Bread molds","Bread-mould","Bread-moulds","Bedja"],
+"Ration_system": ["Ration systems","Rations system","Ration list","Ration lists","System of rations"],
+"Clay_sealing": ["Clay sealings","Sealing (clay)","Door sealing","Door sealings","Seal impression on clay"],
+"Clay_token": ["Clay tokens","Clay counter","Clay counters","Accounting token","Accounting tokens","Tokens (clay)"],
+"Token_theory": ["Token theories","Token hypothesis","Schmandt-Besserat's theory","Schmandt-Besserat’s theory","Token theory of writing"],
+"Bulla_(seal)": ["Clay bulla","Clay bullae","Bullae","Clay envelope","Clay envelopes","Token envelope","Hollow clay ball","Hollow clay balls"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61446,7 +61466,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Uruk_period": ["era","mesopotamia","prehistory","uruk"],
 "Primate_city": ["concept","geography","cities","urbanism"],
 "Eanna": ["building","mesopotamia","religion","uruk"],
-"Monumental_architecture": ["concept","architecture","building","archaeology"]
+"Monumental_architecture": ["concept","architecture","building","archaeology"],
+"Clay_cone_mosaic": ["architecture","art","technology","mesopotamia"],
+"White_Temple_(Uruk)": ["building","religion","architecture","mesopotamia"],
+"Beveled_rim_bowl": ["object","pottery","archaeology","mesopotamia"],
+"Bread_mould": ["object","food","pottery","ancient egypt","mesopotamia"],
+"Ration_system": ["economy","institution","labour","mesopotamia"],
+"Clay_sealing": ["object","administration","archaeology","mesopotamia"],
+"Clay_token": ["object","counting","archaeology","mesopotamia"],
+"Token_theory": ["theory","writing","counting","mesopotamia"],
+"Bulla_(seal)": ["object","administration","seals","mesopotamia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
