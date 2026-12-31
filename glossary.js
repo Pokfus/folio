@@ -23059,7 +23059,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Council_of_Florence": "1438–1439",
 "Isidore_of_Kiev": "c. 1385–1463",
 "Ivan_III_of_Russia": "1440–1505",
-"Battle_of_Shelon": "1471",
+"Battle_of_Shelon": "14 July 1471",
 "Great_Stand_on_the_Ugra_River": "1480",
 "Sudebnik_of_1497": "1497",
 "Aristotele_Fioravanti": "c. 1415 – after 1485",
@@ -28217,7 +28217,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Trinity_(Andrei_Rublev)": "c. 1408–1425",
 "Boyar_Duma": "15th century – c. 1702",
 "Boyar": "10th – early 18th century",
-"Mestnichestvo": "16th century – 1682"
+"Mestnichestvo": "16th century – 1682",
+"Gathering_of_the_Russian_lands": "14th–16th centuries",
+"Marfa_Boretskaya": "arrested 7 February 1478",
+"Principality_of_Tver": "13th century – 1485"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -49992,8 +49995,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mestnichestvo": ["institution","politics","history","russia","muscovy"],
 "Ivan_III_of_Russia": ["ruler","politics","history","russia","muscovy"],
 "Gathering_of_the_Russian_lands": ["concept","politics","history","russia","muscovy"],
-"Battle_of_Shelon": ["battle","warfare","history","russia","novgorod"],
-"Principality_of_Tver": ["state","politics","history","russia","muscovy"],
+"Battle_of_Shelon": ["battle","warfare","history","russia","muscovy","novgorod"],
+"Principality_of_Tver": ["state","politics","history","russia","tver"],
 "Great_Stand_on_the_Ugra_River": ["event","warfare","history","russia","golden horde"],
 "Great_Horde": ["state","history","politics","golden horde","steppe"],
 "Sophia_Palaiologina": ["person","politics","history","russia","byzantium"],
