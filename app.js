@@ -2816,7 +2816,7 @@
     "in-107": ["Somatosensory_system"], "in-108": ["Root", "Ājīvika"], "in-109": ["Earth"], "in-111": ["Battle_of_the_Hydaspes"],
     "in-113": ["Battle_of_the_Hydaspes"], "in-115": ["Heart"], "in-116": ["Wooden_wall_oracle"], "in-119": ["Somatosensory_system"],
     "in-121": ["Leaf"], "in-122": ["Wooden_wall_oracle"], "in-124": ["Firm_(economics)"], "in-132": ["Thought"], "in-133": ["Thought"],
-    "in-138": ["Council"], "in-145": ["Thought"], "in-151": ["Beat_Generation"], "in-153": ["Maya_civilisation"], "in-154": ["Four_gateways"],
+    "in-138": ["Council"], "in-145": ["Thought", "Ājīvika"], "in-149": ["Ājīvika"], "in-151": ["Beat_Generation"], "in-153": ["Maya_civilisation"], "in-154": ["Four_gateways"],
     "in-155": ["Demetrius_I_Poliorcetes", "Thought"], "in-157": ["Love", "Thought"], "in-162": ["Thought", "Council", "God"],
     "in-163": ["Council", "Parshvanatha"], "in-166": ["Leaf"], "in-168": ["Yajna"], "in-170": ["Firm_(economics)"], "in-171": ["Joint"],
     "in-174": ["Eudoxus_of_Cnidus"], "in-175": ["Common_name", "Council", "Joint"], "in-177": ["Thought"], "in-181": ["Chōnin"],
