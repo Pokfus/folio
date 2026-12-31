@@ -295,7 +295,7 @@ const PRESENT = new Date().getUTCFullYear();
         (year >= 990 && year <= 1009 ? leon : null), JSON.stringify(here));
     }
     const input = page.locator(".atlas2-rail-year");
-    for (const value of ["0999", "1000", "1001", "999", "1000"]) {
+    for (const value of ["898", "0899", "0900", "901", "902", "899", "900", "998", "0999", "1000", "1001", "999", "1000"]) {
       await input.fill(value);
       await input.press("Enter");
       await page.waitForFunction((y) => document.querySelector(".atlas2").__atlas2.year() === y, Number(value), { timeout: 5000 }).catch(() => {});
@@ -312,6 +312,46 @@ const PRESENT = new Date().getUTCFullYear();
     await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
     await view(page, 1000, [-5.57032, 42.60003], 1.15);
     check("León is absent in Personal", await A(page, (c, id) => !c.alive().some((v) => v.entity === id) && !c.study.tappable(id), leon));
+
+    // The 900 audit uses only complete years of the 878–910 donor.
+    const asturias = "pol:kingdom_of_asturias", ast = H.entities.find((e) => e.id === asturias);
+    check("Asturias has one neutral step, its own name and item, no seat and no cards",
+      ast && ast.unlinked && !ast.cards.length && ast.qid === "Q231392" && ast.name === "Kingdom of Asturias" &&
+      !H.cities.some((v) => v.entity === asturias) &&
+      JSON.stringify(H.steps.filter(([e]) => H.entities[e].id === asturias).map(([, a, b]) => [a, b])) === "[[879,909]]");
+    check("León stays absent throughout the Asturias step and its two flanks",
+      !H.steps.some(([e, a, b]) => H.entities[e].id === leon && a <= 910 && b >= 878));
+    check("the two 899 expiries survive the century boundary",
+      ["dal_riata", "powys"].every((id) => active(899, id) && !active(900, id) && !active(901, id)));
+    const j900 = (m, d) => julianDay(m, d, false, 900), g900 = (m, d) => julianDay(m, d, true, 900);
+    check("900 has a Julian leap day and ends on 26 December Julian",
+      j900(1, 1) === g900(1, 5) && j900(2, 29) === g900(3, 5) && j900(3, 1) === g900(3, 6) &&
+      j900(12, 26) === g900(12, 31) && j900(12, 27) === julianDay(1, 1, true, 901));
+    await A(page, (c) => c.study.setMode("map"));
+    for (const year of [878, 879, 909, 910, 899, 900, 901]) {
+      await view(page, year, [-5.84476, 43.36029], 1.26);
+      const here = await A(page, (c) => c.probeAt(c.view.cx, c.view.cy));
+      check("Oviedo ground in " + year, here.land && (here.state || null) ===
+        (year >= 879 && year <= 909 ? asturias : null), JSON.stringify(here));
+      check("the rail dates " + year + " in CE", await input.inputValue() === year + " CE");
+    }
+    for (const mode of ["map", "full"]) {
+      await A(page, (c, m) => { c.clearSelection(); c.study.setMode(m); }, mode);
+      await view(page, 900, [-6, 42], 1.26);
+      const hit = await A(page, (c, id) => c.labelsLive().find((l) => l.p.id === id && l.p.text === "KINGDOM OF ASTURIAS")?.hit, asturias);
+      check("Asturias has a title in " + mode, !!hit);
+      if (hit) {
+        await page.mouse.click(box.x + (hit[0] + hit[2]) / 2, box.y + (hit[1] + hit[3]) / 2);
+        await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.card().open, null, { timeout: 5000 }).catch(() => {});
+        check("the Asturias title opens a neutral popup in " + mode, await A(page, (c, id) =>
+          c.selectedId() === id && c.card().open && c.card().id === id && c.card().title === "Kingdom of Asturias" &&
+          !document.querySelector(".atlas2-card .atlas2-study-card"), asturias));
+      }
+    }
+    await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
+    await view(page, 900, [-6, 42], 1.26);
+    check("Asturias stays out of Personal", await A(page, (c, id) =>
+      !c.alive().some((v) => v.entity === id) && !c.labelsLive().some((l) => l.p.id === id) && !c.study.tappable(id), asturias));
 
     console.log("\n\x1b[1m6  the Personal Atlas, nothing studied\x1b[0m");
     await A(page, (c) => c.study.setMode("personal")); s = await view(page, Y, BAT.at, 2);
