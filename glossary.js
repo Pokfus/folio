@@ -23988,10 +23988,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Wah-Sut": "c. 1850–1650 BCE",
 "Ikhernofret": "fl. c. 1860 BCE",
 "Amenemhat_IV": "c. 1786–1777 BCE",
-"Catherine_the_Great": "1729–1796",
-"Coronation_of_Catherine_II": "1762",
-"Nakaz": "1767",
-"Legislative_Commission": "1767–1768",
+"Catherine_the_Great": "21 April 1729 – 6 November 1796",
+"Coronation_of_Catherine_II": "22 September 1762",
+"Nakaz": "30 July 1767",
+"Legislative_Commission": "30 July 1767 – December 1768",
 "Free_Economic_Society": "1765",
 "Secularisation_of_church_lands_in_Russia": "1764",
 "Denis_Diderot": "1713–1784",
@@ -25078,8 +25078,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Imperial_Academy_of_Arts": "6 November 1757 – 12 April 1918",
 "Francesco_Bartolomeo_Rastrelli": "1700 – 1771",
 "Seven_Years'_War": "29 August 1756 – 15 February 1763",
-"Battle_of_Kunersdorf": "1759",
-"1760_raid_on_Berlin": "1760",
+"Battle_of_Kunersdorf": "12 August 1759",
+"1760_raid_on_Berlin": "9 – 12 October 1760",
 "Free_African_Society": "founded 1787",
 "Pennsylvania_Abolition_Society": "founded 1775",
 "American_Colonization_Society": "1816–1964",
@@ -28609,7 +28609,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Coup_of_1741": "24–25 November 1741",
 "Mikhail_Lomonosov": "8 November 1711 – 4 April 1765",
 "Winter_Palace": "built 1754 – 1762",
-"Russian_Baroque": "late 17th century – 1760s"
+"Russian_Baroque": "late 17th century – 1760s",
+"Peter_III_of_Russia": "21 February 1728 – 17 July 1762",
+"Manifesto_on_the_Freedom_of_the_Nobility": "18 February 1762",
+"Coup_of_1762": "28 June 1762"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42143,7 +42146,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Civil_script": ["civil type","civil alphabet","Grazhdanka"],
 "Russian_Academy_of_Sciences": ["Academy of Sciences of the USSR","Saint Petersburg Academy of Sciences","Imperial Academy of Sciences"],
 "Kunstkamera": ["Peter the Great Museum of Anthropology and Ethnography"],
-"Imperial_Academy_of_Arts": ["Academy of Arts in Saint Petersburg"]
+"Imperial_Academy_of_Arts": ["Academy of Arts in Saint Petersburg"],
+"Battle_of_Kunersdorf": ["Battle of Kunersdorf"],
+"Enlightened_absolutism": ["enlightened despotism"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52164,7 +52169,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Papyrus_Brooklyn_35.1446": ["text","history","society","egypt"],
 "Amenemhat_IV": ["ruler","history","egypt","middle kingdom"],
 "Catherine_the_Great": ["ruler","history","politics","russia","enlightenment"],
-"Coronation_of_Catherine_II": ["event","history","politics","russia","religion"],
+"Coronation_of_Catherine_II": ["event","history","politics","russia"],
 "Nakaz": ["text","law","politics","history","russia"],
 "Legislative_Commission": ["institution","law","politics","history","russia"],
 "Free_Economic_Society": ["institution","economics","agriculture","history","russia"],
