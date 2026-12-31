@@ -19157,7 +19157,8 @@ window.GLOSSARY = {
 "Minin_and_Pozharsky": "",
 "Liberation_of_Moscow_in_1612": "",
 "Election_of_Michael_Romanov": "",
-"Enserfment_of_the_Russian_peasants": ""
+"Enserfment_of_the_Russian_peasants": "",
+"Nikonian_reforms": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23599,8 +23600,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Copper_Riot": "25 July 1662",
 "Patriarch_Nikon_of_Moscow": "1605–1681",
 "Great_Moscow_Synod": "1666–1667",
-"Avvakum": "c. 1620–1682",
-"Solovetsky_Monastery_uprising": "1668–1676",
+"Avvakum": "1620 or 1621 – 14 April 1682",
+"Solovetsky_Monastery_uprising": "1668 – 22 January 1676",
 "Khmelnytsky_Uprising": "1648–1657",
 "Pereiaslav_Agreement": "1654",
 "Polish–Russian_War_(1654–1667)": "1654–1667",
@@ -28343,7 +28344,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Liberation_of_Moscow_in_1612": "22 August – 27 October 1612",
 "Election_of_Michael_Romanov": "21 February 1613",
 "Pustosh": "16th–17th centuries",
-"Enserfment_of_the_Russian_peasants": "1497–1649"
+"Enserfment_of_the_Russian_peasants": "1497–1649",
+"Cossacks": "from the 15th century",
+"Nikonian_reforms": "1653–1656",
+"Schism_of_the_Russian_Church": "1653–1667",
+"Old_Believers": "from the 1650s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34136,7 +34141,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Solovetsky_Monastery_uprising": ["Siege of the Solovetsky Monastery","Solovetsky uprising"],
 "Khmelnytsky_Uprising": ["Khmelnytsky Rising","Cossack-Polish War"],
 "Pereiaslav_Agreement": ["Treaty of Pereyaslav","Pereyaslav Rada","Pereiaslav Rada","Pereiaslav Treaty"],
-"Polish–Russian_War_(1654–1667)": ["Russo-Polish War of 1654–1667","Russo-Polish War (1654–1667)","Thirteen Years' War"],
+"Polish–Russian_War_(1654–1667)": ["Russo-Polish War of 1654–1667","Russo-Polish War (1654–1667)"],
 "Truce_of_Andrusovo": ["Treaty of Andrusovo","Peace of Andrusovo"],
 "Cossacks": ["Cossack","kozak"],
 "German_Quarter": ["Nemetskaya sloboda","German suburb"],
@@ -41762,7 +41767,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Truce_of_Deulino": ["Truce of Dywilino","Treaty of Deulino"],
 "Pustosh": ["pustoshi"],
 "Smolensk_War": ["Russo-Polish War of 1632–1634"],
-"Enserfment_of_the_Russian_peasants": ["enserfment of the peasants","enserfment in Russia"]
+"Enserfment_of_the_Russian_peasants": ["enserfment of the peasants","enserfment in Russia"],
+"Nikonian_reforms": ["Nikon’s reforms","Reforms of Patriarch Nikon"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51284,8 +51290,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Copper_Riot": ["event","politics","economics","history","russia"],
 "Patriarch_Nikon_of_Moscow": ["person","religion","politics","history","russia"],
 "Great_Moscow_Synod": ["event","religion","history","russia","church"],
-"Schism_of_the_Russian_Church": ["event","religion","history","russia","church"],
-"Old_Believers": ["religion","people","history","russia","church"],
+"Schism_of_the_Russian_Church": ["event","religion","church","history","russia"],
+"Old_Believers": ["religion","people","church","history","russia"],
 "Avvakum": ["person","religion","literature","history","russia"],
 "Solovetsky_Monastery_uprising": ["event","religion","warfare","history","russia"],
 "Khmelnytsky_Uprising": ["war","warfare","history","ukraine","poland"],
@@ -61297,7 +61303,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Minin_and_Pozharsky": ["person","military-leader","russia"],
 "Liberation_of_Moscow_in_1612": ["battle","warfare","history","russia","poland"],
 "Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"],
-"Enserfment_of_the_Russian_peasants": ["event","serfdom","law","history","russia"]
+"Enserfment_of_the_Russian_peasants": ["event","serfdom","law","history","russia"],
+"Nikonian_reforms": ["event","religion","church","history","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
