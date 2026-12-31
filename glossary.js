@@ -24106,7 +24106,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Saichō": "766 or 767 – 822 CE",
 "Ōjōyōshū": "985",
 "Fujiwara_no_Yorimichi": "992–1074",
-"Murasaki_Shikibu": "c. 973 – c. 1014",
+"Murasaki_Shikibu": "c. 970s – after c. 1014 CE",
 "Sei_Shōnagon": "c. 966 – 1017 or 1025",
 "Kagerō_Nikki": "c. 975",
 "Tosa_Nikki": "935",
@@ -28255,7 +28255,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sōhei": "Mainly late 11th – 16th century",
 "Daijō-kan": "Set out in law 701 CE",
 "Shōen": "8th century CE to the end of the Middle Ages",
-"Zuryō": "10th and 11th centuries"
+"Zuryō": "10th and 11th centuries",
+"Kana": "9th century CE",
+"Hiragana": "9th century CE",
+"Izumi_Shikibu": "c. 976 – after 1011 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34791,7 +34794,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ōjōyōshū": ["Ojoyoshu","Ōjō yōshū","Essentials of Salvation"],
 "Fujiwara_no_Yorimichi": ["Yorimichi","Uji Kanpaku"],
 "Nyōbō": ["nyōbō","Nyobo","nyobo"],
-"Hiragana": ["hiragana"],
+"Hiragana": ["hiragana","onnade"],
 "Hikaru_Genji": ["Prince Genji","the Shining Prince"],
 "Monogatari": ["monogatari"],
 "Sei_Shōnagon": ["Sei Shonagon"],
@@ -41655,7 +41658,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Emishi": ["Emishi","Yemishi"],
 "Ennin": ["Jikaku Daishi"],
 "Engishiki": ["Engi shiki","Engi-shiki","Procedures of the Engi Era","Yengishiki"],
-"Daijō-kan": ["Daijōkan","Daijokan","Dajōkan","Dajokan","Great Council of State","Grand Council of State"]
+"Daijō-kan": ["Daijōkan","Daijokan","Dajōkan","Dajokan","Great Council of State","Grand Council of State"],
+"Kana": ["kana","Japanese syllabaries"],
+"Izumi_Shikibu": ["Lady Izumi"],
+"Murasaki_Shikibu": ["Lady Murasaki"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49639,7 +49645,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Imaging_radar": ["technology","science","research methods","archaeology"],
 "Indian_Department": ["institution","diplomacy","britain","north america","history"],
 "Israelites": ["people","history","religion","iron age"],
-"Kana": ["concept","writing","language","japan"],
+"Kana": ["concept","language","writing","japan"],
 "Khabur_(Euphrates)": ["river","geography","nature","history","mesopotamia"],
 "Kingdom_of_Judah": ["state","history","iron age","religion"],
 "Kumamoto_Prefecture": ["place","geography","province","japan","asia"],
@@ -52280,9 +52286,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ōjōyōshū": ["text","history","japan","buddhism","religion"],
 "Fujiwara_no_Yorimichi": ["person","history","japan","heian","politics"],
 "Nyōbō": ["institution","history","japan","heian","women"],
-"Hiragana": ["technology","writing","history","japan"],
-"Izumi_Shikibu": ["person","literature","poetry","japan","heian"],
-"Murasaki_Shikibu": ["person","literature","japan","heian","women"],
+"Hiragana": ["concept","language","writing","japan","heian"],
+"Izumi_Shikibu": ["person","history","japan","heian","literature","poetry"],
+"Murasaki_Shikibu": ["person","history","japan","heian","literature"],
 "Hikaru_Genji": ["person","hero","literature","japan","heian"],
 "Monogatari": ["concept","literature","japan","heian"],
 "Sei_Shōnagon": ["person","literature","japan","heian","women"],
