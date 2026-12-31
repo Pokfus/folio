@@ -33553,9 +33553,9 @@
     }
   },
   "Jupiter_(planet)": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-31",
     "digest": "823feac89a597b04e5f7",
-    "cardDigest": "b009ce3a810e34c32d43",
+    "cardDigest": "4fcf57148a9b0e5d960f",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -33574,8 +33574,35 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble.",
-    "issues": []
+    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble. Integration of #1324 adds sources 3 and 1 for the identification with Zeus in rm-904, matching its second sentence. Verified the four deity questions, the six separate planetary details and the existing astronomy restriction. No change to astro-143 or the entry.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "823feac89a597b04e5f7",
+        "cardDigest": "b009ce3a810e34c32d43",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "ok",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble.",
+        "issues": []
+      }
+    ]
   },
   "Kamares_ware": {
     "reviewedOn": "2026-12-26",
