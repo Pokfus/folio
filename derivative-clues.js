@@ -2154,7 +2154,7 @@
       if (label === "Purges begin") return `The purges of the Red Army began in ${blank} and nearly wiped out the Soviet theory of the ${term} by killing many of its architects.`;
       if (label === "In Belorussia") return `Soviet forces put the ${term} into practice in Belorussia during ${blank}, encircling German troops at Minsk in their offensive against Army Group Centre.`;
     }
-    if (id === "ru-138" && label === "Reigned") return `The reign of ${term} spanned ${blank}, when Moscow won its first field victories over the Horde, most famously against Mamai at Kulikovo.`;
+    if (id === "ru-138" && label === "Grand prince") return `A rival from Suzdal held the title at first, but a new khan made ${term} grand prince of Vladimir in ${blank}.`;
     if (id === "ru-234") {
       if (label === "Start") return `The ${term} began in ${blank} when King Sigismund used Tsar Vasily Shuisky’s alliance with Sweden as a reason to intervene in Russia.`;
       if (label === "End") return `The Truce of Deulino ended the ${term} in ${blank}, leaving Smolensk and other captured towns in the hands of the Polish–Lithuanian Commonwealth.`;
