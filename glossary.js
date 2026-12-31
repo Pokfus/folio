@@ -23074,7 +23074,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maximus_the_Greek": "c. 1470–1556",
 "Notes_on_Muscovite_Affairs": "1549",
 "Ivan_the_Terrible": "1530–1584",
-"Elena_Glinskaya": "died 1538",
+"Elena_Glinskaya": "died 3 April 1538",
 "Boyar_rule": "1538–1547",
 "Fire_of_Moscow_(1547)": "1547",
 "Chosen_Council": "c. 1549–1560",
