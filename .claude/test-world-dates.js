@@ -4,22 +4,26 @@
 const fs = require("node:fs"), path = require("node:path"), assert = require("node:assert/strict");
 const { chromium } = require("playwright");
 const { checkQuestion, words } = require("./check-questions.js");
-// --history limits the catalogue audit to History. The normal CI run includes Science.
+// --history limits the date wording audit to History. Coverage checks still span the catalogue.
 const historyOnly = process.argv.includes("--history");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, historyDateText, WORLD_DATE_RX, cardById,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateLineRowCites, derivativeRows, factQuestion, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
+    applyProgress, progressBlob, emptyProgress, buildBack, studyChoices, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday, ensureCardExtra,
-    grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID,
-    worldDateSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves, dueForecast };
+    grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateDerivativeQueue, NODE_BY_ID,
+    derivativeSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves, dueForecast };
 `;
 
 (async () => {
   const browser = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
   try {
     const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
-    page.setDefaultTimeout(15000);
+    // Loading the entire catalogue and restoring a study page can each
+    // take as long as navigation when other browser suites run alongside.
+    page.setDefaultTimeout(60000);
+    page.setDefaultNavigationTimeout(60000);
     const errors = [];
     page.on("pageerror", e => { errors.push(e.message); console.error(e.message); });
     await page.route("**/*", route => {
@@ -39,7 +43,7 @@ const probe = `
       }));
     });
     await page.goto(host + "/#home");
-    await page.waitForFunction(() => window.datesTest);
+    await page.waitForFunction(() => !!window.datesTest);
     // A profile from before the switch can already have a due date card.
     // It should disappear until the reader opts in, without losing its history.
     const savedDate = await page.evaluate(() => {
@@ -54,7 +58,7 @@ const probe = `
       await page.locator('[data-review="' + id + '"]').first().dispatchEvent("contextmenu");
       await page.waitForSelector(".deck-menu");
     };
-    const datesSwitch = page.getByRole("switch", { name: "Data questions" });
+    const datesSwitch = page.getByRole("switch", { name: "Derivative questions" });
     const availability = () => page.evaluate(first => {
       const { S, cardById, entryCardIds, reviewQueue, dueForecast } = datesTest;
       return [!!cardById(first), entryCardIds("col-8").includes(first), reviewQueue().due.includes(first),
@@ -63,7 +67,7 @@ const probe = `
     const off = [false, false, false, 0, 3], on = [true, true, true, 1, 3];
     assert.deepEqual(await availability(), off);
     await hold("geo-world");
-    assert.equal(await datesSwitch.count(), 0);
+    assert.equal(await datesSwitch.getAttribute("aria-checked"), "false");
     await page.keyboard.press("Escape");
     await hold("bio");
     assert.equal(await datesSwitch.getAttribute("aria-checked"), "false");
@@ -72,7 +76,7 @@ const probe = `
     assert.equal(await datesSwitch.getAttribute("aria-checked"), "false");
     const count = page.locator(".deck-menu .dm-studied");
     assert.match(await count.textContent(), /^1\//);
-    assert.match(await page.locator('[data-act="resetprog"] small').textContent(), /2 cards.*including data questions/);
+    assert.match(await page.locator('[data-act="resetprog"] small').textContent(), /2 cards.*including derivative questions/);
     if (process.env.DATE_MENU) await page.locator(".dm-box").screenshot({ path: process.env.DATE_MENU });
     await datesSwitch.press("Space");
     assert.equal(await datesSwitch.getAttribute("aria-checked"), "true");
@@ -80,7 +84,7 @@ const probe = `
     assert.deepEqual(await availability(), on);
     await page.keyboard.press("Escape");
     await page.reload();
-    await page.waitForFunction(() => window.datesTest);
+    await page.waitForFunction(() => !!window.datesTest);
     assert.deepEqual(await availability(), on);
     await hold("wh-neolithic");
     const dateRow = page.locator('.dm-switch[data-act="dataQuestions"]');
@@ -98,6 +102,130 @@ const probe = `
       S.deckOpts["wh-neolithic"] = { order: "ordered", answerMode: "write", newPerDay: 1 };
     });
     console.log("Passed opt-in, inheritance, overrides, follow, reload, review and forecast.");
+    // Every populated field is represented, even on a card without dates.
+    const coverage = await page.evaluate(() => {
+      const { S, CARDS, CARD_BY_ID, derivativeRows, derivativeSource, factQuestion,
+        deckAnswerMode, deckDerivativeQuestions, applyProgress, progressBlob, emptyProgress, cardById,
+        rootCollectionOf, CARD_TO_NODE, studyChoices, sectionOf, buildBack, factText, factKey } = datesTest;
+      const previous = progressBlob();
+      applyProgress(emptyProgress(), true);
+      const ids = new Set(), subjects = new Set();
+      // These qualifiers can sit in the clue around a more specific
+      // answer. A place name or a number must be asked for explicitly.
+      const contextWords = new Set(("a about after again age an and around at before begun between by c convention date dating " +
+        "disputed ended estimate force from in julian last later least mainly modern more near of on one or over perhaps " +
+        "probably revised since than the to tradition traditionally under until up usual with").split(" "));
+      const wordsIn = s => s.toLowerCase().match(/[\p{L}\d]+/gu) || [];
+      let count = 0, flags = 0, figures = 0, details = 0;
+      const box = document.createElement("div");
+      for (const card of CARDS) {
+        const node = CARD_TO_NODE[card.id], root = rootCollectionOf(node);
+        const rows = derivativeRows(card);
+        if (!deckDerivativeQuestions(node.id) || deckAnswerMode(node.id) !== "write") throw Error("Defaults for " + node.id);
+        if (!rows.length) {
+          if (card.answerDate || card.facts?.length) throw Error("Missing " + card.id);
+          continue;
+        }
+        count++;
+        subjects.add(sectionOf(root.id));
+        const flag = root.id === "flags";
+        if (flag) {
+          flags++;
+          if (!rows.some(r => r.kind === "design") || rows.some(r => r.kind === "figure" ||
+              /population|area|capital|largest city|independence|UN member|wetland|colony/i.test(r.label))) throw Error("Country fact on " + card.id);
+        } else {
+          const boxes = card.facts || [];
+          for (const [index, [label, value]] of boxes.entries()) {
+            const row = rows.find(r => r.kind === "figure" && r.index === index);
+            if (value === "?" ? row : !row || row.label !== label ||
+                row.answer + (row.year ? " (" + row.year + ")" : "") !== value.trim()) throw Error("Box on " + card.id + " " + label);
+            if (row) figures++;
+          }
+        }
+        // Check each authored value independently, including repeated
+        // labels, dt-sub continuations and the older empty-key format.
+        box.innerHTML = card.answerDate || "";
+        let label, citeIndex = -1;
+        for (const [cell, el] of box.querySelectorAll(".dt-v").entries()) {
+          if (!el.classList.contains("dt-sub")) {
+            citeIndex++;
+            label = el.previousElementSibling.textContent || label;
+          }
+          const answers = rows.filter(r => r.cell === cell && !r.inKey);
+          const countryOnly = flag && (/^(Independence|Republic|Trinitaria|UN membership|Dutch colony|UN member|Protectorate|Wetland listed|Extended|Separate colony|Trusteeship|Collectivity|Ellice Islands)$/.test(label) ||
+            (label === "Constitution" && /-(143|169|175|183|220)$/.test(card.id)));
+          if (countryOnly || el.textContent.trim() === "?") {
+            if (answers.length) throw Error("Unexpected " + label + " on " + card.id);
+            continue;
+          }
+          details++;
+          if (!answers.length || answers.some(r => r.citeIndex !== citeIndex || r.label !== label)) throw Error("Missing " + label + " on " + card.id);
+          const tested = new Set(answers.flatMap(r => wordsIn(r.answer)));
+          if (answers.some(r => r.capital)) {
+            for (const r of rows.filter(r => r.kind === "figure" && r.label === "Capital")) {
+              wordsIn(r.answer).forEach(w => tested.add(w));
+            }
+          }
+          for (const word of wordsIn(el.textContent)) {
+            if (!tested.has(word) && !contextWords.has(word)) throw Error("Missing " + word + " on " + card.id);
+          }
+        }
+        const prompts = new Set();
+        for (const row of rows) {
+          if (ids.has(row.id) || derivativeSource(row.id) !== card.id || !row.answer.trim() || row.answer === "?") throw Error(row.id);
+          ids.add(row.id);
+          if (!row.kind) continue;
+          const prompt = factQuestion(card, row);
+          if (prompts.has(prompt) || prompt.split('class="blank"').length !== 2 ||
+              (flag && !/flag of/i.test(prompt))) throw Error(row.id + " " + prompt);
+          prompts.add(prompt);
+        }
+      }
+      for (const id of ["langctx:french", "u:french", "review:all", "cotd:added"]) {
+        if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
+      }
+      const rows = id => derivativeRows(CARD_BY_ID[id]);
+      if (!rows("wh-627").some(r => r.answer === "2 May 1519") ||
+          !rows("wh-627").some(r => r.answer === "67") ||
+          !rows("wh-483").some(r => r.answer === "1194") ||
+          !rows("gw-016").some(r => r.answer === "Geneva") ||
+          !rows("gw-016").some(r => r.answer === "1954") ||
+          !rows("fl-037").some(r => r.answer === "December 1964") ||
+          !rows("fd-037").some(r => r.answer === "December 1964") ||
+          !rows("wh-627").some(r => r.answer === "near Vinci, Tuscany") ||
+          !rows("wh-124").some(r => r.answer === "over 8 metres tall")) throw Error("Lost mixed details");
+      if (factKey("China") === factKey("Hina") || factKey("1.46B") === factKey("146B")) throw Error("Fact comparison");
+      const area = rows("gw-001").find(r => r.label === "Area");
+      const units = S.settings.units;
+      S.settings.units = "imperial";
+      if (!factText(area.answer).includes("sq mi")) throw Error("Imperial area");
+      S.settings.units = "metric";
+      if (factKey(factText(area.answer)) !== factKey("3287263 km2")) throw Error("Metric area");
+      S.settings.units = units;
+      const learned = { crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+      for (const id of ["geo-902", "gw-001", "gw-114", "fl-001", "fd-143", "art-001", "phi-017", "eg-002", "astro-112"]) {
+        const leaf = CARD_TO_NODE[id], card = CARD_BY_ID[id];
+        S.deckOpts[leaf.id] = { answerMode: "choice" };
+        S.cards[id] = learned;
+        box.innerHTML = buildBack(card);
+        if (box.querySelector(".dt, .av-row, .card-facts, .ans-side")) throw Error("Data on " + id);
+        for (const row of rows(id)) {
+          const c = cardById(row.id);
+          if (!c || c.answer !== factText(row.answer)) throw Error("Not unlocked " + row.id);
+          const choices = studyChoices(c, leaf, 42);
+          if (!choices || !choices.includes(c) || new Set(choices.map(o => factKey(o.answer))).size !== choices.length ||
+              choices.some(o => rootCollectionOf(CARD_TO_NODE[derivativeSource(o.id)]) !== rootCollectionOf(leaf))) throw Error("Choices " + row.id);
+          box.innerHTML = buildBack(c);
+          if (box.querySelector(".dt, .av-row, .card-facts, .ans-side")) throw Error("Data on " + row.id);
+          if (id === "gw-114" && row.answer === "Singapore" && !c.question.includes("map-card")) throw Error("Missing map clue");
+          S.cards[row.id] = learned;
+        }
+      }
+      applyProgress(previous, true);
+      return { questions: ids.size, cards: count, flags, figures, details, subjects: [...subjects].sort() };
+    });
+    assert.deepEqual(coverage.subjects, ["Geography", "History", "Philosophy", "Science", "The Arts"]);
+    console.log("Verified derivative coverage and choices", coverage);
     const audit = await page.evaluate(async historyOnly => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey, ensureCardExtra } = datesTest;
       // Exercise the uncached path even if the collection has already warmed.
@@ -117,7 +245,7 @@ const probe = `
       const boilerplate = /chronological account|in chronological order|a chronology of|year-by-year account|day-by-day account|arranged by date|on the timeline for|would (?:be headed|carry the title)|which date (?:completes|belongs)/i;
       // A caption is not a predicate, and a relative clause cannot stand alone.
       const fragment = /^(?:Which|Whose|Who|Whom)\b|\b(?:was|were) as (?:an? |pharaohs?\b|painter\b|potter\b)/;
-      const ids = new Set(), faults = [], detailFaults = [], empty = [], questions = [], counts = {};
+      const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
       if (!historyOnly) {
         const card = datesTest.CARD_BY_ID["ps-001"];
@@ -130,18 +258,6 @@ const probe = `
         panel.innerHTML = worldDateQuestion(card, row);
         if (/^When psychology\b/.test(panel.textContent) || fragment.test(panel.textContent)) throw Error(panel.textContent);
       }
-      // Compare all surviving cells, including undated text and both forms of continuation.
-      const dataRows = html => {
-        panel.innerHTML = html;
-        const lines = [];
-        for (const cell of panel.querySelectorAll(".dt-k, .dt-v")) {
-          if (cell.classList.contains("dt-k") && cell.textContent) lines.push({ html: "", dates: [] });
-          const line = lines.at(-1);
-          line.html += cell.outerHTML;
-          line.dates.push(...(cell.textContent.match(datesTest.WORLD_DATE_RX) || []));
-        }
-        return lines;
-      };
       for (const card of CARDS) {
         const rows = worldDateRows(card);
         const collection = datesTest.rootCollectionOf(datesTest.CARD_TO_NODE[card.id]);
@@ -152,11 +268,10 @@ const probe = `
         if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
         if (rows.length > 4) faults.push(card.id);
         const prompts = new Set();
-        const lines = rows.length ? dataRows(card.answerDate) : [];
         for (const row of rows) {
           const q = worldDateQuestion(card, row);
           if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
-              datesTest.worldDateSource(row.id) !== card.id ||
+              datesTest.derivativeSource(row.id) !== card.id ||
               (collection.id !== "col-8" && q.includes("World History deck")) ||
               q.split('class="blank"').length !== 2 || !q.includes('class="date-term"') ||
               q.includes(row.answer) || prompts.has(q)) faults.push([row.id, q, row.answer]);
@@ -173,15 +288,6 @@ const probe = `
               fragment.test(panel.textContent) || boilerplate.test(panel.textContent)) faults.push([row.id, q]);
           if (blank) blank.textContent = answer;
           if (/[()[\]]/.test(panel.textContent)) faults.push([row.id, panel.textContent]);
-          const details = datesTest.worldDateDetails(card.answerDate, row.answer);
-          const kept = lines.filter(line => !line.dates.includes(row.answer));
-          panel.innerHTML = details;
-          const remaining = [...panel.querySelectorAll(".dt-k, .dt-v")].map(cell => cell.outerHTML).join("");
-          if (kept.length === lines.length || (!kept.length && details) ||
-              remaining !== kept.map(line => line.html).join("") ||
-              panel.querySelector(".dt-k:first-child:empty, .dt-v:empty, .dt-k + .dt-k, .dt-k:last-child, .dt-sub:first-child")) {
-            detailFaults.push([row.id, row.answer, details]);
-          }
           questions.push([row.id, q]);
           prompts.add(q);
           ids.add(row.id);
@@ -189,10 +295,8 @@ const probe = `
       }
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
-      return { empty, faults, detailFaults, count: ids.size, counts, questions };
+      return { empty, faults, count: ids.size, counts, questions };
     }, historyOnly);
-    assert.deepEqual(audit.detailFaults, []);
-    console.log("Verified complete answer row removal for", audit.count, "data questions.");
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
     const sparta = questionsFor("gr-231");
@@ -245,7 +349,8 @@ const probe = `
     assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
     const issues = [];
     const lengths = audit.questions.map(([id, q]) => {
-      checkQuestion(q, id, issues);
+      // The exclamation mark belongs to the proper name of the Wow! signal.
+      checkQuestion(q.replace(/Wow! signal/g, "Wow signal"), id, issues);
       return words(q);
     });
     assert.deepEqual(issues, []);
@@ -254,7 +359,7 @@ const probe = `
     // Exercise live scheduling and collection-local choices outside World History too.
     await page.evaluate(() => {
       const { S, CARD_BY_ID, worldDateRows, cardById, entryCardIds, cardLeaves, worldDateChoices,
-        updateWorldDateQueue, worldDateSource, rootCollectionOf, CARD_TO_NODE } = datesTest;
+        updateDerivativeQueue, derivativeSource, rootCollectionOf, CARD_TO_NODE } = datesTest;
       const examples = {
         "eg-001": "c. 3000 BCE", "gr-001": "c. 3100 – 1050 BCE", "rm-343": "July 100 BCE",
         "ww2-001": "7 July 1937", "us-001": "1924", "ru-734": "21 September 1993",
@@ -274,7 +379,7 @@ const probe = `
           if (visible().length !== i || cardById(row.id)) throw Error(row.id + " unlocked too early");
           S.cards[parent].crit.push("2025-01-03");
           const date = cardById(row.id);
-          const queue = updateWorldDateQueue([], { type: "card", id: parent }, parent, false);
+          const queue = updateDerivativeQueue([], { type: "card", id: parent }, parent, false);
           if (date?.answer !== datesTest.historyDateText(row.answer) ||
               datesTest.worldDateKey(date.answer) !== datesTest.worldDateKey(row.answer) ||
               visible().length !== i + 1 || queue[0] !== row.id ||
@@ -283,7 +388,7 @@ const probe = `
             const choices = worldDateChoices(date, () => 0.4);
             const root = rootCollectionOf(CARD_TO_NODE[id]);
             if (new Set(choices.map(c => c.answer)).size !== 4 || choices.some(c => /[()[\]]/.test(c.answer)) ||
-                choices.some(c => rootCollectionOf(CARD_TO_NODE[worldDateSource(c.id)]) !== root)) {
+                choices.some(c => rootCollectionOf(CARD_TO_NODE[derivativeSource(c.id)]) !== root)) {
               throw Error(id + " has missing choices or a choice from another collection");
             }
           }
@@ -321,7 +426,7 @@ const probe = `
       for (const [cid, label, date] of checks) {
         if (!worldDateRows(CARD_BY_ID[cid]).some(r => r.label === label && r.answer === date)) throw Error(cid + " missing " + date);
       }
-      if (worldDateRows(CARD_BY_ID["wh-627"]).length !== 4) throw Error("Five dates should yield four questions");
+      if (worldDateRows(CARD_BY_ID["wh-627"]).length !== 4) throw Error("Expected four legacy date IDs before the extra facts");
       Object.assign(datesTest, { prior, dates, scope });
       route("study", { scope });
       return dates;
@@ -330,18 +435,24 @@ const probe = `
     const question = page.locator(".study-card .question");
     const reveal = async () => { await page.click("#reveal-btn"); await page.waitForSelector(".grade.easy"); };
     const grade = async () => { await page.click(".grade.easy"); };
-    const info = () => page.locator("#revealInner").evaluate(el =>
-      [".answer .val", ".dt", ".abstract", ".src-list"].map(s => el.querySelector(s)?.textContent));
+    const info = () => page.locator("#revealInner").evaluate(el => {
+      if (el.querySelector(".dt, .av-row, .card-facts, .ans-side")) throw Error("Data section on reveal");
+      return [".answer .val", ".abstract", ".src-list"].map(s => el.querySelector(s)?.textContent);
+    });
+    const answerCites = () => page.locator("#revealInner .answer sup.fn").evaluateAll(els => els.map(el => Number(el.dataset.fn)));
     await question.waitFor();
     assert.equal(await page.evaluate(() => datesTest.cardById(datesTest.dates[0].id)), null);
     await reveal();
     const original = await info();
     assert.equal(original[0], "Jericho");
     assert.ok(original.every(Boolean));
-    assert.ok(original[1].includes(dates[0].answer));
-    const dataRows = () => page.locator("#revealInner .dt-k").evaluateAll(keys => keys.map(k =>
-      [k.textContent, k.nextElementSibling.firstChild.textContent, [...k.nextElementSibling.querySelectorAll("sup.fn")].map(s => s.dataset.fn)]));
-    const originalRows = await dataRows();
+    const expectedCites = await page.evaluate(() => {
+      const { CARD_BY_ID, dateLineRowCites } = datesTest;
+      const source = CARD_BY_ID["wh-124"];
+      return dateLineRowCites(source, source.answerDate).map(r => r.nums);
+    });
+    assert.ok(expectedCites[0].length);
+    assert.deepEqual(await answerCites(), []);
     const color = selector => page.locator(selector).evaluate(el => getComputedStyle(el).color);
     const answerColor = await color(".answer .val");
     const underlineColor = await question.locator(".blank-graded").evaluate(el => getComputedStyle(el).borderBottomColor);
@@ -371,8 +482,8 @@ const probe = `
     assert.equal(await page.locator(".blank-graded.ch-ok").textContent(), dates[0].answer);
     const firstReveal = await info();
     assert.equal(firstReveal[0], dates[0].answer);
-    assert.deepEqual(firstReveal.slice(2), original.slice(2));
-    assert.deepEqual(await dataRows(), originalRows.slice(1));
+    assert.deepEqual(firstReveal.slice(1), original.slice(1));
+    assert.deepEqual(await answerCites(), expectedCites[0]);
     assert.equal(await page.locator(".date-term").textContent(), "Jericho");
     await checkDateTerm();
     assert.equal(await color(".answer .val"), answerColor);
@@ -382,17 +493,17 @@ const probe = `
     assert.equal(await page.locator(".sc-progress > .sc-prog .sc-prog-gain").textContent(), "+1 studied · +1 learned");
     const result = await page.evaluate(() => {
       const { S, dates, scope, grade, prior, atCriterion, buildSession, cardById, entryPiles, entryCardIds,
-        gameCardIdSet, deckDoneToday, reviewQueue, route, updateWorldDateQueue } = datesTest;
+        gameCardIdSet, deckDoneToday, reviewQueue, route, updateDerivativeQueue } = datesTest;
       const first = dates[0].id, second = dates[1].id;
       grade(first, "easy");
       const sameDay = S.cards[first].crit.length;
       const done = deckDoneToday(scope.id);
       if (cardById(second)) throw Error("Second date unlocked in one day");
       S.cards[first] = prior(3, false);
-      const reserved = updateWorldDateQueue(["wh-125"], scope, first, false);
+      const reserved = updateDerivativeQueue(["wh-125"], scope, first, false);
       if (reserved.length !== 1 || reserved[0] !== second) throw Error("Date did not take the available new slot");
       S.deckOpts[scope.id].newPerDay = 0;
-      if (updateWorldDateQueue([], scope, first, false).length || buildSession(scope).queue.length) throw Error("Exceeded daily cap");
+      if (updateDerivativeQueue([], scope, first, false).length || buildSession(scope).queue.length) throw Error("Exceeded daily cap");
       S.deckOpts[scope.id].newPerDay = 1;
       const fresh = buildSession(scope).queue.slice();
       const review = reviewQueue().fresh;
@@ -421,7 +532,6 @@ const probe = `
     assert.ok(choices.every(s => /\d/.test(s)) && choices.includes("c. 10,500 BC"), choices.join(", "));
     await reveal();
     assert.equal((await info())[0], "c. 10,500 BC");
-    assert.ok(!(await info())[1].includes("10,500 BC"));
     await grade();
     await page.waitForFunction(() => document.querySelector(".date-term") && document.querySelector(".question").textContent.includes("stone tower"));
     await page.setViewportSize({ width: 375, height: 820 });
@@ -430,14 +540,12 @@ const probe = `
     assert.equal((await info())[0], dates[1].answer);
     await checkDateTerm();
     assert.equal(await color(".answer .val"), answerColor);
-    const towerRows = await dataRows();
-    assert.deepEqual(towerRows, originalRows.filter(([label]) => label !== "Stone tower")
-      .map(([label, text, cites]) => [label, text.replace("BCE", "BC"), cites]));
+    assert.deepEqual(await answerCites(), expectedCites[1]);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
     await page.reload();
     await page.waitForSelector(".blank-graded");
-    assert.deepEqual(await dataRows(), towerRows);
+    assert.deepEqual(await answerCites(), expectedCites[1]);
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
     assert.equal((await info())[0], dates[1].answer);
     await page.evaluate(() => {
@@ -488,22 +596,61 @@ const probe = `
       assert.doesNotMatch(await question.textContent(), /[()[\]]/);
       assert.equal((await info())[0], expected);
       if (id === "rm-091") {
-        assert.deepEqual((await dataRows()).map(r => r[0]), ["Conventional end", "Government", "Head officials"]);
-        assert.doesNotMatch((await info())[1], /509 BCE|by tradition/);
         if (process.env.DATE_ROME) await page.screenshot({ path: process.env.DATE_ROME });
       } else if (id === "gr-231") {
         assert.match(await question.textContent(), /Sparta, settled in c\. 950 BCE, held/);
         if (process.env.DATE_SPARTA) await page.screenshot({ path: process.env.DATE_SPARTA });
       } else if (id === "ps-001") {
         assert.match(await question.textContent(), /^In the late 1800s, psychology gained recognition as an independent academic discipline,/);
-        assert.deepEqual((await dataRows()).map(r => r[0]), ["First institute"]);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         if (process.env.DATE_PSYCHOLOGY) await page.screenshot({ path: process.env.DATE_PSYCHOLOGY });
-      } else if (id === "cnh-171") assert.doesNotMatch((await info())[1], /475/);
+      }
+      await grade();
+      await page.waitForSelector(".session-summary");
+    }
+    // Exercise the new profile defaults and non-date reveals on mobile.
+    await page.evaluate(() => {
+      const { S, applyProgress, emptyProgress, route } = datesTest;
+      applyProgress(emptyProgress());
+      S.active = ["geo-world", "flags", "art", "phil"];
+      route("home");
+    });
+    await hold("geo-world");
+    assert.equal(await datesSwitch.getAttribute("aria-checked"), "true");
+    assert.equal(await page.locator('[data-act="answer"] .dm-cyval').textContent(), "Write");
+    if (process.env.DERIVATIVE_MENU) await page.locator(".dm-box").screenshot({ path: process.env.DERIVATIVE_MENU });
+    await page.keyboard.press("Escape");
+    for (const [id, label, expected] of [["gw-001", "Capital", "New Delhi"], ["fd-001", "Design", "saffron"]]) {
+      await page.evaluate(({ id, label }) => {
+        const { S, route, derivativeRows, CARD_BY_ID, cardLeaves } = datesTest;
+        const leaf = cardLeaves(id)[0].id;
+        const rows = derivativeRows(CARD_BY_ID[id]);
+        const target = rows.findIndex(r => r.label === label);
+        const learned = { status: "review", reps: 3, due: Date.now() + 86400000, crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+        S.cards = { [id]: learned };
+        for (const r of rows.slice(0, target)) S.cards[r.id] = { ...learned };
+        if (label === "Design") S.deckOpts[leaf] = { answerMode: "choice" };
+        route("study", { scope: { type: "ids", ids: [rows[target].id] } });
+      }, { id, label });
+      await question.locator(".fact-term").waitFor();
+      if (label === "Capital") {
+        await page.getByLabel("Type the missing fact").fill("new delhi");
+        await reveal();
+        assert.equal(await question.locator(".ch-ok").textContent(), expected);
+        assert.equal(await page.locator("#revealInner .cf-tile").count(), 0);
+        if (process.env.DERIVATIVE_SHOT) await page.screenshot({ path: process.env.DERIVATIVE_SHOT });
+      } else {
+        assert.equal(await options.count(), 4);
+        await options.filter({ hasText: expected }).click();
+        await page.waitForSelector(".grade.easy");
+        assert.equal(await page.locator("#revealInner .card-facts, .draw-pad").count(), 0);
+      }
+      assert.equal((await info())[0], expected);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       await grade();
       await page.waitForSelector(".session-summary");
     }
     assert.deepEqual(errors, []);
-    console.log("Passed study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse, reset and mobile date questions.");
+    console.log("Passed study, reveal, scheduling, undo, limits, choices, reload, lapse, reset and mobile derivative questions.");
   } finally { await browser.close(); }
 })().catch(err => { console.error(err); process.exitCode = 1; });

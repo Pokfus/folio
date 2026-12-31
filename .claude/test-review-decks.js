@@ -484,21 +484,22 @@ const SETTINGS = {
     await home();
     await study("phi-001");
     const philosophy = await terms();
-    check("Philosophy offers four distinct answers by default",
+    check("an existing reader still sees four Philosophy choices",
       new Set(philosophy).size === 4 && philosophy.includes("Philosophy") && !await page.$(".blank-input"));
     await home();
     await hold("phil");
-    check("Philosophy defaults to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    check("Philosophy keeps the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
     await mode.dispatchEvent("click");
     await page.reload();
     await study("phi-001");
     check("Philosophy honours a saved Write setting", !!await page.$(".blank-input") && !await options.count());
     await home();
     await hold("art");
-    check("Visual Art has no answer switch", !await mode.count());
+    check("Visual Art supports derivative questions and answer mode", !!await mode.count() &&
+      await page.getByRole("switch", { name: "Derivative questions" }).count() === 1);
     await page.keyboard.press("Escape");
     await hold("col-8");
-    check("collections default to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    check("collections keep the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
     await mode.dispatchEvent("click");
     check("switching to Write leaves the menu open", await mode.locator(".dm-cyval").textContent() === "Write");
     await page.reload();
@@ -521,7 +522,7 @@ const SETTINGS = {
 
   /* ================= 4. the row's options sheet ================= */
   {
-    // Keep this menu in History. The Data questions row depends on the section.
+    // Keep this menu in History. The Derivative questions row depends on the section.
     const page = await newPage({ ...seeded, active: ["wh-evolution", "wh-neolithic"] });
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
@@ -548,7 +549,7 @@ const SETTINGS = {
        RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Data questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Derivative questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
