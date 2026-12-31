@@ -52336,7 +52336,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
     const hasVid = !hasImg && !!(c.video && c.video.src && videoSource(c.video.src));
-    if (c.abstract || hasImg || hasVid) {
+    const exampleHTML = cardExampleHTML(c);
+    if (c.abstract || hasImg || hasVid || exampleHTML) {
       const bgCol = !!S.settings.bgCollapsed;
       html +=
         '<button class="bg-head" type="button" aria-expanded="' + (bgCol ? "false" : "true") + '" aria-label="Show or hide background">' +
@@ -52372,12 +52373,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           html += '<p class="abstract">' + ab + "</p>" + qh;
         }
       }
-      html += "</div></div>";
+      html += exampleHTML + "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     // Keep the causal links immediately above the Atlas and the timeline immediately below it.
-    // All four sections are optional and stay visible with the Background closed.
-    html += cardExampleHTML(c);
+    // All three sections are optional and stay visible with the Background closed.
     html += cardLeadsToHTML(c);
     html += cardLocatorHTML(c);
     html += cardTimelineHTML(c);

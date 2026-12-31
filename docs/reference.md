@@ -9759,10 +9759,11 @@ division-capital city tier are inert dead code.
 On request (phi-049: "between the background section and sources section, add an Example section showcasing a truth
 table"), a card may carry the optional HEAVY field `example` — `{ intro?, table: { head: [...], rows: [[...]] }, note? }` —
 listed in `CARD_EXTRA_FIELDS` (app.js) and `EXTRA_FIELDS` (`.claude/card-io.js`), which `split-cards.js --check` keeps
-equal. `cardExampleHTML` draws it as `.card-example` directly under the Background fold and above the Atlas box; the
-cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
+equal. `buildBack` puts the output of `cardExampleHTML` at the end of the collapsible Background section.
+Both authored examples and history tables close and reopen with the prose. The Atlas and Sources stay outside.
+Cells are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card file.
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
-file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
+`serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers

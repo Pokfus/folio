@@ -5851,8 +5851,9 @@ body.grading .wb-tools{bottom:108px;}
 }
 .bg-toggle svg{width:15px; height:15px;}
 .bg-toggle.collapsed{transform:rotate(-90deg);}
-.bg-collapse{overflow:hidden; display:grid; grid-template-rows:1fr; transition:grid-template-rows .42s var(--ease);}
-.bg-collapse.collapsed{grid-template-rows:0fr;}
+/* Keep links and footnotes out of the tab order once the fold closes. */
+.bg-collapse{overflow:hidden; display:grid; grid-template-rows:1fr; transition:grid-template-rows .42s var(--ease), visibility .42s;}
+.bg-collapse.collapsed{grid-template-rows:0fr; visibility:hidden;}
 /* min-width:0 — see .reveal-inner, or a wide child clips the whole section. `flow-root` is what CONTAINS
    the floated `.card-imgslot`: without it a picture taller than the prose beside it hangs below this box
    and is cut off by the overflow:hidden above, which is also what the collapse animation needs. */
@@ -8927,7 +8928,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 /* CAUSAL CHAINS — "what came of this" (see cardLeadsToHTML in app.js). A list of links at the foot of
    the answer, outside the Background fold. Set as rows rather than as a sentence: each edge is a
    separate claim about the past and reads as one. */
-/* THE EXAMPLE SECTION (see cardExampleHTML in app.js): a worked example under the Background fold —
+/* THE EXAMPLE SECTION (see cardExampleHTML in app.js): a table at the end of the Background fold —
    a small ruled table that scrolls sideways on its own rather than widening a phone's page. */
 /* THE EXAMPLE IS A PANEL (2026-11-26, on request, phi-049: "ensure the table is centered, the text is smaller, the entire
    section has a colored background, and in the table: T cells should have a green filling, F cells red") */
@@ -8946,7 +8947,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
   .card-langpromo .lp-ic{width:calc(34px * var(--fs)); height:calc(34px * var(--fs));}
   .card-langpromo .lp-add{display:block; width:100%; padding:12px 10px; letter-spacing:.04em; font-size:calc(11.5px * var(--fs));}
 }
-.card-example{margin-top:18px; padding:14px 16px 6px; border-radius:10px; background:var(--indigo-wash); font-size:calc(15px * var(--fs));}
+.card-example{clear:both; margin-top:18px; padding:14px 16px 6px; border-radius:10px; background:var(--indigo-wash); font-size:calc(15px * var(--fs));}
 .card-example .ex-text{margin:0 0 10px; line-height:1.55;}
 /* NOT a centring flex box (2026-12-15, on request: a wide table could be scrolled right on a phone but never back to its
    left edge — `justify-content:center` overflows both ways and the left half is unreachable). The table's own

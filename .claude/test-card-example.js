@@ -3,7 +3,7 @@
    Example section showcasing a truth table"). A card's optional heavy field `example` ({ intro, table: { head, rows },
    note }) is drawn by cardExampleHTML as `.card-example`:
    · phi-049 has the section, labelled "Example", with a header row and four body rows of T/F;
-   · it stands AFTER the Background fold and BEFORE the sources;
+   · example and history tables fold with the Background while Sources stays available;
    · cards without authored tables tell the history of the topic, with sources and row headings;
    · on a phone the table never widens the page (it scrolls inside `.ex-scroll`);
    · a table wider than its box starts at the box's LEFT edge, so all of it can be scrolled to (2026-12-15: a centring
@@ -31,9 +31,22 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       return { has: true, label: (ex.querySelector(".label") || {}).textContent,
         head: [...ex.querySelectorAll("thead th")].map((t) => t.textContent),
         rows: [...ex.querySelectorAll("tbody tr")].map((r) => [...r.cells].map((c) => c.textContent).join("")),
-        afterBg: after(ex, bg), beforeSrc: !src || after(src, ex),
+        inBg: bg && bg.contains(ex), beforeSrc: !src || after(src, ex),
         pageFits: document.documentElement.scrollWidth <= window.innerWidth + 1 };
     });
+  };
+  const checkFold = async (page, label) => {
+    const table = page.locator(".card-example .ex-table");
+    const toggle = async () => {
+      await page.locator(".bg-head .label").click();
+      await page.locator(".bg-collapse").evaluate(el => Promise.all(el.getAnimations().map(a => a.finished)));
+    };
+    await toggle();
+    check(label + " folds with Background and leaves Sources available",
+      await table.isHidden() && await page.locator(".bg-collapse").evaluate(el => el.offsetHeight === 0) &&
+      await page.locator(".src-head").isVisible());
+    await toggle();
+    check(label + " reopens with Background", await table.isVisible() && await page.locator(".abstract").first().isVisible());
   };
   for (const vp of [{ name: "desktop", width: 1200, height: 900 }, { name: "phone", width: 390, height: 844 }]) {
     console.log("\n" + vp.name);
@@ -42,8 +55,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     const t = await open(page, "phi-049");
     check("phi-049 has an Example section", t.has && /example/i.test(t.label || ""), t.label);
     check("...with a header row and four rows of T/F", t.head && t.head.length >= 3 && t.rows.length === 4 && t.rows.every((r) => /^[TF]+$/.test(r)), JSON.stringify(t.rows));
-    check("...after the Background and before the sources", t.afterBg && t.beforeSrc);
+    check("...inside Background and before the sources", t.inBg && t.beforeSrc);
     check("...and the page does not scroll sideways", t.pageFits);
+    await checkFold(page, "Example");
     if (vp.name === "phone") {
       await open(page, "rm-383");
       const w = await page.evaluate(() => { const b = document.querySelector(".ex-scroll"), t = b && b.querySelector("table");
@@ -56,7 +70,8 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       check("...and a narrow table (phi-049) is still centred", c <= 2, String(c));
     }
     const n = await open(page, "phi-022");
-    check("history follows Background and precedes sources", n.label === "History" && n.pageFits && n.afterBg && n.beforeSrc);
+    check("history sits inside Background and precedes sources", n.label === "History" && n.pageFits && n.inBg && n.beforeSrc);
+    await checkFold(page, "History");
     check("phi-022 traces the idea from Aristotle to present usage", n.rows[0].includes("Aristotle") && n.rows.at(-1).includes("Present day"));
     for (const [id, first, last] of [
       ["gr-579", "Background", "Later accounts"], ["gr-001", "3100", "1050 BC"],
