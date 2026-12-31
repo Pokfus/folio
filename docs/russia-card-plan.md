@@ -2,6 +2,8 @@
 
 **25 Dec 2026:** `ru-001`–`ru-100` are audited (`docs/full-audits/ru-001-100.md`); 16 answers went back to the plain term of their line.
 
+**31 Dec 2026:** `ru-101`–`ru-200` are audited (`docs/full-audits/ru-101-200.md`); nine answers changed: `ru-103` Mongol tribute, `ru-110` Teutonic Order, `ru-123` Tokhtamysh–Timur war, `ru-124` breakup of the Golden Horde, `ru-131` move of the metropolitan see to Moscow, `ru-139` white-stone Kremlin, `ru-145` monastic colonisation, `ru-178` Crimean Khanate, `ru-190` Sigismund von Herberstein.
+
 The running order for the `col-42` Russia collection. Every card has a number, a topic and a deck,
 fixed in advance, so the collection can be grown one card at a time across many sessions without
 anyone having to remember where it had got to.

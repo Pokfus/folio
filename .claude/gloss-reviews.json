@@ -13613,10 +13613,10 @@
     "issues": []
   },
   "Double-headed_eagle": {
-    "reviewedOn": "2026-12-26",
-    "digest": "04fceec3b9911ba40df0",
-    "cardDigest": "5c5553f37542a2a03927",
-    "status": "complete",
+    "reviewedOn": "2026-12-31",
+    "digest": "2b7ec35cc568feba57d9",
+    "cardDigest": "228872abed92af9bfb2e",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -13634,8 +13634,15 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The CyberLeninka pages refused access. Checked Fox-Davies fig. 455, Barron on imperial seals and Kluchevsky p. 21 on Muscovite documents. Left the Byzantine derivation open and avoided narrowing the date to ru-170’s year. Simon’s CC BY-SA 3.0 relief is a replica. An emblem across regions.",
-    "issues": []
+    "notes": "The CyberLeninka pages refused access. Checked Fox-Davies fig. 455, Barron on imperial seals and Kluchevsky p. 21 on Muscovite documents. Left the Byzantine derivation open and avoided narrowing the date to ru-170’s year. Simon’s CC BY-SA 3.0 relief is a replica. An emblem across regions. Rewritten with ru-170 on 31 Dec 2026 and read again against its sources; the popup has not been looked at since.",
+    "issues": [],
+    "reassessment": {
+      "opened": "2026-12-31",
+      "previousStatus": "complete",
+      "needs": [
+        "popup after the rewrite"
+      ]
+    }
   },
   "Dream_Stele": {
     "reviewedOn": "2026-12-26",
@@ -31560,8 +31567,8 @@
     }
   },
   "Trinity_(Andrei_Rublev)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2fa601235d144e9e2379",
+    "reviewedOn": "2026-12-31",
+    "digest": "b070ceb6c7dc7c0649a7",
     "cardDigest": null,
     "status": "research",
     "action": "improved",
@@ -31581,14 +31588,13 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Smirnova’s proposed dating and the photographed icon against the Genesis episode. Distinguished the work from the doctrine. Replaced catalogue-only and refused pages and moved authorship into the image credit. Confirmed exact article on retry.",
+    "notes": "Checked Smirnova’s proposed dating and the photographed icon against the Genesis episode. Distinguished the work from the doctrine. Replaced catalogue-only and refused pages and moved authorship into the image credit. Confirmed exact article on retry. Rewritten with ru-157 on 31 Dec 2026, with a date and three or more works; the popup has not been looked at since.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup after the rewrite"
       ]
     }
   },
