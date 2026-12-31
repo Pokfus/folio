@@ -19152,7 +19152,10 @@ window.GLOSSARY = {
 "Engishiki": "",
 "Chihalgani": "",
 "Transfer_of_the_capital_to_Daulatabad": "",
-"Quwwat-ul-Islam_Mosque": ""
+"Quwwat-ul-Islam_Mosque": "",
+"Token_currency_of_Muhammad_bin_Tughlaq": "",
+"Administration_of_the_Delhi_Sultanate": "",
+"Army_of_the_Delhi_Sultanate": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25745,7 +25748,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Malik_Kafur's_invasion_of_the_Pandya_kingdom": "1311",
 "Tughlaq_dynasty": "1320 – 1412",
 "Muhammad_bin_Tughluq": "reigned 1324 or 1325 – 1351",
-"Firuz_Shah_Tughlaq": "c. 1309–1388",
+"Firuz_Shah_Tughlaq": "1307 or 1308 – 1388",
 "Amir_Khusrau": "1253–1325",
 "Nizamuddin_Auliya": "1238–1325",
 "Sack_of_Delhi_(1398)": "December 1398",
@@ -28371,7 +28374,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mongol_invasions_of_India": "1241 – 1329 CE",
 "Transfer_of_the_capital_to_Daulatabad": "1327 – c. 1336",
 "Qutb_Minar": "Begun in the 1190s CE",
-"Quwwat-ul-Islam_Mosque": "Built in the 1190s CE"
+"Quwwat-ul-Islam_Mosque": "Built in the 1190s CE",
+"Token_currency_of_Muhammad_bin_Tughlaq": "1329 or 1330 – c. 1332",
+"Iqta'": "9th century onwards",
+"Administration_of_the_Delhi_Sultanate": "13th–16th century",
+"Army_of_the_Delhi_Sultanate": "13th–16th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -61316,7 +61323,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Engishiki": ["text","history","japan","heian","law"],
 "Chihalgani": ["institution","slavery","delhi sultanate","india"],
 "Transfer_of_the_capital_to_Daulatabad": ["event","history","delhi sultanate","politics"],
-"Quwwat-ul-Islam_Mosque": ["building","mosque","architecture","religion","delhi sultanate","india"]
+"Quwwat-ul-Islam_Mosque": ["building","mosque","architecture","religion","delhi sultanate","india"],
+"Token_currency_of_Muhammad_bin_Tughlaq": ["event","economics","history","delhi sultanate"],
+"Administration_of_the_Delhi_Sultanate": ["institution","politics","history","delhi sultanate"],
+"Army_of_the_Delhi_Sultanate": ["institution","warfare","history","delhi sultanate"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
