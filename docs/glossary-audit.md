@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2507 · ongoing.** 18,805 terms, 662 complete, 389 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2508 · ongoing.** 18,805 terms, 662 complete, 389 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1506,3 +1506,5 @@ Of 18,805 entries, 659 are complete, 392 in research, 194 blocked and 17,560 scr
 Of 18,805 entries, 662 are complete, 389 in research, 194 blocked and 17,560 screened only. Objects have 545 complete, 273 in research and 208 screened only. Restored 382 approvals with 515 reassessments left, including 126 blocked. Next in object-012 (23 complete, 16 in research and 1 screened only) are Olympus Mons, Onion dome and Oolite.
 
 **Validation through Nucleotide.** The 36 restorations since `97c0655b0` have 151 open glossary references, 36 illustrations, 19 heading dates and 29 paired cards. Both citation checks cover all 70 date and detail rows on those cards. Verified the 73 resulting answers at desktop and phone widths, including their markers. The question suite passed 69,185 derivative questions, including 26,359 History and Science date questions, and its study and mobile checks. Version 1.2507 has 2,373 inferred uncited rows and 1,866 with explicit citations counted. Unchanged main at `44c86d023` has 2,409 and 1,903 respectively. The inference ceiling remains 1,553. PR run 52883761701 on `dc8793b8f` and main run 52880008109 both failed the date and difficulty checks. The local baseline also reproduces the Zakros unit, unrecognised brackets (four here and seven on main), the 33 Psychology flags and the absent Who is this tile. The manual Wikipedia decisions are intact, with 13,771 linked cards of 15,982. Keep Comet tail screened only and finish prior reviews before animal-001.
+
+**31 December 2026 · 1.2508 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Reader update.** Integrated #1317 at `43b898785` after the glossary group at `70d63abd3`. Card tables now collapse with Background, and readers can turn on automatic question and answer reading. No card data, glossary entries, reviews or assignments changed. Resume at Olympus Mons in object-012.

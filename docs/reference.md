@@ -6601,9 +6601,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   discover, played by ONE delegated **capture-phase** click listener so a `stopPropagation` cannot swallow
   the tick. Gated by **Settings → Audio → Sound effects**; the shared `AudioContext` is created inside the
   gesture. **Volumes are deliberately tiny — keep them subtle.**
-- **Read-aloud TTS — SET ASIDE (July 2026)**: the whole system is disabled site-wide (`ttsEnabled()`
-  returns `false` unconditionally), which hides every play control, the card mute button, auto-read and
-  the selection menu; the Settings "Audio" card was removed. The machinery and the baked `audio/` files
+- **Card read-aloud** uses the device's English voice. The legacy site-wide reader (`ttsEnabled()`),
+  including the glossary speaker, card mute and selection menu, and the baked `audio/` files
   stay dormant for a later revival — Web Speech plus four Piper-baked narrators, all **CC BY 4.0**, and
   **`hfc_male`/`ryan`/`lessac` are CC BY-NC and must not be used.** See `docs/reader-settings.md`.
   · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the headphones beside Question,
@@ -6613,7 +6612,11 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     go through `ttsSectionClick` (a second press stops; a silent press toasts `ttsSilentNote`; the Chinese
     part of an Answer is dropped — English voice only) and need only the API (`ttsSupported()`), never a voice
     list. Baked `audio/` stays dormant, so it is always the device's English voice. Guarded by `test-speak.js` §4.
-    **Settings → Audio** carries their three controls: `S.settings.ttsButtons` (default on; `ttsSectionOk` reads it),
+    **Read cards automatically** (`S.settings.ttsAutoRead`, default off) reads new questions in Study and
+    subject previews. Only a reader's reveal starts the main term. Its player carries the continuation into
+    Background so pause and seek preserve it, and stopping or changing cards cancels it. `ttsPartsFor` takes
+    only paragraphs and quotation text from Background, even when folded. See `test-speak.js` §7.
+    **Settings → Audio** also offers `S.settings.ttsButtons` (default on, independent of automatic reading),
     `ttsVoiceEn` (the select, re-filled by `_ttsVoicesHook` because voices arrive async; a stored voice the device
     lacks stays selectable) and `ttsRate` (`slow`/`normal`/`fast` → `TTS_RATES`, read by `ttsRateEn()`), plus a
     "Play sample". **With the marker down** `.tts-play` is asked about FIRST in `controlUnder` (before `CTL_SEL`):
@@ -6624,8 +6627,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     engines pick the voice from `lang` and ignore `voice` when they disagree, so a fixed `en-US` made every
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
-    **Answer audio** uses `ttsAnswerText` to read the answer and the displayed data rows in order.
-    It keeps sublines and the reader's era labels and omits the citation numbers.
+    **Answer audio** uses the main answer term from `ttsPartsFor` and skips native pronunciations and citations.
     **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
     Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
     cancelling speech, leaving the player and its position intact. Resume from either the player or the
@@ -9759,10 +9761,11 @@ division-capital city tier are inert dead code.
 On request (phi-049: "between the background section and sources section, add an Example section showcasing a truth
 table"), a card may carry the optional HEAVY field `example` — `{ intro?, table: { head: [...], rows: [[...]] }, note? }` —
 listed in `CARD_EXTRA_FIELDS` (app.js) and `EXTRA_FIELDS` (`.claude/card-io.js`), which `split-cards.js --check` keeps
-equal. `cardExampleHTML` draws it as `.card-example` directly under the Background fold and above the Atlas box; the
-cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
+equal. `buildBack` puts the output of `cardExampleHTML` at the end of the collapsible Background section.
+Both authored examples and history tables close and reopen with the prose. The Atlas and Sources stay outside.
+Cells are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card file.
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
-file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
+`serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
