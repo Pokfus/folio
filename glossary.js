@@ -19142,7 +19142,8 @@ window.GLOSSARY = {
 "Tokhtamysh–Timur_war": "",
 "Breakup_of_the_Golden_Horde": "",
 "Move_of_the_metropolitan_see_to_Moscow": "",
-"White-stone_Kremlin": ""
+"White-stone_Kremlin": "",
+"Monastic_colonisation": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23046,10 +23047,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Black_Death_in_Russia": "1352–1353",
 "Dmitry_Donskoy": "1350–1389",
 "Battle_of_the_Vozha_River": "11 August 1378",
-"Battle_of_Kulikovo": "1380",
-"Siege_of_Moscow_(1382)": "1382",
-"Sergius_of_Radonezh": "died 1392",
-"Trinity_Lavra_of_St._Sergius": "founded c. 1340s",
+"Battle_of_Kulikovo": "8 September 1380",
+"Siege_of_Moscow_(1382)": "23–26 August 1382",
+"Sergius_of_Radonezh": "c. 1314 or c. 1322 – 1392",
+"Trinity_Lavra_of_St._Sergius": "founded 1337 or 1342",
 "Vasily_I_of_Moscow": "reigned 1389–1425",
 "Principality_of_Nizhny_Novgorod-Suzdal": "1341–1392",
 "Muscovite_War_of_Succession": "1425–1453",
@@ -28209,7 +28210,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tokhtamysh–Timur_war": "1385–1396",
 "Breakup_of_the_Golden_Horde": "1395–1502",
 "Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354",
-"White-stone_Kremlin": "1367–1368"
+"White-stone_Kremlin": "1367–1368",
+"Monastic_colonisation": "14th–16th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33283,7 +33285,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Moscow_Kremlin_Wall": ["Kremlin wall"],
 "Battle_of_the_Vozha_River": ["Battle of the Vozha","battle on the Vozha"],
 "Siege_of_Moscow_(1382)": ["siege of Moscow","sack of Moscow","Tokhtamysh’s sack of Moscow"],
-"Sergius_of_Radonezh": ["Sergii of Radonezh"],
+"Sergius_of_Radonezh": ["Sergii of Radonezh","Saint Sergius of Radonezh","Sergei of Radonezh"],
 "Trinity_Lavra_of_St._Sergius": ["Trinity Lavra of St Sergius","Trinity-Sergius Lavra","Trinity monastery of St Sergius","Trinity Lavra of Saint Sergius","Trinity monastery of Saint Sergius"],
 "Vasily_I_of_Moscow": ["Vasily I","Vasily Dmitrievich"],
 "Principality_of_Nizhny_Novgorod-Suzdal": ["Nizhny Novgorod-Suzdal","Grand Principality of Nizhny Novgorod"],
@@ -41570,7 +41572,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tokhtamysh–Timur_war": ["Timur–Tokhtamysh war","war of Tokhtamysh and Timur"],
 "Breakup_of_the_Golden_Horde": ["breakup of the Golden Horde","disintegration of the Golden Horde","fall of the Golden Horde"],
 "Move_of_the_metropolitan_see_to_Moscow": ["move of the metropolitan see to Moscow","transfer of the metropolitan see to Moscow","move of the metropolitan to Moscow"],
-"White-stone_Kremlin": ["white-stone Kremlin","White-stone Kremlin","stone Kremlin","white stone Kremlin"]
+"White-stone_Kremlin": ["white-stone Kremlin","White-stone Kremlin","stone Kremlin","white stone Kremlin"],
+"Battle_of_Kulikovo": ["Battle of Kulikovo Field","Kulikovo"],
+"Monastic_colonisation": ["monastic colonization","monastic colonisation of the Russian North"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49960,10 +49964,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Dmitry_Donskoy": ["ruler","warfare","history","politics","russia","muscovy"],
 "Moscow_Kremlin_Wall": ["building","architecture","history","russia"],
 "Battle_of_the_Vozha_River": ["battle","warfare","history","russia","muscovy","golden horde"],
-"Battle_of_Kulikovo": ["battle","warfare","history","russia","golden horde"],
-"Siege_of_Moscow_(1382)": ["event","warfare","history","russia","golden horde"],
-"Sergius_of_Radonezh": ["person","religion","history","russia","monasticism"],
-"Trinity_Lavra_of_St._Sergius": ["building","religion","history","russia","monasticism"],
+"Battle_of_Kulikovo": ["battle","warfare","history","russia","muscovy","golden horde"],
+"Siege_of_Moscow_(1382)": ["event","warfare","history","russia","muscovy","golden horde"],
+"Sergius_of_Radonezh": ["person","religion","history","russia","muscovy","monasticism"],
+"Trinity_Lavra_of_St._Sergius": ["building","religion","history","russia","muscovy","monasticism"],
 "Northern_Thebaid": ["place","religion","history","russia","monasticism"],
 "Vasily_I_of_Moscow": ["ruler","politics","history","russia","muscovy"],
 "Principality_of_Nizhny_Novgorod-Suzdal": ["state","politics","history","russia","golden horde"],
@@ -61090,7 +61094,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tokhtamysh–Timur_war": ["war","warfare","history","mongols","russia"],
 "Breakup_of_the_Golden_Horde": ["event","politics","history","mongols","russia"],
 "Move_of_the_metropolitan_see_to_Moscow": ["event","religion","christianity","history","russia","muscovy"],
-"White-stone_Kremlin": ["building","warfare","architecture","history","russia","muscovy"]
+"White-stone_Kremlin": ["building","warfare","architecture","history","russia","muscovy"],
+"Monastic_colonisation": ["practice","religion","history","russia","muscovy","monasticism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

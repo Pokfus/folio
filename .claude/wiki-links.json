@@ -58759,18 +58759,20 @@
    "status": "ok"
   },
   "ru-144": {
-   "answer": "Trinity Lavra of St Sergius",
+   "answer": "Trinity Lavra of Saint Sergius",
    "title": "Trinity Lavra of St. Sergius",
    "url": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-145": {
-   "answer": "Northern Thebaid",
-   "title": "Northern Thebaid",
-   "url": "https://en.wikipedia.org/wiki/Northern_Thebaid",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "monastic colonisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-146": {
    "answer": "Vasily I",
