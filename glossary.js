@@ -19163,7 +19163,8 @@ window.GLOSSARY = {
 "Mahanavami": "",
 "Nayankara_system": "",
 "Amaranayaka": "",
-"Vijayanagara_horse_trade": ""
+"Vijayanagara_horse_trade": "",
+"Sack_of_Vijayanagara": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25770,11 +25771,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Amuktamalyada": "early 16th century",
 "Niccolò_de'_Conti": "c. 1395–1469",
 "Domingo_Paes": "fl. c. 1520",
-"Battle_of_Talikota": "1565",
+"Battle_of_Talikota": "23 January 1565",
 "Vijayanagara_Army": "14th – 16th century CE",
-"Aravidu_dynasty": "1570–c. 1652",
-"Thanjavur_Nayak_kingdom": "1532–1673",
-"Madurai_Nayak_dynasty": "c. 1529–1736",
+"Aravidu_dynasty": "1569 or 1570 – mid-17th century",
+"Thanjavur_Nayak_kingdom": "c. 1530s – 1673",
+"Madurai_Nayak_dynasty": "c. 1530 – c. 1739",
 "Ashtadiggajas": "16th century",
 "Mysore_Dasara": "1610–present",
 "Bahmani_Kingdom": "1347 – c. 1538",
@@ -25794,8 +25795,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gajapati_Empire": "1435–c. 1541",
 "Suhungmung": "1497–1539",
 "Portuguese_India_Armadas": "1497–1612",
-"Afonso_de_Albuquerque": "c. 1453–1515",
-"Battle_of_Diu": "1509",
+"Afonso_de_Albuquerque": "died 16 December 1515",
+"Battle_of_Diu": "3 February 1509",
 "Daulat_Khan_Lodi": "died 1526",
 "Cai_Yong": "133–192 CE",
 "Chen_Fan": "d. 168 CE",
@@ -28400,7 +28401,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nayankara_system": "late 15th – early 17th century CE",
 "Amaranayaka": "16th – 17th century CE",
 "Vijayanagara_horse_trade": "14th – 16th century CE",
-"Deccan_painting": "c. 1565 – 18th century"
+"Deccan_painting": "c. 1565 – 18th century",
+"Cartaz": "from 1502",
+"Portuguese_India": "1505 – 1961",
+"Sack_of_Vijayanagara": "1565"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30724,7 +30728,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Spanish_dollar": ["piece of eight","pieces of eight","peso de ocho","real de a ocho","eight reales"],
 "Encomienda": ["encomiendas","encomendero","encomenderos"],
 "Spanish_Empire": ["Spanish empire","Hispanic Monarchy","Spanish Monarchy"],
-"Portuguese_Empire": ["Portuguese empire","Estado da India"],
+"Portuguese_Empire": ["Portuguese empire"],
 "Dutch_East_India_Company": ["VOC","Verenigde Oostindische Compagnie"],
 "East_India_Company": ["English East India Company","Honourable East India Company"],
 "Manila_galleon": ["Manila galleons","Acapulco galleon","Nao de China"],
@@ -37489,10 +37493,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Deva_Raya_II": ["Devaraya II"],
 "Krishnadevaraya": ["Krishnadeva Raya","Krishna Deva Raya","Krishnaraya","Krishna Raya"],
 "Amuktamalyada": ["Amukta Malyada","Vishnuchittiyam"],
-"Niccolò_de'_Conti": ["Niccolo de' Conti","Nicolo de' Conti","Nicolo Conti","Niccolo Conti","Nicolo dei Conti"],
+"Niccolò_de'_Conti": ["Niccolo de' Conti","Nicolo de' Conti","Nicolo Conti","Niccolo Conti","Nicolo dei Conti","Niccolò de’ Conti","Nicolò Conti"],
 "Domingo_Paes": ["Domingos Paes","Domingo Pais","Paes"],
 "Raichur_Doab": ["Raichur doab"],
-"Battle_of_Talikota": ["Talikota","battle of Talikota","Battle of Rakshasi-Tangadi","Rakshasi-Tangadi","Rakshasa-Tangadi"],
+"Battle_of_Talikota": ["Talikota","battle of Talikota","Battle of Rakshasi-Tangadi","Rakshasi-Tangadi","Rakshasa-Tangadi","Battle of Rakkasagi-Tangadagi"],
 "Vijayanagara_Army": ["Vijayanagara army","army of Vijayanagara"],
 "Aravidu_dynasty": ["Aravidu","Aravidu Dynasty","Aravidu family"],
 "Thanjavur_Nayak_kingdom": ["Thanjavur Nayak kingdom","Thanjavur Nayaks","Tanjore Nayaks","Nayaks of Tanjore","Thanjavur Nayak dynasty"],
@@ -37528,7 +37532,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Old_Goa": ["Velha Goa"],
 "Afonso_de_Albuquerque": ["Albuquerque","Affonso de Albuquerque","Afonso Dalboquerque"],
 "Cartaz": ["cartazes","cartaz system"],
-"Portuguese_India": ["Estado da India","Estado da Índia"],
+"Portuguese_India": ["Portuguese empire","Estado da India","Portuguese India","Estado da Índia"],
 "Battle_of_Diu": ["Battle of Diu (1509)"],
 "Daulat_Khan_Lodi": ["Dowlut Khan Lody","Daulat Khan Lodhi"],
 "Emperor_Huan_of_Han": ["Emperor Huan"],
@@ -41820,7 +41824,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tanka_(coin)": ["waka","waka poetry","waka poem","waka poems","tanka","silver tanka","silver tankas","tankas","tankah"],
 "Vitthala_Temple,_Hampi": ["Vittala Temple","Vitthala Temple"],
 "Nayankara_system": ["nayankara","nayamkara"],
-"Amaranayaka": ["amara-nayaka"]
+"Amaranayaka": ["amara-nayaka"],
+"Sack_of_Vijayanagara": ["Fall of Vijayanagara"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -55910,7 +55915,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Old_Goa": ["city","history","portugal","goa","india"],
 "Afonso_de_Albuquerque": ["person","history","warfare","portugal","india"],
 "Cartaz": ["institution","trade","navigation","history","portugal"],
-"Portuguese_India": ["state","history","politics","portugal","india"],
+"Portuguese_India": ["state","history","empire","portugal","goa"],
 "Battle_of_Diu": ["battle","warfare","history","portugal","india"],
 "Daulat_Khan_Lodi": ["person","history","politics","punjab","india"],
 "Cai_Yong": ["person","literature","history","china","han dynasty"],
@@ -61361,7 +61366,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mahanavami": ["festival","religion","hinduism","south india","india"],
 "Nayankara_system": ["institution","politics","land tenure","south india","india"],
 "Amaranayaka": ["title","politics","military","south india","india"],
-"Vijayanagara_horse_trade": ["trade","economy","warfare","vijayanagara","india"]
+"Vijayanagara_horse_trade": ["trade","economy","warfare","vijayanagara","india"],
+"Sack_of_Vijayanagara": ["event","warfare","history","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
