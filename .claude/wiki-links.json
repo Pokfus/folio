@@ -58723,11 +58723,12 @@
    "status": "ok"
   },
   "ru-139": {
-   "answer": "Moscow Kremlin Wall",
-   "title": "Moscow Kremlin Wall",
-   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Wall",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "white-stone Kremlin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-140": {
    "answer": "Battle of the Vozha River",

@@ -19142,7 +19142,8 @@ window.GLOSSARY = {
 "Mongol_tribute": "",
 "Tokhtamysh–Timur_war": "",
 "Breakup_of_the_Golden_Horde": "",
-"Move_of_the_metropolitan_see_to_Moscow": ""
+"Move_of_the_metropolitan_see_to_Moscow": "",
+"White-stone_Kremlin": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23042,10 +23043,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Alexius,_Metropolitan_of_Kiev": "1292 or 1304 – 1378",
 "Mikhail_of_Tver": "c. 1272 – 1318",
 "Tver_Uprising_of_1327": "15 August 1327",
-"Simeon_of_Moscow": "died 1353",
+"Simeon_of_Moscow": "1317–1353",
 "Black_Death_in_Russia": "1352–1353",
-"Dmitry_Donskoy": "died 1389",
-"Battle_of_the_Vozha_River": "1378",
+"Dmitry_Donskoy": "1350–1389",
+"Battle_of_the_Vozha_River": "11 August 1378",
 "Battle_of_Kulikovo": "1380",
 "Siege_of_Moscow_(1382)": "1382",
 "Sergius_of_Radonezh": "died 1392",
@@ -28208,7 +28209,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mamai": "d. 1380 or 1381",
 "Tokhtamysh–Timur_war": "1385–1396",
 "Breakup_of_the_Golden_Horde": "1395–1502",
-"Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354"
+"Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354",
+"White-stone_Kremlin": "1367–1368"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41569,7 +41571,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mongol_tribute": ["Mongol tribute","vykhod","Horde tribute","ordynsky vykhod"],
 "Tokhtamysh–Timur_war": ["Timur–Tokhtamysh war","war of Tokhtamysh and Timur"],
 "Breakup_of_the_Golden_Horde": ["breakup of the Golden Horde","disintegration of the Golden Horde","fall of the Golden Horde"],
-"Move_of_the_metropolitan_see_to_Moscow": ["move of the metropolitan see to Moscow","transfer of the metropolitan see to Moscow","move of the metropolitan to Moscow"]
+"Move_of_the_metropolitan_see_to_Moscow": ["move of the metropolitan see to Moscow","transfer of the metropolitan see to Moscow","move of the metropolitan to Moscow"],
+"White-stone_Kremlin": ["white-stone Kremlin","White-stone Kremlin","stone Kremlin","white stone Kremlin"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49955,11 +49958,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Alexius,_Metropolitan_of_Kiev": ["person","religion","politics","history","russia","muscovy"],
 "Mikhail_of_Tver": ["ruler","politics","history","russia","tver"],
 "Tver_Uprising_of_1327": ["event","politics","history","russia","tver","golden horde"],
-"Simeon_of_Moscow": ["ruler","history","politics","russia"],
-"Black_Death_in_Russia": ["event","history","medicine","russia"],
-"Dmitry_Donskoy": ["ruler","warfare","history","russia"],
+"Simeon_of_Moscow": ["ruler","history","politics","russia","muscovy"],
+"Black_Death_in_Russia": ["event","medicine","history","russia"],
+"Dmitry_Donskoy": ["ruler","warfare","history","politics","russia","muscovy"],
 "Moscow_Kremlin_Wall": ["building","architecture","history","russia"],
-"Battle_of_the_Vozha_River": ["battle","warfare","history","russia","golden horde"],
+"Battle_of_the_Vozha_River": ["battle","warfare","history","russia","muscovy","golden horde"],
 "Battle_of_Kulikovo": ["battle","warfare","history","russia","golden horde"],
 "Siege_of_Moscow_(1382)": ["event","warfare","history","russia","golden horde"],
 "Sergius_of_Radonezh": ["person","religion","history","russia","monasticism"],
@@ -61089,7 +61092,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mongol_tribute": ["practice","politics","history","golden horde","russia"],
 "Tokhtamysh–Timur_war": ["war","warfare","history","mongols","russia"],
 "Breakup_of_the_Golden_Horde": ["event","politics","history","mongols","russia"],
-"Move_of_the_metropolitan_see_to_Moscow": ["event","religion","christianity","history","russia","muscovy"]
+"Move_of_the_metropolitan_see_to_Moscow": ["event","religion","christianity","history","russia","muscovy"],
+"White-stone_Kremlin": ["building","warfare","architecture","history","russia","muscovy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
