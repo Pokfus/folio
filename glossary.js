@@ -19218,7 +19218,15 @@ window.GLOSSARY = {
 "Water_transport": "",
 "Water_management": "",
 "Small-scale_irrigation": "",
-"Agricultural_surplus": ""
+"Agricultural_surplus": "",
+"Craft_specialization": "",
+"Social_stratification": "",
+"Great_organisations": "",
+"Temple_household": "",
+"Urban_planning": "",
+"Defensive_wall": "",
+"Hinterland": "",
+"Population_density": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -41940,7 +41948,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Water_transport": ["water transport","river transport","transport by water"],
 "Water_management": ["water management","water control"],
 "Small-scale_irrigation": ["small-scale irrigation","local irrigation"],
-"Agricultural_surplus": ["agricultural surplus","food surplus","surplus food"]
+"Agricultural_surplus": ["agricultural surplus","food surplus","surplus food"],
+"Craft_specialization": ["craft specialization","craft specialisation","craft specialists"],
+"Social_stratification": ["stratified society","social ranking"],
+"Great_organisations": ["great organisations","great institutions","great organizations"],
+"Temple_household": ["temple households","temple estate"],
+"Urban_planning": ["town planning","city planning"],
+"Defensive_wall": ["city walls","city wall","defensive walls","town wall"],
+"Hinterland": ["hinterlands","rural hinterland"],
+"Population_density": ["population densities","persons per hectare"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61536,7 +61552,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Water_transport": ["technology","trade","transport","history"],
 "Water_management": ["practice","farming","technology","history"],
 "Small-scale_irrigation": ["practice","agriculture","irrigation","water"],
-"Agricultural_surplus": ["concept","agriculture","economy","food"]
+"Agricultural_surplus": ["concept","agriculture","economy","food"],
+"Craft_specialization": ["concept","economy","society"],
+"Social_stratification": ["concept","society","sociology"],
+"Great_organisations": ["concept","institution","economy","mesopotamia"],
+"Temple_household": ["institution","temple","economy","mesopotamia"],
+"Urban_planning": ["concept","city","architecture","government"],
+"Defensive_wall": ["building","architecture","warfare","city"],
+"Hinterland": ["concept","geography","city","settlement"],
+"Population_density": ["concept","population","geography","archaeology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
