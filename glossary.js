@@ -19266,7 +19266,10 @@ window.GLOSSARY = {
 "Shah_Jahan’s_Deccan_campaigns": "",
 "Mughal_war_of_succession_(1657–1661)": "",
 "Aurangzeb's_religious_policy": "",
-"Reimposition_of_the_jizya": ""
+"Reimposition_of_the_jizya": "",
+"Coronation_of_Shivaji": "",
+"Maratha_War_of_Independence": "",
+"Satnami_revolt": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25969,7 +25972,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mughal_architecture": "16th–18th centuries",
 "Deccan_famine_of_1630–1632": "1630–1632",
 "Dara_Shikoh": "1615–1659",
-"Shivaji": "1627 or 1630 – 1680",
+"Shivaji": "1630–1680",
 "Sambhaji": "1657–1689",
 "Deccan_wars": "1681–1707",
 "Guru_Tegh_Bahadur": "Guru 1664–1675",
@@ -28614,7 +28617,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shah_Jahan’s_Deccan_campaigns": "1629–1657",
 "Mughal_war_of_succession_(1657–1661)": "1657–1659",
 "Aurangzeb's_religious_policy": "1658–1707",
-"Reimposition_of_the_jizya": "1679"
+"Reimposition_of_the_jizya": "1679",
+"Coronation_of_Shivaji": "6 June 1674",
+"Maratha_War_of_Independence": "1689–1707",
+"Satnami_revolt": "1672"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37825,10 +37831,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mughal_architecture": ["Mughal architecture","Mughul architecture","Mughal architecture under Shah Jahan","Indo-Persian architecture"],
 "Deccan_famine_of_1630–1632": ["Deccan famine of 1630–1632","Deccan famine","Gujarat famine of 1630","famine of 1630–31","Satiasio Kal"],
 "Dara_Shikoh": ["Dara Shikoh","Dara Shukoh","Dara Shikuh","Dara"],
-"Shivaji": ["Sivaji","Shivaji Bhonsle","Chhatrapati Shivaji"],
+"Shivaji": ["Shivaji","Sivaji","Shivaji Bhonsle","Chhatrapati Shivaji"],
 "Ganimi_Kava": ["Ganimi kava","ganimi kava"],
-"Sambhaji": ["Sambhaji Bhonsle","Sambha","Shambhuji"],
-"Deccan_wars": ["Aurangzeb's Deccan wars","Maratha War of Independence"],
+"Sambhaji": ["Sambhaji","Sambhaji Bhonsle","Sambha","Shambhuji","Shambhaji"],
+"Deccan_wars": ["Aurangzeb’s Deccan wars","Aurangzeb's Deccan wars","Deccan wars"],
 "Miri_Piri": ["Miri piri","miri-piri"],
 "Guru_Tegh_Bahadur": ["Tegh Bahadur","Execution of Guru Tegh Bahadur"],
 "Guru_Gobind_Singh": ["Gobind Singh","Guru Gobind Rai"],
@@ -42152,7 +42158,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mughal_war_of_succession_(1657–1661)": ["Mughal war of succession","Mughal War of Succession (1657–1659)","War of succession of Shah Jahan’s sons"],
 "Aurangzeb": ["Aurangzeb","Aurangzib","Alamgir","Alamgir I","Aurangzeb Alamgir"],
 "Aurangzeb's_religious_policy": ["Aurangzeb's religious policy","Aurangzeb’s religious policy","Religious policy of Aurangzeb"],
-"Reimposition_of_the_jizya": ["Reimposition of the jizya","Reimposition of the jizya (1679)","Restoration of the jizya"]
+"Reimposition_of_the_jizya": ["Reimposition of the jizya","Reimposition of the jizya (1679)","Restoration of the jizya"],
+"Coronation_of_Shivaji": ["Coronation of Shivaji","coronation of Shivaji","Shivaji’s coronation"],
+"Maratha_War_of_Independence": ["Maratha War of Independence"],
+"Satnami_revolt": ["Satnami revolt","Satnami rebellion"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -56325,11 +56334,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mughal_architecture": ["architecture","art","mughal empire","india"],
 "Deccan_famine_of_1630–1632": ["event","famine","mughal empire","deccan","india"],
 "Dara_Shikoh": ["person","history","india","religion","mughal empire"],
-"Shivaji": ["person","ruler","history","india","marathas"],
-"Ganimi_Kava": ["concept","warfare","history","india","marathas"],
-"Sambhaji": ["person","ruler","history","india","marathas"],
-"Deccan_wars": ["war","history","india","mughals","marathas"],
-"Miri_Piri": ["concept","religion","sikhism","history","india"],
+"Shivaji": ["person","ruler","history","india"],
+"Ganimi_Kava": ["concept","warfare","history","india"],
+"Sambhaji": ["person","ruler","history","india"],
+"Deccan_wars": ["war","history","india","mughal empire"],
+"Miri_Piri": ["concept","religion","sikhism","india"],
 "Guru_Tegh_Bahadur": ["person","religion","sikhism","history","india"],
 "Guru_Gobind_Singh": ["person","religion","sikhism","history","india"],
 "Jagirdari_crisis": ["concept","history","india","mughals","revenue"],
@@ -61796,7 +61805,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shah_Jahan’s_Deccan_campaigns": ["war","mughal empire","deccan","india"],
 "Mughal_war_of_succession_(1657–1661)": ["war","history","india","mughal empire"],
 "Aurangzeb's_religious_policy": ["religion","history","india","mughal empire"],
-"Reimposition_of_the_jizya": ["event","religion","history","india","mughal empire"]
+"Reimposition_of_the_jizya": ["event","religion","history","india","mughal empire"],
+"Coronation_of_Shivaji": ["event","history","india"],
+"Maratha_War_of_Independence": ["war","history","india","marathas"],
+"Satnami_revolt": ["event","history","rebellion","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
