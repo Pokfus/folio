@@ -19158,7 +19158,11 @@ window.GLOSSARY = {
 "Army_of_the_Delhi_Sultanate": "",
 "Timur's_invasion_of_India": "",
 "Tanka_(coin)": "",
-"Vijayanagara_(city)": ""
+"Vijayanagara_(city)": "",
+"Vitthala_Temple,_Hampi": "",
+"Mahanavami": "",
+"Nayankara_system": "",
+"Amaranayaka": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25772,7 +25776,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Madurai_Nayak_dynasty": "c. 1529–1736",
 "Ashtadiggajas": "16th century",
 "Mysore_Dasara": "1610–present",
-"Bahmani_Kingdom": "1347–1527",
+"Bahmani_Kingdom": "1347 – c. 1538",
 "Mahmud_Gawan": "1411–1481",
 "Bidar_Sultanate": "c. 1492–1619",
 "Deccan_sultanates": "1490–1687",
@@ -28388,7 +28392,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jaunpur_Sultanate": "1394 – c. 1483",
 "Bengal_Sultanate": "1338 – 1538",
 "Gujarat_Sultanate": "1407 – 1573",
-"Vijayanagara_(city)": "14th century – 1565 CE"
+"Vijayanagara_(city)": "14th century – 1565 CE",
+"Virupaksha_Temple,_Hampi": "sanctuary perhaps 9th or 10th century CE; great hall 1510 CE",
+"Vitthala_Temple,_Hampi": "first dated inscription 1513 CE; great hall 1554 CE",
+"Mahanavami": "royal festival of Vijayanagara, 15th – 16th century CE",
+"Nayankara_system": "late 15th – early 17th century CE",
+"Amaranayaka": "16th – 17th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41805,7 +41814,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Transfer_of_the_capital_to_Daulatabad": ["Transfer of the capital to Daulatabad"],
 "Quwwat-ul-Islam_Mosque": ["Quwwat-ul-Islam Mosque","Quwwat-ul-Islam","Quwwat ul-Islam","Qutb Mosque"],
 "Timur's_invasion_of_India": ["Timur’s invasion of India","Timur’s Indian campaign","invasion of Timur"],
-"Tanka_(coin)": ["waka","waka poetry","waka poem","waka poems","tanka","silver tanka","silver tankas","tankas","tankah"]
+"Tanka_(coin)": ["waka","waka poetry","waka poem","waka poems","tanka","silver tanka","silver tankas","tankas","tankah"],
+"Vitthala_Temple,_Hampi": ["Vittala Temple","Vitthala Temple"],
+"Nayankara_system": ["nayankara","nayamkara"],
+"Amaranayaka": ["amara-nayaka"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61341,7 +61353,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Army_of_the_Delhi_Sultanate": ["institution","warfare","history","delhi sultanate"],
 "Timur's_invasion_of_India": ["war","warfare","history","timur","delhi sultanate"],
 "Tanka_(coin)": ["object","economics","history","delhi sultanate","india"],
-"Vijayanagara_(city)": ["city","history","archaeology","karnataka","india"]
+"Vijayanagara_(city)": ["city","history","archaeology","karnataka","india"],
+"Vitthala_Temple,_Hampi": ["temple","building","religion","karnataka","india"],
+"Mahanavami": ["festival","religion","hinduism","south india","india"],
+"Nayankara_system": ["institution","politics","land tenure","south india","india"],
+"Amaranayaka": ["title","politics","military","south india","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
