@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"186b226d24bcca3a","counts":{"terms":1822,"points":1586,"countries":236,"windows":2918,"faces":462,"years":152},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2fd43b06024810cf","counts":{"terms":1822,"points":1586,"countries":236,"windows":2919,"faces":462,"years":152},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4726,6 +4726,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"186b226d24bcca3a","counts":
 "Zakros":[26.261,35.098,"site",0,0,0],
 "Zambezi":[24.308,-11.37,"coord",0,0,0],
 "Zambia":[26.4,-14.66,"country","adm0:zmb",0,6.02,21.98,-18.07,33.67,-8.19],
+"Zaporozhian_Sich":[35.1,47.82,"coord",0,0,0],
 "Zermatt":[7.746,46.019,"city",0,0,0],
 "Zhao_(state)":[113.331,36.402,"polity","pol:zhao",-350,17.2,111.16,34.937,116.123,38.287],
 "Zhaozhou_Bridge":[114.763,37.72,"coord",0,0,0],
