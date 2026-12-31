@@ -31209,8 +31209,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_RATES = { slow: 0.7, normal: TTS_RATE_EN, fast: 1.05 };
   function ttsRateEn() { return TTS_RATES[S.settings.ttsRate] || TTS_RATE_EN; }
   function ttsSupported() { return !!(window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined"); }
-  // TTS is SET ASIDE site-wide for now: the whole read-aloud system is disabled — no play buttons, no card mute
-  // button, no auto-read, no Settings controls. The machinery below stays dormant so it can be revived later.
+  // The legacy site-wide reader stays off. Card playback has its own controls in Settings → Audio.
   function ttsEnabled() { return false; }
   function ttsActive() { return ttsEnabled() && !S.settings.ttsMuted; }
   let _ttsSeq = 0;   // generation counter — bumped by ttsStop() so a pending delayed read (e.g. the gloss 0.5s pause) dies
@@ -31301,7 +31300,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsDock = null;      // only a manual card section gets a player
+  let _ttsDock = null;      // the current card section's player
   // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
   function ttsCancelSpeech() {
     _ttsSeq++;
@@ -31433,20 +31432,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
     if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
     if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
+    ttsStartSection(parts, btn);
+  }
+  function ttsStartSection(parts, btn, kind = btn?.dataset.tts, next) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
-    if (!list.length) return;
-    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     ttsStop();
+    if (!list.length) { next?.(); return; }
+    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     // ttsPartsFor supplies one English part per section. The Settings sample has no player.
-    if (btn?.dataset.tts) _ttsDock = ttsOpenDock(btn, list[0].text);
+    if (kind) _ttsDock = ttsOpenDock(btn, list[0].text, kind, next);
     ttsReadSection(list, btn);
+  }
+  function ttsAutoRead(kind, c, container) {
+    if (S.settings.ttsAutoRead !== true || !ttsSectionOk(c)) return;
+    // Keep the player available even when the reader hides the headphones. Only a
+    // naturally completed answer continues into the prose, including when folded.
+    const anchor = container.querySelector('[data-tts="' + kind + '"]') || container;
+    const next = kind === "answer" ? () => ttsAutoRead("background", c, container) : null;
+    ttsStartSection(ttsPartsFor(kind, c, container), anchor, kind, next);
   }
   function ttsReadSection(list, btn) {
     ttsQueue(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
       if (!_ttsDock) return;   // Settings sample
       const returnFocus = document.activeElement?.closest(".tts-dock");
-      ttsStop();
+      const next = _ttsDock.next;
+      if (next) next();
+      else ttsStop();
       if (returnFocus) btn.focus({ preventScroll: true });
     });
     const gen = _ttsSeq;
@@ -31491,9 +31503,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
   // The Library's dock in miniature, for the current card section only.
-  function ttsOpenDock(btn, text) {
+  function ttsOpenDock(btn, text, kind, next) {
     const el = document.createElement("div");
-    const kind = btn.dataset.tts;
     el.className = "ls-dock tts-dock";
     el.setAttribute("role", "region");
     el.setAttribute("aria-label", "Read aloud");
@@ -31594,7 +31605,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
-      btn,
+      btn, next,
       progress(start, end) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
         clearInterval(timer);
@@ -31634,20 +31645,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     dock.sync();
     return dock;
   }
-  /* THE SECTION PLAY BUTTONS ARE LIVE ON EVERY CURATED COLLECTION (Oct 2026, on request; first History, Science and Special only),
-     and they are NOT the set-aside read-aloud system: `ttsEnabled()` is still false, so auto-read, the card
-     mute button, the gloss popup's speaker and the selection menu stay off. Like `.uc-tts` this is a control
-     a reader presses, so it deliberately bypasses that switch (see `ttsSectionClick`). The section is the
-     card's collection ROOT's, via `sectionOf`; a card in no collection (a community or language deck's) has
-     no root and gets no button. Offered wherever the API exists — never hidden on an empty voice list, which
-     arrives asynchronously; a press that comes back silent says why instead. */
+  // Manual and automatic reading share the curated collections. Language and community decks
+  // have their own pronunciation controls. Voice lists arrive asynchronously, so check only the API.
   function ttsSectionOk(c) {
-    if (!c || !c.id || !ttsSupported() || S.settings.ttsButtons === false) return false;   // Settings → Audio → Read-aloud buttons
-    return !!cardCollectionRoot(c.id);   // every curated collection (History, Geography, Science, Philosophy, The Arts, Special); language and community decks have no root
+    return !!c?.id && ttsSupported() && !!cardCollectionRoot(c.id);
   }
   // headphones beside a section title; span=true renders a role=button span (for inside the .bg-head <button>)
   function ttsPlayHTML(kind, span, c) {
-    if (!ttsEnabled() && !ttsSectionOk(c)) return "";
+    if (!ttsEnabled() && (S.settings.ttsButtons === false || !ttsSectionOk(c))) return "";
     const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
     return span
       ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
@@ -38938,6 +38943,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          it away, so `cardMapReveal` waits for `show()` exactly as the study page's does. */
       mountCardMaps(root);
       wireTTS(root, c);   // the Question button; the Answer and Background ones are wired by mountCardBack in show()
+      ttsAutoRead("question", c, root.querySelector(".study-card"));
       const show = (picked) => {
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
@@ -38956,6 +38962,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           inner.append(answer, more);
         }
         mountCardBack(inner, c, { expand: true, shutSources: true, elab: true });
+        ttsAutoRead("answer", c, inner);
         cardMapReveal(root);
         const ratings = document.createElement("div");
         ratings.className = "smp-ratings";
@@ -38983,6 +38990,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (choices && root.querySelector("#smpShow") && !overlayOpen()) studyChoiceKey(root, e);
       });
       const move = (step) => {
+        ttsStop();
         i += step;
         if (i < ids.length) draw();
         else done();
@@ -48075,7 +48083,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         muteBtn.setAttribute("aria-label", S.settings.ttsMuted ? "Unmute read-aloud" : "Mute read-aloud");
       });
       wireTTS(cardRoot, c);
-      if (ttsActive()) ttsSay(ttsPartsFor("question", c));   // the slow male voice reads the question ("blank" for the ____)
       root.querySelector("#exit").addEventListener("click", () =>
         route("home")
       );
@@ -48295,11 +48302,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
-        // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
-        if (ttsActive()) {
-          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", back, inner));
-          ttsSay(seq);
-        }
+        if (fromReader) ttsAutoRead("answer", c, inner);
 
         /* In a cram the intervals would be a promise the grade does not keep — nothing is scheduled — so each
            button says what it does to THIS run instead (see startCram). */
@@ -48472,6 +48475,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // its source list stay visible in the new language rather than snapping back to the question — and the
       // same line is what brings a reloaded session back to a card that was already revealed
       if (studyRevealId === id) showAnswer();
+      else ttsAutoRead("question", c, cardRoot);
     }
 
     // Read the subject afresh at completion. A card counts once, but every
@@ -52336,7 +52340,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
     const hasVid = !hasImg && !!(c.video && c.video.src && videoSource(c.video.src));
-    if (c.abstract || hasImg || hasVid) {
+    const exampleHTML = cardExampleHTML(c);
+    if (c.abstract || hasImg || hasVid || exampleHTML) {
       const bgCol = !!S.settings.bgCollapsed;
       html +=
         '<button class="bg-head" type="button" aria-expanded="' + (bgCol ? "false" : "true") + '" aria-label="Show or hide background">' +
@@ -52372,12 +52377,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           html += '<p class="abstract">' + ab + "</p>" + qh;
         }
       }
-      html += "</div></div>";
+      html += exampleHTML + "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     // Keep the causal links immediately above the Atlas and the timeline immediately below it.
-    // All four sections are optional and stay visible with the Background closed.
-    html += cardExampleHTML(c);
+    // All three sections are optional and stay visible with the Background closed.
     html += cardLeadsToHTML(c);
     html += cardLocatorHTML(c);
     html += cardTimelineHTML(c);
@@ -61607,7 +61611,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (tail ? tail[1] + '<span class="set-tail">' + tail[2] + " " + btn + "</span>" : short + (btn ? " " + btn : "")) + "</p>" +
         (more ? '<p class="set-extra" id="' + id + '" hidden>' + more + "</p>" : "") + (sub || "") + "</div>";
     };
-    const ttsRowsOn = () => ttsSupported() && S.settings.ttsButtons !== false;
+    const ttsRowsOn = () => ttsSupported() && (S.settings.ttsButtons !== false || S.settings.ttsAutoRead === true);
     // Chrome's Data Saver: lightMode() is on whatever the switch says, so the switch is drawn as the readout it is
     const browserSaver = !!(navigator.connection && navigator.connection.saveData === true);
     const setHead = (accent, svg, title) => `<div class="set-head" style="--msn-accent:${accent}"><span class="msn-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></span><h2>${title}</h2></div>`;
@@ -61645,7 +61649,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               is formatted poorly and has big empty spaces"). Auto-placement pairs cards by ROW, so a one-row card sat
               beside the ten-row Study card with ~1900px of nothing under it. Each column is its own stack, grouped so
               the two come out about level (Nov 2026, re-measured after the descriptions went behind "More"): Study
-              and Data on the left; Accessibility, Reading, Audio and Atlas on the right. On a phone the columns
+              with Data and Atlas on the left, Accessibility with Reading and Audio on the right. On a phone the columns
               simply stack in this order. See .settings / .set-col in styles.css. */""}
         <div class="set-col">
         <div class="set-card">
@@ -61769,6 +61773,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl set-ctl-line"><button class="btn ghost" id="export" type="button" aria-label="Export a backup file">Export</button><button class="btn ghost" id="importBtn" type="button" aria-label="Import\u2026 restore from a backup file">Import…</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
           </div>
         </div>
+        <div class="set-card">
+          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
+          <div class="set-row set-row-stack">
+            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
+            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
+            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
+          </div>
+        </div>
         </div>
         <div class="set-col">
         <div class="set-card">
@@ -61863,20 +61875,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${info("Sound effects", "Soft clicks and chimes for buttons, card reveals, grades and level-ups.")}
             <div class="ctl"><div class="switch ${S.settings.sfx !== false ? "on" : ""}" id="sw-sfx" role="switch" aria-label="Sound effects" tabindex="0" aria-checked="${S.settings.sfx !== false}"></div></div>
           </div>
-          ${/* READ ALOUD (Oct 2026, on request). The play triangles beside Question, Answer and Background on history,
-                science and special cards — see ttsSectionOk. The voice list arrives asynchronously, so the select
-                is re-filled by `_ttsVoicesHook` rather than read once; it is never hidden on an empty list, which
-                is what the device reports before its voices load. */""}
-          ${/* THE VOICE AND THE SPEED BELONG TO THE SWITCH (Nov 2026, out of the page audit): both rows are `.tts-dep`
-                and are in the page only while the buttons are on and the browser can speak — they stayed live with
-                the switch off, which is three controls for a feature that is not there. "Play sample" stands beside
-                the voice it plays, where it was a row of its own. */""}
+          ${/* Both reading modes use the same voice and speed. */""}
           <div class="set-row">
             ${ttsSupported()
               ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
+          ${ttsSupported() ? `<div class="set-row">
+            ${info("Read cards automatically", "Hear the question first, then the answer and Background on reveal.", "Folio reads the main answer term and the Background text, even when collapsed. It skips tables. Language decks keep their own audio settings.")}
+            <div class="ctl"><div class="switch ${S.settings.ttsAutoRead === true ? "on" : ""}" id="sw-tts-auto" role="switch" aria-label="Read cards automatically" tabindex="0" aria-checked="${S.settings.ttsAutoRead === true}"></div></div>
+          </div>` : ""}
           <div class="set-row set-row-stack tts-dep"${ttsRowsOn() ? "" : " hidden"}>
             <div class="info"><h3>Voice</h3><p id="ttsVoiceNote">Automatic picks the most natural English voice your device has.</p></div>
             <div class="ctl set-ctl-line"><select class="set-sel" id="ttsVoiceSel" aria-label="Read-aloud voice"></select><button type="button" class="btn ghost" id="ttsTry">Play sample</button></div>
@@ -61886,14 +61895,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><div class="fs-pick units-pick" id="ttsRatePick" role="group" aria-label="Reading speed">${
               [["slow", "Slow"], ["normal", "Normal"], ["fast", "Fast"]].map((r) => { const on = (TTS_RATES[S.settings.ttsRate] ? S.settings.ttsRate : "normal") === r[0]; return `<button type="button" data-ttsrate="${r[0]}" class="${on ? "on" : ""}" aria-pressed="${on}">${r[1]}</button>`; }).join("")
             }</div></div>
-          </div>
-        </div>
-        <div class="set-card">
-          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
-          <div class="set-row set-row-stack">
-            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
-            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
-            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
           </div>
         </div>
         </div>
@@ -61982,17 +61983,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     if (swSfx) { swSfx.addEventListener("click", toggleSfx); swSfx.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSfx(); } }); }
 
-    // read-aloud: the buttons switch, the voice list, the speed and a sample
-    const swTts = root.querySelector("#sw-tts");
-    const toggleTts = () => {
-      S.settings.ttsButtons = S.settings.ttsButtons === false;   // flip: false -> true, anything else -> false
-      save();
-      swTts.classList.toggle("on", S.settings.ttsButtons !== false);
-      swTts.setAttribute("aria-checked", String(S.settings.ttsButtons !== false));
-      if (S.settings.ttsButtons === false) ttsStop();
-      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !ttsRowsOn(); });   // the voice and the speed go with the switch
-    };
-    if (swTts) { swTts.addEventListener("click", toggleTts); swTts.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleTts(); } }); }
+    // The device can deliver its voice list asynchronously.
     const ttsSel = root.querySelector("#ttsVoiceSel");
     const fillTtsVoices = () => {
       if (!ttsSel || !ttsSel.isConnected) return;
@@ -62052,6 +62043,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.addEventListener("click", flip);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
     };
+    const updateTtsRows = () => {
+      const on = ttsRowsOn();
+      if (!on) ttsStop();
+      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !on; });
+    };
+    wireSwitch("#sw-tts", () => S.settings.ttsButtons !== false, (v) => { S.settings.ttsButtons = v; updateTtsRows(); });
+    wireSwitch("#sw-tts-auto", () => S.settings.ttsAutoRead === true, (v) => { S.settings.ttsAutoRead = v; updateTtsRows(); });
     wireSwitch("#sw-anim", () => S.settings.animations !== false, (v) => { S.settings.animations = v; });
     wireSwitch("#sw-contrast", () => !!S.settings.contrast, (v) => { S.settings.contrast = v; });
     /* Load balancing. It goes through the same wireSwitch as the two above — the extra call is
