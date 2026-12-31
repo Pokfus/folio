@@ -217,6 +217,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### Japan 101–200 · 1.2474
+
+The combined audit of `jp-101`–`jp-200` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. *Engishiki* and *Ennin* are new slugs, and none is retired. Eleven headings stay blank, for the reasons given in the report. The register was regenerated after its list of changes had been inspected: only entries paired with these cards, and five whose card or alias had moved. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/jp-101-200.md`.
+
 ### Japan 001–100 · 1.2471
 
 The combined audit of `jp-001`–`jp-100` rewrote 98 paired entries to three to five sentences and 100–120 words, each with at least three works. Ten slugs are new (*Book of the Later Han*, *Great Buddha of Nara*, *Introduction of Buddhism to Japan*, the *Japanese missions* to Sui and to Tang China, *Jōmon burial*, *Kabane*, *Shōsōin treasures*, *Tori Busshi*, *Yayoi people*) and six are retired, because their cards now answer to those names. The register was regenerated after its list of changes had been inspected. All of the entries stay screened only, because no individual entry review was done; the older reviews of the rewritten entries are stale for that reason. The card records are in `docs/full-audits/jp-001-100.md`.

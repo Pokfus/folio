@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":{"terms":1822,"points":1586,"countries":236,"windows":2919,"faces":463,"years":152},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"03188248ac7c67c1","counts":{"terms":1822,"points":1586,"countries":236,"windows":2918,"faces":463,"years":152},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2202,7 +2202,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":
 "Byblos":[35.652,34.124,"coord",0,0,0],
 "Byzantine_Empire":[35.553,36.656,"polity","pol:byzantium",561,1.63,-8.34,23.362,42.935,46.677],
 "Byzantium":[28.976,41.012,"city",0,0,0],
-"Byōdō-in":[135.8,34.884,"coord",0,0,0],
+"Byōdō-in":[135.808,34.889,"coord",0,0,0],
 "Caelian_Hill":[12.495,41.884,"hill",0,0,0],
 "Caere":[12.108,42.002,"site",0,0,0],
 "Caesar's_Rhine_bridges":[7.473,50.413,"site",0,0,0],
@@ -2572,7 +2572,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":
 "Fujian_tulou":[116.732,24.724,"coord",0,0,0],
 "Fujisawa":[139.467,35.35,"coord",0,0,0],
 "Fujiwara-kyō":[135.807,34.502,"site",0,0,0],
-"Fukuhara-kyō":[135.167,34.676,"coord",0,0,0],
+"Fukuhara-kyō":[135.165,34.688,"coord",0,0,0],
 "Fukui_(city)":[136.22,36.07,"town",0,0,0],
 "Fukuoka":[130.408,33.597,"city",0,0,0],
 "Fukushima_(city)":[140.47,37.74,"town",0,0,0],
@@ -2776,7 +2776,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":
 "Hindu_Kush":[73.702,35.864,"range",0,0,0],
 "Hindush":[68.85,26.35,"coord",0,0,0],
 "Hine-no-shō":[135.328,34.407,"coord",0,0,0],
-"Hiraizumi":[141.114,38.987,"coord",0,0,0],
+"Hiraizumi":[141.119,38.995,"coord",0,0,0],
 "Hirakata":[135.65,34.817,"coord",0,0,0],
 "Hiratsuka":[139.35,35.317,"coord",0,0,0],
 "Hirosaki":[140.464,40.603,"coord",0,0,0],
@@ -3487,7 +3487,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":
 "Mount_Hakone":[139.024,35.23,"coord",0,0,0],
 "Mount_Haku":[136.771,36.155,"coord",0,0,0],
 "Mount_Heng_(Hunan)":[112.685,27.302,"mountain",0,0,0],
-"Mount_Hiei":[135.838,35.067,"coord",0,0,0],
+"Mount_Hiei":[135.834,35.066,"coord",0,0,0],
 "Mount_Hood":[-121.696,45.374,"mountain",0,0,0],
 "Mount_Hua":[110.083,34.483,"range",0,0,0],
 "Mount_Ida":[26.829,39.704,"range",0,0,0],
@@ -4265,7 +4265,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dccba8fb580b9814","counts":
 "Suita":[135.517,34.759,"coord",0,0,0],
 "Sula_(Dnieper)":[33.017,49.183,"river",0,0,0],
 "Sulawesi":[120.167,-2.015,"island",0,0,0],
-"Suma-ku":[135.131,34.65,"coord",0,0,0],
 "Sumatra":[102,0,"coord",0,0,0],
 "Sumer":[45.26,32.277,"polity","pol:sumer",-2500,9.64,40.518,30.308,48.948,34.808],
 "Sumida_River":[139.807,35.719,"coord",0,0,0],

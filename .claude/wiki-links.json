@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T17:19Z",
+ "generated": "2026-12-31T19:20Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12102,
-  "redirect-broader": 1165,
-  "redirect-variant": 655,
-  "section-redirect": 326,
+  "ok": 12113,
+  "redirect-broader": 1159,
+  "redirect-variant": 652,
+  "section-redirect": 325,
   "none": 1861,
   "disambig-resolved": 118,
-  "disambiguation": 121,
+  "disambiguation": 120,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -70511,12 +70511,11 @@
    "status": "ok"
   },
   "jp-113": {
-   "answer": "Kanmu",
+   "answer": "Emperor Kanmu",
    "title": "Emperor Kanmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Kanmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Kanmu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-114": {
    "answer": "Kurodo-dokoro",
@@ -70561,7 +70560,7 @@
    ]
   },
   "jp-119": {
-   "answer": "insei",
+   "answer": "cloistered rule",
    "title": "Cloistered rule",
    "url": "https://en.wikipedia.org/wiki/Cloistered_rule",
    "via": "manual",
@@ -70569,7 +70568,7 @@
    "manual": true
   },
   "jp-120": {
-   "answer": "Shirakawa",
+   "answer": "Emperor Shirakawa",
    "title": "Emperor Shirakawa",
    "url": "https://en.wikipedia.org/wiki/Emperor_Shirakawa",
    "via": "manual",
@@ -70630,18 +70629,11 @@
    ]
   },
   "jp-127": {
-   "answer": "nenju gyoji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Buddhism in Japan",
-    "Takamikura",
-    "Tenpō Reforms",
-    "International Research Center for Japanese Studies",
-    "Ishi (chair)"
-   ]
+   "answer": "Engishiki",
+   "title": "Engishiki",
+   "url": "https://en.wikipedia.org/wiki/Engishiki",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-128": {
    "answer": "Onmyodo",
@@ -70672,12 +70664,11 @@
    "status": "ok"
   },
   "jp-131": {
-   "answer": "kentoshi",
-   "title": "Japanese missions to Tang China",
-   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China",
+   "answer": "Ennin",
+   "title": "Ennin",
+   "url": "https://en.wikipedia.org/wiki/Ennin",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kentōshi"
+   "status": "ok"
   },
   "jp-132": {
    "answer": "kokufu bunka",
@@ -70701,12 +70692,11 @@
    "status": "ok"
   },
   "jp-134": {
-   "answer": "Shingon",
+   "answer": "Shingon Buddhism",
    "title": "Shingon Buddhism",
    "url": "https://en.wikipedia.org/wiki/Shingon_Buddhism",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shingon"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-135": {
    "answer": "Saicho",
@@ -70737,9 +70727,9 @@
    "status": "ok"
   },
   "jp-139": {
-   "answer": "Ojoyoshu",
-   "title": "Ōjōyōshū",
-   "url": "https://en.wikipedia.org/wiki/%C5%8Cj%C5%8Dy%C5%8Dsh%C5%AB",
+   "answer": "Pure Land Buddhism",
+   "title": "Pure Land Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism",
    "via": "glossary",
    "status": "ok"
   },
@@ -71147,12 +71137,11 @@
    "status": "ok"
   },
   "jp-200": {
-   "answer": "Go-Shirakawa",
+   "answer": "Emperor Go-Shirakawa",
    "title": "Emperor Go-Shirakawa",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Shirakawa",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Shirakawa"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-191": {
    "answer": "Hogen Rebellion",
