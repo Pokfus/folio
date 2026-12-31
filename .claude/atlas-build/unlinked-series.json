@@ -294,6 +294,7 @@
     "aragon_and_pamplona": { "label": "Aragon and Pamplona", "cliopatria": ["Kingdom of Aragon"], "unlinked": true, "by": "atlas year audit 1100 CE", "rowsAt": [[1100,1103,1100,"Kingdom of Aragon"]] },
     "taifa_of_zaragoza": { "label": "Taifa of Zaragoza", "cliopatria": ["Taifa of Zaragoza"], "unlinked": true, "by": "atlas year audit 1100 CE", "rowsAt": [[1099,1109,1099,"Taifa of Zaragoza"]] },
     "taifa_of_albarrac_n": { "label": "Taifa of Albarracín", "cliopatria": ["Taifa of Albarracín"], "unlinked": true, "by": "atlas year audit 1100 CE", "rowsAt": [[1099,1103,1099,"Taifa of Albarracín"]] },
-    "judicate_of_cagliari": { "label": "Judicate of Cagliari", "cliopatria": ["Giudicato of Cagliari"], "unlinked": true, "by": "atlas year audit 1100 CE", "rowsAt": [[1094,1110,1094,"Giudicato of Cagliari"]] }
+    "judicate_of_cagliari": { "label": "Judicate of Cagliari", "cliopatria": ["Giudicato of Cagliari"], "unlinked": true, "by": "atlas year audit 1100 CE", "rowsAt": [[1094,1110,1094,"Giudicato of Cagliari"]] },
+    "kingdom_of_asturias": { "label": "Kingdom of Asturias", "cliopatria": ["Kingdom of Asturias"], "unlinked": true, "by": "atlas year audit 900 CE", "rowsAt": [[879,909,879,"Kingdom of Asturias"]] }
   }
 }
