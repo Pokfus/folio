@@ -2469,7 +2469,7 @@
     "wh-946": ["The_Holocaust", "Root"], "wh-947": ["Dog", "Fruit"], "wh-951": ["Root"], "wh-952": ["Roman_censor"], "wh-953": ["Fruit"],
     "wh-954": ["Republic_of_China_(1912–1949)"], "wh-957": ["Leaf"],
     "wh-902": ["Plant"], "wh-909": ["Plant"], "wh-918": ["Firm_(economics)"], "wh-923": ["Leaf"],
-    "wh-960": ["Roman_censor", "Utility"], "wh-962": ["Talent_(measurement)"], "wh-966": ["Root"], "wh-968": ["Historiē", "Chōnin"], "wh-969": ["Roman_censor"],
+    "wh-960": ["Roman_censor", "Utility"], "wh-962": ["Talent_(measurement)"], "wh-966": ["Root"], "wh-968": ["Historiē", "Chōnin", "Firm_(economics)"], "wh-969": ["Roman_censor"],
     "wh-975": ["Round_Table_Conferences_(India)", "Eurasia", "Madurai"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same

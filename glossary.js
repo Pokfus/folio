@@ -21871,7 +21871,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Great_Leap_Forward": "1958–1960",
 "Cultural_Revolution": "1966–1976",
 "Soviet–Afghan_War": "1979–1989",
-"Fall_of_the_Berlin_Wall": "1989",
+"Fall_of_the_Berlin_Wall": "9 November 1989",
 "Non-Aligned_Movement": "1961",
 "Apartheid": "1948–1994",
 "Nelson_Mandela": "1918–2013",
