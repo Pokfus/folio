@@ -25667,7 +25667,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hoysala_Empire": "c. 1006 – 1346 CE",
 "Hoysala_architecture": "12th – 13th centuries CE",
 "Chennakeshava_Temple,_Belur": "Consecrated 1117 CE",
-"Malik_Kafur": "died 1316 CE",
+"Malik_Kafur": "died February 1316 CE",
 "Pallava_dynasty": "c. 200–900 CE",
 "Mahendravarman_I": "reigned c. 600–630 CE",
 "Narasimhavarman_I": "reigned c. 630–668 CE",
@@ -28266,7 +28266,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ter,_Maharashtra": "c. 4th century BCE – 4th century CE",
 "Basava": "12th century CE",
 "Lingayatism": "c. 12th century CE – present",
-"Motupalli": "13th – 14th century CE"
+"Motupalli": "13th – 14th century CE",
+"Shravanabelagola": "c. 600 CE – present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
