@@ -23423,7 +23423,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Garakguk-gi": "1075–1084",
 "Eleusis_Amphora": "c. 670–650 BCE",
 "Lady_of_Auxerre": "c. 640 – 620 BCE",
-"New_York_Kouros": "c. 610–580 BCE",
+"New_York_Kouros": "c. 610–600 or 590–580 BCE",
 "Kleobis_and_Biton": "c. 580 BCE",
 "Sophilos_Dinos": "c. 580 BCE",
 "Achilles_and_Ajax_Playing_a_Game": "c. 540–530 BCE",
@@ -27823,7 +27823,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mummy_mask": "Separate masks by c. 2055 BCE",
 "Mustard_gas": "First used in war on 12 July 1917",
 "Navicert": "Introduced 11 March 1916, revived 1 December 1939",
-"Nazi_gold": "Second World War, 1939–1945"
+"Nazi_gold": "Second World War, 1939–1945",
+"Nickel": "First isolated in 1751"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2505 · ongoing.** 18,805 terms, 656 complete, 395 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2506 · ongoing.** 18,805 terms, 659 complete, 392 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at New York Kouros, Nickel and Nicotinamide adenine dinucleotide. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Nile boat, Nucleic acid and Nucleotide. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1496,3 +1496,7 @@ Seventeen open glossary references. Both cards passed the explicit and inferred 
 Of 18,805 entries, 656 are complete, 395 in research, 194 blocked and 17,560 screened only. Objects have 539 complete, 279 in research and 208 screened only. Restored 376 approvals with 521 reassessments left, including 126 blocked. Next in object-012 (17 complete, 22 in research and 1 screened only) are New York Kouros, Nickel and Nicotinamide adenine dinucleotide.
 
 **31 December 2026 · 1.2505 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Card histories and prehistoric dates.** Integrated #1311 at `44c86d023`. Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews. Checked the additional overlaps on this branch against both parents. Jupiter analogue now distinguishes eight detections among 202 stars from the estimated frequency after allowing for missed planets. The meteoroid history dates the Chelyabinsk fireball to 15 February 2013. No reassessment changed status. Continue with New York Kouros, Nickel and Nicotinamide adenine dinucleotide.
+
+**31 December 2026 · 1.2506 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · New York Kouros, Nickel and Nicotinamide adenine dinucleotide.** Gave the two catalogue estimates for the statue separately. The difference between measurements to the hairline and to the crown accounts for the two reported heights. The attribution to an Attic grave remains tentative. Distinguished Cronstedt’s first isolation of nickel in 1751 from the 1754 announcement and name. The illustrated Dutch coins differ from the US five-cent alloy. The molecular diagram shows oxidised NAD+, while bio-166 follows reduced NADH. Eleven open glossary references across the three entries.
+
+Of 18,805 entries, 659 are complete, 392 in research, 194 blocked and 17,560 screened only. Objects have 542 complete, 276 in research and 208 screened only. Restored 379 approvals with 518 reassessments left, including 126 blocked. Next in object-012 (20 complete, 19 in research and 1 screened only) are Nile boat, Nucleic acid and Nucleotide.
