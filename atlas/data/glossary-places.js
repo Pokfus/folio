@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":{"terms":1821,"points":1585,"countries":236,"windows":2906,"faces":463,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8c994970f058961f","counts":{"terms":1821,"points":1585,"countries":236,"windows":2903,"faces":463,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2311,7 +2311,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Chungju":[127.877,37.018,"city",0,0,0],
 "Church_of_the_Holy_Apostles":[28.95,41.02,"site",0,0,0],
 "Church_of_the_Intercession_on_the_Nerl":[40.533,56.183,"coord",0,0,0],
-"Church_of_the_Tithes":[30.523,50.45,"coord",0,0,0],
+"Church_of_the_Tithes":[30.518,50.458,"coord",0,0,0],
 "Chuvashia":[47.166,55.488,"admin1","adm1:rus:ru-cu",0,40,45.92,54.63,48.412,56.335],
 "Chōfu":[139.541,35.651,"coord",0,0,0],
 "Chūson-ji":[141.1,39.001,"site",0,0,0],
@@ -2362,7 +2362,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Crimean_Khanate":[33.55,47.467,"polity","pol:crimean_khanate",1450,7.56,29.14,44.647,42.423,49.316],
 "Croatia":[16.37,45.81,"country","adm0:hrv",0,16.28,13.51,42.42,19.41,46.55],
 "Crocodilopolis":[30.844,29.309,"coord",0,0,0],
-"Cross-in-square":[30.523,50.45,"coord",0,0,0],
 "Croton":[17.127,39.081,"site",0,0,0],
 "Crustumerium":[12.548,42.013,"site",0,0,0],
 "Ctesiphon":[44.581,33.094,"site",0,0,0],
@@ -2424,7 +2423,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Derbent":[48.289,42.058,"city",0,0,0],
 "Des_Moines":[-93.62,41.58,"town",0,0,0],
 "Desna_(river)":[33.418,52.362,"river",0,0,0],
-"Detinets":[31.267,58.55,"coord",0,0,0],
 "Detroit":[-83.082,42.332,"city",0,0,0],
 "Devils_Tower":[-104.715,44.59,"mountain",0,0,0],
 "Devon_Island":[-88,75.25,"coord",0,0,0],
@@ -3665,6 +3663,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Norway":[9.68,61.36,"country","adm0:nor",0,3.01,-9.12,57.99,33.64,80.77],
 "Nouakchott":[-15.975,18.086,"capital",0,0,0],
 "Nouméa":[166.45,-22.267,"city",0,0,0],
+"Novgorod_Land":[31.275,58.521,"coord",0,0,0],
 "Novgorod_Oblast":[32.945,58.423,"admin1","adm1:rus:ru-ngr",0,19.74,29.653,56.931,36.237,59.432],
 "Novgorod_Republic":[45.583,63.936,"polity","pol:novgorod",1468,3.8,27.968,56.319,68.232,70.466],
 "Novhorod-Siverskyi":[33.267,51.997,"city",0,0,0],
@@ -3791,7 +3790,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Peoria,_Illinois":[-89.59,40.693,"town",0,0,0],
 "Perachora":[22.853,38.028,"site",0,0,0],
 "Pereslavl-Zalessky":[38.856,56.738,"coord",0,0,0],
-"Pereyaslavets":[27.261,44.117,"coord",0,0,0],
 "Perm":[56.248,58.002,"town",0,0,0],
 "Perm_Krai":[56.588,58.874,"admin1","adm1:rus:ru-per",0,12.27,51.774,56.101,59.472,61.682],
 "Persepolis":[52.89,29.935,"site",0,0,0],
@@ -4701,7 +4699,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fbae72ee6c199a78","counts":
 "Ypres":[2.885,50.851,"city",0,0,0],
 "Yuan_dynasty":[106.016,43.469,"polity","pol:yuan",1352,1.42,78.458,18.222,141.525,61.548],
 "Yue_(state)":[120.583,30,"coord",0,0,0],
-"Yugra":[65.527,63.644,"coord",0,0,0],
 "Yukon_River":[-164.8,62.599,"coord",0,0,0],
 "Yungang_Grottoes":[113.122,40.11,"site",0,0,0],
 "Yunnan":[101.661,24.46,"admin1","adm1:chn:cn-yn",0,8.47,97.513,21.134,106.2,29.224],

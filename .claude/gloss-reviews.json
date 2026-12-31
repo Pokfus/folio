@@ -11399,9 +11399,9 @@
     ]
   },
   "Birch_bark_manuscript": {
-    "reviewedOn": "2026-12-28",
+    "reviewedOn": "2026-12-31",
     "digest": "3876ad0b7946bbc48196",
-    "cardDigest": "2090a60ffe335cf17994",
+    "cardDigest": "12136bf2e93c80d529e8",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -11420,7 +11420,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Zaliznyak dates the Rus’ corpus to the 11th–15th centuries. Loar shows why that span needs a regional label. Checked no. 292 and its possible earlier date, Vovin on wills and Sokolov on the 26 July 1951 discovery. Verified English letter translations and linked the narrator of the Gandhara text without linking his predecessors to him. Replaced the ambiguous photo credit with Wellcome’s CC BY 4.0 Kashmir manuscript and DaeX’s released photograph of part of no. 155 on ru-065, matching the lettering and broken edge to the catalogue drawing. Checked six aliases, article and Novgorod locator. No single Atlas site for the medium. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Zaliznyak dates the Rus’ corpus to the 11th–15th centuries. Loar shows why that span needs a regional label. Checked no. 292 and its possible earlier date, Vovin on wills and Sokolov on the 26 July 1951 discovery. Verified English letter translations and linked the narrator of the Gandhara text without linking his predecessors to him. Replaced the ambiguous photo credit with Wellcome’s CC BY 4.0 Kashmir manuscript and DaeX’s released photograph of part of no. 155 on ru-065, matching the lettering and broken edge to the catalogue drawing. Checked six aliases, article and Novgorod locator. No single Atlas site for the medium. Checked the popup, sources, links and illustration on desktop and phone. Rechecked against the rewritten ru-065. Dates and finds agree.",
     "issues": [],
     "history": [
       {
@@ -11447,6 +11447,12 @@
         "related": "ok",
         "notes": "Checked ru-065 against the Russian catalogue transcription, language and stratigraphy for Novgorod 292 and Vovin on wills and their changing formulas. Corrected the catalogue credit for the public domain image and verified its strip and lettering. Tested the Novgorod and Cyrillic links, notes and viewer at both widths. Regional example, no pin for a writing medium. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "3876ad0b7946bbc48196",
+        "cardDigest": "2090a60ffe335cf17994",
+        "status": "complete"
       }
     ]
   },
@@ -15848,10 +15854,10 @@
     }
   },
   "Grivna": {
-    "reviewedOn": "2026-12-26",
-    "digest": "38f1ec657e65a3be5ae4",
-    "cardDigest": "b7e49e887f12464caa87",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "64495be4bfdc2b2d70eb",
+    "cardDigest": "b6a1cdc44faf6c1faec4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -15869,15 +15875,8 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit.",
+    "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit. Rechecked with the audit of ru-069. Added Shtalenkow 2019 as the third work, for the weights of the Kyiv and Novgorod bars.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -15910,6 +15909,12 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "38f1ec657e65a3be5ae4",
+        "cardDigest": "b7e49e887f12464caa87",
+        "status": "research"
       }
     ]
   },
@@ -26000,10 +26005,10 @@
     ]
   },
   "Animal_style": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7357ba6454901b1253aa",
-    "cardDigest": "06755c87884853eab5f1",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "d3dee72146a2453a6df7",
+    "cardDigest": "f621b1ee308bf1371682",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26021,15 +26026,16 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Reviewed this unflagged entry against both Tunnug studies and ru-006. Extended the date to include the earliest excavated material. The illustrated Kuban stag comes from a different mound. Excluded domestic cats from the wild animal motif.",
+    "notes": "Reviewed this unflagged entry against both Tunnug studies and ru-006. Extended the date to include the earliest excavated material. The illustrated Kuban stag comes from a different mound. Excluded domestic cats from the wild animal motif. Rechecked with the audit of ru-006. Added Ivantchik’s Iranica article as the third work, for the three groups of animals.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7357ba6454901b1253aa",
+        "cardDigest": "06755c87884853eab5f1",
+        "status": "research"
+      }
+    ]
   },
   "Antoninianus": {
     "reviewedOn": "2026-12-26",
@@ -44963,9 +44969,9 @@
     }
   },
   "Gnyozdovo": {
-    "reviewedOn": "2026-12-27",
+    "reviewedOn": "2026-12-31",
     "digest": "46a1edffd4aed9187331",
-    "cardDigest": "abb22e8794f3d5f89207",
+    "cardDigest": "7460bfcc9274699b5294",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -44984,7 +44990,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Novikov 2020 pp. 82–83 fig. 1 and the 2021 survey atlas (ISBN 978-5-6044142-8-6, figs. 3, 55–56, 58, pp. 100–101) locate the right-bank survey. Read the metre ticks on fig. 58, choosing an interior point of the eastern field at E427600 N6070950 in UTM 36N. Transforming to WGS84 gives 31.874305 E, 54.780525 N. Checked the track, tree line and railway against Esri imagery at z16. This represents surveyed ground, with no claim to a specific mound. Corrected ru-033 and used the same citedWindows point. Checked both markers at both sizes. Both Wikipedia links now open Gnezdovo. Murasheva et al. pp. 70, 80–82 date early settlement by wiggle matching, separately from the principal cemetery phase. Shchavelev p. 48 treats farmsteads as possible. Checked Kirillova and Spasskaya figs. 7–9, Dobrova on bead assemblages and the retained Лапоть CC0 museum sword and spearhead. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls.",
+    "notes": "Novikov 2020 pp. 82–83 fig. 1 and the 2021 survey atlas (ISBN 978-5-6044142-8-6, figs. 3, 55–56, 58, pp. 100–101) locate the right-bank survey. Read the metre ticks on fig. 58, choosing an interior point of the eastern field at E427600 N6070950 in UTM 36N. Transforming to WGS84 gives 31.874305 E, 54.780525 N. Checked the track, tree line and railway against Esri imagery at z16. This represents surveyed ground, with no claim to a specific mound. Corrected ru-033 and used the same citedWindows point. Checked both markers at both sizes. Both Wikipedia links now open Gnezdovo. Murasheva et al. pp. 70, 80–82 date early settlement by wiggle matching, separately from the principal cemetery phase. Shchavelev p. 48 treats farmsteads as possible. Checked Kirillova and Spasskaya figs. 7–9, Dobrova on bead assemblages and the retained Лапоть CC0 museum sword and spearhead. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls. Rechecked against the rewritten ru-033, which now also gives Murasheva’s 8th century radiocarbon dates.",
     "issues": [],
     "history": [
       {
@@ -45013,6 +45019,12 @@
         "issues": [
           "Reconcile ru-033’s right bank, definite ninth-century farmstead and 31.8389, 54.7861 with the two-bank survey. Shchavelev p. 48 treats the farmstead as a possibility. Register the central settlement on fig. 1 before restoring a point."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "46a1edffd4aed9187331",
+        "cardDigest": "abb22e8794f3d5f89207",
+        "status": "complete"
       }
     ]
   },
@@ -48643,9 +48655,9 @@
     }
   },
   "Sarkel": {
-    "reviewedOn": "2026-12-27",
-    "digest": "59afca36b1cca33fc99a",
-    "cardDigest": "6b5b4781807e0fe847fa",
+    "reviewedOn": "2026-12-31",
+    "digest": "96a7b6abc5544a070b1a",
+    "cardDigest": null,
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -48662,11 +48674,19 @@
     "date": "improved",
     "tags": "ok",
     "aliases": "improved",
-    "cards": "blocked",
+    "cards": "na",
     "related": "ok",
-    "notes": "Read Bekker ch. 42 including the sixty days from the Danube and Leger’s Biélaviéja under 965. Howard-Johnston suggests 832 for a request. Shapira qualifies the chronicle and records inundation. Checked the article. Removed the underwater fallback. Rejected Sarkbric.jpg, a CC0 claim on a scan attributed to a 1971 book, and Sarkel.jpg, a 1930s aerial photograph sourced to a 1956 publication. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Confirmed the map stays hidden.",
+    "notes": "Read Bekker ch. 42 including the sixty days from the Danube and Leger’s Biélaviéja under 965. Howard-Johnston suggests 832 for a request. Shapira qualifies the chronicle and records inundation. Checked the article. Removed the underwater fallback. Rejected Sarkbric.jpg, a CC0 claim on a scan attributed to a 1971 book, and Sarkel.jpg, a 1930s aerial photograph sourced to a 1956 publication. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Confirmed the map stays hidden. ru-049 now asks about the fall of Khazaria and is no longer paired with this entry.",
     "issues": [
       "Locate ru-049 on a pre-reservoir plan and qualify the chronicle identification and embassy date. Establish first publication and photographer for the aerial image before relying on the Russian and US public domain claims."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "59afca36b1cca33fc99a",
+        "cardDigest": "6b5b4781807e0fe847fa",
+        "status": "blocked"
+      }
     ]
   },
   "Sarmizegetusa_Regia": {
@@ -48977,9 +48997,9 @@
     ]
   },
   "Staraya_Ladoga": {
-    "reviewedOn": "2026-12-27",
-    "digest": "a514f1b799fc28f38d82",
-    "cardDigest": "e17242b14096a770d28b",
+    "reviewedOn": "2026-12-31",
+    "digest": "88ebcef22753dfb80500",
+    "cardDigest": "b4545be01562fec73a5e",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -48998,8 +49018,16 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked Musin and Stanisławski on river travel and fig. 11’s long houses. After 880, the 920s and 930s and later structures in the 940s support ru-032. Read Shchavelev on Bandadrápa, Aldeigja and Aldeigjuborg and Leger’s invitation passage, preserving the restriction to one account. Checked the settlement article and lower Volkhov marker. The Library of Congress colour composite prok.00894 shows the later fortress, not the trading houses. Checked Sergei Prokudin-Gorsky, colour composite by Blaise Agüera y Arcas for the Library of Congress, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
-    "issues": []
+    "notes": "Checked Musin and Stanisławski on river travel and fig. 11’s long houses. After 880, the 920s and 930s and later structures in the 940s support ru-032. Read Shchavelev on Bandadrápa, Aldeigja and Aldeigjuborg and Leger’s invitation passage, preserving the restriction to one account. Checked the settlement article and lower Volkhov marker. The Library of Congress colour composite prok.00894 shows the later fortress, not the trading houses. Checked Sergei Prokudin-Gorsky, colour composite by Blaise Agüera y Arcas for the Library of Congress, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view. Rechecked with the audit of ru-032. Added Kirpichnikov 2004, whose tree rings put settlement by 753 CE, and changed the date from a 9th century start that the card contradicted.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "a514f1b799fc28f38d82",
+        "cardDigest": "e17242b14096a770d28b",
+        "status": "complete"
+      }
+    ]
   },
   "Sulawesi": {
     "reviewedOn": "2026-12-27",

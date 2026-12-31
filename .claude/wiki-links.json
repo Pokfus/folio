@@ -17533,10 +17533,11 @@
   },
   "ru-009": {
    "answer": "Olbia",
-   "title": "Olbia",
-   "url": "https://en.wikipedia.org/wiki/Olbia",
+   "title": "Pontic Olbia",
+   "url": "https://en.wikipedia.org/wiki/Pontic_Olbia",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-010": {
    "answer": "Bosporan Kingdom",
@@ -30951,8 +30952,8 @@
   },
   "ru-013": {
    "answer": "Avars",
-   "title": null,
-   "url": null,
+   "title": "Pannonian Avars",
+   "url": "https://en.wikipedia.org/wiki/Pannonian_Avars",
    "via": null,
    "status": "disambiguation",
    "from": "Avar",
@@ -30963,7 +30964,8 @@
     "Avar Khanate",
     "Pannonian Avars",
     "Avar Khaganate"
-   ]
+   ],
+   "manual": true
   },
   "ru-014": {
    "answer": "Bulgars",
@@ -30984,26 +30986,29 @@
    "title": "Khazars",
    "url": "https://en.wikipedia.org/wiki/Khazars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-017": {
-   "answer": "Khazar Correspondence",
-   "title": "Khazar Correspondence",
-   "url": "https://en.wikipedia.org/wiki/Khazar_Correspondence",
+   "answer": "Khazar conversion to Judaism",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-018": {
    "answer": "Itil",
-   "title": null,
-   "url": null,
+   "title": "Atil",
+   "url": "https://en.wikipedia.org/wiki/Atil",
    "via": null,
    "status": "disambiguation",
    "from": "Itil",
    "suggestions": [
     "ITIL",
     "Itil (river)"
-   ]
+   ],
+   "manual": true
   },
   "ru-019": {
    "answer": "Magyars",
@@ -31021,52 +31026,58 @@
    "status": "ok"
   },
   "ru-021": {
-   "answer": "Proto-Slavic",
-   "title": "Proto-Slavic language",
-   "url": "https://en.wikipedia.org/wiki/Proto-Slavic_language",
+   "answer": "Slavs",
+   "title": "Slavs",
+   "url": "https://en.wikipedia.org/wiki/Slavs",
    "via": "glossary",
    "status": "redirect-variant",
-   "from": "Proto-Slavic"
+   "from": "Proto-Slavic",
+   "manual": true
   },
   "ru-022": {
-   "answer": "Sclaveni",
-   "title": "Sclaveni",
-   "url": "https://en.wikipedia.org/wiki/Sclaveni",
+   "answer": "Slavic migrations",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-023": {
    "answer": "East Slavs",
    "title": "East Slavs",
    "url": "https://en.wikipedia.org/wiki/East_Slavs",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-024": {
    "answer": "Vyatichi",
    "title": "Vyatichi",
    "url": "https://en.wikipedia.org/wiki/Vyatichi",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-025": {
    "answer": "Slavic paganism",
    "title": "Slavic paganism",
    "url": "https://en.wikipedia.org/wiki/Slavic_paganism",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-026": {
    "answer": "Perun",
    "title": "Perun",
    "url": "https://en.wikipedia.org/wiki/Perun",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-027": {
    "answer": "Merya",
-   "title": null,
-   "url": null,
+   "title": "Merya people",
+   "url": "https://en.wikipedia.org/wiki/Merya_people",
    "via": null,
    "status": "disambiguation",
    "from": "Merya",
@@ -31074,28 +31085,32 @@
     "Merya people",
     "Merya language",
     "Merya (Tanzanian ward)"
-   ]
+   ],
+   "manual": true
   },
   "ru-028": {
    "answer": "Balts",
    "title": "Balts",
    "url": "https://en.wikipedia.org/wiki/Balts",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-029": {
    "answer": "Varangians",
    "title": "Varangians",
    "url": "https://en.wikipedia.org/wiki/Varangians",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-030": {
    "answer": "Rus' people",
    "title": "Rus' people",
    "url": "https://en.wikipedia.org/wiki/Rus'_people",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-031": {
    "answer": "Normanist controversy",
@@ -31185,7 +31200,7 @@
    "status": "ok"
   },
   "ru-043": {
-   "answer": "Rus'–Byzantine Treaty",
+   "answer": "Rus'–Byzantine treaties",
    "title": null,
    "url": null,
    "via": null,
@@ -31195,35 +31210,38 @@
     "Rus'–Byzantine Treaty (907)",
     "Rus'–Byzantine Treaty (911)",
     "Rus'–Byzantine Treaty (945)"
-   ]
+   ],
+   "manual": true
   },
   "ru-044": {
-   "answer": "Greek fire",
-   "title": "Greek fire",
-   "url": "https://en.wikipedia.org/wiki/Greek_fire",
+   "answer": "Rus'–Byzantine wars",
+   "title": "List of Rus'–Byzantine Wars",
+   "url": "https://en.wikipedia.org/wiki/List_of_Rus'%E2%80%93Byzantine_Wars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-045": {
-   "answer": "Igor of Kiev",
+   "answer": "Igor of Kyiv",
    "title": "Igor of Kiev",
    "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev",
    "via": "glossary",
    "status": "ok"
   },
   "ru-046": {
-   "answer": "Olga of Kiev",
+   "answer": "Olga of Kyiv",
    "title": "Olga of Kiev",
    "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev",
    "via": "glossary",
    "status": "ok"
   },
   "ru-047": {
-   "answer": "De Ceremoniis",
-   "title": "De Ceremoniis",
-   "url": "https://en.wikipedia.org/wiki/De_Ceremoniis",
+   "answer": "baptism of Olga",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-048": {
    "answer": "Sviatoslav I",
@@ -31233,18 +31251,20 @@
    "status": "ok"
   },
   "ru-049": {
-   "answer": "Sarkel",
-   "title": "Sarkel",
-   "url": "https://en.wikipedia.org/wiki/Sarkel",
+   "answer": "fall of Khazaria",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-050": {
-   "answer": "Pereyaslavets",
-   "title": "Pereyaslavets",
-   "url": "https://en.wikipedia.org/wiki/Pereyaslavets",
+   "answer": "Sviatoslav's invasion of Bulgaria",
+   "title": "Sviatoslav's invasion of Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Sviatoslav's_invasion_of_Bulgaria",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-051": {
    "answer": "Vladimir the Great",
@@ -31254,11 +31274,12 @@
    "status": "ok"
   },
   "ru-052": {
-   "answer": "Dazhbog",
-   "title": "Dazhbog",
-   "url": "https://en.wikipedia.org/wiki/Dazhbog",
+   "answer": "Vladimir's pagan reform",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-053": {
    "answer": "Christianisation of Kievan Rus'",
@@ -31269,11 +31290,12 @@
    "from": "Christianisation of Kievan Rus'"
   },
   "ru-054": {
-   "answer": "Anna Porphyrogenita",
-   "title": "Anna Porphyrogenita",
-   "url": "https://en.wikipedia.org/wiki/Anna_Porphyrogenita",
+   "answer": "choice of faiths",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-055": {
    "answer": "Church of the Tithes",
@@ -31325,11 +31347,12 @@
    "status": "ok"
   },
   "ru-062": {
-   "answer": "Sermon on Law and Grace",
-   "title": "Sermon on Law and Grace",
-   "url": "https://en.wikipedia.org/wiki/Sermon_on_Law_and_Grace",
+   "answer": "Hilarion of Kyiv",
+   "title": "Hilarion of Kiev",
+   "url": "https://en.wikipedia.org/wiki/Hilarion_of_Kiev",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-063": {
    "answer": "Old East Slavic",
@@ -31358,35 +31381,40 @@
    "title": "Druzhina",
    "url": "https://en.wikipedia.org/wiki/Druzhina",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-067": {
-   "answer": "detinets",
-   "title": "Detinets",
-   "url": "https://en.wikipedia.org/wiki/Detinets",
+   "answer": "towns of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-068": {
-   "answer": "Saqaliba",
-   "title": "Saqaliba",
-   "url": "https://en.wikipedia.org/wiki/Saqaliba",
+   "answer": "slave trade in Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-069": {
    "answer": "grivna",
    "title": "Grivna",
    "url": "https://en.wikipedia.org/wiki/Grivna",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-070": {
    "answer": "rota system",
    "title": "Rota system",
    "url": "https://en.wikipedia.org/wiki/Rota_system",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-071": {
    "answer": "Council of Liubech",
@@ -31415,7 +31443,8 @@
     "Social security system in Russia",
     "Gytha of Wessex",
     "Coat of arms of Russia"
-   ]
+   ],
+   "manual": true
   },
   "ru-074": {
    "answer": "Cumans",
@@ -31425,7 +31454,7 @@
    "status": "ok"
   },
   "ru-075": {
-   "answer": "Mstislav I of Kiev",
+   "answer": "Mstislav I of Kyiv",
    "title": "Mstislav I of Kiev",
    "url": "https://en.wikipedia.org/wiki/Mstislav_I_of_Kiev",
    "via": "glossary",
@@ -31446,11 +31475,12 @@
    "status": "ok"
   },
   "ru-078": {
-   "answer": "Yugra",
-   "title": "Yugra",
-   "url": "https://en.wikipedia.org/wiki/Yugra",
+   "answer": "Novgorod Land",
+   "title": "Novgorod Land",
+   "url": "https://en.wikipedia.org/wiki/Novgorod_Land",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-079": {
    "answer": "Vladimir-Suzdal",
@@ -31468,8 +31498,8 @@
   },
   "ru-081": {
    "answer": "sack of Kyiv",
-   "title": null,
-   "url": null,
+   "title": "Sack of Kiev (1169)",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Kiev_(1169)",
    "via": null,
    "status": "none",
    "suggestions": [
@@ -31478,7 +31508,8 @@
     "Timeline of Kyiv",
     "Siege of Kiev (1240)",
     "Kyiv Pechersk Lavra"
-   ]
+   ],
+   "manual": true
   },
   "ru-083": {
    "answer": "Galicia–Volhynia",
@@ -31503,11 +31534,12 @@
    "status": "ok"
   },
   "ru-087": {
-   "answer": "cross-in-square",
-   "title": "Cross-in-square",
-   "url": "https://en.wikipedia.org/wiki/Cross-in-square",
+   "answer": "architecture of Kievan Rus'",
+   "title": "Architecture in Kievan Rus'",
+   "url": "https://en.wikipedia.org/wiki/Architecture_in_Kievan_Rus'",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-088": {
    "answer": "Church of the Intercession on the Nerl",
@@ -31524,11 +31556,12 @@
    "status": "ok"
   },
   "ru-090": {
-   "answer": "All-Russian nation",
-   "title": "All-Russian nation",
-   "url": "https://en.wikipedia.org/wiki/All-Russian_nation",
+   "answer": "legacy of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-082": {
    "answer": "Vsevolod the Big Nest",
@@ -31596,10 +31629,11 @@
   },
   "ru-098": {
    "answer": "siege of Kyiv",
-   "title": "Siege of Kyiv (1658)",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Kyiv_(1658)",
+   "title": "Siege of Kiev (1240)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
    "via": "search",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-099": {
    "answer": "Mongol invasion of Europe",

@@ -1,5 +1,7 @@
 # Russia — the 1000-card plan
 
+**25 Dec 2026:** `ru-001`–`ru-100` are audited (`docs/full-audits/ru-001-100.md`); 16 answers went back to the plain term of their line.
+
 The running order for the `col-42` Russia collection. Every card has a number, a topic and a deck,
 fixed in advance, so the collection can be grown one card at a time across many sessions without
 anyone having to remember where it had got to.
