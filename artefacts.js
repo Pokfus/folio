@@ -347,21 +347,21 @@ window.ARTEFACTS = [
     id: "acheulean-hand-axe",
     name: "Acheulean hand axe",
     rarity: "common",
-    date: "c. 1.76 Mya – 130 kya",
+    date: "c. 1.76 million years ago – 130.000 years ago",
     origin: "Africa, Europe and southern Asia",
   },
   {
     id: "levallois-core",
     name: "Levallois core",
     rarity: "common",
-    date: "c. 300 kya onwards",
+    date: "c. 300.000 years ago onwards",
     origin: "Africa, Europe and western Asia",
   },
   {
     id: "flint-scraper",
     name: "Flint scraper",
     rarity: "common",
-    date: "c. 300 kya – 2000 BCE",
+    date: "c. 300.000 years ago – 2000 BCE",
     origin: "Worldwide",
   },
   {
@@ -389,7 +389,7 @@ window.ARTEFACTS = [
     id: "bone-awl",
     name: "Bone awl",
     rarity: "common",
-    date: "c. 75 kya onwards",
+    date: "c. 75.000 years ago onwards",
     origin: "Worldwide",
   },
   {

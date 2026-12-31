@@ -51,6 +51,7 @@ for (const [slug, spec] of Object.entries(batch.dates)) {
     die(slug + " already has the date " + JSON.stringify(cur) + " — pass `from` to confirm you mean to replace it");
   }
   const to = spec.to;
+  require("./date-line").checkDeepTime(to, slug + ".date", die);
   if (to !== null && (typeof to !== "string" || !to.trim())) die(slug + ": `to` must be a non-empty string, or null");
   if (to === cur) die(slug + ": `to` is already the stored value — nothing to do");
   edits.push([slug, cur, to]);

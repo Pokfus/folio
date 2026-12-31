@@ -34,8 +34,8 @@
   function cardById(id) {
     const direct = CARD_BY_ID[id] || UCARDS[id];
     if (direct) return direct;
-    const source = worldDateSource(id);
-    if (source !== id) return worldDateCard(id, source);
+    const source = derivativeSource(id);
+    if (source !== id) return derivativeCard(id, source);
     const base = uCardBaseId(id);
     const note = base === id ? null : UCARDS[base];
     if (!note) return null;
@@ -107,15 +107,24 @@
      A signed year is still just a number (-3300000 = 3.3 Mya); these helpers only read and write it. */
   const DEEP_MAG = { thousand: 1e3, k: 1e3, ka: 1e3, kya: 1e3, kyr: 1e3, million: 1e6, m: 1e6, mn: 1e6, ma: 1e6, mya: 1e6, myr: 1e6, billion: 1e9, b: 1e9, ga: 1e9, gya: 1e9, gyr: 1e9, bya: 1e9 };
   const deepNum = (s) => parseFloat(String(s).replace(/,/g, ""));
+  // Only a count of individual years uses a dot as a thousands separator.
+  // In "4.568 billion years ago" the dot is still a decimal point.
+  function ageCount(s, scale = 1) {
+    if (scale !== 1) return deepNum(s) * scale;
+    return deepNum(s.replace(/^([+-]?\d{1,3})\.(\d{3})$/, "$1$2"));
+  }
+  function yearsAgo(n) {
+    return n.toLocaleString("de-DE") + " years ago";
+  }
   // a signed year written for a human. Deep time gets its own units so a sort key stays readable, and
   // every form below parses back through parseChronoYear \u2014 the editor's chronology field round-trips.
   function yearLabel(y) {
     if (y == null || isNaN(y)) return "";
     if (y >= 0) return y + " CE";
     const a = -y, trim = (n) => String(Math.round(n * 1000) / 1000);
-    if (a >= 1e9) return trim(a / 1e9) + " Gya";
-    if (a >= 1e6) return trim(a / 1e6) + " Mya";
-    if (a >= 1e4) return trim(a / 1e3) + " kya";
+    if (a >= 1e9) return trim(a / 1e9) + " billion years ago";
+    if (a >= 1e6) return trim(a / 1e6) + " million years ago";
+    if (a >= 1e4) return yearsAgo(a);
     return a + " BCE";
   }
   // every signed year mentioned in a card's answer term (BCE negative, CE positive)
@@ -127,17 +136,18 @@
       .replace(/\s+/g, " ").replace(_SY_DASH, "-").trim();
     const years = [];
     // deep time first, consumed as it matches so the BCE/CE rules below can't re-read its digits.
-    // A range's units carry leftwards only when the first number is small and ungrouped: "3.3 to 2.6
-    // million years ago" is two millions, but "700,000 and 1.5 million years ago" is not.
+    // Geological ranges can run to thousands of millions ("4,567 – 4,031 million years ago").
+    // A separate count like "700,000 and 1.5 million years ago" already gives the years.
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*(?:to|and|or|-)\s*(?:about|around|roughly|approximately|some|c\.|ca\.)?\s*([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s+years?\s+ago\b/gi,
       (m0, a, u1, b, u2) => {
         const k2 = u2 ? DEEP_MAG[u2.toLowerCase()] : 1;
-        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (a.indexOf(",") < 0 && deepNum(a) < 1000 ? k2 : 1);
-        years.push(-Math.round(deepNum(a) * k1), -Math.round(deepNum(b) * k2));
+        const shared = deepNum(a) < 1000 || (k2 === 1e6 && m0.includes("-") && deepNum(a) < 10000);
+        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (shared ? k2 : 1);
+        years.push(-Math.round(ageCount(a, k1)), -Math.round(ageCount(b, k2)));
         return " ";
       });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*years?\s+ago\b/gi,
-      (m0, a, u) => { years.push(-Math.round(deepNum(a) * (u ? DEEP_MAG[u.toLowerCase()] : 1))); return " "; });
+      (m0, a, u) => { years.push(-Math.round(ageCount(a, u && DEEP_MAG[u.toLowerCase()]))); return " "; });
     // the unambiguous abbreviations only \u2014 bare "ka"/"ma"/"ga" are too easy to hit inside ordinary prose.
     // The RANGE form comes first, and there the unit always carries leftwards: "4.2 - 2 Mya" is one unit
     // written once, unlike the spelled-out "700,000 and 1.5 million years ago" above. Without this the
@@ -197,20 +207,18 @@
     }
     return rows;
   }
-  /* History and Science date practice. These are study cards only. The catalogue, games and
-     editor still have one record per subject. Each date has its own ordinary schedule,
-     keyed by the row label so reordering or correcting a date can't swap two histories. */
-  function datePracticeRoot(node) {
+  // Only built-in subject trees have derivative questions. Language decks,
+  // groups and the pooled review aren't collection nodes. Each question
+  // has an ordinary schedule but no separate catalogue, game or editor entry.
+  function derivativeRoot(node) {
     const root = rootCollectionOf(node);
-    if (!root) return null;
-    const section = sectionOf(root.id);
-    return section === "History" || section === "Science" ? root : null;
+    return root && COLLECTION_BY_ID[root.id] && sectionOf(root.id) !== "Languages" ? root : null;
   }
-  function datePracticeCollection(id) {
-    return CARD_BY_ID[id]?.answerDate ? datePracticeRoot(CARD_TO_NODE[id]) : null;
+  function derivativeCollection(id) {
+    return derivativeRoot(CARD_TO_NODE[id]);
   }
-  function worldDateSource(id) {
-    const marker = typeof id === "string" ? id.lastIndexOf("-date-") : -1;
+  function derivativeSource(id) {
+    const marker = typeof id === "string" ? id.search(/-(?:date|fact)-/) : -1;
     if (marker < 0 || CARD_BY_ID[id] || isCommunityCard(id)) return id;
     const parent = id.slice(0, marker);
     return CARD_BY_ID[parent] ? parent : id;
@@ -245,13 +253,18 @@
 
   const worldDateCache = new WeakMap();
   function worldDateRows(source) {
-    if (!source || !datePracticeCollection(source.id)) return [];
+    // Keep the original History and Science prompts and their schedule IDs
+    // intact. derivativeRows fills in the rest of the card around them.
+    const root = source?.answerDate && derivativeCollection(source.id);
+    if (!root || !["History", "Science"].includes(sectionOf(root.id))) return [];
     const cached = worldDateCache.get(source);
     if (cached && cached.html === source.answerDate) return cached.rows;
     const rows = [], extra = [];
     const labels = new Map();
-    let label = "", occurrence = 0, parent = null;
+    let label = "", occurrence = 0, parent = null, cell = -1, citeIndex = -1;
     for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
       if (key) {
         parent = null;
         label = key;
@@ -292,12 +305,12 @@
         }
         const id = source.id + "-date-" + hashStr(label).toString(36) + (occurrence > 1 ? "-row" + occurrence : "") +
           (sub ? "-sub" : "") + (i ? "-" + i : "");
-        const row = { id, label, answer, before, after, inKey, text };
+        const row = { id, label, answer, before, after, inKey, text, cell, citeIndex };
         if (key && matches.length === 1) parent = row;
         (i || sub ? extra : rows).push(row);
       });
     }
-    // Give each labelled fact a turn before asking a second date from the same row.
+    // These four come first so a new fact cannot lock an existing review.
     const result = rows.concat(extra).slice(0, 4);
     // Two censuses, terms of office or surveys can share an identical clue.
     // Distinguish the requested entry without giving away another date.
@@ -353,18 +366,44 @@
     "construction convention copy council coup court crisis death debate declaration decree defeat defence " +
     "discovery dynasty edict election embassy empire example expedition fall famine find fire fleet founding " +
     "government group independence invasion journey king law league line loss march massacre meeting ministry " +
-    "mission monument mosque movement museum occupation opening order pact palace palaces peak pilgrimage plan " +
+    "mission monument mosque movement museum occupation opening order pact palace palaces party peak pilgrimage plan " +
     "poem prize publication raid rebellion record referendum reform reign release report restoration return " +
     "revolt revolution rising road ruling school settlement siege speech state statue strike summit surrender " +
     "survey system temple text tomb town treaty trial university uprising victory vote voyage wall war win " +
     "withdrawal work"
   ).split(" "));
 
+  // The highs and lows on these cards belong to the index. The crash
+  // itself took place in October, between the two closing prices.
+  const WALL_STREET_CARDS = new Set(["ww2-033", "wh-907", "us-793"]);
+  const DOW_EXTREMES = {
+    Peak: "high", "Dow peak": "high",
+    Bottom: "low", "Dow low": "low", "Lowest point": "low",
+  };
+
   // These rows need a connection that can't be inferred from a label
   // alone, or a more specific clue to distinguish two dates on one card.
   function historyDateClue(id, row, term, blank, plain) {
     const { label, before, hint } = row;
     const prefix = before.trim().toLowerCase();
+    if (WALL_STREET_CARDS.has(id)) {
+      if (DOW_EXTREMES[label] === "high") return "The Dow Jones Industrial Average closed at a record 381.17 points on " + blank + ", several weeks before the " + term + " in October.";
+      if (DOW_EXTREMES[label] === "low") return "On " + blank + ", nearly three years after the " + term + ", the Dow Jones Industrial Average closed at 41.22 points, 89% below its peak.";
+      if (label === "Black Monday" || label === "Black Tuesday") {
+        const loss = label === "Black Monday" ? "13%" : "12%";
+        return "During the " + term + ", the Dow Jones Industrial Average fell nearly " + loss + " on " + blank + ", the day known as " + label + ".";
+      }
+      if (label === "Black Thursday") return id === "us-793"
+        ? "On " + blank + ", the day known as Black Thursday, a record 12.9 million shares changed hands on the New York Stock Exchange during the " + term + "."
+        : "During the " + term + ", investors lost $9 billion in a single day on " + blank + ", which became known as Black Thursday.";
+      if (label === "Worst days") return "On " + blank + ", the two worst trading days of the " + term + ", the Dow Jones Industrial Average fell 12.8% and 11.7%, respectively.";
+    }
+    if (id === "us-789") {
+      if (label === "Share price peak") return prefix
+        ? "By September 1929, near the end of the " + term + ", the Dow Jones Industrial Average had risen to about six times its August " + blank + " level."
+        : "The Dow Jones Industrial Average peaked on " + blank + " near the end of the " + term + ", having risen about sixfold since 1921.";
+      if (label === "Crash") return "On " + blank + ", near the end of the " + term + ", the Dow Jones Industrial Average fell nearly 13% on the first day and nearly 12% on the second.";
+    }
     if (id === "rm-335") {
       if (label === "Jerusalem taken") return "In the course of " + term + ", Roman forces took Jerusalem in " + blank + " after a three-month siege of the Temple, whose treasure Pompey left untouched according to Josephus.";
       if (label === "Syria annexed") return "The annexation of Syria in " + blank + " as part of " + term + " deposed Antiochus XIII after rival Seleucid princes proved unable to keep order.";
@@ -566,6 +605,15 @@
       if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
       if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
     }
+    // The party was founded and renamed. The card's term is the ideology.
+    if (id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in Munich on " + blank + ", several months before Adolf Hitler joined it.";
+      if (label === "Hitler joins") return "In " + blank + ", Adolf Hitler joined the German Workers’ Party, a small antisemitic group in Munich that gave rise to " + term + ".";
+      if (label === "Renamed") return "At a meeting of 2,000 people on " + blank + ", the German Workers’ Party, from which " + term + " grew, adopted the name National Socialist German Workers’ Party.";
+      if (label === "Programme") return "The Nazi Party’s 25-point programme, published in " + blank + ", reflected the antisemitism of " + term + " in its demand that Jews be denied German citizenship.";
+    }
+    if (id === "ww2-046" && label === "Party banned") return "The ban on the Nazi Party during the years " + blank + " followed the failure of the " + term + ", Hitler’s attempt to seize power in Bavaria.";
+    if (id === "us-375" && label === "Party formed") return "Opponents of the Freemasons formed the " + term + " in " + blank + " after a convention in the town of LeRoy in New York State.";
     if (id === "ww2-028") {
       if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
       if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
@@ -1508,61 +1556,290 @@
     return historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway });
   }
 
+  // Both directions in Flags share country cards' figures. Some also have
+  // country history in the date line. Only take rows about the flag itself.
+  const FLAG_EVENTS = new Set([
+    "adopted", "first adopted", "readopted", "re-adopted", "adopted by plo",
+    "restored", "first used", "in use", "in force", "approved",
+    "confirmed", "chosen", "first chosen", "designed", "standardised",
+    "defined", "defined in law", "shades defined", "fixed by law", "size fixed",
+    "made official", "made national", "unveiled", "current form", "current version",
+    "current order", "present pattern", "wiphala added", "takbir added", "sun added",
+    "seventh point", "bo leaves", "white sun", "brighter green", "turquoise",
+    "olive branches", "rays redrawn", "28:37 allowed", "meaning revised", "clockwise fixed",
+    "rules of use", "private use", "in constitution", "first decreed", "decreed",
+    "current decree", "current law",
+  ]);
+  // These rows describe a flag in the cited account for this pair of
+  // cards. The same headings can describe a country's history elsewhere.
+  const FLAG_CONTEXT = {
+    "012": { Enacted: "Flag law enacted" }, "016": { "Reunited state": "Flag retained at reunification" },
+    "019": { "Hambach Festival": "Tricolour raised at the Hambach Festival" },
+    "025": { Constitution: "Tricolour written into the constitution" },
+    "029": { Proclaimed: "Proclaimed the national flag" },
+    "037": { "Commons vote": "Commons vote on the maple leaf", Proclaimed: "Flag proclaimed" },
+    "044": { Named: "Flag named" }, "051": { Constitution: "Constitution specifying the flag" },
+    "072": { "First recorded": "First record of the flag" },
+    "080": { Constitution: "Flag fixed in the constitution" }, "083": { Constitution: "Constitution specifying the flag" },
+    "087": { "Guáimaro": "Flag chosen at Guáimaro" }, "088": { "Kept by Czechia": "Flag retained by Czechia" },
+    "097": { "Act XXI": "Act XXI on the national colours" }, "099": { Referendum: "Referendum on the flag" },
+    "101": { Constitution: "Constitution specifying the flag" }, "106": { Replaced: "Flag replaced" },
+    "111": { Constitution: "Constitution specifying the flag" }, "115": { "Legendary origin": "Legendary origin of the flag" },
+    "119": { "Storting vote": "Storting vote on the flag" }, "120": { Constitution: "Arms added by the constitution" },
+    "121": { "Over the GPO": "Raised over the General Post Office", Constitution: "Flag confirmed by the constitution" },
+    "123": { "Kept by vote": "Flag retained by vote" }, "131": { "Organic law": "Organic law on the flag" },
+    "136": { Imposed: "Flag imposed" }, "144": { "Law passed": "Emblems law passed" },
+    "148": { Constitution: "Constitution describing the flag" },
+    "154": { "Treaty signed": "Treaty specifying the flag", Proclamation: "Proclamation describing the flag" },
+    "156": { Consecrated: "Flag consecrated" }, "159": { Registered: "Flag registered" },
+    "160": { Registered: "Flag registered" }, "162": { "Change dropped": "Proposed flag change dropped" },
+    "163": { Referendum: "Vote on the constitution specifying the flag", "Revised text": "Revised text describing the flag" },
+    "166": { Constitution: "Meaning of the flag set out in the constitution" },
+    "178": { "Royal decree": "Royal decree on the flag" }, "185": { Retained: "Flag retained" },
+    "186": { "Border law": "Law specifying the red border" }, "189": { Launched: "Flag launched" },
+    "194": { "Made unalterable": "Flag made unalterable" }, "195": { Proclaimed: "Flag proclaimed" },
+    "199": { "Signs law": "Law on state signs" }, "201": { "Royal Warrant": "Flag granted by Royal Warrant" },
+    "203": { "Shipping order": "Shipping order naming the ensign" },
+    "204": { "Landsting vote": "Landsting vote on the flag" },
+    "205": { Recognised: "Flag recognised by Britain", "Home rule": "Flag recognised by Denmark" },
+    "217": { "Assembly vote": "Assembly vote on the flag" }, "223": { "Canton treaty": "Treaty on the flag’s canton" },
+    "230": { "Schedule amended": "Flag schedule amended" },
+  };
+  function flagDetail(source, label) {
+    const caption = FLAG_CONTEXT[source.id.slice(3)]?.[label];
+    if (caption) return caption;
+    return (FLAG_EVENTS.has(label.toLowerCase()) ||
+      /\b(flags?|ensign|banner|tricolour|colours?|design|hoist|hoisted|flown|raised|arms|emblems?|stars?|cross|stripes|bands?|ratio|proportion|badge|ornament|crown|shield|symbols?|union mark|jack)\b/i.test(label)) ? label : null;
+  }
+
+  // A design clue is available even when the dates are all about the
+  // country. Leave a single gap in the flag's own accessible description.
+  function flagDesign(source) {
+    const text = source.answerFlag?.alt || "";
+    const colours = /\b(?:blue|white|green|red|yellow|black|gold|orange|saffron|maroon|crimson|purple)\b/gi;
+    const features = /\b(?:emblem|cross|stars?|shield|tree|disc|coat of arms|horizontal|vertical|hoist|fly)\b/gi;
+    for (const pattern of [colours, features]) {
+      const words = [...text.matchAll(pattern)];
+      const gap = words.find(m => words.filter(w => w[0].toLowerCase() === m[0].toLowerCase()).length === 1);
+      if (gap) return { id: source.id + "-fact-design", kind: "design", label: "Design", colour: pattern === colours,
+        answer: gap[0], before: text.slice(0, gap.index), after: text.slice(gap.index + gap[0].length) };
+    }
+    return null;
+  }
+
+  // Give an accompanying place, age or other fact its own blank. Leave
+  // punctuation, prepositions and qualifications attached to the date.
+  const DATE_QUALIFIERS = new Set((
+    "and or the a an in on at to by of c. from since until after before about around between during " +
+    "least more than over perhaps probably traditionally age aged again later mainly disputed tradition " +
+    "convention julian estimate modern one date usual dating begun started ended last revised force up"
+  ).split(" "));
+  function detailGaps(text, dates) {
+    if (!dates.length && !text.includes("; ")) return [{ answer: text }];
+    const gaps = [];
+    let start = 0;
+    for (const date of [...dates, null]) {
+      const end = date ? text.indexOf(date.answer, start) : text.length;
+      if (end < 0) continue;
+      for (const fragment of text.slice(start, end).matchAll(/[^;]+/g)) {
+        const part = fragment[0].replace(/^[\s,:–—)]+|[\s,:–—(]+$/g, "");
+        const answer = part.match(/^\(age (.+)\)$/)?.[1] || part
+          .replace(/^(?:by|in|on|at|from|with|under|near|of) /i, "")
+          .replace(/(?:, the last)? (?:by|in|on|at|from|until|of|to)$/i, "");
+        if (!/[\p{L}\d]/u.test(answer) || answer.toLowerCase().split(/\s+/).every(w => DATE_QUALIFIERS.has(w))) continue;
+        const i = text.indexOf(answer, start + fragment.index);
+        gaps.push({ before: text.slice(0, i), answer, after: text.slice(i + answer.length) });
+      }
+      start = end + (date?.answer.length || 0);
+    }
+    return gaps;
+  }
+
+  // Cache only authored text. Unit, spelling and era preferences and the
+  // reader's mastery can all change without the source card changing.
+  const derivativeCache = new WeakMap();
+  function derivativeRows(source) {
+    const root = source && derivativeCollection(source.id);
+    if (!root) return [];
+    const flags = root.id === "flags";
+    const alt = flags && source.answerFlag?.alt;
+    const cached = derivativeCache.get(source);
+    if (cached && cached.html === source.answerDate && cached.facts === source.facts && cached.alt === alt) return cached.rows;
+    const dates = worldDateRows(source);
+    const rows = dates.slice();
+    const counts = new Map();
+    function key(kind, label) {
+      const stem = source.id + "-fact-" + kind + "-" + hashStr(label).toString(36);
+      const n = (counts.get(stem) || 0) + 1;
+      counts.set(stem, n);
+      return { id: stem + (n > 1 ? "-" + n : ""), kind, label, occurrence: n };
+    }
+    if (flags) {
+      const design = flagDesign(source);
+      if (design) rows.push(design);
+    } else {
+      for (const [index, [label, value]] of cardFacts(source).entries()) {
+        // A question mark in the figures grid means no figure is available.
+        const text = String(value).trim();
+        if (text === "?") continue;
+        const year = text.match(/ \((\d{4})\)$/)?.[1];
+        rows.push({ ...key("figure", label), index, year, answer: year ? text.slice(0, -7) : text });
+      }
+    }
+
+    // Each date line pair has a citation slot. A dt-sub shares the slot
+    // above it, whereas even an empty dt-k starts its own slot.
+    let citeIndex = -1, cell = -1, field, context, continuation;
+    for (const [, label, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
+      if (label) {
+        const caption = flags ? flagDetail(source, label) : label;
+        field = caption ? { ...key("detail", label), caption } : null;
+        context = "";
+        continuation = 0;
+      } else continuation++;
+      if (!field) continue;
+      const text = (value || sub || "").trim();
+      if (!text || text === "?") continue;
+      // A state may give both its capital in a box and the year it
+      // became capital in the data section. Ask for the year separately.
+      const capital = label === "Capital" && text.match(/^(.+), from (\d{4})$/);
+      if (capital && rows.some(r => r.kind === "figure" && r.label === label && r.answer === capital[1])) {
+        rows.push({ ...field, cell, citeIndex, capital: capital[1], answer: capital[2] });
+        context = text;
+        continue;
+      }
+      const base = { ...field, cell, citeIndex, context, id: field.id + (continuation ? "-sub" + continuation : "") };
+      // The original date prompts stop at four. Beyond those, and in
+      // other subjects, split mixed dates from places, ages and outcomes.
+      const spans = dates.filter(r => r.cell === cell && !r.inKey);
+      for (const m of text.matchAll(WORLD_DATE_RX)) {
+        if (m[0] === text || spans.some(r => r.answer === m[0])) continue;
+        const after = text.slice(m.index + m[0].length);
+        if (/^\s*(?:km|m|ft|kg|lb|mm|cm)\b|^\s*%/.test(after)) continue;
+        const gap = { before: text.slice(0, m.index), answer: m[0], after };
+        rows.push({ ...base, ...gap, id: base.id + "-when" + spans.length });
+        spans.push(gap);
+      }
+      for (const [i, gap] of detailGaps(text, spans).entries()) {
+        rows.push({ ...base, ...gap, id: base.id + (i ? "-part" + i : "") });
+      }
+      context = context ? context + " · " + text : text;
+    }
+    derivativeCache.set(source, { html: source.answerDate, facts: source.facts, alt, rows });
+    return rows;
+  }
+
+  function factText(text) {
+    return unitizeText(String(text).replace(/&KN\{([^}]+)\}/g, "$1"), unitSystem() === "imperial");
+  }
+  function factQuestion(source, row) {
+    const blank = '<span class="blank">_____</span>';
+    const marked = name => '<span class="date-term fact-term">' + esc(name) + '</span>';
+    const subject = stripHtml(source.answer);
+    const flags = derivativeCollection(source.id).id === "flags";
+    const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
+    const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
+    if (flags) {
+      const term = marked("Flag of " + subject);
+      if (row.kind === "design") return term + "<br>" + before + blank + after;
+      if (!before && !after && /^(?:Adopted|First adopted|First hoisted|First raised|First flown|First used|Restored|Approved|Confirmed|Designed|Readopted)$/.test(label)) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on" : "in";
+        return "The flag of " + marked(subject) + " was " + label.toLowerCase() + " " + when + " " + blank + ".";
+      }
+      return term + "<br>" + esc(label) + " · " + before + blank + after;
+    }
+
+    // Some capitals share the country's name, and a battle's name often
+    // contains its location. Use the original map or clues in those cases.
+    let term = marked(subject);
+    const answer = factText(row.answer);
+    if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
+      const event = DOW_EXTREMES[label] === "high" ? "Closing high before the " : "Closing low after the ";
+      return "Dow Jones Industrial Average<br>" + event + term + " · " + before + blank + after;
+    }
+    if (source.id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
+      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+    }
+    if (subject.toLowerCase().includes(answer.toLowerCase())) {
+      const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
+      if (subject.search(hidden) >= 0) {
+        const map = cardMapSpec(source);
+        if (map) {
+          const place = map.dot ? "the marked city" : "the shaded territory";
+          return cardMapHTML(map) + marked(place) + "<br>" + esc(label) + " · " + blank;
+        }
+        const title = subject.replace(hidden, "…");
+        const clue = stripHtml(source.question).replace(hidden, "…");
+        term = clue.includes("_____") ? esc(clue).replace("_____", () => marked(title)) : marked(title);
+      }
+    }
+    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
+    const year = row.year ? " in " + row.year : "";
+    if (row.kind === "figure") {
+      if (/^(Capital|Largest city|Highest point|Population|Area|Surface area|Length|Height|Maximum depth|Average depth|Elevation)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + year + (year ? " was " : " is ") + blank + ".";
+      }
+      if (label === "Artist") return "The artist who created " + term + " was " + blank + ".";
+      if (label === "Range") return "The mountain range that includes " + term + " is the " + blank + ".";
+      if (/^(Country|State|Province)$/.test(label)) return term + " is in " + blank + ".";
+      if (label === "Material") return term + " was made from " + blank + ".";
+      if (label === "Location" && source.artwork) return term + " is held at " + blank + ".";
+      if (label === "Prefecture") return term + " is in the prefecture of " + blank + ".";
+    }
+    if (row.kind === "detail" && !row.context && !before && !after) {
+      if (label === "System" && answer.toLowerCase() === subject.toLowerCase() + " system") {
+        return "The " + term + " belongs to the " + blank + ".";
+      }
+      if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Capital|Main export)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + " is " + blank + ".";
+      }
+      if (/^(?:Carved|Painted|Sculpted|Built|Founded|Published|Signed|Adopted)$/.test(label) &&
+          row.answer.match(WORLD_DATE_RX)?.[0] === row.answer) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on " : /ago$/.test(row.answer) ? "" : "in ";
+        return term + " was " + label.toLowerCase() + " " + when + blank + ".";
+      }
+    }
+    const cue = row.context ? label + " · " + row.context : label + year;
+    return term + "<br>" + esc(factText(cue)) + " · " + before + blank + after;
+  }
+
   // The setting belongs to the source deck, including in a pooled review or
-  // a resumed session. Hiding dates never deletes their schedules.
-  function deckDataQuestions(id) {
-    return deckOpt(id, "dataQuestions")?.value === true;
+  // a resumed session. Keep the saved dataQuestions key for older profiles.
+  function deckDerivativeQuestions(id) {
+    return !!derivativeRoot(NODE_BY_ID[id]) && (deckOpt(id, "dataQuestions")?.value ?? S.settings.derivativeQuestions);
   }
   // Read mastery live, including after Undo, an Again or a change of account.
-  // Previously learned dates remain in the review alongside the first unfinished one.
-  function unlockedWorldDates(id) {
-    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDataQuestions(CARD_TO_NODE[id].id)) return [];
-    const rows = worldDateRows(CARD_BY_ID[id]);
+  // Previously learned questions remain in the review alongside the first unfinished one.
+  function unlockedDerivatives(id) {
+    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
+    const rows = derivativeRows(CARD_BY_ID[id]);
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
   }
-  function worldDateCard(id, parent) {
-    const row = unlockedWorldDates(parent).find((r) => r.id === id);
+  function derivativeCard(id, parent) {
+    const row = unlockedDerivatives(parent).find((r) => r.id === id);
     if (!row) return null;
     const source = CARD_BY_ID[parent];
-    // Keep the source spelling for removing this row from the cited data section.
-    const answer = historyDateText(row.answer);
-    return { id, dateSource: source, dateLabel: row.label, sourceDate: row.answer, difficulty: source.difficulty,
-      question: worldDateQuestion(source, row), answer, answerText: answer };
+    const answer = row.kind ? factText(row.answer) : historyDateText(row.answer);
+    const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
+    return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
-  // Forecasts walk saved schedules directly, including paused date cards.
+  // Forecasts walk saved schedules directly, including paused derivative questions.
   function scheduledCardAvailable(avail, id) {
-    const source = worldDateSource(id);
-    return avail.has(source) && (source === id || unlockedWorldDates(source).some(row => row.id === id));
+    const source = derivativeSource(id);
+    return avail.has(source) && (source === id || unlockedDerivatives(source).some(row => row.id === id));
   }
 
-  // Filter the cited copy so the surviving rows keep their original footnotes.
-  // A non-empty label starts a row. Both dt-sub and older empty-label pairs
-  // belong to it, even when the answer is in the continuation itself.
-  function worldDateDetails(html, answer) {
-    const box = document.createElement("div");
-    box.innerHTML = html;
-    const label = ".dt-k:not(:empty)";
-    for (const key of box.querySelectorAll(label)) {
-      const row = [key];
-      for (let cell = key.nextElementSibling; cell && !cell.matches(label); cell = cell.nextElementSibling) {
-        row.push(cell);
-      }
-      // Match whole dates so "146 BCE" leaves a separate "229 – 146 BCE" row intact.
-      if (row.some(cell => cell.textContent.match(WORLD_DATE_RX)?.includes(answer))) {
-        row.forEach(cell => cell.remove());
-      }
-    }
-    return box.querySelector(".dt-v") ? box.innerHTML : "";
-  }
-
-  function withWorldDates(ids) {
+  function withDerivatives(ids) {
     let out;
     ids.forEach((id, i) => {
       if (out) out.push(id);
       if (!S.cards[id]) return;
-      const rows = unlockedWorldDates(id);
+      const rows = unlockedDerivatives(id);
       if (!rows.length) return;
       if (!out) out = ids.slice(0, i + 1);
       rows.forEach((r) => out.push(r.id));
@@ -1861,7 +2138,7 @@
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
   const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` was heavy until 2026-12-12 and is now a LIGHT pointer into families.js ("<family>:<person>", cardFamilyHTML)
-  const cardExtraPrefix = (id) => String(worldDateSource(id) || "").replace(/-\d+$/, "");
+  const cardExtraPrefix = (id) => String(derivativeSource(id) || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
   function cardExtraLoaded(id) {
@@ -3321,7 +3598,7 @@
       LEAF_NODES.forEach((l) => (l.cardIds || []).forEach((cid) => { const a = m.get(cid); if (!a) m.set(cid, [l]); else if (a[a.length - 1] !== l) a.push(l); }));
       queueMicrotask(() => { if (_leavesOf === m) _leavesOf = null; });
     }
-    const a = _leavesOf.get(worldDateSource(id));
+    const a = _leavesOf.get(derivativeSource(id));
     return a ? a.slice() : [];
   }
   function touchModified(id) {
@@ -3340,6 +3617,7 @@
 
   function setCardEdit(id, field, value) {
     const c = CARD_BY_ID[id]; if (!c) return;
+    if (typeof value === "string") value = window.FolioCardLines.expandDeepTime(value);
     c[field] = value; // study pages read CARD_BY_ID, so the change is live immediately
     if (isCreatedCard(id)) {
       ADMIN_EDITS.created[id][field] = value;
@@ -3491,7 +3769,7 @@
       y = Math.round(Math.abs(deepNum(m[1])) * mult) * sign;
     // a plain count of years before the present — "780,000 years ago", "12000 BP"
     } else if ((m = /^([+-]?[\d][\d,]*(?:\.\d+)?)\s*(?:years?|yrs?)?\s*(?:ago|bp|b\.p\.|before present)\.?$/i.exec(t))) {
-      y = -Math.round(Math.abs(deepNum(m[1])));
+      y = -Math.round(Math.abs(ageCount(m[1])));
     } else if (/^[+-]?[\d][\d,]*$/.test(t)) y = deepNum(t);     // explicit signed year ("-200", "618", "-300,000")
     else { m = /\b([\d][\d,]*)\s*(BCE|BC)\b/i.exec(t); if (m) y = -deepNum(m[1]);
       else { m = /\b([\d][\d,]*)\s*(CE|AD)\b/i.exec(t); if (m) y = deepNum(m[1]);
@@ -3782,6 +4060,7 @@
 
   function setGlossEdit(key, value) {
     if (!window.GLOSSARY) return;
+    value = window.FolioCardLines.expandDeepTime(value);
     window.GLOSSARY[key] = value;
     if (value === PRISTINE_GLOSS[key]) delete ADMIN_EDITS.glossary[key];
     else ADMIN_EDITS.glossary[key] = value;
@@ -3814,14 +4093,14 @@
     queueAdminSave();
   }
   function setGlossDateEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_DATES[key] = v; else delete window.GLOSSARY_DATES[key];
     if (v === (PRISTINE_GLOSS_DATES[key] || "")) delete ADMIN_EDITS.glossaryDates[key];
     else ADMIN_EDITS.glossaryDates[key] = v;
     queueAdminSave();
   }
   function setGlossTitleEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_TITLES[key] = v; else delete window.GLOSSARY_TITLES[key];
     if (v === (PRISTINE_GLOSS_TITLES[key] || "")) delete ADMIN_EDITS.glossaryTitles[key];
     else ADMIN_EDITS.glossaryTitles[key] = v;
@@ -4073,13 +4352,13 @@
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
-    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([BGMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
     if (age) {
       // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
       // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
-      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
-      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
-      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+      const scale = DEEP_MAG[age[3].toLowerCase().split(" ")[0]] || 1;
+      const oldest = Math.max(ageCount(age[1], scale), age[2] ? ageCount(age[2], scale) : 0);
+      return 1950 - Math.round(oldest);
     }
     t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
@@ -4182,7 +4461,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { derivativeQuestions: true, answerMode: "write", night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -4421,7 +4700,11 @@
   // Remember the state on arrival, before boot or a preview can save preferences.
   // Keep the welcome page available across hash navigation during this visit.
   let firstVisit = true;
+  // An older profile used choices and opted into follow-ups. Preserve
+  // both defaults without creating overrides on any of its decks.
+  const legacyStudyDefaults = { derivativeQuestions: false, answerMode: "choice" };
   let S = load();
+  S.settings = { ...legacyStudyDefaults, ...S.settings };
   migrateDinoIds(S);
   if (S.settings && !S.settings.home) S.settings.home = { name: "Netherlands", lon: 5.32, lat: 52.1 };   // back-fill for saves made before Home location existed (settings are shallow-merged, so an older save's settings object lacks it)
   if (S.settings && S.settings.tts === undefined) S.settings.tts = false;         // back-fill: TTS is OFF by default (an explicit stored choice is kept)
@@ -5103,7 +5386,7 @@
      `studySettings`, picked from `S.settings` by `SYNCED_SETTINGS` and written back by `applyProgress`; `S.settings` stays the one
      place every reader reads, so nothing migrates. A blob without the field (an older row, a fresh account) leaves this device's
      settings as they are, and only keys the blob carries are written. */
-  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
+  const SYNCED_SETTINGS = ["derivativeQuestions", "answerMode", "newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
   function studySettingsBlob() { const o = {}, st = (S && S.settings) || {}; SYNCED_SETTINGS.forEach((k) => { if (st[k] !== undefined) o[k] = st[k]; }); return o; }
   function applyStudySettings(o) {
     if (!o || typeof o !== "object" || Array.isArray(o) || !S.settings) return;
@@ -5125,13 +5408,18 @@
   function applyProgress(p, keepLog) {
     const base = emptyProgress();
     PROGRESS_FIELDS.forEach((k) => { S[k] = JSON.parse(JSON.stringify(p && p[k] !== undefined ? p[k] : base[k])); });
-    applyStudySettings(p && p.studySettings);   // the synced study defaults (see SYNCED_SETTINGS); absent = this device's stay
+    applyStudySettings({ ...legacyStudyDefaults, ...p?.studySettings });
     migrateDinoIds(S);   // an old record from another device may still name the Dinosaurs ids (see DINO_TO_PAL)
     if (keepLog) { if (!Array.isArray(S.revlog)) S.revlog = []; return; }
     S.revlog = Array.isArray(p && p.revlog) ? JSON.parse(JSON.stringify(p.revlog)) : [];
     try { localStorage.removeItem(REV_SYNC_KEY); } catch (e) {}
   }
-  function emptyProgress() { const d = defaultState(), p = {}; PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; }); return p; }
+  function emptyProgress() {
+    const d = defaultState(), { derivativeQuestions, answerMode } = d.settings;
+    const p = { studySettings: { derivativeQuestions, answerMode } };
+    PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; });
+    return p;
+  }
   /* SETTINGS → DANGER ZONE → RESET PROGRESS CLEARS PROGRESS, AND NOTHING ELSE (Aug 2026, on a bug report:
      "I purposely reset my study progress and then encountered that bug" — the bug being that the home page
      turned back into a first-time visitor's and the reader's Daily study decks were gone).
@@ -5182,8 +5470,8 @@
      where they had got to. */
   function entryProgressIds(ids) {
     const set = new Set(ids);
-    // Both the reset and its confirmation include paused and locked dates.
-    Object.keys(S.cards).forEach((cid) => { if (set.has(worldDateSource(cid))) set.add(cid); });
+    // Both the reset and its confirmation include paused and locked derivative questions.
+    Object.keys(S.cards).forEach((cid) => { if (set.has(derivativeSource(cid))) set.add(cid); });
     return set;
   }
   function resetEntryProgress(id) {
@@ -8890,12 +9178,17 @@
     const preInterval = Number(c.interval) || 0;   // …and the interval it was on, which the grade overwrites
     // the card's FIRST attempt today (c.last is still the previous review) — only a first attempt can decide
     // "right first try", since a learning card comes back later in the same session
-    const firstToday = !c.last || dayKey(c.last) !== todayStr();
+    const today = todayStr();
+    const firstToday = !c.last || dayKey(c.last) !== today;
+    const [answers, misses, spent] = firstToday ? [0, 0, 0] : cardDayStats(id, c, today);
     const t = now();
 
     // the whole of the schedule — see THE SCHEDULER above. The config comes from the card's OWN deck, so a
     // deck on FSRS is scheduled by FSRS wherever it was studied from (see cardEntryId).
     c = schedAnswer(c, g, t, id, schedCfgFor(id));
+    // One fixed-size total for the day of c.last. The card already travels with
+    // progress and Undo, including when a parent subject and a subdeck overlap.
+    c.dayStats = [answers + 1, misses + (g === "again" ? 1 : 0), spent + (activeMs ?? ms ?? 0)];
     S.cards[id] = c;
     /* SUCCESSIVE RELEARNING — the day this card was recalled, if it was recalled at all (see CRIT_DAYS).
        It is written HERE rather than inside the scheduler because `schedAnswer` is pure and must stay so:
@@ -9049,7 +9342,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
-    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-description")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -9251,6 +9544,21 @@
     for (let i = 0; i < log.length; i++) if (log[i] && log[i][0] === id) out.push(revRead(log[i]));
     return out;
   }
+
+  // Older saves have only the local review log, whose durations are capped.
+  // Read it for a card last answered today until the first new grade replaces it.
+  function cardDayStats(id, card, today) {
+    if (Array.isArray(card.dayStats) && card.dayStats.length === 3) return card.dayStats;
+    let answers = 0, misses = 0, ms = 0;
+    for (const row of revForCard(S, id)) {
+      if (dayKey(row.t) !== today) continue;
+      answers++;
+      if (!row.correct) misses++;
+      ms += row.secs * 1000;
+    }
+    return [answers, misses, ms];
+  }
+
   /* Rows → one sequence of `{t, g}` per card, in order: the shape the FSRS optimiser fits against.
      IT LIVES HERE, BESIDE `revRead`, and not in the optimiser, because it is the only part of the fit that
      knows what a row IS — the row shape is documented as living in exactly two places and this would have
@@ -9753,17 +10061,17 @@
     // the common case, and the one nearly every reader is in: nothing has been dragged anywhere
     if (!Object.keys(deckNestMap()).length) {
       if (isGroupId(id)) return [];
-      if (id === COTD_ENTRY) return withWorldDates(cotdIds());
+      if (id === COTD_ENTRY) return withDerivatives(cotdIds());
       const mine = own(id);
       if (mine) return mine;
-      return withWorldDates(subtreeCardIds(NODE_BY_ID[id]));
+      return withDerivatives(subtreeCardIds(NODE_BY_ID[id]));
     }
     const guard = _guard || new Set();
     if (guard.has(id)) return [];
     guard.add(id);
     const out = new Set();
     if (!isGroupId(id)) {
-      if (id === COTD_ENTRY) withWorldDates(cotdIds()).forEach((c) => out.add(c));
+      if (id === COTD_ENTRY) withDerivatives(cotdIds()).forEach((c) => out.add(c));
       else {
         const mine = own(id);
         if (mine) mine.forEach((c) => out.add(c));
@@ -9776,7 +10084,7 @@
              still offers its own cards on its own account; it simply stops being counted twice. */
           (function branch(n) {
             if (!n) return;
-            if (!nodeIsBranch(n)) { withWorldDates(n.cardIds || []).forEach((c) => out.add(c)); return; }
+            if (!nodeIsBranch(n)) { withDerivatives(n.cardIds || []).forEach((c) => out.add(c)); return; }
             nodeChildren(n).forEach((ch) => { if (!nestParentOf(ch.id)) branch(ch); });
           })(NODE_BY_ID[id]);
         }
@@ -9836,12 +10144,12 @@
   // Availability belongs to the source. Never expand the shared game/search pool.
   function studyEntryIds(entry) {
     const avail = availableCardIdSet();
-    return entryCardIds(entry).filter((id) => avail.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id));
+    return entryCardIds(entry).filter((id) => avail.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id));
   }
   function activeCardIds() {
     const avail = availableCardIdSet();
     const set = new Set();
-    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(worldDateSource(c))) set.add(c); }));
+    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(derivativeSource(c))) set.add(c); }));
     return [...set];
   }
   /* THE DAILY REVIEW HAS NO DECK CAP (Aug 2026, on request — the Folio level used to be one, allowing one
@@ -10539,9 +10847,8 @@
   // Only entries in these subject trees offer a choice of answer formats. In particular,
   // sectionOf defaults to History, so never ask it about a language, a group or the review.
   function deckAnswerMode(id) {
-    const root = rootCollectionOf(NODE_BY_ID[id]);
-    if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
-    return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
+    if (!derivativeRoot(NODE_BY_ID[id])) return null;
+    return (deckOpt(id, "answerMode")?.value ?? S.settings.answerMode) === "choice" ? "choice" : "write";
   }
   /* RECALL IN FULL (Sep 2026). A cloze blank sits inside a sentence that has already narrowed the answer to one
      word; free recall — write down everything you can remember, then look — is the harder retrieval and
@@ -13862,7 +14169,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const vals = order.map((f) => String(c.fields[f] || "")).filter((v) => v.trim());
         front = front || vals[0] || ""; back = back || vals.slice(1).join("<br>");
       }
-      if (c.answerDate && !c.fields) back += "<br>" + c.answerDate;
       if (!String(front).trim()) { left++; return; }
       const tags = (Array.isArray(c.tags) ? c.tags : []).map((t) => String(t).trim().replace(/\s+/g, "_")).filter(Boolean).join(" ");
       out.push([front, back, deckOf(cid), tags].map(cell).join("\t"));
@@ -27108,10 +27414,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const mode = deckAnswerMode(id);
     const modeLabel = { choice: "Multiple choice", write: "Write" };
     const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
-    const canStudyDates = !!datePracticeRoot(NODE_BY_ID[id]);
-    const datesOn = "Practise dates after three days of correct recall";
-    const datesOff = "Only the original cards appear";
-    let datesChanged = false;
+    const canStudyDerivatives = !!derivativeRoot(NODE_BY_ID[id]);
+    const derivativesOn = "Practise facts from each card after three days of correct recall";
+    const derivativesOff = "Only the original cards appear";
+    let derivativesChanged = false;
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
@@ -27119,10 +27425,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        sheet, so it answers for a deck, for a community deck, for the Card-of-the-day list and for the
        pooled review alike. */
     const ids = entryCardIds(id), total = ids.length, visibleStudied = ids.filter(isSeen).length;
-    const saved = canStudyDates || isGroup || isReview || id === COTD_ENTRY
+    const saved = canStudyDerivatives || isGroup || isReview || id === COTD_ENTRY
       ? [...entryProgressIds(ids)].filter(isSeen) : null;
     const studied = saved ? saved.length : visibleStudied;
-    const includesDates = saved?.some(cid => worldDateSource(cid) !== cid);
+    const includesDerivatives = saved?.some(cid => derivativeSource(cid) !== cid);
     // the catalogue deck files behind this row, if any — see entryLangDecks
     const redlDecks = entryLangDecks(id);
     // the nearest row above this one, and whatever this one has been given of its own — see clearDeckOverrides
@@ -27146,8 +27452,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
-      (canStudyDates ? swRow("dataQuestions", "Data questions", datesOn, datesOff,
-        deckDataQuestions(id), false, fromMark(["dataQuestions"])) : "") +
+      (canStudyDerivatives ? swRow("dataQuestions", "Derivative questions", derivativesOn, derivativesOff,
+        deckDerivativeQuestions(id), false, fromMark(["dataQuestions"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
@@ -27221,7 +27527,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          with the other destructive rows and carries their red. */
       (studied ? item("resetprog", "Reset progress",
         "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing +
-        (includesDates ? ", including data questions" : ""), "dm-danger") : "") +
+        (includesDerivatives ? ", including derivative questions" : ""), "dm-danger") : "") +
       (isGroup ? item("ungroup", "Ungroup", "Take the group apart — the decks inside stay in your review", "dm-danger")
        : isReview ? "" : item("remove", "Remove",
            isLang ? "Take every deck of this language out of the daily study"
@@ -27231,7 +27537,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          behind it; a switch is a setting, and taking the sheet away is what makes a reader wonder
          whether the throw landed. And it must not repaint either, which is the part worth writing down:
          render() closes this very sheet (closeDeckMenu is in its list), so a switch that repainted would
-         dismiss itself on every flip. Data questions change the home counts, so the sheet updates its
+         dismiss itself on every flip. Derivative questions change the home counts, so the sheet updates its
          own total immediately and refreshes the home page in place upon dismissal.
          The row's own note is rewritten instead, and it says what the switch is now doing rather than
          what it could be changed to, so the sheet reads as a sentence in both positions. */
@@ -27302,8 +27608,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (rowEl.dataset.act === "dataQuestions") {
             setDeckLimits(id, { dataQuestions: on });
             bumpLoadMap();
-            datesChanged = true;
-            note.textContent = on ? datesOn : datesOff;
+            derivativesChanged = true;
+            note.textContent = on ? derivativesOn : derivativesOff;
             const count = ov.querySelector(".dm-studied");
             if (count) {
               const cards = entryCardIds(id);
@@ -27334,7 +27640,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (act === "follow") {
           clearDeckOverrides(id);
           if (own.includes("dataQuestions")) {
-            datesChanged = true;
+            derivativesChanged = true;
             DL_MEMO = {};
             bumpLoadMap();
           }
@@ -27429,7 +27735,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         toast(isLang ? "Removed from the daily study" : "Removed from review");
       }));
     }, () => {
-      if (datesChanged && current.name === "home") renderInPlace();
+      if (derivativesChanged && current.name === "home") renderInPlace();
     });
   }
   // the banner's sheet is the deck sheet, one level up — see openDeckMenu
@@ -27449,7 +27755,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
     const avail = availableCardIdSet();
-    const all = entryCardIds(id).filter((x) => avail.has(worldDateSource(x)) && !isSuspended(x));
+    const all = entryCardIds(id).filter((x) => avail.has(derivativeSource(x)) && !isSuspended(x));
     const seen = all.filter(isSeen);
     return shuffle((seen.length ? seen : all).slice());
   }
@@ -27608,7 +27914,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      author would call it. Pulled out of openCardInfo when the browser needed the same answer for 400 rows. */
   function cardTitle(id, max) {
     const c = cardById(id);
-    let title = c?.dateSource ? c.dateSource.answer + " · " + c.dateLabel : c ? stripHtml(c.answerText || c.answer || "") : "";
+    let title = c?.derivativeSource ? c.derivativeSource.answer + " · " + c.derivative.label : c ? stripHtml(c.answerText || c.answer || "") : "";
     if (!title && c && c.fields) {
       const t = cardTypeOf(c), order = (t && t.fields) || Object.keys(c.fields);
       const k = order.find((f) => String(c.fields[f] || "").trim());
@@ -27957,7 +28263,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dayOf = (s) => { const p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || "")); return p ? Date.UTC(+p[1], +p[2] - 1, +p[3]) : null; };
     const todayN = dayOf(today);
     const rows = [];
-    withWorldDates([...avail]).forEach((id) => {
+    withDerivatives([...avail]).forEach((id) => {
       const c = S.cards[id] || null;
       const lv = cardLeaves(id);
       /* TWO deck strings, and the split is not cosmetic. `deck` is the FULL path and is what `deck:` searches,
@@ -31153,32 +31459,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
   function ttsQuestionText(c) { return ttsStrip(String((c && c.question) || "").replace(/<span class="blank"[^>]*>[\s\S]*?<\/span>/g, " blank ")); }   // the cloze ____ is read as "blank"
-  function ttsAnswerText(c, container) {
-    const answer = ttsStrip(c.answerText || c.answer);
-    // Read the displayed units and era labels. Footnote numbers belong to the sources.
-    const data = container?.querySelector(".av-row")?.cloneNode(true);
-    if (!data) return answer;
-    data.querySelectorAll("sup.fn").forEach(el => el.remove());
-    data.querySelectorAll("br").forEach(el => el.replaceWith(" "));
-    const rows = [];
-    for (const cell of data.querySelectorAll(".dt-k, .dt-v")) {
-      const text = cell.textContent.replace(/\s+/g, " ").trim();
-      if (!text) continue;
-      if (cell.classList.contains("dt-k")) rows.push(text);
-      else if (!rows.length) rows.push(text);
-      else rows[rows.length - 1] += (cell.classList.contains("dt-sub") ? ", " : ": ") + text;
-    }
-    if (!rows.length) return answer;
-    return [answer, ...rows].map(s => /[.!?]$/.test(s) ? s : s + ".").join(" ");
-  }
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
-    if (kind === "background" && c?.dateSource) c = c.dateSource;
+    if (kind === "background" && c?.derivativeSource) c = c.derivativeSource;
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
-      const t = ttsAnswerText(c, container);
+      const t = ttsStrip(c.answerText || c.answer);
       const parts = [{ text: t, baked: bakedUrl(id, "a", t) }];
       /* the answer's native name stays on the device voice (no commercially-safe Piper voice for any of them). Only a
          Chinese one is `zh`; a Japanese, Korean, Russian or (2026-11-26) ancient Greek one carries its own language,
@@ -35568,59 +35856,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      schedule should carry between devices. The cap prunes oldest-first; a reader who has folded four
      hundred rows has more rows than the review can usefully hold anyway. */
   const adOpen = new Set();
-  /* ---------- THE ORDER THE LIST WAS LAST DRAWN IN (Aug 2026, on request) ----------
-     "When a deck's daily study has been completed … it should also offer to continue with the next
-     deck/collection listed in the active decks section, so users who simply work down the list can easily
-     progress to the next one."
-
-     The completion screen is a different page from the one that draws the list, and the list's order is
-     not a thing that can be recomputed cheaply or reliably: it is the reader's own drag order at every
-     level, folded through groups, language containers, nested decks and the tree, and reproducing that
-     walk in a second place is a copy that would drift the first time either changed. So the list PUBLISHES
-     what it drew — the studiable rows, in the order they appear, top to bottom — and the completion screen
-     reads it.
-
-     Only rows the reader can actually tap are recorded — every row carrying `data-review`: a collection,
-     a deck, a group header, a language header, their own deck — while an ancestor CONTEXT signpost and a
-     deck not yet on this device are not, and offering either would be offering something the list itself
-     refuses to open. AND ONLY ROWS ON SCREEN (Oct 2026, on request): `adSyncFold` rewrites it from the
-     rows that are not folded away whenever a fold changes, so a deck inside a shut collection is never
-     offered, and is the moment the collection is unfolded. Each record carries what the completion screen
-     needs to draw the row as a banner (see adRowBannerHTML): id, title, parent, hue, and its kind.
-
-     It is a module-level array rather than state, like `adOpen` beside it — it describes a page that was
-     drawn, not a preference — so a reader who reloads straight onto `#study` has an empty one and simply
-     gets no offer, which is honest: nothing knows what their list looks like until it has been drawn. */
-  let adRowOrder = [];
-  /* EVERY row with work still in it, in the list's order starting after the row just finished and wrapping
-     to the top. Wrapping is deliberate: a reader who tapped into the third deck of five would otherwise be
-     offered nothing from the two above it, and each row NAMES the deck it opens, so there is nothing to be
-     surprised by in coming back round to the first. The row just finished is always skipped — it can still
-     report work (a learning card on its ten-minute step, see the Still learning placard), and offering
-     "continue with" the deck the reader has just left is the one answer that helps nobody.
-     ALL OF THEM, NOT THE NEXT ONE (Oct 2026, on request: "the continue with part should not only show the
-     very next collection to study, but every active collection that has not yet been completed for that
-     day") — the completion screen stacks them as the home list would, so a reader can go anywhere unfinished
-     from where they are; `nextStudyRow` is the head of the same walk, for anything that wants one. */
-  function nextStudyRows(afterId) {
-    if (!adRowOrder.length) return [];
-    const n = adRowOrder.length, out = [];
-    // -1 for a scope with no row of its own (the pooled review, the Card of the day reached from its
-    // tile), so the walk starts at the TOP of the list rather than nowhere
-    const at = adRowOrder.findIndex((r) => r.id === afterId);
-    for (let k = 1; k <= n; k++) {
-      const r = adRowOrder[(((at + k) % n) + n) % n];
-      if (!r || r.id === afterId) continue;
-      const p = entryPiles(r.id);
-      if (p.skip || !(p.nw + p.lr + p.rv > 0)) continue;
-      // …and a row the list marks finished for the day (or gold for every card learned) is skipped
-      // too, whatever its piles say (Oct 2026, on request): the offer walks the banners as drawn
-      if (adDay(r.id).cls) continue;
-      out.push(r);
+  // Use Home's tree even on a reload straight into study. Keep the ancestors of
+  // unfinished rows for context, but never offer an exhausted parent as a session.
+  function nextStudyRows(rows, afterId, reviewIdOf) {
+    const keep = new Set();
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const row = rows[i], id = reviewIdOf(row);
+      if (id && id !== afterId) row.day = adDay(id);
+      if (row.day?.ready) keep.add(row.drag);
+      else if (!adOpen.has(row.drag)) keep.delete(row.drag);
+      if (keep.has(row.drag) && row.parent) keep.add(row.parent);
     }
-    return out;
+    // A folded, finished branch must not leak its children into the list.
+    const shown = new Set();
+    return rows.filter((row) => {
+      if (!keep.has(row.drag) || (row.parent && !shown.has(row.parent))) return false;
+      shown.add(row.drag);
+      return true;
+    });
   }
-  function nextStudyRow(afterId) { return nextStudyRows(afterId)[0] || null; }
+
+  // Follow Home's order from the row just studied, wrapping once. A row inside
+  // a closed subject is available via its chevron but never chosen automatically.
+  function nextStudyRow(list, afterId) {
+    const visible = new Set(Array.from(list.querySelectorAll(".active-deck[data-review]:not(.dk-shut)"), (el) => el.dataset.review));
+    const at = adRows.findIndex((r) => r.review === afterId);
+    for (let k = 1; k <= adRows.length; k++) {
+      const id = adRows[(at + k) % adRows.length].review;
+      if (visible.has(id)) return id;
+    }
+    return null;
+  }
+
   /* THE DECK LIST'S EDITOR MODE STOOD HERE AND IS GONE (Oct 2026, on request: "remove that button and
      its system entirely"). From Aug 2026 an Edit button — at the foot of the list, then the banner's
      corner, then beside the "Your collections" heading — opened a live mode with an undo stack
@@ -35764,24 +36031,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.classList.toggle("dk-cont", depth(vis[i + 1]) > 0);
     });
     [...listEl.children].forEach((el) => { if (el.classList.contains("dk-shut")) el.classList.remove("dk-att", "dk-cont"); });
-    /* …AND THE ORDER THE COMPLETION SCREEN READS IS THE ORDER ON SCREEN (Oct 2026, on request: "if I have a
-       collection folded, the 'continue with' button banner should never display a deck within that folded
-       collection; if I unfold it on the home page, it should be displayed"). It used to be recorded from the
-       build, folded rows and all; here it is read off the same `vis` the corners were, every time a fold
-       changes, so it can only ever name a row the reader can see. Every tappable row counts — a collection,
-       a deck, a group, a language header — since each is a banner on this list. */
-    adRowOrder = vis.filter((el) => el.hasAttribute("data-review")).map((el) => ({
-      id: el.dataset.review,
-      title: ((el.querySelector(".dk-title") || {}).textContent || el.dataset.review).trim(),
-      parent: el.dataset.parent || "",
-      /* the row's own hue, or the one it INHERITS from its container (Oct 2026, on a bug report: a lecture
-         deck of Politics: East Asia came out uncoloured on the completion screen) — a deck inside a
-         collection carries no `--coll-bg` of its own, the chain above it does, and drawn alone on the
-         completion screen it has no chain to inherit from, so the computed value is read here instead */
-      hue: (el.style.getPropertyValue("--coll-bg") || getComputedStyle(el).getPropertyValue("--coll-bg") || "").trim(),
-      langhead: el.classList.contains("dk-langhead"),
-      group: el.classList.contains("deck-group"),
-    }));
   }
   /* ---------- DRAGGING A ROW OF THE REVIEW LIST INTO PLACE (Aug 2026, on request) ----------
      Anki lets a reader arrange their deck list; this is the same thing done by dragging, which is what
@@ -36225,12 +36474,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const counts = adCounts(c);
     const all = entryCardIds(entryId) || [];
     const won = all.length > 0 && all.every(atCriterion);
-    const ids = won ? all : (c.skip || c.nw + c.lr + c.rv > 0 ? null : all);
-    if (!ids || !ids.length) return { counts: counts, cls: "", mark: "" };
+    const ready = !won && !c.skip && c.nw + c.lr + c.rv > 0;
+    const done = won || (!ready && !c.skip && all.length > 0);
     return {
-      counts: counts,
-      cls: won ? " dk-done dk-won" : " dk-done",
-      mark: doneMarkHTML(true, won, DK_DAY_LABELS),
+      counts, ready,
+      cls: won ? " dk-done dk-won" : done ? " dk-done" : "",
+      mark: doneMarkHTML(done, won, DK_DAY_LABELS),
     };
   };
   /* Every row in the review list carries how far through it the reader is — the bar replaced a bare blue
@@ -36342,13 +36591,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the walk PASSES a colour down and a row only computes one when nothing above it has. */
   const hueStyle = (hue) => (hue ? ' style="--coll-bg:' + esc(hue) + ";" : ' style="');
 
-  /* THE NEXT ROW, DRAWN AS THE ROW IT IS (Oct 2026, on request: the completion screen's "continue with"
-     "should instead be a banner of the next collection or deck displayed in the active collections
-     list"). One function draws it with the home list's own helpers — same hue, icon, piles, bar and
-     done mark — so the banner on the completion screen IS the row the reader would have tapped on the
-     home page, read fresh at the moment it is drawn rather than copied from a list drawn before the
-     session. No grip and no chevron: it is a single row standing alone, not a list to fold or reorder.
-     `r` is a record of `adRowOrder` (id, title, parent, hue, langhead, group). */
   /* "12 days left" after a deck's title when it is being paced to a date (see deckDeadlineLive). A row ABOVE a
      paced deck (the collection banner on the home list) has no date of its own, so it carries the nearest
      one beneath it, named in its tooltip. */
@@ -36362,20 +36604,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
     return d ? `<span class="${cls || "dk-sup"} dk-days" title="Ready by ${esc(d.date)}${via ? " \u2014 " + esc(via) : ""}">\u00b7 ${d.days} day${d.days === 1 ? "" : "s"} left</span>` : "";
-  }
-  function adRowBannerHTML(r) {
-    const day = adDay(r.id);
-    const kind = r.langhead ? " dk-langhead" : r.group ? " deck-group" : "";
-    return `<div class="active-deck sc-next-row${kind}${day.cls}" data-review="${esc(r.id)}" role="button" tabindex="0" title="${esc(t("Continue with"))} ${esc(r.title)}"${hueStyle(r.hue)}padding-left:calc(2px + var(--dk-grip-w))">
-      ${day.mark}
-      ${adIcon(r.id, r.parent)}
-      ${day.counts}
-      <div class="dk-body">
-        <div class="dk-line"><span class="dk-title">${esc(r.title)}</span>${deadlineTagHTML(r.id)}</div>
-        ${adProg(entryCardIds(r.id))}
-      </div>
-      <span class="dk-chev-gap" aria-hidden="true"></span>
-    </div>`;
   }
   // Only shipped collection ids can name a file. Other decks share the library scene.
   // The embossed edge uses a darker shade of each scene's lower fifth,
@@ -36677,110 +36905,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
   }
 
-  PAGES.home = function (root) {
-    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
-    if (!_homeBootSettled) {
-      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      return;
-    }
-    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
-       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
-       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
-       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
-       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
-       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
-       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
-    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
-      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      const nav = current;
-      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
-      return;
-    }
-    // Resetting progress must leave the deck list visible. A pending language
-    // deck needs its Download button even before it supplies any cards.
-    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
-      !(S.active || []).some((id) => entryPending(id));
-    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
-    firstVisit = false;
-    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
-       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
-       and finally by the About line alone — each of which was brought into line on request, always in the
-       direction of what the phone already showed. Nothing here is built at one width and not the other any
-       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
-       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
-       that on its own. */
-    const q = reviewQueue();
-    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
-       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
-       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
-       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
-    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
-    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
-       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
-       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
-       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
-       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
-       allowance rather than the whole unseen backlog. */
-    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
-       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
-       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
-       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
-       graduates, whether or not its step has come round — entryPiles has always read it that way.
-       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
-       has built the list and seeded its fold — see the line after that build. */
-    const activeIds = activeEntryIds();
-    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
-       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
-       should turn green and have a checkmark in the right of the deck background, in the same way as a
-       completed minigame, and gold if the review cards were completed perfectly").
+  function wireDeckFolds(adList, onFold) {
+    adList.querySelectorAll(".dk-chev").forEach((chev) => {
+      const row = chev.closest(".active-deck");
+      // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
+      // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
+      const id = row && row.dataset.drag;
+      if (!id) return;
+      chev.addEventListener("pointerdown", (e) => e.stopPropagation());
+      /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
+         `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
+         keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
+         chevron folded the row and then the row's own handler carried the reader off into a study
+         session. Stopping the key here leaves the button's own default alone, so the click still
+         arrives and the fold still happens. */
+      chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
+      chev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        const open = !adOpen.has(id);
+        if (open) adOpen.add(id); else adOpen.delete(id);
+        adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
+        const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
+        adSyncFold(adList);
+        onFold();
+        if (open) {
+          adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
+            if (before.has(el)) return;
+            el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+          });
+        }
+      });
+    });
+  }
 
-       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
-       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
-       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
-       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
-       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
-       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
-       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
-       have only postponed. A row claiming no cards at all is not green either, for the same reason a
-       chevron is not drawn on a leaf: nothing was completed.
-
-       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
-       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
-       gold when none of them was missed — so a row using a different rule would be a second answer to the
-       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
-       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
-       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
-       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
-       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
-       has not pulled the log. That is an understatement rather than a false claim, which is the right way
-       round for a flourish. */
-    const _today = todayStr();
-    const dayAnswered = new Set(), dayMissed = new Set();
-    (function () {
-      const log = S.revlog || [];
-      for (let i = log.length - 1; i >= 0; i--) {
-        const r = revRead(log[i]);
-        if (!r || !r.id) continue;
-        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
-        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
-           first attempt, the only one that can decide "right first try" (see logReviewDay) */
-        dayAnswered.add(r.id);
-        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
-      }
-    })();
-    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
-       should not turn gold when all review cards in a day were correctly answered, but only when the whole
-       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
-       small thing that happens most days on a short deck, and spending the site's achievement gold on it
-       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
-       the row claims — the same three separate days the dots on each card count — so the row goes gold on
-       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
-       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
-       read by the row and are kept for nothing else; they are left because the walk is cheap and the
-       banner's own reading of "perfectly" is the same rule, stated in one place.
-       (`adDay`, `adCounts` and the row's other drawing helpers now sit at MODULE level, just above
-       PAGES.home, so the completion screen can draw the next row exactly as this list does — see
-       adRowBannerHTML. Oct 2026.) */
+  // Home and Continue with share ordering, fold memory and the row templates.
+  // Only Home offers deck management. Completion offers today's remaining work.
+  function activeDeckRowsHTML(activeIds, afterId) {
     /* THE HANDLE a row is dragged by (Aug 2026, on request — see setupDeckDrag for the gesture). It is a
        real <button>, not a decorative span: the grip is the only way to reorder, and a control reachable
        by pointer alone is one a keyboard reader is simply shut out of — so it takes a tab stop and answers
@@ -36797,7 +36958,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>';
     const gripHTML = (name) =>
       `<button class="dk-grip" type="button" aria-label="Reorder ${esc(name)}" title="Drag to reorder">${GRIP_SVG}</button>`;
-    const activeHTML = (function () {
+    return (function () {
       const activeSet = new Set(activeIds);
       const show = new Set();
       activeIds.forEach((id) => { let n = NODE_BY_ID[id]; while (n) { show.add(n.id); n = n.parentId ? NODE_BY_ID[n.parentId] : null; } });
@@ -37055,8 +37216,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .map((id, i) => ({ id, i, r: secRank(secOf(id)) }))
         .sort((a, b) => a.r - b.r || a.i - b.i)
         .forEach(({ id }) => { const at = rows.length; emit(id, 0, "", ""); if (rows[at]) rows[at].sec = secOf(id); });
-      const secHeads = new Set(rows.filter((r) => r.sec).map((r) => r.sec)).size > 1;
-      let lastSec = "";
+
       /* Which rows have something to fold, and which start folded. A chevron is drawn "where appropriate" —
          that is, only where a row genuinely has children IN THIS LIST, so a leaf deck and an added deck whose
          subdecks are all empty carry none. The default is seeded once per row (see adSeeded): an ADDED row
@@ -37074,7 +37234,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          level still has somewhere to go, and without a handle there is no way to take it there. So it is
          drawn wherever the LIST holds more than one row, which is the honest reading of "has somewhere to
          go" now, and still nowhere on a list of one. */
-      const canDrag = rows.length > 1;
+      const canDrag = !afterId && rows.length > 1;
       /* What starts OPEN is a row lying entirely ABOVE everything the reader added — nothing on the path
          from it down to their choice is in S.active. Those are the pure signposts, and folding one hides
          the reader's own deck behind a row they cannot even tap.
@@ -37112,6 +37272,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the container chain each row hangs from, for the fold — the same reading adSyncFold takes off the DOM
       const parentOf = new Map();
       rows.forEach((r) => parentOf.set(r.drag, r.parent || ""));
+      const entries = afterId ? nextStudyRows(rows, afterId, reviewIdOf) : rows;
+      const secHeads = new Set(entries.filter((r) => r.sec).map((r) => r.sec)).size > 1;
+      let lastSec = "";
+      if (afterId) {
+        hasKids.clear();
+        entries.forEach((r) => { if (r.parent) hasKids.add(r.parent); });
+      }
       /* EVERY COLLECTION ROW OFFERS ONE BUTTON FOR WHAT IS WAITING UNDER IT (Nov 2026, on request: "if an
          active collection has any decks inside it that need updating or downloading, the collection's own
          banner should include a single Download (or Update) button that installs all of them at once"). It
@@ -37123,7 +37290,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const dlUnder = new Map();
       const isCollRow = (r) => !!(r.langhead || r.group || r.coll || (r.node && !r.node.parentId));
       const rowByDrag = new Map(rows.map((r) => [r.drag, r]));
-      rows.forEach((r) => {
+      if (!afterId) rows.forEach((r) => {
         const dl = r.pending && !r.shared && langCatalogById(r.pending) ? r.pending : "";
         const sh = r.pending && r.shared ? r.shared : "";
         const up = r.update || "";
@@ -37151,10 +37318,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          expression — the drag handle's label and the row's own title. A reader's rename beats everything
          (see `adOwnTitle`), then whatever the build put on the row, then the node's title; a group's
          `r.title` is already `groupTitle(id)`, which reads the same override, so the two agree by
-         construction rather than by coincidence. (The completion screen's "continue with" order used to be
-         recorded here too; since Oct 2026 `adSyncFold` reads it off the rows actually on screen.) */
+         construction rather than by coincidence. */
       const rowTitle = (r) => adOwnTitle(r.drag) || r.title || (r.node ? nodeTitle(r.node) : r.drag);
-      return rows
+      return entries
         .map((r) => {
           /* The indent that carries the hierarchy, plus whatever column the drag handle is currently
              taking. That second part is a CSS VARIABLE rather than a number, because it changes with the
@@ -37192,9 +37358,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const nodeAttr = r.node ? ` data-node="${esc(r.node.id)}"` : "";
           /* The row's three piles AND its day state, from ONE walk of the entry (see adDay). A `pending`
              row has no cards on this device and a `context` row claims none, so neither asks. */
-          const day = r.pending || (!r.langhead && !r.group && !r.flat && !r.active)
-            ? { counts: "", cls: "", mark: "" }
-            : adDay(r.active ? r.node.id : r.drag);
+          const review = reviewIdOf(r);
+          const day = r.day || (review && !afterId ? adDay(review) : { counts: "", cls: "", mark: "" });
+          const contextOnly = afterId && !day.ready;
           /* A LANGUAGE HEADER (Aug 2026, on a bug report: "the languages collection headers in the active
              decks section looks greyed out and lacks the colored numbers on the left"). It used to fall
              through to the quiet `context` template at the foot of this list, which paints `--paper-2`
@@ -37216,7 +37382,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              opens the options. Its own `data-langhead` walk went with the change — two walks binding one
              row would have opened the sheet twice. (The earlier fix that walk was written for still
              stands: holding it must do something, and now it does what holding every other row does.) */
-          if (r.langhead) {
+          if (r.langhead && !contextOnly) {
             return secHead + `<div class="active-deck dk-langhead${shut}${open}${day.cls}"${nodeAttr} data-review="${esc(r.drag)}" role="button" tabindex="0" title="Study everything in ${esc(title)}" data-langhead="${esc(r.drag)}" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37238,7 +37404,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              reader is, which is what every other row on the list says, so a header and its decks no longer
              answer the same question two different ways. What still marks it as a header is the wash and the
              deeper indent of the rows beneath it. */
-          if (r.group) {
+          if (r.group && !contextOnly) {
             return secHead + `<div class="active-deck deck-group${shut}${open}${day.cls}" data-review="${esc(r.drag)}"${nodeAttr} data-group="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Study everything in ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37276,11 +37442,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }
           // one of the reader's own decks, or the Card-of-the-day list: nothing of the tree under it, but an
           // ordinary row of the list in every other way — this one included
-          if (r.flat) {
+          if (r.flat && !contextOnly) {
             /* The row keeps its counts, its bar and its tap: a stale deck is perfectly studiable and
                taking that away to advertise an update would be the worse trade. The button stops its own
                press, like Download's, or holding it would open the options sheet over the fetch. */
-            const up = r.update ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
+            const up = r.update && !afterId ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
             return secHead + `<div class="active-deck${r.coll ? " dk-coll" : ""}${shut}${open}${day.cls}" data-review="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37293,7 +37459,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               ${chev}
             </div>`;
           }
-          if (r.active) {
+          if (r.active && !contextOnly) {
             return secHead + `<div class="active-deck${shut}${open}${day.cls}" data-review="${esc(r.node.id)}"${nodeAttr} role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(r.node.title)}">
               ${grip}${day.mark}
               ${adIcon(r.node.id, r.parent)}
@@ -37314,6 +37480,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              at least one of them. It goes gold only when every one of them is gold. A skipped or still-open
              deck keeps it plain, exactly as it keeps that deck's own row plain (adDay). */
           const ctx = (function () {
+            if (contextOnly) return { cls: "", mark: "" };
             const below = rows.filter((x) => x !== r && (function () {
               for (let p = parentOf.get(x.drag); p; p = parentOf.get(p)) if (p === r.drag) return true;
               return false;
@@ -37344,6 +37511,110 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         })
         .join("");
     })();
+  }
+
+  PAGES.home = function (root) {
+    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
+    if (!_homeBootSettled) {
+      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      return;
+    }
+    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
+       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
+       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
+       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
+       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
+       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
+       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
+    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
+      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      const nav = current;
+      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
+      return;
+    }
+    // Resetting progress must leave the deck list visible. A pending language
+    // deck needs its Download button even before it supplies any cards.
+    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
+      !(S.active || []).some((id) => entryPending(id));
+    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
+    firstVisit = false;
+    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
+       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
+       and finally by the About line alone — each of which was brought into line on request, always in the
+       direction of what the phone already showed. Nothing here is built at one width and not the other any
+       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
+       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
+       that on its own. */
+    const q = reviewQueue();
+    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
+       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
+       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
+       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
+    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
+    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
+       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
+       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
+       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
+       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
+       allowance rather than the whole unseen backlog. */
+    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
+       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
+       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
+       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
+       graduates, whether or not its step has come round — entryPiles has always read it that way.
+       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
+       has built the list and seeded its fold — see the line after that build. */
+    const activeIds = activeEntryIds();
+    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
+       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
+       should turn green and have a checkmark in the right of the deck background, in the same way as a
+       completed minigame, and gold if the review cards were completed perfectly").
+
+       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
+       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
+       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
+       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
+       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
+       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
+       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
+       have only postponed. A row claiming no cards at all is not green either, for the same reason a
+       chevron is not drawn on a leaf: nothing was completed.
+
+       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
+       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
+       gold when none of them was missed — so a row using a different rule would be a second answer to the
+       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
+       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
+       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
+       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
+       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
+       has not pulled the log. That is an understatement rather than a false claim, which is the right way
+       round for a flourish. */
+    const _today = todayStr();
+    const dayAnswered = new Set(), dayMissed = new Set();
+    (function () {
+      const log = S.revlog || [];
+      for (let i = log.length - 1; i >= 0; i--) {
+        const r = revRead(log[i]);
+        if (!r || !r.id) continue;
+        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
+        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
+           first attempt, the only one that can decide "right first try" (see logReviewDay) */
+        dayAnswered.add(r.id);
+        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
+      }
+    })();
+    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
+       should not turn gold when all review cards in a day were correctly answered, but only when the whole
+       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
+       small thing that happens most days on a short deck, and spending the site's achievement gold on it
+       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
+       the row claims — the same three separate days the dots on each card count — so the row goes gold on
+       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
+       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
+       read by the row and are kept for nothing else; they are left because the walk is cheap and the
+       banner's own reading of "perfectly" is the same rule, stated in one place. */
+    const activeHTML = activeDeckRowsHTML(activeIds);
     // the banner's three piles, read now that the list above has been built and its fold seeded (see listPiles)
     const pile = listPiles();
     const pileN = pile.nw + pile.lr + pile.rv;
@@ -38076,37 +38347,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         adRows = Array.from(adList.querySelectorAll(".active-deck[data-drag]"), (el) => byDrag.get(el.dataset.drag));
         refreshReviewBanner();
       });
-      adList.querySelectorAll(".dk-chev").forEach((chev) => {
-        const row = chev.closest(".active-deck");
-        // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
-        // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
-        const id = row && row.dataset.drag;
-        if (!id) return;
-        chev.addEventListener("pointerdown", (e) => e.stopPropagation());
-        /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
-           `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
-           keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
-           chevron folded the row and then the row's own handler carried the reader off into a study
-           session. Stopping the key here leaves the button's own default alone, so the click still
-           arrives and the fold still happens. */
-        chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
-        chev.addEventListener("click", (e) => {
-          e.stopPropagation();
-          e.preventDefault();
-          const open = !adOpen.has(id);
-          if (open) adOpen.add(id); else adOpen.delete(id);
-          adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
-          const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
-          adSyncFold(adList);
-          refreshReviewBanner();   // the figures on screen have changed, so the banner's sum has
-          if (open) {
-            adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
-              if (before.has(el)) return;
-              el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
-            });
-          }
-        });
-      });
+      wireDeckFolds(adList, refreshReviewBanner);
     }
     // the editor mode's wiring (Edit / Undo / Revert / Done, the Icons switch, the injected crosses and the
     // click-to-rename titles) stood here until Oct 2026 — see the note where `adOwnTitle` is defined
@@ -38671,9 +38912,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         return;
       }
       const { c, choices, front } = studyPrompt(cardLocalized(cardById(id)), node, hashStr(ids.join("/") + "/" + i));
+      const writing = !choices && front.includes('class="blank"');
       root.innerHTML = `
         <div class="page-head"><span class="eyebrow">${esc(title)} · Preview</span><h1 tabindex="-1">Card ${i + 1} of ${ids.length}</h1>
-          <p>${choices ? "Choose an answer." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
+          <p>${choices ? "Choose an answer." : writing ? "Write your answer, then reveal it." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
         <div class="study-card cardpg-card">
           <span class="label">Question${ttsPlayHTML("question", true, c)}</span>
           ${front}
@@ -38687,6 +38929,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <button type="button" class="btn ghost" id="smpStart">Start learning</button>
           </div>
         </div>`;
+      if (writing) setupCloze(root.querySelector(".question"));
       root.querySelector("#smpStart").addEventListener("click", start);
       /* AND THE QUESTION'S OWN GLOBE, for `PAGES.card`'s reason one page over: a map card's map is the
          QUESTION, so it is emitted by `cardFrontHTML` OUTSIDE `#smpBack` and `mountCardBack` cannot reach
@@ -38699,6 +38942,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
         if (choices) revealStudyChoices(root, c, choices, picked);
+        if (writing) gradeCloze(root.querySelector(".question"), c.answer);
         inner.innerHTML = buildBack(c);
         // Keep the answer itself in view. The complete, wired back remains
         // available on request, without changing the learner’s fold preferences.
@@ -41050,21 +41294,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     return out;
   }
-  // A third recall can open a date during a session. Offer it at the end,
+  // A third recall can open a derivative question during a session. Offer it at the end,
   // after intervening cards, without exceeding the day's new-card allowance.
-  function updateWorldDateQueue(queue, scope, id, wasLearned) {
+  function updateDerivativeQueue(queue, scope, id, wasLearned) {
     const named = scope.type === "card" && id === scope.id;
     if (wasLearned === atCriterion(id) && !named) return queue;
-    const source = worldDateSource(id);
-    const collection = datePracticeCollection(source);
+    const source = derivativeSource(id);
+    const collection = derivativeCollection(source);
     if (!collection) return queue;
-    const dates = unlockedWorldDates(source);
+    const rows = unlockedDerivatives(source);
     if (!atCriterion(id)) {
       // A missed prerequisite pauses its successors without losing their progress.
-      return queue.filter((q) => q === source || worldDateSource(q) !== source || dates.some((r) => r.id === q));
+      return queue.filter((q) => q === source || derivativeSource(q) !== source || rows.some((r) => r.id === q));
     }
     if (!named && !["deck", "group", "review", "cotd"].includes(scope.type)) return queue;
-    const next = dates.find((r) => !atCriterion(r.id));
+    const next = rows.find((r) => !atCriterion(r.id));
     if (!next || queue.includes(next.id) || isSuspended(next.id) || isBuried(next.id)) return queue;
     if (named) {
       if (!isSeen(next.id) || isDueNow(next.id)) queue.push(next.id);
@@ -41080,7 +41324,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!remaining) return queue;
     if (queue.filter((q) => !isSeen(q)).length >= remaining) {
       // Only defer a still-unseen subject in this collection, never a review,
-      // a date already earned, or another deck's share of a pooled session.
+      // a follow-up already earned, or another deck's share of a pooled session.
       if (scope.type === "review") return queue;
       const slot = queue.findLastIndex((q) => !isSeen(q) && rootCollectionOf(CARD_TO_NODE[q]) === collection);
       if (slot < 0) return queue;
@@ -41331,9 +41575,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (scope.type === "review") return activeCardIds();
     if (scope.type === "card") return [scope.id];
     if (scope.type === "cotd") return entryCardIds(COTD_ENTRY);
-    if (scope.type === "ids") return (scope.ids || []).filter((id) => worldDateSource(id) === id || cardById(id));
+    if (scope.type === "ids") return (scope.ids || []).filter((id) => derivativeSource(id) === id || cardById(id));
     const avail = availableCardIdSet();
-    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(worldDateSource(id)));
+    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(derivativeSource(id)));
   }
 
   /* ============================================================
@@ -41526,7 +41770,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
+    if (/\b(?:Bya|Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
@@ -46823,7 +47067,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let eraCap = "";
     if (era) {
       const top = era.bins.filter((b) => !b.before && !b.after).sort((a, b) => b.n - a.n)[0];
-      eraCap = fmt(st.years.length) + " cards whose data section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
+      eraCap = fmt(st.years.length) + " cards with a recorded year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
         (era.size === 100 && top ? " — the " + oiOrdinal(top.from < 0 ? -top.from / 100 : top.from / 100 + 1) + " century " + (top.from < 0 ? "BCE" : "CE") + " is the busiest" : "");
     }
     const sect = (title, cap, body, cls) => '<section class="oi-panel' + (cls ? " " + cls : "") + '"><h3 class="oi-h">' + esc(title) + "</h3>" + (cap ? '<p class="oi-cap">' + cap + "</p>" : "") + body + "</section>";
@@ -47062,15 +47306,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const pattern = shape(card.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
-    for (const id of subtreeCardIds(datePracticeCollection(card.dateSource.id))) {
-      if (id === card.dateSource.id) continue;
+    for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
+      if (id === card.derivativeSource.id) continue;
       const source = CARD_BY_ID[id];
       for (const r of worldDateRows(source)) {
         const key = worldDateKey(r.answer);
         if (seen.has(key)) continue;
         seen.add(key);
         if (shape(r.answer) !== pattern) fallback.push(r);
-        else if (source.category === card.dateSource.category) local.push(r);
+        else if (source.category === card.derivativeSource.category) local.push(r);
         else pool.push(r);
       }
     }
@@ -47083,15 +47327,55 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
   }
 
+  // Preserve signs, decimals and units. The date key would, for example,
+  // treat "China" and "Hina" alike by stripping the leading C.
+  function factKey(text) {
+    return eraText(String(text).trim().toUpperCase()).normalize("NFD").replace(/\p{M}/gu, "")
+      .replace(/^C\.?\s*(?=\d)/, "").replace(/(\d),(?=\d{3}\b)/g, "$1")
+      .replace(/²/g, "2").replace(/³/g, "3").replace(_SY_DASH, "-").replace(/’/g, "'").replace(/\s+/g, "");
+  }
+
+  // Prefer answers for the same field on other cards. A flag never
+  // borrows a country statistic, even in a pooled review.
+  function factChoices(card, rng) {
+    const source = card.derivativeSource, target = card.derivative;
+    const groups = [[], [], [], []];
+    const shape = text => text.replace(/[\d,.]+/g, "#").replace(/\b[A-Z][a-z]+/g, "A");
+    const pattern = shape(target.answer), numeric = /\d/.test(target.answer);
+    for (const id of subtreeCardIds(derivativeCollection(source.id))) {
+      const other = CARD_BY_ID[id];
+      if (!other || other.answer === source.answer) continue;
+      for (const row of derivativeRows(other)) {
+        if (row.kind !== target.kind || row.colour !== target.colour || /\d/.test(row.answer) !== numeric) continue;
+        const same = row.label === target.label;
+        const group = (same ? 0 : 2) + (shape(row.answer) === pattern ? 0 : 1);
+        groups[group].push(row);
+      }
+    }
+    const seen = new Set([factKey(spellText(card.answer, spellSystem() === "en-US"))]);
+    const options = [card];
+    for (const pool of groups) {
+      for (const row of seededShuffle(pool, rng)) {
+        const answer = factText(row.answer);
+        const key = factKey(spellText(answer, spellSystem() === "en-US"));
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        options.push({ id: row.id, answer });
+        if (options.length === 4) return seededShuffle(options, rng);
+      }
+    }
+    return options.length > 1 ? seededShuffle(options, rng) : null;
+  }
+
   // Only widen the search for sparse groups, e.g. a collection with two canyons.
   // Keep the subject, and prefer matching terms from the reader's own collection.
   function studyChoices(card, scopeNode, seed) {
-    if (isCommunityCard(card.id)) return null;
+    if (isCommunityCard(card.id) || card.artwork) return null;
     const leaves = cardLeaves(card.id);
     const leaf = (scopeNode && leaves.length > 1 && leaves.find((n) => entryChain(n.id).includes(scopeNode.id))) || leaves[0];
     if (!leaf || deckAnswerMode(leaf.id) !== "choice") return null;
     const rng = mulberry32(seed);
-    if (card.dateSource) return worldDateChoices(card, rng);
+    if (card.derivative) return card.derivative.kind ? factChoices(card, rng) : worldDateChoices(card, rng);
     const local = new Set(leaf.cardIds);
     const flags = !!cardDrawSpec(card);
     const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
@@ -47160,13 +47444,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
   function studyChoicesHTML(options, flags) {
-    const dates = options.some((c) => c.dateSource);
+    const derivative = options.some((c) => c.derivative);
     return '<div class="opts study-choices' + (flags ? " flag-choices" : "") + '" role="group" aria-label="Choose an answer">' +
       options.map((c, i) => {
         const flag = flags && cardDrawSpec(c);
         const label = stripHtml(c.answer);
         const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
-          : '<span>' + esc(dates || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
+          : '<span>' + esc(derivative || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
         return '<button type="button" class="opt" aria-keyshortcuts="' + STUDY_CHOICE_KEYS[i] + '">' + content + '</button>';
       }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
   }
@@ -47230,14 +47514,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* A CRAM (see startCram): its own queue, carried on the params so a repaint through render() picks the
        run up where it was rather than dealing it again. Nothing about it is scheduled or stored. */
     const cram = !resume && params.cram && Array.isArray(params.cram.queue) ? params.cram : null;
-    /* THE SESSION SUMMARY'S TALLIES (Nov 2026, on request) — what renderComplete reports: answers given, how
-       many were Again, the active time spent on the cards answered, and the Agains per card. In memory only,
-       never in `S` or the synced blob; carried on the params for the cram queue's reason, so a repaint
-       mid-session does not zero them. A reload starts a fresh tally (its params are new). */
-    const tally = params._tally || (params._tally = { n: 0, again: 0, ms: 0, cards: {}, misses: {} });
-    // Keep the studied scope and its deck order across repaints. Cram schedules nothing.
-    const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
-      const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
+    // A cram has no scheduled answers. Its summary lives only as long as this run.
+    const cramTally = cram && (params._tally ||= { n: 0, again: 0, ms: 0, cards: new Set(), misses: {} });
+    const entry = params.scope.type === "cotd" ? COTD_ENTRY : scopeEntryId(params.scope);
+    // A single card and an explicit drill have no subject bar of their own.
+    const targeted = params.scope.type === "card" || params.scope.type === "ids";
+    const prog0 = cram || targeted ? null : (params._prog0 || (params._prog0 = (() => {
+      const e = entry, deck = uDeckIdOf(e);
       // The immediate decks in the same order as Home, including decks moved into this collection.
       let children = nodeChildren(NODE_BY_ID[e]).map((n) => n.id);
       if (isLangCtxId(e)) children = langCtxEntries(e);
@@ -47425,8 +47708,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         intro: S.intro ? Object.assign({}, S.intro) : null,
         streak: S.streak ? Object.assign({}, S.streak) : null,
         studied: studiedThisSession,
-        // …and the summary's tallies, so an undone answer is not counted in it either
-        tally: JSON.parse(JSON.stringify(tally)),
         /* WHICH PHRASING WAS ON SCREEN. A card carries up to three ways of asking the same thing and
            `renderCard` picks one at random when `qIdx` is null, so an undo that did not record it would
            bring the card back asking something else — which reads as the undo having fetched a different
@@ -47480,7 +47761,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (s.streak) S.streak = s.streak;
       queue = s.queue;
       studiedThisSession = s.studied;
-      if (s.tally) Object.assign(tally, s.tally);
       save();
       /* IT COMES BACK AT ITS QUESTION, NOT AT ITS ANSWER (Aug 2026, on request). It used to be restored
          REVEALED, on the grade row it was mis-answered on, which is the fastest way to re-grade and the
@@ -47581,7 +47861,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .filter((id) => {
           const c = S.cards[id];
           return c && schedIsLearning(c.status) && !isDueNow(id) &&
-            availStudy.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id);
+            availStudy.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id);
         })
         .sort((a, b) => S.cards[a].due - S.cards[b].due);
       if (waitIds.length) {
@@ -47652,9 +47932,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          that tops up the queue after Suspend, the "Study N now" learning pile — and a community card
          that was never warmed is a stub with no fields, so it painted blank under a working grade bar.
          Checked here, at the one place every card passes, rather than at each place that adds one. */
-      // A data question can draw its clue from the same background as its
+      // A derivative question can draw its clue from the same background as its
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
-      if (worldDateSource(id) !== id && !cardExtraLoaded(id)) {
+      if (derivativeSource(id) !== id && !cardExtraLoaded(id)) {
         root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
         withCardExtra(id, () => { if (root.isConnected && current?.name === "study" && queue[0] === id) renderCard(); });
         return;
@@ -47782,7 +48062,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       setupWhiteboard({ fixed: true });
       showWBTools();
       mountDrawCard(cardRoot, c);   // a draw card puts the pen down and pins the marker to its pad
-      showAdminEditBtn(worldDateSource(id));
+      showAdminEditBtn(derivativeSource(id));
       showOwnEditBtn(id);   // …and an author's way from a card of their own to its editor
       // read-aloud: mute toggle (persisted — stays muted for future cards/decks until unmuted) + the Question play control
       const muteBtn = cardRoot.querySelector("#ttsMute");
@@ -47816,7 +48096,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function refillAfterSuspend(oldId) {
         if (isSeen(oldId)) return;                       // a card already studied: the new-card count is untouched
         const inQ = new Set(queue), avail = availableCardIdSet();
-        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(worldDateSource(x)));
+        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(derivativeSource(x)));
         let rep = null;
         if (params.scope.type === "review") {
           const entries = activeEntryIds();
@@ -47910,7 +48190,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
         const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
         if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
-        if (!c.dateSource) {
+        if (!c.derivativeSource) {
           if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
           if (typedVals.length) noteConfusion(id, typedVals);
         }
@@ -47919,7 +48199,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         cardFlagReveal(cardRoot, c);  // …and a flag may now be credited and enlarged (see cardFlagReveal)
         cardDrawReveal(cardRoot, c);  // …and a draw card's flag EXISTS for the first time (see cardDrawReveal)
         const inner = root.querySelector("#revealInner");
-        const back = c.dateSource || c;
+        const back = c.derivativeSource || c;
         inner.innerHTML = buildBack(c);
         /* WHAT THEY WROTE, PUT BESIDE THE ANSWER (see deckRecall). It goes at the TOP of the reveal, above
            the answer box, so the comparison is one glance rather than a scroll; the box it was typed into
@@ -48034,11 +48314,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="grade good" data-g="good"><span class="gl">Good</span><span class="gi">${gi("good")}</span><span class="gk">3</span></button>
               <button class="grade easy" data-g="easy"><span class="gl">Easy</span><span class="gi">${gi("easy")}</span><span class="gk">4</span></button>
             </div>
-            ${/* the phone's copy of Undo: the study bar is a scroll above a card that runs several screens,
-                  so on a phone the one way back from a misclicked grade was off screen at the moment it was
-                  wanted. CSS shows this only below 640px and hides the study bar's copy while the grade bar
-                  is up, so no card ever carries two. */""}
-            ${canUndo() ? '<button class="gb-undo" id="undoGradeBar" type="button" title="' + esc(undoLabel()) + ' (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg>Undo</button>' : ""}
           </div>`,
           (g) => doGrade(g)
         );
@@ -48047,26 +48322,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
-        const undoBarBtn = document.getElementById("undoGradeBar");
-        if (undoBarBtn) undoBarBtn.addEventListener("click", undoGrade);
         tourNotify("reveal");   // the walkthrough's "Your first card" step waits for exactly this
       }
 
-      // the summary's tallies for one answer (see `tally`) — the active time is the card's, as logReview counts it
-      function tallyGrade(g) {
-        tally.n++;
-        tally.ms += cardActiveNow();
-        // Keep the state before the first grade, even if an Again brings the card back.
-        // A newly learned card counts even when another lost its learned status.
-        if (!tally.cards[id]) tally.cards[id] = !isSeen(id) ? "new" : atCriterion(id) ? "learned" : "learning";
-        if (g === "again") { tally.again++; tally.misses[id] = (tally.misses[id] || 0) + 1; }
-      }
       function doGrade(g) {
         /* A CRAM GRADE WRITES NOTHING (see startCram). It returns before the undo snapshot, before grade()
            and before the Card of the day, so the only things that move are this closure's queue and the
            summary's in-memory tallies. Again goes to the back of the run; anything else takes the card out. */
         if (cram) {
-          tallyGrade(g);
+          cramTally.n++;
+          cramTally.ms += cardActiveNow();
+          cramTally.cards.add(id);
+          if (g === "again") {
+            cramTally.again++;
+            cramTally.misses[id] = (cramTally.misses[id] || 0) + 1;
+          }
           studiedThisSession++;
           queue.shift();
           if (g === "again") queue.push(id);
@@ -48083,8 +48353,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const wasLearned = atCriterion(id);
         undoStack.push(snap);
         if (undoStack.length > UNDO_CAP) undoStack.shift();
-        tallyGrade(g);   // after the snapshot, so an undo takes this answer out of the summary too
-        const wasSeen = isSeen(id);
         /* How long this card took, measured from the moment its question was painted (`shownAt`). It is the
            reader's own thinking time, so a card revealed and left for lunch is CAPPED rather than counted —
            the cap lives in logReviewEntry, which is where the figure is stored and where the reason is. The
@@ -48095,8 +48363,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // …and the grade itself, so undoGrade can take it back out of the community pool without reading
         // the review row — which the log is allowed not to have (an old save, a pruned session)
         snap.g = g;
-        if (!wasSeen) studiedThisSession++;
-        else studiedThisSession++; // count every review as a study event for the session tally
+        studiedThisSession++;
         // grading the Card of the day is what adds it to the reader's daily review — reading it and walking
         // away does not, which is why this sits here and not in the tile's button
         if (params.scope.addTo === "cotd") cotdAdd(id);
@@ -48119,7 +48386,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               : "Its other " + res.buried + " cards are put off until tomorrow.");
           }
         }
-        queue = updateWorldDateQueue(queue, params.scope, id, wasLearned);
+        queue = updateDerivativeQueue(queue, params.scope, id, wasLearned);
         studyRevealId = null;   // moving on: the next card (or a requeued step) opens at its question, unrevealed
         qIdx = null;            // …and picks a phrasing of its own rather than inheriting this card's
         // …and the time box, asked HERE rather than on a tick, so a session never closes mid-answer
@@ -48207,26 +48474,42 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (studyRevealId === id) showAnswer();
     }
 
-    /* THE SESSION SUMMARY (Nov 2026, on request), on the completion screen of every session and every cram:
-       the cards answered, the share NOT answered Again, the active time on them, and up to three cards with
-       the most Agains, each a link to its own read-only page. Drawn from `tally` alone, so nothing is
-       stored; a session that answered nothing (every card suspended, say) gets no summary. */
-    function sessionSummaryHTML() {
+    // Read the subject afresh at completion. A card counts once, but every
+    // attempt contributes to time, accuracy and the hardest cards.
+    function subjectToday() {
+      const today = todayStr();
+      const ids = targeted ? scopeAllIds(params.scope) : entryCardIds(entry);
+      const tally = { today, n: 0, again: 0, ms: 0, cards: new Set(), misses: {} };
+      for (const id of ids) {
+        const c = S.cards[id];
+        if (!c?.last || dayKey(c.last) !== today || tally.cards.has(id)) continue;
+        const [answers, misses, ms] = cardDayStats(id, c, today);
+        if (!answers) continue;
+        tally.cards.add(id);
+        tally.n += answers;
+        tally.again += misses;
+        tally.ms += ms;
+        if (misses) tally.misses[id] = misses;
+      }
+      return tally;
+    }
+
+    function sessionSummaryHTML(tally) {
       if (!tally.n) return "";
-      const cards = Object.keys(tally.cards).length;
+      const cards = tally.cards.size;
       const acc = Math.round(100 * (tally.n - tally.again) / tally.n);
       const hard = Object.keys(tally.misses)
         .sort((a, b) => tally.misses[b] - tally.misses[a])
         .slice(0, 3);
       const stat = (v, k) => '<div class="ss-stat"><b>' + esc(String(v)) + "</b><span>" + esc(k) + "</span></div>";
-      return '<div class="session-summary" aria-label="Session summary">' +
+      return '<div class="session-summary" aria-label="' + (cram ? "Cram summary" : "Today’s summary") + '">' +
         '<div class="ss-stats">' +
           stat(cards, cards === 1 ? "card reviewed" : "cards reviewed") +
           stat(acc + "%", "accuracy") +
           stat(fmtStudyTime(tally.ms), "time spent") +
         "</div>" +
         (hard.length
-          ? '<div class="ss-hard"><span class="ss-hard-label">Hardest this session</span><ol>' +
+          ? '<div class="ss-hard"><span class="ss-hard-label">' + (cram ? "Hardest this session" : "Hardest today") + '</span><ol>' +
               hard.map((cid) => '<li><a href="#card/' + encodeURIComponent(cid) + '" data-card="' + esc(cid) + '">' +
                 esc(cardTitle(cid, 60) || cid) + '</a><span class="ss-miss">' + tally.misses[cid] + " × Again</span></li>").join("") +
             "</ol></div>"
@@ -48234,57 +48517,73 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "</div>";
     }
 
-    function sessionProgHTML() {
+    function sessionProgHTML(tally) {
       if (!prog0) return "";
-      const summary = progressRow(prog0.e, false);
+      const summary = progressRow(prog0.e, false, tally);
       if (!summary) return "";
-      const decks = prog0.decks.map((id) => progressRow(id, true)).join("");
+      const decks = prog0.decks.map((id) => progressRow(id, true, tally)).join("");
       return '<div class="sc-progress">' + summary +
-        (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
+        (decks ? '<div class="sc-decks" role="group" aria-label="Decks studied today">' + decks + '</div>' : "") +
         '</div>';
     }
 
-    function progressRow(e, isDeck) {
+    function progressRow(e, isDeck, tally) {
       const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      let learned = 0, learning = 0, first = 0, newlyLearned = 0;
+      let studied = 0, learned = 0, first = 0, newlyLearned = 0, reviewed = 0;
       for (const id of ids) {
-        if (!isSeen(id)) continue;
-        const start = tally.cards[id];
+        const c = S.cards[id];
+        if (!c) continue;
+        studied++;
+        if (tally.cards.has(id)) reviewed++;
         if (atCriterion(id)) {
-          if (start && start !== "learned") newlyLearned++;
-          else learned++;
-        } else if (start === "new") first++;
-        else learning++;
+          learned++;
+          if (critDays(c).includes(tally.today)) newlyLearned++;
+        } else if (c.first === tally.today) first++;
       }
-      if (isDeck && !first && !newlyLearned) return "";
-      const studied = learned + newlyLearned + learning + first;
-      const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [
-        first ? "+" + first + " studied" : "",
-        newlyLearned ? '<span class="sc-learn-new">+' + newlyLearned + ' learned</span>' : "",
-      ].filter(Boolean).join(" · ");
-      const parts = [
-        ["learn", "Previously learned", learned],
-        ["learn-new", "Learned this session", newlyLearned],
-        ["seen", "Still learning", learning],
-        ["seen-new", "First studied this session", first],
-        ["unseen", "Not yet studied", total - studied],
-      ].filter(([, , count]) => count);
-      // A single card can be narrower than a pixel. The key opens the same
-      // count without widening any segment of the bar.
-      const button = ([kind, label, count], inKey) => {
-        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
-        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
-          esc(text) + '">' + (inKey ? label : "") + '</button>';
-      };
-      const segments = parts.map((part) => button(part, false)).join("");
-      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
-        '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + gain + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
+      if (isDeck && !reviewed && !first && !newlyLearned) return "";
+
+      // Both the ring and the deck tracks measure coverage. Keep the breakdown
+      // on tap so even a one-card change has a full-sized target.
+      const fmt = (n) => n.toLocaleString("en-GB");
+      const title = esc(adOwnTitle(e) || entryInfo(e).title);
+      const share = 100 * studied / total;
+      const info = (text) => 'data-info="progress" aria-expanded="false" aria-description="' + esc(text) + '"';
+      const details = info(fmt(learned) + " learned · " + fmt(studied - learned) + " still learning · " + fmt(total - studied) + " not yet studied");
+      if (!isDeck) {
+        const percent = share > 0 && share < 1 ? "&lt;1%" : share > 99 && share < 100 ? "&gt;99%" : Math.round(share) + "%";
+        return `
+          <div class="sc-today">Today</div>
+          <div class="sc-metrics">
+            <button type="button" class="sc-new" ${info("Cards you studied for the first time today.")}>
+              <b>${fmt(first)}</b>New cards
+            </button>
+            <button type="button" class="sc-learned" ${info("A card counts as learned on the third separate day you recall it correctly without a miss.")}>
+              <b>${fmt(newlyLearned)}</b>Learned
+            </button>
+          </div>
+          <button type="button" class="sc-subject" ${details}>
+            <span class="sc-ring">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36"/>
+                ${studied ? '<circle cx="40" cy="40" r="36" pathLength="100" stroke-dasharray="' + share + ' 100"/>' : ""}
+              </svg>
+              ${percent}
+            </span>
+            <span class="sc-coverage"><b>${title}</b><strong>${fmt(studied)}</strong> of ${fmt(total)} studied</span>
+          </button>`;
+      }
+
+      const gains = [
+        first ? '<span class="sc-new">' + plural(first, "new card", "new cards") + '</span>' : "",
+        newlyLearned ? '<span class="sc-learned">' + plural(newlyLearned, "card learned", "cards learned") + '</span>' : "",
+        !first && !newlyLearned ? '<span>' + plural(reviewed, "card reviewed", "cards reviewed") + '</span>' : "",
+      ].join("");
+      return `<button type="button" class="sc-prog" ${details}>
+        <span class="sc-prog-h"><span class="sc-prog-t">${title}</span><span class="sc-prog-n">${fmt(studied)} of ${fmt(total)}</span></span>
+        <span class="sc-prog-track" aria-hidden="true"><span style="width:${share}%"></span></span>
+        <span class="sc-prog-gain">${gains}</span>
+      </button>`;
     }
 
     function renderComplete(how) {
@@ -48298,73 +48597,71 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       hideWBTools();
       root.innerHTML = "";
       const card = document.createElement("div");
+      const tally = cramTally || subjectToday();
+      const count = tally.cards.size;
+      const title = targeted ? sess.where : adOwnTitle(entry) || entryInfo(entry).title;
+      const message = cram
+        ? "You reviewed " + plural(count, "card", "cards") + ". Nothing was scheduled — your reviews are where they were."
+        : "You reviewed " + plural(count, "card", "cards") + " in " + title + " today. Your progress is saved.";
       card.className = "placard";
       card.innerHTML = `
         <div class="big">${how && how.timeUp ? "⏱" : "✓"}</div>
         <h2>${how && how.timeUp ? "Time's up" : cram ? "Cram complete" : "Session complete"}</h2>
-        <p>You worked through ${studiedThisSession} card${studiedThisSession === 1 ? "" : "s"}${how && how.timeUp ? " in " + Math.round(boxMs / 60000) + " minutes" : ""}.${cram ? " Nothing was scheduled — your reviews are where they were." : " Your progress is saved."}</p>
-        ${sessionSummaryHTML()}
-        ${sessionProgHTML()}
+        <p>${esc(message)}</p>
+        ${sessionSummaryHTML(tally)}
+        ${sessionProgHTML(tally)}
         ${/* THREE EQUAL BUTTONS ON ONE LINE (Oct 2026, on request: "these three should be formatted more
               neatly"). They were a wrapping flex row, which on most widths put two on one line and the
               third alone under them. `.sc-actions` is a grid of equal columns, however many of the three
               are drawn, stacking to one column on a phone. */""}
         <div class="row sc-actions">
           <button class="btn" id="more">${cram ? "Cram again" : "Keep studying"}</button>
-          ${canUndo() ? '<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>' : ""}
+          ${canUndo() ? `<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>` : ""}
           <button class="btn ghost" id="home">Back home</button>
         </div>`;
-      /* …AND THE NEXT ROW DOWN THE LIST (Aug 2026, on request). A reader working through their active
-         decks in order had to go back to the home page between every one of them, which for four decks is
-         four round trips through a page they have already read. It sits BELOW the three above rather than
-         among them, as asked. It was a button naming the deck — "Continue with Spanish A1" — and is now
-         THE ROW ITSELF (Oct 2026, on request: "a banner of the next collection or deck displayed in the
-         active collections list"), drawn by adRowBannerHTML exactly as the home list draws it, under a
-         small "Continue with" label. It is drawn only when there is somewhere to go: see nextStudyRows,
-         which walks the rows the home page is showing and skips anything folded away, finished for the
-         day, or with no work left in it. EVERY SUCH ROW IS DRAWN, not the next alone (Oct 2026, on
-         request), stacked in the list's order from the row after this one. */
-      const nextRows = cram ? [] : nextStudyRows(scopeEntryId(params.scope));   // a cram is a detour, not a step down the list
-      if (nextRows.length) {
-        const nx = document.createElement("div");
-        nx.className = "sc-next";
-        nx.innerHTML = '<span class="sc-next-label">' + esc(t("Continue with")) + '</span>'
-          + '<div class="review-group sc-next-list"><div class="active-decks">' + nextRows.map(adRowBannerHTML).join("") + "</div></div>";
-        card.appendChild(nx);
-        /* …with its progress painted (Oct 2026, on a bug report: the row came out uncoloured). The fills are
-           sized by animateProgs after the home page renders, and this copy of the row never got that pass. */
-        animateProgs(nx);
-      }
       root.appendChild(card);
-      card.querySelector("#home").addEventListener("click", () =>
-        route("home")
-      );
+      const more = card.querySelector("#more"), home = card.querySelector("#home");
+      home.addEventListener("click", () => route("home"));
       // the last card of a session is exactly where a misclick is hardest to live with — the queue is empty
       // and there is no card left to press Undo on, so the way back sits here too
       { const ul = card.querySelector("#undoLast"); if (ul) ul.addEventListener("click", undoGrade); }
-      /* Keep studying after a spent box would otherwise end on the very first card, the clock having run
-         out before the button was pressed: the box is dropped rather than restarted, since a reader who
-         asked for ten minutes and then asked for more has plainly stopped counting. */
-      // (a fresh object without `_tally`, so the next session is summarised on its own; a cram deals again)
-      card.querySelector("#more").addEventListener("click", () => {
-        boxMs = 0; boxFrom = 0;
-        if (cram) { startCram(cram.entry); return; }
-        const next = Object.assign({}, params, { box: 0 });
-        delete next._tally; delete next._prog0;
-        route("study", next);
-      });
+      if (cram) more.addEventListener("click", () => startCram(cram.entry));
+      else {
+        const rows = activeDeckRowsHTML(activeEntryIds(), entry);
+        const nx = document.createElement("section");
+        nx.className = "banners sc-next";
+        nx.innerHTML = `<div class="review-group has-active sc-next-list">
+          <div class="rv-sec-h"><h2 class="rv-sec-l sc-next-label">Continue with</h2></div>
+          <div class="active-decks">${rows}</div>
+        </div>`;
+        const list = nx.querySelector(".active-decks");
+        const go = (id) => route("study", { scope: entryScope(id) });
+        const updateNext = () => {
+          const id = nextStudyRow(list, entry);
+          more.hidden = !id;
+          more.title = id ? "Continue with " + (adOwnTitle(id) || entryInfo(id).title) : "";
+          home.classList.toggle("ghost", !!id);
+          more.onclick = id ? () => go(id) : null;
+        };
+        if (rows) {
+          root.appendChild(nx);
+          adSyncFold(list);
+          wireDeckFolds(list, updateNext);
+          list.querySelectorAll("[data-review]").forEach((row) => {
+            row.addEventListener("click", () => go(row.dataset.review));
+            row.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(row.dataset.review); }
+            });
+          });
+          animateProgs(list);
+        }
+        updateNext();
+      }
       // the summary's hardest cards open at their own address, which is read-only (see PAGES.card)
       card.querySelectorAll(".ss-hard a[data-card]").forEach((a) => a.addEventListener("click", (e) => {
         e.preventDefault();
         route("card", { id: a.dataset.card });
       }));
-      // the scope a row is tapped with on the home page, which is the one place that decides what a row
-      // means: a community deck, a subdeck and a direction all ride in on the same entry id
-      card.querySelectorAll(".sc-next [data-review]").forEach((nb) => {
-        const go = () => route("study", { scope: entryScope(nb.dataset.review) });
-        nb.addEventListener("click", go);
-        nb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
-      });
     }
   };
 
@@ -48541,7 +48838,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       input.className = "blank-input";
       input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false;
       input.setAttribute("autocorrect", "off");
-      input.setAttribute("aria-label", qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
+      input.setAttribute("aria-label", qEl.querySelector(".fact-term") ? "Type the missing fact" :
+        qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
       const sizer = document.createElement("span");
       sizer.className = "blank-sizer";
       sizer.setAttribute("aria-hidden", "true");
@@ -48585,7 +48883,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (qEl.querySelector(".date-term")) {
         out.classList.add("choice-answer");
         if (typed.trim()) {
-          if (worldDateKey(typed) === worldDateKey(ans)) out.classList.add("ch-ok");
+          const key = qEl.querySelector(".fact-term") ? factKey : worldDateKey;
+          if (key(typed) === key(ans)) out.classList.add("ch-ok");
           else {
             const wrong = document.createElement("del");
             wrong.className = "ch-bad";
@@ -48637,7 +48936,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   };
   const cardAnswerNorm = (c) => normAnswer(c && (c.answerText || c.answer || ""));
   function answerNear(typedVal, c) {
-    if (c?.dateSource) return worldDateKey(typedVal) === worldDateKey(c.answer);
+    if (c?.derivative?.kind) return factKey(typedVal) === factKey(spellText(c.answer, spellSystem() === "en-US"));
+    if (c?.derivative) return worldDateKey(typedVal) === worldDateKey(c.answer);
     const a = normAnswer(typedVal); if (!a) return false;
     const b = cardAnswerNorm(c); if (!b) return false;
     return a === b || (b.length >= 6 && nearMiss(a, b));
@@ -49016,6 +49316,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       a.href = m[0]; a.textContent = m[0];
       a.target = "_blank"; a.rel = "noopener noreferrer";
       return a;
+    }, true);
+    // Mark editorial expansions in quoted titles. Keep the original citations and URLs intact.
+    replaceInSrcText(li, /\b(\d+(?:\.\d+)?)\s*([bgmk]ya)\b/gi, ([, n, unit]) => {
+      const scale = DEEP_MAG[unit.toLowerCase()];
+      return document.createTextNode(scale === 1e3 ? "[" + yearsAgo(Math.round(+n * scale)) + "]"
+        : n + (scale === 1e6 ? " [million years ago]" : " [billion years ago]"));
     }, true);
     replaceInSrcText(li, SRC_ACCESS_RX, (m) => {
       const meta = SRC_ACCESS[m[1]];
@@ -49969,30 +50275,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return cardDrawSpec(c) ? q + cardDrawHTML() : q;
   }
 
-  /* ---------- the figures box (Aug 2026, with map cards) ----------
-     `facts: [[label, value], …]` — the numbers worth having beside the answer term: a state's capital, its
-     population, its area, when it joined the Union. It sits under the date line, inside the answer block.
-
-     IT IS NOT THE DATE LINE, and reusing that field was tried and is wrong twice over: `isDateList` holds
-     it to four rows and demands a number in every labelled one, so "Capital · Sacramento" cannot go in it
-     at all — and a date line is dates, which is a different question from figures. So the two are separate
-     and both render: dates in `.dt`, figures here.
-
-     The values are PLAIN TEXT and escaped. Nothing in a figures box wants markup, and escaping is what
-     lets the box be filled from a statistical source without thinking about it. Metric first with the
-     imperial in brackets, like all Folio prose — `unitizeTree` walks these text nodes with the rest, so a
-     reader who has chosen imperial gets it here too, free. */
-  const CARD_FACTS_MAX = 8;
+  // The authored figures feed derivative questions and the artwork
+  // answer fields. No display limit should drop a question.
   function cardFacts(c) {
     const f = c && c.facts;
     if (!Array.isArray(f)) return [];
-    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim()).slice(0, CARD_FACTS_MAX);
-  }
-  function cardFactsHTML(c) {
-    const rows = cardFacts(c);
-    if (!rows.length) return "";
-    return '<div class="card-facts">' + rows.map((r) =>
-      '<div class="cf-tile"><span class="cf-k">' + esc(r[0]) + '</span><span class="cf-v">' + esc(r[1]) + "</span></div>").join("") + "</div>";
+    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim());
   }
 
   /* ---------- ARTWORK CARDS: the picture is the whole question (Sep 2026, on request) ----------
@@ -50003,10 +50291,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the card, its own metadata held back, and typed answers graded separately. See
      docs/art-card-plan.md, which specifies it in full.
 
-     THE ASKED FIELDS ARE THREE, AND WHERE THE WORK IS NOW IS THE FOURTH THING THE CARD SAYS RATHER THAN
-     ASKS — "remove the 'where is it now' from the question but ensure it's mentioned on the answer side"
-     (Sep 2026, on request). It is still required of every card and still printed, in the figures grid on
-     the reveal; what it no longer has is a box to type it into. See ART_FIELDS.
+     The artwork itself asks for title, artist and date. Location and
+     other recorded facts are available as derivative questions.
 
      `artwork: true` says THE PICTURE IS THIS CARD'S OWN SUBJECT, which is the whole of what the flag
      means and is why it is a flag rather than an inference from `image`: an ordinary card's picture
@@ -50054,17 +50340,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      would go on accepting the Louvre, and nothing on the page could say so. Derived, the grid and the
      grading are arithmetically incapable of disagreeing.
 
-     WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED (Sep 2026, on request). It was the fourth field and is
-     now none: `location` is still derived here, still REQUIRED by `add-card.js`, and still printed on
-     the answer side by `cardFactsHTML` — which reads `facts` directly, so the row a reader sees is the
-     row this function is matching. What changed is only that there is no longer a box to type it into.
-     So it stays out of `ART_FIELDS` and nothing else moves; asking for it again is one line back.
-
      WHAT MAKES READING THE GRID SAFE IS THAT THE LABELS ARE DECLARED AND CHECKED. Reading a row out of a
      free-text grid by matching its label is brittle exactly where the label is a matter of taste, so the
      accepted labels are these two tables and nothing else, and `add-card.js` REFUSES an artwork card
      whose grid has no row matching each — so a card cannot ship with an unaskable Artist or an unstated
-     location and look perfectly finished. Extra rows (Medium, Size) are furniture and are not asked for.
+     location and look perfectly finished. Extra rows (Medium, Size) are practised separately.
 
      THE DATE COMES OFF THE DATE LINE, which is the field that already carries it AND that `cardStartYear`
      reads to file the card in the collection's chronological running order. A `Date` row in the grid
@@ -51972,16 +52252,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return o ? Object.assign({}, r, { nums: o.filter((x) => x >= 1 && x <= n), how: "set" }) : r;
     });
   }
-  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
-  function dateLineCitedHTML(c) {
-    const html = String((c && c.answerDate) || "");
-    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
-    const cites = dateLineRowCites(c, html);
-    let i = 0;
-    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
-      const r = cites[i++];
-      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
-    });
+  // Keep the tested fact's own source links on the derivative answer.
+  // Figures and design clues have no date-line citations.
+  function derivativeCitesHTML(c, question) {
+    if (question?.citeIndex == null) return "";
+    const row = dateLineRowCites(c, c.answerDate)[question.citeIndex];
+    return row ? row.nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("") : "";
   }
   /* ---------- END DATE LINE CITATIONS ---------- */
   /* The card's KIND for the answer box's ledger: the first tag where it is a kind, or the second where it narrows
@@ -52010,9 +52286,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
   }
   function buildBack(c) {
-    // Date questions own the answer heading. The source still owns the data, notes and background.
-    const dateAnswer = c.dateSource ? c.answer : "", sourceDate = c.sourceDate;
-    c = cardFillExtra(c.dateSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
+    // Derivative questions keep the original notes, citations and background.
+    const question = c.derivative, derivativeAnswer = question ? c.answer : "";
+    c = cardFillExtra(c.derivativeSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
     // a community card can carry citations and the fold is not the template's to reinvent
     const typed = cardTypeSideHTML(c, "back");
@@ -52023,55 +52299,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
-      /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
-         header over the figures). The right of the box was empty on most cards, so it becomes the number
-         section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
-         see answerKindOf). A card with no data section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
-         owns the right, and the date line stays under its term. */
-      const factsHTML = cardFactsHTML(c);
-      const kind = answerKindOf(c);
-      const dataRow = '<div class="av-row">' + dateLineCitedHTML(c) + "</div>";
-      const details = dateAnswer ? worldDateDetails(dataRow, sourceDate || dateAnswer) : dataRow;
-      const dated = dateAnswer ? !!details : !!String(c.answerDate || "").trim();
-      /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
-         the date line's alone, so a card with none has no panel and its term takes the whole box. */
-      const ledger = !factsHTML && dated;
-      /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
-         request), whether or not the card has a data section. */
-      const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+      // Keep the source data in the catalogue and editor. Both the
+      // original and derivative cards reveal just the answer being studied.
+      const kind = !question && answerKindOf(c);
+      const kindHTML = kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
       const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
-      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
+      html += '<div class="answer"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
-      const flagHTML = dateAnswer ? "" : answerFlagHTML(c);
+      const flagHTML = question && derivativeCollection(c.id)?.id !== "flags" ? "" : answerFlagHTML(c);
       /* …EXCEPT WHERE THE LOWER-CASE FIRST LETTER IS THE TERM ITSELF (Sep 2026, with the pH card).
          The ::first-letter rule above renders `pH` as `PH`, which is not a capitalised term but a
          different string — the p is what the name means. The test is the SHAPE rather than a new card
          field: a lower-case letter followed immediately by a capital is `pH`, `mRNA`, `tRNA`, `iPSC`,
          and no ordinary word, so it says all this class has to say. */
-      const noCap = dateAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
+      const noCap = derivativeAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
       /* The Chinese name's translate icon follows the term (see answerNameHTML), so a card that has one
          gets the `.av-term` row too, flag or not. A card with neither keeps its byte-identical markup. */
-      const cnHTML = dateAnswer ? "" : answerNameHTML(c);
-      const termHTML = dateAnswer ? esc(dateAnswer) : workAnswerHTML(c);
+      const cnHTML = derivativeAnswer ? "" : answerNameHTML(c);
+      const termHTML = derivativeAnswer ? esc(derivativeAnswer) : workAnswerHTML(c);
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + termHTML + "</span>");
-      if (!ledger) html += details;
-      html += "</div>";
-      // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
-      // the study card's header row now — see critPipsHTML)
-      html += "</div>";
-      /* The figures sit BESIDE the answer, not under it (Aug 2026, on request) — a sibling of .answer-main
-         inside the coloured box, which is the slot `.answer-tr` already occupies on a Chinese card. That is
-         what lets them be a GRID: given the whole right-hand side they pair up two to a row, where under
-         the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
-         They cannot be inside .answer-av and be on the right of it. */
-      if (ledger) {
-        html += '<div class="ans-side">' + details + "</div>";
-      }
-      html += factsHTML;
-      html += "</div>";
+      html += derivativeCitesHTML(c, question) + "</div></div></div>";
     }
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
@@ -53241,50 +53491,186 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
   }
   document.addEventListener("click", langPromoClick);
-  // Every curated card has a table. For a card without an authored breakdown, compare
-  // neighbours in its own deck. Read their live data rows so edits never go stale.
-  function cardComparisonHTML(c) {
-    if (!c || !c.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
-    const ids = new Set(cardLeaves(c.id).flatMap((leaf) => leaf.cardIds || []));
-    if (ids.size < 3) relatedCards(c.id, 4).forEach((r) => ids.add(r.id));
-    const peers = Array.from(ids, cardById).filter((o) => o && o.id !== c.id);
-    const text = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
-    const name = (o) => text(o.answerText || o.answer);
-    const bg = text(c.abstract).toLowerCase();
-    const ranked = peers.map((o) => {
-      const term = name(o).toLowerCase();
-      const mentioned = term.length >= 4 && bg.includes(term);
-      return { o, score: cardKinship(c, o) + (mentioned ? 10 : 0), distance: Math.abs(c.num - o.num) };
-    }).sort((a, b) => b.score - a.score || a.distance - b.distance);
-    const group = [c, ...ranked.slice(0, 3).map((r) => r.o)];
-    const entries = group.map((o) => {
-      const rows = dateLineRows(o).filter((r) => r.label);
-      if (!rows.length && Array.isArray(o.facts)) {
-        for (const f of o.facts) if (Array.isArray(f)) rows.push({ label: f[0], value: f[1] });
-      }
-      return rows;
-    });
-    const shared = entries[0].filter((r) => entries.every((rows) => rows.some((v) => v.label === r.label))).slice(0, 2);
-    const cell = (r) => '<b>' + esc(text(r.label)) + '</b><br>' + esc(text(r.value));
-    const byTerm = group.length > 1;
-    const heads = byTerm ? ["Term", ...(shared.length === 2 ? shared.map((r) => r.label) : ["Key facts"])] : ["Feature", "Detail"];
-    const body = byTerm ? group.map((o, i) => {
-      const title = i ? '<button type="button" class="compare-link" data-kin="' + esc(o.id) + '">' + esc(name(o)) + '</button>' : esc(name(o));
-      const rows = entries[i];
-      const facts = shared.length === 2 ? shared.map((r) => esc(text(rows.find((v) => v.label === r.label).value)))
-        : [rows.length ? rows.slice(0, 2).map(cell).join("<br>") : esc(text(o.category || (o.tags || []).join(", ")))];
-      return '<tr><th scope="row">' + title + '</th><td>' + facts.join("</td><td>") + '</td></tr>';
-    }).join("") : entries[0].map((r) => '<tr><th scope="row">' + esc(text(r.label)) + '</th><td>' + esc(text(r.value)) + '</td></tr>').join("");
-    if (!body) return "";
-    return '<div class="card-example card-compare"><span class="label">' + (byTerm ? "Compare related terms" : "Key facts") +
-      '</span><div class="ex-scroll"><table class="ex-table"><thead><tr>' +
-      heads.map((h) => '<th scope="col">' + esc(text(h)) + '</th>').join("") + '</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+  // A chronology belongs to one card. Keep a complete claim and its footnotes
+  // together, including qualifications and competing dates in the same sentence.
+  function historyDate(text) {
+    for (const match of text.matchAll(WORLD_DATE_RX)) {
+      let raw = match[0];
+      const before = text.slice(0, match.index), after = text.slice(match.index + raw.length);
+      // The practice matcher also sees prose here. A measurement, catalogue
+      // number or fraction of a larger figure is not a historical milestone.
+      if (/\b(?:NGC|IC|BD|HD|Kepler|Messier|ISO|Route|Highway|Flight|Catalogue|number|model|Series|Form|Act No\.|Resolution|Order|Code|Pulsar|J|Article)[- ]$/i.test(before)
+        || /\d[.,:]$/.test(before) || /^(?:[.,]\d|%|\s*(?:km|kg|miles?|metres?|feet|kilometres?|light[- ]years?|tonnes?|people|men|soldiers|ships|years?|million|billion|times|degrees|square|hectares)\b)/i.test(after)) continue;
+      // If an era is shared across two periods, take it from the second.
+      // An unqualified prehistoric millennium cannot be sorted as a future year.
+      if (raw.endsWith("millennium") && /^ and [^.]{0,50}millennium BCE/.test(after)) raw += " BCE";
+      const era = /\bBCE\b/.test(raw);
+      const century = /^\D*?(\d{1,2})(?:st|nd|rd|th).*?\b(centur\w+|millennium)/.exec(raw);
+      const factor = century && century[2] === "millennium" ? 1000 : 100;
+      const years = cardYears({ answerDate: raw.replace(/(\d)s\b/g, "$1").replace(/\b(and|or|to)\b/g, "–") });
+      const year = century ? (era ? -Number(century[1]) : Number(century[1]) - 1) * factor
+        : years.length ? years[0] : null;
+      if (!Number.isFinite(year) || year > new Date().getFullYear()) continue;
+      const calendarYear = year + (/years? ago$/.test(raw) ? new Date().getFullYear() : /BP$/.test(raw) ? 1950 : 0);
+      const month = TL_MONTHS.indexOf(raw.match(/[A-Z][a-z]+(?= \d)/)?.[0]) + 1;
+      const day = month ? Number(/^(\d{1,2})[ –—-]/.exec(raw)?.[1] || 0) : 0;
+      const qualifier = before.match(/\b(about|around|roughly|approximately|at least|more than|nearly|before|after|by|until|since) $/i);
+      const date = (qualifier ? qualifier[0] : "") + raw;
+      return { date: date.startsWith("c. ") ? date : date[0].toUpperCase() + date.slice(1), year, order: calendarYear * 10000 + month * 100 + day };
+    }
+    return null;
   }
+
+  function cardHistoryRows(c) {
+    const plain = s => s.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
+    const sources = cardSources(c);
+    const claims = [];
+    for (const [, body, marks] of (c.abstract || "").matchAll(/([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g)) {
+      const text = plain(body);
+      const nums = Array.from(marks.matchAll(/data-fn="(\d+)"/g), m => +m[1]).filter(n => n > 0 && n <= sources.length);
+      if (!text || !nums.length) continue;
+      // A footnote may be attached to a clause in the middle of a sentence.
+      const prev = claims.at(-1);
+      if (prev && /^[,;:]|^[a-z]/.test(text)) {
+        prev.text += (/^[,;:]/.test(text) ? "" : " ") + text;
+        prev.nums = [...new Set([...prev.nums, ...nums])];
+        if (!prev.date) Object.assign(prev, historyDate(text));
+      } else claims.push({ text, nums, ...historyDate(text) });
+    }
+    const rows = claims.filter(r => r.date);
+    // Keep distinct full dates in the same year. Prefer the actual event
+    // over a bare year and an abbreviated label from the data section.
+    if (rows.length < 5 && c.answerDate) {
+      for (const r of dateLineRowCites(c, c.answerDate)) {
+        if (!r.nums.length) continue;
+        const value = plain(r.value), label = plain(r.label), when = historyDate(value);
+        if (!when || rows.some(row => row.order === when.order || (row.year === when.year && when.order === when.year * 10000))) continue;
+        // A date line with an explicit era can identify an otherwise
+        // ambiguous short year in the cited account (e.g. "in 882").
+        const event = when.year > 0 && when.year < 1000 && / CE$/.test(when.date) &&
+          claims.find(rec => !rec.date && rec.nums.some(n => r.nums.includes(n)) &&
+            new RegExp("\\b(?:in|by|of|from|until|after|before) " + when.year + "\\b").test(rec.text));
+        if (event) {
+          Object.assign(event, when);
+          rows.push(event);
+          continue;
+        }
+        if (/^(date|period|year|when|time|gregorian|julian)$/i.test(label)) {
+          // A full date often repeats the year of the opening sentence.
+          const same = rows.find(row => row.year === when.year && /^(?:\d+)(?: B?CE)?$/.test(row.date));
+          if (same && when.order !== same.order && !/[–—]/.test(when.date)) {
+            Object.assign(same, when, { nums: [...new Set([...same.nums, ...r.nums])] });
+          }
+          continue;
+        }
+        const rest = value.toLowerCase().startsWith(when.date.toLowerCase()) ? value.slice(when.date.length).replace(/^[, ]+/, "") : value;
+        if (label && !rows.some(row => row.year === when.year && row.date.includes(when.date))) {
+          rows.push({ ...when, text: label + (rest ? " — " + rest : ""), nums: r.nums });
+        }
+      }
+    }
+    const unique = rows.filter((row, i) => rows.findIndex(r => r.order === row.order) === i).sort((a, b) => a.order - b.order);
+    if (unique.length >= 2) {
+      // Cover the beginning, middle and end even on cards with many dates.
+      return unique.length <= 5 ? unique : [0, 1, 2, 3, 4].map(i => unique[Math.round(i * (unique.length - 1) / 4)]);
+    }
+    const stages = historyStages(claims, unique[0]);
+    if (stages.length >= 2) return stages;
+    const research = researchHistory(claims, sources);
+    if (!unique.length) return research.length > 1 ? research : stages;
+    // A single event can have a dated account, excavation or study much
+    // later. Explicitly identify it as a publication, keeping its citation.
+    const dated = unique[0];
+    const records = research.filter(r => r.order > Math.floor(dated.order / 10000) && r.text !== dated.text);
+    if (records.length) return [dated, ...records.slice(-2).map(r => ({ ...r, date: "Published in " + r.date }))];
+    return stages;
+  }
+  // Some subjects have only one calendar date, or none at all. Look for
+  // explicit stages in the account, without assigning an inferred year.
+  const HISTORY_STAGES = [
+    ["Background", /^(?:It|This|The \w+) followed |\b(?:in the run-up|in the years before|the year before|the previous year|on the eve of|sowed the seeds|set the stage|led up to|precursor|forerunner)\b/i],
+    ["Origins", /\b(?:origins?|originated|descended from|emerged from|began as|traced? (?:it )?back|grew out of|originally|at first|initially|inherited from|formed (?:in|when|as|from|by|out)|took shape|began in|was born|came into being|was established|was founded)\b/i],
+    ["Early evidence", /\b(?:earliest|oldest|first (?:known|recorded|appeared|attested|mentioned|evidence|traces|accounts?|examples?|written|described))\b/i],
+    ["Early accounts", /\b(?:Aristotle|Plato|Herodotus|Homer|Thucydides|ancient (?:Greeks|writers|sources|tradition|accounts)|early (?:texts|writers|records|sources))\b/],
+    ["Earlier views", /\b(?:once (?:believed|thought|held|regarded|supposed|considered|pictured)|long (?:believed|thought|held|assumed)|used to (?:think|believe)|formerly|traditional (?:account|view|explanation|interpretation))\b/i],
+    ["Fighting", /\b(?:attacked|ambushed|opened fire|struck the column|stormed the|assaulted|launched (?:an?|the) attack|counterattacked|chariots struck)\b/i],
+    ["The next day", /\bthe (?:next|following) day\b/i],
+    ["Outcome", /\b(?:surrendered|capitulated|forced to retreat|forced to withdraw|routed|was defeated|were defeated|freed the .*prisoners|signed (?:an? |the )?(?:peace|treaty)|accepted the terms|relief efforts defeated)\b/i],
+    ["Aftermath", /\b(?:aftermath|within (?:weeks|months|days|years)|resulted in|after the (?:war|battle|defeat)|as a result of the (?:war|battle|defeat))\b/i],
+    ["Development", /\b(?:evolved|became|changed|developed|grew into|changed from|gave rise to|gave way to|took over|spread (?:across|through|from)|gradually|expanded|introduced|was built|was adopted)\b/i],
+    ["Discovery", /\b(?:discovered|uncovered|excavated|identified as|first (?:detected|observed|found|seen|recognised)|came to light|was found)\b/i],
+    ["Later accounts", /\b(?:spoke|wrote|writing|recorded|related|recounted)\b.{0,50}\b(?:years|decades|centuries) later\b/i],
+    ["New evidence", /\b(?:(?:recent|newer|later) (?:work|research|studies|excavations?|evidence|study|finds|observations?|analysis|surveys?)|key evidence|that view has been given up)\b/i],
+    ["Later developments", /\b(?:later|afterwards|subsequently|eventually|over time|soon after|in the following|the next (?:morning|year)|replaced|declined|disappeared|came to an end|outlived)\b/i],
+    ["Legacy", /\b(?:legacy|remembered|commemorated|memorial|influenced|remained|survived|long after|preserved in|lasted until)\b/i],
+    ["Present day", /\b(?:today|now|nowadays|present-day|modern (?:research|scholars|historians|scientists|astronomers|studies|practice|understanding|usage)|at present|to this day)\b/i]
+  ];
+
+  function historyStages(claims, dated) {
+    const rows = new Map();
+    for (const claim of claims) {
+      if (claim.date) continue;
+      const stage = HISTORY_STAGES.findIndex(([, re]) => re.test(claim.text));
+      if (stage < 0 || rows.has(HISTORY_STAGES[stage][0])) continue;
+      const date = HISTORY_STAGES[stage][0];
+      rows.set(date, { ...claim, date, mode: "stage", order: stage });
+    }
+    const selected = [...rows.values()].sort((a, b) => a.order - b.order);
+    if (dated) {
+      const prior = selected.filter(r => r.date === "Background" || r.date === "Origins");
+      const later = selected.filter(r => !prior.includes(r));
+      return [...prior.slice(0, 1), dated, ...later.slice(0, 2)];
+    }
+    return selected.length > 4 ? [...selected.slice(0, 3), selected.at(-1)] : selected;
+  }
+
+  // Publication dates describe the record of research, not the age of a
+  // phenomenon. Use only a work cited for that exact point, never its URL,
+  // access date, page, or a year in its title.
+  function researchHistory(claims, sources) {
+    const rows = [];
+    sources.forEach((source, i) => {
+      const citation = source.split(/https?:|accessed/i)[0].replace(/“[^”]*”|"[^"]*"|<i>.*?<\/i>/g, "");
+      const year = citation.match(/(?:\(|, |\b(?:January|February|March|April|May|June|July|August|September|October|November|December) )((?:1[5-9]|20)\d\d)(?=\)|,|\.|$)/)?.[1];
+      if (!year || rows.some(r => r.date === year)) return;
+      const claim = claims.find(r => r.nums.includes(i + 1) && !rows.some(x => x.text === r.text));
+      if (!claim) return;
+      const title = source.match(/“([^”]+)”/)?.[1] || source.match(/<i>([^<]+)<\/i>/)?.[1];
+      const work = (title || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/[,.]$/, "");
+      const nums = [i + 1, ...claim.nums.filter(n => n !== i + 1)];
+      rows.push({ date: year, text: claim.text, work, nums, order: +year, mode: "research" });
+    });
+    return rows.sort((a, b) => a.order - b.order).slice(0, 4);
+  }
+
+  function cardHistoryHTML(c) {
+    if (!c?.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
+    const history = cardHistoryRows(c);
+    if (!history.length) return "";
+    const research = history.every(row => row.mode === "research");
+    return cardExampleSectionHTML({
+      label: research ? "History of research" : "History",
+      table: {
+        head: research ? ["Published", "What the source documents"] : ["Date or period", "Development"],
+        rows: history.map(({ date, text, nums, work }) => {
+          const title = work && work.length <= 120 && !/\b(?:[bmgk]ya)\b/i.test(work) ? "<i>" + work + "</i><br>" : "";
+          const marks = nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+          return [date, title + text + marks];
+        })
+      }
+    });
+  }
+
   function cardExampleHTML(c) {
     const ex = c && c.example;
-    if (!ex || typeof ex !== "object") return cardComparisonHTML(c);
+    if (!ex || typeof ex !== "object") return cardHistoryHTML(c);
+    if (ex.table?.rows?.length) return cardExampleSectionHTML(ex);
+    return (ex.intro ? cardExampleSectionHTML(ex) : "") + cardHistoryHTML(c);
+  }
+
+  function cardExampleSectionHTML(ex) {
     const t = ex.table && Array.isArray(ex.table.rows) ? ex.table : null;
-    if (!t && !ex.intro) return cardComparisonHTML(c);
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
@@ -53297,17 +53683,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
       /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
       .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
-    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
+    const history = (label === "History" || label === "History of research") && t?.head?.length === 2;
+    let h = '<div class="card-example' + (history ? ' card-history' : '') + '"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
-      h += '<div class="ex-scroll"><table class="ex-table">';
+      h += '<div class="ex-scroll"><table class="ex-table"' + (history ? ' aria-label="' + label + '"' : '') + '>';
       if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      const bodyCell = (x, i) => history && i === 0 ? '<th scope="row">' + cell(x) + '</th>' : "<td" + tv(x) + ">" + cell(x) + "</td>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map(bodyCell).join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
-    return h + "</div>" + (t && t.rows.length ? "" : cardComparisonHTML(c));
+    return h + "</div>";
   }
   /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
      main answer box and the background section, add an 'Overview' section. On the left side it should show one side
@@ -53837,8 +54225,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   /* A LOOK AT ANOTHER CARD WITHOUT LEAVING THIS SESSION. The causal strip has to lead somewhere, and the
      obvious somewhere — routing to a one-card study session — would END the session the reader is in and
-     spend that card's schedule on a click they meant as a glance. So it opens a sheet: the term, its
-     dates, its defining sentence, and a way to study it deliberately if that is what they wanted. */
+     spend that card's schedule on a click they meant as a glance. So it opens a sheet with the term,
+     its defining sentence, and a way to study it deliberately if that is what they wanted. */
   function openCardPeek(id) {
     const c0 = cardById(id);
     if (!c0) return;
@@ -53847,7 +54235,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const c = cardLocalized(c0);
     const term = c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "");
     deckSheet("Card", '<div class="dm-head"><span class="dm-title">' + esc(term) + "</span></div>" +
-      (c.answerDate ? '<div class="cp-dates">' + c.answerDate + "</div>" : "") +
       '<p class="cp-lead">' + cardFirstSentence(c) + "</p>" +
       '<div class="dm-actions"><button type="button" class="btn" data-act="study">Study this card</button>' +
       '<button type="button" class="btn ghost" data-act="close">Close</button></div>',
@@ -54383,7 +54770,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function mountCardBack(inner, c, opts) {
     if (!inner) return;
     const answerCard = c;
-    c = c.dateSource || c;
+    c = c.derivativeSource || c;
     opts = opts || {};
     openLinks(inner);
     /* the "nearby in this collection" rail — a PEEK rather than a route, because a card back is
@@ -60731,6 +61118,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'childish. Use BCE and CE, never BC or AD. Give measurements in metric first\n' +
 'with the imperial in brackets. Write numbers above twenty as numerals. Do\n' +
 'not use parentheses for asides.\n' +
+'Spell out prehistoric dates throughout the card. Write 4.5 billion years ago,\n' +
+'2.6 million years ago or 625.000 years ago.\n' +
 '\n' +
 'Do not invent anything. If you are unsure of a date, a name or a figure,\n' +
 'leave the claim out and tell me about it after the file.\n' +
@@ -60912,7 +61301,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
             ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography, Science or Philosophy collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
+            ${step(3, "Try to remember", "Write your answer, then reveal it. Press and hold a collection or deck on Home to change <b>Answer mode</b> or turn <b>Derivative questions</b> on or off.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
@@ -63734,8 +64123,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { syncSrc: syncSrc, renderMediaSlot: renderMediaSlot, focusField: focusField };
   }
 
+  // The saved value is expanded immediately. Wait for blur to update the visible
+  // field so writing "625 kya" in the middle of a sentence never moves the caret.
+  function wireAdminAges(host) {
+    const fields = ".ces-field, #cesAnswerText, #cesSrcTa, #adminGlossField, #adminGlossTitle, #adminGlossDates, [data-src-for=glossdesc]";
+    const media = "[data-mediafield]:not([data-mediafield=src]), [data-gimgfield]:not([data-gimgfield=src]), [data-gvidfield]:not([data-gvidfield=src])";
+    host.querySelectorAll(fields + ", " + media).forEach(el => {
+      el.addEventListener("blur", () => {
+        const prop = el.dataset.rich ? "innerHTML" : "value";
+        const expanded = window.FolioCardLines.expandDeepTime(el[prop]);
+        if (expanded === el[prop]) return;
+        el[prop] = expanded;
+        el.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+    });
+  }
+  function adminMediaText(field, value) {
+    return field === "src" ? value : window.FolioCardLines.expandDeepTime(value);
+  }
   function adminRenderEditor() {
     const host = document.getElementById("adminEditor"); if (!host) return;
+    // Both editors autosave, including new cards and glossary terms that never go
+    // through the file-save endpoint. Load the shared age formatter before typing.
+    const tab = adminState.tab;
+    if (((tab === "cards" && adminState.card) || (tab === "glossary" && adminState.glossKey)) && !dataReady("cardLines")) {
+      host.innerHTML = '<div class="admin-editor-empty">Loading the editor…</div>';
+      ensureData("cardLines").then(ok => {
+        if (!host.isConnected || adminState.tab !== tab) return;
+        if (ok) adminRenderEditor();
+        else host.innerHTML = '<div class="admin-editor-empty">The editor could not be loaded. Please try again.</div>';
+      });
+      return;
+    }
     /* THE CARD'S HEAVY HALF HAS TO BE HERE BEFORE THE FORM IS DRAWN (see CARD_EXTRA_FIELDS).
        The editor's fields are populated FROM the card, so drawing it before the lazy half lands gives
        an empty background box and an empty citation list — and the editor saves on every keystroke,
@@ -63845,9 +64264,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (tagsI) tagsI.value = glossTags(k).join(", ");
       if (srcI) srcI.value = glossSources(k).join("\n");
       function renderPreview() {
-        const dates = (datesI ? datesI.value : ((window.GLOSSARY_DATES || {})[k] || "")).trim();
-        let desc = fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
-        pvTitle.textContent = (titleI ? titleI.value.trim() : ((window.GLOSSARY_TITLES || {})[k] || "")) || glossKeyTitle(k);
+        const dates = (window.GLOSSARY_DATES[k] || "").trim();
+        let desc = gEn ? window.GLOSSARY[k] : fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
+        pvTitle.textContent = glossTitle(k);
         pvDates.innerHTML = glossDatesHTML(dates); pvDates.style.display = dates ? "" : "none";
         renderGlossDesc(pvDesc, k, desc);
         setupTooltips(pvDesc);   // wire the linked terms so clicking one opens its own glossary popup
@@ -63878,14 +64297,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gImgGate = gImgPanel ? wireMediaSource({
         panel: gImgPanel, attr: "gimgfield", kind: "image",
         get: () => (window.GLOSSARY_IMAGES || {})[k],
-        set: (f, v) => setGlossImageEdit(k, f, v),
+        set: (f, v) => setGlossImageEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("image"); },
       }) : null;
       const gVidGate = gVidPanel ? wireMediaSource({
         panel: gVidPanel, attr: "gvidfield", kind: "video",
         get: () => (window.GLOSSARY_VIDEOS || {})[k],
-        set: (f, v) => setGlossVideoEdit(k, f, v),
+        set: (f, v) => setGlossVideoEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("video"); },
       }) : null;
@@ -63912,6 +64331,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       syncGImgMeta(); syncGVid();
       renderPreview();
       wireRichEditor(host);
+      if (gEn) wireAdminAges(host);
       if (rev) rev.addEventListener("click", () => { revertGloss(k); adminUpdateCount(); adminRenderEditor(); adminRenderList(); });
       const gdel = host.querySelector("#adminGlossDelete");
       if (gdel) gdel.addEventListener("click", () => {
@@ -63968,7 +64388,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const metaRow = isEnLang
       ? '<details class="admin-details"' + (matchMedia("(max-width: 960px)").matches ? "" : " open") + '><summary>Card details <span>Difficulty, dates and answer text</span></summary><div class="ces-meta">' +
           '<label class="ces-m"><span>id</span><input class="af-input af-readonly" type="text" value="' + esc(id) + '" readonly /></label>' +
-          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — overrides the date for ordering, e.g. 200 BCE, 618, 12 kya, 3.3 Mya, 2.5 million BCE, 780,000 years ago. Blank = automatic; type none for no year." /></label>' +
+          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — examples include 200 BCE, 618, 625.000 years ago, 3.3 million years ago and 4.5 billion years ago. Leave blank for automatic ordering or type none for no year." /></label>' +
           /* How obscure the ANSWER TERM is, 1–5 (see cardDifficulty). The select offers the five ratings and
              no "unrated" row: every curated card carries one, add-card.js refuses a new card without one,
              and an editor able to take it away would be a control whose only use is to drop a card out of
@@ -64040,9 +64460,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       getDateCites: isEnLang ? () => dateCitesOf(c) : null,
       setDateCites: isEnLang ? (v) => setCardDateCitesEdit(id, v) : null,
       getImage: () => c.image || null,
-      setImage: (f, v) => setCardImageEdit(id, f, v),
+      setImage: (f, v) => setCardImageEdit(id, f, adminMediaText(f, v)),
       getVideo: () => c.video || null,
-      setVideo: (f, v) => setCardVideoEdit(id, f, v),
+      setVideo: (f, v) => setCardVideoEdit(id, f, adminMediaText(f, v)),
       afterEdit: (f) => {
         adminFlashSaved(); adminUpdateCount();
         if (isEnLang && f === "answer") {
@@ -64057,6 +64477,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       afterImage: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
       afterVideo: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
     });
+    if (isEnLang) wireAdminAges(host);
     const chronoI = host.querySelector("#adminChrono");
     if (chronoI) {
       const ov = (ADMIN_EDITS.chrono && id in ADMIN_EDITS.chrono) ? ADMIN_EDITS.chrono[id] : null;

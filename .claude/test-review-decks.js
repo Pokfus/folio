@@ -484,21 +484,22 @@ const SETTINGS = {
     await home();
     await study("phi-001");
     const philosophy = await terms();
-    check("Philosophy offers four distinct answers by default",
+    check("an existing reader still sees four Philosophy choices",
       new Set(philosophy).size === 4 && philosophy.includes("Philosophy") && !await page.$(".blank-input"));
     await home();
     await hold("phil");
-    check("Philosophy defaults to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    check("Philosophy keeps the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
     await mode.dispatchEvent("click");
     await page.reload();
     await study("phi-001");
     check("Philosophy honours a saved Write setting", !!await page.$(".blank-input") && !await options.count());
     await home();
     await hold("art");
-    check("Visual Art has no answer switch", !await mode.count());
+    check("Visual Art supports derivative questions and answer mode", !!await mode.count() &&
+      await page.getByRole("switch", { name: "Derivative questions" }).count() === 1);
     await page.keyboard.press("Escape");
     await hold("col-8");
-    check("collections default to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    check("collections keep the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
     await mode.dispatchEvent("click");
     check("switching to Write leaves the menu open", await mode.locator(".dm-cyval").textContent() === "Write");
     await page.reload();
@@ -521,7 +522,7 @@ const SETTINGS = {
 
   /* ================= 4. the row's options sheet ================= */
   {
-    // Keep this menu in History. The Data questions row depends on the section.
+    // Keep this menu in History. The Derivative questions row depends on the section.
     const page = await newPage({ ...seeded, active: ["wh-evolution", "wh-neolithic"] });
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
@@ -548,7 +549,7 @@ const SETTINGS = {
        RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Data questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Derivative questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
@@ -1901,7 +1902,7 @@ const SETTINGS = {
 
   /* ================= 22. the session summary, and CRAM (Nov 2026, on request) =================
      A finished session shows what it was: cards reviewed, the share not answered Again, the time, and the
-     cards with the most Agains as links — from in-memory tallies, nothing stored. A CRAM (the deck sheet's
+     cards with the most Agains as links — across visits to the subject today. A CRAM (the deck sheet's
      "Cram") deals the cards already studied in the deck, says "Cram — not scheduled" for the whole run,
      brings an Again back later in the run, takes any other grade out, and WRITES NOTHING: the stored
      record's cards, review log, per-review rows, streak, study time, new-card tally and handoff are
@@ -1955,37 +1956,130 @@ const SETTINGS = {
       JSON.stringify({ graded, wantAcc, sum }));
     const rows = await page.locator(".sc-decks .sc-prog").evaluateAll((els) => els.map((el) =>
       [el.querySelector(".sc-prog-t").textContent, el.querySelector(".sc-prog-gain").textContent]));
-    check("only decks with gains appear beneath the collection, including a learned-only gain",
-      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
+    check("decks studied today appear beneath the collection, including a learned-only gain",
+      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "1 card learned" : "1 new card"])),
       JSON.stringify(rows));
-    const bar = page.locator(".sc-progress > .sc-prog");
-    const distinct = await bar.locator(".sc-prog-gain").evaluate((gain) => {
-      const learned = gain.querySelector(".sc-learn-new");
-      return learned && learned.textContent === "+1 learned" && getComputedStyle(learned).color !== getComputedStyle(gain).color;
+    const progress = page.locator(".sc-progress");
+    const centred = (el) => {
+      const left = el.querySelector(".sc-ring").getBoundingClientRect().left;
+      const right = el.querySelector(".sc-coverage").getBoundingClientRect().right;
+      return Math.abs((left + right) / 2 - document.documentElement.clientWidth / 2) < 1;
+    };
+    check("the ring and subject text are centred together on desktop", await progress.evaluate(centred));
+    const layout = await progress.evaluate((el) => {
+      const tiles = [...el.querySelectorAll(".sc-metrics b")], ring = el.querySelector(".sc-ring");
+      return {
+        counts: tiles.map((tile) => tile.textContent),
+        colours: tiles.map((tile) => getComputedStyle(tile).color),
+        above: tiles.every((tile) => tile.getBoundingClientRect().bottom < ring.getBoundingClientRect().top),
+        share: parseFloat(ring.querySelector("circle + circle").getAttribute("stroke-dasharray")),
+        total: el.querySelector(".sc-coverage strong").textContent,
+      };
     });
-    check("learned and studied gains use different colours in the session summary", distinct);
-    const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
-    check("progress splits learned, first studied and untouched cards without double counting",
-      labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
-      labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
-    const proportional = await bar.locator(".sc-prog-track").evaluate((track) => {
-      const width = track.getBoundingClientRect().width;
-      const parts = [...track.children], total = parts.reduce((sum, el) => sum + Number(el.style.flexGrow), 0);
-      return parts.every((el) => Math.abs(el.getBoundingClientRect().width - width * Number(el.style.flexGrow) / total) < 0.02);
-    });
-    check("even one card takes exactly its share of the progress bar", proportional);
-    const first = bar.locator(".sc-seg.sc-seen-new");
+    check("today's new and learned boxes use distinct colours above the subject ring",
+      layout.above && layout.counts.join() === "2,1" && layout.colours[0] !== layout.colours[1], JSON.stringify(layout));
+    check("the ring counts every studied card once, including today's newly learned card",
+      layout.total === "3" && Math.abs(layout.share - 300 / group.all.length) < 0.0001);
+    const proportional = await progress.locator(".sc-prog").evaluateAll((decks) => decks.every((deck) => {
+      const track = deck.querySelector(".sc-prog-track");
+      const total = Number(deck.querySelector(".sc-prog-n").textContent.split(" of ")[1].replace(/,/g, ""));
+      return track.children.length === 1 && Math.abs(track.firstElementChild.getBoundingClientRect().width -
+        track.getBoundingClientRect().width / total) < 0.02 &&
+        deck.querySelector(".sc-prog-gain").getBoundingClientRect().top > track.getBoundingClientRect().bottom;
+    }));
+    check("each deck has a single proportional bar with today's change below it", proportional);
+    const first = progress.locator(".sc-metrics .sc-new");
     await first.evaluate((el) => el.click());
-    check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied this session · 2 cards");
+    check("a daily count explains what it measures", /first time today/.test(await page.locator(".info-bubble").textContent()));
     await page.keyboard.press("Escape");
     check("Escape closes the progress bubble", await first.getAttribute("aria-expanded") === "false");
+    await progress.locator(".sc-subject").evaluate((el) => el.click());
+    check("the subject ring keeps the full breakdown available on tap",
+      await page.locator(".info-bubble").textContent() === "1 learned · 2 still learning · " + (group.all.length - 3).toLocaleString("en-GB") + " not yet studied");
+    await page.keyboard.press("Escape");
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
-      await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => /keep the chests/i.test(x.textContent)); if (b) b.click(); });
+      await page.evaluate(() => document.querySelectorAll(".ach-pop [data-act=later], .chest-pop [data-act=later]").forEach(b => b.click()));
       await page.waitForTimeout(600);
       await page.screenshot({ path: path.join(SHOT, "session-summary.png") });
     }
+    check("no Keep studying detour when the last subject is finished",
+      !await page.locator("#more").isVisible() && !await page.locator(".sc-next").count());
+
+    // A second visit, with only one additional card available. Keep the first
+    // visit's real grades, including the Again, and a long active reading time.
+    const saved = await page.evaluate(() => JSON.parse(localStorage.folio_v1));
     await page.close();
+    const [extra, old] = group.all.filter((id) => !group.cards.includes(id));
+    delete saved.suspended[extra];
+    const today = saved.cards[group.cards[0]].first;
+    delete saved.cards[group.cards[0]].dayStats;  // older device, only its local review log
+    saved.cards[group.cards[1]].dayStats[2] = 125000;
+    saved.cards[old] = { ...done(), dayStats: [3, 3, 1000000] };
+    saved.active = ["astro", group.id, "egypt", "eg-early", "flags", "bio"];
+    saved.settings = { ...SETTINGS, animations: false, theme: "spark", night: true };
+    saved.orderPicked = Object.fromEntries(saved.active.map((id) => [id, ""]));
+    saved.deckOpts = { flags: { newPerDay: 0 }, astro: { newPerDay: 1 }, egypt: { newPerDay: 1 } };
+    saved.deckDay = { bio: { d: today, skip: true, extra: 0 } };
+    const again = await newPage(saved);
+    await again.setViewportSize({ width: 390, height: 844 });
+    await again.goto(base + "#home");
+    const egypt = again.locator('.active-deck[data-review="egypt"]');
+    const rowLook = (el) => {
+      const css = getComputedStyle(el);
+      return [el.dataset.depth, el.offsetWidth, el.offsetHeight, css.padding, css.borderRadius, css.background,
+        el.querySelector(".dk-ic")?.outerHTML, el.querySelector(".dk-title").textContent,
+        el.querySelector(".dk-counts").innerText, el.querySelector(".dk-prog").dataset.total,
+        el.querySelector(".dk-chev")?.getAttribute("aria-expanded")];
+    };
+    await egypt.waitFor();
+    await again.evaluate(() => document.fonts.ready);
+    const homeLook = await egypt.evaluate(rowLook);
+    await again.locator('.active-deck[data-review="' + group.id + '"]').evaluate((el) => el.click());
+    const answer = async () => {
+      await again.locator("#reveal-btn").evaluate((el) => el.click());
+      await again.locator(".grade.easy").evaluate((el) => el.click());
+      await again.locator(".session-summary").waitFor();
+    };
+    await answer();
+    const day = await again.locator(".ss-stat b").allTextContents();
+    check("the subject totals span visits, including the first miss and uncapped time, excluding yesterday",
+      day[0] === "4" && day[1] === Math.round(100 * graded / (graded + 1)) + "%" && day[2] === "2m" &&
+      await again.locator(".ss-hard a").getAttribute("data-card") === group.cards[0], JSON.stringify(day));
+    check("the earlier learned card and all three introductions appear in today's progress",
+      (await again.locator(".sc-metrics b").allTextContents()).join() === "3,1");
+    check("the ring and subject text are centred together on a phone", await again.locator(".sc-progress").evaluate(centred));
+    check("progress fits on the phone without horizontal scrolling", await again.locator(".sc-progress").evaluate((el) =>
+      el.scrollWidth <= el.clientWidth && [...el.querySelectorAll("button")].every((b) => b.scrollWidth <= b.clientWidth)));
+    check("Continue with uses the same phone row as Home", JSON.stringify(await egypt.evaluate(rowLook)) === JSON.stringify(homeLook));
+    const visibleRows = () => again.locator(".sc-next [data-review]:visible").evaluateAll((els) => els.map(el => el.dataset.review));
+    check("Continue with omits the finished, skipped, spent and folded rows",
+      JSON.stringify(await visibleRows()) === JSON.stringify(["egypt", "astro"]), JSON.stringify(await visibleRows()));
+    const toggle = egypt.locator(".dk-chev");
+    await toggle.evaluate((el) => el.click());
+    check("a collection can be unfolded in Continue with", (await visibleRows()).includes("eg-early"));
+    await toggle.evaluate((el) => el.click());
+    if (SHOT) {
+      await again.evaluate(() => document.querySelectorAll(".ach-pop [data-act=later], .chest-pop [data-act=later]").forEach(b => b.click()));
+      await again.locator(".sc-next").scrollIntoViewIfNeeded();
+      await again.locator("#toast.show").waitFor({ state: "hidden" });
+      await again.screenshot({ path: path.join(SHOT, "complete-phone.png") });
+    }
+    await again.locator("#undoLast").evaluate((el) => el.click());
+    await again.waitForTimeout(500);
+    await answer();
+    check("undo and regrade replace the last answer in today's total",
+      await again.locator(".ss-stat b").nth(1).textContent() === day[1]);
+    const advance = async () => {
+      await again.locator("#more").evaluate((el) => el.click());
+      await again.locator("#reveal-btn").waitFor({ timeout: 6000 });
+      return again.evaluate(() => JSON.parse(sessionStorage.folio_study_v1).scope.id);
+    };
+    check("Keep studying moves down Home's list, skipping subjects with no work", await advance() === "astro");
+    await answer();
+    check("the new subject starts with its own totals and wraps to the first unfinished subject",
+      (await again.locator(".ss-stat b").allTextContents())[0] === "1" && await advance() === "egypt");
+    await again.close();
 
     // CRAM: three of deckA's cards studied, the rest not
     const probe2 = await newPage({ active: [deckA], settings: SETTINGS, cards: {} });

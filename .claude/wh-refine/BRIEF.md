@@ -116,7 +116,7 @@ old→new, the main correction). Keep your final reply under 150 words.
 ## Current audit standard
 
 **Card creation and audits at all difficulties (2026-12-23).** Apply these rules to every collection, including administrator-edited cards. Earlier protection lists and image pauses are historical. The combined audit in `docs/combined-audit.md` governs conflicts with older instructions.
-- Include a table at every level. Prefer a cited, subject-specific `example.table`. Cards without one automatically compare live facts from related cards.
+- Include a table at every level. Prefer a cited, subject-specific `example.table`. Cards without one show a history of their topic. Check the sequence and write a cited history table if the card lacks enough evidence for the automatic one.
 - Use the strongest identifying clues, including non-date facts in the data section. Keep all dates out of questions.
 - Reconcile dates with other collections, glossary, background, timelines and chronology pins. Use day, month and year whenever supported. Check the previous version before shortening any date. Retain uncertainty and name differing scopes or conventions.
 - For service until death, show accession or the start of service and a single death row. Keep the full period on the timeline. Put age in parentheses after a date and place in a dim continuation row.

@@ -47,7 +47,7 @@ function check(name, ok, extra) {
 const SRC = [
   "Alpha Author, <i>The First Work</i> (Cambridge: Cambridge University Press, 2001), 10-12, https://doi.org/10.1000/first. [Open access]",
   "Beta Author, <i>The Second Work</i> (Oxford: Oxford University Press, 2002), 20, https://doi.org/10.1000/second. [Paywalled]",
-  "Gamma Author, <i>The Third Work</i> (Leiden: Brill, 2003), 30, https://example.org/third?p=1.",
+  "Gamma Author, <i>From 3.2 Mya to 4.2kya</i> (Leiden: Brill, 2003), 30, https://example.org/4.2kya?p=1.",
 ];
 // three markers: one numbered explicitly, one bare (takes the next number in reading order), one pointing
 // past the end of the list (must be dropped rather than rendered)
@@ -281,6 +281,9 @@ async function requireTerm(page) {
     links[0] && links[0].href === "https://doi.org/10.1000/first", links[0] && links[0].href);
   check("the prose around the link survives",
     (await page.locator(".gloss-win .src-item").first().textContent()).includes("Cambridge University Press"));
+  check("age units expand in the title and leave the citation URL intact",
+    (await page.locator(".gloss-win .src-item").last().textContent()).includes("From 3.2 [million years ago] to [4.200 years ago]") &&
+    links[2]?.href === "https://example.org/4.2kya?p=1");
   // the access label: a chip, not bracketed text, and never mistaken for part of the link
   const chips = await page.evaluate(() => [...document.querySelectorAll(".gloss-win .src-item")].map((li) => {
     const c = li.querySelector(".src-access");

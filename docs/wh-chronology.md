@@ -20,9 +20,9 @@ card whose date line does not carry its pinned figures.
 | a year under 1000 | `301 CE`, `c. 668 – 631 BCE` | `301`, `668–631 BC` | `cardYears` reads a bare first-millennium number only through the era |
 | an approximate range | `c. 1750 – 1470 BCE` | `c. 1750 – c. 1470 BCE` | a `c.` inside a range breaks the era's leftward carry |
 | a century | `c. 700 – 600 BCE` | `7th century BCE` | a century alone yields no sort year |
-| millions of years | `c. 3.2 Mya`, `c. 4.2 – 2 Mya` | `3,200,000 years ago` on the line | the compact notation `cardYears` parses; the unit is written once and carries left |
-| thousands of years | `c. 300,000 years ago` or `c. 45,000 BP` (calibrated) | `45 ka`, `45 kyr` | one form per card; `BP` means before 1950 and is used only where the source gives it |
-| a span across the BCE line | `c. 2.6 Mya – 9700 BCE` | | parsed, and reads as the period it is |
+| millions or billions of years | `c. 4.2 – 2 million years ago`, `c. 4.5 billion years ago` | `Mya`, `Bya`, `Gya` | the unit applies to both ends of a range |
+| thousands of years | `c. 300.000 years ago` or `c. 45,000 BP` (calibrated) | `45 kya` | `BP` means before 1950 and is used only where the source gives it |
+| a span across the BCE line | `c. 2.6 million years ago – 9700 BCE` | | each end carries its own unit |
 | a radiocarbon date | the calibrated figure the source gives, as BP or BCE | an uncalibrated figure as if calendar years | say "radiocarbon years" in prose if a source gives only uncalibrated |
 | a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" (X and Y an ancient writer, a museum, a method — never a modern scholar) | one figure chosen silently | the Greece rule |
 | a discovery | a `Found` row only on a fossil, site or find card, after the dates of the thing itself | a discovery year as the card's only date | a discovery year sorts the card into the 20th century |
