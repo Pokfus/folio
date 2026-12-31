@@ -19266,7 +19266,8 @@ window.GLOSSARY = {
 "Ural_ironworks": "",
 "Petrine_cultural_reforms": "",
 "Philosophes": "",
-"Founding_of_Sevastopol_and_Odesa": ""
+"Founding_of_Sevastopol_and_Odesa": "",
+"Assassination_of_Paul_I": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22795,7 +22796,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Andromache_(play)": "c. 425 BCE",
 "Yuri_Dolgorukiy": "c. 1090 – 1157",
 "Ivan_I_of_Moscow": "d. 31 March 1340",
-"Alexander_I_of_Russia": "1777 – 1825",
+"Alexander_I_of_Russia": "12 March 1801 – 19 November 1825",
 "Aurora_University_(Shanghai)": "1903–1952",
 "René_Pleven": "1901 - 1993",
 "Peter_the_Great": "1672–1725",
@@ -24023,15 +24024,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Russian-American_Company": "1799–1867",
 "Alexander_Radishchev": "20 August 1749 – 12 September 1802",
 "Nikolay_Novikov": "27 April 1744 – 31 July 1818",
-"History_of_Freemasonry_in_Russia": "1731–1822",
+"History_of_Freemasonry_in_Russia": "1731 – 1822",
 "Second_Partition_of_Poland": "1793",
-"Paul_I_of_Russia": "1754–1801",
-"Pauline_Laws": "1797",
+"Paul_I_of_Russia": "1754 – 1801",
+"Pauline_Laws": "5 April 1797",
 "Saint_Michael's_Castle": "1797–1801",
-"Private_Committee": "1801 – 1803",
-"Mikhail_Speransky": "1772 – 1839",
-"Ministerial_reform_in_the_Russian_Empire": "1802 – 1811",
-"War_of_the_Third_Coalition": "1805",
+"Private_Committee": "24 June 1801 – November 1803",
+"Mikhail_Speransky": "1 January 1772 – 11 February 1839",
+"Ministerial_reform_in_the_Russian_Empire": "8 September 1802 – 25 June 1811",
+"War_of_the_Third_Coalition": "11 April – 26 December 1805",
 "Battle_of_Austerlitz": "1805",
 "Battle_of_Eylau": "1807",
 "Battle_of_Friedland": "1807",
@@ -28616,7 +28617,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Manifesto_on_the_Freedom_of_the_Nobility": "18 February 1762",
 "Coup_of_1762": "28 June 1762",
 "Philosophes": "18th century",
-"Founding_of_Sevastopol_and_Odesa": "1783 – 1795"
+"Founding_of_Sevastopol_and_Odesa": "1783 – 1795",
+"Assassination_of_Paul_I": "11 March 1801"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42157,7 +42159,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Founding_of_Sevastopol_and_Odesa": ["founding of Sevastopol and Odesa","founding of Sevastopol","founding of Odesa"],
 "Kościuszko_Uprising": ["Kosciuszko Uprising","Kościuszko Insurrection"],
 "Alexander_Radishchev": ["Radishchev","Aleksandr Radishchev"],
-"Nikolay_Novikov": ["Nikolai Novikov","Novikov"]
+"Nikolay_Novikov": ["Nikolai Novikov","Novikov"],
+"Pauline_Laws": ["Pauline Laws","Pauline Law"],
+"Assassination_of_Paul_I": ["assassination of Paul I","murder of Paul I"],
+"Alexander_I_of_Russia": ["Alexander I"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49253,7 +49258,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Suzdal": ["place","city","history","architecture","geography","russia"],
 "Ivan_I_of_Moscow": ["ruler","person","history","politics","russia","moscow"],
 "Dormition_Cathedral,_Moscow": ["building","architecture","religion","history","russia","muscovy","moscow"],
-"Alexander_I_of_Russia": ["ruler","person","history","politics","warfare","russia"],
+"Alexander_I_of_Russia": ["ruler","history","politics","russia","napoleonic wars"],
 "Oblast": ["concept","politics","geography","russia","ukraine"],
 "Khan_(title)": ["title","history","politics","mongol empire","asia"],
 "Continental_climate": ["concept","science","geography","nature","climate"],
@@ -52222,15 +52227,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Russian-American_Company": ["institution","trade","colonialism","history","russia","alaska","fur trade"],
 "Alexander_Radishchev": ["person","writer","philosophy","history","russia","serfdom","enlightenment"],
 "Nikolay_Novikov": ["person","publisher","journalism","history","russia","enlightenment","freemasonry"],
-"History_of_Freemasonry_in_Russia": ["institution","religion","history","russia"],
+"History_of_Freemasonry_in_Russia": ["institution","religion","history","russia","enlightenment"],
 "Second_Partition_of_Poland": ["event","diplomacy","history","russia","poland"],
-"Paul_I_of_Russia": ["ruler","person","history","russia"],
-"Pauline_Laws": ["text","law","history","russia"],
+"Paul_I_of_Russia": ["person","ruler","monarchy","history","russia"],
+"Pauline_Laws": ["text","law","history","russia","monarchy"],
 "Saint_Michael's_Castle": ["building","architecture","history","russia"],
-"Private_Committee": ["institution","politics","history","russia"],
-"Mikhail_Speransky": ["person","politics","law","history","russia"],
-"Ministerial_reform_in_the_Russian_Empire": ["event","politics","law","history","russia"],
-"War_of_the_Third_Coalition": ["war","warfare","history","france","europe"],
+"Private_Committee": ["institution","politics","history","russia","reform"],
+"Mikhail_Speransky": ["person","politics","law","history","russia","reform"],
+"Ministerial_reform_in_the_Russian_Empire": ["event","politics","law","history","russia","reform"],
+"War_of_the_Third_Coalition": ["war","warfare","history","russia","france","napoleonic wars"],
 "Battle_of_Austerlitz": ["battle","warfare","history","france","europe"],
 "Battle_of_Eylau": ["battle","warfare","history","france","europe"],
 "Battle_of_Friedland": ["battle","warfare","history","france","europe"],
@@ -61801,7 +61806,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ural_ironworks": ["industry","technology","serfdom","history","russia"],
 "Petrine_cultural_reforms": ["practice","culture","society","history","russia"],
 "Philosophes": ["people","philosophy","enlightenment","france","history"],
-"Founding_of_Sevastopol_and_Odesa": ["event","cities","history","russia","ukraine","crimea"]
+"Founding_of_Sevastopol_and_Odesa": ["event","cities","history","russia","ukraine","crimea"],
+"Assassination_of_Paul_I": ["event","murder","history","russia","monarchy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
