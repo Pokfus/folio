@@ -980,7 +980,7 @@ Filled batch by batch, from the source each row names.
 | Ujamaa: pamphlet / Arusha Declaration / compulsory villages / Nyerere stepped aside | 1962 / 5 February 1967 / 1973 – 1976 / 1985 CE | Nyerere’s pamphlet; the Declaration (`wh-985`); the party ruled in September 1973 that living in villages was national policy, and the order was to be complete by the end of 1976 |
 | Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989, 10 AM / 3 – 4 June 1989 CE | Brown, chronology; Su; the State Department (`wh-986`); Calhoun and Walder and Gong put the announcement of martial law at midnight on 19 May |
 | Dissolution of the Soviet Union: Lithuania declares independence / referendum / coup attempt / Ukraine votes / Minsk agreement / Gorbachev resigned / declared ended | 11 March 1990 / 17 March 1991 / 19 – 21 August 1991 / 1 December 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | CIA chronology; Siegelbaum; Yekelchyk; the Minsk agreement; Encyclopedia of Ukraine (`wh-987`) |
-| German reunification: election / currency union / unity treaty / Two Plus Four / unified | 18 March 1990 / 1 July 1990 / 31 August 1990 / 12 September 1990 / 3 October 1990 CE | Jaggi; Jarausch and Welsh; Gerbet; the Two Plus Four Treaty (`wh-988`) |
+| German reunification: election / currency union / unity treaty / Two Plus Four signed / unified / Two Plus Four in force | 18 March 1990 / 1 July 1990 / 31 August 1990 / 12 September 1990 / 3 October 1990 / 15 March 1991 CE | Jaggi; Jarausch and Welsh; Frowein; the Two Plus Four Treaty (`wh-988`) |
 | European Union: Maastricht signed / created / United Kingdom left / Bulgaria adopts the euro | 7 February 1992 / 1 November 1993 / 31 January 2020 / 2026 CE | Fiszer; Craig; the European Central Bank (`wh-989`) |
 | Reform and opening up: plenum / zones approved / WTO joined | 18 – 22 December 1978 / 26 August 1980 / 11 December 2001 CE | Cai, Garnaut and Song; the regulations; the WTO (`wh-990`) |
 | Yugoslav Wars: Slovenia and Croatia independent / Srebrenica / Dayton signed / NATO air war / Ohrid agreement | 25 June 1991 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 / 13 August 2001 CE | the tribunal; Crnić-Grotić; the Dayton agreement; Mammadli; Ragaru (`wh-991`) |
@@ -1971,7 +1971,7 @@ wh-984: 9 January 1978; 16 January 1979; 11 February 1979; 1 April 1979
 wh-985: 1962; 5 February 1967; 1985
 wh-986: 15 April 1989; 20 May 1989; 4 June 1989
 wh-987: 21 August 1991; 8 December 1991; 25 December 1991; 26 December 1991
-wh-988: 18 March 1990; 1 July 1990; 12 September 1990; 3 October 1990; 3
+wh-988: 18 March 1990; 1 July 1990; 12 September 1990; 3 October 1990; 15 March 1991
 wh-989: 7 February 1992; 1 November 1993; 31 January 2020; 27; 451
 wh-990: 18 – 22 December 1978; 26 August 1980; 11 December 2001; 800
 wh-991: 25 June 1991; July 1995; 13 August 2001

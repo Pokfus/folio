@@ -28163,7 +28163,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hymn_to_Babylon": "Surviving copies, 7th to 2nd or 1st century BCE",
 "Excavations_at_Nimrud": "Layard began 1845",
 "German_excavations_at_Babylon": "Began 26 March 1899",
-"Excavations_at_Ur": "Joint expedition 1922 – 1934"
+"Excavations_at_Ur": "Joint expedition 1922 – 1934",
+"Dissolution_of_the_Soviet_Union": "1990–1991",
+"European_Union": "1 November 1993"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
