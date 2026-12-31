@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Verden,_Aller": {
+"at": [9.23804, 52.92334],
+"source": "https://www.geonames.org/2817599/verden.html"
+},
 "Gona,_Ethiopia": {
 "at": [40.488, 11.079],
 "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/"
@@ -1042,6 +1046,7 @@
 "Papeete": "city:1159150449",
 "Paphos": "pl:q180918",
 "Paramaribo": "city:1159150597",
+"Pavia": "pl:q6259",
 "Pei_County": "pl:q1361247",
 "Peloponnese": "reg:1730071111",
 "Pelusium": "pl:q1145715",
