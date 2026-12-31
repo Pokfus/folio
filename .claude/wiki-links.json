@@ -2,13 +2,13 @@
  "generated": "2026-12-31T19:20Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12107,
-  "redirect-broader": 1164,
+  "ok": 12113,
+  "redirect-broader": 1159,
   "redirect-variant": 652,
-  "section-redirect": 326,
-  "none": 1860,
+  "section-redirect": 325,
+  "none": 1861,
   "disambig-resolved": 118,
-  "disambiguation": 121,
+  "disambiguation": 120,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -90530,17 +90530,12 @@
    ]
   },
   "in-284": {
-   "answer": "Uttiramerur inscriptions",
+   "answer": "Uttaramerur inscriptions",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Uthiramerur",
-    "Democracy in India",
-    "Tulabhara",
-    "List of Monuments of National Importance in Chennai circle"
-   ]
+   "suggestions": []
   },
   "in-285": {
    "answer": "Devadana",

@@ -2639,7 +2639,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-267` **Tamil bhakti** — search suggests `Bhakti movement`, `Tamils`, `Tamil Nadu`, `Bhakti`, `Bhakti yoga`
 - `in-277` **Chola expedition to the Ganges** — search suggests `Chola Expedition of the Ganges`, `Chola Empire`, `Rajendra I`, `Chola dynasty`, `Arinjaya Chola`
 - `in-282` **Chola administration** — search suggests `Chola Empire`, `Chola dynasty`, `Chola art and architecture`, `Rajendra I`, `Rajaraja I`
-- `in-284` **Uttiramerur inscriptions** — search suggests `Uthiramerur`, `Democracy in India`, `Tulabhara`, `List of Monuments of National Importance in Chennai circle`
+- `in-284` **Uttaramerur inscriptions**
 - `in-285` **Devadana** — search suggests `Chola Empire`, `Boothi Vikramakesari`, `Chikmagalur district`, `Rajendra I`, `Samse`
 - `in-286` **Meykkirti**
 - `in-294` **Ma'bar** — search suggests `Madurai Sultanate`, `Coromandel Coast`, `India–North Korea relations`, `India–South Korea relations`, `Muslim conquests in the Indian subcontinent`

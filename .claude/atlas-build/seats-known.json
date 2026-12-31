@@ -250,6 +250,18 @@
     "why": "the raw row leaves it 312.5 km outside"
    }
   ],
+  "pol:late_pallava|Kanchipuram|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      300,
+      300
+     ]
+    ],
+    "why": "the raw row leaves it 75.8 km outside"
+   }
+  ],
   "pol:liao_dynasty|Kaesong|card": [
    {
     "cause": "source",
