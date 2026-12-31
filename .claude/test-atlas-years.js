@@ -333,7 +333,9 @@ const PRESENT = new Date().getUTCFullYear();
       const here = await A(page, (c) => c.probeAt(c.view.cx, c.view.cy));
       check("Oviedo ground in " + year, here.land && (here.state || null) ===
         (year >= 879 && year <= 909 ? asturias : null), JSON.stringify(here));
-      check("the rail dates " + year + " in CE", await input.inputValue() === year + " CE");
+      const era = await page.evaluate(() => window.FolioEra());
+      const shown = await input.inputValue();
+      check("the rail dates " + year + " in the reader's era", shown === (era === "ad" ? "AD " + year : year + " CE"), shown);
     }
     for (const mode of ["map", "full"]) {
       await A(page, (c, m) => { c.clearSelection(); c.study.setMode(m); }, mode);
