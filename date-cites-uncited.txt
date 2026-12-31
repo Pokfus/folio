@@ -1,0 +1,1874 @@
+card	label	value
+wh-027	Signature tool	the hand axe
+wh-044	Best fossils	Omo I and Omo II
+wh-060	Hallmark	the tang, a stem for hafting
+gr-023	Height	About 78 cm
+gr-040	Height	about 50 cm (20 in)
+gr-044	Height	About 40 cm
+gr-045	Depth on Crete	Mostly 1 to 5 cm in the east
+gr-076	Known at Pylos	about 33 writers
+gr-084	Two classes	ki-ti-me-na and ke-ke-me-na
+gr-088	Weight	about 15 – 18 kg (33 – 40 lb)
+gr-092	Size	about 8 cm high and 10 cm wide
+gr-099	Main dyke	about 22 km long, 30 m wide in places
+gr-106	Likely centre	Troy
+gr-109	Cause	unknown, perhaps war
+gr-111	Newer name	Early Iron Age
+gr-120	Shaping	by hammering, never by casting
+gr-135	Value counted in	oxen
+gr-138	Kept alive by	Poets and their songs
+gr-145	Letters	22, all of them consonants
+gr-150	Port in Syria	Al Mina
+gr-153	Often grouped	With Thessalian and Boeotian speech, now disputed
+gr-155	Ancient date	80 years after the fall of Troy
+gr-157	Shared word	‘kas’ for ‘and’, not ‘kai’
+gr-176	Used for	councils, public offices and armies
+gr-180	Load	perhaps 18–22 kg (40–49 lb), once put far higher
+gr-182	Width	Mostly 88 – 95 cm (35 – 37 in)
+gr-182	Weight	About 6 – 9 kg (13 – 20 lb)
+gr-185	Height	About 26 cm (10 in)
+gr-204	Literal meaning	‘Away from home’
+rm-035	Grew from	c. 900 BCE
+gr-247	Age and term	Over 60, serving for life
+gr-250	Meant to teach	Obedience, endurance and victory
+wh-121	Ancestor	the grey wolf
+wh-127	Spread	widely after the last Ice Age
+gr-251	Each mess	About 15 men of different ages
+gr-255	Age of service	20 to 59
+gr-266	Death in story	At Pisa, from joy at his son’s victory
+gr-287	Not granted	A new division of the land
+wh-182	Title	king of Uruk
+wh-194	Base	60, with no zero
+geo-001	Ceded by Mexico	treaty of 2 February 1848
+geo-001	Admitted as	31st state
+geo-002	Admitted as	28th state
+geo-003	Territory	created 30 March 1822
+geo-004	Colony	chartered 8 July 1663
+geo-004	Admitted as	13th state
+cnh-010	Great flood	Gun fights it for 9 years and fails
+cnh-011	Chosen by	Yao, who passed over his own son
+cnh-014	Famous deed	shot down nine of the ten suns
+cnh-024	Crown worn by	Ming empresses
+gr-345	Corinthian	c. 700 – 600 BCE, earliest known
+gr-345	Number	about 30
+gr-350	Word ‘lyric’	c. 200 – 100 BCE, first attested
+rm-060	Reign	37 years, as first king, by tradition
+wh-223	Faith	one sun god, the Aten
+wh-235	Bricks	usually twice as long as they were wide
+wh-249	Achievement	led troops into battle
+ps-028	Birth	22 April 1724 Königsberg, Prussia
+ps-028	Foundations	1786 (age 61–62)
+ps-028	Death	12 February 1804 (age 79) Königsberg, Prussia
+ps-034	Birth	31 August 1821 Potsdam, Brandenburg
+ps-034	Death	8 September 1894 (age 73) Charlottenburg, Prussia
+ps-036	Birth	24 June 1795 Wittenberg, Saxony
+ps-036	Touch measured	1829
+ps-036	Death	26 January 1878 (age 82) Leipzig, Saxony
+ps-037	Psychophysics	1860 (age 58–59)
+ps-037	Death	18 November 1887 (age 86) Leipzig, Saxony
+ps-038	Birth	12 February 1809 Shrewsbury, Shropshire
+ps-038	Beagle voyage	1831 – 1836
+ps-038	Descent of Man	1871 (age 61–62)
+ps-038	Death	19 April 1882 (age 73) Downe, Kent
+ps-039	Birth	27 April 1820 Derby, Derbyshire
+ps-039	Death	8 December 1903 (age 83) Brighton, Sussex
+ps-040	Birth	16 February 1822 Birmingham, England
+ps-040	Death	17 January 1911 (age 88) Haslemere, Surrey
+ps-041	Tested	1901
+ps-042	Army testing	1917–19
+ps-043	Birth	29 July 1817 Stuttgart, Württemberg
+ps-043	Death	26 October 1868 (age 51) Berlin, Prussia
+ps-044	Mesmer	1734–1815
+ps-045	Asylum era	early 1800s – 1890
+ps-046	Birth	16 August 1832 Neckarau, Baden
+ps-046	Death	31 August 1920 (age 88) Großbothen, Saxony
+ps-048	Titchener	1867–1927
+ps-048	Manifesto	1898
+ps-048	Reply to Watson	1914
+ps-049	Birth	11 January 1867 Chichester, England
+ps-050	Würzburg work	from 1901
+ps-050	Titchener's reply	1909
+gw-010	Eritrea leaves	1993
+gw-011	Constitution	5 February 1917
+gw-507	Survey	c. 1890 – 1900
+gw-510	Court moved	from Entotto, c. 1892
+gw-019	Basic Law	1949
+gw-025	Constitution	1947
+gw-517	Throne secured	1795
+gw-518	Constitution	1982, revised 2017
+gw-034	Mandate ends	1932
+gw-751	Commonwealth	1961
+gw-752	Constitution	1996
+gw-527	Constitution	2008, revised 2015
+gw-529	Palaces built	1395 – 1405
+gw-532	Fortress	c. 800 – 900 CE
+gw-533	Roman bishopric	c. 400 – 500 CE
+gw-533	Arab town	founded c. 900 – 1000 CE
+gw-088	Federation ends	31 December 1992
+gw-090	Constitution	1976
+gw-093	Schengen	since 25 March 2001
+gw-540	Possession taken	1575
+gw-541	Growth begins	c. 500 – 550 CE
+gw-541	Magdeburg law	c. 1490 – 1500
+cnh-049	Main shapes	Bi discs and cong tubes
+cnh-059	Now judged	a forgery from long after the Xia
+cnh-064	Vessel types	Jue, jia, he and ding
+cnh-068	Overthrew	Jie, last king of the Xia
+cnh-072	Read by	the king, above all
+cnh-076	King’s title	Wang; also ‘I, the one man’
+cnh-093	Week	ten days, called a xun
+geo-005	Territory	created 24 August 1912
+geo-006	Territory	created 30 April 1900
+geo-007	Territory	created 11 January 1805
+geo-007	Admitted as	26th state
+geo-008	Territory	created 26 March 1804
+geo-008	Admitted as	18th state
+geo-009	Colony	chartered 3 April 1639
+geo-009	Admitted as	23rd state
+geo-010	Territory	created 2 May 1890
+geo-011	Colony	granted 12 March 1664
+geo-011	Statehood	26 July 1788
+geo-011	Admitted as	11th state
+geo-012	Territory	created 3 March 1863
+geo-012	Admitted as	43rd state
+geo-012	Women voting	4th state to allow it
+geo-013	Admitted as	35th state
+geo-014	Colony	chartered 20 June 1632
+geo-014	Admitted as	7th state
+geo-015	Territory	created 2 March 1861
+geo-015	Admitted as	36th state
+geo-015	Comstock Lode	silver rush from 1859
+geo-016	Admitted as	45th state
+geo-017	Territory	created 3 March 1849
+geo-017	Admitted as	32nd state
+geo-018	Colony	granted 24 June 1664
+geo-018	Admitted as	3rd state
+geo-019	Colony	chartered 4 March 1629
+geo-019	Admitted as	6th state
+geo-020	Territory	Northwest, 13 July 1787
+geo-021	Territory	created 3 February 1809
+geo-021	Admitted as	21st state
+geo-022	Colony	chartered 10 April 1606
+geo-023	Territory	created 2 March 1853
+geo-023	Admitted as	42nd state
+geo-024	Territory	created 14 August 1848
+geo-024	Admitted as	33rd state
+geo-025	Territory	created 24 February 1863
+geo-025	Admitted as	48th state
+geo-026	Territory	created 9 September 1850
+geo-026	Admitted as	47th state
+geo-523	Pioneer Capitol	in use from 1856
+geo-027	Statehood	2 January 1788
+geo-027	Admitted as	4th state
+geo-027	Savannah settled	1733
+geo-524	Kay mill	built 1896
+geo-028	Colony	chartered 24 March 1663
+geo-028	Admitted as	8th state
+geo-525	Canal dug	1868
+geo-029	Colony	chartered 24 March 1663
+geo-029	Statehood	21 November 1789
+geo-029	Admitted as	12th state
+geo-030	Statehood	12 December 1787
+geo-030	Admitted as	2nd state
+geo-031	Admitted as	30th state
+geo-032	Territory	created 7 May 1800
+geo-033	Virginia county	created 31 December 1776
+geo-034	Territory	created 26 May 1790
+geo-035	Admitted as	24th state
+geo-036	Territory	created 2 March 1819
+geo-038	Territory	created 7 April 1798
+geo-039	Colony	charter of 28 October 1701
+geo-039	Admitted as	1st state
+geo-040	Colony	chartered 23 April 1662
+geo-040	Admitted as	5th state
+geo-041	Colony	royal commission 18 September 1679
+geo-041	Admitted as	9th state
+geo-540	Hooker arrived	1633
+geo-044	Territory	created 25 July 1868
+geo-541	Concord wagon	first built 1813
+geo-045	Territory	created 28 February 1861
+geo-048	Territory	created 2 March 1861
+geo-049	Admitted as	39th state
+geo-050	Territory	created 12 June 1838
+geo-050	Admitted as	29th state
+geo-547	Goodhue dies	April 1924
+gw-105	Constitution	2008
+gw-114	Constitution	1963
+gw-131	Constitution	1995
+gw-139	Constitution	1992
+gw-142	Constitution	1996
+gw-143	Constitution	1991
+gw-145	Constitution	1994
+gw-146	Constitution	1998
+gw-147	Constitution	1993
+gw-148	Constitution	1984
+gw-150	Constitution	1991
+gw-154	Constitution	2002
+gw-157	Constitution	1976
+gw-161	Constitution	1992
+gw-164	Constitution	1980
+gw-167	WTO member	1 January 1995
+gw-168	Constitution	1868
+gw-169	Constitution	1987
+gw-170	Constitution	2007
+gw-174	Constitution	1980
+gw-189	Constitution	1993
+gw-190	Constitution	1973
+gw-191	Trust Territory	from 1947
+gw-191	Constitution	1978
+gw-209	Trusteeship	ended 22 December 1990
+gw-211	Sovereignty	1806
+gw-211	Constitution	1921
+gw-231	Annexed to NZ	1901
+gw-232	Lateran Treaty	11 February 1929
+gr-359	Home	Teos, in Ionia
+gr-369	Picture of earth	flat, resting on air
+gr-383	Siege	14 days
+gr-389	Units	built on 10s, 100s, 1,000s and 10,000s
+wh-297	Famed for	gold, and reputedly the first coins
+wh-316	Kings	two at once, ruling for life
+wh-366	Emperor	from 13 October 54 CE
+wh-367	Emperor	from 28 January 98 CE
+wh-397	Famous leaders	Duke Huan of Qi and Duke Wen of Jin
+wh-398	Seven strongest	Qin, Chu, Qi, Yan, Han, Zhao, Wei
+wh-414	States	Wei, Shu Han and Wu
+wh-422	Location	disputed, perhaps the Horn of Africa
+wh-432	The Lanzón	more than 4 m high
+wh-435	Tallest mounds	26 m high
+wh-455	Liturgy	in Ge’ez
+wh-466	First named	c. 1500 – 1400 BCE, in an Egyptian text
+wh-471	Arabic name	Bayt al-Ḥikma
+gc-001	Zones opened	1980
+gc-501	Second Opium War	1857–1858
+gc-002	To Japan	1919
+gc-003	Shang capital	c. 1509 – 1315 BCE
+gc-003	Northern Song	960 – 1127 CE
+gc-005	Sanxingdui	c. 1600 – 1100 BCE
+gc-503	Shang capital	c. 1509 – 1315 BCE
+gc-008	Liangzhu	5300 – 4300 BP
+gc-008	Southern Song	1127 – 1280 CE
+gc-009	Five Dynasties	907 – 960 CE
+gc-009	Taiping	1853
+gc-010	Heritage listing	from 1961
+gc-507	Tang kilns	620 – 907 CE
+gc-011	Lingqu Canal	Qin, over 2,200 years ago
+gc-508	Liangzhu	5300 – 4500 BP
+gc-508	Song capital	1127 – 1280 CE
+gc-012	Baiyangcun	c. 2650 – 1690 BCE
+gc-013	Xianrendong	c. 19,780 – 8,575 BP
+gc-014	Hongshan	c. 4500 – 3000 BCE
+gc-015	Min kingdom	907 – 960 CE
+gc-016	Zhaoxiang wall	from 272 BCE
+gc-016	Tang Chang'an	618 – 907 CE
+gc-017	FAST first light	2016
+gc-514	Manchu rise	1618 – 1627
+gc-517	Dasongshan tombs	206 BCE – 1644 CE
+gc-522	Built-up growth	2000 – 2020
+gc-025	Erdaojingzi	3700 – 3330 BP
+gc-524	Industry rebuilt	1946 – 1957
+gc-029	Hui here from	Tang, 618 CE
+rm-147	Duties	army service and the war tax
+rm-156	Result	Roman victory
+rm-181	Name	means ‘new city’
+rm-203	Result	Carthaginian victory
+rm-250	Death	c. 165 BCE or later, held at Alba
+rm-282	Allotments	selling them forbidden
+rm-287	Badge	gold ring that marked rank
+gw-542	Beginnings	c. 1290 – 1310
+gw-544	Chinese town	c. 1870 – 1875
+gw-544	Railway to Klang	from 1884
+gw-544	Constitution	1957, revised 2025
+gw-545	Basic Law	1992, revised 2013
+gw-546	Constitution	2004, revised 2007
+gw-549	Rose to primacy	c. 1796 – 1896
+gw-549	Rebuilt in brick	by 1896
+gw-550	Lakes laid out	c. 1970 – 1980
+gw-553	Caravalleda	1568
+gw-559	Naba Oubri	c. 1350
+gw-565	Rain records	1961 – 1990
+gw-566	Rain and heat	1981 – 2010
+gw-567	Constitution	1991, revised 2003
+gw-567	Rain and heat	1981 – 2010
+gw-568	Rain records	1963 – 1990
+gw-569	Constitution	2001, revised 2016
+gw-569	Rain records	1981 – 2010
+gw-570	Constitution	1985, revised 1993
+gw-571	Rain and heat	1981 – 2010
+gw-573	And elsewhere	20 days
+gw-762	Independence	1 July 1962
+gw-762	UN member	18 September 1962
+gw-580	Basin study	2013
+gw-584	Sprawl mapped	1990 – 2022
+gw-591	Rain and heat	1961 – 1990
+gw-632	Aerosols tracked	2001 – 2018
+gw-632	Belt mapped	2026
+gw-639	Heat modelled	to 2100
+gw-645	Green space read	2018
+gw-634	Estuary modelled	2023
+gw-634	Record sent	2001
+gw-664	Rain and heat	1961 – 1990
+gw-665	Military rule	to 31 March 1946
+gw-672	Rain and heat	1961 – 1990
+gw-682	City counted	2018
+gw-687	City counted	2018
+gw-691	Constitution	1978, amended to 1990
+gw-692	Country status	1986
+gw-694	Constitution	1875, amended to 2025
+gw-702	Constitution	1978, amended to 2014
+gw-707	Sanctuary	April 1986
+gw-707	Expanded	September 2012
+gw-708	Museum opened	1990
+gw-715	Rainfall record	1954–2000
+gw-720	Constitution	1981
+gw-728	Plymouth left	1997
+gw-731	First landing	1774
+gw-502	Axis laid out	c. 1200 – 1300
+gw-502	Axis reshaped	c. 1500 – 1600
+gw-502	Duty rooms	c. 1750
+gw-511	Sinking surveyed	from 1891
+gw-754	Independence	1957
+gw-756	Commonwealth	1948
+gw-757	UN member	24 October 1945
+gw-757	Country area	756,102 km²
+gw-757	Great quakes	1730, 1822, 1906, 2010
+gw-759	Sovereignty	1 August 1960
+gw-759	UN member	20 September 1960
+gw-760	Independence	6 August 1825
+gw-760	UN member	14 November 1945
+gw-761	Independence	6 September 1968
+gw-761	UN member	24 September 1968
+gw-761	Constitution	4 October 2004
+gw-761	Renamed	Eswatini, 2018
+gr-406	Spartan reply	No march before the full moon
+gr-407	Height	c. 9 m (30 ft)
+gr-416	Length	About 2 km, if dug from sea to sea
+gr-446	Relief army	About 55,000 men, by Diodorus’ figure
+gr-449	Dedicated to	Zeus
+gr-499	Number	92: 14 at each end, 32 each side
+bio-092	Stated	by 1840
+ww2-001	Casualties	c. 60,000,000 – 75,000,000 dead
+ww2-002	Guns silent	11 a.m. the same day
+ww2-002	Ran for	30 days, renewable
+ww2-007	Created	28 June 1919, Treaty of Versailles
+ww2-008	Poland	69% of its people Polish, 1921
+ww2-011	Covenant	article 22, signed 28 June 1919
+ww2-011	Classes	3, lettered A, B and C
+ww2-012	Members	63 in all, at most 60 at once
+ww2-013	Birth	12 May 1850 Boston, Massachusetts
+ww2-013	Senator	4 March 1893 – 9 November 1924
+ww2-013	Death	9 November 1924 (age 74) Cambridge, Massachusetts
+ww2-015	Governments	16 in 14 years
+ww2-020	Replaced	1930, by the Young Plan
+ww2-036	Doctrine	published 1932 under Mussolini’s name
+ww2-046	Trial	Munich, 1924
+ww2-050	In the book	1925 – 1926
+ww2-050	Acted on	from 1939
+ww2-053	Basis	Article 48 of the constitution
+ww2-070	Countries	32 represented
+ww2-074	Barmen declaration	1934
+ww2-076	Birth	22 January 1877 Tingleff, Schleswig
+ww2-076	Death	3 June 1970 (age 93) Munich, West Germany
+ww2-077	Deadline	4 years, to 1940
+ww2-080	Youth service	compulsory from 1936
+ww2-080	Munich leaflets	1942 to 1943
+ww2-081	Diet opened	1890
+ww2-087	Reported by	Lytton Commission, 1932
+ww2-088	Formed	1919
+ww2-089	Regent	Puyi
+ww2-089	Ended	1945
+ww2-099	Ended	1941
+ww2-096	Troops	16 million+ Chinese, 4.1 million Japanese and allied
+ww2-096	Result	Allied victory
+ww2-097	Troops	c. 700,000 Chinese, c. 300,000 Japanese
+ko-002	Coastline	8,640 km
+ko-002	Islands	3,579
+ko-010	Founding	18 BCE, by Baekje
+ko-010	Population	over 10 million
+ko-011	Founding	1122 BCE, by legend
+ko-019	Size	0.188 km²
+ko-021	Ends	c. 10,000 BCE
+ko-023	Villages from	c. 4000 BCE
+ko-025	In use	c. 4000 BCE onwards
+ko-031	Site in use	c. 1500 – 300 BCE
+ko-033	Built	c. 1000 – 400 BCE
+ko-034	Dolmens built	c. 1000 – 400 BCE
+ko-040	Proposed span	c. 4000 – 500 BCE
+ko-039	In use	c. 6000 – 1500 BCE
+ko-041	Carved	c. 3500 – 1000 BCE
+ko-043	Han frontier	2nd century BCE
+ko-049	Chosŏn account	chapter 115
+ko-049	Events covered	195 – 108 BCE
+ko-050	Han border	early 2nd century BCE
+ko-052	Ascribed to	Chosŏn, before 108 BCE
+ko-052	Articles surviving	3 of 8
+ko-053	Line said to end	c. 193 BCE
+ko-056	Destroyed by Qin	222 BCE
+ko-057	Circulating	c. 400 – 100 BCE
+ko-057	Reaching Korea	by the 3rd century BCE
+ko-058	Birth	156 BCE Chang'an, Han China
+ko-058	Reigned	9 March 141 BCE – 29 March 87 BCE
+ko-058	Death	29 March 87 BCE (age 68–69) Chang'an, Han China
+ko-059	Capital of	Wiman Joseon, c. 195 – 108 BCE
+ko-059	Fell	108 BCE
+ko-061		by Na Ch'ŏl
+ko-063	In use	c. 400 – 100 BCE
+ko-064	First recorded	c. 200 BCE
+ko-066	Into Lelang	c. 100 BCE
+ko-068	Period	c. 300 BCE – 300 CE
+ko-070	Compiled	c. 200 – 300 CE
+ko-073	Lelang tombs	108 BCE – 314 CE
+ko-073	Tomb 364 dug	early 1990s
+ko-074	In Korean tombs	c. 100 BCE – 300 CE made in Han workshops, traded through Lelang
+ko-075	Register published	2006
+ko-076	Reigned	September 300 CE – February 331 CE
+ko-076	Death	February 331 CE Gungnae, Goguryeo
+ko-083	In tomb murals	357 CE and 408 CE Anak tomb 3 and the Deokheung-ri tomb
+ko-084	Iron reaches the south	c. 300 – 200 BCE
+ko-084	Traded as currency	c. 200 – 300 CE
+ko-085	In use	c. 100 BCE – 500 CE
+ko-085	Gyeongju mounds	356 – 514 CE
+ko-089	Compiled	c. 200 – 300 CE its 30th chapter carries the Korean accounts
+ko-093	In Tang China	after 660 CE hundreds excavated, cut for Korean exiles and their heirs
+ko-097	In the records	c. 200 – 300 CE
+jp-002	Cut off	c. 20,000 – 15,000 years ago
+jp-005	Phases	6
+jp-006	Earliest	c. 13,000 BCE
+jp-006	In use for	c. 10,000 years
+jp-008	Phase	1 of 6
+jp-009	Earliest	c. 14,000 years ago
+jp-011	Span	c. 13,000 – 400 BCE
+jp-013	Chestnut use	from c. 13,000 BCE
+jp-017	Made through	c. 13,000 – 400 BCE
+jp-019	Kawaji remains	4,520 – 2,270 BP
+jp-025	Yayoi influx	from c. 2,300 years ago
+jp-025	Mainland average	about 12%
+jp-029	Conditions set	4
+jp-032	Reaches Kyushu	c. 900 – 800 BCE
+jp-033	Crossing	from c. 900 BCE
+jp-033	Yayoi span	c. 800 BCE – 200 CE
+jp-034	Itazuke style	c. 600 – 400 BCE
+jp-034	Period span	c. 800 BCE – 250 CE
+jp-036	Made during	c. 300 BCE – 300 CE
+jp-036	Yayoi span	c. 800 BCE – 300 CE
+jp-037	Yayoi span	c. 300 BCE – 300 CE
+jp-037	Largest example	late Yayoi, 1 – 300 CE
+jp-038	Settlement	c. 300 BCE – 300 CE
+jp-039	Emerges	c. 200 – 1 BCE
+jp-040	Yayoi span	c. 800 BCE – 250 CE
+jp-043	Compiled	3rd century CE
+jp-044	Recorded	238 – 248 CE
+jp-045	Birth	c. 169 – 170 CE Yamatai, Japan
+jp-046	Text describes	238 – 248 CE
+jp-047	Span	c. 250 – 600 CE
+jp-047	Mozu-Furuichi tombs	c. 250 – 600 CE
+jp-048	Built	c. 250 – 600 CE
+jp-049	Mozu group built	c. 350 – 525 CE
+jp-050	Made	Mid-3rd to 6th century CE
+jp-050	Kofun period	c. 250 – 600 CE
+jp-051	Era	c. 250 – 600 CE
+jp-051	Largest tombs	c. 400 – 500 CE
+jp-052	Attested from	c. 400 CE
+jp-053	Explains	c. 400 – 500 CE
+jp-054	Kingdom	to 660 CE
+jp-055	Chiefly	c. 400 – 700 CE
+jp-056	Adopted	c. 400 – 500 CE
+jp-058	Formed	c. 400 – 600 CE
+jp-059	Era	c. 550 – 710 CE
+jp-061	First temple	588 – 596 CE
+jp-065	Birth	7 February 574 CE
+jp-067	Pagoda height	32.45 m (106 ft)
+jp-069	Died aged	75
+jp-070	Era name	Taika, from 645 CE
+jp-075	Codified	701 CE
+jp-077	Established	c. 700 CE
+jp-082	Birth	645 CE
+jp-082	Death	13 January 703 CE (age 57–58) Fujiwara-kyō, Yamato
+jp-084	Known works	606 – 623 CE
+jp-084	Rewarded	606 CE
+jp-085	First missions	c. 630 CE
+jp-085	In the chronicle	to 669 CE
+jp-087	Population	c. 50,000 – 100,000
+jp-088	Founding	582 CE, as the Sui capital Daxing
+jp-088	Peak	c. 750 CE
+jp-088	Population	c. 800,000 – 1,000,000
+jp-089	Birth	22 September 701 CE
+jp-089	Death	4 June 756 CE (age 54) Nara, Yamato
+jp-090	Hall rebuilt	finished 1709
+jp-090	Hall size	57 × 50 m (187 × 164 ft)
+jp-094	Birth	668 CE Ōtori, Kawachi
+jp-094	Death	749 CE (age 80–81)
+jp-095	Birth	688 CE Yangzhou, Tang China
+jp-095	Death	763 CE (age 74–75) Tōshōdai-ji, Nara
+jp-096	Size	33 × 9.3 m (108 × 31 ft)
+jp-096	Height	14 m (46 ft)
+jp-097	Deposited	756 CE
+jp-099	Books	30, of an original 31
+jp-100	Chronicle	720 CE
+cnh-102	Death	in a fire after his defeat, by later accounts
+cnh-103	Victor	King Wu of Zhou
+cnh-103	Defeated king	Di Xin
+cnh-105	Main charge	the last king’s drinking and loose living
+cnh-106	Last king	Di Xin, painted as a drunken tyrant
+cnh-107	Main subject	the royal family’s divinations
+cnh-114	Own name	Ji Fa, son of King Wen
+cnh-120	Best known	Lu, Qi, Yan and Wey
+cnh-134	Ended with	King Li’s death and King Xuan’s accession
+cnh-150	Sides	Jin, Qi, Qin, Song against Chu, Chen, Cai
+cnh-160	Oath tablets	c. 500 – 400 BCE at Houma and Wenxian
+cnh-162	New states	Han, Wei and Zhao
+cnh-163	Main states	Qin, Chu, Qi, Yan, Han, Zhao and Wei
+cnh-164	Members	Qin, Chu, Qi, Yan, Han, Zhao and Wei
+cnh-164	Leading power	First Wei, then Qi, then Qin
+cnh-169	Aim	More grain and more willing soldiers
+cnh-180	Sides	Qi, coming to the aid of Han, against Wei
+cnh-181	Sides	Qin under Bai Qi, Zhao under Zhao Kuo
+cnh-187	Oldest full text	In Wang Yi’s edition, c. 100 – 200 CE
+cnh-188	Order of defeat	Han, Zhao, Wei, Chu, Yan and Qi
+cnh-193	Conquered	Han, Zhao, Wei, Chu, Yan and Qi
+us-043	Causes	Epidemics, war, enslavement and famine
+us-087	Held in trust	For 25 years
+us-093	Army dead	25
+us-094	Number	About 20, though lists differ
+gr-525	Outcome	No clear winner, both sides set up trophies
+gr-528	Last envoys	Rhamphias, Melesippus and Agesander
+gr-545	Planned length	50 years
+gr-562	Aim	Raids, desertions and lost income
+gr-588	Tribal contest	Choruses of men and of boys
+gr-589	Size	12, later 15, as the Suda says
+gr-597	Ending	Three suicides, one after another
+gr-599	Prize	First
+gr-632	Family	the Asclepiads, physicians of Cos
+gr-634	Written	date and author unknown
+gr-639	Died	Date unknown, reportedly in extreme old age
+gr-646	Height	About 2 m (6 ft 7 in) each
+gr-655	Held	Oil
+gr-685	It asks	What is the best life for a human being?
+gr-687	Nickname	‘The Dog’
+cnh-217	Outcome	Liu Bang slipped away with four men
+cnh-222	Leader	Liu Pi, king of Wu
+cnh-239	First pupils	50, aged 18 or more
+cnh-241	Authors	Sima Tan and his son Sima Qian
+cnh-248	Rule	No sales; large holdings to be shared out
+gr-718	Location	Gaza, Palestine
+gr-740	Birth	Date unknown
+gr-749	Surviving books	1st century BCE to about the 3rd century CE
+rm-310	Start	89 or 88 BCE
+rm-326	Beat Spartacus	71 BCE
+rm-328	Start	73 BCE
+rm-342	Tribune	62 BCE
+wh-503	Tenants owed	work, rent and dues
+ww2-101	Boundary agreed	9 June 1940
+ww2-103	Term	5 years
+ww2-104	Term	10 years
+ww2-105	Paris conference	1919
+ww2-106	Covenant in force	10 January 1920
+ww2-106	Manchuria	1931 – 1933
+ww2-106	Abyssinia	1935 – 1936
+ww2-120	Named	15 men
+ww2-122	Ended	May 1945
+ww2-127	Term	10 years
+ww2-129	Birth	17 July 1876 Białystok, Russian Empire
+ww2-129	Death	31 December 1951 (age 75) Moscow, Soviet Union
+ww2-131	Dominant	1919 – 1941
+ww2-131	Ended	7 December 1941
+ww2-137	Panzer divisions	3 by October 1937
+ww2-138	Death	15 February 1930 (age 60) Rome, Italy
+ww2-151	Districts	4, a fifth added in 1941
+ww2-152	Deported	172, to Sachsenhausen
+ww2-152	Died	17
+ww2-159	Troops	300,000–340,000 Finnish, 425,000–760,000 Soviet
+cnh-260	Main author	Ban Gu
+rm-384	Accession	51 BCE
+wh-573	Region	around Lake Chad
+wh-582	Churches	11 by the usual count
+wh-582	Earlier name	Roha
+wh-617	Ruled by	hereditary chiefs in many places
+wh-765	Prussians join	about 4:30 PM
+wh-775	Main forms	civic and ethnic
+fl-143	Constitution	1991
+fl-169	Constitution	1987
+rm-404	Diameter	c. 87 m
+rm-409	Shown as	a pair of gods
+rm-480	Procurator	70s CE, in several western provinces
+rm-483	Start	85 CE
+rm-488	Peak	under the Severans, such as Geta
+rm-494	Accession	28 January 98 CE
+rm-497	Height	about 38 m in all
+eg-007	Rain inland	at most about 5 mm annually
+fd-143	Constitution	1991
+fd-169	Constitution	1987
+gru-003	Bosporan kings	from 480 BCE
+gru-004	Blockade	1941–1944
+gru-006	Tanais stood	c. 100 – 300 CE
+gru-020	Pugachev’s revolt	1774
+gru-041	Kulikovo	1380
+gru-058	Partly subdued	c. 1300 – 1400
+gru-061	Christianised	c. 1380 – 1400
+gru-062	Chernobyl	1986
+gru-064	Novgorod post	c. 1200 – 1300
+gru-066	Left Novgorod	c. 1300 – 1400
+gru-068	First named	c. 1200 – 1300
+gru-070	Graves described	1735
+gru-073	First kurgans	c. 4500 BCE
+gru-074	Alanian capital	c. 900 – 1200 CE
+gru-512	Zemstvo opened	28 February 1865
+gru-513	Fair moved	1817
+gru-513	Charter	30 December 2005
+gru-516	Settled	1893
+gru-516	Made a city	1903
+gru-540	Colony from	12th century
+gru-541	Passed to Moscow	1500
+gru-544	Rising against the Horde	1284
+gru-553	Fortified line	1630s
+gru-557	Burial mounds	10th century
+gru-558	Fortress line	1640s
+gru-558	Entered by Pugachev	1774
+gru-567	In Hanseatic use	1330s
+gru-525	Earlier fortress	1735
+gru-562	Founded	1564
+gru-563	Fort built	1783
+gr-825	True figure	About 40,000 km, just under 25,000 miles
+gr-833	Home	the island of Ceos
+gr-869	Start	89 BCE Asia Minor
+gr-904	Ruler	Zeus, king of the gods
+gr-914	Beaten by	Zeus, with his thunderbolts
+gr-921	In Homer	A lord, or any fighting man
+gr-922	Worshipped	As both a hero and a god
+gr-923	Reward	Immortality, promised by the gods
+gr-968	Stone columns	From the late 7th century BCE
+gr-977	How it answered	Inspired speech, dreams, lots and signs
+gr-978	Fame spread	Across the Greek world in the 7th century BCE
+gr-982	Holy tree	An oak, where a dove was said to speak
+gr-985	Circuit	Complete by the end of the 6th century BCE
+gr-993	Way of life	No meat, and no animals sacrificed
+art-024	Painted	c. 7300 BCE – 700 CE
+art-025	Modelled	c. 7100 – 6500 BCE
+art-027	Carved	c. 6200 – 5950 BCE
+art-029	Painted	c. 7500 – 5000 BCE
+cnh-267	Buildings	mostly Ming and Qing
+cnh-282	Bases	Jing and Yi provinces
+cnh-300	Members	Ji Kang, Ruan Ji, Liu Ling and four others
+cnh-302	Personal name	Sima Ye
+cnh-304	Chinese name	Wuhu
+cnh-321	Home	Wuxi, now in Jiangsu
+cnh-321	Scrolls	Attributed, mostly later copies
+cnh-322	Founder of	The Liu Song dynasty
+rm-557	Silver	from about 50% to under 5%
+rm-558	Silver	about 5%, up from 2 to 3%
+cnh-340	Years of service	From about 20 to 60
+rm-594	Size	about 21 m high, 26 m wide
+rm-657	First blades	60 – 69 cm (24 – 27 in) long
+rm-644	Per legion	about 60
+rm-675	First bridge	55 BCE, finished in 10 days
+rm-699	Reshaped	18 BCE, by Augustus
+rm-695	Root	vir, ‘man’
+wh-858	Largest groups	Italians and Spaniards
+wh-892	Guns silent	11:00 AM, the same day
+rm-767	Pompey in charge	57 BCE, for 5 years
+rm-778	Tithe-free	two allied and five free cities
+rm-783	Revolt began	17 CE
+rm-784	Pepper papyrus	c. 150 CE, a loan and a cargo list
+rm-789	Lasted	until the holder died
+rm-797	Known ages	12 to 18, mostly 14 to 16
+cnh-353	Leaders	Zhai Rang, then Li Mi
+cnh-358	Official excuse	A plot against the attacker’s life
+cnh-362	Labour due	20 days a year
+cnh-365	Tang general	Li Jing
+cnh-368	Opening hours	Noon until just before dusk
+cnh-381	Proposed by	Yang Yan
+cnh-383	Destroyed by	Yang Yan
+eg-012	Begins	c. 500,000 years ago
+eg-012	Ends	c. 10,000 years ago
+eg-015	Basin	c. 10 by 7 km
+eg-034	Usual size	about 10–35 cm (4–14 in) high
+eg-038	Ancient name	Nubt, ‘Gold Town’
+eg-039	Richest grave	Tomb U-j, with 12 chambers
+eg-040	Twin town	Pe and Dep
+eg-049	Known today	about 20
+eg-059	Predecessor	Aha
+eg-076	Rites	a ritual run, enthronement in two crowns
+eg-077	Egyptian name	šms Ḥr
+eg-087	Number	14
+eg-087	Hull length	about 22 – 25 m
+cnh-457	Kilns active	From the Tang to the Yuan, mostly under the Song
+cnh-469	Survives	Only in fragments
+cnh-494	Commanders	Shi Bi, Gao Xing and Ike Mese
+eg-101	Bend	at c. 47 m, from c. 54° to c. 43°
+eg-113	Name means	‘Wall of the Crow’
+eg-113	Galleries	four groups of long rooms
+eg-117	Tomb	a huge two-stepped mastaba at Giza
+eg-118	Last king	Unas
+eg-128	First king	Teti
+eg-130	Father	Teti
+eg-146	Mother	Ikui, also written Iku
+eg-160	Addressed to	the ‘Lord of All’
+eg-182	Pillars	16, four ringed by 12
+eg-190	Father	Kay
+eg-192	Ancient name	Iken
+eg-200	Kings	about 50 to some 70, many brief
+rm-807	Formal ways	rod, census or will
+rm-816	Size	4 – 5 m long, about 9 m deep
+rm-817	Man’s hem	at about the knee when belted
+rm-824	Kept in	cupboards in the hall of the house
+rm-827	Drawn up	c. 300 – 400 CE
+rm-844	Tubs	mostly 2 or 3, but up to 97 near Rome
+rm-847	Oldest remains	walled fort, c. 400 – 200 BCE
+rm-851	Oldest trace	c. 50 BCE, workshop waste in Jerusalem
+rm-854	Newer form	main hand from c. 300 CE, in small letters
+rm-861	Italian boom	c. 100 – 1 BCE
+rm-863	Early examples	c. 400 – 300 BCE at Olynthus in Greece
+rm-878	Domitian added	gold and purple, soon gone
+rm-880	Restored	32 BCE, by the future Augustus
+rm-901	Number	six at a time
+rm-916	Penalty	a fine, or a pig for a slip
+rm-932	Older words	oino for unum, duonoro for bonorum
+rm-944	Author	unknown
+rm-946	Birth	c. 84 BCE Verona
+rm-952	Masterpiece	the Odes
+rm-962	Written	c. 60 – 70 CE, as most scholars think
+rm-971	Frieze	breadmaking, from grinding to weighing
+rm-978	Built	c. 300 – 350 CE, most scholars think
+rm-986	Celebrates	victories over the Parthians in the East
+rm-990	Famous book	on Rome’s aqueducts, c. 98 CE
+cnh-508	Main task	suggesting answers to memorials
+cnh-523	Weight	About 37 g under the Ming and Qing
+cnh-542	Commanders	Dodo attacked, Shi Kefa defended
+cnh-555	Fortune	Vast, though its true size is disputed
+cnh-655	Architect	Qi Kang, for the first design
+cnh-712	Staff	A few on the payroll, many more on fees
+cnh-737	Earlier sets	17 under the Song, 21 under the Ming
+cnh-746	Grew popular	c. 1500 – 1600, from the mid-Ming
+cnh-750	Award rule	Widowed before 30 and still unmarried after 50
+cnh-753	Usual age	About five or six years old
+cnh-755	Early word list	c. 300 – 200 BCE, the Erya
+cnh-759	On the eve	Family dinner and staying up late
+cnh-763	Best water	From mountains, then rivers, then wells
+cnh-769	Pieces	16 a side, of seven kinds
+cnh-774	Older names	Xia and Hua
+cnh-775	Outsiders	Yi, Man, Rong and Di
+cnh-794	Began	Under the Yuan dynasty
+cnh-839	Basic meaning	Road, way or guide
+cnh-844	At its height	c. 400 – 200 BCE
+cnh-848	Yang	Sunlight, the sun, heat, movement
+cnh-863	Chinese name	Gewu
+cnh-924	Members	Two of the Tang, six of the Song
+cnh-935	Author	Liu Xie
+cnh-939	Author	Lu Xun, his first use of that pen name
+cnh-944	Poems	37 or 41, by 26 poets
+cnh-944	Theme	Joy, then the shortness of life
+cnh-950	Grouped	Later, under the Ming
+cnh-951	Painted since	At least c. 300 – 400 CE
+cnh-951	Usual height	23 – 36 cm (9 – 14 in)
+cnh-959	Forerunner	c. 700 – 900 CE, scraped designs on leather armour
+cnh-962	First built	c. 1000 – 1300, by the official claim
+cnh-968	Strings	Four, once of silk, now steel
+cnh-970	New style	1500s, shaped by Wei Liangfu
+cnh-976	Likely began	c. 600 – 700 CE China
+cnh-978	Early warning	c. 800 – 900 CE, in a Daoist book
+cnh-985	Average month	29 43/81 days, about 29.53
+cnh-986	Oldest notes	c. 200 – 300 CE, by Zhao Shuang
+cnh-994	Replaced	Early 1900s, by Jacquard looms
+cnh-999	Compiled	c. 100 – 1 BCE, probably, from older texts
+geo-833	First full	22 June 1980
+cnh-070	Usual length	one sign or a few
+ko-047	First printed	c. 1295 – 1297, at Jinju
+ko-047	Author died	1300
+gc-803	First canal	486 BCE
+gw-901	Uplift began	50 – 40 million years ago as India met Asia
+ww2-193	Ended	August 1944
+ww2-197	Death	9 November 1970 (age 79) Colombey-les-Deux-Églises, France
+ww2-182	Birth	20 September 1872 Paris, France
+ww2-182	Death	18 April 1958 (age 85) Paris, France
+ww2-168	Death	24 January 1965 (age 90)
+ww2-268	Birth	4 October 1895 Sabunçu, Baku
+ww2-268	Death	7 November 1944 (age 49) Sugamo Prison, Tokyo
+ww2-218	Birth	15 June 1892 Thames, New Zealand
+ww2-218	Death	6 February 1975 (age 82) Auckland, New Zealand
+ww2-283	Birth	1 December 1896 Strelkovka, Kaluga Governorate
+ww2-283	Death	18 June 1974 (age 77) Moscow, Soviet Union
+ww2-225	Later raids	8 and 10 April 1941
+ww2-377	Named	1920
+ww2-351	Troops	20,000–49,000 Polish, 13,000–25,000 German
+ww2-306	Surrendered	31 January – 2 February 1943
+ww2-368	Sentenced	1 October 1946 (age 41)
+ww2-323	In print	1926
+ww2-327	Birth	20 May 1881 Tuszów Narodowy, Galicia
+ww2-392	Birth	30 June 1884 Würzburg, Bavaria
+ww2-392	Death	2 April 1972 (age 87) Aschau im Chiemgau, Bavaria
+ww2-382	Birth	2 November 1891 Halberstadt, Prussian Saxony
+ww2-382	Death	17 November 1955 (age 64) Vladimir Central Prison, Vladimir
+ww2-383	Built	1943 – 1944
+ww2-383	Depth	c. 8.5 m (28 ft)
+ww2-386	Birth	4 March 1898 Helmstedt, Brunswick
+ww2-343	Location	Kiev, Ukrainian SSR
+ww2-349	Purges begin	1937
+ww2-466	Pearl Harbor	7 December 1941
+ww2-406	Founding	c. 316 BCE, as Jiangzhou
+ww2-431	Troops	c. 312,300 Chinese, c. 180,000 Japanese
+ww2-433	Birth	15 May 1884 Tokyo, Japan
+ww2-433	Death	2 September 1966 (age 82) Tokyo, Japan
+ww2-440	Birth	4 April 1884 Nagaoka, Niigata
+ww2-425	Birth	19 March 1883 Palatka, Florida
+ww2-425	Death	12 October 1946 (age 63) San Francisco, California
+ww2-454	Location	Hong Kong
+ww2-460	Completed	1936
+ww2-460	Size	c. 5.3 ha (13 acres)
+ww2-471	Last revised	1938
+ww2-473	Birth	26 January 1880 Little Rock, Arkansas
+ww2-473	Death	5 April 1964 (age 84) Washington, D.C.
+ww2-474	Birth	24 February 1885 Fredericksburg, Texas
+ww2-474	Death	20 February 1966 (age 80) San Francisco, California
+ww2-484	Birth	30 December 1884 Kōjimachi, Tokyo
+ww2-484	Death	23 December 1948 (age 63) Sugamo Prison, Tokyo
+ww2-496	Death	1 October 1990 (age 83) March Air Force Base, California
+us-154	Founder	Cecil Calvert, 2nd Lord Baltimore
+us-192	Number	nine before independence
+ps-051	Birth	24 January 1850 Barmen, Prussia
+ps-051	Death	26 February 1909 (age 59) Halle, Germany
+ps-054	Abridged	1892, Briefer Course
+ps-056	Proposed	1884, in Mind
+ps-057	Cannon's book	1929, second edition
+ps-057	Replication	2016
+ps-058	Birth	30 March 1863 Hartford, Connecticut
+ps-058	Death	26 February 1930 (age 66) Newton, Massachusetts
+ps-059	Birth	25 July 1871 New York City
+ps-059	Death	29 October 1939 (age 68) Poughkeepsie, New York
+ps-084	Address given	15 April 1955
+ps-072	Hysteria studies	1895
+ps-072	Clark lectures	1909
+ps-091	PET word study	1988
+ps-099	Illusion study	1963
+ps-099	Many Labs 2	2018
+ps-061	Death	27 February 1936 (age 86) Leningrad, Soviet Union
+ps-064	Titchener's reply	1914
+ps-065	Barger claim	2014
+ps-068	Entered Harvard	1928 (age 23–24)
+ps-069	Main statement	1953
+ps-069	Restated	1974
+ps-076	Birth	26 July 1875 Kesswil, Thurgau
+ps-076	Death	6 June 1961 (age 85) Küsnacht, Zurich
+ps-077	Birth	7 February 1870 Rudolfsheim, Vienna
+ps-077	Human Nature	1927 (age 56–57)
+ps-077	Death	28 May 1937 (age 67) Aberdeen, Scotland
+ps-078	Fromm	1941
+ps-078	Erikson	1950
+ps-080	Birth	9 September 1890 Mogilno, Posen
+ps-080	Topology	1936 (age 45–46)
+ps-080	Death	12 February 1947 (age 56) Newtonville, Massachusetts
+ps-088	Wiener’s book	1948
+ps-089	Results	1957, 38 of 52 theorems
+ps-089	Successor	1959, General Problem Solver
+ps-090	Origins	c. 1956
+phi-019	Described	1955
+phi-052	Grice's defence	1967
+phi-060	Aristotle lived	384 – 322 BCE
+phi-084	First posed	c. 350 BCE
+phi-087	First posed	c. 350 BCE
+phi-093	Program proposed	1921
+phi-096	Stated by Putnam	1971
+phi-100	Wigner lived	1902 – 1995
+ww2-557	Last contracts	April 1944
+ww2-515	Birth	26 February 1903 Nainital, British India
+ww2-519	Birth	6 August 1891 Bishopston, Bristol
+ww2-519	Death	14 December 1970 (age 79) London, England
+ww2-577	Birth	17 November 1887 Kennington, Surrey
+ww2-577	Death	24 March 1976 (age 88) Alton, Hampshire
+ww2-521	Divided	1947
+ww2-527	Birth	23 January 1897 Cuttack, Bengal Presidency
+ww2-531	Birth	13 February 1915 Natmauk, Magwe
+ww2-510	Birth	23 November 1878 Lorain, Ohio
+ww2-510	Death	25 June 1956 (age 77) Kittery, Maine
+us-204	Usual ages	16 to 60
+us-248	Numbered parts	13
+us-262	Length	Less than one hour
+us-264	Ships in all	About 60 to 65
+us-275	Terms of office	1 year, and no more than 4 years in 7
+us-279	Lowest price	$1 an acre
+us-293	Term	4 years
+ps-101	Arnett survey	2008
+ps-121	Hans commission	1904
+ps-186	Gosset lived	1876 – 1937
+ps-200	Helsinki	1964
+ww2-607	Death	5 April 1984 (age 91) Goring-on-Thames, Oxfordshire
+ww2-613	Location	Ruhr, Germany
+ww2-621	Birth	4 February 1883 Hayling Island, Hampshire
+ww2-621	Bishop	11 June 1929 – 3 October 1958
+ww2-621	Death	3 October 1958 (age 75)
+ww2-627	Pacific report	1 July 1946
+ww2-642	Location	East of Caen, Normandy, France
+ww2-643	Location	Caen, Normandy, France
+ww2-650	Location	Zeeland and northern Belgium
+ww2-654	Birth	14 October 1890 Denison, Texas
+ww2-654	Death	28 March 1969 (age 78) Washington, D.C.
+ww2-673	Birth	18 July 1887 Fyresdal, Telemark
+ww2-678	Sentenced	1946 (age 72–73)
+ww2-681	Rebuilding began	1948
+ww2-685	Quisling premier	February 1942
+ww2-687	Budapest	1944 – 1945
+ww2-690	Norway law	1946
+ww2-722	Casualties	c. 314 killed
+ww2-728	Kovner's call	31 December 1941
+ww2-728	In Ringelblum	19 May 1942
+ww2-732	Oyneg Shabes	1940 – 1943
+ww2-756	Liberated	27 January 1945
+ww2-767	Experiments	1939 – 1945
+ww2-780	Head of IV B4	19 December 1939 – 1945
+ww2-798	British trials	1946 – 1948
+ww2-798	Tokyo verdicts	November 1948
+ww2-800	Statutes	1898 and 1929
+ww2-800	Special consignments	1939 – 1945
+ww2-813	Tokyo judgment	1948
+ww2-817	War	1937 – 1945
+ww2-818	Soviet audit	1990
+ww2-859	Floor area	c. 325,000 m² (3.5 million sq ft)
+ww2-963	Pension debate	1986
+ww2-972	Judgment	1 October 1946
+ww2-978	Quisling sentenced	10 September 1945
+ww2-994	Size	c. 3 ha (7.4 acres)
+ww2-996	Episodes	26
+ww2-907	Began	1939
+ww2-910	Disbanded	15 August 1947
+ww2-919	Birth	18 February 1920 Detroit, Michigan
+ru-249	To run	14½ years
+us-356	Main term	Land taken in the war was given back
+ko-106	Founded	37 BCE, by tradition
+ko-111	Birth	374 CE Gungnae, Goguryeo
+ko-113	Birth	394 CE
+ko-114	Area	c. 380,000 m² (94 acres)
+ko-119	Iron cavalry	246 CE
+ko-119	Gaemachong	c. 500 – 550 CE
+ko-121	Painted	c. 300 – 668 CE
+ko-132	Mound	34 m (112 ft) a side
+ko-132	Height	11.5 m (38 ft)
+ko-135	Period	698 – 926 CE
+ko-139	Built	c. 250 – 450 CE
+ko-140	Claimed held	c. 346 – 375 CE
+ko-153	Founded	601 CE, by tradition
+ko-155	Birth	c. 504 CE
+ko-158	Birth	c. 595 CE
+ko-162	Flourished	c. 100 BCE – 300 CE
+ko-163	Written down	1145 CE and c. 1280 CE
+ko-165	First Kim ruler	262 CE, by tradition
+ko-169	Birth	c. 501 – 506 CE
+ko-170	Birth	534 CE
+ko-171	Birth	518 CE
+ko-171	Death	579 CE (age 60–61)
+ko-178	Made	c. 400 – 600 CE
+ko-180	Birth	541 CE, disputed
+ko-180	Death	630 CE, disputed (age 88–89)
+ko-183	Birth	c. 603 CE
+ko-186	Emerged	c. 100 – 1 BCE
+ko-190	Statelets formed	c. 100 – 300 CE
+ko-191	Gaya on its banks	c. 100 BCE – 562 CE
+ko-193	In use	c. 100 BCE – 562 CE
+ko-194	Begins	c. 375 – 500 CE
+ko-194	Still made	c. 800 – 900 CE
+ko-198	Yangdong-ri graves	c. 100 BCE – 450 CE
+ko-200	Taught in Silla	552 CE
+art-081	Painted	c. 670 – 650 BCE
+art-084	Carved	c. 610 – 580 BCE
+art-094	Painted	c. 515 BCE
+art-098	Carved	c. 490 – 470 BCE
+art-062	Made	c. 1500 – 1450 BCE
+art-065	Made	c. 1351 – 1334 BCE
+art-066	Made	c. 1327 – 1323 BCE
+art-067	Painted	c. 1300 – 1275 BCE
+art-070	Cast	c. 1250 – 1046 BCE
+art-035	Carved	c. 3500 – 3000 BCE
+art-038	Carved	c. 3200 – 3000 BCE
+art-040	Made	c. 3500 – 2500 BCE
+art-072	Cast	c. 1300 – 1000 BCE
+art-042	Carved	c. 2900 – 2550 BCE
+art-047	Carved	c. 2558 – 2494 BCE
+art-051	Cast	c. 2700 – 2100 BCE
+art-054	Carved	c. 2130 – 2090 BCE
+art-060	Made	c. 1600 – 1500 BCE
+art-080	Carved	c. 900 – 700 BCE
+astro-112	Orbital period	88 days
+astro-112	Circumference	c. 15,330 km (9,530 mi)
+astro-137	Observed since	1909
+astro-143	Circumference	c. 449,200 km (279,100 mi)
+astro-168	Discovered	8 January 1610
+astro-169	Discovered	1610
+astro-171	Discovered	1610
+astro-173	Discovered	1655
+astro-175	Discovered	1789
+astro-176	Observed	2005
+astro-182	Discovered	1672
+astro-183	Discovered	1671
+astro-186	Observed	2021, around PDS 70c
+eg-208	Size	c. 44 by 25 cm
+eg-210	Tombs	nine, cut into rock near the sea
+eg-233	Shape	bent inward at the grip when unstrung
+eg-242	Egyptian name	Kush
+eg-245	Egyptian name	Qis
+eg-245	Rulers’ cemetery	Meir, west of the town
+eg-248	Hometown	El Kab
+eg-271	Title	king’s son of Kush
+eg-275	Great wife	Tiye
+eg-287	Also called	Mahu
+eg-292	Title	King's Wife
+eg-214	Chief gods	Ra and Atum, both forms of the sun god
+ps-275	Published	1962
+ps-277	Birth	9 July 1823, uncertain Grafton County, New Hampshire
+ps-277	Death	21 May 1860 (age 36) San Francisco Bay Area, California
+ps-278	Birth	26 February 1926 Manchester, Connecticut
+ps-284	In humans from	c. 1955
+us-462	Usual stay	Rarely more than a few years
+us-443	Length	About 1 to more than 2 months
+us-491	If caught	Whipping, sale or even death
+us-553	President	One term of 6 years, with no re-election
+us-521	Official’s fee	$10 if sent back, $5 if let go
+us-526	1852 election	John P. Hale: under 5% of the vote
+us-582	Length	47 days
+pal-030	First appears	c. 152 million years ago, Late Kimmeridgian
+pal-030	Last appears	c. 146 million years ago, Early Tithonian
+pal-030	Est. length	21 – 24 m (70 – 80 ft)
+pal-045	Lived	c. 67 – 66 million years ago
+pal-146	Deposited	c. 67 – 66 million years ago
+jp-101	Compiled	c. 750 – 800 CE
+jp-107	Birth	700 CE Wakae, Kawachi Province
+jp-108	Birth	684 CE
+jp-110	Asukaike tablets	c. 650 – 710 CE
+jp-112	Peak	c. 1000 CE
+jp-113	Birth	4 February 736 CE Heijō-kyō
+jp-113	Reigned	30 April 781 CE – 9 April 806 CE
+jp-113	Death	9 April 806 CE (age 70)
+jp-117	Birth	966 CE Heian-kyō
+jp-117	Death	3 January 1028 (age 61–62)
+jp-118	Birth	988 CE
+jp-120	Birth	7 July 1053
+jp-120	Reigned	18 January 1073 – 3 January 1087
+jp-120	Death	24 July 1129 (age 76)
+jp-121	Jin no sadame	c. 930 – 1100 CE
+jp-122	Seated apart	c. 800 – 850 CE
+jp-125	Powers gathered	c. 900 – 950 CE
+jp-127	Engi rules in force	967 CE
+jp-128	Abe no Seimei	921 – 1005 CE
+jp-132	Classic prose	c. 990 – 1020 CE
+jp-133	Birth	27 July 774 CE Zentsūji, Sanuki Province
+jp-134	Brought home	806 CE
+jp-134	Kōyasan begun	816 CE
+jp-135	Birth	15 September 767 CE Ōmi Province
+jp-136	Hiei temple	788 CE
+jp-136	Saichō returns	805 CE
+jp-140	Birth	992 CE
+jp-140	Death	1074 (age 81–82)
+jp-141	Emerged	c. 800 – 900 CE
+jp-141	Murasaki	c. 1005
+jp-142	Emerged	c. 850 – 900 CE
+jp-142	Largely settled	c. 900 – 925 CE
+jp-143	Emerged	c. 850 – 900 CE
+jp-144	Birth	c. 976 CE
+jp-145	Birth	c. 973 CE Heian-kyō
+jp-145	Death	c. 1014 (age c. 40–41)
+jp-146	Complete by	c. 1022
+jp-146	Books	54
+jp-149	Death	c. 1017 – 1025 (age c. 55)
+jp-150	Covers	991 – 1000 CE
+jp-151	First work	935 CE
+jp-152	Opens	954 CE
+jp-152	Written	c. 975 CE
+jp-155	Books	20
+jp-156	Birth	872 CE
+jp-156	Death	30 June 945 CE (age 72–73)
+jp-160	Formed	c. 950 – 1000 CE
+jp-161	Formed by	c. 950 – 1000 CE
+jp-162	Mature form	c. 940 – 960 CE
+jp-162	Columns narrow	c. 1100 – 1200 CE
+jp-164	First recorded	c. 975 – 1000 CE
+jp-165	Earliest sutra	c. 700 – 800 CE
+jp-165	Oldest tale	c. 1100 – 1200 CE
+jp-165	Peak	1185 – 1333 CE
+jp-166	Made	c. 1120 – 1140 CE
+jp-167	Developed from	c. 975 – 1000 CE
+jp-169	Matured by	c. 900 – 1000 CE
+jp-170	Collected	c. 1100 – 1250 CE
+jp-171	Title first cited	1451
+jp-171	First printed	1720, in part
+jp-172	Michikaze	894 – 966 CE
+jp-172	Sukemasa	944 – 998 CE
+jp-172	Yukinari	972 CE – 1027
+jp-174	Toshitsuna	1028 – 1094
+jp-175	Variant known	c. 1950 – 1955
+jp-176	System settled	c. 1030 – 1070
+jp-177	Earlier kondei	725 – 738 CE
+jp-178	Emerged	c. 900 – 1000 CE
+jp-179	Formed	c. 1000 – 1100
+jp-182	Lower guard	over 80 men by 1129
+jp-189	Peak	c. 1157 – 1187
+jp-193	Birth	1118 Heian-kyō
+jp-198	Location	Dan-no-ura, Nagato Province
+jp-200	Birth	18 October 1127
+in-010	Tank size	12 × 7 m (39 × 23 ft)
+in-056	Fires	3, against 1 in the home
+in-056	Priests	from 1 up to 16 or 17
+in-057	In return	rain, sons and food from the gods
+in-059	Studies began	at about 7 or 8 years old
+in-072	Used for	healing, protection, love, luck and kingship
+in-075	Major texts	13
+ps-309	Famine study	2008
+ps-313	Origin published	1859
+ps-342	Weber's studies	1834 – 1846
+ps-355	McGill report	1954
+bio-120	Discovered	c. 1955
+us-628	Ended	Mid-20th century, as machines took over
+us-655	Lasted	About a week
+us-642	White dead	3 men
+us-661	Left in 1889	85 wild and unprotected
+us-664	Pay	about $1 a day and food
+ps-448	Book	1968
+ps-456	At Stanford	1953 – 2010
+ps-425	Published	1960
+eg-307	Height	49 cm (19 in), about life-size
+eg-332	Size	c. 5 by 3 m
+eg-333	Size	c. 52 by 26 by 22 cm
+eg-334	Language	Late Egyptian, the everyday language of the time
+eg-360	Chancellor	Bay, executed on his order
+eg-361	Husband	Seti II
+eg-368	Lasted	about half a year, with breaks
+eg-372	Egyptian base	c. 1500 – 1100 BCE
+eg-373	Now in	the British Museum, London
+eg-381	Now in	British Museum, London
+eg-382	Number	about 50 to over 70, by different counts
+eg-386	Issued by	Seti I
+us-704	Bomb thrower	Never identified
+us-769	Length	47 days
+us-776	Death	9 July 1977 (age 92) Moorestown, New Jersey
+us-783	Chicago	27 July – 3 August, 38 dead
+us-739	Legal ratio	16 to 1 with gold
+us-824	Factory output	Fell 32%
+us-935	Longest battle	Hue, 25 days
+us-977	Captives	66 at first, 52 to the end
+gin-001	United Provinces	1902
+gin-001	State divided	2000
+gin-501	Capital of Oudh	1775
+gin-501	Residency siege	1857
+gin-502	First settled	c. 1st century CE
+gin-502	Ceded to England	1661
+gin-502	Given to Company	1668
+gin-002	State formed	1 May 1960
+gin-503	Maurya capital	321 BCE
+gin-503	Massacre	1763
+gin-003	Jharkhand split	15 November 2000
+gin-504	Founded	24 August 1690
+gin-005	State formed	1 November 1956
+gin-005	State divided	1 November 2000
+gin-506	Fort St George	1640
+gin-006	Renamed	14 January 1969
+gin-007	Reorganised	1 November 1956
+gin-507	Founded	1728
+gin-508	Founded	1537
+gin-008	Renamed	1 November 1973
+gin-009	State formed	1 May 1960
+gin-512	Founded	1589
+gin-012	State formed	2 June 2014
+gin-013	State formed	1 November 1956
+gin-514	State capital	2000
+gin-014	State formed	15 November 2000
+gin-015	Ceded to British	1826
+gin-016	Reorganised	1 November 1966
+gin-516	Union territory	1 November 1966
+gin-018	State formed	1 November 1966
+gin-518	First census	1961
+gin-017	State formed	1 November 2000
+gin-517	Seat of division	1818
+gin-019	Named NCT	1 February 1992
+gin-701	Founded	1411
+eg-406	Number	KV57
+eg-443	Biblical name	Zoan
+eg-449	Now in	Egyptian Museum, Cairo
+eg-457	Epithet	‘Son of Isis’
+eg-459	Submitted to	Piye of Kush
+eg-460	Office	God’s Wife of Amun
+eg-467	Father	Elah
+eg-482	Raised	educated at the royal palace
+eg-485	God	Amun, thought to live inside it
+eg-434	Length	two days, starting at a new moon
+eg-438	Held	for some 70 years
+eg-475	Besieged	by the army of Piye, king of Kush
+eg-479	Meaning	‘Land of the Bow’
+eg-535	Canal	joined the Nile to the Red Sea
+eg-538	Home	Sais
+eg-545	City	Sais
+eg-545	Manetho	the only king of his line
+eg-548	Goddess	Isis
+eg-550	Compiled	c. 100 – 400 CE, the oldest version
+eg-597	Egyptian name	per-ankh
+hs-001	Map year	675 BCE
+hs-501	Map year	1796
+hs-002	Map year	600 BCE
+hs-102	Split in two	48 CE
+hs-102	Map year	144 BCE
+hs-402	Map year	1352
+hs-602	Map year	1806
+hs-302	Map year	661 CE
+jp-281	Ōnin War	1467 – 1477
+jp-284	First seen	c. 1000 – 1100
+jp-284	Main type until	c. 1550 – 1600
+jp-286	Nōami lived	1397 – 1471
+jp-286	Sōami lived	1455 – 1525
+jp-287	Yoshimasa shogun	1443 – 1473
+jp-289	Kan’ami lived	1333 – 1384
+jp-202	Birth	9 May 1147 Atsuta, Owari
+jp-207	Composed	c. 1336 – 1500
+jp-207	Printed	c. 1615 – 1644
+jp-208	Right Minister	1218 (age 25–26)
+jp-211	Birth	1157 Izu Province
+jp-215	In use	c. 1250 – 1400
+jp-216	Heyday	1185 – 1333
+jp-216	Gives way	c. 1330 – 1400
+jp-217	Widespread	c. 1250 – 1400
+jp-218	Spans	c. 1175 – 1333
+jp-220	Senchakushū	1198
+jp-240	Length	c. 20 km (12 mi)
+jp-253	Birth	18 August 1305
+jp-256	Birth	1294 Akasaka, Kawachi
+jp-257	First draft	c. 1338 – 1345
+jp-257	Completed	c. 1370 – 1376
+jp-260	Birth	25 September 1358 Kyoto
+jp-261	Birth	1347, uncertain
+jp-262	Height	12.5 m (41 ft)
+jp-265	Birth	20 January 1436
+jp-265	Silver Pavilion	1489 (age 52–53)
+jp-222	Shinran exiled	1207
+jp-225	Death	1 August 1215 (age 74) Heian-kyō
+jp-230	Birth	c. 1150
+jp-245	Altered	c. 1700 – 1800
+jp-247	Death	4 March 1324 (age 77–78)
+jp-271	Age of ikki	c. 1300 – 1600
+jp-275	First recorded	c. 1050 CE
+jp-280	Masamoto kanrei	1494 – 1507
+jp-291	Emerged	c. 1336 – 1392
+jp-292	Took shape	c. 1300 – 1400
+jp-292	Shoin tea	c. 1430 – 1460
+jp-293	Jōō's life	1502 – 1555
+jp-293	Rikyū's life	1522 – 1591
+jp-295	Sen'ō kuden	1542
+jp-296	In Sakuteiki	c. 1000 – 1100
+jp-297	Garden	c. 25 × 10 m (82 × 33 ft)
+jp-298	Monk painters	c. 1300 – 1400
+jp-298	Catfish picture	1394 – 1428
+jp-298	Shūbun active	c. 1414 – 1463
+ru-697	Birth	15 April 1894 Kalinovka, Kursk Governorate
+ru-697	Death	11 September 1971 (age 77) Moscow
+eg-602	Accession	80 BCE
+eg-611	Paid by	most men from 14 to about 62
+eg-612	Used for	the poll tax, and military service at Rome
+eg-630	Kept in	the Bodleian Library, Oxford
+eg-631	Purpose	chiefly love, but also rivalry and anger
+eg-635	Rebuilt	after an earthquake in the early 60s CE
+eg-636	Meaning	‘the ship of Isis’
+eg-657	Homeland	deserts between the Nile and the Red Sea
+eg-688	Known from	the time of the pyramid builders
+eg-689	Title means	‘pure one’
+eg-699	Protected	women and children
+eg-702	Red ink	used for the word ‘bad’
+eg-744	By day	leaves the tomb to join the sun god
+eg-747	Role for a king	his companions in the afterlife
+eg-751	Found in	the Book of the Dead
+eg-756	Length of work	up to 70 days for one body
+eg-770	Purpose	feeding and remembering the dead
+eg-789	Meaning	the tomb as a home that lasts for ever
+eg-794	Shape	an oval loop of rope, tied at one end
+eg-774	Purpose	much debated: supplies, rank and memory
+eg-776	Often holds	a whip
+eg-778	Known names	more than 70
+eg-803	Aim	a safe handover to the heir
+eg-808	Emptied by	a hatch in the side
+eg-812	Local courts	at least three dignitaries of the district
+eg-815	Local court duty	judging thefts, debts and injuries
+eg-819	Stood for	the king’s victory over his enemies
+eg-831	Ways into it	war, purchase, debt and birth
+eg-834	Grounds needed	none in law
+eg-834	Dowry	went back to the wife
+eg-837	Often honoured	gods and kings
+eg-837	Often repeated	a grandfather’s
+eg-839	Egyptian word	niwt, at first also used for hamlets
+eg-840	Usual material	wood
+eg-860	Favourite actors	cats, mice, dogs and goats
+eg-868	Yield	one crop a year
+eg-888	Ancient name	Saww
+eg-892	Sounds	sometimes ten and over for one sign
+eg-894	Position	at the end of a word, never read aloud
+eg-824	Message	the king always wins, with the gods’ help
+eg-829	Learned through	training under a master
+eg-903	Egyptian title	sesh
+eg-906	Writers	mostly unnamed
+eg-907	Purpose	teaching how to live well
+eg-909	Ending	the son argues back
+eg-912	Ending	lost, so his fate is unknown
+eg-919	Carved on	tomb walls, statues and stelae
+eg-920	Hero	the king
+eg-926	Usual height	about 20 to 40 cm
+eg-957	Sacred to	the sun god Ra
+eg-971	Number system	based on tens
+eg-972	Repeats	up to nine of each sign
+eg-982	Out of sight	about 70 days a year
+eg-986	Egyptian title	swnw
+eg-988	Kept in	the University Library, Leipzig
+eg-993	Used for	furniture, beads and making fire
+ru-754	Density	c. 2.7 per km² (7 per sq mi)
+ru-840	Vladimir icon	c. 1130 – 1139
+in-427	Fifteen	c. 1601
+in-433	Completed	c. 1597 – 1598
+in-435	Razmnama	c. 1582
+in-437	Akbar reigns	1556 – 1605
+in-440	Finished	1612 – 1613
+in-441	Birth	31 August 1569 Fatehpur Sikri, Agra
+in-443	Birth	31 May 1577 Kandahar
+in-444	Written	1605 – 1624
+in-446	Birth	c. 1581 Leyton, Essex
+in-446	Death	6 November 1644 (age c. 62–63)
+in-449	Birth	27 April 1593 Agra
+in-452	Ordered	1628
+in-452	Completed	c. 1635
+in-458	Birth	3 November 1618 Dahod, Gujarat
+in-463	Era	Rajyabhisheka era
+in-465	Birth	14 May 1657 Purandar, Maharashtra
+in-473	Period	c. 1600–1700
+in-474	Age	88
+in-478	Emperors made	Four
+in-482	Troops	c. 70,000 Marathas, c. 80,000 Afghans and allies
+in-485	Birth	18 August 1700
+in-490	Birth	c. 1660
+in-493	Birth	c. 1720 Budikote, Karnataka
+in-494	Birth	1 December 1751 Devanahalli, Karnataka
+in-497	Birth	3 November 1688 Kharwa, Rajasthan
+in-500	Birth	8 December 1720 Sate Mawal, Maharashtra
+ko-203	Made	c. 550 – 650 CE
+ko-205	Described	c. 200 – 300 CE
+ko-209	Early murals	c. 300 – 400 CE
+ko-211	Classic form	c. 300 – 400 CE
+ko-211	Peak	c. 400 – 500 CE
+ko-211	Decline	from c. 550 CE
+ko-213	Made	c. 600 – 700 CE
+ko-214	Earliest image	c. 400 – 500 CE
+ko-237	Birth	626 CE Gyeongju
+ko-245	Founding	57 BCE, by tradition
+ko-249	Reform proposals	894 CE
+ko-253	Birth	704 CE, uncertain Silla
+ko-253	Death	787 CE, uncertain (age 82–83)
+ko-256	Buseoksa founded	676 CE
+ko-258	Finished	after 774 CE
+ko-260	Height in Silla	c. 600 – 800 CE
+ko-261	Last school	932 CE
+ko-265	Son's rising	825 CE
+ko-268	Tianmenling	698 CE
+ko-269	In the Sanguozhi	c. 280 – 297 CE
+ko-276	Main use	c. 750 – 800 CE
+ko-281	Birth	758 CE
+ko-283	Flourished	c. 850 – 950 CE
+ko-285	Birth	867 CE Gaeun, Sangju
+ko-286	Birth	c. 869 CE
+ko-289	Birth	897 CE
+ko-290	Birth	912 CE
+in-646	Birth	27 September 1907 Banga, Punjab
+in-717	Death	15 January 1998 (age 99) Ahmedabad, Gujarat
+in-734	Birth	20 August 1944 Bombay, British India
+jp-331	Result	Oda victory
+jp-423	Population	c. 1,000,000
+jp-777	IMTFE judge	1946 – 1948
+jp-777	Dissent filed	12 November 1948 (age 62)
+jp-844	Birth	21 September 1954 Tokyo, Japan
+astro-201	Binding	Self-gravity
+astro-202	Envelope	Coma
+astro-203	Contents	Ice, dust and rock
+astro-203	Activity	Jets of gas and dust
+astro-204	Origin	Coma
+astro-204	Ions	Usually straighter
+astro-205	Contents	Gas and dust
+astro-205	Appearance	Diffuse head
+astro-205	Loss	Expansion into space
+astro-206	Typical path	Elongated ellipse
+astro-207	Mean period	About 76 years
+astro-207	Motion	Retrograde
+astro-208	Example	Hale-Bopp
+astro-210	Sources	Asteroids and comets
+astro-213	Brightness	Around magnitude −4 or brighter
+astro-220	Detection	Repeated sky surveys
+astro-221	Composition	Ice and rock
+astro-225	Orbit	Around the Sun
+astro-225	Neighbourhood	Not cleared
+astro-229	Member	Eris
+astro-230	Sedna perihelion	About 76 astronomical units
+astro-232	Paths	Often unstable
+astro-234	Voyager 1	About 94 astronomical units
+astro-234	Voyager 2	About 84 astronomical units
+astro-237	Status	Hypothetical
+astro-238	Incoming path	Unbound
+astro-240	Gas release	Sublimation
+astro-241	Type	Main-sequence star
+astro-241	Energy source	Nuclear fusion
+astro-247	Visible sign	Granulation
+astro-248	Pattern	Granulation
+astro-250	Cycle	About 11 years
+astro-251	Typical period	About 11 years
+astro-251	Indicator	Sunspot number
+astro-251	Magnetic return	About 22 years
+astro-256	Grading	Peak X-ray flux
+astro-257	Earth effect	Geomagnetic storm
+astro-258	Outer limit	Heliopause
+astro-261	Other motion	Convection
+astro-261	Full cycle	About 22 years
+astro-263	Charge	None
+astro-265	Surface	Perpendicular to the rays
+astro-266	Other elements	Include oxygen, carbon and iron
+astro-266	Main method	Spectroscopy
+astro-269	Alternative	Pinhole projection
+astro-270	Example	Sun
+astro-270	Spectral class	G
+astro-270	Luminosity class	V
+astro-271	Nearest example	Sun
+astro-272	Consequence	Stable layers
+astro-273	Transfer	Absorption or scattering
+astro-274	Measured from	Binary orbits
+astro-275	Input	Stellar mass
+astro-275	Calibration	Binary systems
+astro-276	Units	Watts or solar luminosities
+astro-278	Boundary	Photosphere
+astro-280	Complication	Interstellar dust
+astro-281	Digit	Finer subdivision
+astro-282	Hot end	O and B
+astro-282	Strong hydrogen	A
+astro-282	Sun	G
+astro-282	Cool end	K and M
+astro-283	Dwarf	V
+astro-283	Subgiant	IV
+astro-283	Giant	III
+astro-283	Supergiant	I
+astro-284	Subdivisions	Digits zero to nine
+astro-285	Cool types	T and Y
+astro-286	Typical type	M
+astro-287	Example	R136a1
+astro-289	Motion	Spin about an axis
+astro-289	Spectral sign	Broader lines
+astro-289	Shape	Equatorial bulge
+astro-290	Sudden releases	Flares
+astro-290	Nearby example	Sun
+astro-291	Solar example	Sunspot
+astro-292	Material	Escaping gas
+astro-292	Solar source	Corona
+astro-292	Effect on star	Loss of mass
+astro-294	Carrier	Moving gas
+astro-294	Net heat flow	Outwards
+astro-294	Mixing	Redistributes elements
+astro-295	Main influence	Initial mass
+astro-299	Explosions	Type Ia supernovae
+astro-302	Wavelengths	Selected by filters
+astro-303	Complication	Reddening by dust
+astro-308	System	Eclipsing binary
+astro-310	Positive	Recession
+astro-310	Negative	Approach
+astro-314	Reference	Solar abundances
+astro-315	Mixed modes	Probe of the core
+astro-316	Horizontal axis	Time
+astro-316	Period	Time between matching phases
+astro-317	Space mission	Gaia
+astro-318	Random error	Scatter among observations
+astro-321	Vertical axis	Luminosity
+astro-322	Site of fusion	Core
+astro-323	Light end	Cool red dwarfs
+astro-323	Mass measure	Binary orbits
+astro-329	Energy	Stored heat
+astro-330	Motion	Expansion and contraction
+astro-332	Fixed quantity	Age
+astro-332	Use	Dating star clusters
+astro-333	Young clusters	Hot and luminous turn-off
+astro-335	Birth material	Primordial gas
+astro-336	Counting problem	Unresolved pairs
+astro-338	Scale	One unit for the Sun
+astro-345	Shape	Distorted by gravity
+astro-346	Donor	Loses gas
+astro-353	Structure	Loose grouping
+astro-353	Location	Galactic disc
+astro-354	Blue haze	Starlight scattered by dust
+astro-361	Intrinsic cause	Pulsation
+astro-361	External cause	Eclipse
+astro-364	Typical period	Less than one day
+astro-367	Mass	Often similar to the Sun’s
+astro-367	Classical type	Gas falls in from a disc
+astro-368	Prototype	UV Ceti
+astro-369	First letter	R
+astro-369	First pair	RR
+astro-369	Last pair	QZ
+astro-370	Result	Long-term light curve
+astro-371	Material	Cold gas and dust
+astro-373	Density	Rises
+astro-376	Energy supply	Infall and contraction
+astro-376	Outer covering	Gas and dust
+astro-378	Shape	Two lobes
+astro-378	Driver	Jets or winds
+astro-381	Energy supply	Limited by scarce fuel
+astro-383	Depends on	Chemical composition
+astro-384	Raw material	Cold gas and dust
+astro-387	Surroundings	Natal gas and dust
+astro-387	Possible fate	Dispersal
+astro-388	Action	Compression of cold gas
+astro-389	Inputs	Stellar and gas masses
+astro-391	Carriers	Light, winds and ejecta
+astro-391	Local effect	Heating and compression
+astro-392	Escape route	Polar cavities
+astro-394	Raw material	Orbiting gas and dust
+astro-395	Emitter	Warm dust
+astro-396	Solid component	Dust grains
+astro-398	Visible light	Absorption and scattering
+astro-400	Shielding	Dust and gas
+ko-704	Signatories	33
+ko-706	Aunae organiser	Yu Gwan-sun
+ko-712	Japanese name	Keijō
+ko-713	Urban travel	Trams
+ko-718	Korean term	Sinyeoseong
+ko-718	Writer	Kim Won-ju
+ko-721	Main export	Rice
+ko-721	Imports	Manchurian cereals
+ko-724	First premier	Kim Il-sung
+ko-728	Key question	Origins of capitalism
+ko-730	South Korea	Kim Dae-jung
+ko-738	Maximum term	Five years
+ko-739	Proposed term	Up to five years
+ko-746	First meeting	31 May
+ko-747	Promulgation	17 July
+ko-747	Rhee elected	20 July
+ko-748	Premier	Kim Il-sung
+ko-751	Casualties	Estimates vary
+ko-755	Visitor	Kim Il-sung
+ko-773	Ceasefire	10 pm
+ko-773	Buffer zone	4 km wide
+ko-775	Width	4 km
+ko-775	Withdrawal	2 km each side
+ko-776	Area	Both Koreas
+ko-776	Death toll	Disputed
+ko-784	Cases	Wartime killings
+ko-785	Statues	19
+ko-786	First premier	Kim Il-sung
+ko-787	Leader	Kim Il-sung
+ko-788	Leading target	Pak Hon-yong
+ko-788	Consequence	Kim Il-sung strengthened
+ko-789	Critic	Yun Kong-hum
+ko-790	Interval	Five days
+ko-792	Later visitor	Kim Jong-il
+ko-794	First leader	Kim Il-sung after the merger
+ko-795	Favourable	Core
+ko-801	First leader	Kim Il-sung
+ko-802	Founder	Kim Il-sung
+ko-805	Share	About 3% to 5%
+ko-813	State record	Speeches and newspapers
+ko-814	Limit	Uneven sampling
+ko-818	Public art	Murals and monuments
+ko-819	Central figure	Kim Il-sung
+ko-825	President	Yun Po-sun
+ko-831	Later aim	Higher farm incomes
+ko-836	Assailant	Kim Jae-gyu
+ko-836	Acting president	Choi Kyu-hah
+ko-837	Leader	Chun Doo-hwan
+ko-837	Ally	Roh Tae-woo
+ko-838	Troops withdraw	21 May
+ko-838	Final assault	27 May
+ko-839	Army pulls back	21 May
+ko-839	Assault	27 May
+ko-839	Aftermath	Arrests and censorship
+ko-841	Reform pledge	29 June
+ko-841	Winner	Roh Tae-woo
+ko-842	Term	5 years
+ko-845	Predecessors	Chun Doo-hwan and Roh Tae-woo
+ko-846	Currency	Won
+ko-846	Response	Bank and company restructuring
+ko-851	Large groups	Chaebol
+ko-851	Constraint	Imported energy
+ko-853	Consequence	Population ageing
+ko-854	Exports	Technology and manufactures
+ko-862	Leaders	Kim Jong-il and Kim Dae-jung
+ko-863	Panmunjom again	26 May
+ko-873	Crossing points	Strictly controlled
+ko-874	Challenges	Employment and discrimination
+ko-877	Population ratio	One to four in Germany
+ko-878	Capital needs	Factories and infrastructure
+ko-882	Shared feature	Verb at the end
+ko-883	Subject markers	-i and -ga
+ko-883	Object markers	-eul and -reul
+ko-883	Polite ending	-yo
+ko-884	Subject marker	The suffix -si- in the verb
+ko-884	Polite ending	-yo
+ko-888	Original letters	28
+ko-888	Consonant models	Organs of speech
+ko-889	Initial forms	19
+ko-889	Vowel forms	21
+ko-890	Basic letters	24 today
+ko-895	Alphabet	Hangul
+ko-895	Characters	Hanja
+ko-897	Mountain	San, 山
+ko-897	River	Gang, 江
+ko-897	One	Il, 一
+ko-899	Spelling focus	Yale
+ko-900	Vowel ㅓ	eo or ŏ
+ko-901	Common surnames	Kim, Lee and Park
+ko-902	Other spelling	Pongwan
+ko-905	Romanisation	Revised Romanization
+ko-906	Monastic orders	Buddhism
+ko-907	Korean term	Musok
+ko-907	Specialist	Mudang
+ko-907	Ritual	Gut
+ko-907	Offerings	Food and drink
+ko-908	Ceremony	Gut
+ko-908	Entry	Inheritance or calling
+ko-909	Leader	Mudang
+ko-909	Offerings	Food and drink
+ko-910	Meditation	Seon
+ko-911	Tradition	Seon Buddhism
+ko-912	Meal	Vegetarian food
+ko-913	Virtue	Filial piety
+ko-914	Related rite	Jesa
+ko-923	Burial site	Chosen with care
+ko-925	Specialist	Mudang
+ko-926	Silla	Gold crowns
+ko-926	Goryeo	Celadon
+ko-927	Material	Fired clay
+ko-928	Colouring agent	Iron
+ko-928	Firing	Reduction
+ko-931	Shape	Rounded
+ko-932	Supports	Silk and paper
+ko-932	Patrons	Temples, court and households
+ko-933	Korean term	Sansuhwa
+ko-933	Medium	Ink on silk or paper
+ko-934	Medium	Ink on paper
+ko-936	Korean term	Seoye
+ko-936	Medium	Ink
+ko-937	Painting support	Silk
+ko-937	Patrons	Rulers and lay donors
+ko-939	Other technique	Gilding
+ko-941	Trousers	Baji
+ko-942	Primary material	Wood
+ko-942	Fittings	Metal hinges and locks
+ko-943	Arrangement	Courtyards
+ko-944	Heated floor	Ondol
+ko-944	Wooden floor	Maru
+ko-948	Garden	Huwon
+ko-950	Pioneer	Nam June Paik
+ko-951	Early songs	Hyangga
+ko-951	Short verse	Sijo
+ko-951	Extended verse	Gasa
+ko-951	Prose	Memoirs and novels
+ko-954	Turn	Final line
+ko-956	Example	Hanjungnok
+ko-957	Author	Kim Man-jung
+ko-960	Modernist	Yi Sang
+ko-961	Korean term	Bundan munhak
+ko-962	Themes	Revolution and labour
+ko-963	Folk song	Minyo
+ko-965	Meaning	Folk song
+ko-965	Transmission	Oral
+ko-965	Technique	Call and response
+ko-966	Large gong	Jing
+ko-968	Drummer	Gosu
+ko-968	Drum	Buk
+ko-969	Accompaniment	Drums and melodic instruments
+ko-970	Korean term	Gamyeongeuk
+ko-970	Characters	Monks, servants and nobles
+ko-970	Example	Bongsan talchum
+ko-972	Director	Bong Joon-ho
+ko-972	Korean title	Gisaengchung
+ko-973	Historical drama	Dae Jang Geum
+ko-974	Group	BTS
+ko-975	Early market	East Asia
+ko-975	Music	K-pop
+ko-976	Staple	Rice
+ko-976	Side dishes	Banchan
+ko-977	Uncooked rice	Ssal
+ko-977	Cooked grain	Bap
+ko-977	Rice cake	Tteok
+ko-978	Method	Salt and fermentation
+ko-978	Table role	Side dish
+ko-980	Soybeans	Doenjang
+ko-980	Liquid seasoning	Ganjang
+ko-981	Liquid	Ganjang
+ko-981	Pepper paste	Gochujang
+ko-982	Soup	Guk
+ko-982	Birthday dish	Miyeokguk
+ko-982	Fermented base	Doenjang
+ko-983	Pork belly	Samgyeopsal
+ko-983	Dipping sauce	Ssamjang
+ko-984	Fish cake	Eomuk
+ko-985	Staple	Rice
+ko-985	Restriction	Meat and pungent alliums
+ko-987	Spirit	Soju
+ko-988	Leaf tea	Nokcha
+ko-988	Jujube tea	Daechucha
+ko-988	Grain tea	Boricha
+ko-989	Ethical duty	Filial piety
+ko-989	Modern change	Smaller households
+ko-989	Occasions	Birthdays and ancestral rites
+ko-990	Korean term	Munjung
+ko-990	Record	Jokbo
+ko-991	Surname	Usually retained
+ko-991	Ceremonial dress	Hanbok
+ko-992	Abbreviation	CSAT
+ko-993	Exam	Suneung
+ko-994	Forms of address	Job titles
+ko-995	River	Han
+ko-996	Korean term	Apateu danji
+ko-996	Heating	Ondol
+ko-998	Lunar month 5	Dano
+ko-999	Seollal soup	Tteokguk
+ec-102	Magnitude	Above one
+ec-102	Adjustment	Often easier over time
+ec-102	Price rise	Lower revenue locally
+ec-103	Elastic	Opposite movements
+ec-103	Inelastic	Same direction
+ec-104	Longer horizon	More ways to adjust
+ec-105	Above one	Luxury
+ec-106	Response	Purchases of the first good
+ec-107	Use	Alternatives
+ec-107	Other price	Rises
+ec-108	Prices	Held constant
+ec-108	Demand	Falls
+ec-109	Upper bound	Willingness to pay
+ec-111	Maximum	All beneficial trades made
+ec-113	Binding level	Above equilibrium
+ec-114	Possible gain	Less displacement
+ec-115	Legal position	Who remits the tax
+ec-115	Larger share	Less responsive side
+ec-116	Decision	Which bundle to buy
+ec-116	Objective	Most preferred affordable bundle
+ec-117	Represents	Preferences
+ec-117	Equal scores	Indifference
+ec-119	Added gain	Decreasing
+ec-120	Completeness	Every pair comparable
+ec-120	Transitivity	Rankings carry through a chain
+ec-120	Tie	Indifference
+ec-123	Corner	One good omitted
+ec-124	Own price rises	Weak decrease in compensated demand
+ec-125	Own price	Rises
+ec-125	Quantity wanted	Rises
+ec-128	Application	Insurance
+ec-129	Mechanism	Risk pooling
+ec-130	Defer spending	Save
+ec-131	Offset	Targets easier to reach
+ec-132	Dimension	Timing
+ec-132	Complication	Needs may vary over time
+ec-133	Near future	Strong impatience
+ec-133	Far future	Greater patience
+ec-134	Price	Wage
+ec-136	Early stage	Possible borrowing
+ec-137	Windfall	Much may be saved
+ec-138	Internal habit	Own past choices
+ec-139	Choice	Highest feasible value
+ec-141	Outside trade	Purchases and sales
+ec-141	Inside the firm	Direction and coordination
+ec-142	Boundary	Relative cost of coordination
+ec-143	After agreement	Monitoring and enforcement
+ec-144	Direction	Along the supply chain
+ec-144	Forward	Acquire a distributor
+ec-145	Held fixed	Technology
+ec-149	At zero output	Still incurred
+ec-150	Fixed expenses	Cancel in the difference
+ec-151	Vertical axis	Cost per unit
+ec-152	Measure	Cost per unit
+ec-152	Horizon	Long run
+ec-152	Output	Increases
+ec-153	Output	Increases
+ec-154	Held fixed	Output of each good
+ec-154	Mechanism	Shared resources
+ec-158	Economic profit	Zero
+ec-158	Accounts	Can be positive
+ec-159	At threshold	Indifferent in the basic model
+ec-161	Agent	Acts on someone’s behalf
+ec-162	Purpose	Direction and accountability
+ec-164	Organisation	One firm
+ec-164	Locations	Several establishments
+ec-164	Employment	Can be summed across sites
+ec-165	Unit	Firm
+ec-166	Entry	Open or restricted
+ec-167	Product	Homogeneous
+ec-167	Entry and exit	Free
+ec-171	Demand	Whole market
+ec-175	Sellers	Many
+ec-175	Products	Differentiated
+ec-175	Entry	Relatively easy
+ec-176	Buyer response	Imperfect substitution
+ec-177	Information	Prices and features
+ec-178	Decisions	Interdependent
+ec-178	Products	Identical or differentiated
+ec-178	Outcomes	Rivalry or coordination
+ec-179	Tool	Game theory
+ec-184	Exit condition	Little unrecoverable expense
+ec-184	Prediction	Limited scope for excess profit
+ec-189	Counterforce	Use of multiple services
+ec-190	Reward	Temporary extra profit
+ec-193	Effect	Harm to others
+ec-193	Market tendency	Excess activity
+ec-197	Quantity	Set by the cap
+ec-199	Starting point	Enforceable entitlements
+ec-200	Access	Non-excludable
+pal-001	Context	Rock layers
+pal-002	Origin	Past life
+pal-003	Trace example	Bite mark
+pal-004	Animals	Vertebrates
+pal-005	Animals	Invertebrates
+pal-007	Scale	Microscopic
+pal-007	Uses	Dating and past environments
+pal-009	Objects	Artefacts
+pal-009	Structures	Features
+pal-009	Key evidence	Context
+pal-010	Population	Variation
+pal-011	Focus	Ancient ecosystems
+pal-011	Interactions	Predation and competition
+pal-012	Record	Sedimentary layers
+pal-012	Rates	Can vary
+pal-013	Limit	Several possible causes
+pal-015	Target	Missing soft parts
+pal-016	Basis	Preserved anatomy
+pal-024	Reference	Name-bearing type
+pal-026	Purpose	Stability of names
+pal-037	Evidence	Branching order
+pal-039	Position	Tips of a tree
+pal-040	Estimates	Time of divergence
+pal-042	Pattern	Disappearance and return
+pal-042	Evidence	Records on both sides of a gap
+pal-050	Limit	Maker may be unknown
+pal-054	Abbreviation	GSSP
+pal-055	Abbreviation	ICS
+pal-056	Largest	Eon
+pal-056	Next	Era
+pal-056	Finest listed	Age
+pal-057	Followed by	Archean
+pal-058	Rank	Eon
+pal-058	Life	Microbial
+pal-059	Rank	Eon
+pal-060	Rank	Eon
+pal-066	Era	Palaeozoic
+pal-074	Mammals	Diversification of grazers
+pal-077	Applies to	Successive deposits
+pal-077	Lower bed	Older
+pal-078	Exception	Dune slopes
+pal-078	Test	Compare bedding at different scales
+pal-080	Visible clue	Truncated beds
+pal-081	Application	Correlation
+pal-083	Distribution	Wide
+pal-084	Fossil clue	Overlapping ranges
+pal-095	Problem	Reworked ash
+pal-097	Record	Sedimentary rhythms
+pal-099	Estimate	Time since resetting
+pal-100	Abbreviation	ESR
+pal-101	Scope	Death to discovery
+pal-101	Question	How did the assemblage form?
+pal-102	Complication	Mixing of individuals
+pal-103	Advantage	Less exposure
+pal-104	Transport	Groundwater
+pal-104	Typical material	Wood and bone
+pal-108	Common example	Leaf
+pal-109	Possible detail	Soft anatomy
+pal-113	Effect	Slower decay
+pal-113	Surviving tissue	Hair and skin
+pal-115	Dry setting	Loss of moisture
+pal-115	Cold setting	Freezing
+pal-115	Other setting	Peat bog
+pal-117	Approach	Controlled observations
+pal-117	Application	Test proposed preservation pathways
+pal-118	Protection	Early burial
+pal-119	Possible loss	Short-term changes obscured
+pal-120	Collection	Uneven sampling
+pal-121	Cause	Incomplete sampling
+pal-121	Observation	Staggered last occurrences
+pal-127	Quality	Anatomical detail
+pal-132	Rock unit	Heath Formation
