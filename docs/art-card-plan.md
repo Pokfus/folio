@@ -137,11 +137,9 @@ separately.
 renders is a thing a later reader of the data cannot tell from a bug. What says what to do is the answer
 box's own three labels, which are the form rather than a clue about the work.
 
-**WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED** (Sep 2026, on request). It was a fourth field. It is
-still derived, still REQUIRED of every card by `add-card.js`, and still printed on the answer side by
-`cardFactsHTML`, which reads `facts` directly — so the row the reader is shown is the row the label table
-below is matching. What changed is one entry in `ART_FIELDS` and nothing else, which is also what makes
-asking for it again one line back.
+**Location is practised separately.** Every artwork still needs a location in `facts`.
+The artwork prompt uses three fields. The location becomes a derivative question along with
+the other facts on the work.
 
 Seven things are decisions rather than plumbing.
 
@@ -676,16 +674,8 @@ before shipping.
 **BATCH A3 — the location stops being asked, and `art-009` is replanned (Sep 2026, on request).**
 Two cards, `art-009` and `art-010`, and one change to the format itself.
 
-**THE FOURTH FIELD IS GONE FROM THE QUESTION SIDE AND THE LOCATION IS STILL ON THE ANSWER.** The
-request was to "remove the 'where is it now' from the question but ensure it's mentioned on the answer
-side", and the whole of it is one entry taken out of `ART_FIELDS`. Nothing else moved: `location` is
-still derived by `cardArtAnswers`, still required of every card by `add-card.js`, and still printed by
-`cardFactsHTML`, which reads `facts` directly — so the row the reader is shown is the row the label
-table is matching. **Both halves of that fail silently and in opposite directions** — a fourth input
-coming back is a question the format no longer asks, and a grid that stops drawing the row is a fact
-the reader simply never gets — so `test-artwork-cards.js` asserts both, and the one rule that lost its
-teeth is kept in a weaker form: the `Location` cell was worded to carry its town because it was GRADED,
-and it still carries it because a reader who does not know the museum cannot place it either.
+**Location** left `ART_FIELDS` in September 2026. Since December 2026, `derivativeRows`
+asks about it separately. Include the town in the location when the museum name omits it.
 
 **`art-009` IS NOW THE VENUS OF PŘEDMOSTÍ**, and the slot is what chose it. The line's year is fixed
 and the deck is a timeline, so its replacement had to be a single object at the same horizon — which in

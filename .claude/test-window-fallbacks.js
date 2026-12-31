@@ -239,7 +239,7 @@ const zoomTrail = async (page, btn, n) => { const z = []; const b = await (await
     check("the card is otherwise intact: its Reveal button is there", await page.evaluate(() => !!document.querySelector("#reveal-btn")));
     await page.evaluate(() => document.querySelector("#reveal-btn").click()); await sleep(900);
     const back = await page.evaluate(() => ({ answer: (document.querySelector(".answer .val") || {}).textContent || "", facts: document.querySelectorAll(".cf-tile").length, sources: document.querySelectorAll(".src-item").length }));
-    check("...and Reveal still shows the answer (Texas), the facts box and the sources", /Texas/.test(back.answer) && back.facts >= 3 && back.sources >= 5, JSON.stringify(back));
+    check("...and Reveal still shows Texas and the sources without the facts box", /Texas/.test(back.answer) && back.facts === 0 && back.sources >= 5, JSON.stringify(back));
     // a locator on the back of a history card: the same sentence, the answer around it intact
     const L = await newPage(withGL, { refuse: true, session: sessionFor("rm-003", true) });
     await L.page.goto(url("#study"), { waitUntil: "load" }); await L.page.reload({ waitUntil: "load" });
