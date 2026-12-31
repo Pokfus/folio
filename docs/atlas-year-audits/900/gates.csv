@@ -1,0 +1,8 @@
+artifact,threshold,exclusive,bytes,available
+history.bin,23800000,True,12396320,11403679
+history.bin (stop),24000000,True,12396320,11603679
+polity-index.js,60000,True,58337,1662
+card-places.js,200000,False,110501,89499
+history-wars.bin,2500000,False,2455056,44944
+history-ww2.bin,5200000,False,4784636,415364
+twins,12000000,True,11101586,898413

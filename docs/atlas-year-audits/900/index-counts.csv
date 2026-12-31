@@ -1,0 +1,7 @@
+case,polities,ranges,capitals,aliases,aliased,gaps,discontinuities,qids,extra,neutral,retains_original_rows
+original,705,966,129,287,265,176,261,680,31,294,True
+zero,705,966,129,287,265,176,261,680,31,294,True
+reduced,706,967,129,287,265,176,261,681,31,295,True
+burgundy,706,967,129,287,265,176,261,681,31,295,True
+package,707,968,129,287,265,176,261,682,31,296,True
+stress,745,1006,129,287,265,176,261,720,31,334,True
