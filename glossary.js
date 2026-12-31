@@ -23069,9 +23069,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Moscow,_Third_Rome": "c. 1523",
 "Vasili_III_of_Russia": "1505–1533",
 "Pskov_Republic": "1348–1510",
-"Principality_of_Ryazan": "until 1521",
-"Siege_of_Smolensk_(1514)": "1514",
-"Maximus_the_Greek": "c. 1470–1555/56",
+"Principality_of_Ryazan": "12th century–c. 1521",
+"Siege_of_Smolensk_(1514)": "Summer 1514",
+"Maximus_the_Greek": "c. 1470–1556",
 "Notes_on_Muscovite_Affairs": "1549",
 "Ivan_the_Terrible": "1530–1584",
 "Elena_Glinskaya": "died 1538",
@@ -28230,7 +28230,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Moscow_Kremlin": "1147 – present; brick walls 1485–1516",
 "Dormition_Cathedral,_Moscow": "1475–1479",
 "Muscovite–Lithuanian_Wars": "1487–1537",
-"Heresy_of_the_Judaizers": "1471–1504"
+"Heresy_of_the_Judaizers": "1471–1504",
+"Prikaz": "16th–early 18th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35697,7 +35698,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pereslavl-Zalessky": ["Pereslavl-Zalesskiy","Pereslavl-Zalesskii"],
 "Preobrazhenskoye_District": ["Preobrazhenskoe","Preobrazhenskoye"],
 "Qasim_Khanate": ["Kasimov Khanate","Khanate of Kasimov","Tsardom of Kasimov"],
-"Sigismund_von_Herberstein": ["Herberstein","Sigmund von Herberstein"],
+"Sigismund_von_Herberstein": ["Herberstein","Sigmund von Herberstein","Rerum Moscoviticarum Commentarii","Notes on Muscovite Affairs"],
 "Stepan_Kuchka": ["Kuchkovo"],
 "Sviatoslav_Olgovich": ["Svyatoslav Olgovich"],
 "Trinity_Cathedral_on_Trinity_Square": ["Trinity Cathedral on Trinity Square"],
@@ -50028,10 +50029,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Moscow,_Third_Rome": ["concept","religion","politics","history","russia","muscovy"],
 "Vasili_III_of_Russia": ["ruler","person","history","politics","russia","muscovy"],
 "Pskov_Republic": ["state","politics","history","russia","muscovy","pskov"],
-"Principality_of_Ryazan": ["state","politics","russia","muscovy"],
-"Siege_of_Smolensk_(1514)": ["battle","warfare","russia","muscovy","lithuania"],
-"Maximus_the_Greek": ["person","religion","literature","russia","muscovy"],
-"Prikaz": ["institution","politics","government","russia","muscovy"],
+"Principality_of_Ryazan": ["state","politics","history","russia","muscovy"],
+"Siege_of_Smolensk_(1514)": ["battle","warfare","history","russia","muscovy","lithuania"],
+"Maximus_the_Greek": ["person","religion","literature","history","russia","muscovy"],
+"Prikaz": ["institution","politics","government","history","russia","muscovy"],
 "Notes_on_Muscovite_Affairs": ["text","history","literature","russia","muscovy"],
 "Ivan_the_Terrible": ["person","ruler","politics","history","russia"],
 "Elena_Glinskaya": ["person","ruler","politics","history","russia"],

@@ -59104,12 +59104,12 @@
    "status": "ok"
   },
   "ru-190": {
-   "answer": "Rerum Moscoviticarum Commentarii",
-   "title": "Notes on Muscovite Affairs",
-   "url": "https://en.wikipedia.org/wiki/Notes_on_Muscovite_Affairs",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Rerum Moscoviticarum Commentarii"
+   "answer": "Sigismund von Herberstein",
+   "title": "Sigismund von Herberstein",
+   "url": "https://en.wikipedia.org/wiki/Sigismund_von_Herberstein",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-191": {
    "answer": "Ivan the Terrible",
