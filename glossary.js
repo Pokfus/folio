@@ -19262,7 +19262,11 @@ window.GLOSSARY = {
 "Akbar's_Rajput_policy": "",
 "Administration_of_Akbar": "",
 "Mughal_painting_under_Jahangir": "",
-"Jesuit_missions_to_Akbar": ""
+"Jesuit_missions_to_Akbar": "",
+"Shah_Jahan’s_Deccan_campaigns": "",
+"Mughal_war_of_succession_(1657–1661)": "",
+"Aurangzeb's_religious_policy": "",
+"Reimposition_of_the_jizya": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21354,7 +21358,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Akbar": "1542–1605",
 "Shah_Jahan": "1592–1666",
 "Taj_Mahal": "Begun 1632",
-"Aurangzeb": "Reigned 1658 – 1707",
+"Aurangzeb": "1618–1707",
 "Mansabdar": "Horse branding ordered 1574",
 "Sikhism": "Nanak lived 1469 – 1539",
 "Maratha_Empire": "1674 – 1818",
@@ -25961,7 +25965,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mumtaz_Mahal": "1593–1631",
 "Shahjahanabad": "1639–1648",
 "Red_Fort": "1639–1648",
-"Peacock_Throne": "c. 1635–1739",
+"Peacock_Throne": "1628–1739",
 "Mughal_architecture": "16th–18th centuries",
 "Deccan_famine_of_1630–1632": "1630–1632",
 "Dara_Shikoh": "1615–1659",
@@ -28606,7 +28610,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Akbarnama": "c. 1590–1602",
 "Ain-i-Akbari": "finished 1597–1598",
 "Mughal_painting": "16th to 18th centuries",
-"Jesuit_missions_to_Akbar": "1580–1605"
+"Jesuit_missions_to_Akbar": "1580–1605",
+"Shah_Jahan’s_Deccan_campaigns": "1629–1657",
+"Mughal_war_of_succession_(1657–1661)": "1657–1659",
+"Aurangzeb's_religious_policy": "1658–1707",
+"Reimposition_of_the_jizya": "1679"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37813,7 +37821,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mumtaz_Mahal": ["Mumtaz Mahal","Mumtaz Mahall","Arjumand Banu Begum","Arjumand Banu","Mumtaz"],
 "Shahjahanabad": ["Shahjahanabad","Shahjahānābād","Jahanabad","Old Delhi"],
 "Red_Fort": ["Red Fort","Lal Qila","Lal Qil‘ah","Qila-i-Mubarak","Delhi Fort"],
-"Peacock_Throne": ["Peacock Throne","Takht-i-Taus","Takht-e Tavus","Takht-i-Tavus"],
+"Peacock_Throne": ["Peacock Throne","Takht-i-Taus","Takht-e Tavus","Takht-i-Tavus","Jewelled Throne"],
 "Mughal_architecture": ["Mughal architecture","Mughul architecture","Mughal architecture under Shah Jahan","Indo-Persian architecture"],
 "Deccan_famine_of_1630–1632": ["Deccan famine of 1630–1632","Deccan famine","Gujarat famine of 1630","famine of 1630–31","Satiasio Kal"],
 "Dara_Shikoh": ["Dara Shikoh","Dara Shukoh","Dara Shikuh","Dara"],
@@ -42139,7 +42147,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mughal_painting_under_Jahangir": ["Jahangiri painting","Jahangir-period painting"],
 "Shah_Jahan": ["Shah Jahan","Shahjahan","Prince Khurram","Shah Jahan I"],
 "Taj_Mahal": ["the Taj","Taj Mahal, Agra"],
-"Jesuit_missions_to_Akbar": ["Jesuit missions to Akbar","Jesuit mission to Akbar","Jesuit missions to the Mughal court"]
+"Jesuit_missions_to_Akbar": ["Jesuit missions to Akbar","Jesuit mission to Akbar","Jesuit missions to the Mughal court"],
+"Shah_Jahan’s_Deccan_campaigns": ["Shah Jahan’s Deccan campaigns","Shah Jahan's Deccan campaigns","Mughal conquest of Ahmadnagar"],
+"Mughal_war_of_succession_(1657–1661)": ["Mughal war of succession","Mughal War of Succession (1657–1659)","War of succession of Shah Jahan’s sons"],
+"Aurangzeb": ["Aurangzeb","Aurangzib","Alamgir","Alamgir I","Aurangzeb Alamgir"],
+"Aurangzeb's_religious_policy": ["Aurangzeb's religious policy","Aurangzeb’s religious policy","Religious policy of Aurangzeb"],
+"Reimposition_of_the_jizya": ["Reimposition of the jizya","Reimposition of the jizya (1679)","Restoration of the jizya"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46455,7 +46468,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Akbar": ["person","ruler","history","india","religion"],
 "Shah_Jahan": ["person","ruler","history","india","architecture"],
 "Taj_Mahal": ["building","architecture","history","india","art"],
-"Aurangzeb": ["person","ruler","history","india","warfare"],
+"Aurangzeb": ["person","ruler","history","india","mughal empire"],
 "Mansabdar": ["title","history","government","mughal empire","india"],
 "Sikhism": ["concept","religion","history","india","practice"],
 "Maratha_Empire": ["state","empire","history","india","warfare"],
@@ -56307,11 +56320,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Thomas_Roe": ["person","politics","trade","england","history","india"],
 "Mumtaz_Mahal": ["person","women","history","mughal empire","india"],
 "Shahjahanabad": ["city","architecture","history","mughal empire","india"],
-"Red_Fort": ["monument","architecture","history","mughal empire","india"],
-"Peacock_Throne": ["artefact","art","history","mughal empire","india"],
-"Mughal_architecture": ["architecture","art","history","mughal empire","india"],
-"Deccan_famine_of_1630–1632": ["event","economy","history","mughal empire","india"],
-"Dara_Shikoh": ["person","religion","politics","mughal empire","india"],
+"Red_Fort": ["building","architecture","mughal empire","delhi","india"],
+"Peacock_Throne": ["object","art","mughal empire","india"],
+"Mughal_architecture": ["architecture","art","mughal empire","india"],
+"Deccan_famine_of_1630–1632": ["event","famine","mughal empire","deccan","india"],
+"Dara_Shikoh": ["person","history","india","religion","mughal empire"],
 "Shivaji": ["person","ruler","history","india","marathas"],
 "Ganimi_Kava": ["concept","warfare","history","india","marathas"],
 "Sambhaji": ["person","ruler","history","india","marathas"],
@@ -61779,7 +61792,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Akbar's_Rajput_policy": ["history","concept","india","mughal empire"],
 "Administration_of_Akbar": ["institution","politics","history","india","mughal empire"],
 "Mughal_painting_under_Jahangir": ["art","practice","history","mughal empire","india"],
-"Jesuit_missions_to_Akbar": ["event","history","religion","india"]
+"Jesuit_missions_to_Akbar": ["event","history","religion","india"],
+"Shah_Jahan’s_Deccan_campaigns": ["war","mughal empire","deccan","india"],
+"Mughal_war_of_succession_(1657–1661)": ["war","history","india","mughal empire"],
+"Aurangzeb's_religious_policy": ["religion","history","india","mughal empire"],
+"Reimposition_of_the_jizya": ["event","religion","history","india","mughal empire"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
