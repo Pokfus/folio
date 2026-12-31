@@ -257,7 +257,7 @@ have not this session.
 
 | collection or deck | id | prefix | plan | decks / leaves | state |
 |---|---|---|---|---|---|
-| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete |
+| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete; all 1000 through the combined audit with a second reading, Dec 2026 (records: `docs/full-audits/wh-001-100.md` … `wh-901-1000.md`) |
 
 📖 `docs/wh-refinement-audit.md` — READ BEFORE TOUCHING ANY `wh-` CARD (the Oct 2026 refinement: Greece's rules plus deep time, batches, ledger; `node .claude/wh-audit.js`). 📖 `docs/wh-chronology.md` — READ BEFORE WRITING A DATE ON A `wh-` CARD.
 
