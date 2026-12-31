@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2522 · ongoing.** 19,125 terms, 687 complete, 364 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2523 · ongoing.** 19,125 terms, 690 complete, 361 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
@@ -150,7 +150,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-013 at Pluto, Portraits of Periodical Offering of Liang and Predynastic figurines. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-013 at Priest-King (sculpture), Prokaryote and Protein. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1590,3 +1590,7 @@ The 500 batches still have 684 complete, 367 in research, 194 blocked and 17,880
 **31 December 2026 · 1.2522 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Planetesimal, Plant cell and Plastered human skulls.** Separated the Arrokoth encounter from the formation of planetesimals. Checked the distinction between chloroplasts and storage plastids and the roles of the central vacuole. Named the Pre-Pottery Neolithic B for the Levantine examples without applying one skull’s dates to the whole practice. The Yiftahel flint chip may represent an iris or pupil. Checked 13 open glossary references, two undated cards and both readers. Reverted key reordering by the authoring helper on 17 unrelated cards, including the Jupiter deity card.
 
 Of 19,125 entries, 687 are complete, 364 in research, 194 blocked and 17,880 screened only. Objects have 570 complete, 248 in research and 215 screened only. Restored 407 approvals with 490 reassessments left, including 126 blocked. Next in object-013 (19 complete, 20 in research and 1 screened only) are Pluto, Portraits of Periodical Offering of Liang and Predynastic figurines.
+
+**31 December 2026 · 1.2523 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Pluto, Portraits of Periodical Offering of Liang and Predynastic figurines.** Separated the January plates from the 18 February 1930 discovery, the IAU decision from the New Horizons flyby, and the envoys of about 526–536 CE from the Song copy. Gave the Egyptian examples a period and checked the separate Badarian and Naqada II ranges. Preserved the disagreement within the Met record for 54.28.2 on the kind of ivory. Checked 14 open glossary references, both readers, the card questions and all 11 rows with both citation methods.
+
+Of 19,125 entries, 690 are complete, 361 in research, 194 blocked and 17,880 screened only. Objects have 573 complete, 245 in research and 215 screened only. Restored 410 approvals with 487 reassessments left, including 126 blocked. Next in object-013 (22 complete, 17 in research and 1 screened only) are Priest-King (sculpture), Prokaryote and Protein.

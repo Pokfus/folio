@@ -23712,7 +23712,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anseung": "fl. 670–683",
 "Northeast_Project": "2002–2007",
 "Geunchogo_of_Baekje": "346–375 (reigned)",
-"Portraits_of_Periodical_Offering_of_Liang": "c. 526–536",
+"Portraits_of_Periodical_Offering_of_Liang": "Envoys c. 526–536 CE, Song copy",
 "Gaero_of_Baekje": "455–475 (reigned)",
 "Ungjin": "475–538 (capital)",
 "Sabi_(Korea)": "538–660 (capital)",
@@ -28250,7 +28250,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "German_excavations_at_Babylon": "Began 26 March 1899",
 "Excavations_at_Ur": "Joint expedition 1922 – 1934",
 "Pilum": "Examples from c. 225–200 BCE",
-"Plastered_human_skulls": "Levantine examples, Pre-Pottery Neolithic B"
+"Plastered_human_skulls": "Levantine examples, Pre-Pottery Neolithic B",
+"Predynastic_figurines": "Egypt, 5th–4th millennia BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34166,7 +34167,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Onjo_of_Baekje": ["Onjo"],
 "Liaoxi_Commandery": ["Liaoxi"],
 "Geunchogo_of_Baekje": ["Geunchogo","King Geunchogo"],
-"Portraits_of_Periodical_Offering_of_Liang": ["Liang Zhigongtu","Liang Zhigong tu"],
+"Portraits_of_Periodical_Offering_of_Liang": ["Liang Zhigongtu","Liang Zhigong tu","Yangjikgongdo"],
 "Gaero_of_Baekje": ["Gaero","King Gaero","Geungaeru"],
 "Sabi_(Korea)": ["Sabi","Soburi"],
 "Muryeong_of_Baekje": ["Muryeong","King Muryeong","Sama"],
