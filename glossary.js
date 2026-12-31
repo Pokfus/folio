@@ -20528,7 +20528,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Al-Khwarizmi": "c. 780 – 850 CE",
 "Avicenna": "c. 970 – 1037 CE",
 "Great_Mosque_of_Córdoba": "begun 785 or 786 CE",
- "Fascism": "from 1919",
+"Fascism": "from 1919",
 "Fatimid_Caliphate": "909 – 1171 CE",
 "Al-Azhar": "founded 970 CE",
 "Ibn_Battuta": "1304 – 1368 or 1369 CE",
