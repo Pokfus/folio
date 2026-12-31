@@ -19139,7 +19139,9 @@ window.GLOSSARY = {
 "Architecture_in_Kievan_Rus'": "",
 "Legacy_of_Kievan_Rus'": "",
 "Teutonic_Order": "",
-"Mongol_tribute": ""
+"Mongol_tribute": "",
+"Tokhtamysh–Timur_war": "",
+"Breakup_of_the_Golden_Horde": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23031,8 +23033,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Swedish–Novgorodian_Wars": "1142–1445",
 "Union_of_Krewo": "14 August 1385",
 "Özbeg_Khan": "r. 1313–1341",
-"Tokhtamysh": "d. c. 1406 CE",
-"Battle_of_the_Terek_River": "1395 CE",
+"Tokhtamysh": "r. c. 1378–1395",
+"Battle_of_the_Terek_River": "15 April 1395",
 "Daniel_of_Moscow": "d. 1303 CE",
 "Yury_of_Moscow": "d. 1325 CE",
 "Peter_of_Moscow": "died 1326",
@@ -24864,7 +24866,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Stephanie_Dalley": "b. 1943",
 "Livonian_Order": "1237–1561",
 "Grand_Duchy_of_Lithuania": "13th century – 1795",
-"Khanate_of_Kazan": "1438–1552",
+"Khanate_of_Kazan": "1438 or 1445 – 1552",
 "Grand_Principality_of_Moscow": "1263–1547",
 "Meñli_I_Giray": "1445–1515",
 "Province_of_Maryland": "1632–1776",
@@ -28201,7 +28203,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Teutonic_Order": "1190–present",
 "Jarlig": "13th–15th century",
 "Mongol_tribute": "13th century – 1471",
-"Darughachi": "13th–14th century"
+"Darughachi": "13th–14th century",
+"Mamai": "d. 1380 or 1381",
+"Tokhtamysh–Timur_war": "1385–1396",
+"Breakup_of_the_Golden_Horde": "1395–1502"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33259,10 +33264,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Union_of_Krewo": ["Act of Krewo","Union of Kreva","Krewo Union"],
 "Özbeg_Khan": ["Uzbeg Khan","Uzbek Khan","Ozbeg"],
 "Mamai": ["Mamay"],
-"Tokhtamysh": ["Toqtamish","Tokhtamish"],
 "Battle_of_the_Terek_River": ["Battle of the Terek"],
 "Edigu": ["Edigei","Yedigei","Idegei"],
-"Khanate_of_Kazan": ["Kazan Khanate","Khanate of Kazan"],
+"Khanate_of_Kazan": ["Kazan Khanate"],
 "Grand_Principality_of_Moscow": ["Grand Duchy of Moscow","Muscovy","Grand Principality of Moscow","Muscovite"],
 "Daniel_of_Moscow": ["Daniil Aleksandrovich","Daniel of Moscow"],
 "Yury_of_Moscow": ["Yury Danilovich","Yuri Danilovich","Yury of Moscow","Yuri of Moscow"],
@@ -41560,7 +41564,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"],
 "Yam_(route)": ["Mongol yam","Mongol relay post","Mongol postal system"],
 "Teutonic_Order": ["Teutonic Knights","Teutonic Order","Deutscher Orden","German Order"],
-"Mongol_tribute": ["Mongol tribute","vykhod","Horde tribute","ordynsky vykhod"]
+"Mongol_tribute": ["Mongol tribute","vykhod","Horde tribute","ordynsky vykhod"],
+"Tokhtamysh–Timur_war": ["Timur–Tokhtamysh war","war of Tokhtamysh and Timur"],
+"Breakup_of_the_Golden_Horde": ["breakup of the Golden Horde","disintegration of the Golden Horde","fall of the Golden Horde"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49937,7 +49943,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tokhtamysh": ["person","ruler","history","warfare","mongols"],
 "Battle_of_the_Terek_River": ["battle","warfare","history","mongols"],
 "Edigu": ["person","ruler","history","warfare","mongols"],
-"Khanate_of_Kazan": ["state","history","politics","mongols"],
+"Khanate_of_Kazan": ["state","history","politics","mongols","russia"],
 "Grand_Principality_of_Moscow": ["state","history","politics","russia"],
 "Daniel_of_Moscow": ["person","ruler","history","politics","russia"],
 "Yury_of_Moscow": ["person","ruler","history","politics","russia"],
@@ -61077,7 +61083,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
 "Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
 "Teutonic_Order": ["institution","warfare","religion","history","europe","crusades"],
-"Mongol_tribute": ["practice","politics","history","golden horde","russia"]
+"Mongol_tribute": ["practice","politics","history","golden horde","russia"],
+"Tokhtamysh–Timur_war": ["war","warfare","history","mongols","russia"],
+"Breakup_of_the_Golden_Horde": ["event","politics","history","mongols","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

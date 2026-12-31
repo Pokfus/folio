@@ -58603,18 +58603,20 @@
    "status": "ok"
   },
   "ru-123": {
-   "answer": "Battle of the Terek River",
-   "title": "Battle of the Terek River",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Terek_River",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tokhtamysh–Timur war",
+   "title": "Tokhtamysh–Timur war",
+   "url": "https://en.wikipedia.org/wiki/Tokhtamysh%E2%80%93Timur_war",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-124": {
-   "answer": "Edigu",
-   "title": "Edigu",
-   "url": "https://en.wikipedia.org/wiki/Edigu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "breakup of the Golden Horde",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-125": {
    "answer": "Khanate of Kazan",
