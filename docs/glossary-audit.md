@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2520 · ongoing.** 19,125 terms, 684 complete, 367 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2521 · ongoing.** 19,125 terms, 684 complete, 367 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
@@ -1584,3 +1584,5 @@ Of 19,125 entries, 684 are complete, 367 in research, 194 blocked and 17,880 scr
 Adapted the questions for the navicert, Nazi gold, pink triangle, Enigma machine, Cross of Honour of the German Mother and K-ration to the revised cards. Distinguished the 1916 certificates from the 1939 revival and separated the German parliament’s vote from the earlier criminal law. Added checks for all six cards. Revised the Mars questions to ask about the Satricum inscription and the disputed dedication date of the temple of Mars Ultor. Checked all 70,891 derivative questions, including 26,698 History and Science date questions. The reader leaves 1,839 rows uncited against a ceiling of 1,553, compared with 1,879 on unchanged main. The older inference check counts 2,500 here and 2,539 on main. The register has zero drift.
 
 The 500 batches still have 684 complete, 367 in research, 194 blocked and 17,880 screened only. Of the original reassessments, 404 have regained approval and 493 remain. Resume object-013 at Planetesimal, Plant cell and Plastered human skulls.
+
+**31 December 2026 · 1.2521 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Planned history collections.** Integrated main `10fe8fba0` (#1326). Compared the changes in the reader, collection tree, card plans and documentation with main. All 120 new subdecks are empty. All 16,387 live cards, 19,125 glossary entries, 1,245 reviews and 500 batch assignments remain as in 1.2520. Next in object-013 is Planetesimal (astro-094), followed by Plant cell and Plastered human skulls.

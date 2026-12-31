@@ -282,6 +282,9 @@ have not this session.
 
 | The Second World War | `ww2` | `ww2-` | `docs/ww2-card-plan.md` | 8 / 30 | live |
 | The First World War | `ww1` | `ww1-` | `docs/ww1-card-plan.md` | 9 / 37 | empty |
+| Great Britain | `greatbritain` | `gb-` | `docs/great-britain-card-plan.md` | 9 / 40 | empty |
+| The Middle Ages | `middleages` | `ma-` | `docs/middle-ages-card-plan.md` | 9 / 40 | empty |
+| The Netherlands | `netherlands` | `nl-` | `docs/netherlands-card-plan.md` | 9 / 40 | empty |
 | Architecture | `arch` | `arch-` | `docs/architecture-card-plan.md` | 9 / 39 | empty |
 | Middle-earth | `middleearth` | `mid-` | `docs/middleearth-card-plan.md` | 9 / 40 | empty |
 | Westeros | `westeros` | `wes-` | `docs/westeros-card-plan.md` | 9 / 41 | empty |

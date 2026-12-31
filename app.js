@@ -32567,6 +32567,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     egypt: "pyramid",
     ww2: "plane",
     ww1: "wire",
+    greatbritain: "crown",
+    middleages: "castle",
+    netherlands: "ship",
     arch: "arch",
     middleearth: "ring",
     westeros: "raven",
@@ -32946,6 +32949,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const COLLECTION_SETS = {
     "col-40": ["rome"], "col-13": ["greece"], egypt: ["egypt"], mesopotamia: ["neareast"], china: ["china"],
     japan: ["eastasia"], korea: ["eastasia"], "col-43": ["india"], vikingage: ["medieval"], france: ["medieval", "modern"],
+    greatbritain: ["medieval", "modern"], netherlands: ["medieval", "modern"],
     "col-41": ["americas", "modern"], "col-42": ["medieval", "modern"], ww1: ["modern"], ww2: ["modern"], coldwar: ["modern"],
   };
   const _artefactSetMemo = new WeakMap();   // keyed by the pool's own objects, which refreshArtefacts replaces
@@ -39410,6 +39414,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "col-8": 1000, "col-13": 1000, "col-40": 1000, "col-41": 1000, "col-42": 1000, "col-43": 1000,
     china: 1000, egypt: 1000, ww2: 1000, japan: 1000, psych: 1000, phil: 1000, bio: 1000,
     paleo: 1000, korea: 1000, art: 1000,
+    greatbritain: 1000, middleages: 1000, netherlands: 1000,
     /* World Geography's 471 is 233 countries + 238 capitals. Flags' 466 is the 233 FLAGS and the 233
        DRAW cards — two decks that were World Geography's for a week and are a collection of their own
        again (Sep 2026, on request). See docs/flags-card-plan.md and docs/flags-draw-card-plan.md. */
@@ -40202,6 +40207,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        means nothing is worse than a crowded one that means something. Looked at as a banner and as its
        20% wash beside its neighbours. */
     ww1:      { bg: "#686E52" },
+    greatbritain: { bg: "#355985" }, // indigo
+    middleages:   { bg: "#823C3F" }, // madder
+    netherlands:  { bg: "#BA501A" }, // burnt orange
     /* cyanotype blue (Architecture) — MEASURED against the 32 hues then on the shelf, and the collection
        whose two OBVIOUS colours were both refused on the numbers. STONE first: a warm limestone or
        travertine is what a reader would expect an architecture banner to wear, and the best mid-toned
