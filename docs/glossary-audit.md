@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2495 · ongoing.** 18,805 terms, 634 complete, 417 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2496 · ongoing.** 18,805 terms, 639 complete, 412 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Mesophyll, Meteoroid and Metternich Stela. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Mitochondrion, Mohur and Mokkan. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1448,3 +1448,9 @@ Of 18,805 entries, 634 are complete, 417 in research, 194 blocked and 17,560 scr
 **31 December 2026 · 1.2494 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Phone study bar.** Integrated #1314 at `4592e6676`. Kept Undo above the card after reveal and both sets of changelog items. No register, card, map or source changes. Resume at Mesophyll.
 
 **31 December 2026 · 1.2495 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Study progress.** Integrated #1313 at `9315da7f9`, including daily totals, the next subject and deck progress. Preserved #1314, the glossary reader and all register data. Resume at Mesophyll.
+
+**31 December 2026 · 1.2496 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Leaves, meteors, the Metternich Stela, microtubules and Miranda.** Checked Mesophyll and bio-177 against the leaf section and maize anatomy. On astro-210 a shooting star no longer links to Star and the surviving piece is a meteorite as soon as it reaches the ground. The animated labels distinguish all three terms. The stela belongs to 360–343 BCE. Its probable original temple at Heliopolis is distinct from Alexandria and from the small marble comparison. Used the Met’s exact 83.5 cm and the inscription on the base. Checked the locator at both widths. Replaced the disputed public domain photograph on Microtubule and bio-127 with a licensed illustration. NASA dates Kuiper’s discovery to 16 February 1948 and Voyager 2’s close pass to 24 January 1986. Neither dates Miranda itself.
+
+Five definitions cite 19 open references. Verified the four paired cards, all eight data rows by both citation routes and the readers on desktop and phone. Inferred gaps fell to 2,376 and reader gaps to 1,869. The full layout run on the #1314 integration timed out at desktop Undo. The same Undo section passed 9/9 on both unchanged 9315da7f9 and the #1313 integration.
+
+Of 18,805 entries, 639 are complete, 412 in research, 194 blocked and 17,560 screened only. Objects have 522 complete, 296 in research and 208 screened only. Restored 359 approvals with 538 reassessments left, including 126 blocked. Next in object-011 (32 complete, 7 in research and 1 screened only) are Mitochondrion, Mohur and Mokkan.

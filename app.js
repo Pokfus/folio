@@ -2859,6 +2859,7 @@
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-131": ["Vikings"], // The two Viking landers.
+    "astro-210": ["Star"], // A shooting star is the light of a meteor.
     "astro-120": ["Galileo_Galilei"], // The December 1990 spacecraft flyby.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.

@@ -22843,10 +22843,10 @@
     ]
   },
   "Mesophyll": {
-    "reviewedOn": "2026-12-30",
-    "digest": "f3f0ee930a7c0d68c0a9",
-    "cardDigest": "eba6e07cfc1d941bc545",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "00cd31aac1a925e0472e",
+    "cardDigest": "00e9a0415deecc36e5e6",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22855,24 +22855,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "improved",
-    "cards": "ok",
+    "aliases": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the anatomy and photosynthesis chapters with bio-177 and C4 fixation. Kept the Leaf section suppressed. Used Mnolf’s actual cross-section in place of a leaf montage. The two specialist DOI routes did not yield text. Compared the palisade and spongy layers with the leaf sections in Biology 2e, Botany and The Science of Plants. The general entry still serves bio-177. Spongy mesophyll now has a separate entry for bio-576.",
+    "notes": "Checked leaf sections, chloroplasts, pores and transport against six works on bio-177, including the different arrangement in maize. Inspected Mnolf’s cross section and reused it on the card. No calendar date for the tissue. Kept the Spongy mesophyll link and the decision to omit a section-only destination.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "review of revised sources and alias split"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -22905,46 +22898,91 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-30",
+        "digest": "f3f0ee930a7c0d68c0a9",
+        "cardDigest": "eba6e07cfc1d941bc545",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the anatomy and photosynthesis chapters with bio-177 and C4 fixation. Kept the Leaf section suppressed. Used Mnolf’s actual cross-section in place of a leaf montage. The two specialist DOI routes did not yield text. Compared the palisade and spongy layers with the leaf sections in Biology 2e, Botany and The Science of Plants. The general entry still serves bio-177. Spongy mesophyll now has a separate entry for bio-576.",
+        "issues": []
       }
     ]
   },
   "Meteoroid": {
-    "reviewedOn": "2026-12-29",
-    "digest": "fbeaa610a97233d8fedf",
-    "cardDigest": "34fae5816c61eeef3749",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "faadee06623a71b9bcbd",
+    "cardDigest": "e54aeb32c4c3bf28cc71",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared NASA’s three names with OpenStax on the source of the light and related astronomy cards. The animation illustrates the successive terms. Avoided treating the streak as the solid body. Checked astro-210 and the Britannica account of the transition from meteoroid to meteorite. The term identifies a class of objects without a single date.",
+    "notes": "Separated a body in space, the meteor and the surviving meteorite. No recovery requirement or single size boundary. Compared the Perseid radiant and fireball brightness with the astronomy sources on astro-210. Checked the animation frame by frame and suppressed Star for a shooting star. No heading date.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-29",
+        "digest": "fbeaa610a97233d8fedf",
+        "cardDigest": "34fae5816c61eeef3749",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared NASA’s three names with OpenStax on the source of the light and related astronomy cards. The animation illustrates the successive terms. Avoided treating the streak as the solid body. Checked astro-210 and the Britannica account of the transition from meteoroid to meteorite. The term identifies a class of objects without a single date.",
+        "issues": []
+      }
+    ]
   },
   "Metternich_Stela": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4200d5309abd627a94ca",
-    "cardDigest": "577e48b1a91132fbaa55",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "721d21888b800c5b9020",
+    "cardDigest": "0a1f8aaa136c4f577757",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22953,30 +22991,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The Met identifies metagreywacke and gives 83.5 cm, consistent with rounded eg-556. Compared First on healing stelae. Kept the full Met object distinct from a generic cippus. Omitted the unsupported gift history.",
+    "notes": "First and the Met agree on Nectanebo II, 360–343 BCE. Matched the inscription to Budge and the separate cat spell to Kousoulis. The Met’s 50.85 is metagreywacke, 83.5 cm, distinct from 41.160.119. Qualified the Heliopolis temple on eg-556 and checked the pin, map controls, CC0 photograph and four rows.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4200d5309abd627a94ca",
+        "cardDigest": "577e48b1a91132fbaa55",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Met identifies metagreywacke and gives 83.5 cm, consistent with rounded eg-556. Compared First on healing stelae. Kept the full Met object distinct from a generic cippus. Omitted the unsupported gift history.",
+        "issues": []
+      }
+    ]
   },
   "Microtubule": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7ea25b6a72f57b9587b9",
-    "cardDigest": "a5b543b3d6ba8af75ed6",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "fd92d1a0baa7e884310d",
+    "cardDigest": "3a8d3e84a72652f82171",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22985,24 +23043,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the two textbooks on subunits, cargo and the spindle with bio-127 to 129. The cited review was inaccessible. Checked green microtubules against red actin in the fibroblast.",
+    "notes": "Compared tubulin strands, motor proteins, chromosome separation and cilia with six sources on bio-127. The NIGMS gallery now specifies noncommercial terms for the university micrograph. Replaced it in both readers with TheTrappist’s own CC BY-SA 3.0 drawing of dynein on a microtubule. No date for the structure.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7ea25b6a72f57b9587b9",
+        "cardDigest": "a5b543b3d6ba8af75ed6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the two textbooks on subunits, cargo and the spindle with bio-127 to 129. The cited review was inaccessible. Checked green microtubules against red actin in the fibroblast.",
+        "issues": []
+      }
+    ]
   },
   "Mitochondrion": {
     "reviewedOn": "2026-12-26",
@@ -23232,19 +23310,19 @@
     }
   },
   "Miranda_(moon)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2d1811526d7733918a3c",
+    "reviewedOn": "2026-12-31",
+    "digest": "e72529795f2305f5e427",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -23253,15 +23331,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the Uranian satellites table for radii and period and NASA for the discovery and terrain. Used the Voyager mosaic. Retained the personal name safeguard and the specific moon destination. Linked the planet explicitly after the reader chose the sky god.",
+    "notes": "JPL gives 235.8 km mean radius and Williams gives 1.413479 days. Checked the three coronae and their possible relative age. The 16 February 1948 discovery and 24 January 1986 encounter do not date the moon. Kept the Uranus planet link, personal-name safeguard and zelario12’s eight-frame mosaic under the verified Flickr licence.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2d1811526d7733918a3c",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the Uranian satellites table for radii and period and NASA for the discovery and terrain. Used the Voyager mosaic. Retained the personal name safeguard and the specific moon destination. Linked the planet explicitly after the reader chose the sky god.",
+        "issues": []
+      }
+    ]
   },
   "Mustard_gas": {
     "reviewedOn": "2026-12-26",
