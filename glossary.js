@@ -19260,7 +19260,8 @@ window.GLOSSARY = {
 "Humayun's_exile_and_return": "",
 "Akbar's_conquests": "",
 "Akbar's_Rajput_policy": "",
-"Administration_of_Akbar": ""
+"Administration_of_Akbar": "",
+"Mughal_painting_under_Jahangir": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21350,8 +21351,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mughal_Empire": "1526–1858",
 "Babur": "1483–1530",
 "Akbar": "1542–1605",
-"Shah_Jahan": "1592 – 1666 CE",
-"Taj_Mahal": "Built 1632 – 1653",
+"Shah_Jahan": "1592–1666",
+"Taj_Mahal": "Begun 1632",
 "Aurangzeb": "Reigned 1658 – 1707",
 "Mansabdar": "Horse branding ordered 1574",
 "Sikhism": "Nanak lived 1469 – 1539",
@@ -25953,11 +25954,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Akbar's_tomb": "1605–1613",
 "Jahangir": "1569–1627",
 "Khusrau_Mirza": "1587–1622",
-"Nur_Jahan": "1577–1645",
+"Nur_Jahan": "c. 1577–1645",
 "Jahangirnama": "1605–1624",
-"Thomas_Roe": "c. 1581–1644",
-"Mumtaz_Mahal": "c. 1593–1631",
-"Shahjahanabad": "1639",
+"Thomas_Roe": "1580 or 1581–1644",
+"Mumtaz_Mahal": "1593–1631",
+"Shahjahanabad": "1639–1648",
 "Red_Fort": "1639–1648",
 "Peacock_Throne": "c. 1635–1739",
 "Mughal_architecture": "16th–18th centuries",
@@ -28599,7 +28600,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Subah": "from c. 1580",
 "Din-i_Ilahi": "from c. 1582",
 "Ibadat_Khana": "1575–1576",
-"Sulh-i-kul": "from c. 1587"
+"Sulh-i-kul": "from c. 1587",
+"Mughal_painting_under_Jahangir": "1605–1627"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42128,7 +42130,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Akbar's_conquests": ["Akbar’s conquests","Akbar's conquests","conquests of Akbar"],
 "Akbar's_Rajput_policy": ["Akbar’s Rajput policy","Akbar's Rajput policy","Rajput policy of Akbar"],
 "Mansabdar": ["Mansabdars","Mansabdari","Mansabdari system","Mansab"],
-"Administration_of_Akbar": ["administration of Akbar","Akbar’s administration","Akbar's administration"]
+"Administration_of_Akbar": ["administration of Akbar","Akbar’s administration","Akbar's administration"],
+"Mughal_painting_under_Jahangir": ["Jahangiri painting","Jahangir-period painting"],
+"Shah_Jahan": ["Shah Jahan","Shahjahan","Prince Khurram","Shah Jahan I"],
+"Taj_Mahal": ["the Taj","Taj Mahal, Agra"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -56293,8 +56298,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Khusrau_Mirza": ["person","politics","history","mughal empire","india"],
 "Nur_Jahan": ["person","politics","history","mughal empire","women","india"],
 "Jahangirnama": ["text","literature","history","mughal empire","india"],
-"Thomas_Roe": ["person","politics","trade","england","india"],
-"Mumtaz_Mahal": ["person","politics","history","mughal empire","india"],
+"Thomas_Roe": ["person","politics","trade","england","history","india"],
+"Mumtaz_Mahal": ["person","women","history","mughal empire","india"],
 "Shahjahanabad": ["city","architecture","history","mughal empire","india"],
 "Red_Fort": ["monument","architecture","history","mughal empire","india"],
 "Peacock_Throne": ["artefact","art","history","mughal empire","india"],
@@ -61766,7 +61771,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Humayun's_exile_and_return": ["event","history","mughal empire","politics","india"],
 "Akbar's_conquests": ["history","war","india","mughal empire"],
 "Akbar's_Rajput_policy": ["history","concept","india","mughal empire"],
-"Administration_of_Akbar": ["institution","politics","history","india","mughal empire"]
+"Administration_of_Akbar": ["institution","politics","history","india","mughal empire"],
+"Mughal_painting_under_Jahangir": ["art","practice","history","mughal empire","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
