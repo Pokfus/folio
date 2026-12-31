@@ -1803,26 +1803,12 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .answer-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; flex:0 1 auto; min-width:0;}
 .answer-main .label{margin:0; line-height:1.5; padding-top:0;}
 .answer-av{min-width:0;}
-/* THE LEDGER (2026-12-14, on request — design 1 of the answer box redesigns): the term on the left, the number
-   section in its own panel on the right behind a hairline, the card's kind under the term. `buildBack` adds
-   `.ans-ledger` to every answer box but one carrying a figures grid (`.card-facts` keeps the old row). The box
-   loses its padding to its two halves so the panel's tint and hairline run edge to edge. */
-.answer.ans-ledger{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:0; padding:0; align-items:stretch;}
-.ans-ledger .answer-main{padding:15px 20px 16px; gap:6px;}
-.ans-ledger .answer-av{width:100%;}
 /* the ANSWER label and, at the right, the kind — one line, vertically centred on each other (2026-12-14) */
 .ans-head{display:flex; align-items:center; justify-content:space-between; gap:10px; align-self:stretch; min-width:0;}
 .ans-head .label{flex:0 1 auto; min-width:0;}
-/* a card with no data section has no panel: its term takes the whole box, so the kind reaches the right edge */
 .answer-main:has(> .ans-head){flex:1 1 auto;}
 .ans-kind{display:flex; align-items:center; gap:7px; flex:none; line-height:1.5; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 .ans-kind svg{width:calc(12px * var(--fs)); height:calc(12px * var(--fs)); flex:none;}
-.ans-side{display:flex; flex-direction:column; justify-content:center; min-width:0; padding:15px 18px 16px;
-  border-left:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); background:color-mix(in srgb, var(--card) 45%, transparent); border-radius:0 8px 8px 0;}
-.night .study-card .ans-side{background:transparent;}
-.ans-side .av-row{margin-top:0;}
-.ans-side .dt{row-gap:4px;}
-.ans-side .dt-v{color:var(--ink-soft);}
 /* The answer term and, where the card has one, its flag — a row so the flag is centred on the term rather
    than on the block below it. Only emitted on a card that carries a flag (see cardFlagHTML), so nothing
    else in the answer box changes shape. `min-width:0` on the term is what lets a long name ellipsise
@@ -1909,6 +1895,8 @@ body.night .crit-row.done .crit-lbl{color:#8FA2FF;}
 /* …and the one exception, set by buildBack: a term whose own lower-case initial is part of its name
    (pH, mRNA, tRNA), recognised by a lower-case letter followed immediately by a capital. */
 .answer .val.nocap::first-letter{text-transform:none;}
+/* Keep a derivative answer's source numbers beside its last word. */
+.answer-av > .val:has(+ sup.fn){display:inline;}
 .answer .val a{color:inherit; text-decoration:none; border-bottom:1px solid rgba(200,69,60,.34);}
 .night .answer .val a{border-bottom-color:rgba(240,147,139,.42);}
 /* column-gap 16, not the 7 it was: the label is a small-caps mono word and the value beside it is mono
@@ -1929,35 +1917,6 @@ body.night .crit-row.done .crit-lbl{color:#8FA2FF;}
 .tr-lit{color:var(--ink-soft); font-style:italic; font-family:var(--serif); font-size:calc(13.5px * var(--fs));}
 .tr-k{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:500; flex:none; align-self:center;}
 .py{font-family:var(--sans); font-style:normal; font-weight:400;}
-
-/* ---------- the figures box beside an answer (map cards; see cardFactsHTML) ----------
-   Tiles rather than the date line's two aligned columns, and deliberately so: `.dt` answers "when", in one
-   narrow key/value list, and this answers "how many" — a capital, a population, an area — which reads far
-   better as small facts than as more rows under the same labels.
-
-   IT IS A GRID ON THE RIGHT OF THE ANSWER BOX, a sibling of `.answer-main` in `.answer`'s flex row — the
-   slot `.answer-tr` takes on a Chinese card, and `.answer` is `space-between`, so it goes to the far edge
-   with no rule of its own. TWO COLUMNS RATHER THAN `auto-fit`: the tiles are different widths (a capital
-   against an area with its conversion), so an auto-fitting track count re-flows between one card and the
-   next and the box stops being a shape a reader recognises. `minmax(0,1fr)` because a grid item's
-   automatic minimum is its content's, and without it a long value pushes the column past its share and
-   squeezes the answer beside it.
-
-   `align-self:center` CENTRES the box against the answer beside it (Aug 2026, on request; it was
-   `align-content:start`, which lined the tiles up with the answer term's first line). The two properties
-   answer different questions and only the second one can do this: `align-content` distributes the grid's
-   own tracks inside the grid's own height, which is its content's, so it moves nothing — the box is a flex
-   item of `.answer`, whose `align-items:flex-start` is what was holding it to the top. */
-.card-facts{
-  display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:6px;
-  align-content:start; align-self:center; flex:0 1 auto; min-width:0; max-width:min(58%, 340px);
-}
-.cf-tile{
-  display:flex; flex-direction:column; gap:1px; min-width:0; padding:5px 10px 6px;
-  border:1px solid var(--rule); border-radius:7px; background:var(--card);
-}
-.cf-k{font-family:var(--mono); font-size:calc(8.5px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); font-weight:600; opacity:.62; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-.cf-v{font-family:var(--mono); font-size:calc(12px * var(--fs)); color:var(--ink-soft); line-height:1.35; overflow-wrap:anywhere;}
 
 /* ---------- the answer's Chinese name (see answerNameHTML) ----------
    A TRANSLATE ICON BEHIND THE ANSWER TERM, AND A SPEECH BUBBLE OFF IT (Oct 2026, on request; it was the
@@ -6550,12 +6509,6 @@ button.game-tile .gt-glyph{opacity:.14;}
   .answer{flex-direction:column; align-items:stretch; gap:0;}
   .answer-main{flex-direction:column; align-items:flex-start; gap:5px; width:100%;}
   .av-row{flex-direction:column; align-items:flex-start; gap:10px;}
-  /* .answer stacks here, so "on the right" has nowhere to be — the figures go back under the answer and
-     take the full width. Two columns still, which at 390px is what the tiles were sized for anyway. */
-  .card-facts{max-width:none; width:100%; margin-top:12px;}
-  /* the ledger stacks: the panel under the term, its hairline turned horizontal */
-  .answer.ans-ledger{grid-template-columns:1fr;}
-  .ans-side{border-left:0; border-top:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); border-radius:0 0 8px 8px;}
   .grades{grid-template-columns:repeat(2,1fr);}
   .grade-wrap{gap:10px;}
   .grade-wrap .grades{justify-self:stretch; grid-template-columns:repeat(2,1fr);}
@@ -9120,7 +9073,6 @@ body.night .ov-sides{--ov-left:#79B4FF; --ov-right:#FF858D;}
 .lt-term{font-family:var(--display); font-weight:600; font-size:calc(15px * var(--fs)); color:var(--zh);}
 .lt-how{font-size:calc(13px * var(--fs)); line-height:1.5; color:var(--ink-soft);}
 /* the peek sheet a causal link opens */
-.cp-dates{margin:2px 0 10px;}
 .cp-lead{margin:0 0 4px; font-size:calc(14.5px * var(--fs)); line-height:1.62; color:var(--ink-soft);}
 
 /* the wrong option a reader actually chose, explained (see PAGES.challenge). Set apart from the answer's
@@ -12822,11 +12774,6 @@ body[data-theme="spark"] .study-card .answer{
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
-body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
-body[data-theme="spark"]:not(.night) .study-card .ans-side{background:var(--data-blue);}
-/* The panel shares the 16px corners of the answer box behind it. */
-body[data-theme="spark"] .study-card .ans-side{border-radius:0 16px 16px 0;}
-@media(max-width:640px){ body[data-theme="spark"] .study-card .ans-side{border-radius:0 0 16px 16px;} }
 /* "Up for review" and "Learned" share the bright green of Reveal answer and Good. By day the count's
    figure keeps the deep green, as bright green text cannot be read on white; so do all of them in
    high contrast by day. */

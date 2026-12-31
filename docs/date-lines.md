@@ -4,6 +4,11 @@
 the labels, the compact deep-span notation, and the three ways a date line can yield the wrong sort year.
 This file carries the account behind them, moved out of CLAUDE.md verbatim.
 
+The authoring field `answerDate` supplies derivative questions, dates for sorting and source
+references. Since 2026-12-31 the answer box omits the data rows and figure boxes. Keep adding
+sourced values with the same tools. Each row, including its continuation, is checked by
+`.claude/test-world-dates.js`.
+
 ## The three parsing faults, with the cards they were found on (2026-09-12)
 
 - **The century**: caught by `test-date-line.js` on `rm-047`, whose two rows both read "7th century BCE".
