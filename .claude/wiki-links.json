@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T20:01Z",
+ "generated": "2026-12-31T02:35Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11848,
+  "ok": 11853,
   "redirect-broader": 1145,
   "redirect-variant": 639,
   "section-redirect": 311,
@@ -126545,6 +126545,41 @@
     "Critical density (thermodynamics)",
     "Critical plasma density"
    ]
+  },
+  "hs-105": {
+   "answer": "Seleucid Empire",
+   "title": "Seleucid Empire",
+   "url": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-106": {
+   "answer": "Qin dynasty",
+   "title": "Qin dynasty",
+   "url": "https://en.wikipedia.org/wiki/Qin_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-107": {
+   "answer": "Greco-Bactrian Kingdom",
+   "title": "Greco-Bactrian Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-108": {
+   "answer": "Indo-Greek Kingdom",
+   "title": "Indo-Greek Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-109": {
+   "answer": "Nanyue",
+   "title": "Nanyue",
+   "url": "https://en.wikipedia.org/wiki/Nanyue",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }
