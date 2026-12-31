@@ -28212,7 +28212,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354",
 "White-stone_Kremlin": "1367–1368",
 "Monastic_colonisation": "14th–16th centuries",
-"Theophanes_the_Greek": "c. 1330s – c. 1410"
+"Theophanes_the_Greek": "c. 1330s – c. 1410",
+"Andrei_Rublev": "c. 1360s – 1430",
+"Trinity_(Andrei_Rublev)": "c. 1408–1425",
+"Boyar_Duma": "15th century – c. 1702",
+"Boyar": "10th – early 18th century",
+"Mestnichestvo": "16th century – 1682"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41575,7 +41580,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Move_of_the_metropolitan_see_to_Moscow": ["move of the metropolitan see to Moscow","transfer of the metropolitan see to Moscow","move of the metropolitan to Moscow"],
 "White-stone_Kremlin": ["white-stone Kremlin","White-stone Kremlin","stone Kremlin","white stone Kremlin"],
 "Battle_of_Kulikovo": ["Battle of Kulikovo Field","Kulikovo"],
-"Monastic_colonisation": ["monastic colonization","monastic colonisation of the Russian North"]
+"Monastic_colonisation": ["monastic colonization","monastic colonisation of the Russian North"],
+"Mestnichestvo": ["mestnichestvo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
