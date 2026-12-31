@@ -20284,8 +20284,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Himiko": "reigned c. 190 – 247 or 248 CE",
 "Kofun_period": "c. 250 – 600 CE",
 "Kofun": "c. 250 – 600 CE",
-"Daisenryō_Kofun": "Mozu group c. 350 – 525 CE",
-"Haniwa": "Mid-3rd to 6th century CE",
+"Daisenryō_Kofun": "c. 400 – 450 CE",
+"Haniwa": "c. 250 – 600 CE",
 "Yamato_polity": "c. 250 – 600 CE",
 "Uji_(clan)": "c. 400 – 700 CE",
 "Horse-rider_theory": "proposed 1948",
@@ -28207,7 +28207,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Moated_settlement": "In Japan from c. 700 – 500 BCE",
 "Yayoi_chiefdom": "Leaders appear c. 200 – 100 BCE",
 "Yayoi_warfare": "c. 900 BCE – 250 CE",
-"Book_of_the_Later_Han": "written in the first half of the 5th century CE"
+"Book_of_the_Later_Han": "written in the first half of the 5th century CE",
+"Yamatai_debate": "Argued for more than 280 years"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29928,7 +29929,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kofun_period": ["Kofun era"],
 "Kofun": ["kofun tomb"],
 "Daisenryō_Kofun": ["Daisenryo Kofun","Daisen Kofun","Nintoku-tenno-ryo Kofun"],
-"Haniwa": ["haniwa figure"],
+"Haniwa": ["haniwa figure","haniwa figures"],
 "Uji_(clan)": ["uji"],
 "Inariyama_sword": ["Inariyama Sword"],
 "Asukadera": ["Hōkō-ji"],
@@ -44778,8 +44779,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yamatai": ["place","state","history","archaeology","japan"],
 "Himiko": ["person","ruler","religion","history","japan"],
 "Yamatai_debate": ["theory","history","archaeology","japan","china"],
-"Kofun_period": ["era","archaeology","history","japan"],
-"Kofun": ["object","building","archaeology","history","japan"],
+"Kofun_period": ["era","history","archaeology","japan"],
+"Kofun": ["building","archaeology","history","religion","japan"],
 "Daisenryō_Kofun": ["place","building","archaeology","history","japan"],
 "Haniwa": ["object","art","archaeology","religion","japan"],
 "Yamato_polity": ["state","history","politics","japan","kofun period"],
