@@ -28213,7 +28213,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fourth_Buddhist_council": "traditionally 2nd century CE",
 "Art_of_Mathura": "c. 150 BCE – 600 CE",
 "Satavahana_dynasty": "c. 231 BCE or c. 50 BCE – c. 225 CE",
-"Sangam_period": "c. 300 BCE – 300 CE"
+"Sangam_period": "c. 300 BCE – 300 CE",
+"Three_Crowned_Kings": "First named c. 257–256 BCE",
+"Indo-Roman_trade_relations": "c. 30 BCE – 200 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
