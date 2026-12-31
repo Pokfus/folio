@@ -75,6 +75,8 @@ const batchFile = process.argv[2];
 if (!batchFile) die("usage: node .claude/add-sources.js <batch.json>");
 const batch = JSON.parse(fs.readFileSync(batchFile, "utf8"));
 if (!batch.cards && !batch.glossary) die("batch file needs a `cards` and/or a `glossary` object");
+// Check both halves before writing either one. Original citation titles are exempt.
+require("./date-line").checkDeepTime(batch, "batch", die);
 
 /* ---------------- cards -> data.js ---------------- */
 const cardIds = [];

@@ -47,6 +47,7 @@ if (!file) { console.error("usage: node .claude/add-card-links.js <batch.json> [
 
 const batch = JSON.parse(fs.readFileSync(file, "utf8"));
 const want = batch.cards || {};
+require("./date-line").checkDeepTime(want, "cards");
 if (!Object.keys(want).length) { console.error("ERROR: batch has no `cards`."); process.exit(1); }
 
 function loadWindow(f) { const win = {}; new Function("window", fs.readFileSync(f, "utf8"))(win); return win; }
