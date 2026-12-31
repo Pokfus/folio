@@ -1,0 +1,636 @@
+id,cc,place
+P001,FR,Paris
+P002,FR,Laon
+P003,FR,Reims
+P004,FR,Orléans
+P005,FR,Rouen
+P006,FR,Nantes
+P007,FR,Rennes
+P008,FR,Angers
+P009,FR,Poitiers
+P010,FR,Toulouse
+P011,FR,Bordeaux
+P012,FR,Metz
+P013,FR,Strasbourg
+P014,FR,Besançon
+P015,FR,Dijon
+P016,FR,Lyon
+P017,FR,Vienne
+P018,FR,Arles
+P019,FR,Marseille
+P020,FR,Fraxinetum
+P021,FR,Seine
+P022,FR,Aquitaine
+P023,FR,Brittany
+P024,BE,Meuse
+P025,BE,Flanders
+P026,DE,Aachen
+P027,DE,Trier
+P028,DE,Cologne
+P029,DE,Mainz
+P030,DE,Frankfurt
+P031,DE,Regensburg
+P032,DE,Forchheim
+P033,DE,Rhine
+P034,DE,Bavaria
+P035,CH,Saint-Maurice
+P036,CH,Lausanne
+P037,CH,Geneva
+P038,IT,Pavia
+P039,IT,Milan
+P040,IT,Verona
+P041,IT,Friuli
+P042,IT,Venice
+P043,IT,Venice lagoon
+P044,IT,Ravenna
+P045,IT,Lucca
+P046,IT,Spoleto
+P047,IT,Rome
+P048,IT,Benevento
+P049,IT,Capua
+P050,IT,Salerno
+P051,IT,Naples
+P052,IT,Amalfi
+P053,IT,Gaeta
+P054,IT,Bari
+P055,IT,Otranto
+P056,IT,Calabria
+P057,IT,Reggio Calabria
+P058,IT,Syracuse
+P059,IT,Palermo
+P060,IT,Messina
+P061,IT,Taormina
+P062,IT,Sardinia
+P063,IT,Brenta
+P064,MT,Malta
+P065,FR,Corsica
+P066,CZ,Mikulčice
+P067,CZ,Staré Město
+P068,CZ,Prague
+P069,CZ,Levý Hradec
+P070,CZ,Moravia
+P071,CZ,Bohemia
+P072,SK,Nitra
+P073,SK,Devín
+P074,SK,Bratislava
+P075,PL,Kraków
+P076,PL,Wawel
+P077,PL,Gniezno
+P078,PL,Poznań
+P079,PL,Vistula
+P080,PL,Truso
+P081,PL,Wolin
+P082,PL,Oder
+P083,SI,Carniola
+P084,AT,Vienna
+P085,AT,Enns
+P086,AT,Carantania
+P087,AT,Eastern march
+P088,UA,Verecke Pass
+P089,UA,Kyiv
+P090,UA,Chernihiv
+P091,UA,Dnieper rapids
+P092,UA,Crimea
+P093,UA,Kerch
+P094,UA,Cherson
+P095,HU,Szolnok
+P096,HU,Csepel
+P097,HU,Esztergom
+P098,HU,Székesfehérvár
+P099,HU,Zalavár
+P100,HU,Lake Balaton
+P101,HU,Győr
+P102,HU,Körös
+P103,HU,Tisza
+P104,HU,Pannonia
+P105,RO,Alba Iulia
+P106,RO,lower Danube
+P107,RO,Transylvania
+P108,GB,Wimborne
+P109,GB,Christchurch
+P110,GB,York
+P111,GB,East Anglia
+P112,GB,London
+P113,GB,Chester
+P114,GB,Worcester
+P115,GB,Gloucester
+P116,GB,Winchester
+P117,GB,Exeter
+P118,GB,Oxford
+P119,GB,Watling Street
+P120,GB,Five Boroughs
+P121,GB,Derby
+P122,GB,Leicester
+P123,GB,Lincoln
+P124,GB,Nottingham
+P125,GB,Stamford
+P126,GB,Thetford
+P127,GB,Bamburgh
+P128,GB,Chester-le-Street
+P129,GB,Gwynedd
+P130,GB,Powys
+P131,GB,Dyfed
+P132,GB,Seisyllwg
+P133,GB,Brycheiniog
+P134,GB,Gwent
+P135,GB,Glywysing
+P136,GB,Anglesey
+P137,GB,Aberffraw
+P138,GB,Dinefwr
+P139,GB,St Davids
+P140,GB,Caerwent
+P141,GB,Fortriu
+P142,GB,Alba
+P143,GB,Strathclyde
+P144,GB,Govan
+P145,GB,Dumbarton
+P146,GB,Forth
+P147,GB,Scone
+P148,GB,Iona
+P149,GB,Hebrides
+P150,GB,Orkney
+P151,GB,Shetland
+P152,GB,Wessex
+P153,GB,Mercia
+P154,GB,Northumbria
+P155,GB,Edington
+P156,GB,Holme
+P157,IM,Isle of Man
+P158,IE,Tara
+P159,IE,Meath
+P160,IE,Ailech
+P161,IE,Cashel
+P162,IE,Munster
+P163,IE,Leinster
+P164,IE,Connacht
+P165,IE,Dublin
+P166,IE,Waterford
+P167,IE,Wexford
+P168,IE,Cork
+P169,IE,Limerick
+P170,GB,Armagh
+P171,DK,Ribe
+P172,DK,Jelling
+P173,DE,Hedeby
+P174,DE,Lechfeld
+P175,BE,Leuven
+P176,NO,Hafrsfjord
+P177,NO,Kaupang
+P178,NO,Vestfold
+P179,NO,Trøndelag
+P180,NO,Oslo
+P181,SE,Birka
+P182,SE,Uppsala
+P183,SE,Gotland
+P184,SE,Stockholm
+P185,FI,Åland
+P186,FI,Finnish coast
+P187,FO,Faroes
+P188,IS,Reykjavík
+P189,IS,Þingvellir
+P190,IS,Iceland
+P191,GL,Greenland
+P192,CA,Newfoundland
+P193,CA,Québec
+P194,CA,Dorset sites
+P195,LV,lower Daugava
+P196,LV,Riga
+P197,RU,Ladoga
+P198,RU,Rurikovo Gorodishche
+P199,RU,Novgorod
+P200,RU,Gnezdovo
+P201,RU,Smolensk
+P202,RU,Sarkel
+P203,RU,Itil
+P204,RU,Bolghar
+P205,RU,Don
+P206,RU,lower Volga
+P207,RU,Moscow
+P208,RU,Saint Petersburg
+P209,BY,Polotsk
+P210,ES,Oviedo
+P211,ES,León
+P212,ES,Astorga
+P213,ES,Lugo
+P214,ES,Santiago de Compostela
+P215,ES,Zamora
+P216,ES,Burgos
+P217,ES,Amaya
+P218,ES,Duero
+P219,ES,Pamplona
+P220,ES,Aragón
+P221,ES,Tudela
+P222,ES,Zaragoza
+P223,ES,Huesca
+P224,ES,Ribagorza
+P225,ES,Pallars
+P226,ES,Urgell
+P227,ES,Cerdanya
+P228,ES,Girona
+P229,ES,Barcelona
+P230,ES,Osona
+P231,ES,Córdoba
+P232,ES,Seville
+P233,ES,Toledo
+P234,ES,Mérida
+P235,ES,Badajoz
+P236,ES,Málaga
+P237,ES,Bobastro
+P238,ES,Granada
+P239,ES,Pechina
+P240,ES,Valencia
+P241,ES,Ebro
+P242,ES,Mallorca
+P243,ES,Menorca
+P244,ES,Ibiza
+P245,ES,Ceuta
+P246,ES,Canary Islands
+P247,ES,Asturias
+P248,ES,Besalú
+P249,ES,Berga
+P250,PT,Coimbra
+P251,PT,Porto
+P252,PT,Lisbon
+P253,PT,Madeira
+P254,PT,Azores
+P255,MA,Tangier
+P256,MA,Fez
+P257,MA,Volubilis
+P258,MA,Sijilmasa
+P259,MA,Nekor
+P260,MA,Marrakesh
+P261,GI,Strait of Gibraltar
+P262,TR,Constantinople
+P263,TR,Adrianople
+P264,TR,Trebizond
+P265,TR,Nicaea
+P266,TR,Ancyra
+P267,TR,Amorion
+P268,TR,Tarsus
+P269,TR,Melitene
+P270,TR,Germanikeia
+P271,TR,Tephrike
+P272,TR,Theodosiopolis
+P273,TR,Kars
+P274,TR,Ani
+P275,TR,Van
+P276,TR,Vaspurakan
+P277,TR,Tao
+P278,TR,Klarjeti
+P279,TR,Harran
+P280,TR,Antioch
+P281,TR,Bulgarophygon
+P282,BG,Pliska
+P283,BG,Preslav
+P284,BG,Drastar
+P285,BG,Varna
+P286,BG,Sofia
+P287,BG,Philippopolis
+P288,BG,Achelous
+P289,MK,Ohrid
+P290,MK,Skopje
+P291,GR,Thessaloniki
+P292,GR,Athens
+P293,GR,Corinth
+P294,GR,Peloponnese
+P295,GR,Crete
+P296,GR,Chandax
+P297,GR,Rhodes
+P298,GR,Lesbos
+P299,GR,Chios
+P300,GR,Samos
+P301,GR,Lemnos
+P302,HR,Nin
+P303,HR,Knin
+P304,HR,Zadar
+P305,HR,Split
+P306,HR,Ragusa
+P307,HR,Neretva
+P308,HR,Cres
+P309,HR,Krk
+P310,HR,Hvar
+P311,HR,Korčula
+P312,HR,Vis
+P313,HR,Dalmatia
+P314,ME,Kotor
+P315,ME,Duklja
+P316,RS,Ras
+P317,BA,Zahumlje
+P318,BA,Travunia
+P319,CY,Cyprus
+P320,AM,Dvin
+P321,AM,Bagaran
+P322,AM,Syunik
+P323,GE,Abkhazia
+P324,GE,Kartli
+P325,GE,Kakheti
+P326,GE,Tbilisi
+P327,GE,Kutaisi
+P328,AZ,Caucasian Albania
+P329,AZ,Shirvan
+P330,RU,Derbent
+P331,DZ,Tlemcen
+P332,DZ,Tahert
+P333,DZ,Ikjan
+P334,DZ,Mila
+P335,TN,Kairouan
+P336,TN,Raqqada
+P337,TN,Tunis
+P338,TN,Sousse
+P339,TN,Mahdia
+P340,LY,Tripoli
+P341,EG,Fustat
+P342,EG,al-Qata’i
+P343,EG,Alexandria
+P344,EG,Aswan
+P345,EG,Cairo
+P346,PS,Gaza
+P347,PS,Ramla
+P348,IL,Jerusalem
+P349,SY,Damascus
+P350,SY,Homs
+P351,SY,Aleppo
+P352,SY,Raqqa
+P353,IQ,Mosul
+P354,IQ,Baghdad
+P355,IQ,Basra
+P356,IQ,Kufa
+P357,SA,Hajar
+P358,SA,al-Ahsa
+P359,SA,Qatif
+P360,SA,Mecca
+P361,SA,Medina
+P362,SA,Bahrayn
+P363,BH,Bahrain island
+P364,OM,Oman
+P365,OM,Sohar
+P366,YE,Zabid
+P367,YE,Sana’a
+P368,YE,Sa’dah
+P369,YE,Aden
+P370,YE,Hadramawt
+P371,UZ,Bukhara
+P372,UZ,Samarkand
+P373,UZ,Khwarazm
+P374,AF,Balkh
+P375,AF,Herat
+P376,AF,Kabul
+P377,AF,Ghazni
+P378,AF,Bust
+P379,AF,Kandahar
+P380,AF,Bamiyan
+P381,AF,Zarang
+P382,AF,Sistan
+P383,TM,Merv
+P384,IR,Nishapur
+P385,IR,Rayy
+P386,IR,Isfahan
+P387,IR,Shiraz
+P388,IR,Gurgan
+P389,IR,Amol
+P390,IR,Daylam
+P391,IR,Tabaristan
+P392,KZ,Aral Sea
+P393,KZ,Syr Darya
+P394,KZ,Taraz
+P395,KG,Balasagun
+P396,CN,Kashgar
+P397,CN,Khotan
+P398,CN,Turfan
+P399,CN,Qocho
+P400,CN,Ganzhou
+P401,CN,Dunhuang
+P402,CN,Chang’an
+P403,CN,Luoyang
+P404,CN,Kaifeng
+P405,CN,Fengxiang
+P406,CN,Chengdu
+P407,CN,Yangzhou
+P408,CN,Taiyuan
+P409,CN,Youzhou
+P410,CN,Hangzhou
+P411,CN,Fuzhou
+P412,CN,Guangzhou
+P413,CN,Xiangyang
+P414,CN,Ordos
+P415,CN,Liao River
+P416,CN,Khitan
+P417,CN,Shiwei
+P418,CN,Bohai
+P419,CN,Balhae
+P420,CN,Liaodong
+P421,CN,Amur
+P422,CN,Tibet
+P423,CN,Lhasa
+P424,CN,Western Tibet
+P425,CN,Yunnan
+P426,CN,Dali
+P427,CN,Dadu
+P428,CN,Shangdu
+P429,PK,Hund
+P430,PK,Peshawar
+P431,PK,Multan
+P432,PK,Mansura
+P433,PK,Sindh
+P434,IN,Kashmir
+P435,IN,Srinagar
+P436,IN,Kangra
+P437,IN,Kannauj
+P438,IN,Delhi
+P439,IN,Gwalior
+P440,IN,Mathura
+P441,IN,Varanasi
+P442,IN,Nalanda
+P443,IN,Bodh Gaya
+P444,IN,Pataliputra
+P445,IN,Monghyr
+P446,IN,Gauda
+P447,IN,Kamarupa
+P448,IN,Valabhi
+P449,IN,Ujjain
+P450,IN,Anahilapataka
+P451,IN,Tripuri
+P452,IN,Khajuraho
+P453,IN,coastal Odisha
+P454,IN,Manyakheta
+P455,IN,Vengi
+P456,IN,Kanchi
+P457,IN,Uraiyur
+P458,IN,Thanjavur
+P459,IN,Kaveri delta
+P460,IN,Madurai
+P461,IN,Kongu
+P462,IN,Kodungallur
+P463,IN,Kollam
+P464,IN,Malabar coast
+P465,IN,Pamban
+P466,IN,Rameswaram
+P467,IN,Lakshadweep
+P468,IN,Bombay
+P469,IN,Madras
+P470,IN,Calcutta
+P471,IN,Puhar
+P472,BD,Pundravardhana
+P473,BD,Bengal
+P474,NP,Kathmandu
+P475,NP,Nepal Valley
+P476,LK,Anuradhapura
+P477,LK,Mantai
+P478,LK,Jaffna
+P479,MV,Maldives
+P480,MN,Mongolian steppe
+P481,MN,Karakorum
+P482,KR,Gyeongju
+P483,KR,Wansanju
+P484,KR,Jeonju
+P485,KR,Muju
+P486,KR,Cheorwon
+P487,KR,Naju
+P488,KR,Han River
+P489,KR,Tamna
+P490,KP,Songak
+P491,KP,Pyongyang
+P492,JP,Heian-kyō
+P493,JP,Nara
+P494,JP,Dazaifu
+P495,JP,northern Honshu
+P496,JP,Hokkaido
+P497,JP,Tsushima
+P498,JP,Ryukyus
+P499,JP,Tokyo
+P500,JP,Okinawa
+P501,TW,Taiwan
+P502,VN,Đại La
+P503,VN,Indrapura
+P504,VN,Champa
+P505,VN,Red River delta
+P506,KH,Yasodharapura
+P507,KH,Hariharalaya
+P508,KH,Phnom Bakheng
+P509,KH,Tonle Sap
+P510,KH,Angkor
+P511,TH,Dvaravati
+P512,TH,Haripunjaya
+P513,TH,Ayutthaya
+P514,TH,Chiang Mai
+P515,MM,Thaton
+P516,MM,Sri Ksetra
+P517,MM,Bagan
+P518,MM,Irrawaddy
+P519,MM,Mrauk U
+P520,MM,Ava
+P521,MY,Kedah
+P522,MY,Malay Peninsula
+P523,MY,Malacca
+P524,SG,Singapore Strait
+P525,SG,Singapore
+P526,ID,Palembang
+P527,ID,Jambi
+P528,ID,Sunda
+P529,ID,central Java
+P530,ID,eastern Java
+P531,ID,Prambanan
+P532,ID,Bali
+P533,ID,Borneo
+P534,ID,Sulawesi
+P535,ID,Medang
+P536,ID,Batavia
+P537,ID,Sumatra
+P538,PH,Philippines
+P539,PH,Laguna de Bay
+P540,PH,Tundun
+P541,PH,Pailah
+P542,PH,Puliran
+P543,PH,Binwangan
+P544,PH,Manila
+P545,MR,Awdaghust
+P546,MR,Koumbi Saleh
+P547,MR,Wagadu
+P548,ML,Gao
+P549,ML,Niger bend
+P550,ML,inland delta
+P551,ML,Timbuktu
+P552,SN,Takrur
+P553,TD,Kanem
+P554,TD,Lake Chad
+P555,NG,Igbo-Ukwu
+P556,SD,Nobadia
+P557,SD,Makuria
+P558,SD,Alodia
+P559,SD,Faras
+P560,SD,Old Dongola
+P561,SD,Soba
+P562,ET,Aksum
+P563,ET,Ethiopian highlands
+P564,ER,Dahlak
+P565,SO,Zeila
+P566,SO,Berbera
+P567,KE,Lamu
+P568,KE,Manda
+P569,KE,Shanga
+P570,TZ,Zanzibar
+P571,TZ,Kilwa
+P572,KM,Comoros
+P573,MG,Madagascar
+P574,MZ,Chibuene
+P575,ZW,Great Zimbabwe
+P576,ZA,Mapungubwe
+P577,ZA,Cape Town
+P578,MX,Toniná
+P579,MX,Calakmul
+P580,MX,Palenque
+P581,MX,Uxmal
+P582,MX,Chichén Itzá
+P583,MX,Coba
+P584,MX,Tula
+P585,MX,Cholula
+P586,MX,Teotihuacan
+P587,MX,El Tajín
+P588,MX,Monte Albán
+P589,MX,Gulf Coast
+P590,GT,Tikal
+P591,GT,Seibal
+P592,HN,Copán
+P593,BZ,Caracol
+P594,BZ,Lamanai
+P595,BZ,coastal Belize
+P596,US,Chaco Canyon
+P597,US,Mesa Verde
+P598,US,Hohokam
+P599,US,Cahokia
+P600,US,lower Mississippi
+P601,US,Great Lakes
+P602,US,eastern woodlands
+P603,US,Alaska
+P604,US,Hawaiʻi
+P605,US,New Amsterdam
+P606,US,Jamestown
+P607,US,Philadelphia
+P608,PR,Caribbean
+P609,BR,Marajó
+P610,BR,Santarém
+P611,BR,Rio de Janeiro
+P612,BR,Salvador
+P613,BR,Amazonia
+P614,PE,Huari
+P615,PE,Pikillacta
+P616,PE,Chan Chan
+P617,PE,Moche valley
+P618,PE,Lambayeque valley
+P619,PE,northern Andes
+P620,BO,Tiwanaku
+P621,BO,Lake Titicaca
+P622,AR,Buenos Aires
+P623,PG,New Guinea
+P624,PG,Bismarck Archipelago
+P625,FJ,Fiji
+P626,TO,Tonga
+P627,WS,Samoa
+P628,MP,Marianas
+P629,PF,Society Islands
+P630,CL,Rapa Nui
+P631,NZ,Aotearoa
+P632,AU,Sydney
+P633,NL,Amsterdam
+P634,NL,Wieringermeer
+P635,DE,Berlin
