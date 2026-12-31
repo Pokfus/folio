@@ -25651,9 +25651,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chalukya_dynasty": "543 – c. 757 CE",
 "Pulakeshin_II": "Reigned c. 610 – 642 CE",
 "Badami_cave_temples": "c. 550 – 650 CE",
-"Rashtrakuta_Empire": "c. 753–973 CE",
-"Krishna_I": "r. c. 756–774 CE",
-"Kailasa_Temple,_Ellora": "8th century CE",
+"Rashtrakuta_Empire": "c. 753 – 973 CE",
+"Krishna_I": "Reigned c. 756 – 774 CE",
+"Kailasa_Temple,_Ellora": "Mainly c. 756 – 774 CE",
 "Kavirajamarga": "c. 850 CE",
 "Mahmud_of_Ghazni": "971–1030 CE",
 "Al-Biruni": "973 – 1048, or after 1050",
@@ -28258,7 +28258,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rajput": "by the 12th century CE",
 "Chahamanas_of_Shakambhari": "c. 7th century – 1194 CE",
 "Prithviraj_Chauhan": "1177 – 1192",
-"Indian_feudalism": "c. 300–1200 CE"
+"Indian_feudalism": "c. 300–1200 CE",
+"Pattadakal": "Temples mainly 7th – 8th centuries CE",
+"Ellora_Caves": "Mostly c. 500 – 1000 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
