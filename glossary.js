@@ -34804,7 +34804,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Denis_Diderot": ["Diderot"],
 "Grigory_Potemkin": ["Potemkin","Grigory Potemkin-Tavrichesky"],
 "Russo-Turkish_War_(1768–1774)": ["Russo-Turkish War of 1768–1774"],
-"Conscription_in_the_Russian_Empire": ["recruit levy"],
 "Alexei_Petrovich,_Tsarevich_of_Russia": ["Tsarevich Alexei","Tsarevich Alexei Petrovich","Alexei Petrovich","Tsarevich Alexius"],
 "Law_of_succession_of_1722": ["law of succession of 1722","succession law of 1722","decree on succession of 1722"],
 "Russo-Persian_War_(1722–1723)": ["Russo-Persian War of 1722–1723","Persian campaign of Peter the Great"],
