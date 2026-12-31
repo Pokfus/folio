@@ -2829,7 +2829,6 @@ window.GLOSSARY = {
 "Yoshinogari": "",
 "Yayoi_chiefdom": "",
 "Yayoi_warfare": "",
-"Hou_Han_shu": "",
 "Wajinden": "",
 "Yamatai": "",
 "Himiko": "",
@@ -19140,7 +19139,8 @@ window.GLOSSARY = {
 "Architecture_in_Kievan_Rus'": "",
 "Legacy_of_Kievan_Rus'": "",
 "Jōmon_burial": "",
-"Yayoi_people": ""
+"Yayoi_people": "",
+"Book_of_the_Later_Han": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20278,11 +20278,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yayoi_pottery": "c. 900 BCE – 250 CE",
 "Dōtaku": "c. 350 BCE – 300 CE",
 "Yoshinogari": "Occupied through the Yayoi period, deserted c. 300 CE",
-"Wa_(Japan)": "1st – 7th century CE",
-"Hou_Han_shu": "compiled 5th century CE",
-"Wajinden": "compiled 3rd century CE",
+"Wa_(Japan)": "in use from the 1st century to c. 670 CE",
+"Wajinden": "compiled in the late 3rd century CE",
 "Yamatai": "3rd century CE",
-"Himiko": "d. after 247 CE",
+"Himiko": "reigned c. 190 – 247 or 248 CE",
 "Kofun_period": "c. 250 – 600 CE",
 "Kofun": "c. 250 – 600 CE",
 "Daisenryō_Kofun": "Mozu group c. 350 – 525 CE",
@@ -28207,7 +28206,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yayoi_people": "c. 900 BCE – 250 CE",
 "Moated_settlement": "In Japan from c. 700 – 500 BCE",
 "Yayoi_chiefdom": "Leaders appear c. 200 – 100 BCE",
-"Yayoi_warfare": "c. 900 BCE – 250 CE"
+"Yayoi_warfare": "c. 900 BCE – 250 CE",
+"Book_of_the_Later_Han": "written in the first half of the 5th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29809,7 +29809,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sumyoje": ["sumyoin","tomb custodian system"],
 "Three_Kingdoms_of_Korea": ["Three Kingdoms period of Korea","Korean Three Kingdoms"],
 "Tributary_system": ["tribute system","tributary relations"],
-"Wa_(Japan)": ["Wae","Wa people","Wa polity"],
+"Wa_(Japan)": ["Wakoku","Wa people","Wajin","land of Wa","Wae","Wa polity"],
 "Wooden_tablet": ["wooden tablets","mokgan"],
 "Second_World_War": ["World War II"],
 "Armistice_of_11_November_1918": ["Armistice of Compiègne"],
@@ -29921,10 +29921,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Yoshinogari": ["Yoshinogari site","Yoshinogari ruins"],
 "Yayoi_chiefdom": ["Yayoi chiefdoms","Yayoi chief","Yayoi chiefs"],
 "Yayoi_warfare": ["warfare in the Yayoi period","Yayoi period warfare"],
-"Hou_Han_shu": ["Book of the Later Han"],
-"Wajinden": ["Gishi Wajinden","Account of the Wa people"],
-"Yamatai": ["Yamataikoku","Yamatai-koku"],
-"Himiko": ["Pimiko","Queen Himiko"],
+"Wajinden": ["Gishi Wajinden","Gishiwajinden","Account of the people of Wa","Records of Wei"],
+"Yamatai": ["Yamataikoku","Yamatai-koku","Yamaichi","Yamadai"],
+"Himiko": ["Pimiko","Queen Himiko","Pimiku"],
 "Yamatai_debate": ["Yamatai controversy","Yamatai location debate"],
 "Kofun_period": ["Kofun era"],
 "Kofun": ["kofun tomb"],
@@ -41567,7 +41566,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"],
 "Jōmon_burial": ["Jōmon burials","Jomon burial","Jōmon burial customs","Jōmon graves"],
 "Yayoi_people": ["Yayoi farmers"],
-"Tephrochronology": ["tephrostratigraphy","tephra dating"]
+"Tephrochronology": ["tephrostratigraphy","tephra dating"],
+"Book_of_the_Later_Han": ["Hou Han shu","Hou Hanshu","Houhanshu","History of the Later Han","Gokanjo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44630,7 +44630,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sumyoje": ["institution","history","korea","asia"],
 "Three_Kingdoms_of_Korea": ["era","history","korea","asia"],
 "Tributary_system": ["concept","history","politics","asia","china"],
-"Wa_(Japan)": ["people","history","japan","korea","asia"],
+"Wa_(Japan)": ["place","people","history","china","japan"],
 "Wooden_tablet": ["object","technology","literature","asia","korea"],
 "Second_World_War": ["event","history","warfare","20th century"],
 "Armistice_of_11_November_1918": ["event","history","warfare","20th century","europe"],
@@ -44774,10 +44774,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yoshinogari": ["place","archaeology","settlement","history","japan"],
 "Yayoi_chiefdom": ["concept","history","archaeology","politics","japan"],
 "Yayoi_warfare": ["practice","warfare","archaeology","history","japan"],
-"Hou_Han_shu": ["text","history","china","japan"],
-"Wajinden": ["text","history","china","japan","archaeology"],
-"Yamatai": ["place","history","china","japan","concept"],
-"Himiko": ["person","ruler","history","religion","japan","china"],
+"Wajinden": ["text","history","archaeology","china","japan"],
+"Yamatai": ["place","state","history","archaeology","japan"],
+"Himiko": ["person","ruler","religion","history","japan"],
 "Yamatai_debate": ["theory","history","archaeology","japan","china"],
 "Kofun_period": ["era","archaeology","history","japan"],
 "Kofun": ["object","building","archaeology","history","japan"],
@@ -61085,7 +61084,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
 "Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
 "Jōmon_burial": ["practice","religion","archaeology","japan"],
-"Yayoi_people": ["people","archaeology","prehistory","japan"]
+"Yayoi_people": ["people","archaeology","prehistory","japan"],
+"Book_of_the_Later_Han": ["text","history","china","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
