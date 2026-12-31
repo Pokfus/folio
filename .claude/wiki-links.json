@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:15Z",
+ "generated": "2026-12-31T20:30Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 12113,
@@ -82312,14 +82312,14 @@
    "status": "ok"
   },
   "jp-204": {
-   "answer": "shogun",
+   "answer": "shōgun",
    "title": "Shogun",
    "url": "https://en.wikipedia.org/wiki/Shogun",
    "via": "glossary",
    "status": "ok"
   },
   "jp-205": {
-   "answer": "jito",
+   "answer": "jitō",
    "title": "Jitō",
    "url": "https://en.wikipedia.org/wiki/Jit%C5%8D",
    "via": "glossary",
@@ -82430,14 +82430,14 @@
    "target": "Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism"
   },
   "jp-219": {
-   "answer": "Honen",
+   "answer": "Hōnen",
    "title": "Hōnen",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dnen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-220": {
-   "answer": "Jodo-shu",
+   "answer": "Jōdo-shū",
    "title": "Jōdo-shū",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Ddo-sh%C5%AB",
    "via": "glossary",
@@ -82676,7 +82676,7 @@
    "status": "ok"
   },
   "jp-222": {
-   "answer": "Jodo Shinshu",
+   "answer": "Jōdo Shinshū",
    "title": "Jōdo Shinshū",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Ddo_Shinsh%C5%AB",
    "via": "glossary",

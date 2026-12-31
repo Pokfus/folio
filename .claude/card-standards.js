@@ -97,6 +97,7 @@ const UNSUPPORTED_DAYS = {
   "cnh-887": { birth: "16 February 538 CE", death: "3 August 597 CE" },  // Dec 2026: only wikis print the days; his biography puts the death in the 11th lunar month
   "jp-065": { birth: "7 February 574 CE" },  // Dec 2026: only wikis print a day, and they disagree on it; the opened sources give 574 at most
   "jp-202": { birth: "9 May 1147" },  // Dec 2026: only lists print the day; the opened sources give 1147
+  "jp-225": { birth: "27 May 1141" },  // Dec 2026: only wikis print the day; the opened sources give 1141
   "jp-089": { birth: "22 September 701 CE" }  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
 };
 function lostPrecision(before, after) {
