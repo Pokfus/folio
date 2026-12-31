@@ -58443,18 +58443,12 @@
    "from": "Yarlyk"
   },
   "ru-103": {
-   "answer": "vykhod",
+   "answer": "Mongol tribute",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nataliya Medvedeva (singer)",
-    "Sudebnik of 1497",
-    "Landed Army",
-    "Golden Horde",
-    "Battle of Kozelsk"
-   ]
+   "manual": true
   },
   "ru-104": {
    "answer": "Mongol census",

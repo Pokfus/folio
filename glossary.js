@@ -7979,7 +7979,6 @@ window.GLOSSARY = {
 "William_Shakespeare": "",
 "Sarai_(city)": "",
 "Jarlig": "",
-"Vykhod": "",
 "Mongol_census": "",
 "Darughachi": "",
 "Tatar_yoke": "",
@@ -19139,7 +19138,8 @@ window.GLOSSARY = {
 "Slave_trade_in_Kievan_Rus'": "",
 "Architecture_in_Kievan_Rus'": "",
 "Legacy_of_Kievan_Rus'": "",
-"Teutonic_Order": ""
+"Teutonic_Order": "",
+"Mongol_tribute": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23018,7 +23018,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Josephus": "born 37/38 CE",
 "William_Shakespeare": "1564 – 1616",
 "Sarai_(city)": "c. 1250",
-"Mongol_census": "1240s–1260",
+"Mongol_census": "1240s–1259",
 "Tatar_yoke": "1242–1480",
 "Alexander_Nevsky": "c. 1220–1263",
 "Battle_of_the_Neva": "1240",
@@ -28198,7 +28198,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "European_Union": "1 November 1993",
 "COVID-19_pandemic": "2019–2023",
 "Yam_(route)": "13th century on",
-"Teutonic_Order": "1190–present"
+"Teutonic_Order": "1190–present",
+"Jarlig": "13th–15th century",
+"Mongol_tribute": "13th century – 1471",
+"Darughachi": "13th–14th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33238,7 +33241,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "William_Shakespeare": ["Shakespeare"],
 "Sarai_(city)": ["Sarai","Saray","Sarai Batu","Sarai al-Jadid"],
 "Jarlig": ["yarlyk","jarlyk","yarliq","yarlik","yarlyks"],
-"Vykhod": ["vykhod","Horde tribute","ordynsky vykhod"],
 "Mongol_census": ["Mongol census","chislo","census of 1257"],
 "Darughachi": ["baskak","baskaks","basqaq","darugha","daruga"],
 "Tatar_yoke": ["Tatar yoke","Mongol yoke","Tatar-Mongol yoke","Tartar yoke"],
@@ -41557,7 +41559,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Varangian_Guard": ["Varangian Guard"],
 "Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"],
 "Yam_(route)": ["Mongol yam","Mongol relay post","Mongol postal system"],
-"Teutonic_Order": ["Teutonic Knights","Teutonic Order","Deutscher Orden","German Order"]
+"Teutonic_Order": ["Teutonic Knights","Teutonic Order","Deutscher Orden","German Order"],
+"Mongol_tribute": ["Mongol tribute","vykhod","Horde tribute","ordynsky vykhod"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49913,7 +49916,6 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "William_Shakespeare": ["person","literature","theatre","poetry","england","europe"],
 "Sarai_(city)": ["city","history","archaeology","golden horde","russia"],
 "Jarlig": ["text","politics","history","golden horde","russia"],
-"Vykhod": ["practice","politics","history","golden horde","russia"],
 "Mongol_census": ["event","politics","history","golden horde","russia"],
 "Darughachi": ["title","politics","history","golden horde","mongol empire"],
 "Tatar_yoke": ["era","politics","history","golden horde","russia"],
@@ -61074,7 +61076,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"],
 "Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
 "Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
-"Teutonic_Order": ["institution","warfare","religion","history","europe","crusades"]
+"Teutonic_Order": ["institution","warfare","religion","history","europe","crusades"],
+"Mongol_tribute": ["practice","politics","history","golden horde","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
