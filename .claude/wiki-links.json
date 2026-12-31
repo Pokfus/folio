@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:20Z",
+ "generated": "2026-12-31T20:20Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 12113,
@@ -91228,7 +91228,7 @@
    "status": "ok"
   },
   "in-333": {
-   "answer": "Timur's invasion of India",
+   "answer": "Timur’s invasion of India",
    "title": null,
    "url": null,
    "via": null,
@@ -91237,22 +91237,22 @@
     "Mongol invasions of India",
     "Timurid conquests and invasions",
     "Muslim conquests in the Indian subcontinent",
-    "Sack of Delhi (1398)",
-    "History of India"
+    "Delhi",
+    "Timur"
    ]
   },
   "in-334": {
-   "answer": "Timur's sack of Delhi",
+   "answer": "Timur’s sack of Delhi",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Sack of Delhi (1398)",
-    "Timur",
     "Sack of Delhi (1757)",
     "Delhi",
-    "History of Delhi"
+    "History of Delhi",
+    "Timur"
    ]
   },
   "in-335": {

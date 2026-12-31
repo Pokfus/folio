@@ -19155,7 +19155,10 @@ window.GLOSSARY = {
 "Quwwat-ul-Islam_Mosque": "",
 "Token_currency_of_Muhammad_bin_Tughlaq": "",
 "Administration_of_the_Delhi_Sultanate": "",
-"Army_of_the_Delhi_Sultanate": ""
+"Army_of_the_Delhi_Sultanate": "",
+"Timur's_invasion_of_India": "",
+"Tanka_(coin)": "",
+"Vijayanagara_(city)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20998,7 +21001,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tang_dynasty": "618 – 907 CE",
 "The_Tale_of_Genji": "early 11th century; complete by c. 1020",
 "Thomas_Aquinas": "c. 1225 – 1274",
-"Vijayanagara_Empire": "c. 1336 – 1614 CE",
+"Vijayanagara_Empire": "mid 14th – mid 17th century CE",
 "Vinland": "c. 1000 CE",
 "Woodblock_printing": "oldest complete dated book 11 May 868 CE",
 "Yuan_dynasty": "1271 – 1368",
@@ -25750,12 +25753,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muhammad_bin_Tughluq": "reigned 1324 or 1325 – 1351",
 "Firuz_Shah_Tughlaq": "1307 or 1308 – 1388",
 "Amir_Khusrau": "1253–1325",
-"Nizamuddin_Auliya": "1238–1325",
+"Nizamuddin_Auliya": "c. 1243 – 1325",
 "Sack_of_Delhi_(1398)": "December 1398",
 "Sayyid_dynasty": "1414–1451",
 "Lodi_dynasty": "1451–1526",
-"Ibrahim_Lodi": "c. 1480–1526",
-"Sangama_dynasty": "1336–1485",
+"Ibrahim_Lodi": "r. 1517 – 1526",
+"Sangama_dynasty": "mid 14th century – 1485 CE",
 "Vijayanagara_architecture": "14th–16th century",
 "Deva_Raya_II": "1423–1446",
 "Krishnadevaraya": "1471–1529",
@@ -27419,7 +27422,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bucephalus": "died 326 BCE",
 "Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
 "Dodona": "lead inscriptions c. 550 – 167 BCE",
-"Hampi": "imperial capital 14th century – 1565 CE",
+"Hampi": "holy place from the 7th century CE; capital to 1565",
 "Hohlenstein-Stadel": "Lion-man c. 40,000 BP",
 "Kamŭnsa": "682 CE",
 "L'Anse_aux_Meadows": "Norse activity in 1021 CE",
@@ -28378,7 +28381,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Token_currency_of_Muhammad_bin_Tughlaq": "1329 or 1330 – c. 1332",
 "Iqta'": "9th century onwards",
 "Administration_of_the_Delhi_Sultanate": "13th–16th century",
-"Army_of_the_Delhi_Sultanate": "13th–16th century"
+"Army_of_the_Delhi_Sultanate": "13th–16th century",
+"Chishti_Order": "in India from the late 12th century",
+"Timur's_invasion_of_India": "September 1398 – March 1399",
+"Persian_language_in_the_Indian_subcontinent": "From the 11th century",
+"Jaunpur_Sultanate": "1394 – c. 1483",
+"Bengal_Sultanate": "1338 – 1538",
+"Gujarat_Sultanate": "1407 – 1573",
+"Vijayanagara_(city)": "14th century – 1565 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41793,7 +41803,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sabha": ["mahasabha"],
 "Chihalgani": ["Chahalgani","Turkan-i Chihalgani","Turkan-e-Chahalgani"],
 "Transfer_of_the_capital_to_Daulatabad": ["Transfer of the capital to Daulatabad"],
-"Quwwat-ul-Islam_Mosque": ["Quwwat-ul-Islam Mosque","Quwwat-ul-Islam","Quwwat ul-Islam","Qutb Mosque"]
+"Quwwat-ul-Islam_Mosque": ["Quwwat-ul-Islam Mosque","Quwwat-ul-Islam","Quwwat ul-Islam","Qutb Mosque"],
+"Timur's_invasion_of_India": ["Timur’s invasion of India","Timur’s Indian campaign","invasion of Timur"],
+"Tanka_(coin)": ["waka","waka poetry","waka poem","waka poems","tanka","silver tanka","silver tankas","tankas","tankah"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61326,7 +61338,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Quwwat-ul-Islam_Mosque": ["building","mosque","architecture","religion","delhi sultanate","india"],
 "Token_currency_of_Muhammad_bin_Tughlaq": ["event","economics","history","delhi sultanate"],
 "Administration_of_the_Delhi_Sultanate": ["institution","politics","history","delhi sultanate"],
-"Army_of_the_Delhi_Sultanate": ["institution","warfare","history","delhi sultanate"]
+"Army_of_the_Delhi_Sultanate": ["institution","warfare","history","delhi sultanate"],
+"Timur's_invasion_of_India": ["war","warfare","history","timur","delhi sultanate"],
+"Tanka_(coin)": ["object","economics","history","delhi sultanate","india"],
+"Vijayanagara_(city)": ["city","history","archaeology","karnataka","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
