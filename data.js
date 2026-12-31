@@ -36094,6 +36094,936 @@ window.COLLECTION_TREE = {
       ]
     },
     {
+      "id": "greatbritain",
+      "title": "Great Britain",
+      "total": 0,
+      "children": [
+        {
+          "id": "gb-early",
+          "title": "Early Britain",
+          "total": 150,
+          "children": [
+            {
+              "id": "gb-islands",
+              "title": "The island and its evidence",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-prehistory",
+              "title": "The first settlements and monuments",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-conquest",
+              "title": "Rome, resistance and the northern frontier",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-britannia",
+              "title": "Life in Roman Britain",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-kingdoms",
+              "title": "The kingdoms after Rome",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-vikings",
+              "title": "The Vikings and the making of England",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-medieval",
+          "title": "Medieval Britain",
+          "total": 150,
+          "children": [
+            {
+              "id": "gb-normans",
+              "title": "The Norman Conquest",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-law",
+              "title": "Land, law and Magna Carta",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-parliament",
+              "title": "Parliament, Wales and Scottish independence",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-worship",
+              "title": "Trade, famine and faith",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-plague",
+              "title": "The Black Death and revolt",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-dynasties",
+              "title": "Wars and rival dynasties",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-tudors-stuarts",
+          "title": "Tudors and Stuarts",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-reformation",
+              "title": "Tudor rule and the Reformations",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-elizabeth",
+              "title": "Elizabethan politics and society",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-crowns",
+              "title": "The union of the crowns and royal power",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-civilwar",
+              "title": "Civil wars and the Commonwealth",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-union",
+          "title": "Monarchy and Union",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-restoration",
+              "title": "The Restoration and the new science",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-settlement",
+              "title": "Revolution, finance and the union of 1707",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-georgians",
+              "title": "Hanoverian Britain and the Jacobites",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-enlightenment",
+              "title": "Enlightenment, belief and rural change",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-industry",
+          "title": "Industry and Empire",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-slavery",
+              "title": "Atlantic slavery, resistance and abolition",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-revolutions",
+              "title": "Revolution, union with Ireland and global war",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-factories",
+              "title": "Textiles, coal and steam",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-cities",
+              "title": "Transport and the industrial city",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-victorian",
+          "title": "Victorian Britain",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-protest",
+              "title": "Reform and working-class protest",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-reform",
+              "title": "Parliament, public health and Ireland",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-imperial",
+              "title": "Victorian society and empire",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-critics",
+              "title": "Imperial wars and critics of empire",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-twentieth",
+          "title": "The Early 20th Century",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-suffrage",
+              "title": "Votes and welfare",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-greatwar",
+              "title": "Britain in the First World War",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-aftermath",
+              "title": "Peace, votes and Irish partition",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-interwar",
+              "title": "The Depression and the road to war",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-reconstruction",
+          "title": "War and Reconstruction",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-blitz",
+              "title": "Invasion fears and the Blitz",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-worldwar",
+              "title": "The global war and its human cost",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-welfare",
+              "title": "The welfare state and rebuilding",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-decolonisation",
+              "title": "Decolonisation, migration and the Cold War",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "gb-modern",
+          "title": "Modern Britain",
+          "total": 100,
+          "children": [
+            {
+              "id": "gb-rights",
+              "title": "Social change and the Troubles",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-thatcher",
+              "title": "Industry, protest and Thatcherism",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "gb-devolution",
+              "title": "The peace process and devolution",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "gb-brexit",
+              "title": "Financial crisis, Brexit and the pandemic",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middleages",
+      "title": "The Middle Ages",
+      "total": 0,
+      "children": [
+        {
+          "id": "ma-early",
+          "title": "The Early Middle Ages",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-evidence",
+              "title": "Dating the period and reading the evidence",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-rome",
+              "title": "Rome and its successor kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-justinian",
+              "title": "Constantinople and Justinian",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-byzantium",
+              "title": "Byzantium, faith and survival",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-islam",
+              "title": "Muhammad and the beginnings of Islam",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-caliphates",
+              "title": "Caliphs, scholars and cities",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-kingdoms",
+          "title": "The Rise of New Kingdoms",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-franks",
+              "title": "Monasteries and the Carolingians",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-realms",
+              "title": "Divided empires and island kingdoms",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-norse",
+              "title": "Viking expansion and Scandinavian kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-rus",
+              "title": "Rus’ and Central Europe",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-society",
+          "title": "Medieval Society",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-land",
+              "title": "Lords, tenants and manors",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-village",
+              "title": "Village life and customary law",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-castles",
+              "title": "Knights, nobles and castles",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-warfare",
+              "title": "Armies, sieges and chivalry",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-power",
+          "title": "Religion and Power",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-devotion",
+              "title": "Parishes, religious orders and pilgrimage",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-communities",
+              "title": "Church authority and Jewish communities",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-britain",
+              "title": "Conquest, law and the British Isles",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-empire",
+              "title": "France and the Holy Roman Empire",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-crusades",
+              "title": "Crusades in the eastern Mediterranean",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-iberia",
+              "title": "Iberia and the Baltic frontiers",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-towns",
+          "title": "Towns and Learning",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-guilds",
+              "title": "Towns, guilds and northern trade",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-credit",
+              "title": "Mediterranean shipping and finance",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-schools",
+              "title": "Universities, scholarship and books",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-arts",
+              "title": "Cathedrals, music and storytelling",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-africa-asia",
+          "title": "Africa and Southern Asia",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-sahel",
+              "title": "The Sahara and West African empires",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-africa",
+              "title": "The Nile, Indian Ocean ports and African kingdoms",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-southasia",
+              "title": "South Asian kingdoms and the Delhi Sultanate",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-monsoon",
+              "title": "Indian Ocean trade and Southeast Asia",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-east",
+          "title": "East Asia and the Mongols",
+          "total": 100,
+          "children": [
+            {
+              "id": "ma-china",
+              "title": "Imperial China, commerce and invention",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-islands",
+              "title": "Korea and Japan",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-steppe",
+              "title": "The Silk Roads and Mongol conquest",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-exchange",
+              "title": "Travel and the successor states",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-pacific",
+          "title": "The Americas and Pacific",
+          "total": 50,
+          "children": [
+            {
+              "id": "ma-mesoamerica",
+              "title": "Maya and Mexica cities",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-oceans",
+              "title": "The Andes, North America and Oceania",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "ma-late",
+          "title": "The Late Middle Ages",
+          "total": 150,
+          "children": [
+            {
+              "id": "ma-mortality",
+              "title": "Famine, plague and medicine",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-revolt",
+              "title": "Labour, revolt and church reform",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-dynasties",
+              "title": "The Hundred Years’ War and dynastic conflicts",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-ottomans",
+              "title": "Ottoman expansion and changing states",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "ma-renaissance",
+              "title": "Renaissance art and printing",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "ma-voyages",
+              "title": "Iberia, ocean voyages and new connections",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netherlands",
+      "title": "The Netherlands",
+      "total": 0,
+      "children": [
+        {
+          "id": "nl-early",
+          "title": "The Early Low Countries",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-delta",
+              "title": "The delta and the first inhabitants",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-farmers",
+              "title": "Farmers, monuments and coastal life",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-rome",
+              "title": "The Roman frontier and the Batavians",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-franks",
+              "title": "Frisians, Franks and Vikings",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-medieval",
+          "title": "The Medieval Netherlands",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-provinces",
+              "title": "Counties, bishops and Friesland",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-water",
+              "title": "Dikes, polders and chartered towns",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-burgundy",
+              "title": "Burgundy and the Habsburgs",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-reform",
+              "title": "Humanism and religious change",
+              "total": 20,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-republic",
+          "title": "Revolt and Republic",
+          "total": 150,
+          "children": [
+            {
+              "id": "nl-revolt",
+              "title": "The Dutch Revolt",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-orange",
+              "title": "William of Orange",
+              "total": 20,
+              "cardIds": []
+            },
+            {
+              "id": "nl-eighty",
+              "title": "The Eighty Years’ War",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-government",
+              "title": "Government of the Republic",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-commerce",
+              "title": "The Commercial Revolution",
+              "total": 30,
+              "cardIds": []
+            },
+            {
+              "id": "nl-culture",
+              "title": "Art and Science",
+              "total": 30,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-empire",
+          "title": "Trade and Overseas Empire",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-voc",
+              "title": "The VOC, Asian trade and conquest",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-ports",
+              "title": "Batavia, the Cape and Asian trading ports",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-atlantic",
+              "title": "The West India Company and the Atlantic",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-slavery",
+              "title": "Slavery, resistance and emancipation",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-revolution",
+          "title": "Revolution and Monarchy",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-rivalry",
+              "title": "Naval wars and the House of Orange",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-patriots",
+              "title": "The eighteenth century and the Patriots",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-batavian",
+              "title": "The Batavian Republic and French rule",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-kingdom",
+              "title": "A new kingdom, Belgium and the constitution",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-industry",
+          "title": "Industry and Colonial Rule",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-industrial",
+              "title": "Railways, factories and urban life",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-votes",
+              "title": "Pillarisation, labour and the vote",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-java",
+              "title": "Conquest and forced cultivation in Java",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-indonesia",
+              "title": "Colonial society and Indonesian nationalism",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-wars",
+          "title": "The World Wars",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-neutrality",
+              "title": "Neutrality and the First World War",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-interwar",
+              "title": "The interwar years and the Zuiderzee Works",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-occupation",
+              "title": "Invasion, occupation and the Holocaust",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-liberation",
+              "title": "Collaboration, resistance and liberation",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-reconstruction",
+          "title": "Reconstruction and Decolonisation",
+          "total": 150,
+          "children": [
+            {
+              "id": "nl-independence",
+              "title": "Japanese occupation and Indonesian independence",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-sovereignty",
+              "title": "War, sovereignty and migration",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-rebuilding",
+              "title": "Rebuilding, welfare and European cooperation",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-flood",
+              "title": "The North Sea flood and the Delta Works",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-suriname",
+              "title": "Suriname from indenture to independence",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-caribbean",
+              "title": "The Caribbean and the Charter for the Kingdom",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        },
+        {
+          "id": "nl-modern",
+          "title": "Modern Netherlands",
+          "total": 100,
+          "children": [
+            {
+              "id": "nl-rights",
+              "title": "Secularisation, protest and equal rights",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-migration",
+              "title": "Migration, work and economic change",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-europe",
+              "title": "European integration and political change",
+              "total": 25,
+              "cardIds": []
+            },
+            {
+              "id": "nl-memory",
+              "title": "Water, energy and public memory",
+              "total": 25,
+              "cardIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "arch",
       "title": "Architecture",
       "total": 0,
