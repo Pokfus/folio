@@ -24581,10 +24581,10 @@
     ]
   },
   "Olympus_Mons": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9ca9e8b2092360992bd0",
-    "cardDigest": "870073c14d609d04a05f",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "1855e8c2272bfa668238",
+    "cardDigest": "de8d52254df6c3b5fc51",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -24593,30 +24593,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Separated OpenStax relief from ESA elevation and caldera depth on astro-134. Used Luck’s processing of Mars Express data. Despite the landform tag this is a Martian volcano without an Earth location.",
+    "notes": "The ESA stereo set dates to 21 January 2004. Luck’s CC BY 2.0 processing uses orbit 21692 on 1 March 2021, distinct from the Flickr posting. Verified the view and corrected the caption. APOD gives about 600 km across and 21 km above the plain. Kept the latter separate from ESA’s average elevation and the inconsistent height on the NASA facts page, used only for the size ranking. Mariner 9 reached Mars on 14 November 1971. The ages of individual surfaces cannot date the whole volcano. The place tag on astro-134 is appropriate for a Martian landform, with no terrestrial window.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9ca9e8b2092360992bd0",
+        "cardDigest": "870073c14d609d04a05f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Separated OpenStax relief from ESA elevation and caldera depth on astro-134. Used Luck’s processing of Mars Express data. Despite the landform tag this is a Martian volcano without an Earth location.",
+        "issues": []
+      }
+    ]
   },
   "Onion_dome": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c684291a12dbd6fc7c1d",
-    "cardDigest": "8c789888082ec0ea64a5",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "00de22331f005e085784",
+    "cardDigest": "3d9c289646cb86b893fa",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -24625,30 +24645,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Russian journal routes did not yield text. Checked the definition, Britannica’s chapel and UNESCO’s description at Kizhi against ru-850. St Basil’s illustrates a third example. No single church represents the architectural type on a map. Excluded the poet from the name of the town and repeated both layouts.",
+    "notes": "The eight Russian links still blocked access. Replaced the inaccessible accounts of origin, symbolic meaning and prevalence with named examples from the museum, exhibition and heritage descriptions. UNESCO gives the central group of eight around one at the winter church. Britannica counts ten cupolas for the building as a whole. Kept the summer church’s 22 distinct. The Moscow museum and UNESCO differ on the last year of construction, but the seventeenth-century finishing is clear. No single date or site for a roof shape. Confirmed yeowatzup’s CC BY 2.0 photo. Kept the town of Pushkin in the glossary where the poet link is suppressed, and removed the false link on the card.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c684291a12dbd6fc7c1d",
+        "cardDigest": "8c789888082ec0ea64a5",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Russian journal routes did not yield text. Checked the definition, Britannica’s chapel and UNESCO’s description at Kizhi against ru-850. St Basil’s illustrates a third example. No single church represents the architectural type on a map. Excluded the poet from the name of the town and repeated both layouts.",
+        "issues": []
+      }
+    ]
   },
   "Oolite": {
-    "reviewedOn": "2026-12-26",
-    "digest": "91eeb346ddfa9e7fbe26",
+    "reviewedOn": "2026-12-31",
+    "digest": "806854ab0d8848263cbe",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -24657,7 +24697,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -24666,15 +24706,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked GeoKansas and Sandatlas for grain, cement and mineral distinctions. Repaired the missing access label. Wilson’s Bahamian sample shows loose ooids before cementation. Kept the rock and its grains distinct.",
+    "notes": "GeoKansas, Sepp and King distinguish cemented rock from the grains and explain coatings, nuclei and the two common forms of calcium carbonate. The half-millimetre scale in Mark A. Wilson’s public domain photograph is visible. The Joulter Cays sample is loose beach sand, so relabelled the image. Retained the adjective and rock aliases. No unique age, location or card.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "91eeb346ddfa9e7fbe26",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked GeoKansas and Sandatlas for grain, cement and mineral distinctions. Repaired the missing access label. Wilson’s Bahamian sample shows loose ooids before cementation. Kept the rock and its grains distinct.",
+        "issues": []
+      }
+    ]
   },
   "Oort_cloud": {
     "reviewedOn": "2026-12-29",

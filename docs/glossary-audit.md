@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2509 · ongoing.** 18,884 terms, 662 complete, 389 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2510 · ongoing.** 18,884 terms, 665 complete, 386 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
 
@@ -134,7 +134,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Olympus Mons, Onion dome and Oolite. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Oort cloud, Optical microscope and Order of the Red Banner of Labour. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1522,3 +1522,7 @@ Of 18,805 entries, 662 are complete, 389 in research, 194 blocked and 17,560 scr
 All 102 affected popups passed on desktop and phone with one heading date and 730 citation markers at each width. All 400 incoming data rows showed citations at both widths. The older checker missed 37 of them. Across all cards it reports 2,410 uncited rows here and 2,446 on unchanged main against the 1,553 ceiling. Including explicit citations leaves 1,866 here and 1,903 on main. The same 39 false undatable flags fail the difficulty check on both branches, 33 in Psychology and six in Economics. The question suite passed 69,585 derivative questions, including 26,360 History and Science date questions, and the study and mobile checks.
 
 Of 18,884 entries, 662 are complete, 389 in research, 194 blocked and 17,639 screened only. The 382 restored approvals leave 515 individual reassessments, including 126 blocked. Object-012 has 23 complete, 16 in research and Comet tail screened only. Continue with **Olympus Mons** (`Olympus_Mons`), Onion dome and Oolite. Finish previous reviews before restarting animal-001.
+
+**31 December 2026 · 1.2510 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Olympus Mons, Onion dome and Oolite.** The two Mars Express observations date to 21 January 2004 and 1 March 2021. The latter supplied the illustration. Distinguished relief above the plain from mean elevation. Replaced inaccessible sources on ru-850 with records for Moscow, Suzdal and Kizhi. Kept the winter church’s central group separate from the count of cupolas across the whole building. Checked the town and poet links. Relabelled the loose Bahamian grains and explained how they form oolite. Ten open glossary references. Tested desktop and phone readers, including the two paired cards.
+
+Of 18,884 entries, 665 are complete, 386 in research, 194 blocked and 17,639 screened only. Objects have 548 complete, 270 in research and 208 screened only. Restored 385 approvals with 512 reassessments left, including 126 blocked. Next in object-012 (26 complete, 13 in research and 1 screened only) are Oort cloud, Optical microscope and Order of the Red Banner of Labour.
