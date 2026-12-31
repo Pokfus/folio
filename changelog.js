@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2511", released: "2026-12-31T02:59Z" };
+window.FOLIO_VERSION = { v: "1.2512", released: "2026-12-31T03:07Z" };
 
 window.CHANGELOG = [
   {
@@ -53,7 +53,7 @@ window.CHANGELOG = [
       "On phones, Undo now stays above the study card when you reveal the answer.",
       "Session summaries now cover the whole day in each subject, <b>Keep studying</b> opens the next unfinished subject and <b>Continue with</b> uses the same list as Home.",
       "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck.",
-      "Revised 42 <b>Glossary</b> entries and 32 cards, including Astronomy, Biology, Ancient Egypt and Russia, with clearer dates, sources and picture credits.",
+      "Revised 46 <b>Glossary</b> entries and 35 cards, including Astronomy, Biology, Ancient Egypt and Russia, with clearer dates, sources and picture credits.",
       "The table on each card now closes and reopens with the <b>Background</b> section.",
       "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table."
     ]

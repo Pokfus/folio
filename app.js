@@ -2893,7 +2893,7 @@
     "us-461": ["Savanna"], "us-462": ["Austin"], "us-463": ["Savanna"], "us-464": ["Anderson_shelter", "Dover"], "us-465": ["Lydia", "Mirabai"],
     "us-466": ["Austin"], "us-471": ["European_rabbit", "Saint_Helena"], "us-472": ["United_States_House_of_Representatives"],
     "us-473": ["Ring_shout"], "us-474": ["Saint_Helena"], "us-475": ["Flint"], "us-476": ["New_York_City"], "us-478": ["Savanna", "York"],
-    "us-479": ["European_rabbit"], "us-480": ["Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
+    "us-479": ["European_rabbit"], "us-480": ["Alexandria", "Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
     "us-485": ["Silver"], "us-486": ["Georgetown,_Guyana", "Israel"], "us-487": ["Saint_Helena"], "us-488": ["European_rabbit"],
     "us-490": ["Savanna"], "us-494": ["Truth"], "us-498": ["Jerusalem"], "us-499": ["United_States_House_of_Representatives"],
     "us-500": ["New_York_City", "Iron"],
@@ -3397,6 +3397,7 @@
     Lung: ["Air_sac"],
     Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
     Onion_dome: ["Alexander_Pushkin"],
+    Osnaburg: ["Alexandria"], // Ramsay’s shop was in Virginia.
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
     "SS_Exodus": ["State_of_Palestine"],
