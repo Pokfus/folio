@@ -9054,7 +9054,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
-    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-description")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -48226,46 +48226,60 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     function progressRow(e, isDeck, tally) {
       const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      let learned = 0, learning = 0, first = 0, newlyLearned = 0, reviewed = 0;
+      let studied = 0, learned = 0, first = 0, newlyLearned = 0, reviewed = 0;
       for (const id of ids) {
         const c = S.cards[id];
         if (!c) continue;
+        studied++;
         if (tally.cards.has(id)) reviewed++;
         if (atCriterion(id)) {
+          learned++;
           if (critDays(c).includes(tally.today)) newlyLearned++;
-          else learned++;
         } else if (c.first === tally.today) first++;
-        else learning++;
       }
       if (isDeck && !reviewed && !first && !newlyLearned) return "";
-      const studied = learned + newlyLearned + learning + first;
-      const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [
-        isDeck && !first && !newlyLearned ? reviewed + " reviewed" : "",
-        first ? "+" + first + " studied" : "",
-        newlyLearned ? '<span class="sc-learn-new">+' + newlyLearned + ' learned</span>' : "",
-      ].filter(Boolean).join(" · ");
-      const parts = [
-        ["learn", "Previously learned", learned],
-        ["learn-new", "Learned today", newlyLearned],
-        ["seen", "Still learning", learning],
-        ["seen-new", "First studied today", first],
-        ["unseen", "Not yet studied", total - studied],
-      ].filter(([, , count]) => count);
-      // A single card can be narrower than a pixel. The key opens the same
-      // count without widening any segment of the bar.
-      const button = ([kind, label, count], inKey) => {
-        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
-        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
-          esc(text) + '">' + (inKey ? label : "") + '</button>';
-      };
-      const segments = parts.map((part) => button(part, false)).join("");
-      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
-        '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + gain + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
+
+      // Both the ring and the deck tracks measure coverage. Keep the breakdown
+      // on tap so even a one-card change has a full-sized target.
+      const fmt = (n) => n.toLocaleString("en-GB");
+      const title = esc(adOwnTitle(e) || entryInfo(e).title);
+      const share = 100 * studied / total;
+      const info = (text) => 'data-info="progress" aria-expanded="false" aria-description="' + esc(text) + '"';
+      const details = info(fmt(learned) + " learned · " + fmt(studied - learned) + " still learning · " + fmt(total - studied) + " not yet studied");
+      if (!isDeck) {
+        const percent = share > 0 && share < 1 ? "&lt;1%" : share > 99 && share < 100 ? "&gt;99%" : Math.round(share) + "%";
+        return `
+          <div class="sc-today">Today</div>
+          <div class="sc-metrics">
+            <button type="button" class="sc-new" ${info("Cards you studied for the first time today.")}>
+              <b>${fmt(first)}</b>New cards
+            </button>
+            <button type="button" class="sc-learned" ${info("A card counts as learned on the third separate day you recall it correctly without a miss.")}>
+              <b>${fmt(newlyLearned)}</b>Learned
+            </button>
+          </div>
+          <button type="button" class="sc-subject" ${details}>
+            <span class="sc-ring">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36"/>
+                ${studied ? '<circle cx="40" cy="40" r="36" pathLength="100" stroke-dasharray="' + share + ' 100"/>' : ""}
+              </svg>
+              ${percent}
+            </span>
+            <span class="sc-coverage"><b>${title}</b><strong>${fmt(studied)}</strong> of ${fmt(total)} studied</span>
+          </button>`;
+      }
+
+      const gains = [
+        first ? '<span class="sc-new">' + plural(first, "new card", "new cards") + '</span>' : "",
+        newlyLearned ? '<span class="sc-learned">' + plural(newlyLearned, "card learned", "cards learned") + '</span>' : "",
+        !first && !newlyLearned ? '<span>' + plural(reviewed, "card reviewed", "cards reviewed") + '</span>' : "",
+      ].join("");
+      return `<button type="button" class="sc-prog" ${details}>
+        <span class="sc-prog-h"><span class="sc-prog-t">${title}</span><span class="sc-prog-n">${fmt(studied)} of ${fmt(total)}</span></span>
+        <span class="sc-prog-track" aria-hidden="true"><span style="width:${share}%"></span></span>
+        <span class="sc-prog-gain">${gains}</span>
+      </button>`;
     }
 
     function renderComplete(how) {

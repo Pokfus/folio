@@ -324,6 +324,10 @@ The four bullets below are as they stood in CLAUDE.md, verbatim.
     the card through Undo and sync. Older cards fall back to their local review log for that day.
     `first` and the third recall in `crit` date the gains. A cram keeps its own in-memory summary.
     Section 22 of `.claude/test-review-decks.js` covers both paths.
+  · **Reading the completion screen.** `progressRow` puts today's New cards and Learned counts above
+    the subject ring. The ring and each deck bar show the share of all cards studied so far. Tap either
+    for the learned, still learning and untouched counts. Below the bar, a deck with no new or newly
+    learned cards shows how many cards were reviewed today.
     **UNGROUP DISSOLVES, IT DOES NOT DELETE.** The members are freed to the level the group stood at, keeping
     the order they had inside it — losing a deck because you tidied a container away is the one outcome a
     grouping feature must never produce — and `removeActive` re-homes a container's children one level up for

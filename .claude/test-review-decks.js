@@ -1956,29 +1956,40 @@ const SETTINGS = {
     const rows = await page.locator(".sc-decks .sc-prog").evaluateAll((els) => els.map((el) =>
       [el.querySelector(".sc-prog-t").textContent, el.querySelector(".sc-prog-gain").textContent]));
     check("decks studied today appear beneath the collection, including a learned-only gain",
-      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
+      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "1 card learned" : "1 new card"])),
       JSON.stringify(rows));
-    const bar = page.locator(".sc-progress > .sc-prog");
-    const distinct = await bar.locator(".sc-prog-gain").evaluate((gain) => {
-      const learned = gain.querySelector(".sc-learn-new");
-      return learned && learned.textContent === "+1 learned" && getComputedStyle(learned).color !== getComputedStyle(gain).color;
+    const progress = page.locator(".sc-progress");
+    const layout = await progress.evaluate((el) => {
+      const tiles = [...el.querySelectorAll(".sc-metrics b")], ring = el.querySelector(".sc-ring");
+      return {
+        counts: tiles.map((tile) => tile.textContent),
+        colours: tiles.map((tile) => getComputedStyle(tile).color),
+        above: tiles.every((tile) => tile.getBoundingClientRect().bottom < ring.getBoundingClientRect().top),
+        share: parseFloat(ring.querySelector("circle + circle").getAttribute("stroke-dasharray")),
+        total: el.querySelector(".sc-coverage strong").textContent,
+      };
     });
-    check("learned and studied gains use different colours in the session summary", distinct);
-    const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
-    check("progress splits learned, first studied and untouched cards without double counting",
-      labels.includes("Learned today · 1 card") && labels.includes("First studied today · 2 cards") &&
-      labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
-    const proportional = await bar.locator(".sc-prog-track").evaluate((track) => {
-      const width = track.getBoundingClientRect().width;
-      const parts = [...track.children], total = parts.reduce((sum, el) => sum + Number(el.style.flexGrow), 0);
-      return parts.every((el) => Math.abs(el.getBoundingClientRect().width - width * Number(el.style.flexGrow) / total) < 0.02);
-    });
-    check("even one card takes exactly its share of the progress bar", proportional);
-    const first = bar.locator(".sc-seg.sc-seen-new");
+    check("today's new and learned boxes use distinct colours above the subject ring",
+      layout.above && layout.counts.join() === "2,1" && layout.colours[0] !== layout.colours[1], JSON.stringify(layout));
+    check("the ring counts every studied card once, including today's newly learned card",
+      layout.total === "3" && Math.abs(layout.share - 300 / group.all.length) < 0.0001);
+    const proportional = await progress.locator(".sc-prog").evaluateAll((decks) => decks.every((deck) => {
+      const track = deck.querySelector(".sc-prog-track");
+      const total = Number(deck.querySelector(".sc-prog-n").textContent.split(" of ")[1].replace(/,/g, ""));
+      return track.children.length === 1 && Math.abs(track.firstElementChild.getBoundingClientRect().width -
+        track.getBoundingClientRect().width / total) < 0.02 &&
+        deck.querySelector(".sc-prog-gain").getBoundingClientRect().top > track.getBoundingClientRect().bottom;
+    }));
+    check("each deck has a single proportional bar with today's change below it", proportional);
+    const first = progress.locator(".sc-metrics .sc-new");
     await first.evaluate((el) => el.click());
-    check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied today · 2 cards");
+    check("a daily count explains what it measures", /first time today/.test(await page.locator(".info-bubble").textContent()));
     await page.keyboard.press("Escape");
     check("Escape closes the progress bubble", await first.getAttribute("aria-expanded") === "false");
+    await progress.locator(".sc-subject").evaluate((el) => el.click());
+    check("the subject ring keeps the full breakdown available on tap",
+      await page.locator(".info-bubble").textContent() === "1 learned · 2 still learning · " + (group.all.length - 3).toLocaleString("en-GB") + " not yet studied");
+    await page.keyboard.press("Escape");
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
       await page.evaluate(() => document.querySelectorAll(".ach-pop [data-act=later], .chest-pop [data-act=later]").forEach(b => b.click()));
@@ -2029,7 +2040,9 @@ const SETTINGS = {
       day[0] === "4" && day[1] === Math.round(100 * graded / (graded + 1)) + "%" && day[2] === "2m" &&
       await again.locator(".ss-hard a").getAttribute("data-card") === group.cards[0], JSON.stringify(day));
     check("the earlier learned card and all three introductions appear in today's progress",
-      /\+3 studied.*\+1 learned/.test(await again.locator(".sc-progress > .sc-prog .sc-prog-gain").textContent()));
+      (await again.locator(".sc-metrics b").allTextContents()).join() === "3,1");
+    check("progress fits on the phone without horizontal scrolling", await again.locator(".sc-progress").evaluate((el) =>
+      el.scrollWidth <= el.clientWidth && [...el.querySelectorAll("button")].every((b) => b.scrollWidth <= b.clientWidth)));
     check("Continue with uses the same phone row as Home", JSON.stringify(await egypt.evaluate(rowLook)) === JSON.stringify(homeLook));
     const visibleRows = () => again.locator(".sc-next [data-review]:visible").evaluateAll((els) => els.map(el => el.dataset.review));
     check("Continue with omits the finished, skipped, spent and folded rows",

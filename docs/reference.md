@@ -4763,7 +4763,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   · **The completion screen** shares Home's `activeDeckRowsHTML` and `wireDeckFolds` for Continue with.
     `nextStudyRows` filters the list to unfinished rows. Keep studying opens the next visible row after
     the subject just studied (`nextStudyRow`, wrapping once). `subjectToday` totals the subject's answers
-    across visits using each card's `dayStats` for the day of `last`. See `docs/daily-study.md` and
+    across visits using each card's `dayStats` for the day of `last`. `sessionProgHTML` and `progressRow`
+    draw today's gains, the subject ring and one bar per deck studied. See `docs/daily-study.md` and
     `.claude/test-review-decks.js` section 22.
   · **AN UNFOLDED COLLECTION IS ONE TIGHT BLOCK AT EVERY WIDTH** (Oct 2026, on request — a phone first, then
     "this should also be the case on desktop and tablet"): `adSyncFold` marks visible rows `dk-att` (depth > 0,
