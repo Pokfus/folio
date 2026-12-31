@@ -20477,7 +20477,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chandragupta_Maurya": "c. 321 – 297 BCE",
 "Ashoka": "c. 268 – 232 BCE",
 "Edicts_of_Ashoka": "c. 257 – 242 BCE",
-"Third_Buddhist_Council": "3rd century BCE",
+"Third_Buddhist_Council": "c. 250 BCE",
 "Indo-Greek_Kingdom": "c. 190/180 BCE – c. 10 CE",
 "Kushan_Empire": "1st – 3rd century CE",
 "Gupta_Empire": "c. 320 – 550 CE",
@@ -25621,7 +25621,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Major_Pillar_Edicts": "c. 243 – 242 BCE",
 "Decipherment_of_Brahmi": "1837–1838",
 "Brahmi_script": "from the 3rd century BCE",
-"Kharosthi": "c. 400 BCE–400 CE",
+"Kharosthi": "c. 250 BCE – 400 CE",
 "Tosali": "c. 261 BCE",
 "Lumbini_pillar_inscription": "c. 249 BCE",
 "Brihadratha_Maurya": "d. c. 185 BCE",
@@ -28199,7 +28199,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ajivika": "c. 600 BCE – after 1300 CE",
 "Indica_(Megasthenes)": "c. 300 BCE",
 "Ashoka's_policy_of_Dhamma": "from c. 257 BCE",
-"Lion_Capital_of_Ashoka": "c. 250 BCE"
+"Lion_Capital_of_Ashoka": "c. 250 BCE",
+"Dharma_Vijaya": "c. 256 BCE",
+"Mahinda_(Buddhist_monk)": "3rd century BCE",
+"Mahamatra": "c. 257 – 242 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
