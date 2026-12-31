@@ -25664,9 +25664,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Western_Chalukya_Empire": "973 – c. 1189 CE",
 "Seuna_(Yadava)_dynasty": "c. 1187 – 1317 CE",
 "Kakatiya_dynasty": "1163 – 1323 CE",
-"Hoysala_Empire": "c. 1006–1343 CE",
-"Hoysala_architecture": "c. 1100–1311 CE",
-"Chennakeshava_Temple,_Belur": "1117 CE",
+"Hoysala_Empire": "c. 1006 – 1346 CE",
+"Hoysala_architecture": "12th – 13th centuries CE",
+"Chennakeshava_Temple,_Belur": "Consecrated 1117 CE",
 "Malik_Kafur": "died 1316 CE",
 "Pallava_dynasty": "c. 200–900 CE",
 "Mahendravarman_I": "reigned c. 600–630 CE",
@@ -28261,7 +28261,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indian_feudalism": "c. 300–1200 CE",
 "Pattadakal": "Temples mainly 7th – 8th centuries CE",
 "Ellora_Caves": "Mostly c. 500 – 1000 CE",
-"Rudrama_Devi": "c. 1262 – 1289 CE"
+"Rudrama_Devi": "c. 1262 – 1289 CE",
+"Warangal": "Capital by 1195 – 1323 CE",
+"Ter,_Maharashtra": "c. 4th century BCE – 4th century CE",
+"Basava": "12th century CE",
+"Lingayatism": "c. 12th century CE – present",
+"Motupalli": "13th – 14th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37222,7 +37227,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seuna_(Yadava)_dynasty": ["Seuna dynasty","Seunas","Yadavas of Devagiri","Sevuna dynasty"],
 "Kakatiya_dynasty": ["Kakatiyas","Kakatiya"],
 "Rudrama_Devi": ["Rudramadevi","Rudramba","Rudrama"],
-"Warangal": ["Orugallu","Orangal"],
+"Warangal": ["Orugallu","Orangal","Ekashilanagara"],
 "Hoysala_Empire": ["Hoysalas","Hoysala","Hoysala dynasty","Poysala"],
 "Hoysala_architecture": ["Hoysala style"],
 "Chennakeshava_Temple,_Belur": ["Chennakeshava Temple","Kesava temple at Belur","Vijayanarayana temple"],
@@ -55487,8 +55492,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hoysala_architecture": ["architecture","art","religion","india"],
 "Chennakeshava_Temple,_Belur": ["building","religion","architecture","india"],
 "Ter,_Maharashtra": ["place","trade","history","india"],
-"Basava": ["person","religion","philosophy","india"],
-"Lingayatism": ["religion","philosophy","india"],
+"Basava": ["person","religion","history","india"],
+"Lingayatism": ["religion","history","philosophy","india"],
 "Motupalli": ["place","trade","history","india"],
 "Shravanabelagola": ["place","religion","jainism","india"],
 "Malik_Kafur": ["person","history","warfare","india"],
