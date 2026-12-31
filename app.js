@@ -2770,6 +2770,59 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    // Language and archaeology use such words as “root”, “stem” and “impressed” in different senses.
+    "me-003": ["Battle_of_Gaugamela"],
+    "me-004": ["Attention"],
+    "me-006": ["Root"],
+    "me-008": ["Leaf"],
+    "me-010": ["Historiē"],
+    "me-012": ["Impressment"],
+    "me-013": ["Attention", "Historiē"],
+    "me-014": ["Historiē"],
+    "me-017": ["Impressment"],
+    "me-018": ["Attachment_in_children", "Heart"],
+    "me-020": ["Human_eye"],
+    "me-021": ["Arabs"],
+    "me-022": ["Arabs", "Leaf"],
+    "me-045": ["Earth_and_water", "Mold"],
+    "me-046": ["Leaf"],
+    "me-050": ["Attention", "Expert", "Vigilance_(psychology)"],
+    "me-053": ["Historiē"],
+    "me-056": ["Memory"],
+    "me-057": ["Leaf"],
+    "me-061": ["Attention"],
+    "me-073": ["Historiē"],
+    "me-074": ["Plant_stem"],
+    "me-076": ["Root"],
+    "me-078": ["Ancient_Rome", "Leaf"],
+    "me-082": ["Leaf"],
+    "me-087": ["Leaf"],
+    "me-088": ["Attention"],
+    "me-089": ["Ancient_Rome"],
+    "me-090": ["Attention"],
+    "me-091": ["Attention"],
+    "me-093": ["Attention"],
+    "me-095": ["Auspices"],
+    "me-097": ["Attention"],
+    "me-098": ["Attention"],
+    "me-099": ["Firm_(economics)"],
+    "Assyriologist": ["Ancient_Rome"],
+    "Civic_identity": ["Attachment_in_children", "Heart"],
+    "Clay_tablet": ["Leaf"],
+    "Cradle_of_civilization": ["Attention", "Historiē"],
+    "Euphrates": ["Arabs", "Leaf"],
+    "Foundation_inscription": ["Memory"],
+    "German_excavations_at_Babylon": ["Auspices"],
+    "History_of_Mesopotamia": ["Leaf"],
+    "Lexical_ambiguity": ["Leaf"],
+    "Machine_translation": ["Ancient_Rome"],
+    "Mudbrick": ["Mold"],
+    "Occupation_layers": ["Firm_(economics)"],
+    "Proto-cuneiform": ["Impressment"],
+    "Specialisation_in_Assyriology": ["Attention"],
+    "Sumerian_language": ["Root"],
+    "Tigris": ["Arabs"],
+    "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
@@ -7157,6 +7210,7 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
+    bio: { Translation: "Translation_(biology)" },
     // These names refer to Solar System bodies in Astronomy.
     astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
@@ -7185,6 +7239,9 @@
      backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
      `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
   const GLOSS_SURFACE_ONLY_IN = {
+    // The bare verb is common. Keep the archaeological term searchable without linking verbs.
+    tell: { roots: [], tags: [] },
+    tells: { roots: [], tags: [] },
     /* 2026-12-19, on request (the Greece full audit, §3): four surfaces that linked in the wrong sense across the Greece collection. "elder(s)" is a
        starets only in Russia (Sparta's council of elders, a chorus of elders, an elder brother were opening an Orthodox monk); "spoke" is almost always
        the verb, so it never links bare ("spokes" and "spoked wheel" still do); "liberator(s)" is Garrison's newspaper only in the United States (Zeus
@@ -7297,7 +7354,9 @@
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
     // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
-    const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
+    const hostTags = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey];
+    const astronomy = hostTags && hostTags.includes("astronomy");
+    const proteinSynthesis = hostTags && hostTags.includes("biology") && /\b(?:genes?|RNA|mRNA|codons?|ribosomes?)\b/i.test(rootEl.textContent);
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
@@ -7318,6 +7377,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (proteinSynthesis && key === "Translation") key = GLOSS_REDIRECT_IN.bio.Translation;
         if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
@@ -52790,6 +52850,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "Continental Celtic": ["Gaulish"],
       "Insular Celtic": ["Irish", "Welsh", "Breton"]
     } },
+    { subjects: ["Sumerian language"], root: "Language isolate", branches: {
+      Sumerian: "No family relationship with another known language has been established."
+    }},
+    { subjects: ["Akkadian"], root: "Afroasiatic › Semitic › East Semitic", branches: {
+      Akkadian: ["Assyrian", "Babylonian"]
+    }},
     { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
       "Latino-Faliscan": {
         Latin: {
@@ -52861,7 +52927,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Braj Bhasha": null, "Kannauji": null },
       "Other Indo-Aryan languages": ["Marathi", "Punjabi", "Bengali"]
     }},
-    { subjects: ["Persian language in the Indian subcontinent"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
+    { subjects: ["Persian language in the Indian subcontinent", "Old Persian"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
       Persian: { "Historical stages": ["Old Persian", "Middle Persian", "New Persian"],
         "Modern varieties": ["Iranian Persian", "Dari", "Tajik"] },
       "Other Iranian languages": ["Kurdish", "Pashto"]
@@ -53020,6 +53086,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
     Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
   });
+  languageGlosses("Language_isolate", ["Language isolate"]);
+  languageGlosses("Sumerian_language", ["Sumerian"]);
+  languageGlosses("Akkadian_language", ["Akkadian"], {
+    "East Semitic": "Branch of the Semitic language family that includes Akkadian.",
+    Assyrian: "The northern dialect of Akkadian, used in the cities of Assyria.",
+    Babylonian: "The southern dialect of Akkadian, used in the cities of Babylonia."
+  });
   languageGlosses("Aramaic", ["Aramaic"], {
     "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
     "Western Neo-Aramaic": "Modern representative of Western Aramaic, traditionally spoken in villages north-east of Damascus.",
@@ -53156,7 +53229,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const subject = (c.answerText || "").trim();
     const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
     if (!tree || isCommunityCard(c.id)) return "";
-    const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
+    const focus = (subject === "Old Persian" ? subject : tree.focus || subject.replace(/ language$/, "")).toLowerCase();
     function name(s) {
       const term = LANGUAGE_GLOSSES.get(s);
       const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
