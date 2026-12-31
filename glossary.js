@@ -20980,7 +20980,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marco_Polo": "c. 1254 – 1324",
 "Medieval_university": "12th – 15th century",
 "Mongol_invasions_of_Japan": "1274 and 1281",
-"Muromachi_period": "1336 – 1573 CE",
+"Muromachi_period": "1336–1573",
 "Neo-Confucianism": "11th century CE onwards",
 "Norman_Conquest": "1066 CE",
 "Pagan_Kingdom": "1044 – 1287",
@@ -25123,7 +25123,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Parliament_of_Great_Britain": "1707–1800",
 "Treaty_of_Canandaigua": "11 November 1794",
 "William_Pitt,_1st_Earl_of_Chatham": "1708–1778",
-"Emperor_Go-Kashiwabara": "1464–1526",
+"Emperor_Go-Kashiwabara": "1464–18 May 1526",
 "Zeami_Motokiyo": "c. 1363–c. 1443",
 "Minamoto_no_Yoritomo": "1147–1199",
 "Samurai-dokoro": "1180 – 15th century CE",
@@ -25141,11 +25141,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Emperor_Go-Daigo": "1288–1339",
 "Ashikaga_Takauji": "1305–1358",
 "Nanboku-chō_period": "1336–1392",
-"Southern_Court": "1336–1392",
-"Kusunoki_Masashige": "c. 1294–1336",
+"Southern_Court": "1337–1392",
+"Kusunoki_Masashige": "1294?–1336",
 "Ashikaga_shogunate": "1336–1573",
 "Ashikaga_Yoshimitsu": "1358–1408",
-"Emperor_Go-Kameyama": "?–1424",
+"Emperor_Go-Kameyama": "?–10 May 1424",
 "Kinkaku-ji": "1397",
 "Ningbo_incident": "1523",
 "Japanese_missions_to_Ming_China": "1401–1547",
@@ -28382,7 +28382,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Bun'ei": "November 1274",
 "Dazaifu_(government)": "from the 7th century CE",
 "Genkō_Bōrui": "from 1276",
-"Takashima_Kōzaki_Site": "1281"
+"Takashima_Kōzaki_Site": "1281",
+"Taiheiki": "c. 1338–1374",
+"Shugo_daimyō": "14th–15th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30545,7 +30547,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Metal_movable_type": ["metal type","cast metal type","bronze type"],
 "Mongol_invasions_of_Japan": ["Mongol invasion of Japan"],
 "Movable_type": ["movable-type","moveable type"],
-"Muromachi_period": ["Ashikaga period","Ashikaga shogunate"],
+"Muromachi_period": ["Ashikaga period"],
 "Neo-Confucianism": ["neo-Confucian","Neo-Confucian","Daoxue","Lixue"],
 "Pagan_Kingdom": ["Kingdom of Pagan","Bagan Kingdom"],
 "Peasant_revolt": ["peasants' revolt","peasant rising"],
@@ -36110,7 +36112,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shugodai": ["shugodai"],
 "Ashigaru": ["ashigaru"],
 "Yamajiro": ["yamajiro","mountain castle"],
-"Emperor_Go-Kashiwabara": ["Go-Kashiwabara","Emperor Go-Kashiwabara"],
+"Emperor_Go-Kashiwabara": ["Go-Kashiwabara"],
 "Dōbōshū": ["Doboshu","dōbōshū","doboshu"],
 "Higashiyama_culture": ["Higashiyama bunka"],
 "Five_Mountain_System": ["Gozan","Five Mountains","Five Mountains system"],
@@ -41794,7 +41796,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kana": ["kana","Japanese syllabaries"],
 "Izumi_Shikibu": ["Lady Izumi"],
 "Murasaki_Shikibu": ["Lady Murasaki"],
-"Sabha": ["mahasabha"]
+"Sabha": ["mahasabha"],
+"Taiheiki": ["Chronicle of Great Peace"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
