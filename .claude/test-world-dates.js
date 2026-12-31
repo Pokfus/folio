@@ -182,6 +182,11 @@ const probe = `
           const prompt = factQuestion(card, row);
           if (prompts.has(prompt) || prompt.split('class="blank"').length !== 2 ||
               (flag && !/flag of/i.test(prompt))) throw Error(row.id + " " + prompt);
+          if (card.tags?.includes("deity") || row.label === "Domain") {
+            box.innerHTML = prompt;
+            if (!prompt.includes('?<br><span class="blank">') || /[{}@·]/.test(box.textContent) ||
+                box.textContent.toLowerCase().includes(row.answer.toLowerCase())) throw Error(row.id + " " + prompt);
+          }
           prompts.add(prompt);
         }
       }
@@ -189,6 +194,16 @@ const probe = `
         if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
       }
       const rows = id => derivativeRows(CARD_BY_ID[id]);
+      const detailsFor = id => rows(id).filter(r => r.kind === "detail").map(r => {
+        box.innerHTML = factQuestion(CARD_BY_ID[id], r);
+        return box.textContent;
+      });
+      const jupiter = detailsFor("rm-904");
+      if (jupiter.length !== 4 || !jupiter[0].includes("Which four aspects of nature did the Romans believe Jupiter governed?") ||
+          !jupiter[1].includes("Greek god") || !jupiter[2].includes("emblems") ||
+          !jupiter[3].includes("two goddesses")) throw Error(jupiter);
+      if (!detailsFor("gjp-037").some(q => q.includes("Toyama domain established")) ||
+          !detailsFor("ps-619").some(q => q.includes("without counting?"))) throw Error("Ambiguous domain");
       for (let n = 1; n <= 100; n++) {
         const id = "me-" + String(n).padStart(3, "0");
         const questions = rows(id);
@@ -212,7 +227,7 @@ const probe = `
         for (const row of derivativeRows(card)) {
           const prompt = row.kind ? factQuestion(card, row) : datesTest.worldDateQuestion(card, row);
           box.innerHTML = prompt;
-          if (/[{}@]|\b(?:linked to|dates? to)\b|^For |\b(on|in|during|from) _____ \1\b/.test(box.textContent) ||
+          if (/[{}@·]|\b(?:linked to|dates? to)\b|^For |\b(on|in|during|from) _____ \1\b/.test(box.textContent) ||
               box.querySelectorAll(".blank").length !== 1) throw Error(row.id + " " + prompt);
           if (row.kind) {
             wwDetails++;
@@ -643,8 +658,11 @@ const probe = `
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
     // A cold study restore must wait for the wording and allow a failed fetch to be retried.
-    await page.route("**/derivative-clues.js", r => r.abort(), { times: 1 });
+    // Keep the file offline across any startup re-renders until the retry is visible.
+    await page.route("**/derivative-clues.js", r => r.abort());
     await page.reload();
+    await page.locator("[data-retry-question]").waitFor();
+    await page.unroute("**/derivative-clues.js");
     await page.locator("[data-retry-question]").click();
     await page.waitForSelector(".blank-graded");
     assert.deepEqual(await answerCites(), expectedCites[1]);
@@ -666,6 +684,8 @@ const probe = `
     for (const [id, mode, expected, index = 0] of [
       ["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"],
       ["rm-091", "write", "509 BCE"], ["wh-147", "write", "c. 5000 – 3000 BCE"],
+      ["rm-904", "write", "the sky, light, rain and thunder"],
+      ["rm-904", "choice", "Zeus", 1],
       ["ww2-043", "write", "5 January 1919"],
       ["ww2-033", "write", "3 September 1929"],
       ["ww2-097", "choice", "13 August to 12 November 1937"],
@@ -690,6 +710,11 @@ const probe = `
         route("study", { scope: { type: "deck", id: leaf } });
       }, { id, mode, index });
       await question.locator(".date-term").waitFor();
+      if (id === "rm-904") {
+        assert.equal(await question.locator(".fact-term").textContent(), "Jupiter");
+        assert.match(await question.textContent(), index ? /Which Greek god/ : /Which four aspects of nature/);
+        assert.equal((await question.textContent()).includes(expected), false);
+      }
       if (id === "ww2-043") {
         assert.equal(await question.locator(".date-term").textContent(), "Nazism");
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
@@ -710,7 +735,8 @@ const probe = `
       assert.equal(await question.locator(".blank-graded").textContent(), expected);
       assert.doesNotMatch(await question.textContent(), /[()[\]]/);
       assert.equal((await info())[0], expected);
-      if (id === "wh-437" || id === "ww2-097") {
+      if (id === "rm-904") assert.deepEqual(await answerCites(), index ? [3, 1] : [1, 2]);
+      if (id === "wh-437" || id === "ww2-097" || id === "rm-904") {
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         if (process.env.DATE_REVIEW) await page.screenshot({ path: process.env.DATE_REVIEW + "-" + id + "-" + index + ".png" });
       }

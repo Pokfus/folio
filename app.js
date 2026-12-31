@@ -450,7 +450,16 @@
 
   // Repair fragments left by splitting a figure from its date. Keep the
   // existing row IDs, citation indices and review histories.
-  const WW2_FRAGMENTS = {
+  const DETAIL_FRAGMENTS = {
+    "rm-908": { "Mars Ultor, dedicated": "Mars Ultor, dedicated in 2 BCE" },
+    "cnh-005": { "another count": "another count puts the start of his legendary reign earlier" },
+    "cnh-006": { "reign began": "his legendary reign began", "one table": "one table gives this date, but other chronologies disagree" },
+    "cnh-015": { "told": "the story of her flight to the moon, told in the Huainanzi" },
+    "cnh-018": { "the Huainanzi, presented": "the Huainanzi, probably presented in 139 BCE" },
+    "cnh-034": { "Shenshu and Yulü, described": "Shenshu and Yulü, described around 76–84 CE" },
+    "cnh-039": { "Guan Yu, died": "Guan Yu, who died in 219 or early 220 CE" },
+    "eg-683": { "the image is as old": "the name is recorded around the 16th century BCE and the image is at least as old" },
+    "in-770": { "not later than the": "not later than the 9th century" },
     "ww2-011": { "article 22, signed": "article 22, signed on 28 June 1919" },
     "ww2-015": { "Hitler chancellor": "Hitler as chancellor" },
     "ww2-021": { "Germany joined": "Germany joined the League" },
@@ -467,20 +476,24 @@
     "ww2-704": { "probably (age 44)": "44" },
     "ww2-872": { "for Series E": "the bonds issued for Series E" },
   };
-  function normaliseWW2Details(source, rows) {
+  function hasDetailClues(source) {
+    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
+      source?.answerDate?.includes('class="dt-k">Domain</span>');
+  }
+  function normaliseDetails(source, rows) {
     for (const row of rows) {
       if (row.kind !== "detail") continue;
-      const fix = WW2_FRAGMENTS[source.id]?.[row.answer];
+      const fix = DETAIL_FRAGMENTS[source.id]?.[row.answer];
       if (typeof fix === "string") row.answer = fix;
       else row.answer = row.answer.replace(/,$/, "").replace(/^\((.*)\)$/, "$1");
     }
   }
 
-  function ww2Detail(source, row, title, blank, mark) {
+  function reviewedDetail(source, row, title, blank, mark) {
     const id = source.id;
     if (!window.FolioDerivativeClues) return "";
-    const { WW2_DETAILS, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
-    const details = WW2_DETAILS[id];
+    const { REVIEWED_DETAILS, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const details = REVIEWED_DETAILS[id];
     if (details) {
       const key = reviewKey(derivativeRows(source).filter(r => r.kind === "detail"), row);
       const text = details[key];
@@ -488,6 +501,7 @@
         return reviewedText(text, title, mark, blank) + (text.endsWith("?") ? "<br>" + blank : "");
       }
     }
+    if (!id.startsWith("ww2-")) return "";
     const term = mark(title);
     if (WW2_PEOPLE[id]) {
       const event = worldDateRows(source).find(d => d.label === row.label);
@@ -502,12 +516,12 @@
       }
       if (/\(age $/.test(row.before || "")) {
         const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
-        return q + "<br>Age of " + esc(title) + " at the time · " + blank;
+        return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
       }
     }
     const dates = worldDateRows(source);
     if (row.label === "Location" && WW2_ACTIONS[id] && dates.length) {
-      return mark(dates[0].answer) + "<br>" + esc(WW2_ACTIONS[id]) + ".<br>Location · " + blank;
+      return mark(dates[0].answer) + "<br>" + esc(WW2_ACTIONS[id]) + ".<br>Where did this take place?<br>" + blank;
     }
     const battle = (/^(Operation |Convoys |Battle of Britain Day)/.test(title) ? "" : "the ") + term;
     if (row.label === "Result") return "What was the outcome of " + battle + "?<br>" + blank;
@@ -1359,7 +1373,7 @@
       }
       context = context ? context + " · " + text : text;
     }
-    if (source.id.startsWith("ww2-")) normaliseWW2Details(source, rows);
+    if (hasDetailClues(source)) normaliseDetails(source, rows);
     derivativeCache.set(source, { html: source.answerDate, facts: source.facts, alt, rows });
     return rows;
   }
@@ -1388,13 +1402,14 @@
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
     const answer = factText(row.answer);
-    if (source.id.startsWith("ww2-")) {
-      const reviewed = ww2Detail(source, row, subject, blank, marked);
+    if (row.kind === "detail" && hasDetailClues(source)) {
+      const reviewed = reviewedDetail(source, row, subject, blank, marked);
       if (reviewed) return reviewed;
     }
     if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
-      const event = DOW_EXTREMES[label] === "high" ? "Closing high before the " : "Closing low after the ";
-      return "Dow Jones Industrial Average<br>" + event + term + " · " + before + blank + after;
+      const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
+      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank;
     }
     if (source.id === "ww2-043") {
       if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
@@ -40830,7 +40845,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
-    if (ids.some(id => id.startsWith("ww2-") || worldDateRows(CARD_BY_ID[id]).length)) {
+    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
     }
     const st = { done: 0, total: 0, bytes: 0 };
@@ -47735,7 +47750,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
       const parent = derivativeSource(id);
       if (parent !== id) {
-        const needsClues = id.startsWith(parent + "-date-") || parent.startsWith("ww2-");
+        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
         if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
           root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
           // Do not show a guessed sentence if the authored clues failed to load.
