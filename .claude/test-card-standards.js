@@ -72,3 +72,51 @@ for (const c of cards) {
 }
 assert.deepEqual(errors, []);
 console.log("Checked citations and shared dates on " + cards.length + " cards, questions and layout on " + batch + " audited cards.");
+
+// Exercise the actual history builder offline, including cards whose
+// backgrounds have no calendar dates. Authored tables always take precedence.
+const src = require("node:fs").readFileSync(require.resolve("../app.js"), "utf8");
+function part(from, to) {
+  const start = src.indexOf(from), end = src.indexOf(to, start);
+  assert(start >= 0 && end > start, from);
+  return src.slice(start, end);
+}
+const { cardHistoryRows, historyDate } = new Function("cardSources", [
+  part("const DEEP_MAG =", "// start year of a card"),
+  part("const WORLD_DATE_RX =", "const worldDateCache"),
+  part("const TL_MONTHS =", "const TL_MON3"),
+  part("const DATE_CITE_STOP =", "function derivativeCitesHTML("),
+  part("function historyDate(text)", "function cardHistoryHTML(c)"),
+  "return { cardHistoryRows, historyDate };"
+].join("\n"))(c => c.sources || []);
+assert.equal(historyDate("625.000 years ago").year, -625000);
+assert.equal(historyDate("4.5 billion years ago").year, -4500000000);
+assert(historyDate("44 BCE").order < historyDate("30 BCE").order);
+assert(historyDate("2 May 1945").order < historyDate("8 May 1945").order);
+assert.equal(historyDate("NGC 2264 lies 1700 light years away"), null);
+assert(historyDate("3,000 years ago").order > historyDate("2000 BCE").order);
+let histories = 0, authored = 0;
+for (const c of cards) {
+  const ex = c.example;
+  if (ex?.table?.rows?.length) {
+    if (ex.label === "History") {
+      assert(ex.table.rows.length >= 2, c.id);
+      for (const [period, event] of ex.table.rows) {
+        assert(period && event && /<sup class="fn" data-fn="\d+"><\/sup>/.test(event), c.id);
+      }
+      authored++;
+    }
+    continue;
+  }
+  const rows = cardHistoryRows(c);
+  assert(rows.length >= 2 && rows.length <= 5, c.id + " needs a cited history table");
+  assert.equal(new Set(rows.map(r => r.date)).size, rows.length, c.id);
+  assert.equal(new Set(rows.map(r => r.text)).size, rows.length, c.id);
+  for (const row of rows) {
+    assert(row.date && row.text && row.nums.length && row.nums.every(n => c.sources[n - 1]), c.id);
+  }
+  const years = rows.filter(r => r.year != null).map(r => r.order);
+  assert.deepEqual(years, years.slice().sort((a, b) => a - b), c.id);
+  histories++;
+}
+console.log("Checked " + histories + " generated and " + authored + " authored card histories.");

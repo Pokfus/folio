@@ -243,6 +243,45 @@
       return Object.prototype.hasOwnProperty.call(named, e.toLowerCase()) ? named[e.toLowerCase()] : all;
     });
   }
+  // The live editor stores the expansion as the author types. Preserve markup, URLs
+  // and decimal precision. A shared "kya" scales BOTH ends of a range.
+  var SHORT_AGE = /<[^>]*>|https?:\/\/[^\s<>]+|\b(?:(\d+(?:,\d{3})*(?:\.\d+)?)(\s*(?:[–—−-]|to|and|or)\s*))?(\d+(?:,\d{3})*(?:\.\d+)?)((?:\s|&nbsp;|<\/?(?:i|b|em|strong|span)\b[^>]*>)*)([bgmk]ya)\b/gi;
+  function expandDeepTime(value) {
+    if (typeof value !== "string" || !/[bgmk]ya\b/i.test(value)) return value;
+    return value.replace(SHORT_AGE, function (match, start, join, end, gap, unit) {
+      if (!unit) return match;
+      var u = unit[0].toLowerCase();
+      function number(n) {
+        return u === "k" ? Math.round(Number(n.replace(/,/g, "")) * 1000).toLocaleString("de-DE") : n;
+      }
+      var words = u === "k" ? "years ago" : (u === "m" ? "million" : "billion") + " years ago";
+      if (!gap.replace(/<[^>]*>/g, "")) gap += " ";
+      return (start ? number(start) + join : "") + number(end) + gap + words;
+    });
+  }
+  // The file writers and CI refuse abbreviations, including those split by markup.
+  // Citation titles keep their original spelling on disk and linkifySrcItem expands them.
+  function deepTimeError(value, field) {
+    if (typeof value === "string") {
+      if (!/\d/.test(value) || !/ya\b|y<|&#/i.test(value)) return "";
+      // Separate a row label from its value even when their spans touch.
+      var text = decodeEntities(value.replace(/<\/span><span\b/gi, "</span> <span").replace(/<[^>]*>/g, ""))
+        .replace(/https?:\/\/\S+/gi, " ").replace(/[<>\s]+/g, " ");
+      var match = text.match(SHORT_AGE);
+      if (!match) return "";
+      return field + ': write "' + expandDeepTime(match[0]) + '" in place of "' + match[0] + '".';
+    }
+    if (value && typeof value === "object") {
+      var keys = Object.keys(value);
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        if (/^(sources|src|url|wiki|id|slug|tags|i18n)$/.test(k)) continue;
+        var error = deepTimeError(value[k], field + "." + k);
+        if (error) return error;
+      }
+    }
+    return "";
+  }
   function sanitizeUrl(raw, schemes) {
     var s = decodeEntities(String(raw == null ? "" : raw)).trim();
     if (!s) return false;
@@ -440,6 +479,8 @@
       if (!Object.prototype.hasOwnProperty.call(FIELD_RULES, f)) { errs.push("unknown field: " + f); return; }
       var v = FIELD_RULES[f](fields[f], errs, notes);
       if (v === undefined) return;
+      var dateError = f !== "sources" && deepTimeError(v, card.id + "." + f);
+      if (dateError) { errs.push(dateError); return; }
       var before = JSON.stringify(next[f]);
       if (v === null) delete next[f]; else next[f] = v;
       if (JSON.stringify(next[f]) !== before) changed.push(f);
@@ -483,5 +524,6 @@
     lightLineAt: lightLineAt, extraLineAt: extraLineAt, cardFromLines: cardFromLines, readCard: readCard,
     baseString: baseString, sha256Hex: sha256Hex, linesOf: linesOf, baseOf: baseOf, spliceCard: spliceCard,
     sanitizeHTML: sanitizeHTML, applyFields: applyFields,
+    deepTimeError: deepTimeError, expandDeepTime: expandDeepTime,
   };
 });

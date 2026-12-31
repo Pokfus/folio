@@ -34,8 +34,8 @@
   function cardById(id) {
     const direct = CARD_BY_ID[id] || UCARDS[id];
     if (direct) return direct;
-    const source = worldDateSource(id);
-    if (source !== id) return worldDateCard(id, source);
+    const source = derivativeSource(id);
+    if (source !== id) return derivativeCard(id, source);
     const base = uCardBaseId(id);
     const note = base === id ? null : UCARDS[base];
     if (!note) return null;
@@ -107,15 +107,24 @@
      A signed year is still just a number (-3300000 = 3.3 Mya); these helpers only read and write it. */
   const DEEP_MAG = { thousand: 1e3, k: 1e3, ka: 1e3, kya: 1e3, kyr: 1e3, million: 1e6, m: 1e6, mn: 1e6, ma: 1e6, mya: 1e6, myr: 1e6, billion: 1e9, b: 1e9, ga: 1e9, gya: 1e9, gyr: 1e9, bya: 1e9 };
   const deepNum = (s) => parseFloat(String(s).replace(/,/g, ""));
+  // Only a count of individual years uses a dot as a thousands separator.
+  // In "4.568 billion years ago" the dot is still a decimal point.
+  function ageCount(s, scale = 1) {
+    if (scale !== 1) return deepNum(s) * scale;
+    return deepNum(s.replace(/^([+-]?\d{1,3})\.(\d{3})$/, "$1$2"));
+  }
+  function yearsAgo(n) {
+    return n.toLocaleString("de-DE") + " years ago";
+  }
   // a signed year written for a human. Deep time gets its own units so a sort key stays readable, and
   // every form below parses back through parseChronoYear \u2014 the editor's chronology field round-trips.
   function yearLabel(y) {
     if (y == null || isNaN(y)) return "";
     if (y >= 0) return y + " CE";
     const a = -y, trim = (n) => String(Math.round(n * 1000) / 1000);
-    if (a >= 1e9) return trim(a / 1e9) + " Gya";
-    if (a >= 1e6) return trim(a / 1e6) + " Mya";
-    if (a >= 1e4) return trim(a / 1e3) + " kya";
+    if (a >= 1e9) return trim(a / 1e9) + " billion years ago";
+    if (a >= 1e6) return trim(a / 1e6) + " million years ago";
+    if (a >= 1e4) return yearsAgo(a);
     return a + " BCE";
   }
   // every signed year mentioned in a card's answer term (BCE negative, CE positive)
@@ -127,17 +136,18 @@
       .replace(/\s+/g, " ").replace(_SY_DASH, "-").trim();
     const years = [];
     // deep time first, consumed as it matches so the BCE/CE rules below can't re-read its digits.
-    // A range's units carry leftwards only when the first number is small and ungrouped: "3.3 to 2.6
-    // million years ago" is two millions, but "700,000 and 1.5 million years ago" is not.
+    // Geological ranges can run to thousands of millions ("4,567 – 4,031 million years ago").
+    // A separate count like "700,000 and 1.5 million years ago" already gives the years.
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*(?:to|and|or|-)\s*(?:about|around|roughly|approximately|some|c\.|ca\.)?\s*([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s+years?\s+ago\b/gi,
       (m0, a, u1, b, u2) => {
         const k2 = u2 ? DEEP_MAG[u2.toLowerCase()] : 1;
-        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (a.indexOf(",") < 0 && deepNum(a) < 1000 ? k2 : 1);
-        years.push(-Math.round(deepNum(a) * k1), -Math.round(deepNum(b) * k2));
+        const shared = deepNum(a) < 1000 || (k2 === 1e6 && m0.includes("-") && deepNum(a) < 10000);
+        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (shared ? k2 : 1);
+        years.push(-Math.round(ageCount(a, k1)), -Math.round(ageCount(b, k2)));
         return " ";
       });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*years?\s+ago\b/gi,
-      (m0, a, u) => { years.push(-Math.round(deepNum(a) * (u ? DEEP_MAG[u.toLowerCase()] : 1))); return " "; });
+      (m0, a, u) => { years.push(-Math.round(ageCount(a, u && DEEP_MAG[u.toLowerCase()]))); return " "; });
     // the unambiguous abbreviations only \u2014 bare "ka"/"ma"/"ga" are too easy to hit inside ordinary prose.
     // The RANGE form comes first, and there the unit always carries leftwards: "4.2 - 2 Mya" is one unit
     // written once, unlike the spelled-out "700,000 and 1.5 million years ago" above. Without this the
@@ -197,20 +207,18 @@
     }
     return rows;
   }
-  /* History and Science date practice. These are study cards only. The catalogue, games and
-     editor still have one record per subject. Each date has its own ordinary schedule,
-     keyed by the row label so reordering or correcting a date can't swap two histories. */
-  function datePracticeRoot(node) {
+  // Only built-in subject trees have derivative questions. Language decks,
+  // groups and the pooled review aren't collection nodes. Each question
+  // has an ordinary schedule but no separate catalogue, game or editor entry.
+  function derivativeRoot(node) {
     const root = rootCollectionOf(node);
-    if (!root) return null;
-    const section = sectionOf(root.id);
-    return section === "History" || section === "Science" ? root : null;
+    return root && COLLECTION_BY_ID[root.id] && sectionOf(root.id) !== "Languages" ? root : null;
   }
-  function datePracticeCollection(id) {
-    return CARD_BY_ID[id]?.answerDate ? datePracticeRoot(CARD_TO_NODE[id]) : null;
+  function derivativeCollection(id) {
+    return derivativeRoot(CARD_TO_NODE[id]);
   }
-  function worldDateSource(id) {
-    const marker = typeof id === "string" ? id.lastIndexOf("-date-") : -1;
+  function derivativeSource(id) {
+    const marker = typeof id === "string" ? id.search(/-(?:date|fact)-/) : -1;
     if (marker < 0 || CARD_BY_ID[id] || isCommunityCard(id)) return id;
     const parent = id.slice(0, marker);
     return CARD_BY_ID[parent] ? parent : id;
@@ -245,13 +253,18 @@
 
   const worldDateCache = new WeakMap();
   function worldDateRows(source) {
-    if (!source || !datePracticeCollection(source.id)) return [];
+    // Keep the original History and Science prompts and their schedule IDs
+    // intact. derivativeRows fills in the rest of the card around them.
+    const root = source?.answerDate && derivativeCollection(source.id);
+    if (!root || !["History", "Science"].includes(sectionOf(root.id))) return [];
     const cached = worldDateCache.get(source);
     if (cached && cached.html === source.answerDate) return cached.rows;
     const rows = [], extra = [];
     const labels = new Map();
-    let label = "", occurrence = 0, parent = null;
+    let label = "", occurrence = 0, parent = null, cell = -1, citeIndex = -1;
     for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
       if (key) {
         parent = null;
         label = key;
@@ -292,12 +305,12 @@
         }
         const id = source.id + "-date-" + hashStr(label).toString(36) + (occurrence > 1 ? "-row" + occurrence : "") +
           (sub ? "-sub" : "") + (i ? "-" + i : "");
-        const row = { id, label, answer, before, after, inKey, text };
+        const row = { id, label, answer, before, after, inKey, text, cell, citeIndex };
         if (key && matches.length === 1) parent = row;
         (i || sub ? extra : rows).push(row);
       });
     }
-    // Give each labelled fact a turn before asking a second date from the same row.
+    // These four come first so a new fact cannot lock an existing review.
     const result = rows.concat(extra).slice(0, 4);
     // Two censuses, terms of office or surveys can share an identical clue.
     // Distinguish the requested entry without giving away another date.
@@ -353,506 +366,184 @@
     "construction convention copy council coup court crisis death debate declaration decree defeat defence " +
     "discovery dynasty edict election embassy empire example expedition fall famine find fire fleet founding " +
     "government group independence invasion journey king law league line loss march massacre meeting ministry " +
-    "mission monument mosque movement museum occupation opening order pact palace palaces peak pilgrimage plan " +
+    "mission monument mosque movement museum occupation opening order pact palace palaces party peak pilgrimage plan " +
     "poem prize publication raid rebellion record referendum reform reign release report restoration return " +
     "revolt revolution rising road ruling school settlement siege speech state statue strike summit surrender " +
     "survey system temple text tomb town treaty trial university uprising victory vote voyage wall war win " +
     "withdrawal work"
   ).split(" "));
 
-  // These rows need a connection that can't be inferred from a label
-  // alone, or a more specific clue to distinguish two dates on one card.
-  function historyDateClue(id, row, term, blank, plain) {
-    const { label, before, hint } = row;
-    const prefix = before.trim().toLowerCase();
-    if (id === "rm-335") {
-      if (label === "Jerusalem taken") return "In the course of " + term + ", Roman forces took Jerusalem in " + blank + " after a three-month siege of the Temple, whose treasure Pompey left untouched according to Josephus.";
-      if (label === "Syria annexed") return "The annexation of Syria in " + blank + " as part of " + term + " deposed Antiochus XIII after rival Seleucid princes proved unable to keep order.";
-      if (label === "Ratified") return "After delays in the Senate, a law passed in " + blank + " during Caesar’s consulship ratified all the decrees of " + term + " at once.";
-    }
-    if (id === "jp-721") {
-      if (label === "Exile government") return "After nationwide protests failed to win freedom from Japanese rule, the " + term + " established a provisional government in exile on " + blank + " in Shanghai.";
-      if (label === "Cairo pledge") return "The Allied pledge at Cairo on " + blank + " promised the " + term + " a free and independent Korea but left the timing open with the words ‘in due course’.";
-    }
-    if (id === "rm-369") {
-      if (label === "Amnesty") return "Two days after the assassination on the " + term + ", the Roman Senate granted Caesar’s killers an amnesty on " + blank + ", before his funeral turned the crowd against them.";
-      if (label === "Funeral") return "At the funeral of Julius Caesar on " + blank + ", the crowd turned against the men who had killed him on the " + term + ", despite the Senate’s amnesty.";
-    }
-    if (id === "ww2-705" && label === "First camps") return "In " + blank + " workers from Grenoble settled on a farm at Ambel, establishing the first camp of the Vercors " + term + " for men resisting forced labour in Germany.";
-    if (id === "jp-721" && label === "Itō shot") return "An Jung-geun struck an early blow for the " + term + " in " + blank + " when he shot Itō Hirobumi, the statesman who had led Japan’s takeover of Korea.";
-    if (id === "jp-061") {
-      if (label === "Era") return "During the " + term + ", conventionally dated to " + blank + ", Japan’s rulers adopted Buddhism, used writing to run the government and sent embassies to China.";
-      if (label === "First temple") return "Craftsmen sent by the Korean kingdom of Baekje helped build Japan’s first Buddhist temple during " + blank + ", around the beginning of the " + term + ".";
-    }
-    if (id === "jp-869" && label === "Peace treaty") return "The peace treaty signed in San Francisco on " + blank + " recognised the need for " + term + " but judged Japan’s resources insufficient, and most Allies waived their claims.";
-    if (id === "us-608") {
-      if (label === "Bureau created") return "On " + blank + " the War Department created a bureau to organise the Black regiments of the Union army that became known as the " + term + ".";
-      if (label === "Equal pay act") return "An act of " + blank + " granted equal pay to the " + term + ", but only men free before the war were owed it from enlistment.";
-    }
-    if (id === "rm-062" && label === "Replaced") return "Caesar’s new calendar replaced the " + term + " on " + blank + ", ending a system under which priests could add a month to lengthen an official’s term.";
-    if (id === "wh-589" && label === "Reached Europe") return "The " + term + " reached eastern Europe in " + blank + ", riding in from the steppe as mounted archers and herders who went on to build a short-lived empire.";
-    if (id === "us-667" && label === "Whose land") return "The Fort Laramie treaty of " + blank + " reserved for the Sioux the very land where Custer’s expedition later found gold and set off the " + term + ".";
-    if (id === "cnh-278" && label === "Heir") return "The warlord Cao Cao named " + term + " his heir in " + blank + " after hesitating between him and his younger brother Cao Zhi, a gifted poet.";
-    if (id === "rm-369" && label === "Caesar killed") return "The " + term + " became synonymous with assassination on " + blank + " when conspirators stabbed Julius Caesar at a Senate meeting in a hall beside Pompey’s theatre.";
-    if (id === "ww2-705" && label === "Vercors crushed") return "German forces crushed the " + term + " in the Vercors in " + blank + ", capturing a resistance cave hospital and killing wounded fighters, doctors and nurses.";
-    if (id === "cnh-770") {
-      if (label === "Chen Wangting") return "A historian traced the origins of " + term + " to Chen Wangting, who lived during " + blank + " and came from Chen Village in the Chinese province of Henan.";
-      if (label === "Simplified form") return "China’s state sports bureau devised a simplified form of " + term + " in " + blank + " so that members of the public could learn the routine.";
-      if (label === "UNESCO list") return "UNESCO added " + term + " to its list of humanity’s intangible cultural heritage on " + blank + ", tracing the practice to Wenxian county in the Chinese province of Henan.";
-    }
-    if (id === "wh-466" && label === "Roman") return "The Roman general Pompey made " + term + " part of a new province in " + blank + ", after the city had passed through Assyrian, Babylonian, Persian and Greek hands.";
-    if (id === "rm-480" && label === "Natural History") return "The Natural History of " + term + " appeared in " + blank + ", a work in 37 books dedicated to Titus that readers copied in full for over a thousand years.";
-    if (id === "us-411" && label === "San Francisco") return prefix.startsWith("nearly")
-      ? "The California gold rush turned San Francisco into a " + term + " that held nearly 25,000 people by the end of " + blank + ", many living in tents or wooden huts."
-      : "By " + blank + " the population of San Francisco, a " + term + " transformed by the California gold rush, had risen from nearly 25,000 to about 36,000.";
-    if (id === "ru-576") {
-      if (label === "Voting (OS)") return "By the Russian calendar, voting in the " + term + " was set for " + blank + ", less than three weeks after the Bolsheviks seized power.";
-      if (label === "Voting (NS)") return "By the Western calendar, voting in the " + term + " was set for " + blank + ", though some districts went to the polls later.";
-    }
-    if (id === "rm-926") {
-      if (label === "Julius Caesar") return "In an early example of Roman " + term + ", Julius Caesar officially became a god in " + blank + ", two years after his murder.";
-      if (label === "Augustus") return "After the funeral of Augustus in " + blank + ", a senator claimed to have seen him rise to heaven, supporting the emperor’s " + term + ".";
-      if (label === "Last on coins") return "The Roman emperor Constantine, who died in " + blank + " after receiving baptism, was the last ruler whose " + term + " was commemorated on coins.";
-    }
-    if (id === "us-638") {
-      if (label === "First opened") return "The first " + term + " opened in Alexandria, Virginia, in " + blank + ", when Union troops took the city and Black women who had taught in secret began teaching openly.";
-      if (label === "Recorded size") return "By " + blank + " the Freedmen’s Bureau counted 122,317 pupils in 2,571 " + term + ", with freed people paying some or all of the costs at over a thousand schools.";
-      if (label === "Bureau aid ended") return "Federal support for " + term + " dwindled as the Freedmen’s Bureau’s school work ended in " + blank + " and southern states set up segregated public schools.";
-    }
-    if (id === "us-921" && label === "Debate ended") return "After 60 working days of debate on the " + term + ", senators voted 71 to 29 on " + blank + " to end the debate, a first for a civil rights bill.";
-    if (id === "ru-897") {
-      if (label === "Decree") return "The decree that launched " + term + " on " + blank + " required illiterate people aged eight to fifty to learn to read and write in Russian or their native language.";
-      if (label === "Commission") return "To run the Soviet literacy campaign known as " + term + ", the education commissariat set up a commission in " + blank + " to oversee schools, train teachers and publish primers.";
-    }
-    if (id === "ru-704") {
-      if (label === "Cosmonaut") return "The Soviet pilot " + term + " served as a cosmonaut during " + blank + ", having been chosen for the first group of twenty and then for the first Vostok flights.";
-      if (label === "Vostok 1") return "On " + blank + " the Soviet pilot " + term + " became the first person to fly in space when he completed a single orbit of Earth aboard Vostok 1.";
-    }
-    if (id === "ru-036") {
-      if (label === "Founded") return "Tradition dates the founding of " + term + " to " + blank + ", when Oleg seized power in Kyiv, a centre of trade along the rivers of eastern Europe.";
-      if (label === "Rurikid polity") return "A study of the Rurikid princes who ruled from Kyiv during " + blank + " avoids the name " + term + " because it imposes modern ideas on a pagan society.";
-      if (label === "Kyiv chronicle") return "A lost chronicle composed in Kyiv in the " + blank + " placed the people of " + term + " in world history as a Christian people with a powerful state.";
-      if (label === "Ended") return "The Mongol siege of Kyiv in " + blank + " is often taken to mark the end of " + term + ", and the Novgorod Chronicle calls it the city’s final calamity.";
-    }
-    if (id === "ww2-903") {
-      if (label === "Purple in use") return "Japan began using the diplomatic cipher machine known as Purple in " + blank + ", providing the main source of the American intelligence codenamed " + term + ".";
-      if (label === "Purple broken") return "A pattern that Genevieve Grotjan spotted in " + blank + " helped American analysts read Japanese diplomatic messages sent in Purple, the main source of intelligence codenamed " + term + ".";
-      if (label === "Atlantic Wall") return "A message intercepted on " + blank + " as part of " + term + " described German positions along the Atlantic Wall and helped Eisenhower’s staff plan the invasion of Normandy.";
-    }
-    if (id === "us-411" && label === "Virginia City") return "The Nevada " + term + " of Virginia City grew so fast on silver and gold that by " + blank + " it and nearby Gold Hill had a combined population of 25,000.";
-    if (id === "wh-309") {
-      if (label === "First inscribed") return "The oldest inscriptions in " + term + " date to " + blank + ", including one on a stone from Tel Dan in Israel that mentions the house of David.";
-      if (label === "Egyptian papyri") return "Egypt’s dry climate preserved papyri written in " + term + " during " + blank + " by a Jewish community at Elephantine, where Greek later replaced the language.";
-      if (label === "Neo-Aramaic") return "Modern forms of " + term + " known as Neo-Aramaic have been spoken since " + blank + " by communities of Christians, Jews and Mandaeans and still have perhaps half a million speakers.";
-    }
-    if (id === "rm-508" && label === "Agrippa's temple") return "Marcus Agrippa built the first " + term + " in Rome during " + blank + ", a period inferred from an inscription naming his third consulship and a report by Cassius Dio.";
-    if (id === "jp-060") {
-      if (label === "Embassies") return "The " + term + " sent embassies to the southern Chinese court during " + blank + ", according to the Song shu, which calls the rulers Zan, Chin, Sei, Ko and Bu.";
-      if (label === "Recorded in") return "The Chinese Song shu recorded the " + term + " in the " + blank + ", naming five rulers who sent envoys from the Japanese archipelago to the southern court.";
-    }
-    if (id === "wh-311") {
-      if (label === "Archaic period") return "The Archaic period of " + term + " spanned roughly " + blank + ", when cities that governed themselves shared a language, gods and sacrifices with their neighbours.";
-      if (label === "Classical period") return "The Classical period of " + term + " spanned " + blank + ", encompassing the democracy of Athens and ending with the death of Alexander the Great.";
-      if (label === "Hellenistic") return "In the Hellenistic period of " + term + ", dated to " + blank + ", cities continued to exist under royal dynasties such as the Ptolemies and Seleucids.";
-    }
-    if (id === "wh-352") {
-      if (label === "Start") return "The " + term + " began in " + blank + " when gladiators escaped from a training school at Capua armed with kitchen knives and spits.";
-      if (label === "End") return "Spartacus died in the last battle of the " + term + " in " + blank + ", after which the Romans crucified thousands of captives along the road from Capua to Rome.";
-    }
-    if (id === "wh-764") {
-      if (label === "Drafted") return "Four lawyers drafted the " + term + " during " + blank + ", seeking a single set of civil laws for regions that had followed different legal traditions.";
-      if (label === "Promulgated") return "France promulgated the " + term + " on " + blank + ", giving the country a single set of written civil laws governing people, property and contracts.";
-    }
-    if (id === "wh-884") {
-      if (label === "Hague ban") return "The Hague agreement of " + blank + " restricted " + term + " by forbidding shells designed solely to spread choking gas among the opposing troops.";
-      if (label === "First big attack") return "The first large attack with deadly gas in modern " + term + " came on " + blank + " near Ypres, where German troops opened thousands of chlorine cylinders.";
-      if (label === "Geneva Protocol") return "The Geneva Protocol of " + blank + " restricted " + term + " by banning the use of gas in war, a weapon that had killed soldiers in the trenches.";
-    }
-    if (id === "wh-947") {
-      if (label === "Early use") return "Mrs Philip Snowden used the expression " + term + " in " + blank + " in an account of a Labour and trade union delegation’s journey to Russia.";
-      if (label === "Fulton speech") return "Winston Churchill made the phrase " + term + " famous in a speech on " + blank + " at Westminster College in Fulton, Missouri, where President Truman introduced him.";
-      if (label === "Berlin wired") return "Barbed wire divided Berlin on " + blank + ", turning the border between the two parts of the city into a physical barrier along the " + term + ".";
-      if (label === "Hungary opened") return "Hungary opened a gap in the " + term + " on " + blank + " by taking down the barbed wire that had helped to divide Europe into two blocs.";
-    }
-    if (id === "ru-391" && label === "End") return "The " + term + " ended on " + blank + " by the Gregorian calendar, when Russia and Sweden signed the peace at Fredrikshamn, now the Finnish town of Hamina.";
-    if (id === "ru-731") {
-      if (label === "Prices freed") return "As part of the " + term + ", the Russian government lifted price controls on " + blank + " for about 90% of final goods and services.";
-      if (label === "Gaidar in office") return "Yegor Gaidar served in the Russian government during " + blank + ", the period in which he launched the " + term + " to dismantle Soviet economic controls.";
-    }
-    if (id === "ko-780") {
-      if (label === "Start") return "The " + term + " began on " + blank + " as United Nations troops withdrew by sea from northeastern Korea and thousands of civilians followed them to the harbour.";
-      if (label === "End") return "The last ships of the " + term + " sailed on " + blank + " after naval guns helped to protect the troops defending the perimeter around the harbour.";
-    }
-    if (id === "us-971") {
-      if (label === "Break-in") return "The break-in that set off the " + term + " took place on " + blank + ", when police found five men carrying bugging equipment in Democratic National Committee offices.";
-      if (label === "Tapes ruling") return "The Supreme Court ruled unanimously on " + blank + " that President Nixon had to turn over recordings sought by investigators in the " + term + ".";
-      if (label === "Nixon resigned") return "Richard Nixon resigned on " + blank + " during the " + term + " after a recording revealed that he had agreed to use the CIA to block the FBI investigation.";
-    }
-    if (id === "in-469" && label === "Sikh Guru") return "The tenure of " + term + " as the tenth and last human Guru of the Sikhs spanned " + blank + ", during which he founded the Khalsa.";
-    if (id === "in-658" && label === "Congress chief") return "The Bengali nationalist " + term + " served as president of the Indian National Congress during " + blank + " before a break with Gandhi’s supporters pushed him out.";
-    if (id === "gr-822") {
-      if (label === "Birth") return "The mathematician " + term + " is said to have been born during " + blank + " at Perga in southern Turkey, when Ptolemy III ruled Egypt.";
-      if (label === "Active") return "The Greek mathematician " + term + " worked in the " + blank + ", studying the curves made by cutting a cone in his eight books on conics.";
-    }
-    if (id === "jp-766" && label === "Fight to the end") return "The " + term + " adopted a policy on " + blank + " in the emperor’s presence that called on the whole Japanese nation to fight to the end.";
-    if (id === "gr-006" && label === "New palaces") return "The New Palace phase of " + term + " spanned " + blank + ", when rebuilt palaces on Crete helped extend the island’s influence across the Aegean.";
-    if (id === "wh-737" && label === "Losses in 1892") return "The French invasion of the " + term + " in " + blank + " cost an estimated 2,000 to 4,000 Dahomean soldiers their lives in seven weeks of fighting.";
-    if (id === "ru-098" && label === "Date") return "The Mongol " + term + " lasted through the period " + blank + ", ending in the fall of the city that housed the metropolitan of all Rus’.";
-    if (id === "wh-838" && label === "Delhi stormed") return "British forces stormed Delhi on " + blank + " during the " + term + " and later exiled Bahadur Shah Zafar, the last Mughal emperor, to Burma.";
-    if (id === "wh-940") {
-      if (label === "Hiroshima bombed") return "The first of the " + term + " took place on " + blank + ", when the United States dropped a uranium bomb on Hiroshima.";
-      if (label === "Nagasaki bombed") return "The second of the " + term + " took place on " + blank + ", when cloud obscured Kokura and the American crew dropped its plutonium bomb on Nagasaki.";
-    }
-    if (id === "ww2-373" && label === "Gustloff sunk") return "The Wilhelm Gustloff sank on " + blank + " during the " + term + ", one of about 80 ships lost as civilians fled the Soviet advance.";
-    if (id === "ww2-455") {
-      if (label === "Moulmein taken") return "Advancing from Siam in the opening phase of the " + term + ", the 55th Division of the Japanese 15th Army took Moulmein on " + blank + " after crossing the frontier.";
-      if (label === "Mandalay taken") return "The Japanese 15th Army entered Mandalay on " + blank + " during the " + term + ", shortly after taking Lashio and cutting the Burma Road.";
-    }
-    if (id === "ww2-681" && label === "Rebuilding began") return "Reconstruction after the " + term + " began in " + blank + " near Prague, where German police and SS men had destroyed a Czech mining village in reprisal for Heydrich’s assassination.";
-    if (id === "ww2-687" && label === "Into action") return "The " + term + " went into action on the Eastern Front in " + blank + ", with volunteers from northern and western Europe fighting alongside German soldiers.";
-    if (id === "ww2-787" && label === "DP camps closed") return "By " + blank + " most of the camps that had housed Jewish " + term + " as displaced persons in Germany, Austria and Italy had closed.";
-    if (id === "ko-135" && label === "Term proposed") return "Yu Deuk-gong first argued for the " + term + " in " + blank + " in a preface that criticised Goryeo for neglecting to write the history of Balhae.";
-    if (id === "us-432" && label === "Written") return "Sarah Grimké wrote the 15 public " + term + " during " + blank + ", addressing the rights and condition of women in a series first printed in a newspaper.";
-    if (id === "us-496" && label === "Gabriel hanged") return "The leader of " + term + " was hanged in Richmond on " + blank + " after an enslaved crewman gave him away following his escape by ship to Norfolk.";
-    if (id === "us-804" && label === "Name spread") return "The name " + term + " caught on after Franklin Roosevelt used it in a radio address on " + blank + " to describe the rush of events early in his presidency.";
-    if (id === "ru-581" && label === "Mirbach killed") return "The assassination of Count Mirbach, the German ambassador, on " + blank + " set off the " + term + " in Moscow, an armed revolt by the Left Socialist-Revolutionaries.";
-    if (id === "ru-706" && label === "Anadyr approved") return "Moscow approved Operation Anadyr on " + blank + " before the " + term + ", intending to deter an American invasion of Cuba by stationing Soviet missiles there.";
-    if (id === "ru-724" && label === "Ceaușescu killed") return "During the Eastern European " + term + " that brought down communist governments, Nicolae Ceaușescu and his wife were executed on " + blank + " after a hasty trial in Romania.";
-    if (id === "ko-216" && label === "Goguryeo falls") return "Silla and Tang China brought down Goguryeo in " + blank + " during the " + term + ", having already defeated the kingdom of Baekje together.";
-    if (id === "in-662") {
-      if (label === "Leaders arrested") return "The government arrested Gandhi and other Congress leaders on " + blank + " at the start of the " + term + ", shortly after he urged his listeners to act as free people.";
-      if (label === "Gandhi released") return "After his arrest during the " + term + ", Gandhi remained a prisoner at the Aga Khan Palace in Poona until " + blank + " when the authorities released him.";
-    }
-    if (id === "in-682" && label === "Dominions formed") return "The " + term + " created the two independent dominions of India and Pakistan on " + blank + ", dividing the provinces of Bengal and Punjab between them.";
-    if (id === "jp-959" && label === "Kangien opened") return "The opening of Kangien in Kyushu in " + blank + " helped spread " + term + " beyond the samurai, drawing more than 4,800 students from almost every province over its lifetime.";
-    if (id === "ko-801" && label === "In power") return "The " + term + " grew during Kim Il-sung’s rule in " + blank + ", as he removed rivals who could challenge his account of how Korea won its independence.";
-    if (id === "wh-147") {
-      if (label === "Flourished") return "The " + term + " flourished during " + blank + " along the middle Yellow River in northern China, with more than 3,000 sites in Henan alone.";
-      if (label === "First dug") return "The geologist Johan Gunnar Andersson excavated the site that gave the " + term + " its name in " + blank + " at Yangshao in western Henan.";
-    }
-    if (id === "wh-334") {
-      if (label === "Wider view") return "One broader definition places the " + term + " in " + blank + ", from Alexander’s invasion of Persia to the defeat of Antony and Cleopatra at Actium.";
-      if (label === "Usual dates") return "Historians conventionally date the " + term + " to " + blank + ", from the death of Alexander the Great to that of Cleopatra VII of Egypt.";
-    }
-    if (id === "wh-812") {
-      if (label === "Began") return "The " + term + " began on " + blank + " when Confederate guns opened fire on Fort Sumter in South Carolina, prompting four more states to join the Confederacy.";
-      if (label === "Lee surrenders") return "Robert E Lee surrendered at Appomattox Court House in Virginia on " + blank + ", usually taken as the end of the " + term + " despite weeks of further fighting.";
-      if (label === "Slavery ended") return "After the " + term + ", the United States ratified the 13th Amendment on " + blank + ", abolishing slavery except as a punishment for crime.";
-    }
-    if (id === "bio-109") {
-      if (label === "First culture") return "The first successful experiment in " + term + " took place in " + blank + ", when researchers kept frog embryo cells alive in body fluid to study how nerve fibres grow.";
-      if (label === "HeLa line") return "Human " + term + " became more reliable in " + blank + " when tumour cells from Henrietta Lacks kept dividing in the laboratory and became the HeLa line.";
-    }
-    if (id === "astro-475" && label === "Pulses resolved") return "A high-speed recording of " + term + " made on " + blank + " revealed that its signal consisted of short pulses spaced about 1.34 seconds apart.";
-    if (id === "rm-289" && label === "Later uses" && hint) {
-      const opponent = hint.startsWith("date 1") ? "Saturninus" : hint.startsWith("date 2") ? "Catiline" : "Julius Caesar";
-      return "The Roman Senate invoked the " + term + " against " + opponent + " in " + blank + ", using its strongest emergency measure against someone it regarded as an enemy at home.";
-    }
-    if (id === "ru-077" && label === "Mayor killed") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of two recorded occasions when Novgorod’s " + term + " acted against a mayor came in " + blank + ", when the officeholder faced execution or proscription.";
-    if (id === "ru-373" && label === "New charters") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two new charters granted to the " + term + " came in " + blank + " and renewed its privileges in Russia’s Alaskan colonies.";
-    if (id === "ru-742" && label === "Ukraine cut-offs") return hint?.startsWith("date 1")
-      ? "A dispute over gas prices between " + term + " and Ukraine in " + blank + " reduced supplies to Central and Western Europe and raised doubts over Russia’s reliability."
-      : "In " + blank + " a dispute between " + term + " and Ukraine stopped gas deliveries to 18 European countries, leaving many people in the Balkans without heating.";
-    if (id === "ru-897" && label === "Census") return hint?.startsWith("date 1")
-      ? "During the Soviet literacy campaign known as " + term + ", the census of " + blank + " found that 76.3% of town dwellers could read, compared with 45.2% of rural residents."
-      : "Despite claims that " + term + " had made literacy nearly universal, the Soviet census of " + blank + " found that just 66% of women could read.";
-    if (id === "ru-969" && label === "Bell tower") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two dates given for the bell tower at the " + term + " is " + blank + ", alongside two wooden churches on an island in Lake Onega.";
-    if (id === "in-472" && label === "Bernier writes") return "François Bernier described the pressures behind the " + term + " in " + (hint?.startsWith("date 1") ? "the years " : "the ") + blank + ", explaining why officials squeezed peasants for money before their assignments expired.";
-    if (id === "wh-876" && label === "Allied attacks") return "The final Allied attacks on the " + term + " spanned " + blank + ", from the French-led attack that turned the tide to the armistice that ended the fighting.";
-    if (id === "us-566" && label === "First delay") return "During the " + term + ", McClellan spent the period " + blank + " besieging Yorktown, where Magruder marched his Confederate troops about to make his force look larger.";
-    if (id === "rm-577" && label === "Church council") return "At the Council of Nicaea in " + blank + ", the emperor " + term + " used his influence to persuade the assembled church leaders to agree on a creed.";
-    if (id === "ww2-363") {
-      if (label === "Bomb explodes") return "In the " + term + ", Stauffenberg’s bomb exploded on " + blank + " inside a briefing hut at the Wolf’s Lair, leaving the intended victim only lightly injured.";
-      if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
-      if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
-    }
-    if (id === "ww2-028") {
-      if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
-      if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
-      if (label === "Parliament") return "The Italian parliament elected during the " + term + " sat during " + blank + " after the first election in which Italians voted under proportional representation.";
-    }
-    if (id === "ww2-191") {
-      if (label === "Began") return "The " + term + " began on " + blank + " as the German offensive drove millions of French, Belgian and Dutch civilians onto the roads of France.";
-      if (label === "Armistice") return "The armistice signed on " + blank + " required the French government to arrange the return of people displaced by the " + term + " to the occupied zone.";
-    }
-    if (id === "wh-659") {
-      if (label === "Gama sails") return "Vasco da Gama sailed from Lisbon on " + blank + " to find a way to India by the " + term + ", swinging far out into the Atlantic.";
-      if (label === "Off Calicut") return "After rounding the southern tip of Africa on the " + term + ", Vasco da Gama anchored off Calicut on " + blank + " on the west coast of India.";
-      if (label === "Losses") return "By " + blank + " the Portuguese had lost 237 ships in 1,930 voyages along the " + term + " around southern Africa to the monsoon seas.";
-    }
-    if (id === "cnh-826" && label === "Exam standard") return "During " + blank + " generations of future officials studied " + term + " through Zhu Xi’s reading of the classics, the standard for the state examinations.";
-    if (id === "us-943" && label === "Re-elected") return "The election of " + blank + " extended the " + term + " for a second term after a landslide victory by 520 electoral votes to 17.";
-    if (id === "wh-062") {
-      if (label === "Oldest found") return "Some of the oldest known " + term + " date back at least " + blank + " and come from Bizmoune Cave in Morocco, where researchers found 33 of them.";
-      if (label === "String marks") return "The " + term + " from Qafzeh in Israel date to " + blank + " and bear traces of ochre and marks left by a string through their holes.";
-      if (label === "Grave ornament") return "Among the earliest uses of " + term + " as grave ornaments is a cone shell found beside an infant buried " + blank + " at Border Cave in southern Africa.";
-    }
-    if (id === "ww2-413" && label === "Gas used, Shanxi") return "During the " + term + " campaign in North China, a Japanese brigade used mustard gas for eight days in " + blank + " against Communist forces in Shanxi.";
-    if (id === "us-246" && label === "Struck out") return "During the debates of " + blank + " Congress struck Jefferson’s charge against the king over the Atlantic slave trade from the " + term + ".";
-    if (id === "us-070" && label === "Grand River") return "Governor Frederick Haldimand granted land to " + term + " and Britain’s other Native allies on " + blank + " in a strip along both sides of the Grand River.";
-    if (id === "in-666" && label === "Left for Bihar") return "After the " + term + ", Gandhi left his camp at Haimchar on " + blank + " to help victims of the attacks on Muslims in Bihar.";
-    if (id === "wh-015" && label === "In use") return "Archaeologists trace the use of " + term + " over the span " + blank + ", from the earliest flaked stones in Kenya to modern experiments in making stone tools.";
-    if (id === "wh-836" && label === "Date") return "At the " + term + " on " + blank + ", near the village of Palashi north of Calcutta, Clive’s force of about 3,000 men faced an army many times its size.";
-    if (id === "ps-001") {
-      if (label === "As a science") return "In the " + blank + ", " + term + " gained recognition as an independent academic discipline, taking up questions about the mind that philosophers had long studied.";
-      if (label === "First institute") return "In " + blank + ", Wilhelm Wundt founded the world’s first institute for experimental " + term + " in Leipzig, four years after he began lecturing there.";
-    }
-    // An “As …” caption can date a career, a publication or even the first use of a name.
-    if (id === "gr-654") {
-      if (label === "As painter") return "During " + blank + ", " + term + " worked as a red-figure vase painter in Athens, where he painted a mixing bowl showing Herakles strangling the giant Antaios.";
-      if (label === "Sarpedon bowl") return "On a mixing bowl dating to " + blank + ", the Athenian vase painter " + term + " depicted Sleep and Death lifting the body of Sarpedon as the god Hermes watched.";
-      if (label === "As potter") return "After his career as a vase painter, " + term + " ran a pottery workshop in Athens during " + blank + ", signing cups decorated by younger artists.";
-    }
-    if (id === "cnh-286" && label === "As a god") return "In " + blank + ", the Ming court granted the rank of emperor to " + term + ", a general whom people across China worshipped as a god.";
-    if (id === "cnh-300" && label === "As a group") return "The earliest surviving texts to name the " + term + " date from the " + blank + ", although scholars doubt that the seven writers ever met as a group.";
-    if (id === "us-300" && label === "As a book") return "In " + blank + ", all 85 essays in the " + term + " were collected in two volumes titled The Federalist after most had appeared in newspapers.";
-    if (id === "us-523" && label === "As a book") return "On " + blank + ", a Boston publisher issued Harriet Beecher Stowe’s " + term + " in two volumes before the last instalment appeared in The National Era.";
-    if (id === "us-964" && label === "As a book") return "After appearing in three parts in The New Yorker, Rachel Carson’s " + term + " came out as a book on " + blank + ", warning readers about the dangers of pesticides.";
-    if (id === "eg-483" && label === "As pharaohs") return "Rulers from the " + term + " reigned as pharaohs of Egypt during " + blank + ", the period usually assigned to Egypt’s 25th Dynasty.";
-    if (id === "eg-532" && label === "As pharaoh") return "After defeating Psamtik III at Pelusium, the Persian king " + term + " ruled Egypt as pharaoh during " + blank + ", founding its 27th Dynasty.";
-    if (id === "wh-261" && label === "In China") return "The horse-drawn " + term + " first appeared in China in " + blank + ", arriving from the northern steppes towards the end of the Shang dynasty.";
-    if (id === "wh-261" && label === "Earliest") return "The earliest firm evidence for the " + term + " comes from Sintashta graves dating to " + blank + ", where archaeologists found traces of spoked wheels alongside pairs of horses.";
-    if (id === "in-875") {
-      if (label === "Anti-nautch") return "In " + blank + ", Christian missionaries in Madras began a campaign against temple and court dancing, including the dances a " + term + " performed before a deity.";
-      if (label === "Madras ban") return "A law passed in Madras in " + blank + " made it illegal to dedicate a girl to the service of a Hindu temple as a " + term + " dancer.";
-    }
-    if (id === "cnh-009" && label === "Classic telling") return "In " + blank + ", Sima Qian described the Yellow Emperor’s victory over Chiyou at the " + term + " in the first chapter of his Shiji.";
-    if (id === "gr-780") {
-      if (label === "Founding") return "In " + blank + ", Seleucus I founded " + term + " on the banks of the Orontes in northern Syria and settled it with people from nearby Antigonia.";
-      if (label === "Capital") return "By " + blank + ", " + term + " was the capital of the Seleucid empire, home to the royal court and the largest mint in the kingdom.";
-      if (label === "Roman rule") return "When the Roman general Pompey took control of Syria in " + blank + ", the Greek city of " + term + " became the capital of the new province.";
-    }
-    if (id === "ru-340" && label === "Coup") return "On " + blank + " by the Julian calendar, the guards of Saint Petersburg staged the " + term + " that replaced Emperor Peter III with his wife Catherine II.";
-    if (id === "ru-340" && label === "Gregorian") return "On " + blank + " by the Gregorian calendar, guards in Saint Petersburg overthrew Peter III in the " + term + " that brought Catherine II to the throne.";
-    if (id === "jp-956" && label === "Inoue lectures") return "In lectures published during " + blank + ", the Buddhist philosopher Inoue Enryō examined more than 400 mysteries and helped popularise the word " + term + " in Japan.";
-    if (id === "jp-358" && label === "Counted") return "In " + blank + ", Alessandro Valignano estimated that the " + term + " numbered 150,000 in Japan, roughly a quarter of all the Christians in Asia.";
-    if (id === "jp-358" && label === "At the ban") return "When the Tokugawa government banned Christianity in " + blank + ", Japan had nearly 300,000 " + term + ", many of whom continued to practise their faith in secret.";
-    if (id === "jp-358" && label === "Claimed") return "By the time Francis Xavier left Japan in " + blank + ", the Jesuits claimed that the " + term + ", Japan’s converts to Catholicism, numbered 1,000.";
-    if (id === "wh-738") {
-      if (label === "Denkyira beaten") return "Dutch reports date Osei Tutu’s victory over Denkyira at Feyiase to " + blank + ", a turning point in the rise of the " + term + " in present-day Ghana.";
-      if (label === "Governor slain") return "In " + blank + ", the army of the " + term + " killed the British governor Sir Charles MacCarthy, two years before its defeat at Dodowa.";
-      if (label === "Palace burned") return "British troops burned the royal palace of the " + term + " in " + blank + " after taking Kumasi during the war over the port of Elmina.";
-    }
-    if (id === "rm-246" && label === "Date") return "The " + term + " in " + blank + " ended the Greek campaign of Antiochus III at the pass where Leonidas and his Spartans had faced the Persians.";
-    if (id === "rm-261") {
-      if (label === "First landing") return "The " + term + " began in " + blank + " when Gnaeus Scipio landed at Emporium during the war against Hannibal and secured the coast as far as the Ebro.";
-      if (label === "Two provinces") return "During the " + term + ", two praetors drew lots in " + blank + " to decide who would govern Hispania Citerior and who would govern Hispania Ulterior.";
-      if (label === "Numantia fell") return "During the " + term + ", Scipio Aemilianus forced Numantia to surrender in " + blank + " by cutting off the food supply to the town.";
-      if (label === "Cantabrian wars") return "The Cantabrian Wars of " + blank + " completed the " + term + " by bringing the northern mountains under Roman rule in campaigns led in part by Augustus.";
-    }
-    if (id === "rm-629" && label === "Checked Attila") return "When Attila invaded Gaul in " + blank + ", " + term + " joined forces with the Visigoths to face the Huns on the Catalaunian Plains.";
-    if (id === "gr-849" && label === "First treaty") return "Under the first treaty of the " + term + ", signed in " + blank + ", Queen Teuta agreed to pay tribute to Rome and give up most of Illyria.";
-    if (id === "astro-569" && label === "Detected") return "On " + blank + ", the Big Ear radio telescope in Ohio picked up the " + term.replace("Wow!", "“Wow!”") + ", a burst of radio emission that lasted about 72 seconds.";
-    if (id === "ps-278" && label === "Operation") return "To control his epileptic seizures, " + term + " underwent an operation on " + blank + " that left him unable to form new memories of facts and events.";
-    if (id === "jp-583" && label === "Six-year course") return "Under the school system created by the " + term + ", the Japanese government decided in " + blank + " to extend compulsory schooling from four years to six.";
-    if (id === "ps-064" && label === "Chomsky's review") return "Noam Chomsky challenged " + term + " in a review published in " + blank + ", arguing that reinforcement could not explain how children learn language.";
-    if (id === "gr-111" && label === "Low point") return `One estimate puts the population of Greece at just 250,000 to 350,000 in ${blank} during the ${term}, roughly half the number under the Mycenaean palaces.`;
-    if (id === "us-062" && label === "Debt bondage ban") return `Forced labour linked to the ${term} persisted in New Mexico under American rule until ${blank} when the United States Congress outlawed debt bondage there.`;
-    if (id === "wh-518" && label === "Agincourt") return `Henry V won the battle of Agincourt in ${blank} during the ${term}, taking advantage of civil war in France before going on to conquer Normandy.`;
-    if (id === "ru-016" && label === "Broken by Rus'") return `According to a Rus’ chronicler, Sviatoslav defeated the ${term} and their khagan in ${blank} and captured their town of Belaya Vezha.`;
-    if (id === "cnh-651" && label === "Famine") return `The ${term} struck Henan during ${blank}, when drought, locusts and grain levies by rival armies drove millions of people from their homes.`;
-    if (id === "ww2-179") {
-      if (label === "Birth") return `The German field marshal ${term} was born Fritz Erich von Lewinski in Berlin on ${blank} and was adopted by his aunt and her husband.`;
-      if (label === "Imprisoned") return `A British military court in Hamburg sentenced ${term} to 18 years for war crimes, but he served only the period ${blank} before his release.`;
-      if (label === "Death") return `The German field marshal ${term}, who commanded an army in Crimea and army groups in southern Russia, died on ${blank} at the age of 85.`;
-    }
-    if (id === "ww2-349") {
-      if (label === "Field Regulations") return `The Red Army’s Provisional Field Regulations of ${blank} set out a principle of the ${term}, striking enemy forces at every level simultaneously.`;
-      if (label === "Purges begin") return `The purges of the Red Army began in ${blank} and nearly wiped out the Soviet theory of the ${term} by killing many of its architects.`;
-      if (label === "In Belorussia") return `Soviet forces put the ${term} into practice in Belorussia during ${blank}, encircling German troops at Minsk in their offensive against Army Group Centre.`;
-    }
-    if (id === "ru-138" && label === "Reigned") return `The reign of ${term} spanned ${blank}, when Moscow won its first field victories over the Horde, most famously against Mamai at Kulikovo.`;
-    if (id === "ww2-731" && label === "Mass murder") return `The mass murder of European Jews by Nazi Germany and its allies took place during ${blank}, the deadliest phase of the ${term}, known in Hebrew as the Shoah.`;
-    if (id === "ru-234") {
-      if (label === "Start") return `The ${term} began in ${blank} when King Sigismund used Tsar Vasily Shuisky’s alliance with Sweden as a reason to intervene in Russia.`;
-      if (label === "End") return `The Truce of Deulino ended the ${term} in ${blank}, leaving Smolensk and other captured towns in the hands of the Polish–Lithuanian Commonwealth.`;
-    }
-    if (id === "us-446" && label === "First captives") return `The first recorded captives in the history of ${term} were 22 Africans landed on Manhattan on ${blank} by a Dutch West India Company ship.`;
-    if (id === "us-670" && label === "Ended by") return `The drought of the ${blank} discredited the belief that ${term} as crops failed and settlers abandoned parts of the High Plains.`;
-    if (id === "us-700") {
-      if (label === "Took its name") return `Nine Philadelphia garment cutters chose the name ${term} on ${blank} for their secret society, hoping to keep employers from punishing members.`;
-      if (label === "Peak") return `Reported membership of the ${term} reached its peak in ${blank}, when successful railway strikes and hopes of a shorter working day drew more than 700,000 members.`;
-    }
-    if (id === "ru-420" && label === "Decembrists") return `The first years of Decembrist imprisonment in the ${term} spanned ${blank}, from the commutation of death sentences to the transfer from Chita prison.`;
-    if (id === "us-920" && label === "Federal trial") return `In the federal trial over the ${term}, a jury convicted seven men on ${blank} of conspiring to violate the civil rights of the victims.`;
-    if (id === "us-936") {
-      if (label === "First big march") return `The first large march expressing ${term} took place in Washington on ${blank} at the call of Students for a Democratic Society.`;
-      if (label === "Majority view") return `A Gallup poll in ${blank} showed that ${term} had become the majority view, with 53% of respondents calling the war a mistake.`;
-      if (label === "Student strike") return `The student strike of ${blank} spread ${term} across American colleges and universities, with students at 883 campuses taking part by one count.`;
-    }
-    if (id === "us-958" && label === "Office seized") return `Protesters in the ${term} reached Washington on the Trail of Broken Treaties and seized the Bureau of Indian Affairs on ${blank}, holding it for a week.`;
-    if (id === "us-984" && label === "Prisoners") return `During the American ${term}, drug offences accounted for 45% of federal prisoners in ${blank}, compared with 13% of state prisoners a year earlier.`;
-    if (id === "us-987") {
-      if (label === "Budget") return `An economic expansion during the ${term} helped the federal government run budget surpluses in ${blank}, four consecutive years in which revenue exceeded spending.`;
-      if (label === "Impeached") return `On ${blank} the House voted to impeach the president for perjury and obstruction of justice, setting up a Senate trial during the ${term}.`;
-    }
-    if (id === "ru-749") {
-      if (label === "First imposed") return `In ${blank} the European Union and the United States first imposed ${term} over the annexation of Crimea, freezing assets and restricting travel.`;
-      if (label === "Oil price cap") return `The price cap on Russian crude oil took effect on ${blank} as part of the ${term} aimed at weakening Moscow’s ability to finance the war.`;
-    }
-    if (id === "ru-882" && label === "First revision") return `Officials compiled the first Russian ${term} during ${blank}, recording a corrected total of 5,710,715 male souls for purposes of taxation.`;
-    if (id === "ru-913") {
-      if (label === "First groups") return `Jewish intellectuals and artisans in Białystok formed the first groups of ${term} inside the empire in ${blank} with the aim of abolishing the state.`;
-      if (label === "Peak") return `At the peak of ${term} in ${blank}, the movement counted 255 groups in 180 towns, with strong support among shoemakers, tailors and other craftsmen.`;
-      if (label === "Moscow raid") return `The Cheka raided Moscow mansions on ${blank} in an attack on armed groups that had made the city a centre of ${term}.`;
-      if (label === "Mass arrests") return `A Bolshevik circular issued in ${blank} after the Kronstadt rising set off mass arrests of supporters of every branch of ${term}.`;
-    }
-    if (id === "in-447" && label === "Reigned") return `The reign of ${term} as the fifth Mughal emperor spanned ${blank} and ended when his son Aurangzeb removed him from power.`;
-    if (id === "in-481" && label === "Panipat") return `At Panipat on ${blank}, ${term} destroyed the Maratha army in a battle that left nearly 40,000 prisoners by one eyewitness account.`;
-    if (id === "in-573" && label === "Gift to Britain") return `India helped Britain with the cost of the war in ${blank} by giving £100 million, in addition to the overseas service of the ${term}.`;
-    if (id === "jp-667") {
-      if (label === "Socialist League") return `During the revival of ${term}, Sakai Toshihiko, Yamakawa Hitoshi and Ōsugi Sakae joined forces in ${blank} to found the Japan Socialist League.`;
-      if (label === "Ana-boru split") return `At a labour conference in Osaka in ${blank}, the ana-boru debate within ${term} led to an open split between anarchists and Bolsheviks.`;
-    }
-    if (id === "jp-772" && label === "SCAP in Japan") return `After accepting Japan’s surrender, ${term} oversaw the occupation of Japan during ${blank}, serving as Supreme Commander for the Allied Powers.`;
-    if (id === "jp-854") {
-      if (label === "1.57 Shock") return `Public concern about ${term} grew in ${blank} when the announcement of a fertility rate of just 1.57 children per woman shocked Japan.`;
-      if (label === "Decline began") return `Japan’s population began to shrink in ${blank}, as the falling birth rate and ageing population together known as ${term} changed the country’s demographics.`;
-    }
-    if (id === "ko-812" && label === "UN inquiry") return `The UN Human Rights Council set up a commission of inquiry into ${term} in ${blank} that later found evidence of crimes against humanity.`;
-    if (id === "ko-854" && label === "UN membership") return `A milestone for ${term} came in ${blank} when both Korean states joined the United Nations, the organisation that had helped Seoul resist the invasion.`;
-    if (id === "wh-879") {
-      if (label === "Start") return `The ${term} opened on ${blank} with a German bombardment by some 1,200 guns aimed at the French defences above the Meuse.`;
-      if (label === "End") return `By the end of the ${term} on ${blank}, French troops had regained most of the ground they had lost east of the Meuse.`;
-    }
-    if (id === "wh-124") {
-      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers stayed at an oasis in the Jordan Valley just north of the Dead Sea.";
-      if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
-      if (label === "First city walls") return "The first city walls at " + term + " rose in " + blank + ", long after villagers built a much earlier wall beside the settlement’s stone tower.";
-    }
-    if (id === "rm-091") {
-      if (label === "Began") return "According to Roman tradition, the " + term + " began in " + blank + " when two consuls elected for a year replaced the last king of Rome.";
-      if (label === "Conventional end") return "The Senate gave Octavian the name Augustus in " + blank + ", the year conventionally taken to mark the end of the " + term + ".";
-    }
-    if (id === "wh-353" || id === "rm-343") {
-      if (label === "Consul") return "An alliance with Pompey and Crassus helped " + term + " become consul in " + blank + ", an office he used to advance their shared aims.";
-      if (label === "Conquered Gaul" || label === "In Gaul") return "The campaigns of " + term + " in Gaul spanned the years " + blank + ", before he crossed the Rubicon into Italy and started a civil war.";
-      if (label === "Dictator") return "In " + blank + " the Roman general " + term + " became dictator for life, shortly before conspirators led by Cassius and Brutus killed him at a senate meeting.";
-      if (label === "Death") return "The Roman dictator " + term + ", who died on " + blank + ", was stabbed at a senate meeting by conspirators led by Cassius and Brutus.";
-    }
-    if (id === "astro-467") {
-      if (label === "Neutrinos") return "On " + blank + " detectors in Japan and the United States registered a brief burst of neutrinos escaping from the collapsing core of " + term + ".";
-      if (label === "Sighted in Chile") return "Before dawn on " + blank + " an observer in Chile noticed " + term + " on a photographic plate and could also see it with the naked eye.";
-    }
-    if (id === "in-882") {
-      if (label === "Urban share" && before.includes("9.3%")) return "Under British rule, " + term + " was still limited in " + blank + ", when just 9.3% of the population lived in towns and cities.";
-      if (label === "Urban share" && before.includes("31.2%")) return "The census of " + blank + " showed how far " + term + " had advanced, counting 377.1 million urban residents, or 31.2% of the population.";
-      if (label === "Million-plus") return "Only two Indian cities had more than a million residents in " + blank + ", before the rapid growth of large cities accelerated " + term + ".";
-    }
-    if (id === "us-884" && label === "First debate") return "Chicago hosted the first of the televised " + term + " on " + blank + ", bringing the two presidential candidates face to face before a national audience.";
-    if (id === "bio-369" && label === "Publication") return "John Murray published Charles Darwin’s " + term + " in London on " + blank + ", presenting his argument for descent with modification through natural selection.";
-    if (id === "ps-415" && label === "Published") return "Mario Ponzo published the " + term + " in " + blank + ", giving psychologists a way to test how perceived distance affects judgments of size.";
-    if (id === "ps-080" && label === "Emigrated") return "The German-born psychologist " + term + " emigrated to the United States in " + blank + " after working closely with the Gestalt psychologists Wertheimer, Köhler and Koffka.";
-    if (id === "wh-340") {
-      if (label === "Traditionally") return "The traditional dates of the " + term + " are " + blank + ", from the replacement of Rome’s last king by two consuls to Octavian’s rise as Augustus.";
-      if (label === "Caesar dictator") return "During the civil wars of the " + term + ", Julius Caesar first held the dictatorship briefly in " + blank + ", before eventually becoming dictator for life.";
-    }
-    if (id === "gr-484") {
-      if (label === "Mocked") return "Aristophanes mocked the " + term + " in " + blank + " by having a salesman in his comedy Birds offer a city in the clouds another town’s weights and measures.";
-      if (label === "Date" && prefix) return "One proposed date for the Athenian " + term + " is " + blank + ", close to the staging of Aristophanes’ comedy Birds with its joke about weights and measures.";
-      if (label === "Date" && hint?.startsWith("date 1")) return "An old form of the Greek letter sigma on one copy once led scholars to place the " + term + " in the " + blank + ", the earlier of two proposed decades.";
-      if (label === "Date") return "Some copies of the " + term + " come from cities that joined the Athenian empire later, supporting the later proposed decade of the " + blank + " for the law.";
-    }
-    if (id === "wh-499") {
-      if (label === "Abbey founded") return "Irish monks founded the monastery targeted in the " + term + " in " + blank + ", on an island off the coast of Northumbria that became a place of pilgrimage.";
-      if (label === "Raid") return "The " + term + " took place on " + blank + " when Vikings attacked a monastery on Holy Island, shocking Christian scholars as far away as Charlemagne’s court.";
-      if (label === "Monks left") return "Long after the " + term + ", the monks finally left the island in " + blank + ", taking the body of Saint Cuthbert with them.";
-    }
-    if (id === "ko-597" && label === "Danseong data") return "Household registers from Danseong covering " + blank + " shed light on " + term + " by showing how people once identified by personal names alone acquired family names.";
-    if (id === "ww2-484" && label === "Prime minister") return "The premiership of " + term + " spanned " + blank + " and saw Japan go to war with both the United States and Britain.";
-    if (id === "ww2-607" && label === "Bomber Command") return "The British air officer " + term + " led RAF Bomber Command during " + blank + " and became closely associated with the bombing of German cities.";
-    if (id === "ww2-654") {
-      if (label === "commander") return "As Supreme Commander of the Allied Expeditionary Force during " + blank + ", " + term + " directed the invasion of north-west Europe and the subsequent campaigns against Germany.";
-      if (label === "President") return "After directing the Allied invasion of north-west Europe, " + term + " served two terms during " + blank + " as the 34th president of the United States.";
-    }
-    if (id === "ww2-779") {
-      if (label === "Reich Leader SS") return "The tenure of " + term + " as Reich Leader of the SS spanned " + blank + ", beginning when the organisation had only 280 men.";
-      if (label === "Death") return "After being captured under a false name and handed over to the British, " + term + " died on " + blank + " by swallowing hidden cyanide.";
-    }
-    if (id === "us-456" && label === "Average price") return "Under " + term + " in the United States, the average price paid for an enslaved person was about $400 in " + blank + " before doubling over the following decade.";
-    if (id === "us-906") {
-      if (label === "Manifesto") return "As part of " + term + ", 101 members of Congress signed the Southern Manifesto on " + blank + ", denouncing the Supreme Court’s ruling in Brown as an abuse of judicial power.";
-      if (label === "Schools closed") return "Virginia’s policy of " + term + " kept nearly 13,000 students out of school in " + blank + ", when Governor Almond closed nine white schools, six of them in Norfolk.";
-    }
-    if (id === "us-936" && label === "Famous speech") return "Martin Luther King Jr spoke out on " + blank + " against the war, joining the movement known as " + term + " alongside students, clergy and veterans.";
-    if (id === "us-943" && label === "In office") return "The " + term + " spanned " + blank + " and ended with a resignation, the first by a sitting president of the United States.";
-    if (id === "in-631") {
-      if (label === "TS president") return "The presidency of " + term + " at the Theosophical Society spanned " + blank + ", long after her review of The Secret Doctrine had drawn her to Theosophy.";
-      if (label === "INC president") return "Released after internment by the Madras government, " + term + " presided over the Indian National Congress in " + blank + " at its December meeting in Calcutta.";
-    }
-    if (id === "wh-122" && /^(PPNA|PPNB)$/.test(label)) {
-      return "Archaeologists date the " + (label === "PPNA" ? "earlier" : "later") + " phase of the " + term + ", known as the " + label + ", to " + blank + " on evidence that includes changes in house building and stone tools.";
-    }
-    if (id === "bio-196") {
-      if (label === "Onset") return "Rocks in southern Africa suggest that the " + term + " began " + blank + ", when oxygen first started to accumulate on a large scale in Earth’s atmosphere.";
-      if (label === "Build-up ended") return "Oxygen continued to build up in Earth’s atmosphere during the " + term + " until " + blank + ", according to evidence from rocks in southern Africa.";
-    }
-    if (id === "astro-099" && label === "Proposed spike") {
-      return "The " + term + " takes its name from a proposed spike in impacts " + blank + ", when the Moon and the inner planets may have come under intense bombardment.";
-    }
-    if (id === "pal-636") {
-      if (label === "First skeletons") return "The oldest known " + term + " skeletons date to " + blank + " and come from rocks in southern Brazil, where some of the earliest members of this reptile group lived.";
-      if (label === "Named") return "The name " + term + " was introduced in " + blank + " for a group of reptiles originally known from just a few giant fossil animals from England.";
-      if (label === "Non-avians end") return "The extinction that wiped out every non-avian " + term + " occurred " + blank + ", leaving birds as the only surviving branch of the group.";
-    }
-    if (id === "ps-182") {
-      if (label === "Cohen's survey") return "Jacob Cohen surveyed 70 psychology articles in " + blank + " and found a median " + term + " of only 0.46 for detecting a medium-sized effect.";
-      if (label === "Re-surveyed" && hint?.startsWith("date 1")) return "In " + blank + " Peter Sedlmeier and Gerd Gigerenzer published a repeat survey that put median " + term + " for medium effects at 0.44, close to Cohen’s estimate.";
-      if (label === "Re-surveyed" && hint?.startsWith("date 2")) return "An analysis of 3,801 cognitive neuroscience and psychology papers published in " + blank + " found little improvement in " + term + " because sample sizes had remained small.";
-    }
-    if (id === "gr-231") {
-      if (label === "Settled") return term + ", settled in " + blank + ", held two-fifths of the Peloponnese long before its first city walls were built in late Hellenistic times.";
-      if (label === "Empire") return "After defeating Athens, " + term + " ruled an empire during the years " + blank + " and was known for the common meals it credited to Lycurgus.";
-      if (label === "Lost freedom") return "The city of " + term + " lost its freedom to the Achaean League in " + blank + " after once controlling two-fifths of the Peloponnese.";
-    }
-    if (id === "gr-001") {
-      if (label === "First palaces") return "The first palaces of the " + term + " appeared on Crete in " + blank + ", as communities around the Aegean developed long-distance trade by sea.";
-      if (label === "Palaces fall") return "The mainland palaces of the " + term + " fell in " + blank + ", long after the first palaces had appeared on the island of Crete.";
-    }
-    if (id === "wh-001") {
-      if (label === "Began") return prefix
-        ? "Flaked stones found at Lomekwi in Kenya may push the beginning of " + term + " back to " + blank + ", earlier than the usual estimate based on stone tools."
-        : "The conventional start of " + term + " is " + blank + ", based on the earliest stone tools generally accepted as evidence of human activity.";
-      if (label === "Ended") return "Writing brought " + term + " to an end at different times in different parts of the world, beginning in " + blank + " with Mesopotamia.";
-      if (label === "English word") return "Daniel Wilson used the English word ‘prehistoric’ in " + blank + " to describe the time before written records that we now call " + term + ".";
-    }
-    if (id === "wh-961") {
-      if (label === "13 days") return "The 13 days of the " + term + " spanned " + blank + " and ended with a secret understanding that American Jupiter missiles would leave Turkey.";
-      if (label === "Warheads in Cuba") return "Soviet warheads were in Cuba during the period " + blank + ", a longer interval than the 13 days of the " + term + ".";
-      if (label === "Quarantine") return "The quarantine of Cuba during the " + term + " lasted through the period " + blank + ", extending beyond the 13 days of the confrontation.";
-    }
-    if (id === "wh-879" && label === "Fort Douaumont" && /^(lost|retaken)$/.test(prefix)) {
-      return "During the " + term + ", France " + (prefix === "lost" ? "lost" : "retook") + " Fort Douaumont on " + blank + " in the struggle over the ring of forts around the city.";
-    }
-    if (id === "ru-734") {
-      if (label === "Decree 1400") return "Decree 1400 was issued on " + blank + " during the " + term + ", which pitted Yeltsin against a parliament that resisted his economic reforms.";
-      if (label === "Shelling") return "Tanks shelled the White House on " + blank + " during the " + term + ", a struggle between Yeltsin and opponents of his economic reforms in parliament.";
-      if (label === "Referendum") return "In a referendum on " + blank + " following the " + term + ", voters approved a new basic law that greatly strengthened the presidency.";
-    }
-    if (id === "ko-849" && /^(Conservative|Liberal) win$/.test(label) && hint) {
-      const side = label.split(" ")[0].toLowerCase();
-      return "The " + (hint.startsWith("date 1") ? "earlier" : "later") + " of the two " + side + " presidential victories in this sequence of " + term +
-        " came in " + blank + " under a constitution limiting presidents to one term.";
-    }
-    if (id === "in-001" && label === "Population" && before.endsWith(" people in ")) {
-      return "The population of the " + term + " reached " + plain(before.slice(0, -4)) + " in " + blank + " across a region that includes India, Pakistan and Bangladesh.";
-    }
-    if (id === "jp-001" && label === "Settled") {
-      return "People first settled the islands of " + term + " at least " + blank + ", long before the population of the archipelago reached about 124 million.";
-    }
-    if (id === "ww2-001") {
-      if (label === "Start") return "The " + term + " began in Asia on " + blank + " when Japan invaded China, well before the German invasion of Poland opened the war in Europe.";
-      if (label === "In Europe") return "The invasion of Poland by Germany on " + blank + " marked the beginning of the " + term + " in Europe, after fighting had already begun in Asia.";
-      if (label === "Europe ends") return "Known as VE Day, the date " + blank + " marked the end of the " + term + " in Europe, though the war against Japan continued.";
-      if (label === "End") return "The " + term + " ended on " + blank + ", after the fighting in Europe had already ended with the Allied victory over Germany.";
-    }
-    if (id === "us-001") {
-      if (label === "US citizens") return "In " + blank + " the United States extended citizenship to all " + term + " born in the country, including members of the Cherokee, Lakota and Hopi nations.";
-      if (/^Census,/.test(label)) return "In the United States census of " + blank + ", 3.7 million people identified as " + term + " alone and 9.7 million did so alone or in combination.";
-      if (/^Tribes,/.test(label)) return "The federal government of the United States recognised 575 tribes in " + blank + " among the many distinct nations of " + term + ".";
+  // Keep the catalogue and review keys unchanged. In a sentence, a range
+  // introduced by "from" needs "to" between its endpoints. Sometimes the
+  // day and month of the first date already appear in the question.
+  function ww2FromDate(source, question) {
+    return source.id.startsWith("ww2-") && /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question);
+  }
+
+  function ww2Range(text) {
+    return text.replace(/\s*–\s*/, " to ");
+  }
+
+  function reviewedText(text, title, mark, blank) {
+    return text.split(/(@|\[[^\]]+\]|_)/).map(part => {
+      if (part === "_") return blank;
+      if (part === "@") return mark(title);
+      if (part.startsWith("[")) return mark(part.slice(1, -1));
+      return esc(part);
+    }).join("");
+  }
+
+  function reviewKey(rows, row) {
+    let n = 0;
+    for (const other of rows) {
+      if (other.label === row.label) n++;
+      if (other.id === row.id) break;
+    }
+    return row.label + (n > 1 ? "#" + n : "");
+  }
+
+  function reviewedDate(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DATES, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const person = WW2_PEOPLE[id];
+    if (person && (row.label === "Birth" || row.label === "Death")) {
+      const born = row.label === "Birth";
+      const place = row.continuation || "";
+      const age = row.after.match(/age (\d+)/)?.[1];
+      if (!place && !age) return "";
+      const where = place ? (/^near /.test(place) ? " " : id === "ww2-774" && !born ? " at " : " in ") + esc(place.replace(/D\.C\./g, "DC")) : "";
+      const action = born ? "was born" : id === "ww2-527" ? "reportedly died" : id === "ww2-704" ? "probably died" : "died";
+      return mark(title) + ", who " + esc(person) + ", " + action +
+        (/^\d{4}$/.test(row.answer) ? " in " : " on ") + blank + (where || " at the age of " + age) + ".";
+    }
+    const action = WW2_ACTIONS[id];
+    if (action && row.label === "Date") {
+      const term = mark(title);
+      if (id === "ww2-170") return "The events of the " + term + " spanned " + blank + ", from the clash with British cruisers to the scuttling of the Admiral Graf Spee.";
+      if (id === "ww2-220") return "British fighters repelled major daylight attacks on London on " + blank + ", a date now commemorated each year as " + term + ".";
+      if (id === "ww2-553") return "German submarines attacked " + term + " from " + blank + " in the mid-ocean air gap, sinking 21 merchant ships at the cost of one submarine.";
+      if (id === "ww2-639") return "American troops landed at " + term + " on " + blank + " under heavy fire in one of the most difficult assaults of the Normandy invasion.";
+      const event = (title.startsWith("Operation ") ? "" : "the ") + term;
+      const date = /–/.test(row.answer) ? "from " : "on ";
+      return "In " + event + " " + date + blank + ", " + esc(action.replace(/^(A|The) /, s => s.toLowerCase())) + ".";
+    }
+    const entries = REVIEWED_DATES[id];
+    if (!entries) return "";
+    const rows = worldDateRows(source);
+    const key = reviewKey(rows, row);
+    for (const text of entries) {
+      let found = false;
+      const prompt = text.replace(/ ?\{(?:(on|in|from):)?([^}]+)\}/g, (slot, prep, label) => {
+        if (key === label) {
+          found = true;
+          return prep ? " " + prep + " _" : " _";
+        }
+        if (prep) return "";
+        const other = rows.find(r => reviewKey(rows, r) === label);
+        return other ? " " + historyDateText(other.answer) : slot;
+      });
+      if (found && !prompt.includes("{")) return reviewedText(prompt, title, mark, blank);
     }
     return "";
   }
+
+  // Repair fragments left by splitting a figure from its date. Keep the
+  // existing row IDs, citation indices and review histories.
+  const DETAIL_FRAGMENTS = {
+    "rm-908": { "Mars Ultor, dedicated": "Mars Ultor, dedicated in 2 BCE" },
+    "cnh-005": { "another count": "another count puts the start of his legendary reign earlier" },
+    "cnh-006": { "reign began": "his legendary reign began", "one table": "one table gives this date, but other chronologies disagree" },
+    "cnh-015": { "told": "the story of her flight to the moon, told in the Huainanzi" },
+    "cnh-018": { "the Huainanzi, presented": "the Huainanzi, probably presented in 139 BCE" },
+    "cnh-034": { "Shenshu and Yulü, described": "Shenshu and Yulü, described around 76–84 CE" },
+    "cnh-039": { "Guan Yu, died": "Guan Yu, who died in 219 or early 220 CE" },
+    "eg-683": { "the image is as old": "the name is recorded around the 16th century BCE and the image is at least as old" },
+    "in-770": { "not later than the": "not later than the 9th century" },
+    "ww2-011": { "article 22, signed": "article 22, signed on 28 June 1919" },
+    "ww2-015": { "Hitler chancellor": "Hitler as chancellor" },
+    "ww2-021": { "Germany joined": "Germany joined the League" },
+    "ww2-027": { "and quit the League": "quit the League of Nations", "ended in an arms-traffic treaty": "an arms-traffic treaty" },
+    "ww2-030": { "Germany renounces to Japan": "Germany renounces its rights in favour of Japan" },
+    "ww2-046": { "5 years, under nine served": "5 years, under nine months served" },
+    "ww2-047": { "expired end": "expired at the end of 2015" },
+    "ww2-048": { "völkisch, and": "völkisch" },
+    "ww2-059": { "SS control of the police": "increased SS control of the police" },
+    "ww2-319": { end: "end of June 1942" },
+    "ww2-549": { end: "end of 1941" },
+    "ww2-831": { end: "end of 1944" },
+    "ww2-884": { end: "end of 1941" },
+    "ww2-704": { "probably (age 44)": "44" },
+    "ww2-872": { "for Series E": "the bonds issued for Series E" },
+  };
+  function hasDetailClues(source) {
+    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
+      source?.answerDate?.includes('class="dt-k">Domain</span>');
+  }
+  function normaliseDetails(source, rows) {
+    for (const row of rows) {
+      if (row.kind !== "detail") continue;
+      const fix = DETAIL_FRAGMENTS[source.id]?.[row.answer];
+      if (typeof fix === "string") row.answer = fix;
+      else row.answer = row.answer.replace(/,$/, "").replace(/^\((.*)\)$/, "$1");
+    }
+  }
+
+  function reviewedDetail(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DETAILS, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const details = REVIEWED_DETAILS[id];
+    if (details) {
+      const key = reviewKey(derivativeRows(source).filter(r => r.kind === "detail"), row);
+      const text = details[key];
+      if (typeof text === "string") {
+        return reviewedText(text, title, mark, blank) + (text.endsWith("?") ? "<br>" + blank : "");
+      }
+    }
+    if (!id.startsWith("ww2-")) return "";
+    const term = mark(title);
+    if (WW2_PEOPLE[id]) {
+      const event = worldDateRows(source).find(d => d.label === row.label);
+      if (!event) return "";
+      const when = (/^\d{4}$/.test(event.answer) ? " in " : " on ") + esc(event.answer);
+      if (row.label === "Birth") return "Where was " + term + " born" + when + "?<br>" + blank;
+      if (row.label === "Death") {
+        const verb = id === "ww2-527" ? " reportedly die" : id === "ww2-704" ? " probably die" : " die";
+        if (row.context) return "Where did " + term + verb + when + "?<br>" + blank;
+        if (id === "ww2-774") return "When in 1945 did " + term + " die at Bergen-Belsen, and how old was she?<br>" + blank;
+        return "How old was " + term + " at the time of death" + when + "?<br>" + blank;
+      }
+      if (/\(age $/.test(row.before || "")) {
+        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
+        return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
+      }
+    }
+    const dates = worldDateRows(source);
+    if (row.label === "Location" && WW2_ACTIONS[id] && dates.length) {
+      return mark(dates[0].answer) + "<br>" + esc(WW2_ACTIONS[id]) + ".<br>Where did this take place?<br>" + blank;
+    }
+    const battle = (/^(Operation |Convoys |Battle of Britain Day)/.test(title) ? "" : "the ") + term;
+    if (row.label === "Result") return "What was the outcome of " + battle + "?<br>" + blank;
+    if (row.label === "Troops") return "How many troops fought on each side in " + battle + "?<br>" + blank;
+    if (row.label === "Start" || row.label === "End") {
+      const date = dates.find(d => d.label === row.label);
+      if (!date) return "";
+      if (row.label === "End" && row.before) return "How long did " + battle + " last?<br>" + blank;
+      const event = row.label === "Start" ? "beginning" : "end";
+      return "What marked the " + event + " of " + battle + " " +
+        (/^\d+ /.test(date.answer) ? "on " : "in ") + esc(date.answer) + "?<br>" + blank;
+    }
+    return "";
+  }
+
+  // The highs and lows on these cards belong to the index. The crash
+  // itself took place in October, between the two closing prices.
+  const WALL_STREET_CARDS = new Set(["ww2-033", "wh-907", "us-793"]);
+  const DOW_EXTREMES = {
+    Peak: "high", "Dow peak": "high",
+    Bottom: "low", "Dow low": "low", "Lowest point": "low",
+  };
 
   // Recognise the date as written in the explanatory text. A range must
   // match both endpoints, and a stand-alone year must not match a range.
@@ -1118,7 +809,10 @@
         !/[.!?]\s/.test(text) && !q.endsWith(blank + ".");
     };
 
-    const clue = historyDateClue(source.id, row, term, blank, plain);
+    const reviewed = reviewedDate(source, row, title, blank, dateTerm);
+    if (reviewed && fits(reviewed)) return reviewed;
+    const dowEvent = WALL_STREET_CARDS.has(source.id) ? DOW_EXTREMES[row.label] || "crash" : "";
+    const clue = window.FolioDerivativeClues?.historyDateClue(source.id, row, term, blank, plain, dowEvent);
     if (clue && fits(clue)) return clue;
     const context = (lead + title + rest).replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "").replace(/\.$/, "");
     const sentences = dateSentences(source);
@@ -1508,61 +1202,297 @@
     return historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway });
   }
 
+  // Both directions in Flags share country cards' figures. Some also have
+  // country history in the date line. Only take rows about the flag itself.
+  const FLAG_EVENTS = new Set([
+    "adopted", "first adopted", "readopted", "re-adopted", "adopted by plo",
+    "restored", "first used", "in use", "in force", "approved",
+    "confirmed", "chosen", "first chosen", "designed", "standardised",
+    "defined", "defined in law", "shades defined", "fixed by law", "size fixed",
+    "made official", "made national", "unveiled", "current form", "current version",
+    "current order", "present pattern", "wiphala added", "takbir added", "sun added",
+    "seventh point", "bo leaves", "white sun", "brighter green", "turquoise",
+    "olive branches", "rays redrawn", "28:37 allowed", "meaning revised", "clockwise fixed",
+    "rules of use", "private use", "in constitution", "first decreed", "decreed",
+    "current decree", "current law",
+  ]);
+  // These rows describe a flag in the cited account for this pair of
+  // cards. The same headings can describe a country's history elsewhere.
+  const FLAG_CONTEXT = {
+    "012": { Enacted: "Flag law enacted" }, "016": { "Reunited state": "Flag retained at reunification" },
+    "019": { "Hambach Festival": "Tricolour raised at the Hambach Festival" },
+    "025": { Constitution: "Tricolour written into the constitution" },
+    "029": { Proclaimed: "Proclaimed the national flag" },
+    "037": { "Commons vote": "Commons vote on the maple leaf", Proclaimed: "Flag proclaimed" },
+    "044": { Named: "Flag named" }, "051": { Constitution: "Constitution specifying the flag" },
+    "072": { "First recorded": "First record of the flag" },
+    "080": { Constitution: "Flag fixed in the constitution" }, "083": { Constitution: "Constitution specifying the flag" },
+    "087": { "Guáimaro": "Flag chosen at Guáimaro" }, "088": { "Kept by Czechia": "Flag retained by Czechia" },
+    "097": { "Act XXI": "Act XXI on the national colours" }, "099": { Referendum: "Referendum on the flag" },
+    "101": { Constitution: "Constitution specifying the flag" }, "106": { Replaced: "Flag replaced" },
+    "111": { Constitution: "Constitution specifying the flag" }, "115": { "Legendary origin": "Legendary origin of the flag" },
+    "119": { "Storting vote": "Storting vote on the flag" }, "120": { Constitution: "Arms added by the constitution" },
+    "121": { "Over the GPO": "Raised over the General Post Office", Constitution: "Flag confirmed by the constitution" },
+    "123": { "Kept by vote": "Flag retained by vote" }, "131": { "Organic law": "Organic law on the flag" },
+    "136": { Imposed: "Flag imposed" }, "144": { "Law passed": "Emblems law passed" },
+    "148": { Constitution: "Constitution describing the flag" },
+    "154": { "Treaty signed": "Treaty specifying the flag", Proclamation: "Proclamation describing the flag" },
+    "156": { Consecrated: "Flag consecrated" }, "159": { Registered: "Flag registered" },
+    "160": { Registered: "Flag registered" }, "162": { "Change dropped": "Proposed flag change dropped" },
+    "163": { Referendum: "Vote on the constitution specifying the flag", "Revised text": "Revised text describing the flag" },
+    "166": { Constitution: "Meaning of the flag set out in the constitution" },
+    "178": { "Royal decree": "Royal decree on the flag" }, "185": { Retained: "Flag retained" },
+    "186": { "Border law": "Law specifying the red border" }, "189": { Launched: "Flag launched" },
+    "194": { "Made unalterable": "Flag made unalterable" }, "195": { Proclaimed: "Flag proclaimed" },
+    "199": { "Signs law": "Law on state signs" }, "201": { "Royal Warrant": "Flag granted by Royal Warrant" },
+    "203": { "Shipping order": "Shipping order naming the ensign" },
+    "204": { "Landsting vote": "Landsting vote on the flag" },
+    "205": { Recognised: "Flag recognised by Britain", "Home rule": "Flag recognised by Denmark" },
+    "217": { "Assembly vote": "Assembly vote on the flag" }, "223": { "Canton treaty": "Treaty on the flag’s canton" },
+    "230": { "Schedule amended": "Flag schedule amended" },
+  };
+  function flagDetail(source, label) {
+    const caption = FLAG_CONTEXT[source.id.slice(3)]?.[label];
+    if (caption) return caption;
+    return (FLAG_EVENTS.has(label.toLowerCase()) ||
+      /\b(flags?|ensign|banner|tricolour|colours?|design|hoist|hoisted|flown|raised|arms|emblems?|stars?|cross|stripes|bands?|ratio|proportion|badge|ornament|crown|shield|symbols?|union mark|jack)\b/i.test(label)) ? label : null;
+  }
+
+  // A design clue is available even when the dates are all about the
+  // country. Leave a single gap in the flag's own accessible description.
+  function flagDesign(source) {
+    const text = source.answerFlag?.alt || "";
+    const colours = /\b(?:blue|white|green|red|yellow|black|gold|orange|saffron|maroon|crimson|purple)\b/gi;
+    const features = /\b(?:emblem|cross|stars?|shield|tree|disc|coat of arms|horizontal|vertical|hoist|fly)\b/gi;
+    for (const pattern of [colours, features]) {
+      const words = [...text.matchAll(pattern)];
+      const gap = words.find(m => words.filter(w => w[0].toLowerCase() === m[0].toLowerCase()).length === 1);
+      if (gap) return { id: source.id + "-fact-design", kind: "design", label: "Design", colour: pattern === colours,
+        answer: gap[0], before: text.slice(0, gap.index), after: text.slice(gap.index + gap[0].length) };
+    }
+    return null;
+  }
+
+  // Give an accompanying place, age or other fact its own blank. Leave
+  // punctuation, prepositions and qualifications attached to the date.
+  const DATE_QUALIFIERS = new Set((
+    "and or the a an in on at to by of c. from since until after before about around between during " +
+    "least more than over perhaps probably traditionally age aged again later mainly disputed tradition " +
+    "convention julian estimate modern one date usual dating begun started ended last revised force up"
+  ).split(" "));
+  function detailGaps(text, dates) {
+    if (!dates.length && !text.includes("; ")) return [{ answer: text }];
+    const gaps = [];
+    let start = 0;
+    for (const date of [...dates, null]) {
+      const end = date ? text.indexOf(date.answer, start) : text.length;
+      if (end < 0) continue;
+      for (const fragment of text.slice(start, end).matchAll(/[^;]+/g)) {
+        const part = fragment[0].replace(/^[\s,:–—)]+|[\s,:–—(]+$/g, "");
+        const answer = part.match(/^\(age (.+)\)$/)?.[1] || part
+          .replace(/^(?:by|in|on|at|from|with|under|near|of) /i, "")
+          .replace(/(?:, the last)? (?:by|in|on|at|from|until|of|to)$/i, "");
+        if (!/[\p{L}\d]/u.test(answer) || answer.toLowerCase().split(/\s+/).every(w => DATE_QUALIFIERS.has(w))) continue;
+        const i = text.indexOf(answer, start + fragment.index);
+        gaps.push({ before: text.slice(0, i), answer, after: text.slice(i + answer.length) });
+      }
+      start = end + (date?.answer.length || 0);
+    }
+    return gaps;
+  }
+
+  // Cache only authored text. Unit, spelling and era preferences and the
+  // reader's mastery can all change without the source card changing.
+  const derivativeCache = new WeakMap();
+  function derivativeRows(source) {
+    const root = source && derivativeCollection(source.id);
+    if (!root) return [];
+    const flags = root.id === "flags";
+    const alt = flags && source.answerFlag?.alt;
+    const cached = derivativeCache.get(source);
+    if (cached && cached.html === source.answerDate && cached.facts === source.facts && cached.alt === alt) return cached.rows;
+    const dates = worldDateRows(source);
+    const rows = dates.slice();
+    const counts = new Map();
+    function key(kind, label) {
+      const stem = source.id + "-fact-" + kind + "-" + hashStr(label).toString(36);
+      const n = (counts.get(stem) || 0) + 1;
+      counts.set(stem, n);
+      return { id: stem + (n > 1 ? "-" + n : ""), kind, label, occurrence: n };
+    }
+    if (flags) {
+      const design = flagDesign(source);
+      if (design) rows.push(design);
+    } else {
+      for (const [index, [label, value]] of cardFacts(source).entries()) {
+        // A question mark in the figures grid means no figure is available.
+        const text = String(value).trim();
+        if (text === "?") continue;
+        const year = text.match(/ \((\d{4})\)$/)?.[1];
+        rows.push({ ...key("figure", label), index, year, answer: year ? text.slice(0, -7) : text });
+      }
+    }
+
+    // Each date line pair has a citation slot. A dt-sub shares the slot
+    // above it, whereas even an empty dt-k starts its own slot.
+    let citeIndex = -1, cell = -1, field, context, continuation;
+    for (const [, label, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
+      if (label) {
+        const caption = flags ? flagDetail(source, label) : label;
+        field = caption ? { ...key("detail", label), caption } : null;
+        context = "";
+        continuation = 0;
+      } else continuation++;
+      if (!field) continue;
+      const text = (value || sub || "").trim();
+      if (!text || text === "?") continue;
+      // A state may give both its capital in a box and the year it
+      // became capital in the data section. Ask for the year separately.
+      const capital = label === "Capital" && text.match(/^(.+), from (\d{4})$/);
+      if (capital && rows.some(r => r.kind === "figure" && r.label === label && r.answer === capital[1])) {
+        rows.push({ ...field, cell, citeIndex, capital: capital[1], answer: capital[2] });
+        context = text;
+        continue;
+      }
+      const base = { ...field, cell, citeIndex, context, id: field.id + (continuation ? "-sub" + continuation : "") };
+      // The original date prompts stop at four. Beyond those, and in
+      // other subjects, split mixed dates from places, ages and outcomes.
+      const spans = dates.filter(r => r.cell === cell && !r.inKey);
+      for (const m of text.matchAll(WORLD_DATE_RX)) {
+        if (m[0] === text || spans.some(r => r.answer === m[0])) continue;
+        const after = text.slice(m.index + m[0].length);
+        if (/^\s*(?:km|m|ft|kg|lb|mm|cm)\b|^\s*%/.test(after)) continue;
+        const gap = { before: text.slice(0, m.index), answer: m[0], after };
+        rows.push({ ...base, ...gap, id: base.id + "-when" + spans.length });
+        spans.push(gap);
+      }
+      for (const [i, gap] of detailGaps(text, spans).entries()) {
+        rows.push({ ...base, ...gap, id: base.id + (i ? "-part" + i : "") });
+      }
+      context = context ? context + " · " + text : text;
+    }
+    if (hasDetailClues(source)) normaliseDetails(source, rows);
+    derivativeCache.set(source, { html: source.answerDate, facts: source.facts, alt, rows });
+    return rows;
+  }
+
+  function factText(text) {
+    return unitizeText(String(text).replace(/&KN\{([^}]+)\}/g, "$1"), unitSystem() === "imperial");
+  }
+  function factQuestion(source, row) {
+    const blank = '<span class="blank">_____</span>';
+    const marked = name => '<span class="date-term fact-term">' + esc(name) + '</span>';
+    const subject = stripHtml(source.answer);
+    const flags = derivativeCollection(source.id).id === "flags";
+    const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
+    const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
+    if (flags) {
+      const term = marked("Flag of " + subject);
+      if (row.kind === "design") return term + "<br>" + before + blank + after;
+      if (!before && !after && /^(?:Adopted|First adopted|First hoisted|First raised|First flown|First used|Restored|Approved|Confirmed|Designed|Readopted)$/.test(label)) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on" : "in";
+        return "The flag of " + marked(subject) + " was " + label.toLowerCase() + " " + when + " " + blank + ".";
+      }
+      return term + "<br>" + esc(label) + " · " + before + blank + after;
+    }
+
+    // Some capitals share the country's name, and a battle's name often
+    // contains its location. Use the original map or clues in those cases.
+    let term = marked(subject);
+    const answer = factText(row.answer);
+    if (row.kind === "detail" && hasDetailClues(source)) {
+      const reviewed = reviewedDetail(source, row, subject, blank, marked);
+      if (reviewed) return reviewed;
+    }
+    if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
+      const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
+      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank;
+    }
+    if (source.id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
+      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+    }
+    if (subject.toLowerCase().includes(answer.toLowerCase())) {
+      const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
+      if (subject.search(hidden) >= 0) {
+        const map = cardMapSpec(source);
+        if (map) {
+          const place = map.dot ? "the marked city" : "the shaded territory";
+          return cardMapHTML(map) + marked(place) + "<br>" + esc(label) + " · " + blank;
+        }
+        const title = subject.replace(hidden, "…");
+        const clue = stripHtml(source.question).replace(hidden, "…");
+        term = clue.includes("_____") ? esc(clue).replace("_____", () => marked(title)) : marked(title);
+      }
+    }
+    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
+    const year = row.year ? " in " + row.year : "";
+    if (row.kind === "figure") {
+      if (/^(Capital|Largest city|Highest point|Population|Area|Surface area|Length|Height|Maximum depth|Average depth|Elevation)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + year + (year ? " was " : " is ") + blank + ".";
+      }
+      if (label === "Artist") return "The artist who created " + term + " was " + blank + ".";
+      if (label === "Range") return "The mountain range that includes " + term + " is the " + blank + ".";
+      if (/^(Country|State|Province)$/.test(label)) return term + " is in " + blank + ".";
+      if (label === "Material") return term + " was made from " + blank + ".";
+      if (label === "Location" && source.artwork) return term + " is held at " + blank + ".";
+      if (label === "Prefecture") return term + " is in the prefecture of " + blank + ".";
+    }
+    if (row.kind === "detail" && !row.context && !before && !after) {
+      if (label === "System" && answer.toLowerCase() === subject.toLowerCase() + " system") {
+        return "The " + term + " belongs to the " + blank + ".";
+      }
+      if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Capital|Main export)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + " is " + blank + ".";
+      }
+      if (/^(?:Carved|Painted|Sculpted|Built|Founded|Published|Signed|Adopted)$/.test(label) &&
+          row.answer.match(WORLD_DATE_RX)?.[0] === row.answer) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on " : /ago$/.test(row.answer) ? "" : "in ";
+        return term + " was " + label.toLowerCase() + " " + when + blank + ".";
+      }
+    }
+    const cue = row.context ? label + " · " + row.context : label + year;
+    return term + "<br>" + esc(factText(cue)) + " · " + before + blank + after;
+  }
+
   // The setting belongs to the source deck, including in a pooled review or
-  // a resumed session. Hiding dates never deletes their schedules.
-  function deckDataQuestions(id) {
-    return deckOpt(id, "dataQuestions")?.value === true;
+  // a resumed session. Keep the saved dataQuestions key for older profiles.
+  function deckDerivativeQuestions(id) {
+    return !!derivativeRoot(NODE_BY_ID[id]) && (deckOpt(id, "dataQuestions")?.value ?? S.settings.derivativeQuestions);
   }
   // Read mastery live, including after Undo, an Again or a change of account.
-  // Previously learned dates remain in the review alongside the first unfinished one.
-  function unlockedWorldDates(id) {
-    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDataQuestions(CARD_TO_NODE[id].id)) return [];
-    const rows = worldDateRows(CARD_BY_ID[id]);
+  // Previously learned questions remain in the review alongside the first unfinished one.
+  function unlockedDerivatives(id) {
+    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
+    const rows = derivativeRows(CARD_BY_ID[id]);
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
   }
-  function worldDateCard(id, parent) {
-    const row = unlockedWorldDates(parent).find((r) => r.id === id);
+  function derivativeCard(id, parent) {
+    const row = unlockedDerivatives(parent).find((r) => r.id === id);
     if (!row) return null;
     const source = CARD_BY_ID[parent];
-    // Keep the source spelling for removing this row from the cited data section.
-    const answer = historyDateText(row.answer);
-    return { id, dateSource: source, dateLabel: row.label, sourceDate: row.answer, difficulty: source.difficulty,
-      question: worldDateQuestion(source, row), answer, answerText: answer };
+    const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
+    const answer = row.kind ? factText(row.answer) :
+      historyDateText(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
+    return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
-  // Forecasts walk saved schedules directly, including paused date cards.
+  // Forecasts walk saved schedules directly, including paused derivative questions.
   function scheduledCardAvailable(avail, id) {
-    const source = worldDateSource(id);
-    return avail.has(source) && (source === id || unlockedWorldDates(source).some(row => row.id === id));
+    const source = derivativeSource(id);
+    return avail.has(source) && (source === id || unlockedDerivatives(source).some(row => row.id === id));
   }
 
-  // Filter the cited copy so the surviving rows keep their original footnotes.
-  // A non-empty label starts a row. Both dt-sub and older empty-label pairs
-  // belong to it, even when the answer is in the continuation itself.
-  function worldDateDetails(html, answer) {
-    const box = document.createElement("div");
-    box.innerHTML = html;
-    const label = ".dt-k:not(:empty)";
-    for (const key of box.querySelectorAll(label)) {
-      const row = [key];
-      for (let cell = key.nextElementSibling; cell && !cell.matches(label); cell = cell.nextElementSibling) {
-        row.push(cell);
-      }
-      // Match whole dates so "146 BCE" leaves a separate "229 – 146 BCE" row intact.
-      if (row.some(cell => cell.textContent.match(WORLD_DATE_RX)?.includes(answer))) {
-        row.forEach(cell => cell.remove());
-      }
-    }
-    return box.querySelector(".dt-v") ? box.innerHTML : "";
-  }
-
-  function withWorldDates(ids) {
+  function withDerivatives(ids) {
     let out;
     ids.forEach((id, i) => {
       if (out) out.push(id);
       if (!S.cards[id]) return;
-      const rows = unlockedWorldDates(id);
+      const rows = unlockedDerivatives(id);
       if (!rows.length) return;
       if (!out) out = ids.slice(0, i + 1);
       rows.forEach((r) => out.push(r.id));
@@ -1861,7 +1791,7 @@
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
   const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` was heavy until 2026-12-12 and is now a LIGHT pointer into families.js ("<family>:<person>", cardFamilyHTML)
-  const cardExtraPrefix = (id) => String(worldDateSource(id) || "").replace(/-\d+$/, "");
+  const cardExtraPrefix = (id) => String(derivativeSource(id) || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
   function cardExtraLoaded(id) {
@@ -2855,6 +2785,59 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    // Language and archaeology use such words as “root”, “stem” and “impressed” in different senses.
+    "me-003": ["Battle_of_Gaugamela"],
+    "me-004": ["Attention"],
+    "me-006": ["Root"],
+    "me-008": ["Leaf"],
+    "me-010": ["Historiē"],
+    "me-012": ["Impressment"],
+    "me-013": ["Attention", "Historiē"],
+    "me-014": ["Historiē"],
+    "me-017": ["Impressment"],
+    "me-018": ["Attachment_in_children", "Heart"],
+    "me-020": ["Human_eye"],
+    "me-021": ["Arabs"],
+    "me-022": ["Arabs", "Leaf"],
+    "me-045": ["Earth_and_water", "Mold"],
+    "me-046": ["Leaf"],
+    "me-050": ["Attention", "Expert", "Vigilance_(psychology)"],
+    "me-053": ["Historiē"],
+    "me-056": ["Memory"],
+    "me-057": ["Leaf"],
+    "me-061": ["Attention"],
+    "me-073": ["Historiē"],
+    "me-074": ["Plant_stem"],
+    "me-076": ["Root"],
+    "me-078": ["Ancient_Rome", "Leaf"],
+    "me-082": ["Leaf"],
+    "me-087": ["Leaf"],
+    "me-088": ["Attention"],
+    "me-089": ["Ancient_Rome"],
+    "me-090": ["Attention"],
+    "me-091": ["Attention"],
+    "me-093": ["Attention"],
+    "me-095": ["Auspices"],
+    "me-097": ["Attention"],
+    "me-098": ["Attention"],
+    "me-099": ["Firm_(economics)"],
+    "Assyriologist": ["Ancient_Rome"],
+    "Civic_identity": ["Attachment_in_children", "Heart"],
+    "Clay_tablet": ["Leaf"],
+    "Cradle_of_civilization": ["Attention", "Historiē"],
+    "Euphrates": ["Arabs", "Leaf"],
+    "Foundation_inscription": ["Memory"],
+    "German_excavations_at_Babylon": ["Auspices"],
+    "History_of_Mesopotamia": ["Leaf"],
+    "Lexical_ambiguity": ["Leaf"],
+    "Machine_translation": ["Ancient_Rome"],
+    "Mudbrick": ["Mold"],
+    "Occupation_layers": ["Firm_(economics)"],
+    "Proto-cuneiform": ["Impressment"],
+    "Specialisation_in_Assyriology": ["Attention"],
+    "Sumerian_language": ["Root"],
+    "Tigris": ["Arabs"],
+    "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
@@ -2990,6 +2973,94 @@
     "astro-698": ["Scale_(zoology)"],
     "astro-699": ["Scale_(zoology)"],
     "astro-700": ["Behaviour", "Geological_epoch"],
+    "astro-701": ["Scale_(zoology)"],
+    "astro-702": ["Evolution"],
+    "astro-703": ["Historiē"],
+    "astro-704": ["Behaviour"],
+    "astro-706": ["Evolution"],
+    "astro-707": ["Scale_(zoology)"],
+    "astro-708": ["Behaviour", "Species"],
+    "astro-709": ["Behaviour", "Geological_epoch"],
+    "astro-711": ["Thought"],
+    "astro-712": ["Leaf", "Scale_(zoology)"],
+    "astro-715": ["Geological_epoch"],
+    "astro-718": ["Scale_(zoology)"],
+    "astro-724": ["Leaf", "Scale_(zoology)"],
+    "astro-725": ["Seed"],
+    "astro-726": ["Scale_(zoology)"],
+    "astro-728": ["Leaf"],
+    "astro-730": ["Scale_(zoology)", "Species"],
+    "astro-732": ["Behaviour"],
+    "astro-737": ["Scale_(zoology)"],
+    "astro-738": ["Scale_(zoology)"],
+    "astro-740": ["Behaviour", "Scale_(zoology)"],
+    "astro-742": ["Attention", "Thought"],
+    "astro-745": ["Leaf"],
+    "astro-746": ["Leaf"],
+    "astro-747": ["Evolution"],
+    "astro-748": ["Gas_exchange"],
+    "astro-750": ["Leaf"],
+    "astro-751": ["Scale_(zoology)"],
+    "astro-752": ["Scale_(zoology)"],
+    "astro-754": ["Scale_(zoology)"],
+    "astro-756": ["Behaviour", "Historiē"],
+    "astro-757": ["Historiē", "Scale_(zoology)"],
+    "astro-758": ["Historiē", "Scale_(zoology)"],
+    "astro-759": ["Historiē"],
+    "astro-760": ["Behaviour"],
+    "astro-761": ["Behaviour"],
+    "astro-763": ["Behaviour"],
+    "astro-764": ["Leaf"],
+    "astro-765": ["Evolution"],
+    "astro-768": ["Behaviour", "Event_horizon"],
+    "astro-770": ["Evolution", "Historiē", "Scale_(zoology)"],
+    "astro-774": ["Historiē"],
+    "astro-775": ["Behaviour", "Historiē", "Leaf"],
+    "astro-776": ["Historiē"],
+    "astro-777": ["Behaviour", "Historiē"],
+    "astro-780": ["Historiē"],
+    "astro-781": ["Evolution"],
+    "astro-782": ["Historiē"],
+    "astro-783": ["Scale_(zoology)"],
+    "astro-784": ["Attention"],
+    "astro-786": ["Behaviour", "Scale_(zoology)"],
+    "astro-787": ["Scale_(zoology)"],
+    "astro-789": ["Evolution"],
+    "astro-791": ["Sense"],
+    "astro-796": ["Leaf"],
+    "Accelerated_expansion_of_the_universe": ["Scale_(zoology)"],
+    "Acoustic_peaks": ["Scale_(zoology)"],
+    "Big_Bang": ["Evolution"],
+    "Big_Bounce": ["Behaviour"],
+    "Big_Rip": ["Behaviour"],
+    "Centre_of_the_universe": ["Scale_(zoology)"],
+    "Cold_dark_matter": ["Scale_(zoology)"],
+    "Collider_searches_for_dark_matter": ["Leaf"],
+    "Cosmic_topology": ["Scale_(zoology)"],
+    "Cosmological_constant": ["Scale_(zoology)"],
+    "Cosmological_event_horizon": ["Event_horizon"],
+    "Cosmological_parameters": ["Scale_(zoology)"],
+    "Dark_energy": ["Scale_(zoology)"],
+    "Dark_energy_equation_of_state": ["Historiē"],
+    "Dark_matter_halo_assembly": ["Scale_(zoology)"],
+    "Electromagnetic_invisibility_of_dark_matter": ["Leaf"],
+    "Eternal_inflation": ["Historiē"],
+    "Flat_rotation_curve": ["Behaviour"],
+    "Future_evolution_of_dark_energy": ["Evolution"],
+    "Geometrical_degeneracy": ["Historiē"],
+    "Growth_rate_of_structure": ["Scale_(zoology)"],
+    "Inflationary_stretching": ["Thought"],
+    "Initial_singularity": ["Historiē"],
+    "Luminosity_distance": ["Historiē"],
+    "Microwave_background_polarisation": ["Scale_(zoology)"],
+    "Modified_Newtonian_dynamics": ["Evolution"],
+    "Multiverse": ["Historiē"],
+    "Planck_epoch": ["Behaviour", "Geological_epoch"],
+    "Quark_epoch": ["Geological_epoch"],
+    "Stelliferous_era": ["Evolution"],
+    "String_cosmology": ["Evolution"],
+    "Wien’s_displacement_law": ["Leaf"],
+    "ΛCDM_model": ["Evolution"],
     "3C_273": ["Cambridge"],
     Black_hole_and_galaxy_coevolution: ["Coevolution"],
     Black_hole_seed: ["Seed"],
@@ -3321,7 +3392,7 @@
       LEAF_NODES.forEach((l) => (l.cardIds || []).forEach((cid) => { const a = m.get(cid); if (!a) m.set(cid, [l]); else if (a[a.length - 1] !== l) a.push(l); }));
       queueMicrotask(() => { if (_leavesOf === m) _leavesOf = null; });
     }
-    const a = _leavesOf.get(worldDateSource(id));
+    const a = _leavesOf.get(derivativeSource(id));
     return a ? a.slice() : [];
   }
   function touchModified(id) {
@@ -3340,6 +3411,7 @@
 
   function setCardEdit(id, field, value) {
     const c = CARD_BY_ID[id]; if (!c) return;
+    if (typeof value === "string") value = window.FolioCardLines.expandDeepTime(value);
     c[field] = value; // study pages read CARD_BY_ID, so the change is live immediately
     if (isCreatedCard(id)) {
       ADMIN_EDITS.created[id][field] = value;
@@ -3491,7 +3563,7 @@
       y = Math.round(Math.abs(deepNum(m[1])) * mult) * sign;
     // a plain count of years before the present — "780,000 years ago", "12000 BP"
     } else if ((m = /^([+-]?[\d][\d,]*(?:\.\d+)?)\s*(?:years?|yrs?)?\s*(?:ago|bp|b\.p\.|before present)\.?$/i.exec(t))) {
-      y = -Math.round(Math.abs(deepNum(m[1])));
+      y = -Math.round(Math.abs(ageCount(m[1])));
     } else if (/^[+-]?[\d][\d,]*$/.test(t)) y = deepNum(t);     // explicit signed year ("-200", "618", "-300,000")
     else { m = /\b([\d][\d,]*)\s*(BCE|BC)\b/i.exec(t); if (m) y = -deepNum(m[1]);
       else { m = /\b([\d][\d,]*)\s*(CE|AD)\b/i.exec(t); if (m) y = deepNum(m[1]);
@@ -3782,6 +3854,7 @@
 
   function setGlossEdit(key, value) {
     if (!window.GLOSSARY) return;
+    value = window.FolioCardLines.expandDeepTime(value);
     window.GLOSSARY[key] = value;
     if (value === PRISTINE_GLOSS[key]) delete ADMIN_EDITS.glossary[key];
     else ADMIN_EDITS.glossary[key] = value;
@@ -3814,14 +3887,14 @@
     queueAdminSave();
   }
   function setGlossDateEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_DATES[key] = v; else delete window.GLOSSARY_DATES[key];
     if (v === (PRISTINE_GLOSS_DATES[key] || "")) delete ADMIN_EDITS.glossaryDates[key];
     else ADMIN_EDITS.glossaryDates[key] = v;
     queueAdminSave();
   }
   function setGlossTitleEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_TITLES[key] = v; else delete window.GLOSSARY_TITLES[key];
     if (v === (PRISTINE_GLOSS_TITLES[key] || "")) delete ADMIN_EDITS.glossaryTitles[key];
     else ADMIN_EDITS.glossaryTitles[key] = v;
@@ -4073,13 +4146,13 @@
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
-    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([BGMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
     if (age) {
       // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
       // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
-      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
-      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
-      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+      const scale = DEEP_MAG[age[3].toLowerCase().split(" ")[0]] || 1;
+      const oldest = Math.max(ageCount(age[1], scale), age[2] ? ageCount(age[2], scale) : 0);
+      return 1950 - Math.round(oldest);
     }
     t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
@@ -4182,7 +4255,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { derivativeQuestions: true, answerMode: "write", night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -4421,7 +4494,11 @@
   // Remember the state on arrival, before boot or a preview can save preferences.
   // Keep the welcome page available across hash navigation during this visit.
   let firstVisit = true;
+  // An older profile used choices and opted into follow-ups. Preserve
+  // both defaults without creating overrides on any of its decks.
+  const legacyStudyDefaults = { derivativeQuestions: false, answerMode: "choice" };
   let S = load();
+  S.settings = { ...legacyStudyDefaults, ...S.settings };
   migrateDinoIds(S);
   if (S.settings && !S.settings.home) S.settings.home = { name: "Netherlands", lon: 5.32, lat: 52.1 };   // back-fill for saves made before Home location existed (settings are shallow-merged, so an older save's settings object lacks it)
   if (S.settings && S.settings.tts === undefined) S.settings.tts = false;         // back-fill: TTS is OFF by default (an explicit stored choice is kept)
@@ -5103,7 +5180,7 @@
      `studySettings`, picked from `S.settings` by `SYNCED_SETTINGS` and written back by `applyProgress`; `S.settings` stays the one
      place every reader reads, so nothing migrates. A blob without the field (an older row, a fresh account) leaves this device's
      settings as they are, and only keys the blob carries are written. */
-  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
+  const SYNCED_SETTINGS = ["derivativeQuestions", "answerMode", "newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
   function studySettingsBlob() { const o = {}, st = (S && S.settings) || {}; SYNCED_SETTINGS.forEach((k) => { if (st[k] !== undefined) o[k] = st[k]; }); return o; }
   function applyStudySettings(o) {
     if (!o || typeof o !== "object" || Array.isArray(o) || !S.settings) return;
@@ -5125,13 +5202,18 @@
   function applyProgress(p, keepLog) {
     const base = emptyProgress();
     PROGRESS_FIELDS.forEach((k) => { S[k] = JSON.parse(JSON.stringify(p && p[k] !== undefined ? p[k] : base[k])); });
-    applyStudySettings(p && p.studySettings);   // the synced study defaults (see SYNCED_SETTINGS); absent = this device's stay
+    applyStudySettings({ ...legacyStudyDefaults, ...p?.studySettings });
     migrateDinoIds(S);   // an old record from another device may still name the Dinosaurs ids (see DINO_TO_PAL)
     if (keepLog) { if (!Array.isArray(S.revlog)) S.revlog = []; return; }
     S.revlog = Array.isArray(p && p.revlog) ? JSON.parse(JSON.stringify(p.revlog)) : [];
     try { localStorage.removeItem(REV_SYNC_KEY); } catch (e) {}
   }
-  function emptyProgress() { const d = defaultState(), p = {}; PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; }); return p; }
+  function emptyProgress() {
+    const d = defaultState(), { derivativeQuestions, answerMode } = d.settings;
+    const p = { studySettings: { derivativeQuestions, answerMode } };
+    PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; });
+    return p;
+  }
   /* SETTINGS → DANGER ZONE → RESET PROGRESS CLEARS PROGRESS, AND NOTHING ELSE (Aug 2026, on a bug report:
      "I purposely reset my study progress and then encountered that bug" — the bug being that the home page
      turned back into a first-time visitor's and the reader's Daily study decks were gone).
@@ -5182,8 +5264,8 @@
      where they had got to. */
   function entryProgressIds(ids) {
     const set = new Set(ids);
-    // Both the reset and its confirmation include paused and locked dates.
-    Object.keys(S.cards).forEach((cid) => { if (set.has(worldDateSource(cid))) set.add(cid); });
+    // Both the reset and its confirmation include paused and locked derivative questions.
+    Object.keys(S.cards).forEach((cid) => { if (set.has(derivativeSource(cid))) set.add(cid); });
     return set;
   }
   function resetEntryProgress(id) {
@@ -7143,6 +7225,7 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
+    bio: { Translation: "Translation_(biology)" },
     // These names refer to Solar System bodies in Astronomy.
     astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
@@ -7171,6 +7254,9 @@
      backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
      `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
   const GLOSS_SURFACE_ONLY_IN = {
+    // The bare verb is common. Keep the archaeological term searchable without linking verbs.
+    tell: { roots: [], tags: [] },
+    tells: { roots: [], tags: [] },
     /* 2026-12-19, on request (the Greece full audit, §3): four surfaces that linked in the wrong sense across the Greece collection. "elder(s)" is a
        starets only in Russia (Sparta's council of elders, a chorus of elders, an elder brother were opening an Orthodox monk); "spoke" is almost always
        the verb, so it never links bare ("spokes" and "spoked wheel" still do); "liberator(s)" is Garrison's newspaper only in the United States (Zeus
@@ -7283,7 +7369,9 @@
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
     // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
-    const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
+    const hostTags = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey];
+    const astronomy = hostTags && hostTags.includes("astronomy");
+    const proteinSynthesis = hostTags && hostTags.includes("biology") && /\b(?:genes?|RNA|mRNA|codons?|ribosomes?)\b/i.test(rootEl.textContent);
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
@@ -7304,6 +7392,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (proteinSynthesis && key === "Translation") key = GLOSS_REDIRECT_IN.bio.Translation;
         if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
@@ -9773,17 +9862,17 @@
     // the common case, and the one nearly every reader is in: nothing has been dragged anywhere
     if (!Object.keys(deckNestMap()).length) {
       if (isGroupId(id)) return [];
-      if (id === COTD_ENTRY) return withWorldDates(cotdIds());
+      if (id === COTD_ENTRY) return withDerivatives(cotdIds());
       const mine = own(id);
       if (mine) return mine;
-      return withWorldDates(subtreeCardIds(NODE_BY_ID[id]));
+      return withDerivatives(subtreeCardIds(NODE_BY_ID[id]));
     }
     const guard = _guard || new Set();
     if (guard.has(id)) return [];
     guard.add(id);
     const out = new Set();
     if (!isGroupId(id)) {
-      if (id === COTD_ENTRY) withWorldDates(cotdIds()).forEach((c) => out.add(c));
+      if (id === COTD_ENTRY) withDerivatives(cotdIds()).forEach((c) => out.add(c));
       else {
         const mine = own(id);
         if (mine) mine.forEach((c) => out.add(c));
@@ -9796,7 +9885,7 @@
              still offers its own cards on its own account; it simply stops being counted twice. */
           (function branch(n) {
             if (!n) return;
-            if (!nodeIsBranch(n)) { withWorldDates(n.cardIds || []).forEach((c) => out.add(c)); return; }
+            if (!nodeIsBranch(n)) { withDerivatives(n.cardIds || []).forEach((c) => out.add(c)); return; }
             nodeChildren(n).forEach((ch) => { if (!nestParentOf(ch.id)) branch(ch); });
           })(NODE_BY_ID[id]);
         }
@@ -9856,12 +9945,12 @@
   // Availability belongs to the source. Never expand the shared game/search pool.
   function studyEntryIds(entry) {
     const avail = availableCardIdSet();
-    return entryCardIds(entry).filter((id) => avail.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id));
+    return entryCardIds(entry).filter((id) => avail.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id));
   }
   function activeCardIds() {
     const avail = availableCardIdSet();
     const set = new Set();
-    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(worldDateSource(c))) set.add(c); }));
+    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(derivativeSource(c))) set.add(c); }));
     return [...set];
   }
   /* THE DAILY REVIEW HAS NO DECK CAP (Aug 2026, on request — the Folio level used to be one, allowing one
@@ -10559,9 +10648,8 @@
   // Only entries in these subject trees offer a choice of answer formats. In particular,
   // sectionOf defaults to History, so never ask it about a language, a group or the review.
   function deckAnswerMode(id) {
-    const root = rootCollectionOf(NODE_BY_ID[id]);
-    if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
-    return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
+    if (!derivativeRoot(NODE_BY_ID[id])) return null;
+    return (deckOpt(id, "answerMode")?.value ?? S.settings.answerMode) === "choice" ? "choice" : "write";
   }
   /* RECALL IN FULL (Sep 2026). A cloze blank sits inside a sentence that has already narrowed the answer to one
      word; free recall — write down everything you can remember, then look — is the harder retrieval and
@@ -13882,7 +13970,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const vals = order.map((f) => String(c.fields[f] || "")).filter((v) => v.trim());
         front = front || vals[0] || ""; back = back || vals.slice(1).join("<br>");
       }
-      if (c.answerDate && !c.fields) back += "<br>" + c.answerDate;
       if (!String(front).trim()) { left++; return; }
       const tags = (Array.isArray(c.tags) ? c.tags : []).map((t) => String(t).trim().replace(/\s+/g, "_")).filter(Boolean).join(" ");
       out.push([front, back, deckOf(cid), tags].map(cell).join("\t"));
@@ -14912,6 +14999,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    derivativeClues: { files: ["derivative-clues.js"] },
     /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
        the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
        here" only; a book's own lexicon is its own bundle (`pronBundle`). */
@@ -27128,10 +27216,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const mode = deckAnswerMode(id);
     const modeLabel = { choice: "Multiple choice", write: "Write" };
     const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
-    const canStudyDates = !!datePracticeRoot(NODE_BY_ID[id]);
-    const datesOn = "Practise dates after three days of correct recall";
-    const datesOff = "Only the original cards appear";
-    let datesChanged = false;
+    const canStudyDerivatives = !!derivativeRoot(NODE_BY_ID[id]);
+    const derivativesOn = "Practise facts from each card after three days of correct recall";
+    const derivativesOff = "Only the original cards appear";
+    let derivativesChanged = false;
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
@@ -27139,10 +27227,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        sheet, so it answers for a deck, for a community deck, for the Card-of-the-day list and for the
        pooled review alike. */
     const ids = entryCardIds(id), total = ids.length, visibleStudied = ids.filter(isSeen).length;
-    const saved = canStudyDates || isGroup || isReview || id === COTD_ENTRY
+    const saved = canStudyDerivatives || isGroup || isReview || id === COTD_ENTRY
       ? [...entryProgressIds(ids)].filter(isSeen) : null;
     const studied = saved ? saved.length : visibleStudied;
-    const includesDates = saved?.some(cid => worldDateSource(cid) !== cid);
+    const includesDerivatives = saved?.some(cid => derivativeSource(cid) !== cid);
     // the catalogue deck files behind this row, if any — see entryLangDecks
     const redlDecks = entryLangDecks(id);
     // the nearest row above this one, and whatever this one has been given of its own — see clearDeckOverrides
@@ -27166,8 +27254,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
-      (canStudyDates ? swRow("dataQuestions", "Data questions", datesOn, datesOff,
-        deckDataQuestions(id), false, fromMark(["dataQuestions"])) : "") +
+      (canStudyDerivatives ? swRow("dataQuestions", "Derivative questions", derivativesOn, derivativesOff,
+        deckDerivativeQuestions(id), false, fromMark(["dataQuestions"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
@@ -27241,7 +27329,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          with the other destructive rows and carries their red. */
       (studied ? item("resetprog", "Reset progress",
         "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing +
-        (includesDates ? ", including data questions" : ""), "dm-danger") : "") +
+        (includesDerivatives ? ", including derivative questions" : ""), "dm-danger") : "") +
       (isGroup ? item("ungroup", "Ungroup", "Take the group apart — the decks inside stay in your review", "dm-danger")
        : isReview ? "" : item("remove", "Remove",
            isLang ? "Take every deck of this language out of the daily study"
@@ -27251,7 +27339,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          behind it; a switch is a setting, and taking the sheet away is what makes a reader wonder
          whether the throw landed. And it must not repaint either, which is the part worth writing down:
          render() closes this very sheet (closeDeckMenu is in its list), so a switch that repainted would
-         dismiss itself on every flip. Data questions change the home counts, so the sheet updates its
+         dismiss itself on every flip. Derivative questions change the home counts, so the sheet updates its
          own total immediately and refreshes the home page in place upon dismissal.
          The row's own note is rewritten instead, and it says what the switch is now doing rather than
          what it could be changed to, so the sheet reads as a sentence in both positions. */
@@ -27322,8 +27410,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (rowEl.dataset.act === "dataQuestions") {
             setDeckLimits(id, { dataQuestions: on });
             bumpLoadMap();
-            datesChanged = true;
-            note.textContent = on ? datesOn : datesOff;
+            derivativesChanged = true;
+            note.textContent = on ? derivativesOn : derivativesOff;
             const count = ov.querySelector(".dm-studied");
             if (count) {
               const cards = entryCardIds(id);
@@ -27354,7 +27442,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (act === "follow") {
           clearDeckOverrides(id);
           if (own.includes("dataQuestions")) {
-            datesChanged = true;
+            derivativesChanged = true;
             DL_MEMO = {};
             bumpLoadMap();
           }
@@ -27449,7 +27537,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         toast(isLang ? "Removed from the daily study" : "Removed from review");
       }));
     }, () => {
-      if (datesChanged && current.name === "home") renderInPlace();
+      if (derivativesChanged && current.name === "home") renderInPlace();
     });
   }
   // the banner's sheet is the deck sheet, one level up — see openDeckMenu
@@ -27469,7 +27557,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
     const avail = availableCardIdSet();
-    const all = entryCardIds(id).filter((x) => avail.has(worldDateSource(x)) && !isSuspended(x));
+    const all = entryCardIds(id).filter((x) => avail.has(derivativeSource(x)) && !isSuspended(x));
     const seen = all.filter(isSeen);
     return shuffle((seen.length ? seen : all).slice());
   }
@@ -27628,7 +27716,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      author would call it. Pulled out of openCardInfo when the browser needed the same answer for 400 rows. */
   function cardTitle(id, max) {
     const c = cardById(id);
-    let title = c?.dateSource ? c.dateSource.answer + " · " + c.dateLabel : c ? stripHtml(c.answerText || c.answer || "") : "";
+    let title = c?.derivativeSource ? c.derivativeSource.answer + " · " + c.derivative.label : c ? stripHtml(c.answerText || c.answer || "") : "";
     if (!title && c && c.fields) {
       const t = cardTypeOf(c), order = (t && t.fields) || Object.keys(c.fields);
       const k = order.find((f) => String(c.fields[f] || "").trim());
@@ -27977,7 +28065,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dayOf = (s) => { const p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || "")); return p ? Date.UTC(+p[1], +p[2] - 1, +p[3]) : null; };
     const todayN = dayOf(today);
     const rows = [];
-    withWorldDates([...avail]).forEach((id) => {
+    withDerivatives([...avail]).forEach((id) => {
       const c = S.cards[id] || null;
       const lv = cardLeaves(id);
       /* TWO deck strings, and the split is not cosmetic. `deck` is the FULL path and is what `deck:` searches,
@@ -30923,8 +31011,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_RATES = { slow: 0.7, normal: TTS_RATE_EN, fast: 1.05 };
   function ttsRateEn() { return TTS_RATES[S.settings.ttsRate] || TTS_RATE_EN; }
   function ttsSupported() { return !!(window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined"); }
-  // TTS is SET ASIDE site-wide for now: the whole read-aloud system is disabled — no play buttons, no card mute
-  // button, no auto-read, no Settings controls. The machinery below stays dormant so it can be revived later.
+  // The legacy site-wide reader stays off. Card playback has its own controls in Settings → Audio.
   function ttsEnabled() { return false; }
   function ttsActive() { return ttsEnabled() && !S.settings.ttsMuted; }
   let _ttsSeq = 0;   // generation counter — bumped by ttsStop() so a pending delayed read (e.g. the gloss 0.5s pause) dies
@@ -31015,7 +31102,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsDock = null;      // only a manual card section gets a player
+  let _ttsDock = null;      // the current card section's player
   // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
   function ttsCancelSpeech() {
     _ttsSeq++;
@@ -31147,20 +31234,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
     if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
     if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
+    ttsStartSection(parts, btn);
+  }
+  function ttsStartSection(parts, btn, kind = btn?.dataset.tts, next) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
-    if (!list.length) return;
-    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     ttsStop();
+    if (!list.length) { next?.(); return; }
+    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     // ttsPartsFor supplies one English part per section. The Settings sample has no player.
-    if (btn?.dataset.tts) _ttsDock = ttsOpenDock(btn, list[0].text);
+    if (kind) _ttsDock = ttsOpenDock(btn, list[0].text, kind, next);
     ttsReadSection(list, btn);
+  }
+  function ttsAutoRead(kind, c, container) {
+    if (S.settings.ttsAutoRead !== true || !ttsSectionOk(c)) return;
+    // Keep the player available even when the reader hides the headphones. Only a
+    // naturally completed answer continues into the prose, including when folded.
+    const anchor = container.querySelector('[data-tts="' + kind + '"]') || container;
+    const next = kind === "answer" ? () => ttsAutoRead("background", c, container) : null;
+    ttsStartSection(ttsPartsFor(kind, c, container), anchor, kind, next);
   }
   function ttsReadSection(list, btn) {
     ttsQueue(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
       if (!_ttsDock) return;   // Settings sample
       const returnFocus = document.activeElement?.closest(".tts-dock");
-      ttsStop();
+      const next = _ttsDock.next;
+      if (next) next();
+      else ttsStop();
       if (returnFocus) btn.focus({ preventScroll: true });
     });
     const gen = _ttsSeq;
@@ -31173,32 +31273,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
   function ttsQuestionText(c) { return ttsStrip(String((c && c.question) || "").replace(/<span class="blank"[^>]*>[\s\S]*?<\/span>/g, " blank ")); }   // the cloze ____ is read as "blank"
-  function ttsAnswerText(c, container) {
-    const answer = ttsStrip(c.answerText || c.answer);
-    // Read the displayed units and era labels. Footnote numbers belong to the sources.
-    const data = container?.querySelector(".av-row")?.cloneNode(true);
-    if (!data) return answer;
-    data.querySelectorAll("sup.fn").forEach(el => el.remove());
-    data.querySelectorAll("br").forEach(el => el.replaceWith(" "));
-    const rows = [];
-    for (const cell of data.querySelectorAll(".dt-k, .dt-v")) {
-      const text = cell.textContent.replace(/\s+/g, " ").trim();
-      if (!text) continue;
-      if (cell.classList.contains("dt-k")) rows.push(text);
-      else if (!rows.length) rows.push(text);
-      else rows[rows.length - 1] += (cell.classList.contains("dt-sub") ? ", " : ": ") + text;
-    }
-    if (!rows.length) return answer;
-    return [answer, ...rows].map(s => /[.!?]$/.test(s) ? s : s + ".").join(" ");
-  }
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
-    if (kind === "background" && c?.dateSource) c = c.dateSource;
+    if (kind === "background" && c?.derivativeSource) c = c.derivativeSource;
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
-      const t = ttsAnswerText(c, container);
+      const t = ttsStrip(c.answerText || c.answer);
       const parts = [{ text: t, baked: bakedUrl(id, "a", t) }];
       /* the answer's native name stays on the device voice (no commercially-safe Piper voice for any of them). Only a
          Chinese one is `zh`; a Japanese, Korean, Russian or (2026-11-26) ancient Greek one carries its own language,
@@ -31223,9 +31305,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
   // The Library's dock in miniature, for the current card section only.
-  function ttsOpenDock(btn, text) {
+  function ttsOpenDock(btn, text, kind, next) {
     const el = document.createElement("div");
-    const kind = btn.dataset.tts;
     el.className = "ls-dock tts-dock";
     el.setAttribute("role", "region");
     el.setAttribute("aria-label", "Read aloud");
@@ -31326,7 +31407,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
-      btn,
+      btn, next,
       progress(start, end) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
         clearInterval(timer);
@@ -31366,20 +31447,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     dock.sync();
     return dock;
   }
-  /* THE SECTION PLAY BUTTONS ARE LIVE ON EVERY CURATED COLLECTION (Oct 2026, on request; first History, Science and Special only),
-     and they are NOT the set-aside read-aloud system: `ttsEnabled()` is still false, so auto-read, the card
-     mute button, the gloss popup's speaker and the selection menu stay off. Like `.uc-tts` this is a control
-     a reader presses, so it deliberately bypasses that switch (see `ttsSectionClick`). The section is the
-     card's collection ROOT's, via `sectionOf`; a card in no collection (a community or language deck's) has
-     no root and gets no button. Offered wherever the API exists — never hidden on an empty voice list, which
-     arrives asynchronously; a press that comes back silent says why instead. */
+  // Manual and automatic reading share the curated collections. Language and community decks
+  // have their own pronunciation controls. Voice lists arrive asynchronously, so check only the API.
   function ttsSectionOk(c) {
-    if (!c || !c.id || !ttsSupported() || S.settings.ttsButtons === false) return false;   // Settings → Audio → Read-aloud buttons
-    return !!cardCollectionRoot(c.id);   // every curated collection (History, Geography, Science, Philosophy, The Arts, Special); language and community decks have no root
+    return !!c?.id && ttsSupported() && !!cardCollectionRoot(c.id);
   }
   // headphones beside a section title; span=true renders a role=button span (for inside the .bg-head <button>)
   function ttsPlayHTML(kind, span, c) {
-    if (!ttsEnabled() && !ttsSectionOk(c)) return "";
+    if (!ttsEnabled() && (S.settings.ttsButtons === false || !ttsSectionOk(c))) return "";
     const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
     return span
       ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
@@ -38648,9 +38723,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         return;
       }
       const { c, choices, front } = studyPrompt(cardLocalized(cardById(id)), node, hashStr(ids.join("/") + "/" + i));
+      const writing = !choices && front.includes('class="blank"');
       root.innerHTML = `
         <div class="page-head"><span class="eyebrow">${esc(title)} · Preview</span><h1 tabindex="-1">Card ${i + 1} of ${ids.length}</h1>
-          <p>${choices ? "Choose an answer." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
+          <p>${choices ? "Choose an answer." : writing ? "Write your answer, then reveal it." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
         <div class="study-card cardpg-card">
           <span class="label">Question${ttsPlayHTML("question", true, c)}</span>
           ${front}
@@ -38664,6 +38740,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <button type="button" class="btn ghost" id="smpStart">Start learning</button>
           </div>
         </div>`;
+      if (writing) setupCloze(root.querySelector(".question"));
       root.querySelector("#smpStart").addEventListener("click", start);
       /* AND THE QUESTION'S OWN GLOBE, for `PAGES.card`'s reason one page over: a map card's map is the
          QUESTION, so it is emitted by `cardFrontHTML` OUTSIDE `#smpBack` and `mountCardBack` cannot reach
@@ -38672,10 +38749,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          it away, so `cardMapReveal` waits for `show()` exactly as the study page's does. */
       mountCardMaps(root);
       wireTTS(root, c);   // the Question button; the Answer and Background ones are wired by mountCardBack in show()
+      ttsAutoRead("question", c, root.querySelector(".study-card"));
       const show = (picked) => {
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
         if (choices) revealStudyChoices(root, c, choices, picked);
+        if (writing) gradeCloze(root.querySelector(".question"), c.answer);
         inner.innerHTML = buildBack(c);
         // Keep the answer itself in view. The complete, wired back remains
         // available on request, without changing the learner’s fold preferences.
@@ -38689,6 +38768,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           inner.append(answer, more);
         }
         mountCardBack(inner, c, { expand: true, shutSources: true, elab: true });
+        ttsAutoRead("answer", c, inner);
         cardMapReveal(root);
         const ratings = document.createElement("div");
         ratings.className = "smp-ratings";
@@ -38716,6 +38796,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (choices && root.querySelector("#smpShow") && !overlayOpen()) studyChoiceKey(root, e);
       });
       const move = (step) => {
+        ttsStop();
         i += step;
         if (i < ids.length) draw();
         else done();
@@ -40772,6 +40853,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
+    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
+      extras.push(offlineUrl("derivative-clues.js"));
+    }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
     onStep();
@@ -41031,21 +41115,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     return out;
   }
-  // A third recall can open a date during a session. Offer it at the end,
+  // A third recall can open a derivative question during a session. Offer it at the end,
   // after intervening cards, without exceeding the day's new-card allowance.
-  function updateWorldDateQueue(queue, scope, id, wasLearned) {
+  function updateDerivativeQueue(queue, scope, id, wasLearned) {
     const named = scope.type === "card" && id === scope.id;
     if (wasLearned === atCriterion(id) && !named) return queue;
-    const source = worldDateSource(id);
-    const collection = datePracticeCollection(source);
+    const source = derivativeSource(id);
+    const collection = derivativeCollection(source);
     if (!collection) return queue;
-    const dates = unlockedWorldDates(source);
+    const rows = unlockedDerivatives(source);
     if (!atCriterion(id)) {
       // A missed prerequisite pauses its successors without losing their progress.
-      return queue.filter((q) => q === source || worldDateSource(q) !== source || dates.some((r) => r.id === q));
+      return queue.filter((q) => q === source || derivativeSource(q) !== source || rows.some((r) => r.id === q));
     }
     if (!named && !["deck", "group", "review", "cotd"].includes(scope.type)) return queue;
-    const next = dates.find((r) => !atCriterion(r.id));
+    const next = rows.find((r) => !atCriterion(r.id));
     if (!next || queue.includes(next.id) || isSuspended(next.id) || isBuried(next.id)) return queue;
     if (named) {
       if (!isSeen(next.id) || isDueNow(next.id)) queue.push(next.id);
@@ -41061,7 +41145,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!remaining) return queue;
     if (queue.filter((q) => !isSeen(q)).length >= remaining) {
       // Only defer a still-unseen subject in this collection, never a review,
-      // a date already earned, or another deck's share of a pooled session.
+      // a follow-up already earned, or another deck's share of a pooled session.
       if (scope.type === "review") return queue;
       const slot = queue.findLastIndex((q) => !isSeen(q) && rootCollectionOf(CARD_TO_NODE[q]) === collection);
       if (slot < 0) return queue;
@@ -41312,9 +41396,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (scope.type === "review") return activeCardIds();
     if (scope.type === "card") return [scope.id];
     if (scope.type === "cotd") return entryCardIds(COTD_ENTRY);
-    if (scope.type === "ids") return (scope.ids || []).filter((id) => worldDateSource(id) === id || cardById(id));
+    if (scope.type === "ids") return (scope.ids || []).filter((id) => derivativeSource(id) === id || cardById(id));
     const avail = availableCardIdSet();
-    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(worldDateSource(id)));
+    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(derivativeSource(id)));
   }
 
   /* ============================================================
@@ -41507,7 +41591,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
+    if (/\b(?:Bya|Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
@@ -46804,7 +46888,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let eraCap = "";
     if (era) {
       const top = era.bins.filter((b) => !b.before && !b.after).sort((a, b) => b.n - a.n)[0];
-      eraCap = fmt(st.years.length) + " cards whose data section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
+      eraCap = fmt(st.years.length) + " cards with a recorded year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
         (era.size === 100 && top ? " — the " + oiOrdinal(top.from < 0 ? -top.from / 100 : top.from / 100 + 1) + " century " + (top.from < 0 ? "BCE" : "CE") + " is the busiest" : "");
     }
     const sect = (title, cap, body, cls) => '<section class="oi-panel' + (cls ? " " + cls : "") + '"><h3 class="oi-h">' + esc(title) + "</h3>" + (cap ? '<p class="oi-cap">' + cap + "</p>" : "") + body + "</section>";
@@ -47032,7 +47116,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   // Dates have no spelling near misses. A single digit can change the event.
   function worldDateKey(s) {
-    return eraText(historyDateText(s).trim().toUpperCase().replace(/^C\.?\s*/, "").replace(/,/g, ""))
+    return eraText(historyDateText(s).trim().toUpperCase().replace(/\bTO\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
       .replace(_SY_DASH, "-").replace(/\s+/g, "");
   }
 
@@ -47040,18 +47124,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Similar precision matters: a lone range among three years gives itself away.
   function worldDateChoices(card, rng) {
     const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
-    const pattern = shape(card.answer);
+    const useRange = ww2FromDate(card.derivativeSource, card.question);
+    const pattern = shape(useRange ? card.derivative.answer : card.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
-    for (const id of subtreeCardIds(datePracticeCollection(card.dateSource.id))) {
-      if (id === card.dateSource.id) continue;
+    for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
+      if (id === card.derivativeSource.id) continue;
       const source = CARD_BY_ID[id];
       for (const r of worldDateRows(source)) {
         const key = worldDateKey(r.answer);
         if (seen.has(key)) continue;
         seen.add(key);
         if (shape(r.answer) !== pattern) fallback.push(r);
-        else if (source.category === card.dateSource.category) local.push(r);
+        else if (source.category === card.derivativeSource.category) local.push(r);
         else pool.push(r);
       }
     }
@@ -47060,19 +47145,59 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (others.length === 3) break;
       others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
     }
-    const choices = others.map(r => ({ ...r, answer: historyDateText(r.answer) }));
+    const choices = others.map(r => ({ ...r, answer: historyDateText(useRange ? ww2Range(r.answer) : r.answer) }));
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
+  }
+
+  // Preserve signs, decimals and units. The date key would, for example,
+  // treat "China" and "Hina" alike by stripping the leading C.
+  function factKey(text) {
+    return eraText(String(text).trim().toUpperCase()).normalize("NFD").replace(/\p{M}/gu, "")
+      .replace(/^C\.?\s*(?=\d)/, "").replace(/(\d),(?=\d{3}\b)/g, "$1")
+      .replace(/²/g, "2").replace(/³/g, "3").replace(_SY_DASH, "-").replace(/’/g, "'").replace(/\s+/g, "");
+  }
+
+  // Prefer answers for the same field on other cards. A flag never
+  // borrows a country statistic, even in a pooled review.
+  function factChoices(card, rng) {
+    const source = card.derivativeSource, target = card.derivative;
+    const groups = [[], [], [], []];
+    const shape = text => text.replace(/[\d,.]+/g, "#").replace(/\b[A-Z][a-z]+/g, "A");
+    const pattern = shape(target.answer), numeric = /\d/.test(target.answer);
+    for (const id of subtreeCardIds(derivativeCollection(source.id))) {
+      const other = CARD_BY_ID[id];
+      if (!other || other.answer === source.answer) continue;
+      for (const row of derivativeRows(other)) {
+        if (row.kind !== target.kind || row.colour !== target.colour || /\d/.test(row.answer) !== numeric) continue;
+        const same = row.label === target.label;
+        const group = (same ? 0 : 2) + (shape(row.answer) === pattern ? 0 : 1);
+        groups[group].push(row);
+      }
+    }
+    const seen = new Set([factKey(spellText(card.answer, spellSystem() === "en-US"))]);
+    const options = [card];
+    for (const pool of groups) {
+      for (const row of seededShuffle(pool, rng)) {
+        const answer = factText(row.answer);
+        const key = factKey(spellText(answer, spellSystem() === "en-US"));
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        options.push({ id: row.id, answer });
+        if (options.length === 4) return seededShuffle(options, rng);
+      }
+    }
+    return options.length > 1 ? seededShuffle(options, rng) : null;
   }
 
   // Only widen the search for sparse groups, e.g. a collection with two canyons.
   // Keep the subject, and prefer matching terms from the reader's own collection.
   function studyChoices(card, scopeNode, seed) {
-    if (isCommunityCard(card.id)) return null;
+    if (isCommunityCard(card.id) || card.artwork) return null;
     const leaves = cardLeaves(card.id);
     const leaf = (scopeNode && leaves.length > 1 && leaves.find((n) => entryChain(n.id).includes(scopeNode.id))) || leaves[0];
     if (!leaf || deckAnswerMode(leaf.id) !== "choice") return null;
     const rng = mulberry32(seed);
-    if (card.dateSource) return worldDateChoices(card, rng);
+    if (card.derivative) return card.derivative.kind ? factChoices(card, rng) : worldDateChoices(card, rng);
     const local = new Set(leaf.cardIds);
     const flags = !!cardDrawSpec(card);
     const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
@@ -47141,13 +47266,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
   function studyChoicesHTML(options, flags) {
-    const dates = options.some((c) => c.dateSource);
+    const derivative = options.some((c) => c.derivative);
     return '<div class="opts study-choices' + (flags ? " flag-choices" : "") + '" role="group" aria-label="Choose an answer">' +
       options.map((c, i) => {
         const flag = flags && cardDrawSpec(c);
         const label = stripHtml(c.answer);
         const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
-          : '<span>' + esc(dates || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
+          : '<span>' + esc(derivative || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
         return '<button type="button" class="opt" aria-keyshortcuts="' + STUDY_CHOICE_KEYS[i] + '">' + content + '</button>';
       }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
   }
@@ -47558,7 +47683,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .filter((id) => {
           const c = S.cards[id];
           return c && schedIsLearning(c.status) && !isDueNow(id) &&
-            availStudy.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id);
+            availStudy.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id);
         })
         .sort((a, b) => S.cards[a].due - S.cards[b].due);
       if (waitIds.length) {
@@ -47629,12 +47754,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          that tops up the queue after Suspend, the "Study N now" learning pile — and a community card
          that was never warmed is a stub with no fields, so it painted blank under a working grade bar.
          Checked here, at the one place every card passes, rather than at each place that adds one. */
-      // A data question can draw its clue from the same background as its
+      // A derivative question can draw its clue from the same background as its
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
-      if (worldDateSource(id) !== id && !cardExtraLoaded(id)) {
-        root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
-        withCardExtra(id, () => { if (root.isConnected && current?.name === "study" && queue[0] === id) renderCard(); });
-        return;
+      const parent = derivativeSource(id);
+      if (parent !== id) {
+        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
+        if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
+          root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
+          // Do not show a guessed sentence if the authored clues failed to load.
+          Promise.all([ensureCardExtra(id), needsClues ? ensureData("derivativeClues") : true]).then(([, ok]) => {
+            if (!root.isConnected || current?.name !== "study" || queue[0] !== id) return;
+            if (ok) return renderCard();
+            root.innerHTML = '<div class="data-loading dl-fail" role="alert">This question could not load.' +
+              '<button class="btn" data-retry-question>Try again</button></div>';
+            root.querySelector("[data-retry-question]").addEventListener("click", renderCard);
+          });
+          return;
+        }
       }
       if (!uWarmed(queue)) {
         root.innerHTML = '<div class="page-head"><span class="eyebrow">' + t("Study") + '</span><h1>' + esc(sess.where || "") + "</h1></div>" +
@@ -47759,7 +47895,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       setupWhiteboard({ fixed: true });
       showWBTools();
       mountDrawCard(cardRoot, c);   // a draw card puts the pen down and pins the marker to its pad
-      showAdminEditBtn(worldDateSource(id));
+      showAdminEditBtn(derivativeSource(id));
       showOwnEditBtn(id);   // …and an author's way from a card of their own to its editor
       // read-aloud: mute toggle (persisted — stays muted for future cards/decks until unmuted) + the Question play control
       const muteBtn = cardRoot.querySelector("#ttsMute");
@@ -47772,7 +47908,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         muteBtn.setAttribute("aria-label", S.settings.ttsMuted ? "Unmute read-aloud" : "Mute read-aloud");
       });
       wireTTS(cardRoot, c);
-      if (ttsActive()) ttsSay(ttsPartsFor("question", c));   // the slow male voice reads the question ("blank" for the ____)
       root.querySelector("#exit").addEventListener("click", () =>
         route("home")
       );
@@ -47793,7 +47928,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function refillAfterSuspend(oldId) {
         if (isSeen(oldId)) return;                       // a card already studied: the new-card count is untouched
         const inQ = new Set(queue), avail = availableCardIdSet();
-        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(worldDateSource(x)));
+        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(derivativeSource(x)));
         let rep = null;
         if (params.scope.type === "review") {
           const entries = activeEntryIds();
@@ -47887,7 +48022,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
         const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
         if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
-        if (!c.dateSource) {
+        if (!c.derivativeSource) {
           if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
           if (typedVals.length) noteConfusion(id, typedVals);
         }
@@ -47896,7 +48031,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         cardFlagReveal(cardRoot, c);  // …and a flag may now be credited and enlarged (see cardFlagReveal)
         cardDrawReveal(cardRoot, c);  // …and a draw card's flag EXISTS for the first time (see cardDrawReveal)
         const inner = root.querySelector("#revealInner");
-        const back = c.dateSource || c;
+        const back = c.derivativeSource || c;
         inner.innerHTML = buildBack(c);
         /* WHAT THEY WROTE, PUT BESIDE THE ANSWER (see deckRecall). It goes at the TOP of the reveal, above
            the answer box, so the comparison is one glance rather than a scroll; the box it was typed into
@@ -47992,11 +48127,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
-        // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
-        if (ttsActive()) {
-          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", back, inner));
-          ttsSay(seq);
-        }
+        if (fromReader) ttsAutoRead("answer", c, inner);
 
         /* In a cram the intervals would be a promise the grade does not keep — nothing is scheduled — so each
            button says what it does to THIS run instead (see startCram). */
@@ -48083,7 +48214,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               : "Its other " + res.buried + " cards are put off until tomorrow.");
           }
         }
-        queue = updateWorldDateQueue(queue, params.scope, id, wasLearned);
+        queue = updateDerivativeQueue(queue, params.scope, id, wasLearned);
         studyRevealId = null;   // moving on: the next card (or a requeued step) opens at its question, unrevealed
         qIdx = null;            // …and picks a phrasing of its own rather than inheriting this card's
         // …and the time box, asked HERE rather than on a tick, so a session never closes mid-answer
@@ -48169,6 +48300,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // its source list stay visible in the new language rather than snapping back to the question — and the
       // same line is what brings a reloaded session back to a card that was already revealed
       if (studyRevealId === id) showAnswer();
+      else ttsAutoRead("question", c, cardRoot);
     }
 
     // Read the subject afresh at completion. A card counts once, but every
@@ -48535,7 +48667,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       input.className = "blank-input";
       input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false;
       input.setAttribute("autocorrect", "off");
-      input.setAttribute("aria-label", qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
+      input.setAttribute("aria-label", qEl.querySelector(".fact-term") ? "Type the missing fact" :
+        qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
       const sizer = document.createElement("span");
       sizer.className = "blank-sizer";
       sizer.setAttribute("aria-hidden", "true");
@@ -48579,7 +48712,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (qEl.querySelector(".date-term")) {
         out.classList.add("choice-answer");
         if (typed.trim()) {
-          if (worldDateKey(typed) === worldDateKey(ans)) out.classList.add("ch-ok");
+          const key = qEl.querySelector(".fact-term") ? factKey : worldDateKey;
+          if (key(typed) === key(ans)) out.classList.add("ch-ok");
           else {
             const wrong = document.createElement("del");
             wrong.className = "ch-bad";
@@ -48631,7 +48765,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   };
   const cardAnswerNorm = (c) => normAnswer(c && (c.answerText || c.answer || ""));
   function answerNear(typedVal, c) {
-    if (c?.dateSource) return worldDateKey(typedVal) === worldDateKey(c.answer);
+    if (c?.derivative?.kind) return factKey(typedVal) === factKey(spellText(c.answer, spellSystem() === "en-US"));
+    if (c?.derivative) return worldDateKey(typedVal) === worldDateKey(c.answer);
     const a = normAnswer(typedVal); if (!a) return false;
     const b = cardAnswerNorm(c); if (!b) return false;
     return a === b || (b.length >= 6 && nearMiss(a, b));
@@ -49010,6 +49145,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       a.href = m[0]; a.textContent = m[0];
       a.target = "_blank"; a.rel = "noopener noreferrer";
       return a;
+    }, true);
+    // Mark editorial expansions in quoted titles. Keep the original citations and URLs intact.
+    replaceInSrcText(li, /\b(\d+(?:\.\d+)?)\s*([bgmk]ya)\b/gi, ([, n, unit]) => {
+      const scale = DEEP_MAG[unit.toLowerCase()];
+      return document.createTextNode(scale === 1e3 ? "[" + yearsAgo(Math.round(+n * scale)) + "]"
+        : n + (scale === 1e6 ? " [million years ago]" : " [billion years ago]"));
     }, true);
     replaceInSrcText(li, SRC_ACCESS_RX, (m) => {
       const meta = SRC_ACCESS[m[1]];
@@ -49963,30 +50104,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return cardDrawSpec(c) ? q + cardDrawHTML() : q;
   }
 
-  /* ---------- the figures box (Aug 2026, with map cards) ----------
-     `facts: [[label, value], …]` — the numbers worth having beside the answer term: a state's capital, its
-     population, its area, when it joined the Union. It sits under the date line, inside the answer block.
-
-     IT IS NOT THE DATE LINE, and reusing that field was tried and is wrong twice over: `isDateList` holds
-     it to four rows and demands a number in every labelled one, so "Capital · Sacramento" cannot go in it
-     at all — and a date line is dates, which is a different question from figures. So the two are separate
-     and both render: dates in `.dt`, figures here.
-
-     The values are PLAIN TEXT and escaped. Nothing in a figures box wants markup, and escaping is what
-     lets the box be filled from a statistical source without thinking about it. Metric first with the
-     imperial in brackets, like all Folio prose — `unitizeTree` walks these text nodes with the rest, so a
-     reader who has chosen imperial gets it here too, free. */
-  const CARD_FACTS_MAX = 8;
+  // The authored figures feed derivative questions and the artwork
+  // answer fields. No display limit should drop a question.
   function cardFacts(c) {
     const f = c && c.facts;
     if (!Array.isArray(f)) return [];
-    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim()).slice(0, CARD_FACTS_MAX);
-  }
-  function cardFactsHTML(c) {
-    const rows = cardFacts(c);
-    if (!rows.length) return "";
-    return '<div class="card-facts">' + rows.map((r) =>
-      '<div class="cf-tile"><span class="cf-k">' + esc(r[0]) + '</span><span class="cf-v">' + esc(r[1]) + "</span></div>").join("") + "</div>";
+    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim());
   }
 
   /* ---------- ARTWORK CARDS: the picture is the whole question (Sep 2026, on request) ----------
@@ -49997,10 +50120,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the card, its own metadata held back, and typed answers graded separately. See
      docs/art-card-plan.md, which specifies it in full.
 
-     THE ASKED FIELDS ARE THREE, AND WHERE THE WORK IS NOW IS THE FOURTH THING THE CARD SAYS RATHER THAN
-     ASKS — "remove the 'where is it now' from the question but ensure it's mentioned on the answer side"
-     (Sep 2026, on request). It is still required of every card and still printed, in the figures grid on
-     the reveal; what it no longer has is a box to type it into. See ART_FIELDS.
+     The artwork itself asks for title, artist and date. Location and
+     other recorded facts are available as derivative questions.
 
      `artwork: true` says THE PICTURE IS THIS CARD'S OWN SUBJECT, which is the whole of what the flag
      means and is why it is a flag rather than an inference from `image`: an ordinary card's picture
@@ -50048,17 +50169,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      would go on accepting the Louvre, and nothing on the page could say so. Derived, the grid and the
      grading are arithmetically incapable of disagreeing.
 
-     WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED (Sep 2026, on request). It was the fourth field and is
-     now none: `location` is still derived here, still REQUIRED by `add-card.js`, and still printed on
-     the answer side by `cardFactsHTML` — which reads `facts` directly, so the row a reader sees is the
-     row this function is matching. What changed is only that there is no longer a box to type it into.
-     So it stays out of `ART_FIELDS` and nothing else moves; asking for it again is one line back.
-
      WHAT MAKES READING THE GRID SAFE IS THAT THE LABELS ARE DECLARED AND CHECKED. Reading a row out of a
      free-text grid by matching its label is brittle exactly where the label is a matter of taste, so the
      accepted labels are these two tables and nothing else, and `add-card.js` REFUSES an artwork card
      whose grid has no row matching each — so a card cannot ship with an unaskable Artist or an unstated
-     location and look perfectly finished. Extra rows (Medium, Size) are furniture and are not asked for.
+     location and look perfectly finished. Extra rows (Medium, Size) are practised separately.
 
      THE DATE COMES OFF THE DATE LINE, which is the field that already carries it AND that `cardStartYear`
      reads to file the card in the collection's chronological running order. A `Date` row in the grid
@@ -51966,16 +52081,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return o ? Object.assign({}, r, { nums: o.filter((x) => x >= 1 && x <= n), how: "set" }) : r;
     });
   }
-  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
-  function dateLineCitedHTML(c) {
-    const html = String((c && c.answerDate) || "");
-    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
-    const cites = dateLineRowCites(c, html);
-    let i = 0;
-    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
-      const r = cites[i++];
-      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
-    });
+  // Keep the tested fact's own source links on the derivative answer.
+  // Figures and design clues have no date-line citations.
+  function derivativeCitesHTML(c, question) {
+    if (question?.citeIndex == null) return "";
+    const row = dateLineRowCites(c, c.answerDate)[question.citeIndex];
+    return row ? row.nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("") : "";
   }
   /* ---------- END DATE LINE CITATIONS ---------- */
   /* The card's KIND for the answer box's ledger: the first tag where it is a kind, or the second where it narrows
@@ -52004,9 +52115,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
   }
   function buildBack(c) {
-    // Date questions own the answer heading. The source still owns the data, notes and background.
-    const dateAnswer = c.dateSource ? c.answer : "", sourceDate = c.sourceDate;
-    c = cardFillExtra(c.dateSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
+    // Derivative questions keep the original notes, citations and background.
+    const question = c.derivative, derivativeAnswer = question ? c.answer : "";
+    c = cardFillExtra(c.derivativeSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
     // a community card can carry citations and the fold is not the template's to reinvent
     const typed = cardTypeSideHTML(c, "back");
@@ -52017,55 +52128,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
-      /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
-         header over the figures). The right of the box was empty on most cards, so it becomes the number
-         section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
-         see answerKindOf). A card with no data section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
-         owns the right, and the date line stays under its term. */
-      const factsHTML = cardFactsHTML(c);
-      const kind = answerKindOf(c);
-      const dataRow = '<div class="av-row">' + dateLineCitedHTML(c) + "</div>";
-      const details = dateAnswer ? worldDateDetails(dataRow, sourceDate || dateAnswer) : dataRow;
-      const dated = dateAnswer ? !!details : !!String(c.answerDate || "").trim();
-      /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
-         the date line's alone, so a card with none has no panel and its term takes the whole box. */
-      const ledger = !factsHTML && dated;
-      /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
-         request), whether or not the card has a data section. */
-      const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+      // Keep the source data in the catalogue and editor. Both the
+      // original and derivative cards reveal just the answer being studied.
+      const kind = !question && answerKindOf(c);
+      const kindHTML = kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
       const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
-      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
+      html += '<div class="answer"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
-      const flagHTML = dateAnswer ? "" : answerFlagHTML(c);
+      const flagHTML = question && derivativeCollection(c.id)?.id !== "flags" ? "" : answerFlagHTML(c);
       /* …EXCEPT WHERE THE LOWER-CASE FIRST LETTER IS THE TERM ITSELF (Sep 2026, with the pH card).
          The ::first-letter rule above renders `pH` as `PH`, which is not a capitalised term but a
          different string — the p is what the name means. The test is the SHAPE rather than a new card
          field: a lower-case letter followed immediately by a capital is `pH`, `mRNA`, `tRNA`, `iPSC`,
          and no ordinary word, so it says all this class has to say. */
-      const noCap = dateAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
+      const noCap = derivativeAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
       /* The Chinese name's translate icon follows the term (see answerNameHTML), so a card that has one
          gets the `.av-term` row too, flag or not. A card with neither keeps its byte-identical markup. */
-      const cnHTML = dateAnswer ? "" : answerNameHTML(c);
-      const termHTML = dateAnswer ? esc(dateAnswer) : workAnswerHTML(c);
+      const cnHTML = derivativeAnswer ? "" : answerNameHTML(c);
+      const termHTML = derivativeAnswer ? esc(derivativeAnswer) : workAnswerHTML(c);
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + termHTML + "</span>");
-      if (!ledger) html += details;
-      html += "</div>";
-      // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
-      // the study card's header row now — see critPipsHTML)
-      html += "</div>";
-      /* The figures sit BESIDE the answer, not under it (Aug 2026, on request) — a sibling of .answer-main
-         inside the coloured box, which is the slot `.answer-tr` already occupies on a Chinese card. That is
-         what lets them be a GRID: given the whole right-hand side they pair up two to a row, where under
-         the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
-         They cannot be inside .answer-av and be on the right of it. */
-      if (ledger) {
-        html += '<div class="ans-side">' + details + "</div>";
-      }
-      html += factsHTML;
-      html += "</div>";
+      html += derivativeCitesHTML(c, question) + "</div></div></div>";
     }
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
@@ -52080,7 +52165,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
     const hasVid = !hasImg && !!(c.video && c.video.src && videoSource(c.video.src));
-    if (c.abstract || hasImg || hasVid) {
+    const exampleHTML = cardExampleHTML(c);
+    if (c.abstract || hasImg || hasVid || exampleHTML) {
       const bgCol = !!S.settings.bgCollapsed;
       html +=
         '<button class="bg-head" type="button" aria-expanded="' + (bgCol ? "false" : "true") + '" aria-label="Show or hide background">' +
@@ -52116,12 +52202,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           html += '<p class="abstract">' + ab + "</p>" + qh;
         }
       }
-      html += "</div></div>";
+      html += exampleHTML + "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     // Keep the causal links immediately above the Atlas and the timeline immediately below it.
-    // All four sections are optional and stay visible with the Background closed.
-    html += cardExampleHTML(c);
+    // All three sections are optional and stay visible with the Background closed.
     html += cardLeadsToHTML(c);
     html += cardLocatorHTML(c);
     html += cardTimelineHTML(c);
@@ -52784,6 +52869,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      "language" tag (also used for scripts and literature). Branches name the relationship where
      we show periods, registers or dialects alongside genetic groupings. Leaves are examples. */
   const LANGUAGE_TREES = [
+    { subjects: ["Gaulish language"], root: "Indo-European › Celtic", branches: {
+      "Continental Celtic": ["Gaulish"],
+      "Insular Celtic": ["Irish", "Welsh", "Breton"]
+    } },
+    { subjects: ["Sumerian language"], root: "Language isolate", branches: {
+      Sumerian: "No family relationship with another known language has been established."
+    }},
+    { subjects: ["Akkadian"], root: "Afroasiatic › Semitic › East Semitic", branches: {
+      Akkadian: ["Assyrian", "Babylonian"]
+    }},
     { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
       "Latino-Faliscan": {
         Latin: {
@@ -52855,7 +52950,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Braj Bhasha": null, "Kannauji": null },
       "Other Indo-Aryan languages": ["Marathi", "Punjabi", "Bengali"]
     }},
-    { subjects: ["Persian language in the Indian subcontinent"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
+    { subjects: ["Persian language in the Indian subcontinent", "Old Persian"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
       Persian: { "Historical stages": ["Old Persian", "Middle Persian", "New Persian"],
         "Modern varieties": ["Iranian Persian", "Dari", "Tajik"] },
       "Other Iranian languages": ["Kurdish", "Pashto"]
@@ -52913,6 +53008,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Proto-Indo-European": "Reconstructed ancestor of the Indo-European languages, known through comparisons of their words and grammar.",
     Anatolian: "Extinct branch of Indo-European that includes Hittite and Luwian, recorded in ancient Anatolia.",
     Tocharian: "Extinct Indo-European branch known chiefly from texts in Tocharian A and B in the Tarim Basin.",
+  });
+  languageGlosses("Gaulish_language", ["Gaulish"], {
+    "Continental Celtic": "Group of ancient Celtic languages spoken on the European mainland, including Gaulish.",
+    "Insular Celtic": "Group of Celtic languages from Britain and Ireland, including Breton, which speakers from Britain brought to Brittany.",
+    Breton: "Brittonic Celtic language spoken in Brittany in north-western France, closely related to Cornish and Welsh.",
   });
   languageGlosses("Latin", ["Latin"], {
     "Latino-Faliscan": "Italic group comprising Latin and its close relative Faliscan.",
@@ -53008,6 +53108,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Northwest Semitic": "Group of Semitic languages of the ancient Levant that includes Aramaic and the Canaanite languages.",
     Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
     Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
+  });
+  languageGlosses("Language_isolate", ["Language isolate"]);
+  languageGlosses("Sumerian_language", ["Sumerian"]);
+  languageGlosses("Akkadian_language", ["Akkadian"], {
+    "East Semitic": "Branch of the Semitic language family that includes Akkadian.",
+    Assyrian: "The northern dialect of Akkadian, used in the cities of Assyria.",
+    Babylonian: "The southern dialect of Akkadian, used in the cities of Babylonia."
   });
   languageGlosses("Aramaic", ["Aramaic"], {
     "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
@@ -53145,7 +53252,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const subject = (c.answerText || "").trim();
     const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
     if (!tree || isCommunityCard(c.id)) return "";
-    const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
+    const focus = (subject === "Old Persian" ? subject : tree.focus || subject.replace(/ language$/, "")).toLowerCase();
     function name(s) {
       const term = LANGUAGE_GLOSSES.get(s);
       const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
@@ -53235,50 +53342,186 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
   }
   document.addEventListener("click", langPromoClick);
-  // Every curated card has a table. For a card without an authored breakdown, compare
-  // neighbours in its own deck. Read their live data rows so edits never go stale.
-  function cardComparisonHTML(c) {
-    if (!c || !c.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
-    const ids = new Set(cardLeaves(c.id).flatMap((leaf) => leaf.cardIds || []));
-    if (ids.size < 3) relatedCards(c.id, 4).forEach((r) => ids.add(r.id));
-    const peers = Array.from(ids, cardById).filter((o) => o && o.id !== c.id);
-    const text = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
-    const name = (o) => text(o.answerText || o.answer);
-    const bg = text(c.abstract).toLowerCase();
-    const ranked = peers.map((o) => {
-      const term = name(o).toLowerCase();
-      const mentioned = term.length >= 4 && bg.includes(term);
-      return { o, score: cardKinship(c, o) + (mentioned ? 10 : 0), distance: Math.abs(c.num - o.num) };
-    }).sort((a, b) => b.score - a.score || a.distance - b.distance);
-    const group = [c, ...ranked.slice(0, 3).map((r) => r.o)];
-    const entries = group.map((o) => {
-      const rows = dateLineRows(o).filter((r) => r.label);
-      if (!rows.length && Array.isArray(o.facts)) {
-        for (const f of o.facts) if (Array.isArray(f)) rows.push({ label: f[0], value: f[1] });
-      }
-      return rows;
-    });
-    const shared = entries[0].filter((r) => entries.every((rows) => rows.some((v) => v.label === r.label))).slice(0, 2);
-    const cell = (r) => '<b>' + esc(text(r.label)) + '</b><br>' + esc(text(r.value));
-    const byTerm = group.length > 1;
-    const heads = byTerm ? ["Term", ...(shared.length === 2 ? shared.map((r) => r.label) : ["Key facts"])] : ["Feature", "Detail"];
-    const body = byTerm ? group.map((o, i) => {
-      const title = i ? '<button type="button" class="compare-link" data-kin="' + esc(o.id) + '">' + esc(name(o)) + '</button>' : esc(name(o));
-      const rows = entries[i];
-      const facts = shared.length === 2 ? shared.map((r) => esc(text(rows.find((v) => v.label === r.label).value)))
-        : [rows.length ? rows.slice(0, 2).map(cell).join("<br>") : esc(text(o.category || (o.tags || []).join(", ")))];
-      return '<tr><th scope="row">' + title + '</th><td>' + facts.join("</td><td>") + '</td></tr>';
-    }).join("") : entries[0].map((r) => '<tr><th scope="row">' + esc(text(r.label)) + '</th><td>' + esc(text(r.value)) + '</td></tr>').join("");
-    if (!body) return "";
-    return '<div class="card-example card-compare"><span class="label">' + (byTerm ? "Compare related terms" : "Key facts") +
-      '</span><div class="ex-scroll"><table class="ex-table"><thead><tr>' +
-      heads.map((h) => '<th scope="col">' + esc(text(h)) + '</th>').join("") + '</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+  // A chronology belongs to one card. Keep a complete claim and its footnotes
+  // together, including qualifications and competing dates in the same sentence.
+  function historyDate(text) {
+    for (const match of text.matchAll(WORLD_DATE_RX)) {
+      let raw = match[0];
+      const before = text.slice(0, match.index), after = text.slice(match.index + raw.length);
+      // The practice matcher also sees prose here. A measurement, catalogue
+      // number or fraction of a larger figure is not a historical milestone.
+      if (/\b(?:NGC|IC|BD|HD|Kepler|Messier|ISO|Route|Highway|Flight|Catalogue|number|model|Series|Form|Act No\.|Resolution|Order|Code|Pulsar|J|Article)[- ]$/i.test(before)
+        || /\d[.,:]$/.test(before) || /^(?:[.,]\d|%|\s*(?:km|kg|miles?|metres?|feet|kilometres?|light[- ]years?|tonnes?|people|men|soldiers|ships|years?|million|billion|times|degrees|square|hectares)\b)/i.test(after)) continue;
+      // If an era is shared across two periods, take it from the second.
+      // An unqualified prehistoric millennium cannot be sorted as a future year.
+      if (raw.endsWith("millennium") && /^ and [^.]{0,50}millennium BCE/.test(after)) raw += " BCE";
+      const era = /\bBCE\b/.test(raw);
+      const century = /^\D*?(\d{1,2})(?:st|nd|rd|th).*?\b(centur\w+|millennium)/.exec(raw);
+      const factor = century && century[2] === "millennium" ? 1000 : 100;
+      const years = cardYears({ answerDate: raw.replace(/(\d)s\b/g, "$1").replace(/\b(and|or|to)\b/g, "–") });
+      const year = century ? (era ? -Number(century[1]) : Number(century[1]) - 1) * factor
+        : years.length ? years[0] : null;
+      if (!Number.isFinite(year) || year > new Date().getFullYear()) continue;
+      const calendarYear = year + (/years? ago$/.test(raw) ? new Date().getFullYear() : /BP$/.test(raw) ? 1950 : 0);
+      const month = TL_MONTHS.indexOf(raw.match(/[A-Z][a-z]+(?= \d)/)?.[0]) + 1;
+      const day = month ? Number(/^(\d{1,2})[ –—-]/.exec(raw)?.[1] || 0) : 0;
+      const qualifier = before.match(/\b(about|around|roughly|approximately|at least|more than|nearly|before|after|by|until|since) $/i);
+      const date = (qualifier ? qualifier[0] : "") + raw;
+      return { date: date.startsWith("c. ") ? date : date[0].toUpperCase() + date.slice(1), year, order: calendarYear * 10000 + month * 100 + day };
+    }
+    return null;
   }
+
+  function cardHistoryRows(c) {
+    const plain = s => s.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
+    const sources = cardSources(c);
+    const claims = [];
+    for (const [, body, marks] of (c.abstract || "").matchAll(/([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g)) {
+      const text = plain(body);
+      const nums = Array.from(marks.matchAll(/data-fn="(\d+)"/g), m => +m[1]).filter(n => n > 0 && n <= sources.length);
+      if (!text || !nums.length) continue;
+      // A footnote may be attached to a clause in the middle of a sentence.
+      const prev = claims.at(-1);
+      if (prev && /^[,;:]|^[a-z]/.test(text)) {
+        prev.text += (/^[,;:]/.test(text) ? "" : " ") + text;
+        prev.nums = [...new Set([...prev.nums, ...nums])];
+        if (!prev.date) Object.assign(prev, historyDate(text));
+      } else claims.push({ text, nums, ...historyDate(text) });
+    }
+    const rows = claims.filter(r => r.date);
+    // Keep distinct full dates in the same year. Prefer the actual event
+    // over a bare year and an abbreviated label from the data section.
+    if (rows.length < 5 && c.answerDate) {
+      for (const r of dateLineRowCites(c, c.answerDate)) {
+        if (!r.nums.length) continue;
+        const value = plain(r.value), label = plain(r.label), when = historyDate(value);
+        if (!when || rows.some(row => row.order === when.order || (row.year === when.year && when.order === when.year * 10000))) continue;
+        // A date line with an explicit era can identify an otherwise
+        // ambiguous short year in the cited account (e.g. "in 882").
+        const event = when.year > 0 && when.year < 1000 && / CE$/.test(when.date) &&
+          claims.find(rec => !rec.date && rec.nums.some(n => r.nums.includes(n)) &&
+            new RegExp("\\b(?:in|by|of|from|until|after|before) " + when.year + "\\b").test(rec.text));
+        if (event) {
+          Object.assign(event, when);
+          rows.push(event);
+          continue;
+        }
+        if (/^(date|period|year|when|time|gregorian|julian)$/i.test(label)) {
+          // A full date often repeats the year of the opening sentence.
+          const same = rows.find(row => row.year === when.year && /^(?:\d+)(?: B?CE)?$/.test(row.date));
+          if (same && when.order !== same.order && !/[–—]/.test(when.date)) {
+            Object.assign(same, when, { nums: [...new Set([...same.nums, ...r.nums])] });
+          }
+          continue;
+        }
+        const rest = value.toLowerCase().startsWith(when.date.toLowerCase()) ? value.slice(when.date.length).replace(/^[, ]+/, "") : value;
+        if (label && !rows.some(row => row.year === when.year && row.date.includes(when.date))) {
+          rows.push({ ...when, text: label + (rest ? " — " + rest : ""), nums: r.nums });
+        }
+      }
+    }
+    const unique = rows.filter((row, i) => rows.findIndex(r => r.order === row.order) === i).sort((a, b) => a.order - b.order);
+    if (unique.length >= 2) {
+      // Cover the beginning, middle and end even on cards with many dates.
+      return unique.length <= 5 ? unique : [0, 1, 2, 3, 4].map(i => unique[Math.round(i * (unique.length - 1) / 4)]);
+    }
+    const stages = historyStages(claims, unique[0]);
+    if (stages.length >= 2) return stages;
+    const research = researchHistory(claims, sources);
+    if (!unique.length) return research.length > 1 ? research : stages;
+    // A single event can have a dated account, excavation or study much
+    // later. Explicitly identify it as a publication, keeping its citation.
+    const dated = unique[0];
+    const records = research.filter(r => r.order > Math.floor(dated.order / 10000) && r.text !== dated.text);
+    if (records.length) return [dated, ...records.slice(-2).map(r => ({ ...r, date: "Published in " + r.date }))];
+    return stages;
+  }
+  // Some subjects have only one calendar date, or none at all. Look for
+  // explicit stages in the account, without assigning an inferred year.
+  const HISTORY_STAGES = [
+    ["Background", /^(?:It|This|The \w+) followed |\b(?:in the run-up|in the years before|the year before|the previous year|on the eve of|sowed the seeds|set the stage|led up to|precursor|forerunner)\b/i],
+    ["Origins", /\b(?:origins?|originated|descended from|emerged from|began as|traced? (?:it )?back|grew out of|originally|at first|initially|inherited from|formed (?:in|when|as|from|by|out)|took shape|began in|was born|came into being|was established|was founded)\b/i],
+    ["Early evidence", /\b(?:earliest|oldest|first (?:known|recorded|appeared|attested|mentioned|evidence|traces|accounts?|examples?|written|described))\b/i],
+    ["Early accounts", /\b(?:Aristotle|Plato|Herodotus|Homer|Thucydides|ancient (?:Greeks|writers|sources|tradition|accounts)|early (?:texts|writers|records|sources))\b/],
+    ["Earlier views", /\b(?:once (?:believed|thought|held|regarded|supposed|considered|pictured)|long (?:believed|thought|held|assumed)|used to (?:think|believe)|formerly|traditional (?:account|view|explanation|interpretation))\b/i],
+    ["Fighting", /\b(?:attacked|ambushed|opened fire|struck the column|stormed the|assaulted|launched (?:an?|the) attack|counterattacked|chariots struck)\b/i],
+    ["The next day", /\bthe (?:next|following) day\b/i],
+    ["Outcome", /\b(?:surrendered|capitulated|forced to retreat|forced to withdraw|routed|was defeated|were defeated|freed the .*prisoners|signed (?:an? |the )?(?:peace|treaty)|accepted the terms|relief efforts defeated)\b/i],
+    ["Aftermath", /\b(?:aftermath|within (?:weeks|months|days|years)|resulted in|after the (?:war|battle|defeat)|as a result of the (?:war|battle|defeat))\b/i],
+    ["Development", /\b(?:evolved|became|changed|developed|grew into|changed from|gave rise to|gave way to|took over|spread (?:across|through|from)|gradually|expanded|introduced|was built|was adopted)\b/i],
+    ["Discovery", /\b(?:discovered|uncovered|excavated|identified as|first (?:detected|observed|found|seen|recognised)|came to light|was found)\b/i],
+    ["Later accounts", /\b(?:spoke|wrote|writing|recorded|related|recounted)\b.{0,50}\b(?:years|decades|centuries) later\b/i],
+    ["New evidence", /\b(?:(?:recent|newer|later) (?:work|research|studies|excavations?|evidence|study|finds|observations?|analysis|surveys?)|key evidence|that view has been given up)\b/i],
+    ["Later developments", /\b(?:later|afterwards|subsequently|eventually|over time|soon after|in the following|the next (?:morning|year)|replaced|declined|disappeared|came to an end|outlived)\b/i],
+    ["Legacy", /\b(?:legacy|remembered|commemorated|memorial|influenced|remained|survived|long after|preserved in|lasted until)\b/i],
+    ["Present day", /\b(?:today|now|nowadays|present-day|modern (?:research|scholars|historians|scientists|astronomers|studies|practice|understanding|usage)|at present|to this day)\b/i]
+  ];
+
+  function historyStages(claims, dated) {
+    const rows = new Map();
+    for (const claim of claims) {
+      if (claim.date) continue;
+      const stage = HISTORY_STAGES.findIndex(([, re]) => re.test(claim.text));
+      if (stage < 0 || rows.has(HISTORY_STAGES[stage][0])) continue;
+      const date = HISTORY_STAGES[stage][0];
+      rows.set(date, { ...claim, date, mode: "stage", order: stage });
+    }
+    const selected = [...rows.values()].sort((a, b) => a.order - b.order);
+    if (dated) {
+      const prior = selected.filter(r => r.date === "Background" || r.date === "Origins");
+      const later = selected.filter(r => !prior.includes(r));
+      return [...prior.slice(0, 1), dated, ...later.slice(0, 2)];
+    }
+    return selected.length > 4 ? [...selected.slice(0, 3), selected.at(-1)] : selected;
+  }
+
+  // Publication dates describe the record of research, not the age of a
+  // phenomenon. Use only a work cited for that exact point, never its URL,
+  // access date, page, or a year in its title.
+  function researchHistory(claims, sources) {
+    const rows = [];
+    sources.forEach((source, i) => {
+      const citation = source.split(/https?:|accessed/i)[0].replace(/“[^”]*”|"[^"]*"|<i>.*?<\/i>/g, "");
+      const year = citation.match(/(?:\(|, |\b(?:January|February|March|April|May|June|July|August|September|October|November|December) )((?:1[5-9]|20)\d\d)(?=\)|,|\.|$)/)?.[1];
+      if (!year || rows.some(r => r.date === year)) return;
+      const claim = claims.find(r => r.nums.includes(i + 1) && !rows.some(x => x.text === r.text));
+      if (!claim) return;
+      const title = source.match(/“([^”]+)”/)?.[1] || source.match(/<i>([^<]+)<\/i>/)?.[1];
+      const work = (title || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/[,.]$/, "");
+      const nums = [i + 1, ...claim.nums.filter(n => n !== i + 1)];
+      rows.push({ date: year, text: claim.text, work, nums, order: +year, mode: "research" });
+    });
+    return rows.sort((a, b) => a.order - b.order).slice(0, 4);
+  }
+
+  function cardHistoryHTML(c) {
+    if (!c?.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
+    const history = cardHistoryRows(c);
+    if (!history.length) return "";
+    const research = history.every(row => row.mode === "research");
+    return cardExampleSectionHTML({
+      label: research ? "History of research" : "History",
+      table: {
+        head: research ? ["Published", "What the source documents"] : ["Date or period", "Development"],
+        rows: history.map(({ date, text, nums, work }) => {
+          const title = work && work.length <= 120 && !/\b(?:[bmgk]ya)\b/i.test(work) ? "<i>" + work + "</i><br>" : "";
+          const marks = nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+          return [date, title + text + marks];
+        })
+      }
+    });
+  }
+
   function cardExampleHTML(c) {
     const ex = c && c.example;
-    if (!ex || typeof ex !== "object") return cardComparisonHTML(c);
+    if (!ex || typeof ex !== "object") return cardHistoryHTML(c);
+    if (ex.table?.rows?.length) return cardExampleSectionHTML(ex);
+    return (ex.intro ? cardExampleSectionHTML(ex) : "") + cardHistoryHTML(c);
+  }
+
+  function cardExampleSectionHTML(ex) {
     const t = ex.table && Array.isArray(ex.table.rows) ? ex.table : null;
-    if (!t && !ex.intro) return cardComparisonHTML(c);
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
@@ -53291,17 +53534,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
       /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
       .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
-    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
+    const history = (label === "History" || label === "History of research") && t?.head?.length === 2;
+    let h = '<div class="card-example' + (history ? ' card-history' : '') + '"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
-      h += '<div class="ex-scroll"><table class="ex-table">';
+      h += '<div class="ex-scroll"><table class="ex-table"' + (history ? ' aria-label="' + label + '"' : '') + '>';
       if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      const bodyCell = (x, i) => history && i === 0 ? '<th scope="row">' + cell(x) + '</th>' : "<td" + tv(x) + ">" + cell(x) + "</td>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map(bodyCell).join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
-    return h + "</div>" + (t && t.rows.length ? "" : cardComparisonHTML(c));
+    return h + "</div>";
   }
   /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
      main answer box and the background section, add an 'Overview' section. On the left side it should show one side
@@ -53831,8 +54076,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   /* A LOOK AT ANOTHER CARD WITHOUT LEAVING THIS SESSION. The causal strip has to lead somewhere, and the
      obvious somewhere — routing to a one-card study session — would END the session the reader is in and
-     spend that card's schedule on a click they meant as a glance. So it opens a sheet: the term, its
-     dates, its defining sentence, and a way to study it deliberately if that is what they wanted. */
+     spend that card's schedule on a click they meant as a glance. So it opens a sheet with the term,
+     its defining sentence, and a way to study it deliberately if that is what they wanted. */
   function openCardPeek(id) {
     const c0 = cardById(id);
     if (!c0) return;
@@ -53841,7 +54086,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const c = cardLocalized(c0);
     const term = c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "");
     deckSheet("Card", '<div class="dm-head"><span class="dm-title">' + esc(term) + "</span></div>" +
-      (c.answerDate ? '<div class="cp-dates">' + c.answerDate + "</div>" : "") +
       '<p class="cp-lead">' + cardFirstSentence(c) + "</p>" +
       '<div class="dm-actions"><button type="button" class="btn" data-act="study">Study this card</button>' +
       '<button type="button" class="btn ghost" data-act="close">Close</button></div>',
@@ -54377,7 +54621,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function mountCardBack(inner, c, opts) {
     if (!inner) return;
     const answerCard = c;
-    c = c.dateSource || c;
+    c = c.derivativeSource || c;
     opts = opts || {};
     openLinks(inner);
     /* the "nearby in this collection" rail — a PEEK rather than a route, because a card back is
@@ -60725,6 +60969,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'childish. Use BCE and CE, never BC or AD. Give measurements in metric first\n' +
 'with the imperial in brackets. Write numbers above twenty as numerals. Do\n' +
 'not use parentheses for asides.\n' +
+'Spell out prehistoric dates throughout the card. Write 4.5 billion years ago,\n' +
+'2.6 million years ago or 625.000 years ago.\n' +
 '\n' +
 'Do not invent anything. If you are unsure of a date, a name or a figure,\n' +
 'leave the claim out and tell me about it after the file.\n' +
@@ -60906,7 +61152,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
             ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography, Science or Philosophy collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
+            ${step(3, "Try to remember", "Write your answer, then reveal it. Press and hold a collection or deck on Home to change <b>Answer mode</b> or turn <b>Derivative questions</b> on or off.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
@@ -61212,7 +61458,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (tail ? tail[1] + '<span class="set-tail">' + tail[2] + " " + btn + "</span>" : short + (btn ? " " + btn : "")) + "</p>" +
         (more ? '<p class="set-extra" id="' + id + '" hidden>' + more + "</p>" : "") + (sub || "") + "</div>";
     };
-    const ttsRowsOn = () => ttsSupported() && S.settings.ttsButtons !== false;
+    const ttsRowsOn = () => ttsSupported() && (S.settings.ttsButtons !== false || S.settings.ttsAutoRead === true);
     // Chrome's Data Saver: lightMode() is on whatever the switch says, so the switch is drawn as the readout it is
     const browserSaver = !!(navigator.connection && navigator.connection.saveData === true);
     const setHead = (accent, svg, title) => `<div class="set-head" style="--msn-accent:${accent}"><span class="msn-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></span><h2>${title}</h2></div>`;
@@ -61250,7 +61496,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               is formatted poorly and has big empty spaces"). Auto-placement pairs cards by ROW, so a one-row card sat
               beside the ten-row Study card with ~1900px of nothing under it. Each column is its own stack, grouped so
               the two come out about level (Nov 2026, re-measured after the descriptions went behind "More"): Study
-              and Data on the left; Accessibility, Reading, Audio and Atlas on the right. On a phone the columns
+              with Data and Atlas on the left, Accessibility with Reading and Audio on the right. On a phone the columns
               simply stack in this order. See .settings / .set-col in styles.css. */""}
         <div class="set-col">
         <div class="set-card">
@@ -61374,6 +61620,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl set-ctl-line"><button class="btn ghost" id="export" type="button" aria-label="Export a backup file">Export</button><button class="btn ghost" id="importBtn" type="button" aria-label="Import\u2026 restore from a backup file">Import…</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
           </div>
         </div>
+        <div class="set-card">
+          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
+          <div class="set-row set-row-stack">
+            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
+            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
+            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
+          </div>
+        </div>
         </div>
         <div class="set-col">
         <div class="set-card">
@@ -61468,20 +61722,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${info("Sound effects", "Soft clicks and chimes for buttons, card reveals, grades and level-ups.")}
             <div class="ctl"><div class="switch ${S.settings.sfx !== false ? "on" : ""}" id="sw-sfx" role="switch" aria-label="Sound effects" tabindex="0" aria-checked="${S.settings.sfx !== false}"></div></div>
           </div>
-          ${/* READ ALOUD (Oct 2026, on request). The play triangles beside Question, Answer and Background on history,
-                science and special cards — see ttsSectionOk. The voice list arrives asynchronously, so the select
-                is re-filled by `_ttsVoicesHook` rather than read once; it is never hidden on an empty list, which
-                is what the device reports before its voices load. */""}
-          ${/* THE VOICE AND THE SPEED BELONG TO THE SWITCH (Nov 2026, out of the page audit): both rows are `.tts-dep`
-                and are in the page only while the buttons are on and the browser can speak — they stayed live with
-                the switch off, which is three controls for a feature that is not there. "Play sample" stands beside
-                the voice it plays, where it was a row of its own. */""}
+          ${/* Both reading modes use the same voice and speed. */""}
           <div class="set-row">
             ${ttsSupported()
               ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
+          ${ttsSupported() ? `<div class="set-row">
+            ${info("Read cards automatically", "Hear the question first, then the answer and Background on reveal.", "Folio reads the main answer term and the Background text, even when collapsed. It skips tables. Language decks keep their own audio settings.")}
+            <div class="ctl"><div class="switch ${S.settings.ttsAutoRead === true ? "on" : ""}" id="sw-tts-auto" role="switch" aria-label="Read cards automatically" tabindex="0" aria-checked="${S.settings.ttsAutoRead === true}"></div></div>
+          </div>` : ""}
           <div class="set-row set-row-stack tts-dep"${ttsRowsOn() ? "" : " hidden"}>
             <div class="info"><h3>Voice</h3><p id="ttsVoiceNote">Automatic picks the most natural English voice your device has.</p></div>
             <div class="ctl set-ctl-line"><select class="set-sel" id="ttsVoiceSel" aria-label="Read-aloud voice"></select><button type="button" class="btn ghost" id="ttsTry">Play sample</button></div>
@@ -61491,14 +61742,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><div class="fs-pick units-pick" id="ttsRatePick" role="group" aria-label="Reading speed">${
               [["slow", "Slow"], ["normal", "Normal"], ["fast", "Fast"]].map((r) => { const on = (TTS_RATES[S.settings.ttsRate] ? S.settings.ttsRate : "normal") === r[0]; return `<button type="button" data-ttsrate="${r[0]}" class="${on ? "on" : ""}" aria-pressed="${on}">${r[1]}</button>`; }).join("")
             }</div></div>
-          </div>
-        </div>
-        <div class="set-card">
-          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
-          <div class="set-row set-row-stack">
-            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
-            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
-            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
           </div>
         </div>
         </div>
@@ -61587,17 +61830,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     if (swSfx) { swSfx.addEventListener("click", toggleSfx); swSfx.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSfx(); } }); }
 
-    // read-aloud: the buttons switch, the voice list, the speed and a sample
-    const swTts = root.querySelector("#sw-tts");
-    const toggleTts = () => {
-      S.settings.ttsButtons = S.settings.ttsButtons === false;   // flip: false -> true, anything else -> false
-      save();
-      swTts.classList.toggle("on", S.settings.ttsButtons !== false);
-      swTts.setAttribute("aria-checked", String(S.settings.ttsButtons !== false));
-      if (S.settings.ttsButtons === false) ttsStop();
-      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !ttsRowsOn(); });   // the voice and the speed go with the switch
-    };
-    if (swTts) { swTts.addEventListener("click", toggleTts); swTts.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleTts(); } }); }
+    // The device can deliver its voice list asynchronously.
     const ttsSel = root.querySelector("#ttsVoiceSel");
     const fillTtsVoices = () => {
       if (!ttsSel || !ttsSel.isConnected) return;
@@ -61657,6 +61890,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.addEventListener("click", flip);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
     };
+    const updateTtsRows = () => {
+      const on = ttsRowsOn();
+      if (!on) ttsStop();
+      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !on; });
+    };
+    wireSwitch("#sw-tts", () => S.settings.ttsButtons !== false, (v) => { S.settings.ttsButtons = v; updateTtsRows(); });
+    wireSwitch("#sw-tts-auto", () => S.settings.ttsAutoRead === true, (v) => { S.settings.ttsAutoRead = v; updateTtsRows(); });
     wireSwitch("#sw-anim", () => S.settings.animations !== false, (v) => { S.settings.animations = v; });
     wireSwitch("#sw-contrast", () => !!S.settings.contrast, (v) => { S.settings.contrast = v; });
     /* Load balancing. It goes through the same wireSwitch as the two above — the extra call is
@@ -63728,8 +63968,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { syncSrc: syncSrc, renderMediaSlot: renderMediaSlot, focusField: focusField };
   }
 
+  // The saved value is expanded immediately. Wait for blur to update the visible
+  // field so writing "625 kya" in the middle of a sentence never moves the caret.
+  function wireAdminAges(host) {
+    const fields = ".ces-field, #cesAnswerText, #cesSrcTa, #adminGlossField, #adminGlossTitle, #adminGlossDates, [data-src-for=glossdesc]";
+    const media = "[data-mediafield]:not([data-mediafield=src]), [data-gimgfield]:not([data-gimgfield=src]), [data-gvidfield]:not([data-gvidfield=src])";
+    host.querySelectorAll(fields + ", " + media).forEach(el => {
+      el.addEventListener("blur", () => {
+        const prop = el.dataset.rich ? "innerHTML" : "value";
+        const expanded = window.FolioCardLines.expandDeepTime(el[prop]);
+        if (expanded === el[prop]) return;
+        el[prop] = expanded;
+        el.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+    });
+  }
+  function adminMediaText(field, value) {
+    return field === "src" ? value : window.FolioCardLines.expandDeepTime(value);
+  }
   function adminRenderEditor() {
     const host = document.getElementById("adminEditor"); if (!host) return;
+    // Both editors autosave, including new cards and glossary terms that never go
+    // through the file-save endpoint. Load the shared age formatter before typing.
+    const tab = adminState.tab;
+    if (((tab === "cards" && adminState.card) || (tab === "glossary" && adminState.glossKey)) && !dataReady("cardLines")) {
+      host.innerHTML = '<div class="admin-editor-empty">Loading the editor…</div>';
+      ensureData("cardLines").then(ok => {
+        if (!host.isConnected || adminState.tab !== tab) return;
+        if (ok) adminRenderEditor();
+        else host.innerHTML = '<div class="admin-editor-empty">The editor could not be loaded. Please try again.</div>';
+      });
+      return;
+    }
     /* THE CARD'S HEAVY HALF HAS TO BE HERE BEFORE THE FORM IS DRAWN (see CARD_EXTRA_FIELDS).
        The editor's fields are populated FROM the card, so drawing it before the lazy half lands gives
        an empty background box and an empty citation list — and the editor saves on every keystroke,
@@ -63839,9 +64109,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (tagsI) tagsI.value = glossTags(k).join(", ");
       if (srcI) srcI.value = glossSources(k).join("\n");
       function renderPreview() {
-        const dates = (datesI ? datesI.value : ((window.GLOSSARY_DATES || {})[k] || "")).trim();
-        let desc = fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
-        pvTitle.textContent = (titleI ? titleI.value.trim() : ((window.GLOSSARY_TITLES || {})[k] || "")) || glossKeyTitle(k);
+        const dates = (window.GLOSSARY_DATES[k] || "").trim();
+        let desc = gEn ? window.GLOSSARY[k] : fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
+        pvTitle.textContent = glossTitle(k);
         pvDates.innerHTML = glossDatesHTML(dates); pvDates.style.display = dates ? "" : "none";
         renderGlossDesc(pvDesc, k, desc);
         setupTooltips(pvDesc);   // wire the linked terms so clicking one opens its own glossary popup
@@ -63872,14 +64142,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gImgGate = gImgPanel ? wireMediaSource({
         panel: gImgPanel, attr: "gimgfield", kind: "image",
         get: () => (window.GLOSSARY_IMAGES || {})[k],
-        set: (f, v) => setGlossImageEdit(k, f, v),
+        set: (f, v) => setGlossImageEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("image"); },
       }) : null;
       const gVidGate = gVidPanel ? wireMediaSource({
         panel: gVidPanel, attr: "gvidfield", kind: "video",
         get: () => (window.GLOSSARY_VIDEOS || {})[k],
-        set: (f, v) => setGlossVideoEdit(k, f, v),
+        set: (f, v) => setGlossVideoEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("video"); },
       }) : null;
@@ -63906,6 +64176,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       syncGImgMeta(); syncGVid();
       renderPreview();
       wireRichEditor(host);
+      if (gEn) wireAdminAges(host);
       if (rev) rev.addEventListener("click", () => { revertGloss(k); adminUpdateCount(); adminRenderEditor(); adminRenderList(); });
       const gdel = host.querySelector("#adminGlossDelete");
       if (gdel) gdel.addEventListener("click", () => {
@@ -63962,7 +64233,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const metaRow = isEnLang
       ? '<details class="admin-details"' + (matchMedia("(max-width: 960px)").matches ? "" : " open") + '><summary>Card details <span>Difficulty, dates and answer text</span></summary><div class="ces-meta">' +
           '<label class="ces-m"><span>id</span><input class="af-input af-readonly" type="text" value="' + esc(id) + '" readonly /></label>' +
-          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — overrides the date for ordering, e.g. 200 BCE, 618, 12 kya, 3.3 Mya, 2.5 million BCE, 780,000 years ago. Blank = automatic; type none for no year." /></label>' +
+          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — examples include 200 BCE, 618, 625.000 years ago, 3.3 million years ago and 4.5 billion years ago. Leave blank for automatic ordering or type none for no year." /></label>' +
           /* How obscure the ANSWER TERM is, 1–5 (see cardDifficulty). The select offers the five ratings and
              no "unrated" row: every curated card carries one, add-card.js refuses a new card without one,
              and an editor able to take it away would be a control whose only use is to drop a card out of
@@ -64034,9 +64305,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       getDateCites: isEnLang ? () => dateCitesOf(c) : null,
       setDateCites: isEnLang ? (v) => setCardDateCitesEdit(id, v) : null,
       getImage: () => c.image || null,
-      setImage: (f, v) => setCardImageEdit(id, f, v),
+      setImage: (f, v) => setCardImageEdit(id, f, adminMediaText(f, v)),
       getVideo: () => c.video || null,
-      setVideo: (f, v) => setCardVideoEdit(id, f, v),
+      setVideo: (f, v) => setCardVideoEdit(id, f, adminMediaText(f, v)),
       afterEdit: (f) => {
         adminFlashSaved(); adminUpdateCount();
         if (isEnLang && f === "answer") {
@@ -64051,6 +64322,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       afterImage: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
       afterVideo: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
     });
+    if (isEnLang) wireAdminAges(host);
     const chronoI = host.querySelector("#adminChrono");
     if (chronoI) {
       const ov = (ADMIN_EDITS.chrono && id in ADMIN_EDITS.chrono) ? ADMIN_EDITS.chrono[id] : null;
