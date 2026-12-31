@@ -25628,7 +25628,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ashoka_Chakra": "22 July 1947",
 "Faxian": "c. 337 – c. 418 or 422 CE",
 "Iron_pillar_of_Delhi": "c. 400 CE",
-"Kalidasa": "c. 4th – 5th century CE",
+"Kalidasa": "c. 400 CE",
 "Aryabhata": "born 476 CE",
 "Varāhamihira": "6th century CE",
 "Alchon_Huns": "c. 385–560 CE",
@@ -28218,7 +28218,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indo-Roman_trade_relations": "c. 30 BCE – 200 CE",
 "Gupta_coinage": "4th – 6th century CE",
 "Nalanda_mahavihara": "5th–13th century CE",
-"Puranas": "4th century BCE – c. 1000 CE"
+"Puranas": "4th century BCE – c. 1000 CE",
+"Shakuntala_(play)": "c. 400 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
