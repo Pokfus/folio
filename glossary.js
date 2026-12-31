@@ -28206,7 +28206,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Book_of_the_Later_Han": "written in the first half of the 5th century CE",
 "Yamatai_debate": "Argued for about 300 years",
 "Introduction_of_Buddhism_to_Japan": "538 or 552 CE",
-"Kabane": "5th century CE – 1872",
+"Kabane": "5th century CE – early 1870s",
 "Japanese_missions_to_Sui_China": "600 – 614 CE",
 "Tori_Busshi": "early 7th century CE (active)",
 "Japanese_missions_to_Tang_China": "630 – 838 CE",
