@@ -59162,17 +59162,11 @@
   },
   "ru-196": {
    "answer": "Moscow uprising of 1547",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Moscow Uprising",
-    "Moscow",
-    "Fire of Moscow (1547)",
-    "Tsardom of Russia",
-    "List of Russian monarchs"
-   ]
+   "title": "Fire of Moscow (1547)",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1547)",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-197": {
    "answer": "Chosen Council",

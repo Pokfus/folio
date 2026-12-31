@@ -23080,7 +23080,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chosen_Council": "late 1540s–1560",
 "Sudebnik_of_1550": "1550",
 "Stoglav": "1551",
-"Streltsy": "1550–1698",
+"Streltsy": "1550–1720s",
 "Spanish_Florida": "1565–1821",
 "Juan_Ponce_de_León": "died 1521",
 "Hernando_de_Soto": "died 1542",
