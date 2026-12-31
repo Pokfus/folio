@@ -25611,7 +25611,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kalinga_War": "c. 262 BCE",
 "Minor_Rock_Edicts": "c. 257 BCE",
 "Major_Rock_Edicts": "c. 257–256 BCE",
-"Mahavira": "c. 599–527 BCE",
+"Mahavira": "599–527 BCE, by tradition",
 "Hindush": "from c. 518 BCE",
 "Kanishka": "c. 127–150 CE",
 "Gautamiputra_Satakarni": "c. 106–130 CE",
