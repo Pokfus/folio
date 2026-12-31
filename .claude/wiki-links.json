@@ -58985,11 +58985,11 @@
   },
   "ru-174": {
    "answer": "Moscow Kremlin",
-   "title": "Kremlin",
-   "url": "https://en.wikipedia.org/wiki/Kremlin",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Moscow Kremlin"
+   "title": "Moscow Kremlin",
+   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-175": {
    "answer": "Dormition Cathedral",

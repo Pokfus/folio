@@ -23061,7 +23061,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ivan_III_of_Russia": "1440–1505",
 "Battle_of_Shelon": "14 July 1471",
 "Great_Stand_on_the_Ugra_River": "October – 11 November 1480",
-"Sudebnik_of_1497": "1497",
+"Sudebnik_of_1497": "September 1497",
 "Aristotele_Fioravanti": "c. 1415 – after 1485",
 "Joseph_Volotsky": "1439–1515",
 "Nilus_of_Sora": "c. 1433–1508",
@@ -28224,7 +28224,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Great_Horde": "mid-15th century – 1502",
 "Sophia_Palaiologina": "c. 1450 – 7 April 1503",
 "Sovereign_of_all_Russia": "by 1485",
-"Double-headed_eagle": "Bronze Age to today; on Moscow’s seal from 1497"
+"Double-headed_eagle": "Bronze Age to today; on Moscow’s seal from 1497",
+"Pomeshchik": "late 15th century – 1714",
+"Service_class_people": "from about 1480 to 1762",
+"Moscow_Kremlin": "1147 – present; brick walls 1485–1516",
+"Dormition_Cathedral,_Moscow": "1475–1479"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33322,10 +33326,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sovereign_of_all_Russia": ["sovereign of all Rus'","gosudar vseya Rusi"],
 "Double-headed_eagle": ["two-headed eagle"],
 "Marfa_Boretskaya": ["Marfa Posadnitsa","Martha the Posadnitsa"],
-"Sudebnik_of_1497": ["Sudebnik of Ivan III"],
-"Pomeshchik": ["pomestie","pomestye","pomeshchiks"],
-"Service_class_people": ["sluzhilye lyudi","Muscovite service class"],
-"Moscow_Kremlin": ["Kremlin","Kremlin of Moscow"],
+"Sudebnik_of_1497": ["Sudebnik of Ivan III","1497 Sudebnik","Code of 1497"],
+"Pomeshchik": ["pomestie","pomestye","pomeshchiks","pomeshchiki"],
+"Service_class_people": ["sluzhilye lyudi","Muscovite service class","service class"],
+"Moscow_Kremlin": ["Kremlin","Kremlin of Moscow","the Kremlin"],
 "Aristotele_Fioravanti": ["Aristotle Fioravanti"],
 "Muscovite–Lithuanian_Wars": ["Muscovite–Lithuanian wars","Lithuanian–Muscovite wars","Russo-Lithuanian wars"],
 "Meñli_I_Giray": ["Mengli Giray","Mengli I Giray","Mengli-Girey"],
@@ -41588,7 +41592,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "White-stone_Kremlin": ["white-stone Kremlin","White-stone Kremlin","stone Kremlin","white stone Kremlin"],
 "Battle_of_Kulikovo": ["Battle of Kulikovo Field","Kulikovo"],
 "Monastic_colonisation": ["monastic colonization","monastic colonisation of the Russian North"],
-"Mestnichestvo": ["mestnichestvo"]
+"Mestnichestvo": ["mestnichestvo"],
+"Dormition_Cathedral,_Moscow": ["Dormition Cathedral","Uspensky Cathedral","Assumption Cathedral","Cathedral of the Dormition"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48674,7 +48679,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yuri_Dolgorukiy": ["ruler","person","history","politics","russia","kyivan rus"],
 "Suzdal": ["place","city","history","architecture","geography","russia"],
 "Ivan_I_of_Moscow": ["ruler","person","history","politics","russia","moscow"],
-"Dormition_Cathedral,_Moscow": ["building","architecture","religion","history","russia","moscow"],
+"Dormition_Cathedral,_Moscow": ["building","architecture","religion","history","russia","muscovy","moscow"],
 "Alexander_I_of_Russia": ["ruler","person","history","politics","warfare","russia"],
 "Oblast": ["concept","politics","geography","russia","ukraine"],
 "Khan_(title)": ["title","history","politics","mongol empire","asia"],
@@ -50007,10 +50012,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sovereign_of_all_Russia": ["title","politics","history","russia","muscovy"],
 "Double-headed_eagle": ["object","art","politics","history","russia","muscovy","byzantium"],
 "Marfa_Boretskaya": ["person","politics","history","russia","novgorod"],
-"Sudebnik_of_1497": ["text","law","history","russia"],
-"Pomeshchik": ["institution","society","history","russia"],
-"Service_class_people": ["institution","society","history","russia"],
-"Moscow_Kremlin": ["building","architecture","history","russia","moscow"],
+"Sudebnik_of_1497": ["text","law","history","russia","muscovy"],
+"Pomeshchik": ["institution","society","history","russia","muscovy"],
+"Service_class_people": ["institution","society","history","russia","muscovy"],
+"Moscow_Kremlin": ["building","architecture","history","russia","muscovy","moscow"],
 "Aristotele_Fioravanti": ["person","architecture","history","italy","russia"],
 "Muscovite–Lithuanian_Wars": ["war","warfare","history","russia","lithuania"],
 "Meñli_I_Giray": ["ruler","history","politics","crimea"],
