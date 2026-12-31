@@ -62728,18 +62728,20 @@
    "status": "ok"
   },
   "ru-289": {
-   "answer": "Peter and Paul Fortress",
-   "title": "Peter and Paul Fortress",
-   "url": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "founding of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-290": {
-   "answer": "Vasilyevsky Island",
-   "title": "Vasilyevsky Island",
-   "url": "https://en.wikipedia.org/wiki/Vasilyevsky_Island",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "building of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-291": {
    "answer": "Imperial Russian Navy",

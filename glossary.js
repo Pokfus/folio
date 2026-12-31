@@ -19159,7 +19159,10 @@ window.GLOSSARY = {
 "Election_of_Michael_Romanov": "",
 "Enserfment_of_the_Russian_peasants": "",
 "Nikonian_reforms": "",
-"Peter's_seizure_of_power": ""
+"Peter's_seizure_of_power": "",
+"Founding_of_Saint_Petersburg": "",
+"Building_of_Saint_Petersburg": "",
+"Pruth_River_Campaign": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23610,17 +23613,17 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "German_Quarter": "1652–18th century",
 "Azov_campaigns_(1695–1696)": "1695–1696",
 "Grand_Embassy_of_Peter_the_Great": "1697–1698",
-"Streltsy_uprising": "1698",
-"Beard_tax": "1705–1760s",
+"Streltsy_uprising": "June 1698",
+"Beard_tax": "1705–1762",
 "Great_Northern_War": "1700–1721",
 "Charles_XII_of_Sweden": "1682–1718",
-"Battle_of_Narva_(1700)": "1700",
+"Battle_of_Narva_(1700)": "19 November 1700 (30 November New Style)",
 "Peter_and_Paul_Fortress": "1703",
-"Battle_of_Poltava": "1709",
+"Battle_of_Poltava": "27 June 1709",
 "Russo-Turkish_War_(1710–1713)": "1710–1713",
-"Treaty_of_Nystad": "1721",
+"Treaty_of_Nystad": "30 August 1721",
 "Table_of_Ranks": "1722–1917",
-"Governing_Senate": "1711",
+"Governing_Senate": "1711–1917",
 "Chud": "9th – 12th centuries CE",
 "Drevlians": "6th – 12th centuries CE",
 "Krivichs": "6th – 9th centuries CE",
@@ -24938,8 +24941,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Władysław_IV_Vasa": "1595 – 20 May 1648",
 "Kuzma_Minin": "d. 1616",
 "Truce_of_Deulino": "1 December 1618",
-"Imperial_Russian_Navy": "1696–1917",
-"Ivan_Mazepa": "1639–1709",
+"Imperial_Russian_Navy": "From 1696",
+"Ivan_Mazepa": "20 March 1639 – 21 September 1709",
 "Cabinet_of_the_United_States": "first meeting 1791",
 "Northern_and_Southern_States_period": "698 – 926 CE",
 "Onjo_of_Baekje": "d. 28 CE",
@@ -28350,7 +28353,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nikonian_reforms": "1653–1656",
 "Schism_of_the_Russian_Church": "1653–1667",
 "Old_Believers": "from the 1650s",
-"Peter's_seizure_of_power": "August–September 1689"
+"Peter's_seizure_of_power": "August–September 1689",
+"Founding_of_Saint_Petersburg": "16 May 1703 (27 May New Style)",
+"Building_of_Saint_Petersburg": "from 1703",
+"Pruth_River_Campaign": "Summer 1711",
+"Russian_Empire": "1721–1917",
+"Collegium_(ministry)": "1717–1802",
+"Most_Holy_Synod": "1721–1917"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34148,14 +34157,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cossacks": ["Cossack","kozak"],
 "German_Quarter": ["Nemetskaya sloboda","German suburb"],
 "Azov_campaigns_(1695–1696)": ["Azov campaigns"],
-"Grand_Embassy_of_Peter_the_Great": ["Grand Embassy","Great Embassy"],
-"Streltsy_uprising": ["Streltsy uprising of 1698","streltsy revolt of 1698"],
+"Grand_Embassy_of_Peter_the_Great": ["Grand Embassy"],
+"Streltsy_uprising": ["Streltsy uprising of 1698","Streltsy revolt"],
 "Charles_XII_of_Sweden": ["Charles XII"],
 "Battle_of_Narva_(1700)": ["Battle of Narva"],
 "Ivan_Mazepa": ["Mazepa","Mazeppa"],
 "Russo-Turkish_War_(1710–1713)": ["Pruth","Pruth campaign"],
-"Collegium_(ministry)": ["Petrine collegia"],
-"Most_Holy_Synod": ["Holy Governing Synod","Holy Synod"],
+"Collegium_(ministry)": ["Petrine collegia","Petrine colleges"],
+"Most_Holy_Synod": ["Holy Governing Synod","Holy Synod","Most Holy Governing Synod"],
 "Baltic_languages": ["Baltic language"],
 "Buzhans": ["Buzhane","Buzhanians"],
 "Central_Europe": ["central Europe"],
@@ -38208,7 +38217,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Marquis_de_Lafayette": ["Lafayette","Gilbert du Motier, Marquis de Lafayette"],
 "Mumbai": ["Bombay"],
 "Circus_Maximus": ["Circus"],
-"Treaty_of_Nystad": ["Nystad"],
+"Treaty_of_Nystad": ["Nystad","Peace of Nystad"],
 "On_the_Origin_of_Species": ["Origin of Species"],
 "Book_of_Deuteronomy": ["Deuteronomy"],
 "Book_of_Leviticus": ["Leviticus"],
@@ -41772,7 +41781,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Enserfment_of_the_Russian_peasants": ["enserfment of the peasants","enserfment in Russia"],
 "Nikonian_reforms": ["Nikon’s reforms","Reforms of Patriarch Nikon"],
 "Peter_the_Great": ["Peter I","Peter I of Russia","Tsar Peter"],
-"Peter's_seizure_of_power": ["Peter the Great's seizure of power","Overthrow of Sophia Alekseyevna"]
+"Peter's_seizure_of_power": ["Peter the Great's seizure of power","Overthrow of Sophia Alekseyevna"],
+"Founding_of_Saint_Petersburg": ["foundation of Saint Petersburg"],
+"Building_of_Saint_Petersburg": ["construction of Saint Petersburg"],
+"Imperial_Russian_Navy": ["Russian Imperial Navy"],
+"Pruth_River_Campaign": ["Pruth campaign","Prut campaign"],
+"Russian_Empire": ["Imperial Russia"],
+"Governing_Senate": ["Ruling Senate"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51304,12 +51319,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Truce_of_Andrusovo": ["event","politics","history","russia","poland","ukraine"],
 "Cossacks": ["people","warfare","history","russia","ukraine"],
 "German_Quarter": ["place","history","culture","russia","moscow"],
-"Azov_campaigns_(1695–1696)": ["war","warfare","history","russia","ottoman empire"],
-"Grand_Embassy_of_Peter_the_Great": ["event","diplomacy","history","russia"],
-"Streltsy_uprising": ["event","warfare","politics","history","russia"],
-"Beard_tax": ["practice","politics","history","russia"],
+"Azov_campaigns_(1695–1696)": ["war","warfare","russia","ottoman empire"],
+"Grand_Embassy_of_Peter_the_Great": ["event","diplomacy","russia","peter the great"],
+"Streltsy_uprising": ["event","rebellion","russia","military"],
+"Beard_tax": ["practice","politics","history","russia","taxation"],
 "Great_Northern_War": ["war","warfare","history","russia","sweden"],
-"Charles_XII_of_Sweden": ["ruler","warfare","history","sweden"],
+"Charles_XII_of_Sweden": ["person","ruler","monarch","history","sweden"],
 "Battle_of_Narva_(1700)": ["battle","warfare","history","russia","sweden"],
 "Peter_and_Paul_Fortress": ["building","architecture","history","russia","saint petersburg"],
 "Vasilyevsky_Island": ["place","architecture","history","russia","saint petersburg"],
@@ -51318,11 +51333,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ivan_Mazepa": ["person","politics","history","ukraine","cossacks"],
 "Russo-Turkish_War_(1710–1713)": ["war","russia","ottoman empire","18th century"],
 "Treaty_of_Nystad": ["event","diplomacy","history","russia","sweden"],
-"Russian_Empire": ["empire","politics","history","russia"],
+"Russian_Empire": ["empire","state","politics","history","russia"],
 "Table_of_Ranks": ["institution","politics","society","history","russia"],
-"Collegium_(ministry)": ["institution","politics","government","history"],
+"Collegium_(ministry)": ["institution","politics","government","history","russia"],
 "Governing_Senate": ["institution","politics","government","history","russia"],
-"Most_Holy_Synod": ["institution","religion","church","history","russia"],
+"Most_Holy_Synod": ["institution","religion","politics","history","russia"],
 "Baltic_languages": ["language","history","linguistics","culture","europe","lithuania","latvia"],
 "Buzhans": ["people","history","kievan rus","ukraine","europe"],
 "Central_Europe": ["place","region","geography","history","europe"],
@@ -61309,7 +61324,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"],
 "Enserfment_of_the_Russian_peasants": ["event","serfdom","law","history","russia"],
 "Nikonian_reforms": ["event","religion","church","history","russia"],
-"Peter's_seizure_of_power": ["event","history","politics","russia"]
+"Peter's_seizure_of_power": ["event","history","politics","russia"],
+"Founding_of_Saint_Petersburg": ["event","city","history","russia"],
+"Building_of_Saint_Petersburg": ["event","city","architecture","history","russia"],
+"Pruth_River_Campaign": ["war","warfare","history","russia","ottoman empire"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
