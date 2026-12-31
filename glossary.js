@@ -55915,7 +55915,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Old_Goa": ["city","history","portugal","goa","india"],
 "Afonso_de_Albuquerque": ["person","history","warfare","portugal","india"],
 "Cartaz": ["institution","trade","navigation","history","portugal"],
-"Portuguese_India": ["state","history","empire","portugal","goa"],
+"Portuguese_India": ["institution","history","empire","portugal","goa"],
 "Battle_of_Diu": ["battle","warfare","history","portugal","india"],
 "Daulat_Khan_Lodi": ["person","history","politics","punjab","india"],
 "Cai_Yong": ["person","literature","history","china","han dynasty"],
