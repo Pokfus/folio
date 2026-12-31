@@ -18894,7 +18894,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Punch-marked_coins": "c. 600–200 BCE",
 "Ptolemaic_coinage": "332–30 BCE (Ptolemaic period)",
 "Pillars_of_Ashoka": "3rd century BCE",
-"Order_of_the_Red_Banner_of_Labour": "From 1920",
+"Order_of_the_Red_Banner_of_Labour": "Russian republic 28 December 1920, USSR 7 September 1928",
 "Nanhai_One": "Probably sank in or shortly after 1183",
 "Shabaka_Stone": "c. 716–702 BCE",
 "Shabaka": "c. 716–702 BCE",
@@ -27326,7 +27326,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maunder_minimum": "c. 1645 – 1715",
 "Harvard_spectral_classification": "Cannon’s catalogue 1901",
 "Space_astrometry": "Launches 8 August 1989 and 19 December 2013",
-"Oort_cloud": "Oort’s proposal 1950",
+"Oort_cloud": "Oort’s paper 13 January 1950",
 "Pluto": "Discovered 18 February 1930",
 "Caryatid": "Delphi pair, c. 530 – 525 BCE",
 "Catasta": "In Roman poetry by the late 1st century BCE",
@@ -27904,7 +27904,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Navicert": "Introduced 11 March 1916, revived 1 December 1939",
 "Nazi_gold": "Second World War, 1939–1945",
 "Nickel": "First isolated in 1751",
-"Sliding_filament_theory": "Papers published 22 May 1954"
+"Sliding_filament_theory": "Papers published 22 May 1954",
+"Optical_microscope": "Early compound microscopes c. 1590–1600"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

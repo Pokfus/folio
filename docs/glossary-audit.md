@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2510 · ongoing.** 18,884 terms, 665 complete, 386 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2511 · ongoing.** 18,884 terms, 668 complete, 383 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
 
@@ -134,7 +134,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Oort cloud, Optical microscope and Order of the Red Banner of Labour. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Osnaburg, Osorkon Bust and Ostracon. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1526,3 +1526,7 @@ Of 18,884 entries, 662 are complete, 389 in research, 194 blocked and 17,639 scr
 **31 December 2026 · 1.2510 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Olympus Mons, Onion dome and Oolite.** The two Mars Express observations date to 21 January 2004 and 1 March 2021. The latter supplied the illustration. Distinguished relief above the plain from mean elevation. Replaced inaccessible sources on ru-850 with records for Moscow, Suzdal and Kizhi. Kept the winter church’s central group separate from the count of cupolas across the whole building. Checked the town and poet links. Relabelled the loose Bahamian grains and explained how they form oolite. Ten open glossary references. Tested desktop and phone readers, including the two paired cards.
 
 Of 18,884 entries, 665 are complete, 386 in research, 194 blocked and 17,639 screened only. Objects have 548 complete, 270 in research and 208 screened only. Restored 385 approvals with 512 reassessments left, including 126 blocked. Next in object-012 (26 complete, 13 in research and 1 screened only) are Oort cloud, Optical microscope and Order of the Red Banner of Labour.
+
+**31 December 2026 · 1.2511 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Oort cloud, Optical microscope and Order of the Red Banner of Labour.** Read the original Bulletin dated 13 January 1950. Table 1 covers 19 comets, ten in the first group. The date belongs to the paper. All four rows of astro-231 passed the reader and inference checks. Retained uncertainty about the first compound microscopes around 1590–1600. Separated the Russian republic’s award of 28 December 1920 from the Union decree of 7 September 1928. The statutory badge description matches the photograph. Checked both layouts and the secure source links. Fourteen open glossary references.
+
+Of 18,884 entries, 668 are complete, 383 in research, 194 blocked and 17,639 screened only. Objects have 551 complete, 267 in research and 208 screened only. Restored 388 approvals with 509 reassessments left, including 126 blocked. Next in object-012 (29 complete, 10 in research and 1 screened only) are Osnaburg, Osorkon Bust and Ostracon.
