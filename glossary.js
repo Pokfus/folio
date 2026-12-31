@@ -25655,11 +25655,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Krishna_I": "r. c. 756–774 CE",
 "Kailasa_Temple,_Ellora": "8th century CE",
 "Kavirajamarga": "c. 850 CE",
-"Mahmud_of_Ghazni": "971–1030",
-"Al-Biruni": "973–1048",
-"Muhammad_of_Ghor": "1144–1206",
-"Battle_of_Tarain": "1191–1192",
-"Ahom_kingdom": "1228–1826",
+"Mahmud_of_Ghazni": "971–1030 CE",
+"Al-Biruni": "973 – 1048, or after 1050",
+"Muhammad_of_Ghor": "Ruled 1173 – 1206",
+"Battle_of_Tarain": "1191 and 1192",
+"Ahom_kingdom": "1228 – 1826",
 "Elephanta_Caves": "c. 500–1000 CE",
 "Western_Chalukya_Empire": "973–c. 1189 CE",
 "Seuna_(Yadava)_dynasty": "c. 1187–1318 CE",
@@ -28252,7 +28252,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rajatarangini": "1148 – 1150 CE",
 "Sena_dynasty": "c. 1095 – 1245 CE",
 "Eastern_Ganga_dynasty": "c. 496 – 1435 CE",
-"Konark_Sun_Temple": "c. 1238 – 1264 CE"
+"Konark_Sun_Temple": "c. 1238 – 1264 CE",
+"Vikramashila": "c. 770 – 1200 CE",
+"Govinda_III": "793 – 814 CE",
+"Rajput": "by the 12th century CE",
+"Chahamanas_of_Shakambhari": "c. 7th century – 1194 CE",
+"Prithviraj_Chauhan": "1177 – 1192",
+"Indian_feudalism": "c. 300–1200 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37164,7 +37170,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hindu_temple": ["Hindu temple","Hindu temples","mandir"],
 "Brahmadeya": ["brahmadeya","brahmadeyas","Brahmadeya village"],
 "Kavirajamarga": ["Kavirajamarga","Kavirājamārga"],
-"Mahmud_of_Ghazni": ["Mahmud of Ghazni","Mahmud of Ghazna","Sultan Mahmud","Mahmud Ghaznavi"],
+"Mahmud_of_Ghazni": ["Mahmud of Ghazni","Mahmud of Ghazni","Sultan Mahmud","Mahmud Ghaznavi"],
 "Somnath_Temple": ["Somnath temple","Somnath Temple","Somanatha temple","Somanatha"],
 "Al-Biruni": ["Al-Biruni","al-Biruni","Alberuni","Biruni","Abu Rayhan al-Biruni"],
 "Muhammad_of_Ghor": ["Muhammad of Ghor","Muhammad Ghori","Shihab-ud-din Ghori","Mu'izz-ud-din Muhammad"],
