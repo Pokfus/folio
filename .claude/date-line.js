@@ -46,6 +46,9 @@ const LABEL_MAX = 16;      // "Way of life" was a category label; "Born" / "Name
 const VALUE_MAX = 64;
 const VALUE_MAX_WORDS = 10;
 
+// Count a spelled-out geological unit as one unit so two dated estimates still fit a row.
+const measureValue = (v) => v.replace(/(\d) (million|billion) years ago\b/g, "$1 $2");
+
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 // [label, value] rows -> the markup. A row with an EMPTY label is a continuation line under the value
@@ -63,8 +66,9 @@ function buildDateLine(id, rows, fail) {
     const value = String(row[1] == null ? "" : row[1]).trim();
     if (!value) fail(id + " row " + (i + 1) + ": the value is empty — drop the row, or pass [] for no date line at all");
     if (/[<>]/.test(label + value)) fail(id + " row " + (i + 1) + ": no markup in a date line — the writer builds the tags");
-    if (value.length > VALUE_MAX) fail(id + " row " + (i + 1) + ": the value is " + value.length + " characters — at most " + VALUE_MAX + ". A date line states dates, not what happened on them.");
-    if (value.split(/\s+/).length > VALUE_MAX_WORDS) fail(id + " row " + (i + 1) + ": the value runs to " + value.split(/\s+/).length + " words — at most " + VALUE_MAX_WORDS + ". The background is where the prose goes.");
+    const measured = measureValue(value);
+    if (measured.length > VALUE_MAX) fail(id + " row " + (i + 1) + ": the value is " + measured.length + " characters — at most " + VALUE_MAX + ". A date line states dates, not what happened on them.");
+    if (measured.split(/\s+/).length > VALUE_MAX_WORDS) fail(id + " row " + (i + 1) + ": the value runs to " + measured.split(/\s+/).length + " words — at most " + VALUE_MAX_WORDS + ". The background is where the prose goes.");
     // A trailing full stop after a WORD is a sentence; after an abbreviation it is spelling ("…Roberts
     // Jr.", "Washington, D.C."), so only the first is refused.
     if (/(?:^|\s)[A-Za-z]{4,}\.$/.test(value)) fail(id + " row " + (i + 1) + ": the value ends in a full stop — it is a list entry, not a sentence.");
@@ -88,7 +92,7 @@ const SHAPE = /^<div class="dt">(?:<span class="dt-k">[^<]*<\/span><span class="
 function isDateList(html) {
   if (!html) return true;                                 // an empty line is a finished line
   if (!SHAPE.test(html)) return false;
-  const vals = [...html.matchAll(/<span class="dt-v[^"]*">([^<]*)<\/span>/g)].map((m) => m[1]);
+  const vals = [...html.matchAll(/<span class="dt-v[^"]*">([^<]*)<\/span>/g)].map((m) => measureValue(m[1]));
   const first = (html.match(/^<div class="dt"><span class="dt-k">([^<]*)<\/span>/) || [])[1];
   return (html.match(/class="dt-k"/g) || []).length <= maxRowsFor(first) && vals.every((v) => v.length <= VALUE_MAX && v.split(/\s+/).length <= VALUE_MAX_WORDS);
 }

@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2447 · ongoing.** 18,793 terms, 461 complete, 590 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2450 · ongoing.** 18,793 terms, 461 complete, 590 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 

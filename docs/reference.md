@@ -5374,12 +5374,12 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   once and carries leftwards), consuming each match so the BCE/CE rules can't re-read its
   digits (before this the prehistory deck sorted on the *discovery* years in the prose — `1925`, `2011` —
   because `\b(1\d{3}|20\d{2})\b` was the only rule that matched); the BCE rules also accept comma grouping
-  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** is the single formatter — `Gya` /
-  `Mya` / `kya` above 10,000 years, `BCE`/`CE` below — used by `chronoLabel` and `fmtYearSpan`.
-  **`parseChronoYear`** (the editor's chronology field) accepts everything `yearLabel` emits, so the field
-  **round-trips**; keep that true if you touch either. In a range like `"3.3 to 2.6 million years ago"` the
-  unit carries leftwards only when the first number is small and ungrouped — `"700,000 and 1.5 million
-  years ago"` is not two millions.
+  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** supplies `chronoLabel` and
+  `fmtYearSpan`. At 10,000 years and above it prints full counts like `625.000 years ago` or spells
+  out millions and billions. **`parseChronoYear`** accepts both formats and the older abbreviations.
+  Keep the editor's chronology field round-tripping. A dot groups thousands in an individual year
+  count but marks decimals in `4.568 billion years ago`. Both ends of `4,567 – 4,031 million years ago`
+  use millions. In `700,000 and 1.5 million years ago` the first number already counts years.
 - **CARDS CARRY CATEGORISING TAGS** (`card.tags`, Aug 2026, on request) — the card-side sibling of the glossary's
   `GLOSSARY_TAGS`, in the SAME vocabulary: tag 1 is the KIND (`era`, `hominin`, `place`, `industry`, `object`,
   `practice`, `concept`, `fossil`, `culture`, `event`, `people`, `person`, `animal`, `building`, `theory`), then
@@ -8385,9 +8385,9 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   `.claude/set-template-dates.js`, inventoried by `.claude/template-cards.js`; a casualty or population
   figure groups its thousands with commas because `cardYears` would read a bare "1500" as a year, a label of at most 16
   characters, a value of at most 64 characters and 10 words, a number in every labelled row, and no
-  sentence. **Deep spans are written in the compact notation** — `115,000 – 11,700 BP`, `c. 4.2 – 2 Mya`,
-  `c. 2.6 Mya – 9700 BCE` — all of which `cardYears` parses, which is what keeps the deck in
-  chronological order (see the "Deep time" bullet).
+  sentence. Spell out deep time as `c. 4.2 – 2 million years ago` or `c. 2.6 million years ago – 9700 BCE`.
+  The length check counts “million years ago” and “billion years ago” as single units. Keep explicit
+  BP ranges such as `115,000 – 11,700 BP` (see the "Deep time" bullet).
   **A CENTURY IS NOT A DATE `cardYears` CAN READ**, and a date line whose ONLY dates are centuries
   therefore yields no sort year at all — the card falls to 0, "timeless", which on a deck running in
   BCE puts it after every other card. Write the span the century MEANS — `c. 700 – 600 BCE` — which

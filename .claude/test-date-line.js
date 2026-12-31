@@ -42,8 +42,10 @@ const sp = src.indexOf("function cardSpanYears(");
 if (sp < 0) { console.error("could not find cardSpanYears in app.js"); process.exit(1); }
 let d = 0, spEnd = src.indexOf("{", sp);
 for (let k = spEnd; k < src.length; k++) { if (src[k] === "{") d++; else if (src[k] === "}") { d--; if (!d) { spEnd = k + 1; break; } } }
-const { cardYears, cardSpanYears } = new Function(
-  src.slice(a, b) + "\n" + src.slice(sp, spEnd) + "\nreturn { cardYears, cardSpanYears };")();
+const chrono = src.slice(src.indexOf("function parseChronoYear("), src.indexOf("function chronoLabel("));
+const { cardYears, cardSpanYears, yearLabel, parseChronoYear } = new Function(
+  src.slice(a, b) + "\n" + src.slice(sp, spEnd) + "\n" + chrono +
+  "\nreturn { cardYears, cardSpanYears, yearLabel, parseChronoYear };")();
 
 global.window = {};
 require(path.join(ROOT, "data.js"));
@@ -61,6 +63,9 @@ console.log("-- the shape --");
 const notLists = CARDS.filter((c) => !isDateList(c.answerDate));
 ok(!notLists.length, "every card's date line is a list of dates, not a paragraph",
   notLists.length ? notLists.slice(0, 6).map((c) => c.id).join(", ") + (notLists.length > 6 ? " …+" + (notLists.length - 6) : "") : CARDS.length + " cards");
+const shortAge = /\d\s*[bgmk]ya\b/i;
+const abbreviated = CARDS.filter(c => shortAge.test(c.answerDate) || shortAge.test(JSON.stringify(c.example?.table)));
+ok(!abbreviated.length, "data sections and tables spell out deep time", abbreviated.map(c => c.id).join(", "));
 
 // the limits, restated here so a change to date-line.js that loosens them fails LOUDLY rather than
 // letting the field creep back to a paragraph a few characters at a time
@@ -79,7 +84,7 @@ console.log("\n-- the sort year --");
    strength — and an empty sort year is right for those. A line is held to the rule when it names an era, a
    century, a millennium, a decade, a regnal year or a four-digit year; a century or decade alone still fails,
    which is the failure this assertion exists for. */
-const STATES_DATE = /\b(?:BCE|BC|CE|AD|BP|Mya|kya|Gya)\b|centur|millenni|\b\d{1,4}s\b|\byear\b|\b1\d{3}\b|\b20\d{2}\b/i;
+const STATES_DATE = /\b(?:BCE|BC|CE|AD|BP|Mya|kya|Gya|Bya|years ago)\b|centur|millenni|\b\d{1,4}s\b|\byear\b|\b1\d{3}\b|\b20\d{2}\b/i;
 const undated = CARDS.filter((c) => c.answerDate && STATES_DATE.test(String(c.answerDate).replace(/<[^>]+>/g, " ")) && startYear(c) === null);
 ok(!undated.length, "every card that states a date yields a sort year from it",
   undated.length ? undated.map((c) => c.id).join(", ") : CARDS.length + " cards");
@@ -110,6 +115,19 @@ eq("11,450 – 10,150 cal BP", [-11450, -10150]);
 // from the wrong end of its own era
 eq("c. 4.2 – 2 Mya", [-4200000, -2000000]);
 eq("c. 2.6 Mya – 9700 BCE", [-2600000, -9700]);
+eq("c. 4.2 – 2 million years ago", [-4200000, -2000000]);
+eq("c. 4,567 – 4,031 million years ago", [-4567000000, -4031000000]);
+eq("700,000 and 1.5 million years ago", [-700000, -1500000]);
+eq("c. 1.76 million years ago – 130.000 years ago", [-1760000, -130000]);
+eq("625.000 – 75.500 years ago", [-625000, -75500]);
+for (const [input, year, full] of [
+  ["625 kya", -625000, "625.000 years ago"], ["12.5 kya", -12500, "12.500 years ago"],
+  ["3.3 Mya", -3300000, "3.3 million years ago"], ["4.568 Gya", -4568000000, "4.568 billion years ago"],
+  ["13.8 Bya", -13800000000, "13.8 billion years ago"], ["9700 BCE", -9700, "9700 BCE"], ["200 CE", 200, "200 CE"]
+]) {
+  ok(yearLabel(year) === full && parseChronoYear(input) === year && parseChronoYear(full) === year,
+    input + " displays as " + full + " and keeps its sort year");
+}
 eq("c. 12,000 – 1700 BCE", [-12000, -1700]);
 ok(Math.min(...Y("Lived c. 4.2 – 2 Mya")) === -4200000, "a range sorts from its OPENING date", "4.2 Mya, not 2");
 

@@ -29,8 +29,9 @@ in the ledger at the foot of this file, batch by batch.
 - **Think it through**: exactly 3 FAQs, written apart from the background (4-gram overlap aims under 25%,
   a fault at 50%), each answer 12–60 words with explicit numbered markers into the card's own list.
 - **Date line**: ≤ 4 rows, labels ≤ 16 characters, era on every year under 1000, `c.` in front of a range,
-  start and end as completely as the sources allow; deep time in the compact notation (`c. 3.2 Mya`,
-  `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`); agrees with `docs/wh-chronology.md` and its pins.
+  start and end as completely as the sources allow. Spell out deep time (`c. 3.2 million years ago`,
+  `c. 4.2 – 2 million years ago`, `625.000 years ago`) and keep BP where the source gives it.
+  Check against `docs/wh-chronology.md` and its pins.
 - **Picture**: depicts the whole term; PD, CC0, CC BY or CC BY-SA; a credit naming author and licence; a
   description that names no source, licence or file; on no other card.
 - **Locator**: through `add-locators.js`, never typed; a place, site, city, building, battle, state or

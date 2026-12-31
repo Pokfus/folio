@@ -225,7 +225,8 @@ Use a short label (up to 16 characters) and a value of up to 64 characters and t
 - **Every year the date line prints also appears in the background.**
 - Write a century as the span it means (`c. 700 – 600 BCE`), never "7th century" alone — the site
   sorts cards by the year it can read here. Never "1930s".
-- Deep time: `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`.
+- Spell out deep time as `4.5 billion years ago`, `c. 4.2 – 2 million years ago` or `625.000 years ago`.
+  Keep dates measured from 1950 in BP, such as `115,000 – 11,700 BP`.
 - No date at all → `""`.
 - **A card about one individual person uses the person template** (Nov 2026), up to 6 rows, in date
   order: `Birth` date, its place beneath (an empty-label continuation row, drawn dimmer); the reign or

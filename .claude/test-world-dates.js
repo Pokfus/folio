@@ -260,7 +260,7 @@ const probe = `
         "ww2-001": "7 July 1937", "us-001": "1924", "ru-734": "21 September 1993",
         "cnh-171": "c. 475 (or 453) – 221 BCE", "jp-001": "38,000 years ago",
         "ko-849": "2007", "in-001": "c. 50 million years ago", "ps-182": "1962",
-        "bio-196": "c. 2.46 – 2.43 Gya", "astro-099": "c. 3.9 Gya", "pal-636": "c. 233 Mya", "ec-045": "1953"
+        "bio-196": "c. 2.46 – 2.43 billion years ago", "astro-099": "c. 3.9 billion years ago", "pal-636": "c. 233 million years ago", "ec-045": "1953"
       };
       for (const [id, answer] of Object.entries(examples)) {
         const rows = worldDateRows(CARD_BY_ID[id]);
@@ -310,7 +310,7 @@ const probe = `
       for (const badge of datesTest.ACHIEVEMENTS) S.achievements[badge.id] = 1;
       const dates = worldDateRows(CARD_BY_ID[id]);
       const checks = [
-        ["wh-001", "Began", "c. 2.6 Mya"], ["wh-012", "Lived", "c. 3, 2.8 or 2.3 Mya"],
+        ["wh-001", "Began", "c. 2.6 million years ago"], ["wh-012", "Lived", "c. 3, 2.8 or 2.3 million years ago"],
         ["wh-122", "PPNA", "c. 11,700 – 10,500 years ago"], ["wh-353", "Death", "15 March 44 BCE"],
         ["wh-544", "Emerged", "9th – 10th centuries CE"], ["wh-653", "Birth", "4 January 1643"],
         ["wh-879", "Fort Douaumont", "24 October 1916"], ["wh-961", "13 days", "16 – 28 October 1962"],

@@ -107,15 +107,24 @@
      A signed year is still just a number (-3300000 = 3.3 Mya); these helpers only read and write it. */
   const DEEP_MAG = { thousand: 1e3, k: 1e3, ka: 1e3, kya: 1e3, kyr: 1e3, million: 1e6, m: 1e6, mn: 1e6, ma: 1e6, mya: 1e6, myr: 1e6, billion: 1e9, b: 1e9, ga: 1e9, gya: 1e9, gyr: 1e9, bya: 1e9 };
   const deepNum = (s) => parseFloat(String(s).replace(/,/g, ""));
+  // Only a count of individual years uses a dot as a thousands separator.
+  // In "4.568 billion years ago" the dot is still a decimal point.
+  function ageCount(s, scale = 1) {
+    if (scale !== 1) return deepNum(s) * scale;
+    return deepNum(s.replace(/^([+-]?\d{1,3})\.(\d{3})$/, "$1$2"));
+  }
+  function yearsAgo(n) {
+    return n.toLocaleString("de-DE") + " years ago";
+  }
   // a signed year written for a human. Deep time gets its own units so a sort key stays readable, and
   // every form below parses back through parseChronoYear \u2014 the editor's chronology field round-trips.
   function yearLabel(y) {
     if (y == null || isNaN(y)) return "";
     if (y >= 0) return y + " CE";
     const a = -y, trim = (n) => String(Math.round(n * 1000) / 1000);
-    if (a >= 1e9) return trim(a / 1e9) + " Gya";
-    if (a >= 1e6) return trim(a / 1e6) + " Mya";
-    if (a >= 1e4) return trim(a / 1e3) + " kya";
+    if (a >= 1e9) return trim(a / 1e9) + " billion years ago";
+    if (a >= 1e6) return trim(a / 1e6) + " million years ago";
+    if (a >= 1e4) return yearsAgo(a);
     return a + " BCE";
   }
   // every signed year mentioned in a card's answer term (BCE negative, CE positive)
@@ -127,17 +136,18 @@
       .replace(/\s+/g, " ").replace(_SY_DASH, "-").trim();
     const years = [];
     // deep time first, consumed as it matches so the BCE/CE rules below can't re-read its digits.
-    // A range's units carry leftwards only when the first number is small and ungrouped: "3.3 to 2.6
-    // million years ago" is two millions, but "700,000 and 1.5 million years ago" is not.
+    // Geological ranges can run to thousands of millions ("4,567 – 4,031 million years ago").
+    // A separate count like "700,000 and 1.5 million years ago" already gives the years.
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*(?:to|and|or|-)\s*(?:about|around|roughly|approximately|some|c\.|ca\.)?\s*([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s+years?\s+ago\b/gi,
       (m0, a, u1, b, u2) => {
         const k2 = u2 ? DEEP_MAG[u2.toLowerCase()] : 1;
-        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (a.indexOf(",") < 0 && deepNum(a) < 1000 ? k2 : 1);
-        years.push(-Math.round(deepNum(a) * k1), -Math.round(deepNum(b) * k2));
+        const shared = deepNum(a) < 1000 || (k2 === 1e6 && m0.includes("-") && deepNum(a) < 10000);
+        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (shared ? k2 : 1);
+        years.push(-Math.round(ageCount(a, k1)), -Math.round(ageCount(b, k2)));
         return " ";
       });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*years?\s+ago\b/gi,
-      (m0, a, u) => { years.push(-Math.round(deepNum(a) * (u ? DEEP_MAG[u.toLowerCase()] : 1))); return " "; });
+      (m0, a, u) => { years.push(-Math.round(ageCount(a, u && DEEP_MAG[u.toLowerCase()]))); return " "; });
     // the unambiguous abbreviations only \u2014 bare "ka"/"ma"/"ga" are too easy to hit inside ordinary prose.
     // The RANGE form comes first, and there the unit always carries leftwards: "4.2 - 2 Mya" is one unit
     // written once, unlike the spelled-out "700,000 and 1.5 million years ago" above. Without this the
@@ -3491,7 +3501,7 @@
       y = Math.round(Math.abs(deepNum(m[1])) * mult) * sign;
     // a plain count of years before the present — "780,000 years ago", "12000 BP"
     } else if ((m = /^([+-]?[\d][\d,]*(?:\.\d+)?)\s*(?:years?|yrs?)?\s*(?:ago|bp|b\.p\.|before present)\.?$/i.exec(t))) {
-      y = -Math.round(Math.abs(deepNum(m[1])));
+      y = -Math.round(Math.abs(ageCount(m[1])));
     } else if (/^[+-]?[\d][\d,]*$/.test(t)) y = deepNum(t);     // explicit signed year ("-200", "618", "-300,000")
     else { m = /\b([\d][\d,]*)\s*(BCE|BC)\b/i.exec(t); if (m) y = -deepNum(m[1]);
       else { m = /\b([\d][\d,]*)\s*(CE|AD)\b/i.exec(t); if (m) y = deepNum(m[1]);
@@ -4073,13 +4083,13 @@
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
-    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([BGMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
     if (age) {
       // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
       // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
-      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
-      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
-      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+      const scale = DEEP_MAG[age[3].toLowerCase().split(" ")[0]] || 1;
+      const oldest = Math.max(ageCount(age[1], scale), age[2] ? ageCount(age[2], scale) : 0);
+      return 1950 - Math.round(oldest);
     }
     t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
@@ -41526,7 +41536,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
+    if (/\b(?:Bya|Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
@@ -49016,6 +49026,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       a.href = m[0]; a.textContent = m[0];
       a.target = "_blank"; a.rel = "noopener noreferrer";
       return a;
+    }, true);
+    // Mark editorial expansions in quoted titles. Keep the original citations and URLs intact.
+    replaceInSrcText(li, /\b(\d+(?:\.\d+)?)\s*([bgmk]ya)\b/gi, ([, n, unit]) => {
+      const scale = DEEP_MAG[unit.toLowerCase()];
+      return document.createTextNode(scale === 1e3 ? "[" + yearsAgo(Math.round(+n * scale)) + "]"
+        : n + (scale === 1e6 ? " [million years ago]" : " [billion years ago]"));
     }, true);
     replaceInSrcText(li, SRC_ACCESS_RX, (m) => {
       const meta = SRC_ACCESS[m[1]];
@@ -63968,7 +63984,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const metaRow = isEnLang
       ? '<details class="admin-details"' + (matchMedia("(max-width: 960px)").matches ? "" : " open") + '><summary>Card details <span>Difficulty, dates and answer text</span></summary><div class="ces-meta">' +
           '<label class="ces-m"><span>id</span><input class="af-input af-readonly" type="text" value="' + esc(id) + '" readonly /></label>' +
-          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — overrides the date for ordering, e.g. 200 BCE, 618, 12 kya, 3.3 Mya, 2.5 million BCE, 780,000 years ago. Blank = automatic; type none for no year." /></label>' +
+          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — examples include 200 BCE, 618, 625.000 years ago, 3.3 million years ago and 4.5 billion years ago. Leave blank for automatic ordering or type none for no year." /></label>' +
           /* How obscure the ANSWER TERM is, 1–5 (see cardDifficulty). The select offers the five ratings and
              no "unrated" row: every curated card carries one, add-card.js refuses a new card without one,
              and an editor able to take it away would be a control whose only use is to drop a card out of

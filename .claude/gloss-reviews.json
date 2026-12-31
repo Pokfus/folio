@@ -9398,8 +9398,8 @@
   },
   "Calcium–aluminium-rich_inclusion": {
     "reviewedOn": "2026-12-29",
-    "digest": "e238b89d324dd5eaf7c5",
-    "cardDigest": "53d867a2678b13713ee6",
+    "digest": "9cac62fc912c0107aace",
+    "cardDigest": "eacfe5c4a30a625bfae1",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -28549,7 +28549,7 @@
   "Handaxe": {
     "reviewedOn": "2026-12-26",
     "digest": "e18f01f0d4e0bbc2f73f",
-    "cardDigest": "df111d6b595cd782b32e",
+    "cardDigest": "1e9731648167fc7a12dd",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -33200,7 +33200,7 @@
   },
   "Lomekwi_3": {
     "reviewedOn": "2026-12-27",
-    "digest": "4dcf86aa8eb6c6c118ef",
+    "digest": "f68f18ca6e50e4117519",
     "cardDigest": null,
     "status": "blocked",
     "action": "improved",
@@ -38319,7 +38319,7 @@
   },
   "Kokiselei": {
     "reviewedOn": "2026-12-26",
-    "digest": "a23abc4e89dcaf674ca0",
+    "digest": "c574b4dc1352cdcfeca9",
     "cardDigest": null,
     "status": "blocked",
     "action": "improved",
@@ -38452,7 +38452,7 @@
   },
   "Konso": {
     "reviewedOn": "2026-12-26",
-    "digest": "ec80a58fb1d70b808c8d",
+    "digest": "d92f33c8b9c28948b592",
     "cardDigest": null,
     "status": "blocked",
     "action": "improved",
@@ -43269,8 +43269,8 @@
     "issues": [
       "Check whether the wh-033 coordinate refers to a different part of the range or an individual cave. Compare it with the archaeological property and summit survey."
     ],
-    "digest": "2c38cf9fbf324ad3ca7d",
-    "cardDigest": "9bd1467af76c25838d43",
+    "digest": "b5b96c4a0d9269d070c8",
+    "cardDigest": "f27084d3fa26dce1dabd",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -44230,8 +44230,8 @@
     "reviewedOn": "2026-12-26",
     "status": "complete",
     "notes": "Unflagged. Ferring et al. date the early tools separately from stratum B. Zollikofer reports the child’s age of 11.4 ± 0.6. Read Nery’s specimen list and two-species proposal against the single-species interpretation. Dropped the 403 press notice. Georgia’s tentative submission 5225 places the excavation between two valleys but the printed N44 E41 is unusable. Compared the promontory and blocks on Ferring figure 1 with Esri 16/24489/40840. The site item Q141633315 (44.3449 E, 41.3372 N) falls on the excavation roof, about 12 km east of the town Q261243. The old wh-023 locator was southwest of the roof. Built a separate site row, updated wh-023 and switched both article links to Dmanisi Paleolithic site. The initial label did not match the card text. Named the site in the caption and verified the gold marker and article destination on the card in both layouts. The Sigurd Gartmann photo shows the medieval ruins and carries a reviewed CC BY-SA 2.0 licence. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
-    "digest": "7e8327a4812dde88b513",
-    "cardDigest": "f17a521fdc965269b8f2",
+    "digest": "a8d64f5bb500b05b1142",
+    "cardDigest": "5483d7a1fbdf9215beef",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -44956,7 +44956,7 @@
   },
   "Gona,_Ethiopia": {
     "reviewedOn": "2026-12-27",
-    "digest": "41f4cc136b6bda985ec2",
+    "digest": "218bc5eb37f50dbdd784",
     "cardDigest": null,
     "status": "research",
     "action": "improved",
@@ -46252,7 +46252,7 @@
   },
   "Ledi-Geraru": {
     "reviewedOn": "2026-12-27",
-    "digest": "30fb52077da0129ac0d9",
+    "digest": "2faae27d21c8c44b700f",
     "cardDigest": null,
     "status": "complete",
     "action": "improved",
@@ -46418,8 +46418,8 @@
   },
   "Lomekwi": {
     "reviewedOn": "2026-12-27",
-    "digest": "d670f5941e53dda374b6",
-    "cardDigest": "8765e5d7c11a22311dd6",
+    "digest": "c6e6f71751a79e82180f",
+    "cardDigest": "2520d912ade10c4d4b73",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -47404,7 +47404,7 @@
   },
   "Nyayanga": {
     "reviewedOn": "2026-12-27",
-    "digest": "a57fa58560508a7ffbd0",
+    "digest": "efcddd3fac1365c719e5",
     "cardDigest": null,
     "status": "research",
     "action": "improved",
@@ -47468,8 +47468,8 @@
   },
   "Olduvai_Gorge": {
     "reviewedOn": "2026-12-27",
-    "digest": "ad246d88e2441cf8c1aa",
-    "cardDigest": "fd5d1f5a508c41e375dc",
+    "digest": "2f221314b2252a4de2dc",
+    "cardDigest": "1bfcbd36745f08212bd3",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -49821,8 +49821,8 @@
   },
   "Wonderwerk_Cave": {
     "reviewedOn": "2026-12-27",
-    "digest": "3e1d36b7beccad354576",
-    "cardDigest": "13b92cfc5057dd9325f6",
+    "digest": "c50a4397c0617dc8c896",
+    "cardDigest": "1bd54f8df2078be275ab",
     "status": "complete",
     "action": "improved",
     "description": "improved",
