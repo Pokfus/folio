@@ -973,3 +973,7 @@ Glossary page 53/53, images 50/50, sources 77/77, book glossary 18/18 and places
 ### Russia `ru-001`–`ru-100` · 31 December 2026
 
 The combined audit of the first hundred Russia cards rewrote or added the 88 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Animal style and Grivna gained their third work and are complete again. Staraya Ladoga now gives its settlement by 753 CE. Izborsk keeps its pin through a reviewed row. Windows that rested on a card's old locator are gone for Cross-in-square, Detinets, Pereyaslavets and Yugra. The stale review of Jupiter (planet) was already on main.
+
+### India `in-101`–`in-200` · 31 December 2026
+
+The combined audit of the second hundred India cards rewrote 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Eight that had been signed off earlier are reopened as `research` until their popups are seen again: Allahabad Pillar, Didarganj Yakshi, Gupta coinage, Indo-Greek coinage, Iron pillar of Delhi, Kumhrar, Lion Capital of Ashoka and Pillars of Ashoka. Lumbini and Nalanda gain the pins of their cards. *Ajivika* and *Ājīvika* are two entries for one sect and should be merged. The stale review of Jupiter (planet) was already on main.
