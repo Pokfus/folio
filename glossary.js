@@ -28399,7 +28399,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hine-no-shō": "Founded 1234",
 "Bashaku": "From the late Kamakura period",
 "Noh": "From the 14th century",
-"Kyōgen": "From the 14th century"
+"Kyōgen": "From the 14th century",
+"Japanese_tea_ceremony": "In its present form, from the 16th century",
+"Wabi-cha": "15th–16th centuries",
+"Wabi-sabi": "As a joined term, 20th century",
+"Ikebana": "From the later 15th century",
+"Japanese_rock_garden": "At Zen temples, from the 14th century",
+"Ryōan-ji": "Founded 1450"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36203,7 +36209,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Meiō_incident": ["Meio incident","Meiō coup"],
 "Kyōgen": ["kyogen","kyōgen"],
 "Japanese_tea_ceremony": ["chanoyu","sadō","chadō","sado","chado","tea ceremony"],
-"Wabi-cha": ["wabicha","wabi-cha"],
+"Wabi-cha": ["wabicha","wabi tea"],
 "Wabi-sabi": ["wabi sabi","wabisabi"],
 "Ikebana": ["kadō","kado"],
 "Japanese_rock_garden": ["karesansui","kare-sansui","dry landscape garden"],
