@@ -1527,9 +1527,9 @@
     }
   },
   "Le_Moustier": {
-    "reviewedOn": "2026-12-25",
-    "digest": "559604f4216f886e5027",
-    "cardDigest": null,
+    "reviewedOn": "2026-12-31",
+    "digest": "f6b5163ead9fa5fb070e",
+    "cardDigest": "6b37fc670e87358d23a8",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -1548,7 +1548,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Pitarch Martí et al. give the coordinates, the lower sequence and the polished piece MOU-MNP-L&R-H8. Schmidt et al. distinguish a grip from glue for a separate handle. Replaced XML endpoints with full articles. Compared wh-037/048, Mousterian and Gabriel de Mortillet. Retain the site pin. Hauser’s 1909 image illustrates a different find at the site.",
+    "notes": "Pitarch Martí et al. give the coordinates, the lower sequence and the polished piece MOU-MNP-L&R-H8. Schmidt et al. distinguish a grip from glue for a separate handle. Replaced XML endpoints with full articles. Compared wh-037/048, Mousterian and Gabriel de Mortillet. Retain the site pin. Hauser’s 1909 image illustrates a different find at the site. Checked fr-005 against Pitarch Martí et al. and the glossary. The upper and lower shelters belong to a group of three. Added the origin of the term Mousterian with a citation to Trinkaus. Research remains open.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
@@ -1557,7 +1557,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "559604f4216f886e5027",
+        "cardDigest": null,
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Pitarch Martí et al. give the coordinates, the lower sequence and the polished piece MOU-MNP-L&R-H8. Schmidt et al. distinguish a grip from glue for a separate handle. Replaced XML endpoints with full articles. Compared wh-037/048, Mousterian and Gabriel de Mortillet. Retain the site pin. Hauser’s 1909 image illustrates a different find at the site.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Pavlov_(Břeclav_District)": {
     "reviewedOn": "2026-12-25",
@@ -48420,14 +48455,14 @@
     ]
   },
   "Chauvet_Cave": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-31",
     "status": "blocked",
-    "notes": "Grotte Chauvet 2 gives the discovery on 18 December 1994. WHC 1426 replaces a script shell. Compared Sadier on sealing by 21 ka and Quiles on two periods of human activity around 37–28 ka. Occupation is distinct from dating every drawing. Checked the dedicated article and HTO’s public domain view of the Brno replica. Suppressed the religion link on Christian Hillaire’s name. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+    "notes": "Grotte Chauvet 2 gives the discovery on 18 December 1994. WHC 1426 replaces a script shell. Compared Sadier on sealing by 21 ka and Quiles on two periods of human activity around 37–28 ka. Occupation is distinct from dating every drawing. Checked the dedicated article and HTO’s public domain view of the Brno replica. Suppressed the religion link on Christian Hillaire’s name. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre. Compared fr-008 with wh-076 and the dates in the glossary. The two periods of human visits and the 1994 discovery agree. The location question remains open.",
     "issues": [
       "Q374096 projects to 812793 E, 6366452 N in Lambert-93. On WHC 132372 p. 1 it falls just south of the red cave outline. Compare a survey of the entrance with the full precision point and the town used on wh-076."
     ],
-    "digest": "1d98206abe589d06196e",
-    "cardDigest": "97ae594477326087ac5e",
+    "digest": "ecf8248ee7e57ad3168f",
+    "cardDigest": "3d02a9370a5ee34d7e1e",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -48455,6 +48490,33 @@
         ],
         "digest": "1d98206abe589d06196e",
         "cardDigest": "b44ca390c053db9e69ce",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "blocked",
+        "notes": "Grotte Chauvet 2 gives the discovery on 18 December 1994. WHC 1426 replaces a script shell. Compared Sadier on sealing by 21 ka and Quiles on two periods of human activity around 37–28 ka. Occupation is distinct from dating every drawing. Checked the dedicated article and HTO’s public domain view of the Brno replica. Suppressed the religion link on Christian Hillaire’s name. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+        "issues": [
+          "Q374096 projects to 812793 E, 6366452 N in Lambert-93. On WHC 132372 p. 1 it falls just south of the red cave outline. Compare a survey of the entrance with the full precision point and the town used on wh-076."
+        ],
+        "digest": "1d98206abe589d06196e",
+        "cardDigest": "97ae594477326087ac5e",
         "action": "improved",
         "description": "improved",
         "facts": "improved",
@@ -50806,9 +50868,9 @@
     }
   },
   "Lascaux": {
-    "reviewedOn": "2026-12-27",
-    "digest": "5b7ee3ac11179b7d81be",
-    "cardDigest": "904ceddc5fc0f3aaafc7",
+    "reviewedOn": "2026-12-31",
+    "digest": "316d18e0a29c604cc607",
+    "cardDigest": "423d5ecbe5bd29614752",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -50827,8 +50889,35 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Ducasse and Langlais §§2 and 29 and table 2 explain the manganese problem, the unsuccessful Passage sample and the four reindeer results around 21.5–21 cal ka BP. Kept wh-077’s cave-use date and left the separate Hall of the Bulls decision and art-016 untouched. Lascaux IV records the discovery, closure and opening of the replica. Replaced the regional redirect from History. Compared the wooded site on Esri 17/47122/65962 with Alonso et al., Methods, 45°03′13″ N 1°10′12″ E, agreeing with the wh-077 coordinate. Replaced the personal pin offset about 80 m east with a window on this published location. No chamber or visitor-centre claim. Inspected Traumrune’s 5 March 2017 replica photograph. Used the explicit CC BY-SA 3.0 attribution and identified the replica. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
-    "issues": []
+    "notes": "Ducasse and Langlais §§2 and 29 and table 2 explain the manganese problem, the unsuccessful Passage sample and the four reindeer results around 21.5–21 cal ka BP. Kept wh-077’s cave-use date and left the separate Hall of the Bulls decision and art-016 untouched. Lascaux IV records the discovery, closure and opening of the replica. Replaced the regional redirect from History. Compared the wooded site on Esri 17/47122/65962 with Alonso et al., Methods, 45°03′13″ N 1°10′12″ E, agreeing with the wh-077 coordinate. Replaced the personal pin offset about 80 m east with a window on this published location. No chamber or visitor-centre claim. Inspected Traumrune’s 5 March 2017 replica photograph. Used the explicit CC BY-SA 3.0 attribution and identified the replica. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom. Checked fr-007 against the cave-use dates on wh-077 and the glossary. The new card distinguishes the reindeer bone dates from the uncertain date of the art and separates the discovery and closure.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "5b7ee3ac11179b7d81be",
+        "cardDigest": "904ceddc5fc0f3aaafc7",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "improved",
+        "window": "improved",
+        "windowChange": "improved",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ducasse and Langlais §§2 and 29 and table 2 explain the manganese problem, the unsuccessful Passage sample and the four reindeer results around 21.5–21 cal ka BP. Kept wh-077’s cave-use date and left the separate Hall of the Bulls decision and art-016 untouched. Lascaux IV records the discovery, closure and opening of the replica. Replaced the regional redirect from History. Compared the wooded site on Esri 17/47122/65962 with Alonso et al., Methods, 45°03′13″ N 1°10′12″ E, agreeing with the wh-077 coordinate. Replaced the personal pin offset about 80 m east with a window on this published location. No chamber or visitor-centre claim. Inspected Traumrune’s 5 March 2017 replica photograph. Used the explicit CC BY-SA 3.0 attribution and identified the replica. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
+        "issues": []
+      }
+    ]
   },
   "Ledi-Geraru": {
     "reviewedOn": "2026-12-27",

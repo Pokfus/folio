@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2514 · ongoing.** 18,982 terms, 675 complete, 376 in research, 194 blocked, 17,737 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2515 · ongoing.** 19,052 terms, 675 complete, 376 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
+
+The heading for *Anachronism* stays undated because the error can occur in any period. The six headings for the Gauls, Gaulish agriculture, coinage, language, religion and wergild use periods because these practices and communities changed at different times across regions. Checked the dates on the new Lascaux and Chauvet cards against the earlier reviews. The Chauvet location issue remains open. The Le Moustier card distinguishes the two main shelters within the group of three and the entry now cites the origin of the term Mousterian.
+
+All 400 data rows have citations. Eleven cards have reviewed illustrations. Two searches left the other 89 without a verified image, including subjects with no direct depiction. To resume, run `node .claude/review-card-images.js fr-001:fr-100` for cards still missing pictures.
 
 Astronomy cards `astro-701`–`astro-800` each have one unambiguous glossary match. They add 98 terms and revise the descriptions and sources for *Big Bang* and *Cosmic microwave background*. All 100 remain at screening. The card and glossary links for *Quintessence* open the physics article.
 
@@ -1548,3 +1554,7 @@ The 497 batches contain 672 complete entries, 379 in research, 194 blocked and 1
 **31 December 2026 · 1.2514 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Overseer shabti, Papyrus roll and Pedestals of Biahmu.** Revised the Egyptian chronology and date pins alongside eg-776 and eg-926. The shabti range now follows UCL’s evidence for the distinctive type. The blank papyrus predates the administrative records. The Biahmu heading carries two possible reign ranges and the account distinguishes Herodotus from Petrie. Removed a plantation link from the Egyptian figure. Checked 12 open glossary references and all eight paired rows with explicit and inferred citations at both widths.
 
 Of 18,982 entries, 675 are complete, 376 in research, 194 blocked and 17,737 screened only. Objects have 558 complete, 260 in research and 208 screened only. Restored 395 approvals with 502 reassessments left, including 126 blocked. Next in object-012 (36 complete, 3 in research and 1 screened only) are Pensive Bodhisattva, Peroxisome and Persian dress.
+
+**31 December 2026 · 1.2515 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · France.** Integrated main `fccc19deb` (#1322) with 70 new and 30 existing terms. Matched 16,187 existing and 100 incoming cards, Wikipedia decisions and 19,052 glossary entries to their parents. All 1,245 reviews retained. The France histories append the full old records for Lascaux (complete), Chauvet Cave (blocked) and Le Moustier (research). Both parent and merged trees needed the portrait index refreshed for fr-030, taking the pool to 515. There are 14,001 linked cards.
+
+Checked 100 affected popups with 91 dates and 684 markers per width, 400 rendered rows and 466 derivative questions. France uses inference alongside explicit citations. Compared answer markers to the reader’s resolved rows and each explicit override. All 26,596 History and Science date questions passed with study and phone checks. Inferred gaps on unchanged main and here were 2,446 and 2,408 against 1,553, or 1,903 and 1,864 with explicit citations. The 39 false undatable flags remain. Zero independent drift in 498 batches, with 675 complete, 376 in research, 194 blocked and 17,807 screened only. Next is Pensive Bodhisattva.

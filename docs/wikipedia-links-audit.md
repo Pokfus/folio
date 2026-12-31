@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11976 | the title is the article |
-| `redirect-variant` | 650 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 117 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12042 | the title is the article |
+| `redirect-variant` | 656 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 119 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1151 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1158 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 320 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 321 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
-| `none` | 1811 | nothing matched; no link |
+| `none` | 1829 | nothing matched; no link |
 
-**13920 of 16187 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14001 of 16287 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1151)
+## Redirected to a differently named article — check each (1158)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -310,6 +310,13 @@ The answer redirects to an article with another name. Most are the same subject 
 - `fl-050` **Côte d'Ivoire** → [Ivory Coast](https://en.wikipedia.org/wiki/Ivory_Coast) (from `Côte d'Ivoire`)
 - `fl-088` **Czechia** → [Czech Republic](https://en.wikipedia.org/wiki/Czech_Republic) (from `Czechia`)
 - `fl-174` **Cabo Verde** → [Cape Verde](https://en.wikipedia.org/wiki/Cape_Verde) (from `Cabo Verde`)
+- `fr-027` **Gaulish language** → [Gaulish](https://en.wikipedia.org/wiki/Gaulish) (from `Gaulish language`)
+- `fr-031` **Siege of Alesia** → [Battle of Alesia](https://en.wikipedia.org/wiki/Battle_of_Alesia) (from `Siege of Alesia`)
+- `fr-039` **Augustodunum** → [Autun](https://en.wikipedia.org/wiki/Autun) (from `Augustodunum`)
+- `fr-050` **martyrs of Lyon** → [Persecution in Lyon](https://en.wikipedia.org/wiki/Persecution_in_Lyon) (from `Martyrs of Lyon`)
+- `fr-051` **Saint Martin of Tours** → [Martin of Tours](https://en.wikipedia.org/wiki/Martin_of_Tours) (from `Saint Martin of Tours`)
+- `fr-065` **Frankish kingdom** → [Francia](https://en.wikipedia.org/wiki/Francia) (from `Frankish kingdom`)
+- `fr-071` **wergild** → [Weregild](https://en.wikipedia.org/wiki/Weregild) (from `Wergild`)
 - `gc-810` **Amur River** → [Amur](https://en.wikipedia.org/wiki/Amur) (from `Amur River`)
 - `geo-517` **St. Paul** → [Paul the Apostle](https://en.wikipedia.org/wiki/Paul_the_Apostle) (from `St. Paul`)
 - `geo-908` **Mammoth Cave** → [Mammoth Cave National Park](https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park) (from `Mammoth Cave`)
@@ -1196,7 +1203,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (117)
+## Settled from a disambiguation page (119)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1219,6 +1226,8 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `eg-171` **Middle Kingdom** → [Middle Kingdom of Egypt](https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt) (via the disambiguation page `Middle Kingdom`)
 - `eg-527` **Demotic** → [Demotic Egyptian language](https://en.wikipedia.org/wiki/Demotic_Egyptian_language) (via the disambiguation page `Demotic`)
 - `eg-961` **Kumma** → [Kumma (Nubia)](https://en.wikipedia.org/wiki/Kumma_(Nubia)) (via the disambiguation page `Kumma`)
+- `fr-032` **Parisii** → [Parisii (Gaul)](https://en.wikipedia.org/wiki/Parisii_(Gaul)) (via the disambiguation page `Parisii`)
+- `fr-099` **Louis V** → [Louis V of France](https://en.wikipedia.org/wiki/Louis_V_of_France) (via the disambiguation page `Louis V`)
 - `gc-803` **Grand Canal** → [Grand Canal (China)](https://en.wikipedia.org/wiki/Grand_Canal_(China)) (via the disambiguation page `Grand Canal`)
 - `gjp-011` **Ibaraki** → [Ibaraki Prefecture](https://en.wikipedia.org/wiki/Ibaraki_Prefecture) (via the disambiguation page `Ibaraki`)
 - `gjp-014` **Miyagi** → [Miyagi Prefecture](https://en.wikipedia.org/wiki/Miyagi_Prefecture) (via the disambiguation page `Miyagi`)
@@ -1483,7 +1492,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (320)
+## Section redirects — no dedicated page (321)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1621,6 +1630,7 @@ Wikipedia treats these as part of another article. No link.
 - `eg-749` **weighing of the heart** — `Weighing of the heart` only redirects into `Ancient Egyptian afterlife beliefs#Judgment of the dead`
 - `eg-935` **sunk relief** — `Sunk relief` only redirects into `Relief#Sunk relief`
 - `eg-936` **Meidum Geese** — `Meidum Geese` only redirects into `Nefermaat#Tomb`
+- `fr-009` **Neolithic France** — `Neolithic France` only redirects into `Prehistory of France#The Neolithic`
 - `gr-016` **Neopalatial period** — `Neopalatial period` only redirects into `Minoan chronology#Neopalatial period`
 - `gr-075` **decipherment of Linear B** — `Decipherment of Linear B` only redirects into `Linear B#Discovery and decipherment`
 - `gr-092` **Vapheio cups** — `Vapheio cups` only redirects into `Vaphio#The gold cups`
@@ -1808,7 +1818,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1811)
+## No article found (1829)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2404,6 +2414,24 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-992` **healing spell**
 - `eg-994` **ancient Egyptian tools**
 - `eg-996` **ancient Egyptian shipbuilding**
+- `fr-002` **Hexagon**
+- `fr-019` **Gaulish society** — search suggests `Gaulish`, `Gauls`, `Demographics of France`, `Old French`, `History of France`
+- `fr-021` **Gaulish religion**
+- `fr-024` **Gaulish agriculture** — search suggests `Paris`, `Demographics of France`, `French language`, `Vichy France`, `Asia–France relations`
+- `fr-025` **Gaulish coinage** — search suggests `Celtic coinage`, `Greeks in pre-Roman Gaul`, `Aquitani`, `Armorica`, `Vercingetorix`
+- `fr-026` **Wine trade in Gaul** — search suggests `Greeks in pre-Roman Gaul`, `French wine`, `Ancient Rome and wine`, `Roman Gaul`, `History of wine`
+- `fr-033` **Statue of Vercingetorix** — search suggests `Vercingetorix Monument`, `Vercingetorix`, `Statue of Liberty`, `Conservation-restoration of the Statue of Liberty`, `Battle of Alesia`
+- `fr-034` **Our ancestors the Gauls** — search suggests `Gauls`, `History of France`, `Name of France`, `Lyon Tablet`, `France`
+- `fr-037` **Three Gauls** — search suggests `Amphitheatre of the Three Gauls`, `Gauls`, `Sanctuary of the Three Gauls`, `Gaul`, `History of France`
+- `fr-042` **Nîmes and Arles** — search suggests `Nîmes–Alès–Camargue–Cévennes Airport`, `Nîmes`, `Arles`, `Téji Savanier`, `Nîmes Cathedral`
+- `fr-052` **bishops of Roman Gaul** — search suggests `Roman Gaul`, `Gallo-Roman culture`, `Primate of the Gauls`, `Christianity in Gaul`, `Clovis I`
+- `fr-059` **late antiquity in Gaul** — search suggests `Greeks in pre-Roman Gaul`, `Late antiquity`, `Christianity in Gaul`, `Anderitum (Gaul)`, `Dying Gaul`
+- `fr-063` **baptism of Clovis** — search suggests `Clovis I`, `Audovera`, `Holy Ampulla`, `Clotilde`, `Franco-Gothic War (507–511)`
+- `fr-068` **partition of Clovis’s kingdom** — search suggests `Clovis I`, `France in the early modern period`, `France`, `Merovingian dynasty`, `Kingdom of Burgundy`
+- `fr-072` **Merovingian trade** — search suggests `Merovingian dynasty`, `Slavery in France`, `France`, `Slavery in Merovingian Francia`, `End of slavery in France`
+- `fr-082` **Carolingian coup** — search suggests `Carolingian dynasty`, `List of French monarchs`, `French First Republic`, `France`, `French Second Republic`
+- `fr-085` **imperial coronation of Charlemagne** — search suggests `Crown of Charlemagne`, `Charlemagne`, `Crown of Napoleon`, `Imperial Crown of the Holy Roman Empire`, `French Crown Jewels`
+- `fr-095` **Viking raids on Francia** — search suggests `Viking Age`, `Viking raids in the Rhineland`, `Siege of Paris (845)`, `Rudolph of France`, `Viking expansion`
 - `gjp-927` **Akiyoshidai**
 - `gjp-928` **Akiyoshidō Cave**
 - `gr-005` **Early Minoan Crete** — search suggests `Minoan civilization`, `Crete`, `Minoan pottery`, `History of Crete`, `Minoan palaces`
