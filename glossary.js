@@ -23032,7 +23032,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Daniel_of_Galicia": "1201–1264",
 "Diocese_of_Sarai": "from 1261",
 "Great_Troubles": "1359–1380",
-"Swedish–Novgorodian_Wars": "1142–1445",
+"Swedish–Novgorodian_Wars": "1142–1411",
 "Union_of_Krewo": "14 August 1385",
 "Özbeg_Khan": "r. 1313–1341",
 "Tokhtamysh": "r. c. 1378–1395",
