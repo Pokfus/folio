@@ -477,7 +477,9 @@
     "ww2-872": { "for Series E": "the bonds issued for Series E" },
   };
   function hasDetailClues(source) {
-    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
+    // Biology 801–900 has a written question for every data row.
+    return /^bio-(?:80[1-9]|8[1-9]\d|900)$/.test(source?.id) ||
+      source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
       source?.answerDate?.includes('class="dt-k">Domain</span>');
   }
   function normaliseDetails(source, rows) {

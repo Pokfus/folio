@@ -213,6 +213,19 @@ const probe = `
           throw Error(id + " needs four cited derivative questions");
         }
       }
+      for (let n = 801; n <= 900; n++) {
+        const id = "bio-" + n, card = CARD_BY_ID[id], questions = rows(id);
+        if (questions.length !== 4 || new Set(questions.map(r => r.citeIndex)).size !== 4) {
+          throw Error(id + " needs one question per data row");
+        }
+        for (const row of questions) {
+          box.innerHTML = factQuestion(card, row);
+          if (!card.dateCites?.[row.citeIndex]?.length || !box.textContent.endsWith("?_____") ||
+              /[{}@·]/.test(box.textContent) || box.textContent.toLowerCase().includes(row.answer.toLowerCase())) {
+            throw Error(row.id + " " + box.textContent);
+          }
+        }
+      }
       // A fact and its date can produce two prompts from the same source row.
       for (let n = 701; n <= 800; n++) {
         const id = "astro-" + n;
