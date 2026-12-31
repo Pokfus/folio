@@ -993,3 +993,7 @@ The combined audit of the second hundred India cards rewrote 99 entries that go 
 ### India `in-201`–`in-300` · 31 December 2026
 
 The combined audit of the third hundred India cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Chola bronzes had been signed off earlier and is reopened as `research` until its popup is seen again. The Gommateshwara statue entry is unchanged, but its card now gives c. 981 – 983 CE. The slug of the Pandyan Civil War still carries the years 1308–1323, which the entry no longer uses. The stale reviews of the Japanese entries and of Jupiter (planet) were already on main.
+
+### India `in-301`–`in-400` · 31 December 2026
+
+The combined audit of the fourth hundred India cards rewrote or added the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Hampi was already reopened as `research` and stays so. Portuguese India is a new entry, split from the Portuguese Empire; it has no map, since the borders available show the whole empire. The aliases Deva Raya and Goa Velha were taken off entries they did not fit.
