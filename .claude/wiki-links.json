@@ -58662,20 +58662,20 @@
    "from": "Ivan Kalita"
   },
   "ru-131": {
-   "answer": "Metropolis of Kiev and all Rus'",
-   "title": "Metropolis of Kiev and all Rus'",
-   "url": "https://en.wikipedia.org/wiki/Metropolis_of_Kiev_and_all_Rus'",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-132": {
-   "answer": "Metropolitan Peter",
+   "answer": "move of the metropolitan see to Moscow",
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "Metropolitan Peter",
-   "suggestions": []
+   "status": "none",
+   "manual": true
+  },
+  "ru-132": {
+   "answer": "Metropolitan Peter",
+   "title": "Peter of Moscow",
+   "url": "https://en.wikipedia.org/wiki/Peter_of_Moscow",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-133": {
    "answer": "Metropolitan Alexius",
@@ -58694,17 +58694,11 @@
   },
   "ru-135": {
    "answer": "Tver uprising",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Tver Uprising of 1327",
-    "Principality of Tver",
-    "Aleksandr of Tver",
-    "Mikhail of Tver",
-    "Ivan I of Moscow"
-   ]
+   "title": "Tver Uprising of 1327",
+   "url": "https://en.wikipedia.org/wiki/Tver_Uprising_of_1327",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-136": {
    "answer": "Simeon the Proud",

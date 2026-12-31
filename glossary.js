@@ -19141,7 +19141,8 @@ window.GLOSSARY = {
 "Teutonic_Order": "",
 "Mongol_tribute": "",
 "Tokhtamysh–Timur_war": "",
-"Breakup_of_the_Golden_Horde": ""
+"Breakup_of_the_Golden_Horde": "",
+"Move_of_the_metropolitan_see_to_Moscow": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23037,10 +23038,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_the_Terek_River": "15 April 1395",
 "Daniel_of_Moscow": "1261 – 5 March 1303",
 "Yury_of_Moscow": "d. 21 November 1325",
-"Peter_of_Moscow": "died 1326",
-"Alexius,_Metropolitan_of_Kiev": "died 1378",
-"Mikhail_of_Tver": "died 1318",
-"Tver_Uprising_of_1327": "1327",
+"Peter_of_Moscow": "c. 1260 – 1326",
+"Alexius,_Metropolitan_of_Kiev": "1292 or 1304 – 1378",
+"Mikhail_of_Tver": "c. 1272 – 1318",
+"Tver_Uprising_of_1327": "15 August 1327",
 "Simeon_of_Moscow": "died 1353",
 "Black_Death_in_Russia": "1352–1353",
 "Dmitry_Donskoy": "died 1389",
@@ -28206,7 +28207,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Darughachi": "13th–14th century",
 "Mamai": "d. 1380 or 1381",
 "Tokhtamysh–Timur_war": "1385–1396",
-"Breakup_of_the_Golden_Horde": "1395–1502"
+"Breakup_of_the_Golden_Horde": "1395–1502",
+"Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33271,10 +33273,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Daniel_of_Moscow": ["Daniil Aleksandrovich","Daniel of Moscow"],
 "Yury_of_Moscow": ["Yury Danilovich","Yuri Danilovich","Yury of Moscow","Yuri of Moscow"],
 "Metropolis_of_Kiev_and_all_Rus'": ["Metropolis of Kiev and all Rus'","metropolitan of Kiev and all Rus'","Metropolis of Kyiv and all Rus'"],
-"Peter_of_Moscow": ["Metropolitan Peter","Saint Peter of Moscow"],
-"Alexius,_Metropolitan_of_Kiev": ["Metropolitan Alexius","Metropolitan Alexis","Alexius, Metropolitan of Moscow"],
-"Mikhail_of_Tver": ["Mikhail Yaroslavich","Michael of Tver","Mikhail Yaroslavich of Tver"],
-"Tver_Uprising_of_1327": ["Tver uprising","Tver uprising of 1327"],
+"Peter_of_Moscow": ["Metropolitan Peter","Saint Peter of Moscow","Peter, Metropolitan of Moscow"],
+"Alexius,_Metropolitan_of_Kiev": ["Metropolitan Alexius","Metropolitan Alexis","Alexius, Metropolitan of Moscow","Saint Alexius of Moscow"],
+"Mikhail_of_Tver": ["Mikhail Yaroslavich","Michael of Tver","Mikhail Yaroslavich of Tver","Saint Michael of Tver"],
+"Tver_Uprising_of_1327": ["Tver uprising","Tver uprising of 1327","Tver revolt of 1327"],
 "Simeon_of_Moscow": ["Simeon the Proud","Semyon the Proud","Simeon Ivanovich"],
 "Black_Death_in_Russia": ["Black Death in Rus'"],
 "Dmitry_Donskoy": ["Dmitry Donskoi","Dmitri Donskoy","Dmitry Ivanovich"],
@@ -41566,7 +41568,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Teutonic_Order": ["Teutonic Knights","Teutonic Order","Deutscher Orden","German Order"],
 "Mongol_tribute": ["Mongol tribute","vykhod","Horde tribute","ordynsky vykhod"],
 "Tokhtamysh–Timur_war": ["Timur–Tokhtamysh war","war of Tokhtamysh and Timur"],
-"Breakup_of_the_Golden_Horde": ["breakup of the Golden Horde","disintegration of the Golden Horde","fall of the Golden Horde"]
+"Breakup_of_the_Golden_Horde": ["breakup of the Golden Horde","disintegration of the Golden Horde","fall of the Golden Horde"],
+"Move_of_the_metropolitan_see_to_Moscow": ["move of the metropolitan see to Moscow","transfer of the metropolitan see to Moscow","move of the metropolitan to Moscow"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49948,10 +49951,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Daniel_of_Moscow": ["person","ruler","history","politics","russia"],
 "Yury_of_Moscow": ["person","ruler","history","politics","russia"],
 "Metropolis_of_Kiev_and_all_Rus'": ["institution","religion","history","russia"],
-"Peter_of_Moscow": ["person","religion","history","russia"],
-"Alexius,_Metropolitan_of_Kiev": ["person","religion","politics","history","russia"],
-"Mikhail_of_Tver": ["ruler","history","politics","russia"],
-"Tver_Uprising_of_1327": ["event","history","politics","russia","golden horde"],
+"Peter_of_Moscow": ["person","religion","christianity","history","russia","muscovy"],
+"Alexius,_Metropolitan_of_Kiev": ["person","religion","politics","history","russia","muscovy"],
+"Mikhail_of_Tver": ["ruler","politics","history","russia","tver"],
+"Tver_Uprising_of_1327": ["event","politics","history","russia","tver","golden horde"],
 "Simeon_of_Moscow": ["ruler","history","politics","russia"],
 "Black_Death_in_Russia": ["event","history","medicine","russia"],
 "Dmitry_Donskoy": ["ruler","warfare","history","russia"],
@@ -61085,7 +61088,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Teutonic_Order": ["institution","warfare","religion","history","europe","crusades"],
 "Mongol_tribute": ["practice","politics","history","golden horde","russia"],
 "Tokhtamysh–Timur_war": ["war","warfare","history","mongols","russia"],
-"Breakup_of_the_Golden_Horde": ["event","politics","history","mongols","russia"]
+"Breakup_of_the_Golden_Horde": ["event","politics","history","mongols","russia"],
+"Move_of_the_metropolitan_see_to_Moscow": ["event","religion","christianity","history","russia","muscovy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
