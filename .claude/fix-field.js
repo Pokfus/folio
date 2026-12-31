@@ -78,6 +78,7 @@ for (const [id, spec] of Object.entries(batch.cards)) {
       if (!text.includes(find)) die(id + " [" + lang + "] " + field + ": find string not present: «" + find + "»");
       text = text.replace(find, repl);
     }
+    require("./date-line").checkDeepTime(text, id + "." + field, die);
     edits.push({ id, lang, field, holder, text });
   }
 }

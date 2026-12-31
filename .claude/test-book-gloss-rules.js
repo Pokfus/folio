@@ -57,6 +57,7 @@ check("a glossary date's first year is read in every form the glossary writes", 
 // The glossary sort needs the actual year even when the book rule only needs a prehistory flag.
 const sortCases = [
   ...earlyDates,
+  ["625.000 years ago", 1950 - 625000], ["c. 4.568 – 4.567 billion years ago", 1950 - 4568000000],
   ["In Roman poetry by the late 1st century BCE", -100], ["Settled by the 7th century BCE", -700],
   ["First attested 3rd century CE", 201], ["1st century CE", 1], ["Iron Age – Roman period", null],
   ["9th–13th centuries CE", 801], ["9th–5th centuries BCE", -900],
@@ -66,7 +67,8 @@ const sortCases = [
   ["12.5 kya", 1950 - 12500], ["11,000 – 12,000 years ago", 1950 - 12000], ["First observed 7 January 1610", 1610]
 ];
 const sortFns = ["glossDatesFlat", "glossStartYear"].map(name => app.match(new RegExp("  function " + name + "\\([^]*?\\n  }"))[0]);
-const sortedYear = new Function("window", sortFns.join("\n") + "\nreturn glossStartYear;")({ GLOSSARY_DATES: sortCases.map(([d]) => d) });
+const ageFns = app.slice(app.indexOf("const DEEP_MAG ="), app.indexOf("function yearsAgo("));
+const sortedYear = new Function("window", ageFns + sortFns.join("\n") + "\nreturn glossStartYear;")({ GLOSSARY_DATES: sortCases.map(([d]) => d) });
 const badSort = sortCases.filter(([, year], i) => sortedYear(i) !== year);
 check("the glossary sorts ages before historical dates and respects shared units", !badSort.length, JSON.stringify(badSort));
 const B = [["c. 58–50 BCE", -58, -50], ["c. 500 BCE – 200 CE", -500, 200], ["c. 1469–70, printed 1485", 1469, 1470], ["c. 1550–50 BCE", -1550, -50], ["5th–3rd century BCE", -500, -201],

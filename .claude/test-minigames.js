@@ -744,7 +744,7 @@ function crosswordForPage(cells) {
       /* THE RAIL MUST NOT SPAN THE WHOLE OF HISTORY. Both ends in the same era is the readable form of
          "the span is capped at about the answer's own age", and a BCE puzzle whose rail reaches into CE
          would also be offering a tick reading "0 CE", a year the calendar has not got. */
-      const era = (s) => (/BCE/.test(s) ? "BCE" : /Mya|kya|Gya/.test(s) ? "deep" : "CE");
+      const era = (s) => (/BCE/.test(s) ? "BCE" : /years ago/.test(s) ? "deep" : "CE");
       check("[wy] …ruled in one era rather than across the whole of history", era(start.lo) === era(start.hi),
         start.lo + " → " + start.hi);
 
@@ -777,7 +777,7 @@ function crosswordForPage(cells) {
         return { first: first, next: true, second: h1(), fresh: !!document.querySelector("#wy-guess") && !document.querySelector(".wy-answer") };
       });
       check("[wy] …a round of five, and the next round follows", /Round 1\s*\/\s*5/.test(r2.first) && r2.next && /Round 2\s*\/\s*5/.test(r2.second) && r2.fresh, JSON.stringify(r2));
-      wyYear = (/It was ([^A-Z]*[\d.,]+\s*(?:BCE|CE|kya|Mya|Gya))/.exec(end.res) || [])[1];
+      wyYear = (/It was ([^A-Z]*[\d.,]+\s*(?:BCE|CE|(?:million |billion )?years ago))/.exec(end.res) || [])[1];
       wyRail = { lo: start.lo, hi: start.hi, max: start.max };
       check("[wy] …and the answer is a readable year", !!wyYear, String(wyYear));
     }

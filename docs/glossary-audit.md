@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2504 · ongoing.** 18,805 terms, 656 complete, 395 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2505 · ongoing.** 18,805 terms, 656 complete, 395 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1494,3 +1494,5 @@ Of 18,805 entries, 653 are complete, 398 in research, 194 blocked and 17,560 scr
 Seventeen open glossary references. Both cards passed the explicit and inferred citation checks on seven rows, including the two excavation seasons. Rechecked the ship popup with its date and corrected links at both widths in both themes. Main advanced to #1311 during this group.
 
 Of 18,805 entries, 656 are complete, 395 in research, 194 blocked and 17,560 screened only. Objects have 539 complete, 279 in research and 208 screened only. Restored 376 approvals with 521 reassessments left, including 126 blocked. Next in object-012 (17 complete, 22 in research and 1 screened only) are New York Kouros, Nickel and Nicotinamide adenine dinucleotide.
+
+**31 December 2026 · 1.2505 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Card histories and prehistoric dates.** Integrated #1311 at `44c86d023`. Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews. Checked the additional overlaps on this branch against both parents. Jupiter analogue now distinguishes eight detections among 202 stars from the estimated frequency after allowing for missed planets. The meteoroid history dates the Chelyabinsk fireball to 15 February 2013. No reassessment changed status. Continue with New York Kouros, Nickel and Nicotinamide adenine dinucleotide.

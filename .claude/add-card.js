@@ -49,7 +49,7 @@
 //                "answerFlag": { "src": "https://…", "credit": "…, public domain, via Wikimedia Commons (…)",
 //                          "alt": "The flag of Texas: a blue band at the hoist bearing a white star, …" }
 const fs = require("fs"), path = require("path");
-const { isDateList } = require("./date-line.js");
+const { isDateList, checkDeepTime } = require("./date-line.js");
 const { figureEchoes: factsEchoes } = require("./facts-echo.js");
 const { checkWhy, checkLeadsTo, loadCardYears, collectionIndex } = require("./card-links.js");
 const { checkWar } = require("./card-war.js");
@@ -235,6 +235,7 @@ const card = (() => {
   for (const k of Object.keys(raw)) { if (raw[k] === null) delete merged[k]; else merged[k] = raw[k]; }
   return merged;
 })();
+checkDeepTime(card, card.id || "card");
 for (const f of FIELDS) if (!(f in card)) { console.error("ERROR: card is missing field:", f); process.exit(1); }
 if (!card.id) { console.error("ERROR: card.id is empty"); process.exit(1); }
 

@@ -85,8 +85,14 @@ exists).
 
 ### Tables, pictures and references
 
-Every difficulty gets a table. A cited `example.table` with `head` and `rows` takes precedence over the live
-comparison with related cards. Verify the result. Inspect candidates from `review-card-images.js` and follow
+Every difficulty gets a table. A cited `example.table` with `head` and `rows` takes precedence.
+Otherwise the card displays a short history from its own cited background and date line. Review the result.
+When it misses key events or the dates are sparse, write a table with `example.label` set to `History`,
+column headings `Date or period` and `Development`, and at least two cited rows in chronological order.
+Use documented stages when dates are unknown. Distinguish publication years from the events studied.
+Run `node .claude/test-card-standards.js` to check coverage across the collection.
+
+Inspect candidates from `review-card-images.js` and follow
 `docs/combined-audit.md` for alternate sources and image review. Every source must have a reference on the card.
 Reindex remaining markers, including dates, family, tables and overview, when removing an entry.
 
@@ -158,6 +164,11 @@ Reindex remaining markers, including dates, family, tables and overview, when re
   facts ("scholars still disagree about…").
 - **British spelling** (colour, civilisation, centre, defence, practise as a verb).
 - **BCE / CE, never BC / AD**; the numeral leads ("301 CE").
+- **Spell out prehistoric dates throughout cards and glossary entries**, including data sections,
+  tables, headings and prose. Write `4.5 billion years ago` for `4.5 Bya` or `4.5 Gya` and
+  `2.6 million years ago` for `2.6 Mya`. Multiply values in `kya` by 1,000 and group thousands
+  with a full stop. Write `625.000 years ago` for `625 kya` and `625.000 – 500.000 years ago`
+  for `625 – 500 kya`. Preserve the wording of original citation titles.
 - **A century named is a numeral ordinal**: "11th century", "2nd millennium BCE" (a COUNT of centuries is in words, below).
 - **Every number from 11 upwards is a numeral** (2026-12-06, on request — it replaces "round ones below 100 may be
   words"): "aged 18", "about 20", "at 40", "13 letters", "27 chapters", never "eighteen", "twenty" or "forty". One to
@@ -225,7 +236,8 @@ Use a short label (up to 16 characters) and a value of up to 64 characters and t
 - **Every year the date line prints also appears in the background.**
 - Write a century as the span it means (`c. 700 – 600 BCE`), never "7th century" alone — the site
   sorts cards by the year it can read here. Never "1930s".
-- Deep time: `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`.
+- Spell out deep time as `4.5 billion years ago`, `c. 4.2 – 2 million years ago` or `625.000 years ago`.
+  Keep dates measured from 1950 in BP, such as `115,000 – 11,700 BP`.
 - No date at all → `""`.
 - **A card about one individual person uses the person template** (Nov 2026), up to 6 rows, in date
   order: `Birth` date, its place beneath (an empty-label continuation row, drawn dimmer); the reign or
@@ -367,7 +379,7 @@ Every card's answer term gets one, keyed by its English Wikipedia article slug.
 |---|---|
 | `slug` | the Wikipedia article slug, spaces → underscores, diacritics kept (`Eleusinian_Mysteries`) |
 | `description` | **3–5 sentences, 100–120 rendered words**, each ending with a footnote marker |
-| `date` | check the popup heading and paired cards. Give the most precise supported date or period, naming the phase or event where needed. Omit for undatable subjects. |
+| `date` | check the popup heading and paired cards. Give the most precise supported date or period, naming the phase or event where needed. Spell out prehistoric dates as in the description. Omit for undatable subjects. |
 | `tags` | at least 3, same vocabulary as card tags |
 | `aliases` | optional — other spellings or the card's exact answer if it differs from the title |
 | `sources` | at least 3 independently verified works, a majority open, same rules as card sources; every one pointed at by a marker |
@@ -443,6 +455,7 @@ with no single country attached. Same style rules as cards.
       non-English language; no Wikipedia; nothing invented.
 - [ ] Date line ≤4 rows, every year before 1000 marked BCE/CE, `c.` never inside a range, every year
       also in the background — or `""`.
+- [ ] Card and glossary dates use full units and full year counts such as `625.000 years ago`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
 - [ ] No `why` set (only the owner's curated sets ship).
 - [ ] One glossary entry per answer term: 3–5 sentences, 100–120 rendered words, ≥3 works, a majority open, markers on every sentence and a checked date or reason for omission.

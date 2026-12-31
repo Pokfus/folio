@@ -170,7 +170,7 @@ const srv = http.createServer((rq, rs) => {
   check("wh-051's table: Earth's ice ages, six rows, every footnote one of its own sources", ia.label === "Earth's great ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && await inList("wh-051", ia.fns), JSON.stringify(ia.fns));
   check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
   check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
-  check("wh-051's data section writes deep time in the compact notation, c. 34 Mya (docs/date-lines.md; spelt out until the December 2026 audit)", /c\. 34 Mya/.test(ia.dt) && !/million years ago/.test(ia.dt), ia.dt);
+  check("wh-051 spells out both ages in the data section", /c\. 34 million years ago/.test(ia.dt) && /c\. 2\.4 billion years ago/.test(ia.dt), ia.dt);
   /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
   await open("wh-054");
   const hg = await page.evaluate(() => {

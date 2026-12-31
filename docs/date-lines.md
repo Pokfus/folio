@@ -50,9 +50,10 @@ Write it with **`node .claude/set-date-line.js <batch.json>`** rather than by ha
 per card; the script builds the markup, so the shape cannot drift card to card). Both it and
 `add-card.js` hold the field to `.claude/date-line.js`: at most 4 rows, a label of at most 16
 characters, a value of at most 64 characters and 10 words, a number in every labelled row, and no
-sentence. **Deep spans are written in the compact notation** — `115,000 – 11,700 BP`, `c. 4.2 – 2 Mya`,
-`c. 2.6 Mya – 9700 BCE` — all of which `cardYears` parses, which is what keeps the deck in
-chronological order (see the "Deep time" bullet).
+sentence. **Spell out deep time** as `c. 4.5 billion years ago`, `c. 4.2 – 2 million years ago`
+or `625.000 years ago`. The length check counts “million years ago” or “billion years ago” as
+one unit. Keep BP and BCE dates in their own units, as in `115,000 – 11,700 BP` and
+`c. 2.6 million years ago – 9700 BCE`.
 **A CENTURY IS NOT A DATE `cardYears` CAN READ**, and a date line whose ONLY dates are centuries
 therefore yields no sort year at all — the card falls to 0, "timeless", which on a deck running in
 BCE puts it after every other card (Aug 2026, caught by `test-date-line.js` on `rm-047`, whose two
