@@ -19138,7 +19138,8 @@ window.GLOSSARY = {
 "Towns_of_Kievan_Rus'": "",
 "Slave_trade_in_Kievan_Rus'": "",
 "Architecture_in_Kievan_Rus'": "",
-"Legacy_of_Kievan_Rus'": ""
+"Legacy_of_Kievan_Rus'": "",
+"Teutonic_Order": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23022,13 +23023,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Alexander_Nevsky": "c. 1220–1263",
 "Battle_of_the_Neva": "1240",
 "Battle_on_the_Ice": "1242",
-"Algirdas": "reigned 1345–1377",
+"Algirdas": "c. 1296 – 1377",
 "Berke": "d. 1267",
-"Daniel_of_Galicia": "died 1264",
+"Daniel_of_Galicia": "1201–1264",
 "Diocese_of_Sarai": "from 1261",
 "Great_Troubles": "1359–1380",
-"Swedish–Novgorodian_Wars": "13th – 15th century",
-"Union_of_Krewo": "1385",
+"Swedish–Novgorodian_Wars": "1142–1445",
+"Union_of_Krewo": "14 August 1385",
 "Özbeg_Khan": "r. 1313–1341",
 "Tokhtamysh": "d. c. 1406 CE",
 "Battle_of_the_Terek_River": "1395 CE",
@@ -24862,7 +24863,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Robert_Koldewey": "1855–1925",
 "Stephanie_Dalley": "b. 1943",
 "Livonian_Order": "1237–1561",
-"Grand_Duchy_of_Lithuania": "1236–1795",
+"Grand_Duchy_of_Lithuania": "13th century – 1795",
 "Khanate_of_Kazan": "1438–1552",
 "Grand_Principality_of_Moscow": "1263–1547",
 "Meñli_I_Giray": "1445–1515",
@@ -28196,7 +28197,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dissolution_of_the_Soviet_Union": "1990–1991",
 "European_Union": "1 November 1993",
 "COVID-19_pandemic": "2019–2023",
-"Yam_(route)": "13th century on"
+"Yam_(route)": "13th century on",
+"Teutonic_Order": "1190–present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33246,7 +33248,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Livonian_Order": ["Livonian Order","Livonian branch of the Teutonic Order","Livonian knights"],
 "Algirdas": ["Olgerd","Olgierd"],
 "Berke": ["Berke Khan","Berka","Berke"],
-"Daniel_of_Galicia": ["Danylo of Halych","Daniil Romanovich","Daniel Romanovich"],
+"Daniel_of_Galicia": ["Danylo of Halych","Daniil Romanovich","Daniel Romanovich","Danylo Romanovych"],
 "Diocese_of_Sarai": ["Sarai diocese","eparchy of Sarai","bishopric of Sarai"],
 "Grand_Duchy_of_Lithuania": ["Grand Duchy","Lithuanian grand duchy"],
 "Great_Troubles": ["great zamyatnya","Great Troubles of the Horde","Great Turmoil"],
@@ -41554,7 +41556,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Church_of_the_Intercession_on_the_Nerl": ["Church of the Intercession on the Nerl","Pokrova na Nerli"],
 "Varangian_Guard": ["Varangian Guard"],
 "Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"],
-"Yam_(route)": ["Mongol yam","Mongol relay post","Mongol postal system"]
+"Yam_(route)": ["Mongol yam","Mongol relay post","Mongol postal system"],
+"Teutonic_Order": ["Teutonic Knights","Teutonic Order","Deutscher Orden","German Order"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49918,15 +49921,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Battle_of_the_Neva": ["battle","warfare","history","novgorod","russia"],
 "Battle_on_the_Ice": ["battle","warfare","history","novgorod","russia"],
 "Livonian_Order": ["institution","warfare","religion","history","europe"],
-"Algirdas": ["ruler","person","history","warfare","lithuania"],
+"Algirdas": ["ruler","person","history","lithuania","warfare"],
 "Berke": ["ruler","person","religion","islam","history","asia"],
-"Daniel_of_Galicia": ["ruler","person","history","politics","ukraine"],
+"Daniel_of_Galicia": ["ruler","person","history","ukraine","politics"],
 "Diocese_of_Sarai": ["institution","religion","christianity","history","russia"],
 "Grand_Duchy_of_Lithuania": ["state","history","politics","lithuania","belarus","ukraine"],
 "Great_Troubles": ["war","event","politics","history","russia","asia"],
 "Swedish–Novgorodian_Wars": ["war","warfare","history","russia","sweden","novgorod"],
 "Tamga": ["institution","trade","history","asia","russia"],
-"Union_of_Krewo": ["treaty","history","politics","lithuania","poland"],
+"Union_of_Krewo": ["event","treaty","history","politics","lithuania","poland"],
 "Özbeg_Khan": ["ruler","person","religion","islam","history","asia"],
 "Mamai": ["person","ruler","history","warfare","mongols"],
 "Tokhtamysh": ["person","ruler","history","warfare","mongols"],
@@ -61070,7 +61073,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Towns_of_Kievan_Rus'": ["concept","urbanism","history","kievan rus","trade","fortification"],
 "Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"],
 "Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
-"Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"]
+"Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
+"Teutonic_Order": ["institution","warfare","religion","history","europe","crusades"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

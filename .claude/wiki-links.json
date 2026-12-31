@@ -58480,12 +58480,11 @@
   },
   "ru-106": {
    "answer": "Tatar yoke",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Tatar yoke",
-   "target": "Mongol invasion of Kievan Rus'#Legacy"
+   "title": "Tatar yoke",
+   "url": "https://en.wikipedia.org/wiki/Tatar_yoke",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-107": {
    "answer": "Alexander Nevsky",
@@ -58509,11 +58508,12 @@
    "status": "ok"
   },
   "ru-110": {
-   "answer": "Livonian Order",
-   "title": "Livonian Order",
-   "url": "https://en.wikipedia.org/wiki/Livonian_Order",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Teutonic Order",
+   "title": "Teutonic Order",
+   "url": "https://en.wikipedia.org/wiki/Teutonic_Order",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-111": {
    "answer": "Swedish–Novgorodian Wars",
