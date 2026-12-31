@@ -28237,7 +28237,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nalanda_mahavihara": "5th–13th century CE",
 "Puranas": "4th century BCE – c. 1000 CE",
 "Shakuntala_(play)": "c. 400 CE",
-"Maukharis_of_Kannauj": "c. 550 – 605 CE"
+"Maukharis_of_Kannauj": "c. 550 – 605 CE",
+"Early_medieval_India": "c. 600 – 1200 CE",
+"Tripartite_Struggle": "c. 790 – 916 CE",
+"Pratihara_dynasty": "c. 730 – 1027 CE",
+"Pala_Empire": "c. 750 – 1161 CE",
+"Somapura_Mahavihara": "Built c. 770 – 821 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
