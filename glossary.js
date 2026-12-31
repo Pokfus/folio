@@ -25635,12 +25635,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shore_Temple": "c. 700 – 728 CE",
 "Pancha_Rathas": "c. 630 – 668 CE",
 "Pallava–Chalukya_wars": "c. 618 – 753 CE",
-"Tamil_bhakti": "c. 600–850",
-"Alvars": "c. 500–850",
-"Nayanars": "c. 550–850",
-"Tevaram": "c. 600–800",
-"Koon_Pandiyan": "7th century",
-"Vijayalaya_Chola": "c. 850–871",
+"Tamil_bhakti": "6th – 9th centuries CE",
+"Alvars": "c. 6th – 9th centuries CE",
+"Nayanars": "c. 6th – 9th centuries CE",
+"Tevaram": "c. 600 – 800 CE",
+"Koon_Pandiyan": "Reigned c. 650 – 710 CE, if he was Arikesari Maravarman",
+"Vijayalaya_Chola": "Reigned c. 850 – 871 CE",
 "Rajaraja_I": "947–1014",
 "Brihadisvara_Temple": "c. 1010",
 "Rajendra_I": "971–1044",
@@ -28268,7 +28268,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lingayatism": "c. 12th century CE – present",
 "Motupalli": "13th – 14th century CE",
 "Shravanabelagola": "c. 600 CE – present",
-"Kanchipuram": "Pallava capital c. 4th – late 9th century CE"
+"Kanchipuram": "Pallava capital c. 4th – late 9th century CE",
+"Pandya_dynasty": "Recorded from the 3rd century BCE to the 17th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -55410,9 +55411,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kanchipuram": ["city","history","religion","tamil nadu","india"],
 "Pancha_Rathas": ["building","architecture","religion","pallavas","india"],
 "Pallava–Chalukya_wars": ["war","warfare","history","pallavas","chalukyas","india"],
-"Pandya_dynasty": ["dynasty","history","politics","pandyas","india"],
-"Madurai": ["city","history","religion","tamil nadu","india"],
-"Tamil_bhakti": ["religion","literature","history","hinduism","india"],
+"Pandya_dynasty": ["dynasty","history","politics","tamil nadu","india"],
+"Madurai": ["place","city","history","religion","india"],
+"Tamil_bhakti": ["religion","history","literature","hinduism","india"],
 "Alvars": ["people","religion","literature","hinduism","india"],
 "Nayanars": ["people","religion","literature","hinduism","india"],
 "Tevaram": ["text","literature","religion","hinduism","india"],
