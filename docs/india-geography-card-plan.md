@@ -23,29 +23,20 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written so far (2026-11-15): 34 cards** — the states `gin-001`–`gin-018` and their capitals `gin-501`–`gin-508` and
-`gin-511`–`gin-518`; `gin-509` and `gin-510` are deferred (see "As written" below). The cities, water and mountains decks
-are not begun. The next card to write is the lowest `gin-NNN` not in `data.js` — `gin-019` Delhi:
+**Written by 31 December 2026 — 53 cards.** All 36 states and union territories are in the first deck.
+The capitals deck has 16 cards (`gin-501`–`gin-508` and `gin-511`–`gin-518`), and Other great cities has
+Ahmedabad (`gin-701`). Water and mountains have no cards yet. The first two results below, `gin-509` and
+`gin-510`, are deferred for sourcing (see “As written”). Continue with **`gin-520` Srinagar**.
 
     node .claude/next-cards.js gin- 5
 
 ---
 
-## ⚠ The two shape decks wait for the Atlas, and why
+## The Atlas layer for states and capitals
 
-A map card shades a shape that the Atlas engine already holds: `atlas/data/card-faces.js` joins a layer's key
-to an **admin-1 entity of `topology.bin`** (`.claude/atlas-build/build-card-faces.js`). **`topology.bin` carries
-admin-1 units for four countries only — the United States, China, Russia and the UK's nations** (`ADMIN1` in
-`.claude/atlas-build/build-admin.js`; design decision Q-A7 (a) in `docs/atlas-v2-design.md`). India has none, so
-there is no shape for a state card to shade and no layer for a capital's dot to sit in. Measured 2026-10-30:
-the header's entity table holds 0 entities with an `IN-` code and 0 children of `adm0:ind`.
-
-**The route is decided (2026-10-30): a lazy admin-1 layer, not a rebuild.** 📖 **`docs/atlas-v2-admin1-layer.md`** —
-India's 36 units go into `atlas/data/admin1.bin`, a file in `history.bin`'s format conflated onto the committed core, so
-`topology.bin` and everything pinned to it stay untouched, the states are shaded in card windows AND drawn on the Personal
-Atlas, and a later country is a spec row and a rebuild of that one file. The decks become writable at **step 2** of that
-plan (the engine slot and the card windows); until then no `gin-0NN` or `gin-5NN` card is written, and `add-card.js`
-would refuse the unknown layer anyway.
+Both decks use the 36 units in the Atlas’s `india-states` layer. The Atlas loads them from
+`atlas/data/admin1.bin` for the card windows and the Personal Atlas. See `docs/atlas-v2-admin1-layer.md`
+for the design and build history.
 
 Two routes were measured and set aside, and the design note records both: India's admin-1 inside `topology.bin` (a
 whole-Atlas rebuild per country; the every-country trial grew the first download by about a megabyte and did not pack),
@@ -254,7 +245,19 @@ before keying the state (`Punjab,_India` is Wikipedia's title for it). Grep befo
 which overwrites in silence. *Bengal*, *Kashmir* and *Hyderabad* (the city against the princely state) want
 the same care.
 
-## As written (Nov 2026): the batch log
+## As written
+
+**31 December 2026 — `gin-020`–`gin-036`.** These 17 cards finish the first deck. Each table compares 1991,
+2001 and 2011 on present boundaries using the census series published by City Population. The 1991 figures
+for Jammu and Kashmir and Ladakh are estimates. Their areas cover the land India administers. For
+Lakshadweep the cards use the census area of 30 km², also given by the Forest Survey of India.
+
+Sikkim’s date line gives the effective date of the constitutional amendment, 26 April 1975. The background
+explains the observance on 16 May. The district administration dates the merger of Dadra and Nagar
+Haveli with Daman and Diu to 26 January 2020. The Uttarakhand and Himachal Pradesh backgrounds cover the roles of
+Gairsain and Dharamshala. Chandigarh shares the glossary entry used by the two capital cards.
+
+### November 2026
 
 **Sourcing, measured 2026-11-15** (`check-reach.js` plus probes). Most `*.gov.in` / `*.nic.in` hosts time out from the
 sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these answer and carry the decks**:
@@ -280,13 +283,12 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
   prose may give as a separate figure.
 - **Andhra Pradesh's figures are derived** (undivided AP in A-01 less Telangana's own published figures) and the card's
   `notes` says so; **Telangana's are the state government's** (35,003,674; 112,077 km²), never the map's.
-- **Map cards carry no `why`** (`checkWhy` exempts them); the glossary term of each answer is new and written from the
-  card's own sources.
+- **Map cards carry no `why`** (`checkWhy` exempts them). The first batch’s glossary entries use the cards’ own sources.
 
 - **The two Chandigarh capitals** (`gin-516` Punjab, `gin-518` Haryana) ask *"The dot marks ___, capital of the shaded
   state though it lies in a union territory beside it."* and say so again in the background; the two backgrounds are
   written separately from the same open sources (Mihkelson et al. 2024 on the master plan, the Constitution on the 1966
-  act), and the glossary term `Chandigarh` is shared with the union territory's own card, `gin-031`, still to be written.
+  act), and the glossary term `Chandigarh` is shared with the union territory's own card, `gin-031`.
 - **Dispur** (`gin-515`) is a ward of Guwahati, not a census town: its grid gives Guwahati's figures under labelled rows
   and the ward's own size from the ward table of Basumatary and Anand (2018).
 - **The sentences that failed review, and why** (recorded so a later batch does not repeat them): a claim inferred rather
@@ -307,7 +309,7 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
 
 ## The states and union territories — `geo-india-states`
 
-Thirty-six cards, by 2011 census population. **Waits for India's admin-1 in the Atlas** (above).
+All 36 cards are complete. Card numbers follow the 2011 census population ranking.
 
   gin-001  Uttar Pradesh
   gin-002  Maharashtra
@@ -348,8 +350,8 @@ Thirty-six cards, by 2011 census population. **Waits for India's admin-1 in the 
 
 ## The capitals — `geo-india-capitals`
 
-Thirty-four cards, each 500 above its unit; `gin-519` (Delhi) and `gin-531` (Chandigarh) are unused. **Waits
-for India's admin-1 in the Atlas** (above).
+Each of the 34 planned cards is numbered 500 above its unit. The plan leaves `gin-519` (Delhi) and
+`gin-531` (Chandigarh) unused.
 
   gin-501  Lucknow  [Uttar Pradesh]
   gin-502  Mumbai  [Maharashtra]

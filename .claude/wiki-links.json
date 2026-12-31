@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T02:14Z",
+ "generated": "2026-12-31T02:47Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11915,
+  "ok": 11932,
   "redirect-broader": 1153,
   "redirect-variant": 648,
   "section-redirect": 316,
@@ -127338,6 +127338,125 @@
    "via": "glossary",
    "status": "redirect-variant",
    "from": "Embryonic development"
+  },
+  "gin-020": {
+   "answer": "Jammu and Kashmir",
+   "title": "Jammu and Kashmir (union territory)",
+   "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-021": {
+   "answer": "Uttarakhand",
+   "title": "Uttarakhand",
+   "url": "https://en.wikipedia.org/wiki/Uttarakhand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-022": {
+   "answer": "Himachal Pradesh",
+   "title": "Himachal Pradesh",
+   "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-023": {
+   "answer": "Tripura",
+   "title": "Tripura",
+   "url": "https://en.wikipedia.org/wiki/Tripura",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-024": {
+   "answer": "Meghalaya",
+   "title": "Meghalaya",
+   "url": "https://en.wikipedia.org/wiki/Meghalaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-025": {
+   "answer": "Manipur",
+   "title": "Manipur",
+   "url": "https://en.wikipedia.org/wiki/Manipur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-026": {
+   "answer": "Nagaland",
+   "title": "Nagaland",
+   "url": "https://en.wikipedia.org/wiki/Nagaland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-027": {
+   "answer": "Goa",
+   "title": "Goa",
+   "url": "https://en.wikipedia.org/wiki/Goa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-028": {
+   "answer": "Arunachal Pradesh",
+   "title": "Arunachal Pradesh",
+   "url": "https://en.wikipedia.org/wiki/Arunachal_Pradesh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-029": {
+   "answer": "Puducherry",
+   "title": "Puducherry (union territory)",
+   "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-030": {
+   "answer": "Mizoram",
+   "title": "Mizoram",
+   "url": "https://en.wikipedia.org/wiki/Mizoram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-031": {
+   "answer": "Chandigarh",
+   "title": "Chandigarh",
+   "url": "https://en.wikipedia.org/wiki/Chandigarh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-032": {
+   "answer": "Sikkim",
+   "title": "Sikkim",
+   "url": "https://en.wikipedia.org/wiki/Sikkim",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-033": {
+   "answer": "Dadra and Nagar Haveli and Daman and Diu",
+   "title": "Dadra and Nagar Haveli and Daman and Diu",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-034": {
+   "answer": "Andaman and Nicobar Islands",
+   "title": "Andaman and Nicobar Islands",
+   "url": "https://en.wikipedia.org/wiki/Andaman_and_Nicobar_Islands",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-035": {
+   "answer": "Ladakh",
+   "title": "Ladakh",
+   "url": "https://en.wikipedia.org/wiki/Ladakh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-036": {
+   "answer": "Lakshadweep",
+   "title": "Lakshadweep",
+   "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

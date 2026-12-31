@@ -18884,7 +18884,23 @@ window.GLOSSARY = {
 "Contraception": "",
 "Assisted_reproductive_technology": "",
 "Placenta": "",
-"Embryonic_development": ""
+"Embryonic_development": "",
+"Jammu_and_Kashmir_(union_territory)": "",
+"Uttarakhand": "",
+"Himachal_Pradesh": "",
+"Tripura": "",
+"Meghalaya": "",
+"Manipur": "",
+"Nagaland": "",
+"Goa": "",
+"Arunachal_Pradesh": "",
+"Puducherry_(union_territory)": "",
+"Mizoram": "",
+"Sikkim": "",
+"Dadra_and_Nagar_Haveli_and_Daman_and_Diu": "",
+"Andaman_and_Nicobar_Islands": "",
+"Ladakh": "",
+"Lakshadweep": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -27821,7 +27837,23 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pope_Leo_III": "Elected 26 December 795 CE, died 12 June 816 CE",
 "Louis_the_Pious": "16 April 778 – 20 June 840 CE",
 "Aachen": "Charlemagne’s main residence from the 790s CE",
-"Sliding_filament_theory": "Papers published 22 May 1954"
+"Sliding_filament_theory": "Papers published 22 May 1954",
+"Jammu_and_Kashmir_(union_territory)": "Union territory 31 October 2019",
+"Uttarakhand": "Renamed 1 January 2007",
+"Himachal_Pradesh": "Statehood 25 January 1971",
+"Tripura": "Statehood 21 January 1972",
+"Meghalaya": "Statehood 21 January 1972",
+"Manipur": "Statehood 21 January 1972",
+"Nagaland": "Statehood 1 December 1963",
+"Goa": "Statehood 30 May 1987",
+"Arunachal_Pradesh": "Statehood 20 February 1987",
+"Puducherry_(union_territory)": "Renamed 1 October 2006",
+"Mizoram": "Statehood 20 February 1987",
+"Sikkim": "Act effective 26 April 1975",
+"Dadra_and_Nagar_Haveli_and_Daman_and_Diu": "Merger 26 January 2020",
+"Andaman_and_Nicobar_Islands": "Capital renamed 13 September 2024",
+"Ladakh": "Union territory 31 October 2019",
+"Lakshadweep": "Renamed 1 November 1973"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41025,7 +41057,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Contraception": ["birth control"],
 "Assisted_reproductive_technology": ["assisted reproduction","assisted reproductive technologies"],
 "Placenta": ["placentas"],
-"Embryonic_development": ["embryogenesis"]
+"Embryonic_development": ["embryogenesis"],
+"Jammu_and_Kashmir_(union_territory)": ["Jammu and Kashmir"],
+"Uttarakhand": ["Uttaranchal"],
+"Puducherry_(union_territory)": ["Puducherry"],
+"Lakshadweep": ["Laccadive, Minicoy and Amindivi Islands"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -60286,7 +60322,23 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Contraception": ["concept","science","biology","reproduction","medicine"],
 "Assisted_reproductive_technology": ["concept","science","biology","reproduction","medicine"],
 "Placenta": ["concept","science","biology","reproduction","pregnancy"],
-"Embryonic_development": ["concept","science","biology","reproduction","development"]
+"Embryonic_development": ["concept","science","biology","reproduction","development"],
+"Jammu_and_Kashmir_(union_territory)": ["place","geography","india","union territory","north india"],
+"Uttarakhand": ["place","geography","india","state","north india"],
+"Himachal_Pradesh": ["place","geography","india","state","north india"],
+"Tripura": ["place","geography","india","state","north-east india"],
+"Meghalaya": ["place","geography","india","state","north-east india"],
+"Manipur": ["place","geography","india","state","north-east india"],
+"Nagaland": ["place","geography","india","state","north-east india"],
+"Goa": ["place","geography","india","state","west india"],
+"Arunachal_Pradesh": ["place","geography","india","state","north-east india"],
+"Puducherry_(union_territory)": ["place","geography","india","union territory","south india"],
+"Mizoram": ["place","geography","india","state","north-east india"],
+"Sikkim": ["place","geography","india","state","north-east india"],
+"Dadra_and_Nagar_Haveli_and_Daman_and_Diu": ["place","geography","india","union territory","west india"],
+"Andaman_and_Nicobar_Islands": ["place","geography","india","union territory","andaman sea"],
+"Ladakh": ["place","geography","india","union territory","north india"],
+"Lakshadweep": ["place","geography","india","union territory","arabian sea"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

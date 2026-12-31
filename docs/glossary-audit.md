@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2459 · ongoing.** 18,884 terms, 461 complete, 590 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2460 · ongoing.** 18,900 terms, 461 complete, 590 in research, 194 blocked, 17,655 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+India geography cards `gin-020`–`gin-036` add 16 terms to screening. Each of the 17 answers has a single glossary match. The union territory card for Chandigarh shares the entry used by the capital cards for Punjab and Haryana. The entries for Jammu and Kashmir and Puducherry identify the union territories.
 
 Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
 
