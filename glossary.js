@@ -25606,11 +25606,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ctesias": "fl. c. 401 – 397 BCE",
 "Dhana_Nanda": "overthrown c. 321 BCE",
 "Seleucid–Mauryan_War": "c. 305–303 BCE",
-"Megasthenes": "c. 350–290 BCE",
+"Megasthenes": "active c. 300 BCE",
 "Bindusara": "c. 297–273 BCE",
-"Kalinga_War": "c. 262 BCE",
+"Kalinga_War": "c. 261/260 BCE",
 "Minor_Rock_Edicts": "c. 257 BCE",
-"Major_Rock_Edicts": "c. 257–256 BCE",
+"Major_Rock_Edicts": "c. 257 – 256 BCE",
 "Mahavira": "599–527 BCE, by tradition",
 "Hindush": "from c. 518 BCE",
 "Kanishka": "c. 127–150 CE",
@@ -28196,7 +28196,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dissolution_of_the_Soviet_Union": "1990–1991",
 "European_Union": "1 November 1993",
 "COVID-19_pandemic": "2019–2023",
-"Ajivika": "c. 600 BCE – after 1300 CE"
+"Ajivika": "c. 600 BCE – after 1300 CE",
+"Indica_(Megasthenes)": "c. 300 BCE",
+"Ashoka's_policy_of_Dhamma": "from c. 257 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
