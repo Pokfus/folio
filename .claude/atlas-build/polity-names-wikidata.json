@@ -161,7 +161,37 @@
   "Q80702": "Spanish Empire",
   "Q83618": "Maratha Empire",
   "Q173282": "Khazars",
-  "Q188712": "Empire of Japan"
+  "Q188712": "Empire of Japan",
+  "Q282475": "Kingdom of Kartli-Kakheti",
+  "Q154849": "Grand Duchy of Tuscany",
+  "Q27306": "Kingdom of Prussia",
+  "Q256961": "Electorate of Bavaria",
+  "Q4919413": "Post-Angkor Cambodia",
+  "Q519718": "Taungoo dynasty",
+  "Q770833": "Danish Gold Coast",
+  "Q1530762": "Kingdom of Kandy",
+  "Q4807130": "Dutch Cape Colony",
+  "Q770776": "Dutch Gold Coast",
+  "Q161885": "Kingdom of Great Britain",
+  "Q215530": "Kingdom of Ireland",
+  "Q230791": "Kingdom of Scotland",
+  "Q156199": "Electorate of Saxony",
+  "Q2301908": "Nguyễn lords",
+  "Q47261": "Duchy of Bavaria",
+  "Q148499": "Margraviate of Brandenburg",
+  "Q153091": "Duchy of Prussia",
+  "Q600093": "Habsburg Spain",
+  "Q45670": "Kingdom of Portugal",
+  "Q622783": "Spanish Netherlands",
+  "Q28025": "Ryukyu Kingdom",
+  "Q1709007": "Portuguese Ceylon",
+  "Q1317991": "Mạc dynasty",
+  "Q1188459": "Yarkent Khanate",
+  "Q1136188": "Saadi dynasty",
+  "Q1059707": "Lanna",
+  "Q400998": "Ahmadnagar Sultanate",
+  "Q186096": "Tsardom of Russia",
+  "Q1588434": "Thanjavur Nayak kingdom"
  },
  "statements": {
   "Q17427": [
@@ -347,6 +377,13 @@
   ]
  },
  "datedItems": {
+  "Hồ dynasty": [
+   {
+    "item": "Q1209047",
+    "inc": "1400-03-31",
+    "dis": "1407-06-25"
+   }
+  ],
   "Eastern Wu": [
    {
     "item": "Q274488",
@@ -1985,6 +2022,230 @@
     "item": "Q147909",
     "inc": "1908-01-01",
     "dis": "1946-09-15"
+   }
+  ],
+  "Kingdom of Kartli-Kakheti": [
+   {
+    "item": "Q282475",
+    "inc": "1762-01-01",
+    "dis": "1801-01-01"
+   }
+  ],
+  "Grand Duchy of Tuscany": [
+   {
+    "item": "Q154849",
+    "inc": "1569-09-06",
+    "dis": "1860-01-01"
+   }
+  ],
+  "Kingdom of Prussia": [
+   {
+    "item": "Q27306",
+    "inc": "1701-01-18",
+    "dis": "1918-11-09"
+   }
+  ],
+  "Electorate of Bavaria": [
+   {
+    "item": "Q256961",
+    "inc": "1623-02-25",
+    "dis": "1805-12-31"
+   }
+  ],
+  "Post-Angkor Cambodia": [
+   {
+    "item": "Q4919413",
+    "inc": "1431-01-01",
+    "dis": "1863-01-01"
+   }
+  ],
+  "Taungoo dynasty": [
+   {
+    "item": "Q519718",
+    "inc": "1485-01-01",
+    "dis": "1752-03-23"
+   }
+  ],
+  "Danish Gold Coast": [
+   {
+    "item": "Q770833",
+    "inc": "1658-01-01",
+    "dis": "1850-01-01"
+   }
+  ],
+  "Kingdom of Kandy": [
+   {
+    "item": "Q1530762",
+    "inc": "1469-01-01",
+    "dis": "1815-01-01"
+   }
+  ],
+  "Dutch Cape Colony": [
+   {
+    "item": "Q4807130",
+    "inc": "1652-04-06",
+    "dis": "1795-08-07"
+   }
+  ],
+  "Dutch Gold Coast": [
+   {
+    "item": "Q770776",
+    "inc": "1598-01-01",
+    "dis": "1872-01-01"
+   }
+  ],
+  "Kingdom of Great Britain": [
+   {
+    "item": "Q161885",
+    "inc": "1707-05-12",
+    "dis": "1801-01-01"
+   }
+  ],
+  "Kingdom of Ireland": [
+   {
+    "item": "Q215530",
+    "inc": "1542-01-01",
+    "dis": "1801-01-01"
+   }
+  ],
+  "Kingdom of Scotland": [
+   {
+    "item": "Q230791",
+    "inc": "0843-01-01",
+    "dis": "1707-04-30"
+   }
+  ],
+  "Electorate of Saxony": [
+   {
+    "item": "Q156199",
+    "inc": "1356-01-01",
+    "dis": "1806-12-19"
+   }
+  ],
+  "Nguyễn lords": [
+   {
+    "item": "Q2301908",
+    "inc": "1558-01-01",
+    "dis": "1802-01-01"
+   }
+  ],
+  "Duchy of Bavaria": [
+   {
+    "item": "Q47261",
+    "inc": "0907-01-01",
+    "dis": "1805-01-01"
+   }
+  ],
+  "Margraviate of Brandenburg": [
+   {
+    "item": "Q148499",
+    "inc": "1157-06-18",
+    "dis": "1806-01-01"
+   }
+  ],
+  "Duchy of Prussia": [
+   {
+    "item": "Q153091",
+    "inc": "1525-01-01",
+    "dis": "1618-01-01"
+   }
+  ],
+  "Habsburg Spain": [
+   {
+    "item": "Q600093",
+    "inc": "1516-01-01",
+    "dis": "1700-01-01"
+   }
+  ],
+  "Kingdom of Portugal": [
+   {
+    "item": "Q45670",
+    "inc": "1139-08-01",
+    "dis": "1910-10-05"
+   }
+  ],
+  "Portuguese Empire": [
+   {
+    "item": "Q200464",
+    "inc": "1415-08-30",
+    "dis": "1999-12-20"
+   }
+  ],
+  "Spanish Netherlands": [
+   {
+    "item": "Q622783",
+    "inc": "1581-01-01",
+    "dis": "1714-01-01"
+   }
+  ],
+  "Ryukyu Kingdom": [
+   {
+    "item": "Q28025",
+    "inc": "1429-01-01",
+    "dis": "1879-01-01"
+   }
+  ],
+  "Portuguese Ceylon": [
+   {
+    "item": "Q1709007",
+    "inc": "1505-01-01",
+    "dis": "1658-01-01"
+   }
+  ],
+  "Mạc dynasty": [
+   {
+    "item": "Q1317991",
+    "inc": "1527-01-01",
+    "dis": "1677-01-01"
+   }
+  ],
+  "Yarkent Khanate": [
+   {
+    "item": "Q1188459",
+    "inc": "1514-01-01",
+    "dis": "1679-01-01"
+   }
+  ],
+  "Saadi dynasty": [
+   {
+    "item": "Q1136188",
+    "inc": "1549-01-01",
+    "dis": "1659-01-01"
+   }
+  ],
+  "Lanna": [
+   {
+    "item": "Q1059707",
+    "inc": "1292-01-01",
+    "dis": "1775-01-15"
+   }
+  ],
+  "Ahmadnagar Sultanate": [
+   {
+    "item": "Q400998",
+    "inc": "1490-01-01",
+    "dis": "1636-01-01"
+   }
+  ],
+  "Tsardom of Russia": [
+   {
+    "item": "Q186096",
+    "inc": "1547-01-01",
+    "dis": "1721-11-02"
+   }
+  ],
+  "Thanjavur Nayak kingdom": [
+   {
+    "item": "Q1588434",
+    "inc": "1532-01-01",
+    "dis": "1673-01-01"
+   }
+  ],
+  "Northern Song dynasty": [
+   {
+    "item": "Q319460",
+    "inc": "0960-01-01",
+    "dis": "1127-01-01"
    }
   ]
  }

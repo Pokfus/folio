@@ -1,0 +1,366 @@
+id,field,original,installed
+pol:almohad_caliphate,cards,,"[""wh-468"",""wh-520"",""wh-567""]"
+pol:almohad_caliphate,id,,pol:almohad_caliphate
+pol:almohad_caliphate,kind,,polity
+pol:almohad_caliphate,name,,Almohad Caliphate
+pol:almohad_caliphate,qid,,Q199688
+pol:almohad_caliphate,sourceNames,,"[""Almohad Caliphate""]"
+pol:almohad_caliphate,span,,"[1200,1200]"
+pol:almohad_caliphate,wiki,,Almohad Caliphate
+pol:angevin_lands,cards,,[]
+pol:angevin_lands,id,,pol:angevin_lands
+pol:angevin_lands,kind,,polity
+pol:angevin_lands,name,,Continental Angevin lands
+pol:angevin_lands,qid,,Q538677
+pol:angevin_lands,sourceNames,,"[""Angevin Empire""]"
+pol:angevin_lands,span,,"[1200,1200]"
+pol:angevin_lands,unlinked,,True
+pol:angevin_lands,wiki,,Angevin Empire
+pol:armenian_kingdom_of_cilicia,span,"[1300,1300]","[1200,1300]"
+pol:ayyubid_realms,cards,,"[""wh-484"",""wh-485""]"
+pol:ayyubid_realms,id,,pol:ayyubid_realms
+pol:ayyubid_realms,kind,,polity
+pol:ayyubid_realms,name,,Ayyubid realms
+pol:ayyubid_realms,note,,"For 1200–01 the Atlas uses Cliopatria’s 1202 outline to approximate the Ayyubid family governments. It leaves out Mosul and Mardin, but also misses Mayyafariqin."
+pol:ayyubid_realms,qid,,Q180114
+pol:ayyubid_realms,sourceNames,,"[""Ayyubid Sultanate""]"
+pol:ayyubid_realms,span,,"[1200,1201]"
+pol:ayyubid_realms,wiki,,Ayyubid dynasty
+pol:banate_of_bosnia,cards,,[]
+pol:banate_of_bosnia,id,,pol:banate_of_bosnia
+pol:banate_of_bosnia,kind,,polity
+pol:banate_of_bosnia,name,,Banate of Bosnia
+pol:banate_of_bosnia,qid,,Q3627069
+pol:banate_of_bosnia,sourceNames,,"[""Banate of Bosnia""]"
+pol:banate_of_bosnia,span,,"[1199,1201]"
+pol:banate_of_bosnia,unlinked,,True
+pol:banate_of_bosnia,wiki,,Banate of Bosnia
+pol:banu_ghaniya_in_the_balearics,cards,,[]
+pol:banu_ghaniya_in_the_balearics,id,,pol:banu_ghaniya_in_the_balearics
+pol:banu_ghaniya_in_the_balearics,kind,,polity
+pol:banu_ghaniya_in_the_balearics,name,,Banu Ghaniya in the Balearics
+pol:banu_ghaniya_in_the_balearics,qid,,Q2895891
+pol:banu_ghaniya_in_the_balearics,sourceNames,,"[""Almoravid Dynasty""]"
+pol:banu_ghaniya_in_the_balearics,span,,"[1200,1200]"
+pol:banu_ghaniya_in_the_balearics,unlinked,,True
+pol:banu_ghaniya_in_the_balearics,wiki,,Banu Ghaniya
+pol:chandela_kingdom,cards,,"[""in-210"",""in-211"",""in-212"",""in-302""]"
+pol:chandela_kingdom,id,,pol:chandela_kingdom
+pol:chandela_kingdom,kind,,polity
+pol:chandela_kingdom,name,,Chandela Kingdom
+pol:chandela_kingdom,qid,,Q2039087
+pol:chandela_kingdom,sourceNames,,"[""Chandela Kingdom""]"
+pol:chandela_kingdom,span,,"[1199,1201]"
+pol:chandela_kingdom,wiki,,Chandelas of Jejakabhukti
+pol:chaulukya_dynasty,cards,,"[""gin-009"",""in-209"",""in-214"",""in-215""]"
+pol:chaulukya_dynasty,id,,pol:chaulukya_dynasty
+pol:chaulukya_dynasty,kind,,polity
+pol:chaulukya_dynasty,name,,Chaulukya Dynasty
+pol:chaulukya_dynasty,qid,,Q18211496
+pol:chaulukya_dynasty,sourceNames,,"[""Chaulukya Dynasty""]"
+pol:chaulukya_dynasty,span,,"[1199,1201]"
+pol:chaulukya_dynasty,wiki,,Chaulukya dynasty
+pol:county_of_blois,cards,,[]
+pol:county_of_blois,id,,pol:county_of_blois
+pol:county_of_blois,kind,,polity
+pol:county_of_blois,name,,County of Blois
+pol:county_of_blois,qid,,Q19336869
+pol:county_of_blois,sourceNames,,"[""County of Blôis""]"
+pol:county_of_blois,span,,"[1199,1201]"
+pol:county_of_blois,unlinked,,True
+pol:county_of_blois,wiki,,County of Blois
+pol:county_of_boulogne,cards,,[]
+pol:county_of_boulogne,id,,pol:county_of_boulogne
+pol:county_of_boulogne,kind,,polity
+pol:county_of_boulogne,name,,County of Boulogne
+pol:county_of_boulogne,qid,,Q1431527
+pol:county_of_boulogne,sourceNames,,"[""County of Boulogne""]"
+pol:county_of_boulogne,span,,"[1199,1201]"
+pol:county_of_boulogne,unlinked,,True
+pol:county_of_boulogne,wiki,,County of Boulogne
+pol:county_of_champagne,cards,,[]
+pol:county_of_champagne,id,,pol:county_of_champagne
+pol:county_of_champagne,kind,,polity
+pol:county_of_champagne,name,,County of Champagne
+pol:county_of_champagne,qid,,Q546266
+pol:county_of_champagne,sourceNames,,"[""County of Champagne""]"
+pol:county_of_champagne,span,,"[1199,1201]"
+pol:county_of_champagne,unlinked,,True
+pol:county_of_champagne,wiki,,County of Champagne
+pol:county_of_flanders,cards,,[]
+pol:county_of_flanders,id,,pol:county_of_flanders
+pol:county_of_flanders,kind,,polity
+pol:county_of_flanders,name,,County of Flanders
+pol:county_of_flanders,qid,,Q157070
+pol:county_of_flanders,sourceNames,,"[""County of Flanders""]"
+pol:county_of_flanders,span,,"[1200,1200]"
+pol:county_of_flanders,unlinked,,True
+pol:county_of_flanders,wiki,,County of Flanders
+pol:county_of_nevers,cards,,[]
+pol:county_of_nevers,id,,pol:county_of_nevers
+pol:county_of_nevers,kind,,polity
+pol:county_of_nevers,name,,County of Nevers
+pol:county_of_nevers,qid,,Q2070440
+pol:county_of_nevers,sourceNames,,"[""County of Nevers""]"
+pol:county_of_nevers,span,,"[1199,1201]"
+pol:county_of_nevers,unlinked,,True
+pol:county_of_nevers,wiki,,County of Nevers
+pol:county_of_toulouse,cards,,[]
+pol:county_of_toulouse,id,,pol:county_of_toulouse
+pol:county_of_toulouse,kind,,polity
+pol:county_of_toulouse,name,,County of Toulouse
+pol:county_of_toulouse,qid,,Q1334322
+pol:county_of_toulouse,sourceNames,,"[""County of Toulouse""]"
+pol:county_of_toulouse,span,,"[1199,1201]"
+pol:county_of_toulouse,unlinked,,True
+pol:county_of_toulouse,wiki,,County of Toulouse
+pol:county_of_tripoli,cards,,"[""wh-507""]"
+pol:county_of_tripoli,id,,pol:county_of_tripoli
+pol:county_of_tripoli,kind,,polity
+pol:county_of_tripoli,name,,County of Tripoli
+pol:county_of_tripoli,qid,,Q272033
+pol:county_of_tripoli,sourceNames,,"[""County of Tripoli""]"
+pol:county_of_tripoli,span,,"[1200,1200]"
+pol:county_of_tripoli,wiki,,County of Tripoli
+pol:county_of_urgell,span,"[1399,1802]","[1199,1802]"
+pol:crown_of_aragon,span,"[1300,1401]","[1199,1401]"
+pol:eastern_ganga_dynasty,span,"[1300,1300]","[1199,1300]"
+pol:england,sourceNames,"[""Kingdom of England""]","[""Kingdom of England"",""Angevin Empire""]"
+pol:ghurid_realms,cards,,"[""in-214"",""in-228"",""in-229""]"
+pol:ghurid_realms,id,,pol:ghurid_realms
+pol:ghurid_realms,kind,,polity
+pol:ghurid_realms,name,,Ghurid realms
+pol:ghurid_realms,qid,,Q199443
+pol:ghurid_realms,sourceNames,,"[""Ghurid Dynasty""]"
+pol:ghurid_realms,span,,"[1200,1200]"
+pol:ghurid_realms,wiki,,Ghurid dynasty
+pol:grand_principality_of_serbia,cards,,[]
+pol:grand_principality_of_serbia,id,,pol:grand_principality_of_serbia
+pol:grand_principality_of_serbia,kind,,polity
+pol:grand_principality_of_serbia,name,,Grand Principality of Serbia
+pol:grand_principality_of_serbia,qid,,Q1311990
+pol:grand_principality_of_serbia,sourceNames,,"[""Kingdom of Serbia""]"
+pol:grand_principality_of_serbia,span,,"[1200,1200]"
+pol:grand_principality_of_serbia,unlinked,,True
+pol:grand_principality_of_serbia,wiki,,Grand Principality of Serbia
+pol:hariphunchai,cards,,[]
+pol:hariphunchai,id,,pol:hariphunchai
+pol:hariphunchai,kind,,polity
+pol:hariphunchai,name,,Hariphunchai
+pol:hariphunchai,qid,,Q255931
+pol:hariphunchai,sourceNames,,"[""Haripuñjaya""]"
+pol:hariphunchai,span,,"[1199,1201]"
+pol:hariphunchai,unlinked,,True
+pol:hariphunchai,wiki,,Haripuñjaya
+pol:holy_roman_empire,cards,,"[""wh-497""]"
+pol:holy_roman_empire,id,,pol:holy_roman_empire
+pol:holy_roman_empire,kind,,polity
+pol:holy_roman_empire,name,,Holy Roman Empire
+pol:holy_roman_empire,qid,,Q12548
+pol:holy_roman_empire,sourceNames,,"[""Holy Roman Empire""]"
+pol:holy_roman_empire,span,,"[1199,1201]"
+pol:holy_roman_empire,wiki,,Holy Roman Empire
+pol:hoysala_empire,span,"[1300,1300]","[1199,1300]"
+pol:icelandic_commonwealth,cards,,[]
+pol:icelandic_commonwealth,id,,pol:icelandic_commonwealth
+pol:icelandic_commonwealth,kind,,polity
+pol:icelandic_commonwealth,name,,Icelandic Commonwealth
+pol:icelandic_commonwealth,qid,,Q62389
+pol:icelandic_commonwealth,sourceNames,,"[""Icelandic Commonwealth""]"
+pol:icelandic_commonwealth,span,,"[1199,1201]"
+pol:icelandic_commonwealth,unlinked,,True
+pol:icelandic_commonwealth,wiki,,Icelandic Commonwealth
+pol:judicate_of_arborea,span,"[1399,1401]","[1199,1401]"
+pol:judicate_of_gallura,cards,,[]
+pol:judicate_of_gallura,id,,pol:judicate_of_gallura
+pol:judicate_of_gallura,kind,,polity
+pol:judicate_of_gallura,name,,Judicate of Gallura
+pol:judicate_of_gallura,qid,,Q2723760
+pol:judicate_of_gallura,sourceNames,,"[""Giudicato of Gallura""]"
+pol:judicate_of_gallura,span,,"[1199,1201]"
+pol:judicate_of_gallura,unlinked,,True
+pol:judicate_of_gallura,wiki,,Judicate of Gallura
+pol:judicate_of_logudoro,cards,,[]
+pol:judicate_of_logudoro,id,,pol:judicate_of_logudoro
+pol:judicate_of_logudoro,kind,,polity
+pol:judicate_of_logudoro,name,,Judicate of Logudoro
+pol:judicate_of_logudoro,qid,,Q1761381
+pol:judicate_of_logudoro,sourceNames,,"[""Giudicato of Logudoro""]"
+pol:judicate_of_logudoro,span,,"[1199,1201]"
+pol:judicate_of_logudoro,unlinked,,True
+pol:judicate_of_logudoro,wiki,,Judicate of Logudoro
+pol:jurchen_jin,cards,,"[""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-425"",""cnh-427"",""cnh-434"",""cnh-435"",""cnh-436"",""cnh-440"",""cnh-442"",""cnh-443"",""cnh-445"",""cnh-446"",""cnh-447"",""cnh-448"",""cnh-450"",""cnh-451"",""cnh-452"",""cnh-453"",""cnh-454"",""cnh-456"",""cnh-461"",""cnh-462"",""cnh-465"",""cnh-472"",""cnh-473"",""cnh-474"",""cnh-475"",""cnh-476"",""cnh-477"",""cnh-478"",""cnh-479"",""cnh-480"",""cnh-481"",""cnh-482"",""cnh-484"",""cnh-487"",""cnh-488"",""cnh-492"",""cnh-499"",""cnh-511"",""cnh-881"",""ko-047"",""wh-528"",""wh-593"",""wh-594"",""wh-595""]"
+pol:jurchen_jin,id,,pol:jurchen_jin
+pol:jurchen_jin,kind,,polity
+pol:jurchen_jin,name,,Jurchen Jin
+pol:jurchen_jin,qid,,Q5066
+pol:jurchen_jin,sourceNames,,"[""Great Jin""]"
+pol:jurchen_jin,span,,"[1199,1201]"
+pol:jurchen_jin,wiki,,Jin dynasty (1115-1234)
+pol:kakatiya_dynasty,span,"[1300,1300]","[1199,1300]"
+pol:kediri_kingdom,cards,,[]
+pol:kediri_kingdom,id,,pol:kediri_kingdom
+pol:kediri_kingdom,kind,,polity
+pol:kediri_kingdom,name,,Kediri Kingdom
+pol:kediri_kingdom,qid,,Q756895
+pol:kediri_kingdom,sourceNames,,"[""Kediri Kingdom""]"
+pol:kediri_kingdom,span,,"[1199,1201]"
+pol:kediri_kingdom,unlinked,,True
+pol:kediri_kingdom,wiki,,Kediri Kingdom
+pol:khwarazmian_empire,cards,,"[""ru-092"",""wh-593"",""wh-595""]"
+pol:khwarazmian_empire,id,,pol:khwarazmian_empire
+pol:khwarazmian_empire,kind,,polity
+pol:khwarazmian_empire,name,,Khwarazmian Empire
+pol:khwarazmian_empire,qid,,Q63134381
+pol:khwarazmian_empire,sourceNames,,"[""Khwarezmid Dynasty""]"
+pol:khwarazmian_empire,span,,"[1200,1200]"
+pol:khwarazmian_empire,wiki,,Khwarazmian Empire
+pol:kingdom_of_castile,cards,,"[""wh-468"",""wh-520""]"
+pol:kingdom_of_castile,id,,pol:kingdom_of_castile
+pol:kingdom_of_castile,kind,,polity
+pol:kingdom_of_castile,name,,Kingdom of Castile
+pol:kingdom_of_castile,note,,For 1200–01 the Atlas uses Cliopatria’s 1202 outline to show the transfer of Vitoria and San Sebastián to Castile. The rest of the frontier is approximate.
+pol:kingdom_of_castile,qid,,Q179293
+pol:kingdom_of_castile,sourceNames,,"[""Kingdom of Castile""]"
+pol:kingdom_of_castile,span,,"[1200,1201]"
+pol:kingdom_of_castile,wiki,,Kingdom of Castile
+pol:kingdom_of_cyprus,span,"[1300,1401]","[1200,1401]"
+pol:kingdom_of_dali,cards,,"[""gc-836""]"
+pol:kingdom_of_dali,id,,pol:kingdom_of_dali
+pol:kingdom_of_dali,kind,,polity
+pol:kingdom_of_dali,name,,Kingdom of Dali
+pol:kingdom_of_dali,qid,,Q26472
+pol:kingdom_of_dali,sourceNames,,"[""Kingdom of Dali""]"
+pol:kingdom_of_dali,span,,"[1199,1201]"
+pol:kingdom_of_dali,wiki,,Dali Kingdom
+pol:kingdom_of_hungary,span,"[1399,1401]","[1200,1401]"
+pol:kingdom_of_jerusalem,cards,,"[""wh-484"",""wh-507""]"
+pol:kingdom_of_jerusalem,id,,pol:kingdom_of_jerusalem
+pol:kingdom_of_jerusalem,kind,,polity
+pol:kingdom_of_jerusalem,name,,Kingdom of Jerusalem
+pol:kingdom_of_jerusalem,qid,,Q55502
+pol:kingdom_of_jerusalem,sourceNames,,"[""Kingdom of Jerusalem""]"
+pol:kingdom_of_jerusalem,span,,"[1200,1200]"
+pol:kingdom_of_jerusalem,wiki,,Kingdom of Jerusalem
+pol:kingdom_of_leon,cards,,[]
+pol:kingdom_of_leon,id,,pol:kingdom_of_leon
+pol:kingdom_of_leon,kind,,polity
+pol:kingdom_of_leon,name,,Kingdom of León
+pol:kingdom_of_leon,qid,,Q175276
+pol:kingdom_of_leon,sourceNames,,"[""Kingdom of León""]"
+pol:kingdom_of_leon,span,,"[1199,1201]"
+pol:kingdom_of_leon,unlinked,,True
+pol:kingdom_of_leon,wiki,,Kingdom of León
+pol:kingdom_of_navarre,note,,For 1200–01 the Atlas uses Cliopatria’s 1202 outline for Navarre after the loss of Vitoria and San Sebastián. The rest of the frontier is approximate.
+pol:kingdom_of_navarre,span,"[1399,1401]","[1200,1401]"
+pol:kingdom_of_norway,cards,,[]
+pol:kingdom_of_norway,id,,pol:kingdom_of_norway
+pol:kingdom_of_norway,kind,,polity
+pol:kingdom_of_norway,name,,Kingdom of Norway
+pol:kingdom_of_norway,qid,,Q2196956
+pol:kingdom_of_norway,sourceNames,,"[""Old Kingdom of Norway""]"
+pol:kingdom_of_norway,span,,"[1199,1201]"
+pol:kingdom_of_norway,unlinked,,True
+pol:kingdom_of_norway,wiki,,Kingdom of Norway (872–1397)
+pol:kingdom_of_polonnaruwa,cards,,[]
+pol:kingdom_of_polonnaruwa,id,,pol:kingdom_of_polonnaruwa
+pol:kingdom_of_polonnaruwa,kind,,polity
+pol:kingdom_of_polonnaruwa,name,,Kingdom of Polonnaruwa
+pol:kingdom_of_polonnaruwa,qid,,Q3167772
+pol:kingdom_of_polonnaruwa,sourceNames,,"[""Kingdom of Polonnaruwa""]"
+pol:kingdom_of_polonnaruwa,span,,"[1200,1200]"
+pol:kingdom_of_polonnaruwa,unlinked,,True
+pol:kingdom_of_polonnaruwa,wiki,,Kingdom of Polonnaruwa
+pol:kingdom_of_sicily,sourceNames,"[""Crown of Aragon""]","[""Kingdom of Sicily"",""Crown of Aragon""]"
+pol:kingdom_of_sicily,span,"[1300,1401]","[1199,1401]"
+pol:kingdom_of_the_isles,cards,,[]
+pol:kingdom_of_the_isles,id,,pol:kingdom_of_the_isles
+pol:kingdom_of_the_isles,kind,,polity
+pol:kingdom_of_the_isles,name,,Kingdom of the Isles
+pol:kingdom_of_the_isles,qid,,Q459188
+pol:kingdom_of_the_isles,sourceNames,,"[""Kingdom of Mann""]"
+pol:kingdom_of_the_isles,span,,"[1200,1200]"
+pol:kingdom_of_the_isles,unlinked,,True
+pol:kingdom_of_the_isles,wiki,,Kingdom of the Isles
+pol:lordship_of_ireland,sourceNames,"[""Kingdom of England""]","[""Angevin Empire"",""Kingdom of England""]"
+pol:lordship_of_ireland,span,"[1300,1300]","[1200,1300]"
+pol:paramara_dynasty,cards,,"[""in-211"",""in-213"",""in-214"",""in-242""]"
+pol:paramara_dynasty,id,,pol:paramara_dynasty
+pol:paramara_dynasty,kind,,polity
+pol:paramara_dynasty,name,,Paramara Dynasty
+pol:paramara_dynasty,qid,,Q7135130
+pol:paramara_dynasty,sourceNames,,"[""Paramara Dynasty""]"
+pol:paramara_dynasty,span,,"[1199,1201]"
+pol:paramara_dynasty,wiki,,Paramara dynasty
+pol:portugal_1800,span,"[1300,1802]","[1199,1802]"
+pol:principality_of_antioch,cards,,"[""wh-507"",""wh-597""]"
+pol:principality_of_antioch,id,,pol:principality_of_antioch
+pol:principality_of_antioch,kind,,polity
+pol:principality_of_antioch,name,,Principality of Antioch
+pol:principality_of_antioch,qid,,Q235030
+pol:principality_of_antioch,sourceNames,,"[""Principality of Antioch""]"
+pol:principality_of_antioch,span,,"[1200,1200]"
+pol:principality_of_antioch,wiki,,Principality of Antioch
+pol:scotland,sourceNames,"[""Kingdom of Scotland""]","[""Kingdom of Alba"",""Kingdom of Scotland""]"
+pol:scotland,span,"[1300,1706]","[1200,1706]"
+pol:second_bulgarian_empire,cards,,[]
+pol:second_bulgarian_empire,id,,pol:second_bulgarian_empire
+pol:second_bulgarian_empire,kind,,polity
+pol:second_bulgarian_empire,name,,Second Bulgarian Empire
+pol:second_bulgarian_empire,qid,,Q420759
+pol:second_bulgarian_empire,sourceNames,,"[""Second Bulgarian Empire""]"
+pol:second_bulgarian_empire,span,,"[1200,1200]"
+pol:second_bulgarian_empire,unlinked,,True
+pol:second_bulgarian_empire,wiki,,Second Bulgarian Empire
+pol:seljuk,span,"[1040,1201]","[1040,1193]"
+pol:sena_dynasty,cards,,"[""in-204"",""in-205"",""in-206"",""in-218"",""in-339"",""in-811""]"
+pol:sena_dynasty,id,,pol:sena_dynasty
+pol:sena_dynasty,kind,,polity
+pol:sena_dynasty,name,,Sena Dynasty
+pol:sena_dynasty,qid,,Q2428714
+pol:sena_dynasty,sourceNames,,"[""Sena Dynasty""]"
+pol:sena_dynasty,span,,"[1200,1200]"
+pol:sena_dynasty,wiki,,Sena Dynasty
+pol:seuna_dynasty,span,"[1300,1300]","[1199,1300]"
+pol:shirvan,cards,,[]
+pol:shirvan,id,,pol:shirvan
+pol:shirvan,kind,,polity
+pol:shirvan,name,,Shirvan
+pol:shirvan,qid,,Q17526620
+pol:shirvan,sourceNames,,"[""Shirvan""]"
+pol:shirvan,span,,"[1199,1201]"
+pol:shirvan,unlinked,,True
+pol:shirvan,wiki,,Shirvanshahs
+pol:sultanate_of_rum,cards,,"[""wh-483""]"
+pol:sultanate_of_rum,id,,pol:sultanate_of_rum
+pol:sultanate_of_rum,kind,,polity
+pol:sultanate_of_rum,name,,Sultanate of Rum
+pol:sultanate_of_rum,qid,,Q975405
+pol:sultanate_of_rum,sourceNames,,"[""Sultanate of Rum""]"
+pol:sultanate_of_rum,span,,"[1200,1200]"
+pol:sultanate_of_rum,wiki,,Sultanate of Rum
+pol:sunda_kingdom,span,"[1300,1401]","[1199,1401]"
+pol:takrur,cards,,"[""wh-566""]"
+pol:takrur,id,,pol:takrur
+pol:takrur,kind,,polity
+pol:takrur,name,,Takrur
+pol:takrur,qid,,Q2272880
+pol:takrur,sourceNames,,"[""Takrur""]"
+pol:takrur,span,,"[1199,1201]"
+pol:takrur,wiki,,Takrur
+pol:western_liao,cards,,"[""cnh-411"",""cnh-412""]"
+pol:western_liao,id,,pol:western_liao
+pol:western_liao,kind,,polity
+pol:western_liao,name,,Western Liao
+pol:western_liao,qid,,Q862304
+pol:western_liao,sourceNames,,"[""Kara-Khitans""]"
+pol:western_liao,span,,"[1199,1201]"
+pol:western_liao,wiki,,Qara Khitai
+pol:western_xia,cards,,"[""cnh-417"",""cnh-424"",""cnh-426"",""cnh-429"",""cnh-431"",""cnh-440"",""cnh-465"",""cnh-466"",""cnh-467"",""cnh-468"",""cnh-469"",""cnh-470"",""cnh-471"",""cnh-472"",""cnh-493"",""ru-092"",""wh-528"",""wh-593"",""wh-595""]"
+pol:western_xia,id,,pol:western_xia
+pol:western_xia,kind,,polity
+pol:western_xia,name,,Western Xia
+pol:western_xia,qid,,Q7427
+pol:western_xia,sourceNames,,"[""Western Xia""]"
+pol:western_xia,span,,"[1199,1201]"
+pol:western_xia,wiki,,Western Xia

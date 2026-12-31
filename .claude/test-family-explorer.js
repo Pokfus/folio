@@ -52,12 +52,21 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().evaluate((b) => b.click()); await page.waitForTimeout(450); };
   const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
   page.on("pageerror", (e) => errs.push(String(e)));
+  await open(page, "gr-946");
+  check("Neoptolemus hangs below the link between Achilles and the unnamed parent", await page.evaluate(() => {
+    const rect = (sel) => document.querySelector(".card-family " + sel).getBoundingClientRect();
+    const a = rect(".fx-focus"), b = rect(".fx-sp.fx-still"), k = rect(".fx-pg [data-fx=neoptolemus]");
+    return a.right < b.left && Math.abs(a.top + a.bottom - b.top - b.bottom) < 3 &&
+      k.top > Math.max(a.bottom, b.bottom) && Math.abs(k.left + k.right - a.right - b.left) < 4;
+  }));
+  await go(page, "Neoptolemus");
+  check("the unnamed parent remains beside Achilles when the child is in focus", (await read(page)).parents.join("|") === "Achilles|other parent not named");
   await open(page, "rm-904");
   let r = await read(page);
   check("on Jupiter's tree no god carries years (2026-12-19)", !(await page.evaluate(() => document.querySelectorAll(".card-family .fx-life").length)));
   check("Jupiter (rm-904) has the Family explorer", r.has && r.ready && r.focus === "Jupiter", r.focus);
   check("its parents are Saturn and Ops", JSON.stringify(r.parents) === '["Saturn","Ops"]', JSON.stringify(r.parents));
-  check("its partners stand right of it on its own row, with their children below (2026-12-19)", r.partners.includes("Juno") && r.partners.includes("Maia") && r.chips.includes("other parent not named") && r.row && r.row.spRight, JSON.stringify(r.partners) + " " + JSON.stringify(r.row));
+  check("its partners stand right of it on its own row, with their children below (2026-12-19)", r.partners.includes("Juno") && r.partners.includes("Maia") && r.partners.includes("other parent not named") && !r.chips.length && r.row && r.row.spRight, JSON.stringify(r.partners) + " " + JSON.stringify(r.row));
   check("its siblings stand left of it on the same row (2026-12-19)", r.sibs.length > 0 && r.row && r.row.sibsLeft, JSON.stringify(r.row));
   // waited for, not read once: the lines are redrawn when the web fonts land and the names change width (2026-12-22)
   const sl = await page.waitForFunction(() => { const sec = document.querySelector(".card-family"), st = sec.querySelector(".fx-stage").getBoundingClientRect(); const ends = [...sec.querySelectorAll(".fx-lines path")].map((p) => { const m = p.getAttribute("d").match(/H([\d.]+) V([\d.]+)$/); return m ? [+m[1], +m[2]] : null; }).filter(Boolean);

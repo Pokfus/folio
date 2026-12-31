@@ -740,7 +740,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Alliance Conducted at Sea: first Song envoy / terms / Yanjing handed over | 1118 / 1120 / 1123 | Wang 2000, 22–27; the Song shi 22 (`cnh-419`) |
 | Emperor Tianzuo of Liao: born / reigned / died | 1075 / 1101 – 1125 / probably 1128 (from his age in the Liao shi 30, which names no year) | Garcia 2012; Dugdale 2019, 22 (`cnh-420`) |
 | the Song / the north lost / the Northern Han taken | 960 – 1279 CE / 1127 / 979 CE | Lorge 2017, 270; Li, He and Ji 2024 (`cnh-421`) |
-| the inventions table: government paper money / movable type / the compass at sea / the fire lance | 1023 / between 1041 and 1048 / 1119 / 1132 | Horesh 2012; Asian Art Museum; Columbia; Andrade (`cnh-421`) |
+| the inventions table: government paper money / movable type / the compass at sea / the fire lance | 1023–24 / between 1041 and 1048 / 1119 / 1132 | Horesh 2012; Asian Art Museum; Columbia; Andrade (`cnh-421`) |
 | Emperor Taizu of Song: born / reigned | 927 / 960 – 976 CE (no days) | Li Yang 2004; the Song shi 1 (`cnh-422`) |
 | Jingnan / Later Shu / Southern Han / Southern Tang taken | 963 / 965 / 971 / 975 CE (the capital in the winter of 975 – 976) | Li, He and Ji 2024 (`cnh-422`) |
 | Shi Shouxin: born / sent to Yunzhou / punished / died | 928 / 961 / 979 / 984 CE; the "wine banquet" is a disputed story (Li Tao puts it in 961, the Song shi in the early Qiande years) | CBDB; the Song shi 250; Li Yang 2004, 28, 150 (`cnh-423`) |
@@ -757,14 +757,14 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Zizhi Tongjian ordered / named / completed / first printed | 1066 / 1067 / 1084 (presented on 1 January 1085, by the Chinese year still 1084) / 1086 | de Crespigny, viii–xi; Strange 2014, 676 (`cnh-433`) |
 | Cai Jing: born / chief councillor / the blacklist of 309 names / died | 1047 (some print 1046) / from 1102, four times / 1104 / 1126 | the Song shi 472; De Weerdt et al. 2020 (`cnh-434`) |
 | the Dongjing Meng Hua Lu's preface | New Year's Eve of the Chinese year 1147, early in 1148 | its preface; de Pee 2022, 9 (`cnh-435`) |
-| the jiaozi: limited to 16 houses / the state office / renamed qianyin | 1005 / January 1024 (12 January, in the Chinese year mostly 1023) / 1107 | Horesh 2012, 70–72; the Song shi 9 and 181 (`cnh-436`) |
+| the jiaozi: limited to 16 houses / the state office / renamed qianyin | 1005 / 12 January 1024 Julian (wuwu, month 11 of Tiansheng 1, mostly 1023) / 1107 | Horesh 2012, 70–72; the Song shi 9 and 181 (`cnh-436`) |
 | Xuzhou: Xiang Yu's capital / the flood / Su Shi's memorial on iron / coal found | 206 BCE / 1077 / 1078 / January 1079 | Major and Cook 2017, 199; de Pee 2022, 178; Wagner 2001 (`cnh-437`) |
 | the Quanzhou ship / Franklin's letter / the UNESCO listing | c. 1277 / 1785 / 2010 | Green 1997; Kimura 2011 (`cnh-438`) |
 | Bi Sheng's clay type / Zhou Bida prints with clay type | 1041 – 1048 / 1193; Bi Sheng's own dates uncertain (990 – 1051 in some modern works) | Shen Kuo in Wang et al. 2020; Huang Kuan-chung (`cnh-439`) |
 | the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
 | Su Shi: born / arrested / at Huangzhou / the Red Cliff pieces / died | January 1037 (the twelfth month of the Chinese year 1036) / 1079 / 1080 – 1084 (not 1086) / 1082 / 1101 | Yang 2015, 11, 68; Strassberg 1994, 183–88 (`cnh-441`) |
 | Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is agreed by the Song sources and was denied only under the Qing | Egan 2019 (`cnh-442`) |
-| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan; the city usually taken to be Kaifeng / 1186 / 1736 | Hansen 1996; the Palace Museum (`cnh-443`) |
+| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan, by the date of the first note (the city is usually taken to be Kaifeng) / day after the Qingming Festival in 1186 / 1736 | Hansen 1996, pp. 1–5, the Palace Museum and Columbia (`cnh-443`) |
 | Guo Xi: born / Early Spring / died | c. 1000 – 1023 / 1072 / c. 1090 | Ma 2020, 73 (`cnh-444`) |
 | Emperor Huizong: born / reigned / captive / died | 1082 / 1100 – 1126 (he gave up the throne in January 1126, the last month of the Chinese year 1125) / 1127 / 1135 | Levine 2009; the Song shi 22 (`cnh-445`) |
 | the Jingkang incident: first siege / Kaifeng fell / the emperors led north | early 1126 / 9 January 1127 / spring 1127 | Hsu 2000, 124; Wang 2000, 29–32 (`cnh-446`) |
@@ -775,7 +775,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | Qin Hui: born / back in the south / chief councillor again / died | c. 1090 / 1130 / 1138 – 1155 / 1155; his title taken in 1206, restored in 1208 | the Song shi 473; Hsu 2000 (`cnh-451`) |
 | the Treaty of Shaoxing agreed / completed / broken / renewed | 1141 / 1142 / 1161 / 1165 (some works print 1164); a first peace of the winter of 1138–39 failed | Hsu 2000, 269–72; Schneider 2011, 383 (`cnh-452`) |
 | the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
-| the huizi issued by the state / small notes / permanent / 329 million strings | 1160 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | von Glahn 2025; the Song shi 181 (`cnh-454`) |
+| the huizi issued by the state / small notes / permanent / 329 million strings | Ordered in 1160, issued in 1160 or 1161 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | Theobald dates government issues to 1160, von Glahn 2025 p. 11 to 1161. The Song shi 181 dates the order to Shaoxing 30 and mentions the office the next year (`cnh-454`) |
 | Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
 | Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
 | Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
@@ -802,6 +802,8 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the meng'an mouke: sizes fixed / the count of 202 and 1,878 | 1114 / the 1180s | the Jin shi 44 (`cnh-478`) |
 | the Jurchen large script / the small script / the last monument | 1119 / 1138 / 1413 | West 2023; Zaytsev and West 2025 (`cnh-479`) |
 | Emperor Shizong of Jin: born / reigned / peace / the examination / the dress ban | 1123 / 1161 – 1189 / 1165 / 1173 / 1188 | Schneider 2011, 382–95 (`cnh-480`) |
+| Jiaochao, Jin treasury / Zhongtong order and first use / Zhiyuan reform / last reform announced | 27 June 1154 / 18 August and 23 November 1260 / 17 April 1287 / 17 December 1350 (printing recorded in 1351, Guan et al. date the issue to 1352) | Julian dates from Jin shi 5, dingmao in month 5, and Yuan shi 4, 14 and 42, bingzi in month 7, guichou in month 10, jiawu in month 3 and jisi in month 11. Compare Yuan shi 93 and 97 (`cnh-492`) |
+
 cnh-481: 1211; 1212; 1215
 cnh-482: 1233; 1234
 cnh-483: 1271; 1279; 1368
@@ -1274,7 +1276,7 @@ The earlier snapshots of its thirty-three individuals (the thinkers, the transla
 must agree with: the Qin unification 221 BCE (`cnh-191`); the supremacy of Confucianism 136 BCE (`cnh-238`) and Dong Zhongshu
 (`cnh-237`); the White Horse Temple's traditional 68 CE (`cnh-267`); the Northern Wei 386 – 534 CE (`cnh-330`); the Grand Canal's
 main works 605 – 610 CE (`cnh-350`); Wu Zetian emperor from 690 CE (`cnh-371`); Xuanzang's journey 629 – 645 CE
-(`cnh-388`); the persecution of 845 CE (`cnh-389`); the Song 960 – 1279 (`cnh-421`); the jiaozi's state issue 1023 (`cnh-436`);
+(`cnh-388`); the persecution of 845 CE (`cnh-389`); the Song 960 – 1279 (`cnh-421`); the jiaozi office opened 12 January 1024 in the year usually given as 1023 (`cnh-436`, `cnh-801`);
 Zhu Xi 1130 – 1200 and the Neo-Confucian masters 1017 – 1200 (`cnh-459`, `cnh-460`); Matteo Ricci in China 1582 – 1610 (`cnh-527`);
 Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the kaizhong 1370 / 1492 (`cnh-718`, `cnh-747`).
 
@@ -1287,7 +1289,7 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 | Pan Jixun | Birth: 1521 / Third term: From March 1578; works completed March 1580 / Book: 1590, Hefang yilan, on river control / Death: 20 May 1595 (age 73–74) | the card’s sources (`cnh-805`) |
 | Fish-scale registers | Early survey: 1387, or 1379 by a local history / Later survey: 1581, under the Wanli emperor / Last compiled: 1866, under the Qing | the card’s sources (`cnh-807`) |
 | Rent resistance | Early revolt: 1448 – 1449, led by Deng Maoqi in Fujian / Ordinance: 1727, by the Qing central government | the card’s sources (`cnh-808`) |
-| Ban liang | First cast: 336 BCE or c. 340 BCE, by Qin / Empire’s coin: 221 BCE, after Qin unified China / Four-zhu coin: 175 BCE, under Emperor Wen of Han / Replaced: 118 BCE, by the five-zhu coin | the card’s sources (`cnh-809`) |
+| Ban liang | Qin first cast it c. 340 BCE or in the 330s BCE, possibly 336 BCE. Imperial coin from 221 BCE, eight zhu in 186 BCE, four zhu in 175 BCE. Replaced in 118 BCE or, on a different chronology, 119 BCE. | Thierry, Kakinuma, Lacouperie, Sima Qian and the British Museum (`cnh-809`). See also `cnh-176` and `cnh-249` for the conventional years. |
 | Great Ming Treasure Note | First issued: 1375, by an office founded in 1374 / Silver tax: 1436, for southern tax grain | the card’s sources (`cnh-810`) |
 | Sycee | Taxed in silver: 1436, for southern land tax due in grain / Single whip: 1581, silver taxes across the empire / Abolished: 5 April 1933, for the silver dollar | the card’s sources (`cnh-811`) |
 | Hankou | River shifted: 1465 – 1470, linked to the town’s founding / Opened to trade: 9 March 1861, to British ships / Burned: 31 October 1911, on a Qing general’s order / Merged: 1927, with Wuchang and Hanyang | the card’s sources (`cnh-812`) |
@@ -1424,7 +1426,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Strange Tales from a Chinese Studio: preface dated / author’s death / first printed / full count | Spring 1679 / 25 February 1715, before it was printed / 1766, with 431 stories / 491 stories by one count, 499 by another | the card’s sources (`cnh-933`) |
 | Peony Pavilion: author / preface dated | Tang Xianzu, 1550–1616 / Autumn 1598 | the card’s sources (`cnh-934`) |
 | Wenxin Diaolong: completed / oldest print / length | c. 500 CE, by one estimate / 1355 / 50 chapters | the card’s sources (`cnh-935`) |
-| Bamboo and wooden slips: main use began / oldest yet found / paper at court / usual length | c. 450 BCE / c. 433 BCE, in a marquis’s tomb / 105 CE, offered by Cai Lun / 23 – 24 cm (9 – 9.5 in) near Dunhuang | the card’s sources (`cnh-936`) |
+| Bamboo and wooden slips | Main use c. 450 BCE to the early 4th century CE. Funeral lists for Marquis Yi c. 433 BCE. Cai Lun presented paper in 105 CE and slips remained in use as late as the 7th century CE. | Liu et al., Habberstad, *Hou Hanshu* and Staack (`cnh-936`). See also Guodian (`cnh-838`). |
 | Wang Yuanlu: birth / found cave / sold scrolls / death | c. 1849 / 22 June 1900 (age c. 50–51) / 29 May 1907 to Stein, 1908 to Pelliot / 3 June 1931 (age c. 81–82) | the card’s sources (`cnh-937`) |
 | Tianyi Pavilion: built / worst theft / made a museum | 1561 – 1566 / 1914, almost half its best titles / 1994 | the card’s sources (`cnh-938`) |
 | Diary of a Madman: written / printed | April 1918, the date at its close / 15 May 1918 | the card’s sources (`cnh-939`) |
@@ -1442,10 +1444,10 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Handscroll: painted since / usual height | At least c. 300 – 400 CE / 23 – 36 cm (9 – 14 in) | the card’s sources (`cnh-951`) |
 | Xiling Seal Society: founded / first president | 1904, in late autumn by its own story / Wu Changshuo, elected in 1913 | the card’s sources (`cnh-952`) |
 | Mao Gong ding: cast / found / size / inscription | c. 827 – 782 BCE, under King Xuan / c. 1850, known by 1852 / 53.8 cm (21.2 in) high, 34.7 kg (76.5 lb) / 497 characters by one count, 499 by another | the card’s sources (`cnh-953`) |
-| Jade burial suit: in use / forbidden / found intact | 206 BCE – 220 CE, in the Han dynasty / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May 1968, by one account | the card’s sources (`cnh-954`) |
+| Jade burial suit, period / personal prohibition / tomb entered | Han dynasty, 206 BCE – 220 CE / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May or June 1968, accounts differ | the card’s sources (`cnh-954`) |
 | Ding ware: made / most admired | c. 800 – 1300 CE, late Tang to Yuan / 1111 – 1125 CE, by a guide of 1387 | the card’s sources (`cnh-955`) |
 | Longquan celadon: dated pieces / shipwreck / unesco listing | c. 1000 – 1450, Northern Song to early Ming / 1323, over 12,000 pieces aboard, by one count / 28 September – 2 October 2009 session | the card’s sources (`cnh-956`) |
-| Blue and white pottery: early trial / dated vases / private kiln ban | c. 825 – 850 CE, stoneware from Henan / 26 April 1351, by one reading / 1 January 1439, repeated 22 January 1448 | the card’s sources (`cnh-957`) |
+| Blue and white pottery: early trial / Jingdezhen / dated vases / private kiln ban | c. 825 – 850 CE, stoneware from Henan / after 1300, porcelain / fourth lunar month of 1351 (Tai gives 26 April, but neither British Museum transcription specifies the day) / 1 January 1439, repeated 22 January 1448 | the card’s sources (`cnh-957`) |
 | François Xavier d'Entrecolles: birth / in china / two letters / death | 25 February 1663, or 1664 / from 24 June 1699 / 1 September 1712 (age 47–49); 25 January 1722 / 2 July 1741 (age 76–78) | the card’s sources (`cnh-958`) |
 | Carved lacquer: forerunner / gifts to japan | c. 700 – 900 CE, scraped designs on leather armour / 1403, 1406 and 1407, from the Yongle emperor | the card’s sources (`cnh-959`) |
 | Chinese embroidery: early finds / tang giant / heritage list | before 221 BCE, silks in a Chu tomb / c. 700 – 800 CE, Buddhist hanging 2.41 metres high / 20 May 2006, with the four famous styles | the card’s sources (`cnh-960`) |
@@ -1455,7 +1457,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Giant Wild Goose Pagoda: founded / rebuilt / brick casing / size | 652 CE, planned in the third lunar month / 701 – 704 CE / 1573 – 1620 / Seven storeys, c. 64.5 m (212 ft) | the card’s sources (`cnh-964`) |
 | Yuanye: written / printed | 1631, the year of the author’s preface / 1634, or 1635 by some accounts | the card’s sources (`cnh-965`) |
 | Wu Liang Shrine: carved / honours / dug out | c. 150 CE, the traditional date / Wu Liang, who died on 4 July 151 CE / autumn 1786, by Huang Yi | the card’s sources (`cnh-966`) |
-| Bianzhong: first made / great set buried / great set dug up | c. 1046 – 771 BCE, the Western Zhou / in or soon after 433 BCE / from 11 May 1978, 65 bells | the card’s sources (`cnh-967`) |
+| Bianzhong: early sets / Marquis Yi | c. 1046 – 771 BCE, the Western Zhou / Buried no earlier than 433 BCE | the card’s sources (`cnh-967`) |
 | Pipa: name explained / famous poem / music printed | 25 – 220 CE, in an Eastern Han dictionary / autumn 816 CE, by Bai Juyi / 1818, the first pipa anthology | the card’s sources (`cnh-968`) |
 | Guqin: early form / proclaimed / on unesco’s list / strings | c. 433 BCE, short, with ten strings / 7 November 2003, by UNESCO / 4 November 2008 / Seven, over 13 small studs | the card’s sources (`cnh-969`) |
 | Kunqu: new style / proclaimed / on unesco’s list | 1500s, shaped by Wei Liangfu / 18 May 2001, by UNESCO / 4 November 2008 | the card’s sources (`cnh-970`) |
@@ -1503,7 +1505,9 @@ cnh-031: 900; 1000
 cnh-052: 7000; 1750; 1530
 cnh-837: 604; 165; 166
 cnh-834: 372; 380; 289; 300
+cnh-957: 825; 850; 1300; 1351; 1439; 1448
 cnh-963: 310; 616; 1103; 1734
+cnh-967: 1046; 771; 433
 cnh-002: 221
 cnh-003: 200; 300
 cnh-004: 139
@@ -1731,6 +1735,7 @@ cnh-891: 749; 720; 814; 988
 cnh-895: 408; 423; 446; 452
 cnh-921: 179; 137; 133; 132; 117; 118
 cnh-923: 1250; 1260; 1321; 1324
+cnh-936: 450; 433; 105
 cnh-937: 1849; 1900; 1907; 1908; 1931
 cnh-941: 1902; 1954; 1955; 1978; 1979; 1985
 cnh-942: 1889; 1913; 1929; 1918; 1966
@@ -2009,7 +2014,7 @@ cnh-802: 533; 544
 cnh-803: 7000; 5300; 5000
 cnh-804: 246; 95
 cnh-807: 1379
-cnh-809: 336; 340; 221; 175; 118
+cnh-809: 336; 340; 221; 175; 118; 119
 cnh-810: 1374
 cnh-812: 1465
 cnh-813: 1472
@@ -2201,7 +2206,7 @@ cnh-450: 1103; 1140; 1142; 1162
 cnh-451: 1090; 1130; 1138; 1155
 cnh-452: 1141; 1142; 1161
 cnh-453: 1161
-cnh-454: 1160; 1163; 1168
+cnh-454: 1160; 1161; 1163; 1168
 cnh-455: 711; 1087; 2021
 cnh-456: 1111; 1118; 1127
 cnh-458: 1274

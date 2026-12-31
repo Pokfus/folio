@@ -32,7 +32,7 @@
 //  · THE TWINNING. `fd-NNN` copies `fl-NNN`, which copies `gw-NNN`. A correction made to one of the three
 //    and not the others leaves all three rendering perfectly while saying different things.
 //  · A BLANK IN THE PROMPT. There is nothing to type here, so a blank would put an ungradeable field on
-//    the card and, under the "Answer before revealing" policy, a gate the reader can never pass.
+//    the card.
 //
 // Sections 1 and 2 need no browser (`--data-only`). Playwright is a dev dependency and must NOT be
 // installed into the repo: install it in a scratch folder and run with NODE_PATH=<that>/node_modules;
@@ -240,6 +240,7 @@ const server = http.createServer((req, res) => {
   await ctx.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
   const id = draws[0].id;
   await ctx.addInitScript((cid) => {
+    localStorage.setItem("folio_v1", JSON.stringify({ deckOpts: { "flags-draw": { answerMode: "write" } } }));
     localStorage.setItem("folio_tour_v1", "1");
     localStorage.setItem("folio_marker_tour_v1", "1");
     sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope: { type: "card", id: cid }, queue: [cid], id: cid, qi: 0, rev: false, studied: 0 }));

@@ -267,32 +267,14 @@ the rest of the collection late — so it must not be the default; offer it, exp
 
 ## B. Making the retrieval act harder in the right way
 
-### 4. Attempt before reveal
+### 4. Optional retrieval practice
 
-> **SHIPPED (Sep 2026), as described.** `deckAttempt`, a policy in `DECK_OPT_INHERIT` with a global default in Settings → Study, off by default (one site-wide switch since Oct 2026, on request — the per-deck override is gone). One guard in `showAnswer` keyed on `fromReader`, so the button, Enter and Space are all covered and the reload-restore path is never refused. `syncAttempt` had to be declared above the phrasing cycler, which replaces every `.blank-input` on the card.
+Readers can try to remember the answer in their heads, type it or choose an option.
+They can reveal any card without entering an answer, even with a save that used to
+require one. Choosing an option reveals the answer immediately. A wrong choice
+highlights **Again**, and the reader chooses the grade.
 
-**Finding.** Retrieval *effort* is the mechanism. Pressing Space and reading the answer is a rereading
-trial wearing a flashcard's clothes.
-
-**What the reader sees.** A per-deck switch, off by default: **"Answer before revealing"**. With it on,
-the Reveal button is dimmed and captioned *"type your answer, or tap I don't know"*, and a second
-button, **I don't know**, sits beside it. Typing anything into the blank enables Reveal; pressing
-*I don't know* reveals and pre-selects **Again**. The blank is never focused automatically — on a phone
-the reader taps it when they want the keyboard, exactly as today.
-
-**How it's built.**
-- `deckOpt` key `attempt`, in `DECK_OPT_INHERIT` (a policy).
-- One guard at the head of `showAnswer(fromReader)`: if the policy is on, `fromReader` is true, no
-  `.blank-input` holds a non-empty value and the "don't know" flag is unset, return without revealing.
-  The Space shortcut goes through the same function, so it is covered by the one guard.
-- The **I don't know** button sets a module-level flag and calls `showAnswer`, then the grade bar
-  pre-highlights Again — it does not *submit* Again, since a reader who then recognises the answer
-  should still be able to say Hard.
-- `qIdx` and the phrasing chevrons are untouched.
-
-**Cost / risk.** Small. Re-run `test-layout.js` (the grade bar's cell grid gains a button and the
-≤430px row is already tight) and `test-cards.js`. Risk: an unskippable prompt turns study into a chore
-— the escape hatch is not optional, and the default must stay off until #18 explains why it exists.
+**Tests.** Run `test-learning.js`, `test-review-decks.js` and `test-artwork-cards.js`.
 
 ### 5. Retype the answer after a lapse
 
@@ -675,7 +657,7 @@ control it justifies linked beside it:
 > the feeling of fluency is the thing that misleads. *→ Background after the attempt*
 >
 > **Being tested is not the exam. It is the studying.** Retrieving a fact changes the memory; reading
-> it again mostly does not. *→ Answer before revealing*
+> it again mostly does not. *→ Retrieval practice*
 >
 > **The day a card feels hardest is the day the review is worth most.** That is why Folio waits until
 > you have nearly forgotten. *→ Scheduling*
@@ -915,13 +897,8 @@ is the quietest way a guard can stop guarding. Both now press `#opSkip` if it is
 would, guarded so it is a no-op if the page stops asking. **A SUITE THAT REACHES A CARD THROUGH THE
 COLLECTIONS PAGE HAS TO PRESS THROUGH THIS**, and a check that counts what it found should assert
 that it found ANY.
-· **`deckAttempt` — ANSWER BEFORE REVEALING.** The Settings page's switch, one for every deck (it was a policy
-in `DECK_OPT_INHERIT` with that switch as its default until Oct 2026, on request), **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
-and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-must never be refused. **The escape hatch is not optional**: "I don't know" reveals and rings Again
-without submitting it. It never focuses the blank — `setupCloze` deliberately leaves a touch reader's
-keyboard down. `syncAttempt` is declared ABOVE the phrasing cycler and assigned below it, because the
-cycler replaces the question element and every `.blank-input` in it.
+· **`showAnswer`** accepts an empty answer. Enter reveals from a blank, and Space
+reveals when the reader is outside a text field. A touch reader can tap the blank to type.
 · **`elabPromptHTML` — ONE ELABORATION PROMPT PER SESSION, AND IT IS NOW THREE QUESTIONS WITH THEIR
 ANSWERS BEHIND CHEVRONS** (Sep 2026, on request: the Think it through section "should read three
 common/important why-questions about the answer term, with behind each question a 'show answer' button

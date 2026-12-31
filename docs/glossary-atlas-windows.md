@@ -10,12 +10,22 @@ never the Treaty of Versailles; a battle, a treaty, a person, a fossil or an ins
 
 **What a reader sees.** A glossary popup whose term is a location carries a small map — **below the description (and the Library
 banner), above the Sources fold** — on the card windows' engine: **since 2026-10-24 the card windows' own buttons** (zoom in, zoom out, recentre, and relief where relief can draw — the owner asked for them; still no globe button, the bar's pin is that; `GLOSS_ZOOM_HTML` in `app.js`), a drag and a pinch or the wheel move and zoom
-it (the arrow keys and `+` / `−` when it has focus). The term's place is the only thing marked: a gold mark and the name for a
-point (a site, a city, a cave, a mountain; **the square only for a present-day national capital** — registry kind `capital`, less `GLOSS_NOT_CAPITAL` in `app.js` (Johannesburg) — every other point the circle, a mountain or a hill the peak triangle; 2026-11-16, `ownSquare` in `atlas-windows.js`), the name alone for a region, a sea or a range, the Atlas's selection gold over the face
+it (the arrow keys and `+` / `−` when it has focus). The term's place is the only thing marked: a marker and the name for a
+point (a site, a city, a cave, a mountain; **the red square only for a present-day national capital** — registry kind `capital`, less `GLOSS_NOT_CAPITAL` in `app.js` (Johannesburg) — every other point the red circle, a mountain or a hill the peak triangle; 2026-11-16, `ownSquare` in `atlas-windows.js`), the name alone for a region, a sea or a range, the Atlas's selection gold over the face
 of a present-day country or province, and a **state, an empire, a people or a culture at the year of its greatest extent** —
 Rome at 117, the Byzantine Empire at 561, the Achaemenids at 480 BCE — with every other state of that year plain. A people is its
 presence stipple alone (no other people's). The bar's Atlas pin stays. No window on the Atlas page itself, none for a community
 deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for a state of the past) the block simply goes.
+
+**Site checks, 26 December 2026.** The inventory below describes earlier builds. The reviewed entry for Dmanisi now uses the archaeological site (Q141633315), also used by wh-023. The old point joined the town Q261243 about 12 km away. Dolní Věstonice has no window or pin pending a survey of the separate excavations. See [the audit handover](glossary-audit.md) for the other withdrawn locations and their evidence.
+
+**Site checks, 27 December 2026.** The Heraion of Samos and gr-165 now share the sanctuary Q841207. For Hohle Fels, Isedōtai, Lascaux, Ledi-Geraru, Liang Bua, Lumbini, Maadi, Markiani and Meadowcroft Rockshelter, `citedWindows` in the build input records the published position and the URL of the supporting glossary source. Check the original coordinates and terrain before adding one. The builder checks the citation, bounds and conflicting assignments offline. These windows carry no personal pin. Keep the old fallback suppressed when a nearby settlement, island or another excavation would be misleading. For Merimde Beni Salama the shared card location on eg-019 comes from the survey grid in Rowland fig. 1. Check the strip by the road junction before adjusting it.
+
+For Monte Testaccio use the representative point of Pleiades 375710890 (CSV extent version 5) in `citedWindows`. The municipal marker lies just beyond the northern edge of this polygon. Keep the Rome fallback on rm-534 suppressed here.
+
+The palace on Englianos, the Minoan town at Roussolakkos and the Heraion at Perachora use Q2047396, Q3443476 and Q2070087 respectively. Check the site names on gr-068, gr-040 and gr-166. Use `migrate-places.js --keep-existing` to preserve old rows and regenerate place dates before the final places build.
+
+For Philae the ministry gives a WGS84 position on Agilkia for the relocated temples. For Pinnacle Point use the published centre of component 002, inside the boundary on the nomination’s map 7. Pithekoussai uses Pleiades 433026, the settlement, distinct from 432648, the island. These are coordinate windows.
 
 **The pieces.**
 
@@ -34,9 +44,13 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
 * **Which terms**: the input file's 211 pins; a term whose tags make it a location (`locationClass` in the builder: the place tags,
   and the state/people tags when it joins a face; any event / person / thing tag excludes it) and that is the ANSWER of a card —
   or the name of a card's locator — whose `places` carry a registry row NAMED for it (tier 2); or whose such cards agree on one
-  locator coordinate within 25 km (tier 4). A city and the province of its name resolve to the city unless the slug says
+  locator coordinate within 25 km (tier 4). A `locator.contextOnly` point identifies a nearby place, so it cannot locate the answer term (Thebes for the lost tomb of Nebamun). A city and the province of its name resolve to the city unless the slug says
   `(state)`, `(province)`, `(region)`; anything else that disagrees is left out and listed (four today: Georgia (state), Grand
   Canal, Rhodes, Lomekwi 3).
+* A card can mark a nearby town or a representative example. When that position would misidentify
+  the glossary subject, record the slug and reason under `noCardCoordinates` in the offline input.
+  The builder reports the omission and still honours a matching named registry row. Revisit the
+  reason if the card locator changes. Keep the survey comparison in the glossary review.
 * `app.js`: `glossWindowSpec`, `glossWindowHTML`, `mountGlossAtlas`, `stopGlossAtlas` beside `glossPlaceId`; the popup's body gained
   `.gloss-atlas`; `.mc-canvas` joined `GLOSS_NODRAG` and `GLOSS_TAP_SKIP` so a finger on the map pans the map, not the phone's
   sheet, and two taps on it are not a close. `atlas/atlas-windows.js`: the `map-gloss` host (`data-map-face`, `-facekind`,
@@ -78,6 +92,12 @@ cataracts); Spanish Texas and Roman Africa (the item's point is not the province
 not map (geological formations, a plantation, a prison, a hippodrome… — `add-place.js` refuses those too). About 170 slugs are not a
 Wikipedia title and 175 items have no coordinate (mostly generic terms: an agora, a stoa, a dolmen); they remain without a window.
 
+**25 December 2026 · Arbon.** The reviewed table now links Arbon to `pl:q64156`. A Swiss city can inherit
+Q1048835 (political territorial entity) through its municipal classification. The place helper checks
+the migration's settlement kind before accepting that shared ancestor. Direct territory classes,
+other polity classes and peoples still block registration. See `test-places.js` and the current
+counts in [the glossary audit](glossary-audit.md).
+
 ## 1. What the window would be (the design, as examined before building)
 
 **The contract, as asked.** Inside a glossary popup (`.gloss-win`, 375 px wide on a desktop, a sheet on a phone), a map
@@ -92,7 +112,7 @@ button, not a window button, and can stay or go: that is the one decision the re
   canvas: the zoom buttons of a card window are the HOST's markup (`.mc-zoom .mc-btn`), which a glossary window simply
   omits. "No buttons but move and zoom" is therefore the default, not a new mode.
 * The hub draws no names and no marks of its own (`atlas-embed.js`: "a window names what it marks itself"), so a window
-  that draws one gold mark and one name shows the glossary topic and nothing else. A point term is drawn as the locator
+  that draws one mark and one name shows the glossary topic and nothing else. A point term is drawn as the locator
   window draws its dot; a term that is a country, a province, a state, a people or a culture is drawn as a shaded FACE
   (`spec.highlights`, the selection gold `TINT_SEL`, as a map card does) — a gazetteer country row carries its face id
   (`geom`, e.g. `adm0:fra` → `f21`), and a `pol:` entity is drawn at a year the way a war window draws a side.

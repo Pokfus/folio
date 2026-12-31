@@ -1,0 +1,1452 @@
+frame,year,id,title,lon,lat,alpha,land,owners,same
+Europe-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,36.7683803,48.8378164,1,True,pol:golden_horde,True
+Europe-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,27.0577633,42.2090374,1,True,,False
+Europe-desktop-day-map-1299,1299,pol:france,FRANCE,0.80597,46.5291284,1,True,pol:france,True
+Europe-desktop-day-map-1299,1299,pol:england,ENGLAND,-1.5228782,53.8247468,1,True,pol:england,True
+Europe-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.455719,35.7966287,1,True,pol:mamluk_egypt,True
+Europe-desktop-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,31.696253,57.6597418,1,True,pol:novgorod,True
+Europe-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.8651212,50.4303061,1,True,pol:galicia_volhynia,True
+Europe-desktop-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.0586135,56.2070908,1,True,pol:golden_horde,False
+Europe-desktop-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.7164219,42.9775865,1,True,pol:papal_states,True
+Europe-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,22.9715668,42.0518076,1,True,pol:byzantium,True
+Europe-desktop-day-full-1299,1299,pol:france,FRANCE,0.80597,46.5291284,1,True,pol:france,True
+Europe-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,26.7215819,49.8971073,1,True,pol:golden_horde,False
+Europe-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,39.6928852,48.8885924,1,True,pol:golden_horde,True
+Europe-desktop-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,32.680368,59.3010487,1,True,pol:novgorod,True
+Europe-desktop-day-full-1299,1299,pol:savoy,SAVOY,6.3765399,46.8703969,1,True,,False
+Europe-desktop-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,37.074608,55.5919364,1,True,,False
+Europe-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,36.9445581,48.9271546,1,True,pol:golden_horde,True
+Europe-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,36.0083262,39.4114428,1,True,pol:ilkhanate,True
+Europe-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-5.2804007,40.692104,1,True,pol:crown_of_castile,True
+Europe-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.3089733,41.1616497,1,True,pol:byzantium,True
+Europe-desktop-day-map-1300,1300,pol:france,FRANCE,0.7548405,46.5976841,1,True,pol:france,True
+Europe-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.0655495,35.3603595,1,True,pol:mamluk_egypt,True
+Europe-desktop-day-map-1300,1300,pol:england,ENGLAND,-2.0506119,53.9899047,1,True,pol:england,True
+Europe-desktop-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,31.5275861,57.7124123,1,True,pol:novgorod,True
+Europe-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.8889645,50.4791327,1,True,pol:galicia_volhynia,True
+Europe-desktop-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,39.3851846,57.8634238,1,True,pol:vladimir_suzdal,True
+Europe-desktop-day-map-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,1.4670488,41.7681585,1,True,pol:crown_of_aragon,True
+Europe-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,26.517905,54.6609055,1,True,,False
+Europe-desktop-day-map-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-7.9023744,38.0076628,1,True,pol:portugal_1800,True
+Europe-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.2192562,49.9701647,1,True,pol:kingdom_of_bohemia,True
+Europe-desktop-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.1910707,56.8719984,1,True,pol:scotland,True
+Europe-desktop-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,15.6610735,40.2890624,1,True,pol:kingdom_of_naples,True
+Europe-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.1907029,37.0228788,1,True,pol:armenian_kingdom_of_cilicia,True
+Europe-desktop-day-map-1300,1300,pol:papal_states,PAPAL STATES,11.4805388,42.8516161,1,True,,False
+Europe-desktop-day-map-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-8.8539475,51.3718969,1,False,,False
+Europe-desktop-day-map-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.902378,37.543652,1,True,pol:crown_of_castile,False
+Europe-desktop-day-map-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,38.9251977,40.8357448,1,True,pol:empire_of_trebizond,True
+Europe-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,23.3127984,41.9496517,1,True,pol:byzantium,True
+Europe-desktop-day-full-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,1.574852,41.1079438,1,False,,False
+Europe-desktop-day-full-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-2.4773592,38.4520604,1,True,pol:crown_of_castile,False
+Europe-desktop-day-full-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,38.9251977,40.8357448,1,True,pol:empire_of_trebizond,True
+Europe-desktop-day-full-1300,1300,pol:france,FRANCE,0.7548405,46.5976841,1,True,pol:france,True
+Europe-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,26.7422256,49.9453594,1,True,pol:golden_horde,False
+Europe-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,39.1306044,49.0642223,1,True,pol:golden_horde,True
+Europe-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,28.6984421,54.4003954,1,True,,False
+Europe-desktop-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.1758003,49.3090808,1,True,pol:kingdom_of_bohemia,True
+Europe-desktop-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,32.488542,59.3282658,1,True,pol:novgorod,True
+Europe-desktop-day-full-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-9.9647289,38.9433252,1,False,,False
+Europe-desktop-day-full-1300,1300,pol:savoy,SAVOY,6.3765399,46.8703969,1,True,,False
+Europe-desktop-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-6.4196403,56.7124683,1,False,,False
+Europe-desktop-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.3089733,41.1616497,1,True,pol:byzantium,True
+Europe-desktop-day-personal-1300,1300,pol:england,ENGLAND,-1.8488429,52.9950572,1,True,pol:england,True
+Europe-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,36.7683803,48.8378164,1,True,pol:golden_horde,True
+Europe-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,27.0577633,42.2090374,1,True,,False
+Europe-desktop-day-map-1301,1301,pol:france,FRANCE,0.80597,46.5291284,1,True,pol:france,True
+Europe-desktop-day-map-1301,1301,pol:england,ENGLAND,-1.5228782,53.8247468,1,True,pol:england,True
+Europe-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.455719,35.7966287,1,True,pol:mamluk_egypt,True
+Europe-desktop-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,31.696253,57.6597418,1,True,pol:novgorod,True
+Europe-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.8651212,50.4303061,1,True,pol:galicia_volhynia,True
+Europe-desktop-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.0586135,56.2070908,1,True,pol:golden_horde,False
+Europe-desktop-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.7164219,42.9775865,1,True,pol:papal_states,True
+Europe-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,22.9715668,42.0518076,1,True,pol:byzantium,True
+Europe-desktop-day-full-1301,1301,pol:france,FRANCE,0.80597,46.5291284,1,True,pol:france,True
+Europe-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,26.7215819,49.8971073,1,True,pol:golden_horde,False
+Europe-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,39.6928852,48.8885924,1,True,pol:golden_horde,True
+Europe-desktop-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,32.680368,59.3010487,1,True,pol:novgorod,True
+Europe-desktop-day-full-1301,1301,pol:savoy,SAVOY,6.3765399,46.8703969,1,True,,False
+Europe-desktop-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,37.074608,55.5919364,1,True,,False
+Borders-desktop-day-map-1298,1298,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-full-1298,1298,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-map-1299,1299,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-full-1299,1299,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-map-1300,1300,pol:england,ENGLAND,-1.7621627,54.0884874,1,True,pol:england,True
+Borders-desktop-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-4.243789,56.0968347,1,True,pol:scotland,True
+Borders-desktop-day-map-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-6.307064,53.4590618,1,True,pol:lordship_of_ireland,True
+Borders-desktop-day-full-1300,1300,pol:england,ENGLAND,-1.7621627,54.0884874,1,True,pol:england,True
+Borders-desktop-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-4.5156428,56.2545877,1,True,pol:scotland,True
+Borders-desktop-day-full-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-6.307064,53.4590618,1,True,pol:lordship_of_ireland,True
+Borders-desktop-day-personal-1300,1300,pol:england,ENGLAND,-1.7621627,54.0884874,1,True,pol:england,True
+Borders-desktop-day-map-1301,1301,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-full-1301,1301,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-map-1302,1302,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-full-1302,1302,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-map-1303,1303,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+Borders-desktop-day-full-1303,1303,pol:england,ENGLAND,-3.7314776,53.2722055,1,True,pol:england,True
+WalesIreland-desktop-day-map-1299,1299,pol:england,ENGLAND,-2.7263514,53.4617708,1,True,pol:england,True
+WalesIreland-desktop-day-full-1299,1299,pol:england,ENGLAND,-2.6227711,53.9350896,1,True,pol:england,True
+WalesIreland-desktop-day-map-1300,1300,pol:england,ENGLAND,-2.01753,52.5065562,1,True,pol:england,True
+WalesIreland-desktop-day-map-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-7.5870663,52.9045014,1,True,pol:lordship_of_ireland,True
+WalesIreland-desktop-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-3.7945381,56.0385373,1,True,pol:scotland,True
+WalesIreland-desktop-day-full-1300,1300,pol:england,ENGLAND,-1.6829693,52.9543549,1,True,pol:england,True
+WalesIreland-desktop-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-3.7945381,56.0385373,1,True,pol:scotland,True
+WalesIreland-desktop-day-full-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-7.5870663,52.9045014,1,True,pol:lordship_of_ireland,True
+WalesIreland-desktop-day-map-1301,1301,pol:england,ENGLAND,-2.7263514,53.4617708,1,True,pol:england,True
+WalesIreland-desktop-day-full-1301,1301,pol:england,ENGLAND,-2.6227711,53.9350896,1,True,pol:england,True
+Iberia-desktop-day-map-1299,1299,pol:france,FRANCE,2.8137991,44.3727826,1,True,pol:france,True
+Iberia-desktop-day-map-1299,1299,pol:england,ENGLAND,-0.9540761,44.4184806,1,True,pol:england,True
+Iberia-desktop-day-map-1299,1299,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-map-1299,1299,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Iberia-desktop-day-full-1299,1299,pol:england,ENGLAND,-0.9540761,44.4184806,1,True,pol:england,True
+Iberia-desktop-day-full-1299,1299,pol:france,FRANCE,2.8137991,44.3727826,1,True,pol:france,True
+Iberia-desktop-day-full-1299,1299,pol:genoa,GENOA,8.7734866,40.9151725,1,True,pol:genoa,True
+Iberia-desktop-day-full-1299,1299,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-full-1299,1299,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Iberia-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-5.9270673,41.4135997,1,True,pol:crown_of_castile,True
+Iberia-desktop-day-map-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,2.0588185,35.7969418,1,True,pol:kingdom_of_tlemcen,True
+Iberia-desktop-day-map-1300,1300,pol:france,FRANCE,2.5859891,44.4568138,1,True,pol:france,True
+Iberia-desktop-day-map-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,0.0826971,40.8495856,1,True,pol:crown_of_aragon,True
+Iberia-desktop-day-map-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-8.3637821,39.6180885,1,True,pol:portugal_1800,True
+Iberia-desktop-day-map-1300,1300,pol:hafsid_ifriqiya,HAFSID IFRIQIYA,7.1357998,36.3105971,1,True,pol:hafsid_ifriqiya,True
+Iberia-desktop-day-map-1300,1300,pol:england,ENGLAND,-0.9658295,44.4464831,1,True,pol:england,True
+Iberia-desktop-day-map-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.8293886,36.8633857,1,True,pol:emirate_of_granada,True
+Iberia-desktop-day-map-1300,1300,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-map-1300,1300,pol:kingdom_of_majorca,KINGDOM OF MAJORCA,2.5969381,42.3190335,1,True,pol:kingdom_of_majorca,True
+Iberia-desktop-day-map-1300,1300,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Iberia-desktop-day-full-1300,1300,pol:england,ENGLAND,-0.9658295,44.4464831,1,True,pol:england,True
+Iberia-desktop-day-full-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,0.0826971,40.8495856,1,True,pol:crown_of_aragon,True
+Iberia-desktop-day-full-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-5.3847501,40.6440037,1,True,pol:crown_of_castile,True
+Iberia-desktop-day-full-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.762206,37.1946987,1,True,pol:emirate_of_granada,True
+Iberia-desktop-day-full-1300,1300,pol:france,FRANCE,2.5859891,44.4568138,1,True,pol:france,True
+Iberia-desktop-day-full-1300,1300,pol:genoa,GENOA,8.7734866,40.9151725,1,True,pol:genoa,True
+Iberia-desktop-day-full-1300,1300,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-full-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-8.3637821,39.6180885,1,True,pol:portugal_1800,True
+Iberia-desktop-day-full-1300,1300,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Iberia-desktop-day-full-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,2.0588185,35.7969418,1,True,pol:kingdom_of_tlemcen,True
+Iberia-desktop-day-full-1300,1300,pol:hafsid_ifriqiya,HAFSID IFRIQIYA,7.1357998,36.3105971,1,True,pol:hafsid_ifriqiya,True
+Iberia-desktop-day-full-1300,1300,pol:kingdom_of_majorca,KINGDOM OF MAJORCA,2.6302218,42.6325767,1,True,pol:kingdom_of_majorca,True
+Iberia-desktop-day-map-1301,1301,pol:france,FRANCE,2.8137991,44.3727826,1,True,pol:france,True
+Iberia-desktop-day-map-1301,1301,pol:england,ENGLAND,-0.9540761,44.4184806,1,True,pol:england,True
+Iberia-desktop-day-map-1301,1301,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-map-1301,1301,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Iberia-desktop-day-full-1301,1301,pol:england,ENGLAND,-0.9540761,44.4184806,1,True,pol:england,True
+Iberia-desktop-day-full-1301,1301,pol:france,FRANCE,2.8137991,44.3727826,1,True,pol:france,True
+Iberia-desktop-day-full-1301,1301,pol:genoa,GENOA,8.7734866,40.9151725,1,True,pol:genoa,True
+Iberia-desktop-day-full-1301,1301,pol:pisa,PISA,8.8757743,39.2777463,1,True,pol:pisa,True
+Iberia-desktop-day-full-1301,1301,pol:savoy,SAVOY,6.5398561,45.4312855,1,True,pol:savoy,True
+Atlantic-desktop-day-map-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,0.8567031,35.7451341,1,True,pol:kingdom_of_tlemcen,True
+Atlantic-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-4.6361543,37.3899276,1,True,pol:crown_of_castile,True
+Atlantic-desktop-day-map-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-8.1482878,37.6504944,1,True,pol:portugal_1800,True
+Atlantic-desktop-day-map-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.8531155,36.381132,1,False,,False
+Atlantic-desktop-day-full-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-4.6361543,37.3899276,1,True,pol:crown_of_castile,True
+Atlantic-desktop-day-full-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-4.7680933,37.9745666,1,True,pol:crown_of_castile,False
+Atlantic-desktop-day-full-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-8.7531301,38.0765576,1,True,pol:portugal_1800,True
+Atlantic-desktop-day-full-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,0.8567031,35.7451341,1,True,pol:kingdom_of_tlemcen,True
+Gascony-desktop-day-map-1298,1298,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1298,1298,pol:england,ENGLAND,-0.4553869,44.4329801,1,True,pol:england,True
+Gascony-desktop-day-full-1298,1298,pol:england,ENGLAND,-0.4527491,44.3772438,1,True,pol:england,True
+Gascony-desktop-day-full-1298,1298,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1299,1299,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1299,1299,pol:england,ENGLAND,-0.4553869,44.4329801,1,True,pol:england,True
+Gascony-desktop-day-full-1299,1299,pol:england,ENGLAND,-0.4527491,44.3772438,1,True,pol:england,True
+Gascony-desktop-day-full-1299,1299,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1300,1300,pol:france,FRANCE,2.3359294,44.1849949,1,True,pol:france,True
+Gascony-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-3.4252352,43.3609609,1,True,pol:crown_of_castile,True
+Gascony-desktop-day-map-1300,1300,pol:england,ENGLAND,-0.4627622,44.4434296,1,True,pol:england,True
+Gascony-desktop-day-full-1300,1300,pol:england,ENGLAND,-0.4562163,44.386802,1,True,pol:england,True
+Gascony-desktop-day-full-1300,1300,pol:france,FRANCE,2.3359294,44.1849949,1,True,pol:france,True
+Gascony-desktop-day-map-1301,1301,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1301,1301,pol:england,ENGLAND,-0.4553869,44.4329801,1,True,pol:england,True
+Gascony-desktop-day-full-1301,1301,pol:england,ENGLAND,-0.4527491,44.3772438,1,True,pol:england,True
+Gascony-desktop-day-full-1301,1301,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1302,1302,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1302,1302,pol:england,ENGLAND,-0.4553869,44.4329801,1,True,pol:england,True
+Gascony-desktop-day-full-1302,1302,pol:england,ENGLAND,-0.4527491,44.3772438,1,True,pol:england,True
+Gascony-desktop-day-full-1302,1302,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1303,1303,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Gascony-desktop-day-map-1303,1303,pol:england,ENGLAND,-0.4553869,44.4329801,1,True,pol:england,True
+Gascony-desktop-day-full-1303,1303,pol:england,ENGLAND,-0.4527491,44.3772438,1,True,pol:england,True
+Gascony-desktop-day-full-1303,1303,pol:france,FRANCE,1.162194,46.5301942,1,True,pol:france,True
+Channel-desktop-day-map-1299,1299,pol:france,FRANCE,2.9168807,49.3166056,1,True,pol:france,True
+Channel-desktop-day-map-1299,1299,pol:england,ENGLAND,-0.5211269,51.5314868,1,True,pol:england,True
+Channel-desktop-day-full-1299,1299,pol:england,ENGLAND,0.0025207,51.7343239,1,True,pol:england,True
+Channel-desktop-day-full-1299,1299,pol:france,FRANCE,3.8601202,49.3493958,1,True,pol:france,True
+Channel-desktop-day-map-1300,1300,pol:france,FRANCE,2.9168807,49.3166056,1,True,pol:france,True
+Channel-desktop-day-map-1300,1300,pol:england,ENGLAND,-0.5211269,51.5314868,1,True,pol:england,True
+Channel-desktop-day-full-1300,1300,pol:england,ENGLAND,0.0025207,51.7343239,1,True,pol:england,True
+Channel-desktop-day-full-1300,1300,pol:france,FRANCE,3.8601202,49.3493958,1,True,pol:france,True
+Channel-desktop-day-map-1301,1301,pol:france,FRANCE,2.9168807,49.3166056,1,True,pol:france,True
+Channel-desktop-day-map-1301,1301,pol:england,ENGLAND,-0.5211269,51.5314868,1,True,pol:england,True
+Channel-desktop-day-full-1301,1301,pol:england,ENGLAND,0.0025207,51.7343239,1,True,pol:england,True
+Channel-desktop-day-full-1301,1301,pol:france,FRANCE,3.8601202,49.3493958,1,True,pol:france,True
+Empire-desktop-day-map-1299,1299,pol:france,FRANCE,0.8187117,46.5304312,1,True,pol:france,True
+Empire-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-map-1299,1299,pol:england,ENGLAND,-2.5249147,51.3703951,1,True,pol:england,True
+Empire-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9862901,50.36675,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.5805547,43.5564443,1,True,pol:papal_states,True
+Empire-desktop-day-map-1299,1299,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-desktop-day-map-1299,1299,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Empire-desktop-day-map-1299,1299,pol:florence,FLORENCE,10.6453265,43.6941002,1,True,pol:pisa,False
+Empire-desktop-day-full-1299,1299,pol:florence,FLORENCE,10.9544302,44.321676,1,True,,False
+Empire-desktop-day-full-1299,1299,pol:france,FRANCE,0.8187117,46.5304312,1,True,pol:france,True
+Empire-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9862901,50.36675,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-full-1299,1299,pol:genoa,GENOA,8.0314809,44.0641045,1,True,pol:genoa,True
+Empire-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-full-1299,1299,pol:savoy,SAVOY,7.0133158,45.9283571,1,True,pol:savoy,True
+Empire-desktop-day-full-1299,1299,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Empire-desktop-day-map-1300,1300,pol:france,FRANCE,2.8625061,44.0053218,1,True,pol:france,True
+Empire-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-map-1300,1300,pol:england,ENGLAND,-1.9597068,50.7524349,1,True,pol:england,True
+Empire-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.0094225,50.3629454,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.4566198,49.9539201,1,True,pol:kingdom_of_bohemia,True
+Empire-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-3.5168014,42.7433457,1,True,pol:crown_of_castile,True
+Empire-desktop-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.5990963,43.8540611,1,True,pol:papal_states,True
+Empire-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.9899531,53.1040694,1,True,pol:grand_duchy_of_lithuania,True
+Empire-desktop-day-map-1300,1300,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-desktop-day-map-1300,1300,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Empire-desktop-day-map-1300,1300,pol:florence,FLORENCE,10.6453265,43.6941002,1,True,pol:pisa,False
+Empire-desktop-day-full-1300,1300,pol:england,ENGLAND,-1.879906,50.4418836,1,False,,False
+Empire-desktop-day-full-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-3.5168014,42.7433457,1,True,pol:crown_of_castile,True
+Empire-desktop-day-full-1300,1300,pol:florence,FLORENCE,10.9544302,44.321676,1,True,,False
+Empire-desktop-day-full-1300,1300,pol:france,FRANCE,2.4161509,44.0054847,1,True,pol:france,True
+Empire-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.0094225,50.3629454,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-full-1300,1300,pol:genoa,GENOA,8.0314809,44.0641045,1,True,pol:genoa,True
+Empire-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.9899531,53.1040694,1,True,pol:grand_duchy_of_lithuania,True
+Empire-desktop-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.4566198,49.9539201,1,True,pol:kingdom_of_bohemia,True
+Empire-desktop-day-full-1300,1300,pol:savoy,SAVOY,7.0133158,45.9283571,1,True,pol:savoy,True
+Empire-desktop-day-full-1300,1300,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Empire-desktop-day-map-1301,1301,pol:france,FRANCE,0.8187117,46.5304312,1,True,pol:france,True
+Empire-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-map-1301,1301,pol:england,ENGLAND,-2.5249147,51.3703951,1,True,pol:england,True
+Empire-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9862901,50.36675,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.5805547,43.5564443,1,True,pol:papal_states,True
+Empire-desktop-day-map-1301,1301,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-desktop-day-map-1301,1301,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Empire-desktop-day-map-1301,1301,pol:florence,FLORENCE,10.6453265,43.6941002,1,True,pol:pisa,False
+Empire-desktop-day-full-1301,1301,pol:florence,FLORENCE,10.9544302,44.321676,1,True,,False
+Empire-desktop-day-full-1301,1301,pol:france,FRANCE,0.8187117,46.5304312,1,True,pol:france,True
+Empire-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9862901,50.36675,1,True,pol:galicia_volhynia,True
+Empire-desktop-day-full-1301,1301,pol:genoa,GENOA,8.0314809,44.0641045,1,True,pol:genoa,True
+Empire-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,25.6681604,48.0178084,1,True,pol:golden_horde,True
+Empire-desktop-day-full-1301,1301,pol:savoy,SAVOY,7.0133158,45.9283571,1,True,pol:savoy,True
+Empire-desktop-day-full-1301,1301,pol:venice,VENICE,15.7900579,43.7750912,1,True,pol:venice,True
+Lombardy-desktop-day-map-1299,1299,pol:france,FRANCE,4.6190525,44.4709312,1,True,pol:france,True
+Lombardy-desktop-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.4156742,43.7697243,1,True,pol:papal_states,True
+Lombardy-desktop-day-map-1299,1299,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-map-1299,1299,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Lombardy-desktop-day-map-1299,1299,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-desktop-day-map-1299,1299,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-map-1299,1299,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1299,1299,pol:florence,FLORENCE,11.5481143,43.4069227,1,True,pol:florence,True
+Lombardy-desktop-day-full-1299,1299,pol:france,FRANCE,4.6151868,44.7564821,1,True,pol:france,True
+Lombardy-desktop-day-full-1299,1299,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-full-1299,1299,pol:papal_states,PAPAL STATES,12.6145365,43.6407203,1,True,pol:papal_states,True
+Lombardy-desktop-day-full-1299,1299,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1299,1299,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-full-1299,1299,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Lombardy-desktop-day-map-1300,1300,pol:france,FRANCE,4.6190525,44.4709312,1,True,pol:france,True
+Lombardy-desktop-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.4468719,43.7276637,1,True,pol:papal_states,True
+Lombardy-desktop-day-map-1300,1300,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-map-1300,1300,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Lombardy-desktop-day-map-1300,1300,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-desktop-day-map-1300,1300,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-map-1300,1300,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1300,1300,pol:florence,FLORENCE,11.5481143,43.4069227,1,True,pol:florence,True
+Lombardy-desktop-day-full-1300,1300,pol:france,FRANCE,4.6151868,44.7564821,1,True,pol:france,True
+Lombardy-desktop-day-full-1300,1300,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-full-1300,1300,pol:papal_states,PAPAL STATES,12.6199168,43.6170336,1,True,pol:papal_states,True
+Lombardy-desktop-day-full-1300,1300,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1300,1300,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-full-1300,1300,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Lombardy-desktop-day-map-1301,1301,pol:france,FRANCE,4.6190525,44.4709312,1,True,pol:france,True
+Lombardy-desktop-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.4156742,43.7697243,1,True,pol:papal_states,True
+Lombardy-desktop-day-map-1301,1301,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-map-1301,1301,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Lombardy-desktop-day-map-1301,1301,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-desktop-day-map-1301,1301,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-map-1301,1301,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1301,1301,pol:florence,FLORENCE,11.5481143,43.4069227,1,True,pol:florence,True
+Lombardy-desktop-day-full-1301,1301,pol:france,FRANCE,4.6151868,44.7564821,1,True,pol:france,True
+Lombardy-desktop-day-full-1301,1301,pol:genoa,GENOA,7.7322907,43.9458795,1,True,pol:genoa,True
+Lombardy-desktop-day-full-1301,1301,pol:papal_states,PAPAL STATES,12.6145365,43.6407203,1,True,pol:papal_states,True
+Lombardy-desktop-day-full-1301,1301,pol:pisa,PISA,10.4638868,43.5881085,1,True,pol:pisa,True
+Lombardy-desktop-day-full-1301,1301,pol:savoy,SAVOY,6.957559,45.9989855,1,True,pol:savoy,True
+Lombardy-desktop-day-full-1301,1301,pol:venice,VENICE,13.9544349,45.0519043,1,True,pol:venice,True
+Rome-desktop-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.7835548,41.9198238,1,True,pol:papal_states,True
+Rome-desktop-day-full-1299,1299,pol:papal_states,PAPAL STATES,12.2595797,42.2202351,1,True,pol:papal_states,True
+Rome-desktop-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.7971851,41.9396893,1,True,pol:papal_states,True
+Rome-desktop-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,14.1392348,41.860311,1,True,pol:kingdom_of_naples,True
+Rome-desktop-day-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,14.1910078,41.6111425,1,True,pol:kingdom_of_naples,True
+Rome-desktop-day-full-1300,1300,pol:papal_states,PAPAL STATES,12.2593426,42.2189689,1,True,pol:papal_states,True
+Rome-desktop-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.7835548,41.9198238,1,True,pol:papal_states,True
+Rome-desktop-day-full-1301,1301,pol:papal_states,PAPAL STATES,12.2595797,42.2202351,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1298,1298,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1298,1298,pol:papal_states,PAPAL STATES,13.0125504,41.6216012,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1298,1298,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1298,1298,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1298,1298,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1298,1298,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1298,1298,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Sicily-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1299,1299,pol:papal_states,PAPAL STATES,13.0125504,41.6216012,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1299,1299,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1299,1299,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1299,1299,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1299,1299,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Sicily-desktop-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,15.8698325,40.3421366,1,True,pol:kingdom_of_naples,True
+Sicily-desktop-day-map-1300,1300,pol:hafsid_ifriqiya,HAFSID IFRIQIYA,9.2946835,36.6065878,1,True,pol:hafsid_ifriqiya,True
+Sicily-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1300,1300,pol:kingdom_of_sicily,KINGDOM OF SICILY,14.6406238,37.6904465,1,True,pol:kingdom_of_sicily,True
+Sicily-desktop-day-map-1300,1300,pol:papal_states,PAPAL STATES,13.058437,41.6306415,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1300,1300,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1300,1300,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,16.0543791,39.9665542,1,True,pol:kingdom_of_naples,True
+Sicily-desktop-day-full-1300,1300,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1300,1300,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Sicily-desktop-day-full-1300,1300,pol:hafsid_ifriqiya,HAFSID IFRIQIYA,9.2946835,36.6065878,1,True,pol:hafsid_ifriqiya,True
+Sicily-desktop-day-full-1300,1300,pol:kingdom_of_sicily,KINGDOM OF SICILY,13.5530492,37.4068747,1,True,pol:kingdom_of_sicily,True
+Sicily-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1301,1301,pol:papal_states,PAPAL STATES,13.0125504,41.6216012,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1301,1301,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1301,1301,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1301,1301,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1301,1301,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Sicily-desktop-day-map-1302,1302,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1302,1302,pol:papal_states,PAPAL STATES,13.0125504,41.6216012,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1302,1302,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1302,1302,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1302,1302,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1302,1302,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1302,1302,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Sicily-desktop-day-map-1303,1303,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-map-1303,1303,pol:papal_states,PAPAL STATES,13.0125504,41.6216012,1,True,pol:papal_states,True
+Sicily-desktop-day-map-1303,1303,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-map-1303,1303,pol:genoa,GENOA,8.8153499,40.619665,1,True,pol:genoa,True
+Sicily-desktop-day-full-1303,1303,pol:byzantium,BYZANTINE EMPIRE,21.2987995,40.9666926,1,True,pol:byzantium,True
+Sicily-desktop-day-full-1303,1303,pol:pisa,PISA,9.1545679,39.5129279,1,True,pol:pisa,True
+Sicily-desktop-day-full-1303,1303,pol:venice,VENICE,20.6796966,38.124283,1,True,pol:venice,True
+Aegean-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,28.1976057,39.8085601,1,True,pol:byzantium,True
+Aegean-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,28.1976057,39.8085601,1,True,pol:byzantium,True
+Aegean-desktop-day-full-1299,1299,pol:genoa,GENOA,26.0118839,38.3504685,1,True,pol:genoa,True
+Aegean-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,31.9769576,39.2720838,1,True,pol:ilkhanate,True
+Aegean-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.173416,39.7721647,1,True,pol:byzantium,True
+Aegean-desktop-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,16.3127862,39.6202603,1,True,pol:kingdom_of_naples,True
+Aegean-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.1656859,36.5562333,1,True,pol:armenian_kingdom_of_cilicia,True
+Aegean-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.4893117,35.1054082,1,True,pol:kingdom_of_cyprus,True
+Aegean-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.173416,39.7721647,1,True,pol:byzantium,True
+Aegean-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,33.0565223,40.242313,1,True,pol:ilkhanate,True
+Aegean-desktop-day-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,16.4000524,39.4264219,1,True,pol:kingdom_of_naples,True
+Aegean-desktop-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.1656859,36.5562333,1,True,pol:armenian_kingdom_of_cilicia,True
+Aegean-desktop-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.5127976,35.3280132,1,True,pol:kingdom_of_cyprus,True
+Aegean-desktop-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.173416,39.7721647,1,True,pol:byzantium,True
+Aegean-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,28.1976057,39.8085601,1,True,pol:byzantium,True
+Aegean-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,28.1976057,39.8085601,1,True,pol:byzantium,True
+Aegean-desktop-day-full-1301,1301,pol:genoa,GENOA,26.0118839,38.3504685,1,True,pol:genoa,True
+Crimea-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Crimea-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Crimea-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Crimea-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Crimea-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Crimea-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,30.9589423,47.2298401,1,True,pol:golden_horde,True
+Baltic-desktop-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,34.0300393,60.5970398,1,True,pol:novgorod,True
+Baltic-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,42.3272931,58.7688239,1,True,pol:vladimir_suzdal,True
+Baltic-desktop-day-map-1299,1299,pol:england,ENGLAND,-3.1242578,52.9656851,1,True,pol:england,True
+Baltic-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.2790259,51.5252865,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-full-1299,1299,pol:england,ENGLAND,-3.6940794,51.9113869,1,True,pol:england,True
+Baltic-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.2790259,51.5252865,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,36.6270947,62.7672108,1,True,pol:novgorod,True
+Baltic-desktop-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.1997903,57.7611235,1,True,pol:vladimir_suzdal,True
+Baltic-desktop-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,34.0300579,60.5480072,1,True,pol:novgorod,True
+Baltic-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,42.2227703,58.6951697,1,True,pol:vladimir_suzdal,True
+Baltic-desktop-day-map-1300,1300,pol:england,ENGLAND,-1.5767735,53.328875,1,True,pol:england,True
+Baltic-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.3034838,51.5709652,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.7048973,55.0285183,1,True,pol:grand_duchy_of_lithuania,True
+Baltic-desktop-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.4366369,56.8201068,1,True,pol:scotland,True
+Baltic-desktop-day-map-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-6.4142215,54.4939313,1,True,,False
+Baltic-desktop-day-map-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,37.062122,57.9430757,1,True,pol:vladimir_suzdal,False
+Baltic-desktop-day-full-1300,1300,pol:england,ENGLAND,-2.9605103,51.6864995,1,True,pol:england,True
+Baltic-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.3034838,51.5709652,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.7694041,55.4739101,1,True,pol:grand_duchy_of_lithuania,True
+Baltic-desktop-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,36.628851,62.7621156,1,True,pol:novgorod,True
+Baltic-desktop-day-full-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,36.8290092,57.5142407,1,True,pol:principality_of_tver,True
+Baltic-desktop-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.4366369,56.8201068,1,True,pol:scotland,True
+Baltic-desktop-day-full-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,40.9717575,57.6420484,1,True,pol:vladimir_suzdal,True
+Baltic-desktop-day-full-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-7.7135781,54.2023319,1,True,,False
+Baltic-desktop-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,34.0300393,60.5970398,1,True,pol:novgorod,True
+Baltic-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,42.3272931,58.7688239,1,True,pol:vladimir_suzdal,True
+Baltic-desktop-day-map-1301,1301,pol:england,ENGLAND,-3.1242578,52.9656851,1,True,pol:england,True
+Baltic-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.2790259,51.5252865,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-full-1301,1301,pol:england,ENGLAND,-3.6940794,51.9113869,1,True,pol:england,True
+Baltic-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,24.2790259,51.5252865,1,True,pol:galicia_volhynia,True
+Baltic-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,35.8786702,53.1286314,1,True,pol:golden_horde,True
+Baltic-desktop-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,36.6270947,62.7672108,1,True,pol:novgorod,True
+Baltic-desktop-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.1997903,57.7611235,1,True,pol:vladimir_suzdal,True
+Crowns-desktop-day-map-1298,1298,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1298,1298,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1298,1298,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1298,1298,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1298,1298,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1298,1298,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1299,1299,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1299,1299,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1299,1299,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1299,1299,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9576238,50.7088876,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.4579599,49.9548878,1,True,pol:kingdom_of_bohemia,True
+Crowns-desktop-day-map-1300,1300,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.958579,53.9951621,1,True,pol:grand_duchy_of_lithuania,True
+Crowns-desktop-day-map-1300,1300,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1300,1300,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9576238,50.7088876,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.958579,53.9951621,1,True,pol:grand_duchy_of_lithuania,True
+Crowns-desktop-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.4579599,49.9548878,1,True,pol:kingdom_of_bohemia,True
+Crowns-desktop-day-full-1300,1300,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1301,1301,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1301,1301,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1301,1301,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1301,1301,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-map-1302,1302,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1302,1302,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1302,1302,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1302,1302,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1302,1302,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1302,1302,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-map-1303,1303,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-map-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-map-1303,1303,pol:france,FRANCE,4.3250232,48.9080102,1,True,pol:france,True
+Crowns-desktop-day-map-1303,1303,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Crowns-desktop-day-full-1303,1303,pol:france,FRANCE,4.4096802,48.4046498,1,True,pol:france,True
+Crowns-desktop-day-full-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.9285325,50.6494783,1,True,pol:galicia_volhynia,True
+Crowns-desktop-day-full-1303,1303,pol:golden_horde,GOLDEN HORDE,28.7318157,48.5043513,1,True,pol:golden_horde,True
+Crowns-desktop-day-full-1303,1303,pol:savoy,SAVOY,6.7614216,45.7101512,1,True,pol:savoy,True
+Rus-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,33.6332116,59.6847836,1,True,pol:novgorod,True
+Rus-desktop-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.7788177,58.6413711,1,True,pol:vladimir_suzdal,True
+Rus-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9684963,50.5525781,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9684963,50.5525781,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,33.729678,59.3775065,1,True,pol:novgorod,True
+Rus-desktop-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,40.8790207,57.8356307,1,True,pol:vladimir_suzdal,True
+Rus-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,33.6575705,59.6644634,1,True,pol:novgorod,True
+Rus-desktop-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.6579682,58.5648085,1,True,pol:vladimir_suzdal,True
+Rus-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9975144,50.5345239,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.7766385,54.9377618,1,True,pol:grand_duchy_of_lithuania,True
+Rus-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.5167708,49.9514397,1,True,pol:kingdom_of_bohemia,True
+Rus-desktop-day-map-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,35.1939927,57.1274241,1,True,pol:novgorod,False
+Rus-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9975144,50.5345239,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,25.3700557,55.0351151,1,True,pol:grand_duchy_of_lithuania,True
+Rus-desktop-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,14.5556041,50.0200535,1,True,pol:kingdom_of_bohemia,True
+Rus-desktop-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,33.7508618,59.3569445,1,True,pol:novgorod,True
+Rus-desktop-day-full-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,36.6998124,57.8442884,1,True,pol:vladimir_suzdal,False
+Rus-desktop-day-full-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,45.1051974,57.3454956,1,True,,False
+Rus-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,33.6332116,59.6847836,1,True,pol:novgorod,True
+Rus-desktop-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,41.7788177,58.6413711,1,True,pol:vladimir_suzdal,True
+Rus-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9684963,50.5525781,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9684963,50.5525781,1,True,pol:galicia_volhynia,True
+Rus-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,39.6433869,52.2239513,1,True,pol:golden_horde,True
+Rus-desktop-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,33.729678,59.3775065,1,True,pol:novgorod,True
+Rus-desktop-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,40.8790207,57.8356307,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1298,1298,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1298,1298,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1298,1298,pol:byzantium,BYZANTINE EMPIRE,29.294943,40.3885701,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1298,1298,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7430315,57.4891139,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9005077,50.4165285,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1298,1298,pol:novgorod,NOVGOROD REPUBLIC,36.6130036,58.5882624,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1298,1298,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9130703,50.1291455,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1298,1298,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1298,1298,pol:novgorod,NOVGOROD REPUBLIC,34.7625982,57.7831462,1,True,pol:novgorod,True
+Steppe-desktop-day-full-1298,1298,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.2556764,59.1128818,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.294943,40.3885701,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7430315,57.4891139,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9005077,50.4165285,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,36.6130036,58.5882624,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9130703,50.1291455,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,34.7625982,57.7831462,1,True,pol:novgorod,True
+Steppe-desktop-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.2556764,59.1128818,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,56.5481591,49.9768816,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,39.5703052,39.5034318,1,True,pol:ilkhanate,True
+Steppe-desktop-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,68.9520226,39.6763096,1,True,pol:chagatai_khanate,True
+Steppe-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.2445052,40.3264104,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7050281,57.3548123,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9241672,50.4650331,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,34.7892812,57.765928,1,True,pol:novgorod,True
+Steppe-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,17.7882597,50.5616625,1,True,,False
+Steppe-desktop-day-map-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,38.9172114,40.8472302,1,True,pol:empire_of_trebizond,True
+Steppe-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,68.9520226,39.6763096,1,True,pol:chagatai_khanate,True
+Steppe-desktop-day-full-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,40.4207733,40.9860873,1,True,pol:empire_of_trebizond,True
+Steppe-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9312895,50.0338057,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,56.5481591,49.9768816,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,39.5703052,39.5034318,1,True,pol:ilkhanate,True
+Steppe-desktop-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,34.7892812,57.765928,1,True,pol:novgorod,True
+Steppe-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.294943,40.3885701,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7430315,57.4891139,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9005077,50.4165285,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,36.6130036,58.5882624,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9130703,50.1291455,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,38.4922747,58.1080184,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.2556764,59.1128818,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1302,1302,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1302,1302,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1302,1302,pol:byzantium,BYZANTINE EMPIRE,29.294943,40.3885701,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1302,1302,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7430315,57.4891139,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9005077,50.4165285,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1302,1302,pol:novgorod,NOVGOROD REPUBLIC,36.6130036,58.5882624,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1302,1302,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9130703,50.1291455,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1302,1302,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1302,1302,pol:novgorod,NOVGOROD REPUBLIC,38.4922747,58.1080184,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1302,1302,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.2556764,59.1128818,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1303,1303,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-map-1303,1303,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-map-1303,1303,pol:byzantium,BYZANTINE EMPIRE,29.294943,40.3885701,1,True,pol:byzantium,True
+Steppe-desktop-day-map-1303,1303,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.7430315,57.4891139,1,True,pol:vladimir_suzdal,True
+Steppe-desktop-day-map-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9005077,50.4165285,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-map-1303,1303,pol:novgorod,NOVGOROD REPUBLIC,36.6130036,58.5882624,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1303,1303,pol:yuan,YUAN DYNASTY,80.9000393,53.5501253,1,True,pol:golden_horde,False
+Steppe-desktop-day-full-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.9130703,50.1291455,1,True,pol:galicia_volhynia,True
+Steppe-desktop-day-full-1303,1303,pol:golden_horde,GOLDEN HORDE,56.7388697,50.4705827,1,True,pol:golden_horde,True
+Steppe-desktop-day-full-1303,1303,pol:novgorod,NOVGOROD REPUBLIC,38.4922747,58.1080184,1,True,pol:vladimir_suzdal,False
+Steppe-desktop-day-full-1303,1303,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,38.2556764,59.1128818,1,True,pol:vladimir_suzdal,True
+Bithynia-desktop-day-map-1298,1298,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1298,1298,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,31.8357417,40.3656457,1,True,pol:ilkhanate,True
+Bithynia-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.3471302,39.5169244,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.3471302,39.5169244,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,31.8357417,40.3656457,1,True,pol:ilkhanate,True
+Bithynia-desktop-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.3471302,39.5169244,1,True,pol:byzantium,True
+Bithynia-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-map-1302,1302,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1302,1302,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-map-1303,1303,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Bithynia-desktop-day-full-1303,1303,pol:byzantium,BYZANTINE EMPIRE,28.6808215,39.4660184,1,True,pol:byzantium,True
+Cilicia-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.0422723,36.175236,1,True,pol:mamluk_egypt,True
+Cilicia-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.0422723,36.175236,1,True,pol:mamluk_egypt,True
+Cilicia-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,33.2105963,37.5799846,1,True,pol:ilkhanate,True
+Cilicia-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.0352297,36.1219796,1,True,pol:mamluk_egypt,True
+Cilicia-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.362846,37.1414662,1,True,pol:armenian_kingdom_of_cilicia,True
+Cilicia-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,33.2105963,37.5799846,1,True,pol:ilkhanate,True
+Cilicia-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.0352297,36.1219796,1,True,pol:mamluk_egypt,True
+Cilicia-desktop-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.362846,37.1414662,1,True,pol:armenian_kingdom_of_cilicia,True
+Cilicia-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.0422723,36.175236,1,True,pol:mamluk_egypt,True
+Cilicia-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.0422723,36.175236,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.2903621,34.6097576,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.9520619,35.1948199,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.4090882,34.6952545,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,40.6562572,35.9346642,1,True,pol:ilkhanate,True
+Homs-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.160564,35.0227734,1,True,pol:kingdom_of_cyprus,True
+Homs-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,40.5739088,35.607693,1,True,pol:ilkhanate,True
+Homs-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.4090882,34.6952545,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.8885596,35.1189771,1,True,pol:kingdom_of_cyprus,True
+Homs-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.2903621,34.6097576,1,True,pol:mamluk_egypt,True
+Homs-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.9520619,35.1948199,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1298,1298,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1298,1298,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1302,1302,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1302,1302,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-map-1303,1303,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+Damascus-desktop-day-full-1303,1303,pol:mamluk_egypt,MAMLUK SULTANATE,36.5063337,33.369922,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,32.9277342,34.9593779,1,True,pol:kingdom_of_cyprus,True
+AcreRuad-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+AcreRuad-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,37.3017664,33.8067509,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1298,1298,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1298,1298,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1302,1302,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1302,1302,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-map-1303,1303,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Ruad-desktop-day-full-1303,1303,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220816,34.8593517,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,32.5239748,36.2917184,1,True,pol:ilkhanate,True
+Cyprus-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.1516283,35.0204794,1,True,pol:kingdom_of_cyprus,True
+Cyprus-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.3220653,36.4009156,1,True,pol:armenian_kingdom_of_cilicia,True
+Cyprus-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,32.5239748,36.2917184,1,True,pol:ilkhanate,True
+Cyprus-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.8023214,35.100781,1,True,pol:kingdom_of_cyprus,True
+Cyprus-desktop-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.3220653,36.4009156,1,True,pol:armenian_kingdom_of_cilicia,True
+Cyprus-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Cyprus-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.1211672,34.9628849,1,True,pol:mamluk_egypt,True
+Caucasus-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,42.6068151,44.7398243,1,True,pol:golden_horde,True
+Caucasus-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.4224833,32.4307023,1,True,pol:mamluk_egypt,True
+Caucasus-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.4642192,40.3416199,1,True,pol:byzantium,True
+Caucasus-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.1134807,41.6061525,1,False,,False
+Caucasus-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,42.6068151,44.7398243,1,True,pol:golden_horde,True
+Caucasus-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,42.6363237,44.7614876,1,True,pol:golden_horde,True
+Caucasus-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,39.9798172,40.1379995,1,True,pol:ilkhanate,True
+Caucasus-desktop-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,64.4550756,40.961365,1,True,pol:chagatai_khanate,True
+Caucasus-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,38.8218711,33.5693947,1,True,pol:mamluk_egypt,True
+Caucasus-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.8188198,39.726502,1,True,pol:byzantium,True
+Caucasus-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.2296782,36.9668343,1,True,pol:armenian_kingdom_of_cilicia,True
+Caucasus-desktop-day-map-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,38.9204842,40.8862433,1,True,pol:empire_of_trebizond,True
+Caucasus-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.4184231,35.1910113,1,True,pol:kingdom_of_cyprus,True
+Caucasus-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.7317477,39.7142878,1,True,pol:byzantium,True
+Caucasus-desktop-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,64.4550756,40.961365,1,True,pol:chagatai_khanate,True
+Caucasus-desktop-day-full-1300,1300,pol:empire_of_trebizond,EMPIRE OF TREBIZOND,38.9204842,40.8862433,1,True,pol:empire_of_trebizond,True
+Caucasus-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,42.6363237,44.7614876,1,True,pol:golden_horde,True
+Caucasus-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,39.9798172,40.1379995,1,True,pol:ilkhanate,True
+Caucasus-desktop-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,32.682129,36.674105,1,True,pol:ilkhanate,False
+Caucasus-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,42.6068151,44.7398243,1,True,pol:golden_horde,True
+Caucasus-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.4224833,32.4307023,1,True,pol:mamluk_egypt,True
+Caucasus-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.4642192,40.3416199,1,True,pol:byzantium,True
+Caucasus-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.1134807,41.6061525,1,False,,False
+Caucasus-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,42.6068151,44.7398243,1,True,pol:golden_horde,True
+Samarkand-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,61.0716093,44.4100448,1,True,pol:golden_horde,True
+Samarkand-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,79.8776496,34.2645851,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,79.8776496,34.2645851,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,61.0716093,44.4100448,1,True,pol:golden_horde,True
+Samarkand-desktop-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,68.2119058,39.3067483,1,True,pol:chagatai_khanate,True
+Samarkand-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,61.8595003,44.2354737,1,True,pol:golden_horde,True
+Samarkand-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,61.4222728,37.1120236,1,True,pol:ilkhanate,True
+Samarkand-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,79.9023549,34.4222053,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,79.9023549,34.4222053,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,68.2119058,39.3067483,1,True,pol:chagatai_khanate,True
+Samarkand-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,61.8595003,44.2354737,1,True,pol:golden_horde,True
+Samarkand-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,61.4222728,37.1120236,1,True,pol:ilkhanate,True
+Samarkand-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,61.0716093,44.4100448,1,True,pol:golden_horde,True
+Samarkand-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,79.8776496,34.2645851,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,79.8776496,34.2645851,1,True,pol:yuan,True
+Samarkand-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,61.0716093,44.4100448,1,True,pol:golden_horde,True
+Delhi-desktop-day-map-1298,1298,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1298,1298,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1298,1298,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1298,1298,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,68.2531833,28.9632838,1,True,pol:ilkhanate,True
+Delhi-desktop-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,78.3244076,27.4426009,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-full-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,78.3244076,27.4426009,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,68.2531833,28.9632838,1,True,pol:ilkhanate,True
+Delhi-desktop-day-personal-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,78.3244076,27.4426009,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-personal-1300,1300,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1302,1302,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1302,1302,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1302,1302,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1302,1302,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1303,1303,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Delhi-desktop-day-map-1303,1303,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1303,1303,pol:delhi_sultanate,DELHI SULTANATE,78.0411989,27.6946298,1,True,pol:delhi_sultanate,True
+Delhi-desktop-day-full-1303,1303,pol:yuan,YUAN DYNASTY,83.2117218,30.3223857,1,True,pol:yuan,True
+Gujarat-desktop-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Gujarat-desktop-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Gujarat-desktop-day-map-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,75.5041712,21.06715,1,True,pol:seuna_dynasty,True
+Gujarat-desktop-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Gujarat-desktop-day-full-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Gujarat-desktop-day-full-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,75.5041712,21.06715,1,True,pol:seuna_dynasty,True
+Gujarat-desktop-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Gujarat-desktop-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,76.8672703,25.4291226,1,True,pol:delhi_sultanate,True
+Deccan-desktop-day-map-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,77.5492679,19.7751904,1,True,pol:seuna_dynasty,True
+Deccan-desktop-day-map-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,78.775413,15.8640462,1,True,pol:kakatiya_dynasty,True
+Deccan-desktop-day-map-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,84.0398722,20.3352358,1,True,pol:eastern_ganga_dynasty,True
+Deccan-desktop-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,77.8424414,12.8859765,1,True,pol:pandya,True
+Deccan-desktop-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4520089,13.8467863,1,True,pol:hoysala_empire,True
+Deccan-desktop-day-full-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,84.0398722,20.3352358,1,True,pol:eastern_ganga_dynasty,True
+Deccan-desktop-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4520089,13.8467863,1,True,pol:hoysala_empire,True
+Deccan-desktop-day-full-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,78.775413,15.8640462,1,True,pol:kakatiya_dynasty,True
+Deccan-desktop-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,77.8424414,12.8859765,1,True,pol:pandya,True
+Deccan-desktop-day-full-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,77.5492679,19.7751904,1,True,pol:seuna_dynasty,True
+Tamil-desktop-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,77.2274064,11.0477858,1,True,pol:pandya,True
+Tamil-desktop-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4275355,13.6617793,1,True,pol:hoysala_empire,True
+Tamil-desktop-day-map-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,79.8182137,13.7363152,1,True,pol:kakatiya_dynasty,True
+Tamil-desktop-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4275355,13.6617793,1,True,pol:hoysala_empire,True
+Tamil-desktop-day-full-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,79.8182137,13.7363152,1,True,pol:kakatiya_dynasty,True
+Tamil-desktop-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,77.2274064,11.0477858,1,True,pol:pandya,True
+Malabar-desktop-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,77.389181,10.6711433,1,True,pol:pandya,True
+Malabar-desktop-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4597165,13.5149699,1,True,pol:hoysala_empire,True
+Malabar-desktop-day-map-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,79.6880482,13.5627212,1,True,pol:pandya,False
+Malabar-desktop-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4597165,13.5149699,1,True,pol:hoysala_empire,True
+Malabar-desktop-day-full-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,79.6880482,13.5627212,1,True,pol:pandya,False
+Malabar-desktop-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,77.389181,10.6711433,1,True,pol:pandya,True
+Lanka-desktop-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,77.7382344,9.2671468,1,True,pol:pandya,True
+Malacca-desktop-day-map-1299,1299,pol:majapahit,MAJAPAHIT,101.6160219,1.1601833,1,True,pol:majapahit,True
+Malacca-desktop-day-full-1299,1299,pol:majapahit,MAJAPAHIT,101.6160219,1.1601833,1,True,pol:majapahit,True
+Malacca-desktop-day-map-1301,1301,pol:majapahit,MAJAPAHIT,101.6160219,1.1601833,1,True,pol:majapahit,True
+Malacca-desktop-day-full-1301,1301,pol:majapahit,MAJAPAHIT,101.6160219,1.1601833,1,True,pol:majapahit,True
+Myinsaing-desktop-day-map-1298,1298,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1298,1298,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,101.225209,23.0140311,1,True,pol:yuan,True
+Myinsaing-desktop-day-map-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.1050676,21.1277921,1,True,pol:myinsaing_kingdom,True
+Myinsaing-desktop-day-map-1300,1300,pol:lan_na,LAN NA,99.8499326,19.6595077,1,True,pol:lan_na,True
+Myinsaing-desktop-day-map-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,101.5215665,19.547096,1,True,pol:sukhothai_kingdom,True
+Myinsaing-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,101.225209,23.0140311,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.1050676,21.1277921,1,True,pol:myinsaing_kingdom,True
+Myinsaing-desktop-day-full-1300,1300,pol:lan_na,LAN NA,99.8499326,19.6595077,1,True,pol:lan_na,True
+Myinsaing-desktop-day-full-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,101.5215665,19.547096,1,True,pol:sukhothai_kingdom,True
+Myinsaing-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-map-1302,1302,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1302,1302,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-map-1303,1303,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Myinsaing-desktop-day-full-1303,1303,pol:yuan,YUAN DYNASTY,101.2193909,23.2456796,1,True,pol:yuan,True
+Indochina-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,112.2094541,23.4875173,1,True,pol:yuan,True
+Indochina-desktop-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,88.9182721,21.7308462,1,False,,False
+Indochina-desktop-day-map-1299,1299,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-desktop-day-map-1299,1299,pol:dai_viet,DAI VIET,105.6722323,21.8064653,1,True,pol:dai_viet,True
+Indochina-desktop-day-map-1299,1299,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,110.2027513,23.0722058,1,True,pol:yuan,True
+Indochina-desktop-day-full-1299,1299,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-full-1299,1299,pol:dai_viet,DAI VIET,105.6722323,21.8064653,1,True,pol:dai_viet,True
+Indochina-desktop-day-full-1299,1299,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,112.1486689,23.4846544,1,True,pol:yuan,True
+Indochina-desktop-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,88.9182721,21.7308462,1,False,,False
+Indochina-desktop-day-map-1300,1300,pol:khmer,KHMER EMPIRE,105.339053,14.4423075,1,True,pol:khmer,True
+Indochina-desktop-day-map-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,99.0669584,10.8863075,1,True,pol:sukhothai_kingdom,True
+Indochina-desktop-day-map-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.1273702,20.8854545,1,True,pol:myinsaing_kingdom,True
+Indochina-desktop-day-map-1300,1300,pol:dai_viet,DAI VIET,105.5845911,21.80184,1,True,pol:dai_viet,True
+Indochina-desktop-day-map-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,86.8376385,20.6415648,1,True,pol:eastern_ganga_dynasty,True
+Indochina-desktop-day-map-1300,1300,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-map-1300,1300,pol:hanthawaddy_kingdom,HANTHAWADDY KINGDOM,96.1489685,16.5362876,1,True,pol:hanthawaddy_kingdom,True
+Indochina-desktop-day-map-1300,1300,pol:lan_na,LAN NA,99.858499,19.6094233,1,True,pol:lan_na,True
+Indochina-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,110.4724729,23.1518333,1,True,pol:yuan,True
+Indochina-desktop-day-full-1300,1300,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-full-1300,1300,pol:dai_viet,DAI VIET,105.5845911,21.80184,1,True,pol:dai_viet,True
+Indochina-desktop-day-full-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,86.8909393,20.1460139,1,False,,False
+Indochina-desktop-day-full-1300,1300,pol:khmer,KHMER EMPIRE,105.339053,14.4423075,1,True,pol:khmer,True
+Indochina-desktop-day-full-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,99.0669584,10.8863075,1,True,pol:sukhothai_kingdom,True
+Indochina-desktop-day-full-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.1273702,20.8854545,1,True,pol:myinsaing_kingdom,True
+Indochina-desktop-day-full-1300,1300,pol:hanthawaddy_kingdom,HANTHAWADDY KINGDOM,96.1489685,16.5362876,1,True,pol:hanthawaddy_kingdom,True
+Indochina-desktop-day-full-1300,1300,pol:lan_na,LAN NA,99.858499,19.6094233,1,True,pol:lan_na,True
+Indochina-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,112.2094541,23.4875173,1,True,pol:yuan,True
+Indochina-desktop-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,88.9182721,21.7308462,1,False,,False
+Indochina-desktop-day-map-1301,1301,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-desktop-day-map-1301,1301,pol:dai_viet,DAI VIET,105.6722323,21.8064653,1,True,pol:dai_viet,True
+Indochina-desktop-day-map-1301,1301,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,110.2027513,23.0722058,1,True,pol:yuan,True
+Indochina-desktop-day-full-1301,1301,pol:champa,CHAMPA,108.3086959,13.8089936,1,True,pol:champa,True
+Indochina-desktop-day-full-1301,1301,pol:dai_viet,DAI VIET,105.6722323,21.8064653,1,True,pol:dai_viet,True
+Indochina-desktop-day-full-1301,1301,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indies-desktop-day-map-1299,1299,pol:majapahit,MAJAPAHIT,103.5423934,-3.112711,1,True,pol:majapahit,True
+Indies-desktop-day-full-1299,1299,pol:khmer,KHMER EMPIRE,105.7178893,8.8398729,1,False,,False
+Indies-desktop-day-full-1299,1299,pol:majapahit,MAJAPAHIT,103.5423934,-3.112711,1,True,pol:majapahit,True
+Indies-desktop-day-map-1300,1300,pol:majapahit,MAJAPAHIT,110.6659014,-7.1955424,1,True,pol:majapahit,True
+Indies-desktop-day-map-1300,1300,pol:sunda_kingdom,SUNDA KINGDOM,107.3729375,-6.7520996,1,True,pol:sunda_kingdom,True
+Indies-desktop-day-full-1300,1300,pol:khmer,KHMER EMPIRE,105.7178893,8.8398729,1,False,,False
+Indies-desktop-day-full-1300,1300,pol:majapahit,MAJAPAHIT,112.3611135,-6.3428671,1,False,,False
+Indies-desktop-day-full-1300,1300,pol:sunda_kingdom,SUNDA KINGDOM,107.3729375,-6.7520996,1,True,pol:sunda_kingdom,True
+Indies-desktop-day-map-1301,1301,pol:majapahit,MAJAPAHIT,103.5423934,-3.112711,1,True,pol:majapahit,True
+Indies-desktop-day-full-1301,1301,pol:khmer,KHMER EMPIRE,105.7178893,8.8398729,1,False,,False
+Indies-desktop-day-full-1301,1301,pol:majapahit,MAJAPAHIT,103.5423934,-3.112711,1,True,pol:majapahit,True
+Goryeo-desktop-day-map-1298,1298,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1298,1298,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1298,1298,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1298,1298,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-personal-1300,1300,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-map-1302,1302,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1302,1302,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1302,1302,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1302,1302,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-map-1303,1303,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-map-1303,1303,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Goryeo-desktop-day-full-1303,1303,pol:yuan,YUAN DYNASTY,114.8798336,39.0272621,1,True,pol:yuan,True
+Goryeo-desktop-day-full-1303,1303,pol:kamakura,KAMAKURA SHOGUNATE,138.4776848,37.0590886,1,True,pol:kamakura,True
+Japan-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-map-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Japan-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-full-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Japan-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-map-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Japan-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-full-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Japan-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-map-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Japan-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,127.0154799,37.0230005,1,True,pol:yuan,True
+Japan-desktop-day-full-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,138.4866909,37.0799182,1,True,pol:kamakura,True
+Sahel-desktop-day-map-1299,1299,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Sahel-desktop-day-full-1299,1299,pol:kanem_bornu,EMPIRE OF KANEM,15.8422546,12.0142382,1,True,pol:kanem_bornu,True
+Sahel-desktop-day-full-1299,1299,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Sahel-desktop-day-map-1300,1300,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Sahel-desktop-day-full-1300,1300,pol:kanem_bornu,EMPIRE OF KANEM,15.8422546,12.0142382,1,True,pol:kanem_bornu,True
+Sahel-desktop-day-full-1300,1300,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Sahel-desktop-day-map-1301,1301,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Sahel-desktop-day-full-1301,1301,pol:kanem_bornu,EMPIRE OF KANEM,15.8422546,12.0142382,1,True,pol:kanem_bornu,True
+Sahel-desktop-day-full-1301,1301,pol:mali,MALI EMPIRE,-7.4717047,16.3186842,1,True,pol:mali,True
+Tlemcen-desktop-day-map-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,1.1399055,35.6017647,1,True,pol:kingdom_of_tlemcen,True
+Tlemcen-desktop-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-6.1431501,36.3062889,1,True,pol:crown_of_castile,True
+Tlemcen-desktop-day-full-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,1.1399055,35.6017647,1,True,pol:kingdom_of_tlemcen,True
+Nile-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Nile-desktop-day-map-1299,1299,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-map-1299,1299,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-full-1299,1299,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-full-1299,1299,pol:kanem_bornu,EMPIRE OF KANEM,15.8453647,12.0144778,1,True,pol:kanem_bornu,True
+Nile-desktop-day-full-1299,1299,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Nile-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Nile-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,53.5875018,27.4299987,1,True,pol:ilkhanate,True
+Nile-desktop-day-map-1300,1300,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-map-1300,1300,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-map-1300,1300,pol:ifat_sultanate,IFAT SULTANATE,42.9306034,10.8030655,1,True,pol:ifat_sultanate,True
+Nile-desktop-day-full-1300,1300,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,55.4606182,27.5554523,1,True,pol:ilkhanate,True
+Nile-desktop-day-full-1300,1300,pol:kanem_bornu,EMPIRE OF KANEM,15.8453647,12.0144778,1,True,pol:kanem_bornu,True
+Nile-desktop-day-full-1300,1300,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Nile-desktop-day-full-1300,1300,pol:ifat_sultanate,IFAT SULTANATE,44.5128534,10.7258076,1,False,,False
+Nile-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Nile-desktop-day-map-1301,1301,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-map-1301,1301,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-full-1301,1301,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-desktop-day-full-1301,1301,pol:kanem_bornu,EMPIRE OF KANEM,15.8453647,12.0144778,1,True,pol:kanem_bornu,True
+Nile-desktop-day-full-1301,1301,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,40.8098634,22.4070614,1,True,pol:mamluk_egypt,True
+Dadu-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Dadu-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Dadu-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Dadu-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Dadu-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Dadu-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,120.2246848,40.7827848,1,True,pol:yuan,True
+Tartary-desktop-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,68.9328516,46.6906422,1,True,pol:golden_horde,True
+Tartary-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,87.7959859,34.2330549,1,True,pol:yuan,True
+Tartary-desktop-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,74.0998046,33.1731166,1,True,,False
+Tartary-desktop-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,74.0998046,33.1731166,1,True,,False
+Tartary-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,87.7959859,34.2330549,1,True,pol:yuan,True
+Tartary-desktop-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,68.9328516,46.6906422,1,True,pol:golden_horde,True
+Tartary-desktop-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,77.0200121,41.666331,1,True,pol:chagatai_khanate,True
+Tartary-desktop-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,69.2520103,46.0924095,1,True,pol:golden_horde,True
+Tartary-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,91.3121229,34.0436166,1,True,pol:yuan,True
+Tartary-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,64.0089455,35.3880709,1,True,pol:ilkhanate,True
+Tartary-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,91.3121229,34.0436166,1,True,pol:yuan,True
+Tartary-desktop-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,77.0200121,41.666331,1,True,pol:chagatai_khanate,True
+Tartary-desktop-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,69.2520103,46.0924095,1,True,pol:golden_horde,True
+Tartary-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,64.0089455,35.3880709,1,True,pol:ilkhanate,True
+Tartary-desktop-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,68.9328516,46.6906422,1,True,pol:golden_horde,True
+Tartary-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,87.7959859,34.2330549,1,True,pol:yuan,True
+Tartary-desktop-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,74.0998046,33.1731166,1,True,,False
+Tartary-desktop-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,74.0998046,33.1731166,1,True,,False
+Tartary-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,87.7959859,34.2330549,1,True,pol:yuan,True
+Tartary-desktop-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,68.9328516,46.6906422,1,True,pol:golden_horde,True
+Acre-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Acre-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Acre-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Acre-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Acre-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Acre-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.1984323,32.9217694,1,True,pol:mamluk_egypt,True
+Baghdad-desktop-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.2363072,32.4686168,1,True,pol:mamluk_egypt,True
+Baghdad-desktop-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,34.6310616,32.1653468,1,False,,False
+Baghdad-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,47.1881408,34.1189018,1,True,pol:ilkhanate,True
+Baghdad-desktop-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.3506444,32.5226372,1,True,pol:mamluk_egypt,True
+Baghdad-desktop-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.319056,36.252682,1,False,,False
+Baghdad-desktop-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.6713762,35.1833655,1,True,pol:kingdom_of_cyprus,True
+Baghdad-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,46.1345603,34.557839,1,True,pol:ilkhanate,True
+Baghdad-desktop-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,34.4140826,32.2284998,1,False,,False
+Baghdad-desktop-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.6713762,35.1833655,1,True,pol:kingdom_of_cyprus,True
+Baghdad-desktop-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.2363072,32.4686168,1,True,pol:mamluk_egypt,True
+Baghdad-desktop-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,34.6310616,32.1653468,1,False,,False
+Norway-desktop-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,34.851894,60.7781516,1,True,pol:novgorod,True
+Norway-desktop-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,35.0266024,62.1233823,1,True,pol:novgorod,True
+Norway-desktop-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,34.851894,60.7781516,1,True,pol:novgorod,True
+Norway-desktop-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,23.7675591,54.9409123,1,True,pol:grand_duchy_of_lithuania,True
+Norway-desktop-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.284302,56.8609669,1,True,pol:scotland,True
+Norway-desktop-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,26.9098327,54.3821345,1,True,,False
+Norway-desktop-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,35.0266024,62.1233823,1,True,pol:novgorod,True
+Norway-desktop-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.284302,56.8609669,1,True,pol:scotland,True
+Norway-desktop-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,34.851894,60.7781516,1,True,pol:novgorod,True
+Norway-desktop-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,35.0266024,62.1233823,1,True,pol:novgorod,True
+Bengal-desktop-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-map-1299,1299,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bengal-desktop-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-full-1299,1299,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bengal-desktop-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-map-1300,1300,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bengal-desktop-day-map-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,84.5868004,20.1664507,1,True,pol:eastern_ganga_dynasty,True
+Bengal-desktop-day-map-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,95.9281637,21.2054176,1,True,pol:myinsaing_kingdom,True
+Bengal-desktop-day-map-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,80.6052916,21.2940879,1,True,pol:seuna_dynasty,True
+Bengal-desktop-day-full-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-full-1300,1300,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bengal-desktop-day-full-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,84.5868004,20.1664507,1,True,pol:eastern_ganga_dynasty,True
+Bengal-desktop-day-full-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,80.6052916,21.2940879,1,True,pol:seuna_dynasty,True
+Bengal-desktop-day-full-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,95.9281637,21.2054176,1,True,pol:myinsaing_kingdom,True
+Bengal-desktop-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-map-1301,1301,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bengal-desktop-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,83.9464122,25.1553364,1,True,pol:delhi_sultanate,True
+Bengal-desktop-day-full-1301,1301,pol:yuan,YUAN DYNASTY,90.9962844,28.5384471,1,True,pol:yuan,True
+Bursa-desktop-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Bursa-desktop-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Bursa-desktop-day-map-1300,1300,pol:ilkhanate,ILKHANATE,30.3408968,39.7842069,1,True,pol:ilkhanate,True
+Bursa-desktop-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Bursa-desktop-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Bursa-desktop-day-full-1300,1300,pol:ilkhanate,ILKHANATE,30.3408968,39.7842069,1,True,pol:ilkhanate,True
+Bursa-desktop-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Bursa-desktop-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.4380625,40.2156062,1,True,pol:byzantium,True
+Flanders-desktop-day-map-1298,1298,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1298,1298,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-map-1299,1299,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1299,1299,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-map-1300,1300,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1300,1300,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-map-1301,1301,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1301,1301,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-map-1302,1302,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1302,1302,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-map-1303,1303,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Flanders-desktop-day-full-1303,1303,pol:england,ENGLAND,1.1371296,51.3725521,1,True,pol:england,True
+Buda-desktop-day-map-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1298,1298,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,17.1148821,49.2849091,1,True,pol:kingdom_of_bohemia,True
+Buda-desktop-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,17.1148821,49.2849091,1,True,pol:kingdom_of_bohemia,True
+Buda-desktop-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-map-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1302,1302,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-map-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Buda-desktop-day-full-1303,1303,pol:galicia_volhynia,GALICIA-VOLHYNIA,22.7529271,48.7208206,1,True,pol:galicia_volhynia,True
+Aegean-desktop-dark-map-1300,1300,pol:ilkhanate,ILKHANATE,31.9769576,39.2720838,1,True,pol:ilkhanate,True
+Aegean-desktop-dark-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.173416,39.7721647,1,True,pol:byzantium,True
+Aegean-desktop-dark-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,16.3127862,39.6202603,1,True,pol:kingdom_of_naples,True
+Aegean-desktop-dark-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.1656859,36.5562333,1,True,pol:armenian_kingdom_of_cilicia,True
+Aegean-desktop-dark-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.4893117,35.1054082,1,True,pol:kingdom_of_cyprus,True
+Aegean-desktop-dark-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,28.173416,39.7721647,1,True,pol:byzantium,True
+Aegean-desktop-dark-full-1300,1300,pol:ilkhanate,ILKHANATE,33.0565223,40.242313,1,True,pol:ilkhanate,True
+Aegean-desktop-dark-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,16.4000524,39.4264219,1,True,pol:kingdom_of_naples,True
+Aegean-desktop-dark-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.1656859,36.5562333,1,True,pol:armenian_kingdom_of_cilicia,True
+Aegean-desktop-dark-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.5127976,35.3280132,1,True,pol:kingdom_of_cyprus,True
+Europe-phone-day-map-1299,1299,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Europe-phone-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,19.9097032,50.8822944,1,True,,False
+Europe-phone-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.7164219,42.9775865,1,True,pol:papal_states,True
+Europe-phone-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,19.6128918,40.5423253,1,True,,False
+Europe-phone-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,19.6879868,41.1884984,1,True,pol:byzantium,True
+Europe-phone-day-full-1299,1299,pol:england,ENGLAND,2.4348333,51.4104702,1,False,,False
+Europe-phone-day-full-1299,1299,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Europe-phone-day-map-1300,1300,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Europe-phone-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.2192562,49.9701647,1,True,pol:kingdom_of_bohemia,True
+Europe-phone-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,15.6610735,40.2890624,1,True,pol:kingdom_of_naples,True
+Europe-phone-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,19.9097032,50.8822944,1,True,,False
+Europe-phone-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.5329033,42.9573948,1,True,pol:papal_states,True
+Europe-phone-day-map-1300,1300,pol:kingdom_of_sicily,KINGDOM OF SICILY,14.1115858,38.5990812,1,False,,False
+Europe-phone-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,19.6879868,41.1884984,1,True,pol:byzantium,True
+Europe-phone-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,19.6879868,41.1884984,1,True,pol:byzantium,True
+Europe-phone-day-full-1300,1300,pol:england,ENGLAND,2.4348333,51.4104702,1,False,,False
+Europe-phone-day-full-1300,1300,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Europe-phone-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.1769232,49.3264754,1,True,pol:kingdom_of_bohemia,True
+Europe-phone-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,19.6128918,40.5423253,1,True,,False
+Europe-phone-day-personal-1300,1300,pol:england,ENGLAND,2.2971194,52.0504765,1,False,,False
+Europe-phone-day-map-1301,1301,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Europe-phone-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,19.9097032,50.8822944,1,True,,False
+Europe-phone-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.7164219,42.9775865,1,True,pol:papal_states,True
+Europe-phone-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,19.6128918,40.5423253,1,True,,False
+Europe-phone-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,19.6879868,41.1884984,1,True,pol:byzantium,True
+Europe-phone-day-full-1301,1301,pol:england,ENGLAND,2.4348333,51.4104702,1,False,,False
+Europe-phone-day-full-1301,1301,pol:france,FRANCE,3.5353417,48.166344,1,True,pol:france,True
+Borders-phone-day-map-1299,1299,pol:england,ENGLAND,-2.4844311,53.597123,1,True,pol:england,True
+Borders-phone-day-full-1299,1299,pol:england,ENGLAND,-2.2737986,53.8153707,1,True,pol:england,True
+Borders-phone-day-map-1300,1300,pol:england,ENGLAND,-3.815645,53.2811247,1,False,,False
+Borders-phone-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-3.8837559,56.0884306,1,True,pol:scotland,True
+Borders-phone-day-full-1300,1300,pol:england,ENGLAND,-3.815645,53.2811247,1,False,,False
+Borders-phone-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-4.0571141,56.180685,1,True,pol:scotland,True
+Borders-phone-day-personal-1300,1300,pol:england,ENGLAND,-3.815645,53.2811247,1,False,,False
+Borders-phone-day-map-1301,1301,pol:england,ENGLAND,-2.4844311,53.597123,1,True,pol:england,True
+Borders-phone-day-full-1301,1301,pol:england,ENGLAND,-2.2737986,53.8153707,1,True,pol:england,True
+WalesIreland-phone-day-map-1299,1299,pol:england,ENGLAND,-3.2430047,52.3141364,1,True,pol:england,True
+WalesIreland-phone-day-full-1299,1299,pol:england,ENGLAND,-3.2430047,52.3141364,1,True,pol:england,True
+WalesIreland-phone-day-map-1300,1300,pol:england,ENGLAND,-3.0307993,52.716756,1,True,pol:england,True
+WalesIreland-phone-day-map-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.0332783,56.2258373,1,False,,False
+WalesIreland-phone-day-map-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-7.0686566,52.8758263,1,True,pol:lordship_of_ireland,True
+WalesIreland-phone-day-full-1300,1300,pol:england,ENGLAND,-3.1736484,52.3347723,1,True,pol:england,True
+WalesIreland-phone-day-full-1300,1300,pol:scotland,KINGDOM OF SCOTLAND,-5.0332783,56.2258373,1,False,,False
+WalesIreland-phone-day-full-1300,1300,pol:lordship_of_ireland,LORDSHIP OF IRELAND,-7.0686566,52.8758263,1,True,pol:lordship_of_ireland,True
+WalesIreland-phone-day-map-1301,1301,pol:england,ENGLAND,-3.2430047,52.3141364,1,True,pol:england,True
+WalesIreland-phone-day-full-1301,1301,pol:england,ENGLAND,-3.2430047,52.3141364,1,True,pol:england,True
+Iberia-phone-day-map-1299,1299,pol:france,FRANCE,-1.2739086,46.3710812,1,True,pol:france,True
+Iberia-phone-day-map-1299,1299,pol:england,ENGLAND,-1.0013072,44.1682362,1,True,pol:england,True
+Iberia-phone-day-full-1299,1299,pol:england,ENGLAND,-1.0013072,44.1682362,1,True,pol:england,True
+Iberia-phone-day-full-1299,1299,pol:france,FRANCE,-1.2739086,46.3710812,1,True,pol:france,True
+Iberia-phone-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-6.0253736,41.4669811,1,True,pol:crown_of_castile,True
+Iberia-phone-day-map-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,-0.8042484,40.5492097,1,True,pol:crown_of_aragon,True
+Iberia-phone-day-map-1300,1300,pol:france,FRANCE,-1.2436408,46.4213538,1,True,pol:france,True
+Iberia-phone-day-map-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,-1.3249717,35.4070401,1,False,,False
+Iberia-phone-day-map-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-6.7267031,39.4436834,1,True,pol:crown_of_castile,False
+Iberia-phone-day-map-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.8242973,36.8646741,1,True,pol:emirate_of_granada,True
+Iberia-phone-day-map-1300,1300,pol:england,ENGLAND,-0.9757322,44.358765,1,True,pol:england,True
+Iberia-phone-day-full-1300,1300,pol:england,ENGLAND,-0.9757322,44.358765,1,True,pol:england,True
+Iberia-phone-day-full-1300,1300,pol:crown_of_aragon,CROWN OF ARAGON,-0.8042484,40.5492097,1,True,pol:crown_of_aragon,True
+Iberia-phone-day-full-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-5.7782826,40.5316926,1,True,pol:crown_of_castile,True
+Iberia-phone-day-full-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-3.7622321,37.1864213,1,True,pol:emirate_of_granada,True
+Iberia-phone-day-full-1300,1300,pol:france,FRANCE,-1.2436408,46.4213538,1,True,pol:france,True
+Iberia-phone-day-full-1300,1300,pol:portugal_1800,KINGDOM OF PORTUGAL,-7.2836002,39.7352892,1,True,pol:portugal_1800,True
+Iberia-phone-day-full-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,-1.3249717,35.4070401,1,False,,False
+Iberia-phone-day-map-1301,1301,pol:france,FRANCE,-1.2739086,46.3710812,1,True,pol:france,True
+Iberia-phone-day-map-1301,1301,pol:england,ENGLAND,-1.0013072,44.1682362,1,True,pol:england,True
+Iberia-phone-day-full-1301,1301,pol:england,ENGLAND,-1.0013072,44.1682362,1,True,pol:england,True
+Iberia-phone-day-full-1301,1301,pol:france,FRANCE,-1.2739086,46.3710812,1,True,pol:france,True
+Gascony-phone-day-map-1299,1299,pol:france,FRANCE,0.0799744,45.942482,1,True,pol:france,True
+Gascony-phone-day-map-1299,1299,pol:england,ENGLAND,-0.4617199,44.4235544,1,True,pol:england,True
+Gascony-phone-day-full-1299,1299,pol:england,ENGLAND,-0.4547391,44.3669533,1,True,pol:england,True
+Gascony-phone-day-full-1299,1299,pol:france,FRANCE,0.0799744,45.942482,1,True,pol:france,True
+Gascony-phone-day-map-1300,1300,pol:france,FRANCE,-0.2100893,45.9241647,1,True,pol:france,True
+Gascony-phone-day-map-1300,1300,pol:england,ENGLAND,-0.9025178,44.4620659,1,True,pol:england,True
+Gascony-phone-day-map-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-1.5858786,43.2540451,1,True,pol:france,False
+Gascony-phone-day-full-1300,1300,pol:england,ENGLAND,-0.9025178,44.4620659,1,True,pol:england,True
+Gascony-phone-day-full-1300,1300,pol:crown_of_castile,CROWN OF CASTILE,-1.5858786,43.2540451,1,True,pol:france,False
+Gascony-phone-day-full-1300,1300,pol:france,FRANCE,-0.2100893,45.9241647,1,True,pol:france,True
+Gascony-phone-day-map-1301,1301,pol:france,FRANCE,0.0799744,45.942482,1,True,pol:france,True
+Gascony-phone-day-map-1301,1301,pol:england,ENGLAND,-0.4617199,44.4235544,1,True,pol:england,True
+Gascony-phone-day-full-1301,1301,pol:england,ENGLAND,-0.4547391,44.3669533,1,True,pol:england,True
+Gascony-phone-day-full-1301,1301,pol:france,FRANCE,0.0799744,45.942482,1,True,pol:france,True
+Channel-phone-day-map-1299,1299,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Channel-phone-day-map-1299,1299,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1299,1299,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1299,1299,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Channel-phone-day-map-1300,1300,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Channel-phone-day-map-1300,1300,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1300,1300,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1300,1300,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Channel-phone-day-map-1301,1301,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Channel-phone-day-map-1301,1301,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1301,1301,pol:england,ENGLAND,1.5563823,52.3870215,1,True,pol:england,True
+Channel-phone-day-full-1301,1301,pol:france,FRANCE,3.2372326,49.705681,1,True,pol:france,True
+Empire-phone-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.6318185,43.5863285,1,True,pol:papal_states,True
+Empire-phone-day-map-1299,1299,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-phone-day-map-1299,1299,pol:florence,FLORENCE,10.6787039,43.6938924,1,True,pol:florence,True
+Empire-phone-day-full-1299,1299,pol:florence,FLORENCE,10.6752587,43.3870797,1,True,pol:florence,True
+Empire-phone-day-full-1299,1299,pol:france,FRANCE,5.6956378,47.6780956,1,True,,False
+Empire-phone-day-full-1299,1299,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-phone-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,13.4128713,50.0964843,1,True,pol:kingdom_of_bohemia,True
+Empire-phone-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.6548263,43.5559887,1,True,pol:papal_states,True
+Empire-phone-day-map-1300,1300,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-phone-day-map-1300,1300,pol:florence,FLORENCE,10.6787039,43.6938924,1,True,pol:florence,True
+Empire-phone-day-full-1300,1300,pol:florence,FLORENCE,10.6752587,43.3870797,1,True,pol:florence,True
+Empire-phone-day-full-1300,1300,pol:france,FRANCE,5.6956378,47.6780956,1,True,,False
+Empire-phone-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,13.4128713,50.0964843,1,True,pol:kingdom_of_bohemia,True
+Empire-phone-day-full-1300,1300,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-phone-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.6318185,43.5863285,1,True,pol:papal_states,True
+Empire-phone-day-map-1301,1301,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Empire-phone-day-map-1301,1301,pol:florence,FLORENCE,10.6787039,43.6938924,1,True,pol:florence,True
+Empire-phone-day-full-1301,1301,pol:florence,FLORENCE,10.6752587,43.3870797,1,True,pol:florence,True
+Empire-phone-day-full-1301,1301,pol:france,FRANCE,5.6956378,47.6780956,1,True,,False
+Empire-phone-day-full-1301,1301,pol:savoy,SAVOY,6.7523897,45.7058617,1,True,pol:savoy,True
+Lombardy-phone-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.673215,43.2122102,1,True,pol:papal_states,True
+Lombardy-phone-day-map-1299,1299,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-phone-day-map-1299,1299,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-map-1299,1299,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-map-1299,1299,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Lombardy-phone-day-full-1299,1299,pol:florence,FLORENCE,11.5216021,43.4395588,1,True,pol:florence,True
+Lombardy-phone-day-full-1299,1299,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-full-1299,1299,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-full-1299,1299,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Lombardy-phone-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.6987994,43.1454605,1,True,pol:papal_states,True
+Lombardy-phone-day-map-1300,1300,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-phone-day-map-1300,1300,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-map-1300,1300,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-map-1300,1300,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Lombardy-phone-day-full-1300,1300,pol:florence,FLORENCE,11.5216021,43.4395588,1,True,pol:florence,True
+Lombardy-phone-day-full-1300,1300,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-full-1300,1300,pol:papal_states,PAPAL STATES,12.6696713,43.6467377,1,True,pol:papal_states,True
+Lombardy-phone-day-full-1300,1300,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-full-1300,1300,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Lombardy-phone-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.673215,43.2122102,1,True,pol:papal_states,True
+Lombardy-phone-day-map-1301,1301,pol:florence,FLORENCE,11.3084767,43.7004026,1,True,pol:florence,True
+Lombardy-phone-day-map-1301,1301,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-map-1301,1301,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-map-1301,1301,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Lombardy-phone-day-full-1301,1301,pol:florence,FLORENCE,11.5216021,43.4395588,1,True,pol:florence,True
+Lombardy-phone-day-full-1301,1301,pol:genoa,GENOA,9.2685877,44.481769,1,True,pol:genoa,True
+Lombardy-phone-day-full-1301,1301,pol:pisa,PISA,10.464012,43.5860864,1,True,pol:pisa,True
+Lombardy-phone-day-full-1301,1301,pol:venice,VENICE,12.5341205,45.6230871,1,True,pol:venice,True
+Rome-phone-day-map-1299,1299,pol:papal_states,PAPAL STATES,12.5503844,42.0872457,1,True,pol:papal_states,True
+Rome-phone-day-full-1299,1299,pol:papal_states,PAPAL STATES,12.4250652,42.2914958,1,True,pol:papal_states,True
+Rome-phone-day-map-1300,1300,pol:papal_states,PAPAL STATES,12.5596791,42.1451296,1,True,pol:papal_states,True
+Rome-phone-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,13.1661767,42.3570804,1,True,pol:kingdom_of_naples,True
+Rome-phone-day-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,13.1661767,42.3570804,1,True,pol:kingdom_of_naples,True
+Rome-phone-day-full-1300,1300,pol:papal_states,PAPAL STATES,12.4676138,42.3077012,1,True,pol:papal_states,True
+Rome-phone-day-map-1301,1301,pol:papal_states,PAPAL STATES,12.5503844,42.0872457,1,True,pol:papal_states,True
+Rome-phone-day-full-1301,1301,pol:papal_states,PAPAL STATES,12.4250652,42.2914958,1,True,pol:papal_states,True
+Sicily-phone-day-map-1299,1299,pol:papal_states,PAPAL STATES,13.3203187,41.5051608,1,True,pol:papal_states,True
+Sicily-phone-day-map-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,15.7167571,40.1872224,1,True,pol:kingdom_of_naples,True
+Sicily-phone-day-map-1300,1300,pol:kingdom_of_sicily,KINGDOM OF SICILY,14.1905822,37.75538,1,True,pol:kingdom_of_sicily,True
+Sicily-phone-day-map-1300,1300,pol:papal_states,PAPAL STATES,13.2813153,41.5566518,1,True,pol:papal_states,True
+Sicily-phone-day-full-1300,1300,pol:kingdom_of_naples,KINGDOM OF NAPLES,15.9009131,39.7540505,1,True,pol:kingdom_of_naples,True
+Sicily-phone-day-full-1300,1300,pol:kingdom_of_sicily,KINGDOM OF SICILY,14.1210819,37.744111,1,True,pol:kingdom_of_sicily,True
+Sicily-phone-day-map-1301,1301,pol:papal_states,PAPAL STATES,13.3203187,41.5051608,1,True,pol:papal_states,True
+Aegean-phone-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,25.036993,41.4418812,1,True,pol:byzantium,True
+Aegean-phone-day-map-1299,1299,pol:venice,VENICE,25.2051271,35.1597201,1,True,pol:venice,True
+Aegean-phone-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,25.036993,41.4418812,1,True,pol:byzantium,True
+Aegean-phone-day-full-1299,1299,pol:genoa,GENOA,26.0118839,38.3504685,1,True,pol:genoa,True
+Aegean-phone-day-full-1299,1299,pol:venice,VENICE,25.6608489,35.5291834,1,False,,False
+Aegean-phone-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.9684695,41.4228508,1,True,pol:byzantium,True
+Aegean-phone-day-map-1300,1300,pol:venice,VENICE,25.2051271,35.1597201,1,True,pol:venice,True
+Aegean-phone-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.9684695,41.4228508,1,True,pol:byzantium,True
+Aegean-phone-day-full-1300,1300,pol:venice,VENICE,25.6608489,35.5291834,1,False,,False
+Aegean-phone-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.9684695,41.4228508,1,True,pol:byzantium,True
+Aegean-phone-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,25.036993,41.4418812,1,True,pol:byzantium,True
+Aegean-phone-day-map-1301,1301,pol:venice,VENICE,25.2051271,35.1597201,1,True,pol:venice,True
+Aegean-phone-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,25.036993,41.4418812,1,True,pol:byzantium,True
+Aegean-phone-day-full-1301,1301,pol:genoa,GENOA,26.0118839,38.3504685,1,True,pol:genoa,True
+Aegean-phone-day-full-1301,1301,pol:venice,VENICE,25.6608489,35.5291834,1,False,,False
+Crimea-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Crimea-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Crimea-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Crimea-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Crimea-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Crimea-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,33.919777,47.2844412,1,True,pol:golden_horde,True
+Baltic-phone-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3832689,51.3423059,1,True,pol:galicia_volhynia,True
+Baltic-phone-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3832689,51.3423059,1,True,pol:galicia_volhynia,True
+Baltic-phone-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,22.6416368,54.8785977,1,True,,False
+Baltic-phone-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3879868,51.3823094,1,True,pol:galicia_volhynia,True
+Baltic-phone-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3879868,51.3823094,1,True,pol:galicia_volhynia,True
+Baltic-phone-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,22.6924454,55.3128439,1,True,pol:grand_duchy_of_lithuania,True
+Baltic-phone-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3832689,51.3423059,1,True,pol:galicia_volhynia,True
+Baltic-phone-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,23.3832689,51.3423059,1,True,pol:galicia_volhynia,True
+Crowns-phone-day-map-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4459012,52.1278181,1,True,,False
+Crowns-phone-day-full-1299,1299,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4248884,51.8542549,1,True,,False
+Crowns-phone-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.95887,50.042628,1,True,pol:kingdom_of_bohemia,True
+Crowns-phone-day-map-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4459012,52.1278181,1,True,,False
+Crowns-phone-day-full-1300,1300,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4248884,51.8542549,1,True,,False
+Crowns-phone-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,15.95887,50.042628,1,True,pol:kingdom_of_bohemia,True
+Crowns-phone-day-map-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4459012,52.1278181,1,True,,False
+Crowns-phone-day-full-1301,1301,pol:galicia_volhynia,GALICIA-VOLHYNIA,21.4248884,51.8542549,1,True,,False
+Rus-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,32.0000046,51.6556625,1,True,pol:golden_horde,True
+Rus-phone-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,33.5389945,60.2540923,1,True,pol:novgorod,True
+Rus-phone-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,35.5297806,58.0326109,1,True,pol:novgorod,False
+Rus-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,35.5690153,52.970426,1,True,pol:golden_horde,True
+Rus-phone-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,32.4163363,59.2184756,1,True,pol:novgorod,True
+Rus-phone-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,35.5297806,58.0326109,1,True,pol:novgorod,False
+Rus-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,32.0000046,51.6556625,1,True,pol:golden_horde,True
+Rus-phone-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,33.5133458,60.2976511,1,True,pol:novgorod,True
+Rus-phone-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,35.5177215,57.9101048,1,True,pol:novgorod,False
+Rus-phone-day-map-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,26.5296446,55.0914211,1,True,,False
+Rus-phone-day-map-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,36.5131584,56.3453944,1,True,pol:vladimir_suzdal,False
+Rus-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,35.5690153,52.970426,1,True,pol:golden_horde,True
+Rus-phone-day-full-1300,1300,pol:grand_duchy_of_lithuania,GRAND DUCHY OF LITHUANIA,26.5296446,55.0914211,1,True,,False
+Rus-phone-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,32.2348597,59.1634664,1,True,pol:novgorod,True
+Rus-phone-day-full-1300,1300,pol:principality_of_tver,PRINCIPALITY OF TVER,37.8754141,57.4046882,1,True,pol:vladimir_suzdal,False
+Rus-phone-day-full-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,37.5511024,58.2118601,1,True,pol:vladimir_suzdal,True
+Rus-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,32.0000046,51.6556625,1,True,pol:golden_horde,True
+Rus-phone-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,33.5389945,60.2540923,1,True,pol:novgorod,True
+Rus-phone-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,35.5297806,58.0326109,1,True,pol:novgorod,False
+Rus-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,35.5690153,52.970426,1,True,pol:golden_horde,True
+Rus-phone-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,32.4163363,59.2184756,1,True,pol:novgorod,True
+Rus-phone-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,35.5297806,58.0326109,1,True,pol:novgorod,False
+Steppe-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,54.6057156,48.0867584,1,True,pol:golden_horde,True
+Steppe-phone-day-map-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2866444,58.215118,1,True,pol:vladimir_suzdal,True
+Steppe-phone-day-map-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,54.6057156,48.0867584,1,True,pol:golden_horde,True
+Steppe-phone-day-full-1299,1299,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1299,1299,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2866444,58.215118,1,True,pol:vladimir_suzdal,True
+Steppe-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,42.4638962,48.8339064,1,True,pol:golden_horde,True
+Steppe-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,47.1925817,39.8533492,1,True,pol:ilkhanate,True
+Steppe-phone-day-map-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2881797,58.2056057,1,True,pol:vladimir_suzdal,True
+Steppe-phone-day-map-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,41.7825919,49.9740726,1,True,pol:golden_horde,True
+Steppe-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,47.552234,40.4333038,1,True,pol:ilkhanate,True
+Steppe-phone-day-full-1300,1300,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1300,1300,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2881797,58.2056057,1,True,pol:vladimir_suzdal,True
+Steppe-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,54.6057156,48.0867584,1,True,pol:golden_horde,True
+Steppe-phone-day-map-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2866444,58.215118,1,True,pol:vladimir_suzdal,True
+Steppe-phone-day-map-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,54.6057156,48.0867584,1,True,pol:golden_horde,True
+Steppe-phone-day-full-1301,1301,pol:novgorod,NOVGOROD REPUBLIC,42.5605022,60.0739267,1,True,pol:vladimir_suzdal,False
+Steppe-phone-day-full-1301,1301,pol:vladimir_suzdal,PRINCIPALITY OF VLADIMIR-SUZDAL,43.2866444,58.215118,1,True,pol:vladimir_suzdal,True
+Bithynia-phone-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.7933597,40.5569497,1,True,pol:byzantium,True
+Bithynia-phone-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,30.0850577,40.6612039,1,True,pol:byzantium,True
+Bithynia-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,30.3348444,39.3433214,1,True,pol:ilkhanate,True
+Bithynia-phone-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.7889682,40.5567002,1,True,pol:byzantium,True
+Bithynia-phone-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,30.0815256,40.6508927,1,True,pol:byzantium,True
+Bithynia-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,30.3348444,39.3433214,1,True,pol:ilkhanate,True
+Bithynia-phone-day-personal-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.7889682,40.5567002,1,True,pol:byzantium,True
+Bithynia-phone-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.7933597,40.5569497,1,True,pol:byzantium,True
+Bithynia-phone-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,30.0850577,40.6612039,1,True,pol:byzantium,True
+Cilicia-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Cilicia-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Cilicia-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Cilicia-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,35.2022875,38.0292076,1,True,pol:ilkhanate,True
+Cilicia-phone-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.1998528,37.1631925,1,True,pol:armenian_kingdom_of_cilicia,True
+Cilicia-phone-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,34.4022943,35.7272122,1,False,,False
+Cilicia-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,35.2022875,38.0292076,1,True,pol:ilkhanate,True
+Cilicia-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Cilicia-phone-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,35.1998528,37.1631925,1,True,pol:armenian_kingdom_of_cilicia,True
+Cilicia-phone-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,34.4022943,35.7272122,1,False,,False
+Cilicia-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Cilicia-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.2387393,36.0231919,1,True,pol:mamluk_egypt,True
+Homs-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.1677716,34.8543314,1,True,pol:mamluk_egypt,True
+Homs-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.1677716,34.8543314,1,True,pol:mamluk_egypt,True
+Homs-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.236251,35.0014441,1,True,pol:mamluk_egypt,True
+Homs-phone-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,36.1900681,36.8096156,1,True,pol:armenian_kingdom_of_cilicia,True
+Homs-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.236251,35.0014441,1,True,pol:mamluk_egypt,True
+Homs-phone-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,36.1914881,36.6034196,1,False,,False
+Homs-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.1677716,34.8543314,1,True,pol:mamluk_egypt,True
+Homs-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.1677716,34.8543314,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,34.4997288,35.4730528,1,False,,False
+AcreRuad-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,34.4997288,35.4730528,1,False,,False
+AcreRuad-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+AcreRuad-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.8816489,33.9564863,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Ruad-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,36.0220972,34.8590147,1,True,pol:mamluk_egypt,True
+Cyprus-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,32.6741086,36.3643768,1,True,pol:ilkhanate,True
+Cyprus-phone-day-map-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.3418986,36.2791124,1,True,pol:armenian_kingdom_of_cilicia,True
+Cyprus-phone-day-map-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.1598493,35.0122281,1,True,pol:kingdom_of_cyprus,True
+Cyprus-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,32.6741086,36.3643768,1,True,pol:ilkhanate,True
+Cyprus-phone-day-full-1300,1300,pol:armenian_kingdom_of_cilicia,ARMENIAN KINGDOM OF CILICIA,33.3418986,36.2791124,1,True,pol:armenian_kingdom_of_cilicia,True
+Cyprus-phone-day-full-1300,1300,pol:kingdom_of_cyprus,KINGDOM OF CYPRUS,33.7359217,35.0493047,1,True,pol:kingdom_of_cyprus,True
+Caucasus-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,47.0081449,47.096033,1,True,pol:golden_horde,True
+Caucasus-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,47.0081449,47.096033,1,True,pol:golden_horde,True
+Caucasus-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,47.9352461,36.4736545,1,True,pol:ilkhanate,True
+Caucasus-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,46.9956888,46.9137091,1,True,pol:golden_horde,True
+Caucasus-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,46.9956888,46.9137091,1,True,pol:golden_horde,True
+Caucasus-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,47.9352461,36.4736545,1,True,pol:ilkhanate,True
+Caucasus-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,47.0081449,47.096033,1,True,pol:golden_horde,True
+Caucasus-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,47.0081449,47.096033,1,True,pol:golden_horde,True
+Samarkand-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,66.6402545,45.2278811,1,True,pol:golden_horde,True
+Samarkand-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,66.6402545,45.2278811,1,True,pol:golden_horde,True
+Samarkand-phone-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,67.8324302,40.6767246,1,True,pol:chagatai_khanate,True
+Samarkand-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,65.4268933,36.5820361,1,True,pol:ilkhanate,True
+Samarkand-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,66.7656498,45.2786568,1,True,pol:golden_horde,True
+Samarkand-phone-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,67.8324302,40.6767246,1,True,pol:chagatai_khanate,True
+Samarkand-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,66.7656498,45.2786568,1,True,pol:golden_horde,True
+Samarkand-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,65.4268933,36.5820361,1,True,pol:ilkhanate,True
+Samarkand-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,66.6402545,45.2278811,1,True,pol:golden_horde,True
+Samarkand-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,66.6402545,45.2278811,1,True,pol:golden_horde,True
+Delhi-phone-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-full-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-personal-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Delhi-phone-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,77.2340911,27.4793502,1,True,pol:delhi_sultanate,True
+Gujarat-phone-day-map-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,73.3065354,20.8273351,1,True,pol:seuna_dynasty,True
+Gujarat-phone-day-full-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,73.3065354,20.8273351,1,True,pol:seuna_dynasty,True
+Deccan-phone-day-map-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,75.9837753,18.823512,1,True,pol:seuna_dynasty,True
+Deccan-phone-day-map-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,77.8689285,16.5885374,1,True,pol:kakatiya_dynasty,True
+Deccan-phone-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,77.7150096,12.9248623,1,True,pol:pandya,True
+Deccan-phone-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4478946,13.8461343,1,True,pol:hoysala_empire,True
+Deccan-phone-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.4478946,13.8461343,1,True,pol:hoysala_empire,True
+Deccan-phone-day-full-1300,1300,pol:kakatiya_dynasty,KAKATIYA DYNASTY,77.8689285,16.5885374,1,True,pol:kakatiya_dynasty,True
+Deccan-phone-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,77.7150096,12.9248623,1,True,pol:pandya,True
+Deccan-phone-day-full-1300,1300,pol:seuna_dynasty,SEUNA DYNASTY,75.9837753,18.823512,1,True,pol:seuna_dynasty,True
+Tamil-phone-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,78.4902302,10.952668,1,True,pol:pandya,True
+Tamil-phone-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,77.1445311,13.7434706,1,True,pol:hoysala_empire,True
+Tamil-phone-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,77.1445311,13.7434706,1,True,pol:hoysala_empire,True
+Tamil-phone-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,78.4902302,10.952668,1,True,pol:pandya,True
+Malabar-phone-day-map-1300,1300,pol:pandya,PANDYA DYNASTY,76.4578109,10.5653061,1,True,pol:pandya,True
+Malabar-phone-day-map-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.0913084,13.498562,1,True,pol:hoysala_empire,True
+Malabar-phone-day-full-1300,1300,pol:hoysala_empire,HOYSALA EMPIRE,76.0913084,13.498562,1,True,pol:hoysala_empire,True
+Malabar-phone-day-full-1300,1300,pol:pandya,PANDYA DYNASTY,76.7788127,9.5740824,1,True,pol:pandya,True
+Malacca-phone-day-map-1299,1299,pol:majapahit,MAJAPAHIT,102.5699137,0.6270998,1,True,pol:majapahit,True
+Malacca-phone-day-full-1299,1299,pol:majapahit,MAJAPAHIT,102.5699137,0.6270998,1,True,pol:majapahit,True
+Malacca-phone-day-map-1301,1301,pol:majapahit,MAJAPAHIT,102.5699137,0.6270998,1,True,pol:majapahit,True
+Malacca-phone-day-full-1301,1301,pol:majapahit,MAJAPAHIT,102.5699137,0.6270998,1,True,pol:majapahit,True
+Myinsaing-phone-day-map-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.0118714,20.9863034,1,True,pol:myinsaing_kingdom,True
+Myinsaing-phone-day-full-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,96.0118714,20.9863034,1,True,pol:myinsaing_kingdom,True
+Indochina-phone-day-map-1299,1299,pol:yuan,YUAN DYNASTY,103.9248661,24.3094044,1,True,pol:yuan,True
+Indochina-phone-day-map-1299,1299,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-phone-day-map-1299,1299,pol:dai_viet,DAI VIET,105.6649898,21.8070457,1,True,pol:dai_viet,True
+Indochina-phone-day-map-1299,1299,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-full-1299,1299,pol:yuan,YUAN DYNASTY,103.9248661,24.3094044,1,True,pol:yuan,True
+Indochina-phone-day-full-1299,1299,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-full-1299,1299,pol:dai_viet,DAI VIET,105.6649898,21.8070457,1,True,pol:dai_viet,True
+Indochina-phone-day-full-1299,1299,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-phone-day-map-1300,1300,pol:yuan,YUAN DYNASTY,103.9267169,24.1406996,1,True,pol:yuan,True
+Indochina-phone-day-map-1300,1300,pol:khmer,KHMER EMPIRE,105.339053,14.4423075,1,True,pol:khmer,True
+Indochina-phone-day-map-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,99.0687964,10.8928444,1,True,pol:sukhothai_kingdom,True
+Indochina-phone-day-map-1300,1300,pol:dai_viet,DAI VIET,105.577337,21.8022774,1,True,pol:dai_viet,True
+Indochina-phone-day-map-1300,1300,pol:lan_na,LAN NA,99.8697687,19.6037613,1,True,pol:lan_na,True
+Indochina-phone-day-map-1300,1300,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-map-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,99.1516,22.251711,1,True,,False
+Indochina-phone-day-map-1300,1300,pol:hanthawaddy_kingdom,HANTHAWADDY KINGDOM,98.7918651,17.5060336,1,True,pol:sukhothai_kingdom,False
+Indochina-phone-day-full-1300,1300,pol:yuan,YUAN DYNASTY,103.9267169,24.1406996,1,True,pol:yuan,True
+Indochina-phone-day-full-1300,1300,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-full-1300,1300,pol:dai_viet,DAI VIET,105.577337,21.8022774,1,True,pol:dai_viet,True
+Indochina-phone-day-full-1300,1300,pol:khmer,KHMER EMPIRE,105.339053,14.4423075,1,True,pol:khmer,True
+Indochina-phone-day-full-1300,1300,pol:sukhothai_kingdom,SUKHOTHAI KINGDOM,99.0687964,10.8928444,1,True,pol:sukhothai_kingdom,True
+Indochina-phone-day-full-1300,1300,pol:lan_na,LAN NA,99.8697687,19.6037613,1,True,pol:lan_na,True
+Indochina-phone-day-full-1300,1300,pol:myinsaing_kingdom,MYINSAING KINGDOM,99.1516,22.251711,1,True,,False
+Indochina-phone-day-full-1300,1300,pol:hanthawaddy_kingdom,HANTHAWADDY KINGDOM,98.7918651,17.5060336,1,True,pol:sukhothai_kingdom,False
+Indochina-phone-day-map-1301,1301,pol:yuan,YUAN DYNASTY,103.9248661,24.3094044,1,True,pol:yuan,True
+Indochina-phone-day-map-1301,1301,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indochina-phone-day-map-1301,1301,pol:dai_viet,DAI VIET,105.6649898,21.8070457,1,True,pol:dai_viet,True
+Indochina-phone-day-map-1301,1301,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-full-1301,1301,pol:yuan,YUAN DYNASTY,103.9248661,24.3094044,1,True,pol:yuan,True
+Indochina-phone-day-full-1301,1301,pol:champa,CHAMPA,107.4973607,11.510721,1,True,pol:champa,True
+Indochina-phone-day-full-1301,1301,pol:dai_viet,DAI VIET,105.6649898,21.8070457,1,True,pol:dai_viet,True
+Indochina-phone-day-full-1301,1301,pol:khmer,KHMER EMPIRE,105.4605229,14.2125208,1,True,pol:khmer,True
+Indies-phone-day-map-1299,1299,pol:majapahit,MAJAPAHIT,112.4282639,-8.2259498,1,True,pol:majapahit,True
+Indies-phone-day-full-1299,1299,pol:majapahit,MAJAPAHIT,113.4219737,-8.2287223,1,True,pol:majapahit,True
+Indies-phone-day-map-1300,1300,pol:majapahit,MAJAPAHIT,110.8108843,-7.2142916,1,True,pol:majapahit,True
+Indies-phone-day-full-1300,1300,pol:majapahit,MAJAPAHIT,112.4185823,-6.3854856,1,False,,False
+Indies-phone-day-map-1301,1301,pol:majapahit,MAJAPAHIT,112.4282639,-8.2259498,1,True,pol:majapahit,True
+Indies-phone-day-full-1301,1301,pol:majapahit,MAJAPAHIT,113.4219737,-8.2287223,1,True,pol:majapahit,True
+Goryeo-phone-day-map-1299,1299,pol:yuan,YUAN DYNASTY,125.4388597,41.4934984,1,True,pol:yuan,True
+Goryeo-phone-day-full-1299,1299,pol:yuan,YUAN DYNASTY,126.6877775,42.2611795,1,True,pol:yuan,True
+Goryeo-phone-day-map-1300,1300,pol:yuan,YUAN DYNASTY,125.4388597,41.4934984,1,True,pol:yuan,True
+Goryeo-phone-day-full-1300,1300,pol:yuan,YUAN DYNASTY,126.6877775,42.2611795,1,True,pol:yuan,True
+Goryeo-phone-day-personal-1300,1300,pol:yuan,YUAN DYNASTY,125.4388597,41.4934984,1,True,pol:yuan,True
+Goryeo-phone-day-map-1301,1301,pol:yuan,YUAN DYNASTY,125.4388597,41.4934984,1,True,pol:yuan,True
+Goryeo-phone-day-full-1301,1301,pol:yuan,YUAN DYNASTY,126.6877775,42.2611795,1,True,pol:yuan,True
+Japan-phone-day-map-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Japan-phone-day-full-1299,1299,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Japan-phone-day-map-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Japan-phone-day-full-1300,1300,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Japan-phone-day-map-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Japan-phone-day-full-1301,1301,pol:kamakura,KAMAKURA SHOGUNATE,137.6343451,36.4634467,1,True,pol:kamakura,True
+Sahel-phone-day-map-1299,1299,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Sahel-phone-day-full-1299,1299,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Sahel-phone-day-map-1300,1300,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Sahel-phone-day-full-1300,1300,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Sahel-phone-day-map-1301,1301,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Sahel-phone-day-full-1301,1301,pol:mali,MALI EMPIRE,-6.0583181,15.758903,1,True,pol:mali,True
+Tlemcen-phone-day-map-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,-0.9025718,34.6752292,1,True,pol:kingdom_of_tlemcen,True
+Tlemcen-phone-day-map-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-2.4011632,36.9735505,1,True,pol:emirate_of_granada,True
+Tlemcen-phone-day-full-1300,1300,pol:emirate_of_granada,EMIRATE OF GRANADA,-2.4011632,36.9735505,1,True,pol:emirate_of_granada,True
+Tlemcen-phone-day-full-1300,1300,pol:kingdom_of_tlemcen,KINGDOM OF TLEMCEN,-0.9025718,34.6752292,1,True,pol:kingdom_of_tlemcen,True
+Nile-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,30.2493914,26.7781397,1,True,pol:mamluk_egypt,True
+Nile-phone-day-map-1299,1299,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-map-1299,1299,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-full-1299,1299,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-full-1299,1299,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,33.729153,23.3346231,1,True,pol:makuria,False
+Nile-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,30.2493914,26.7781397,1,True,pol:mamluk_egypt,True
+Nile-phone-day-map-1300,1300,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-map-1300,1300,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-map-1300,1300,pol:ifat_sultanate,IFAT SULTANATE,39.0256977,10.2735069,1,True,,False
+Nile-phone-day-full-1300,1300,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-full-1300,1300,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,33.729153,23.3346231,1,True,pol:makuria,False
+Nile-phone-day-full-1300,1300,pol:ifat_sultanate,IFAT SULTANATE,39.0256977,10.2735069,1,True,,False
+Nile-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,30.2493914,26.7781397,1,True,pol:mamluk_egypt,True
+Nile-phone-day-map-1301,1301,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-map-1301,1301,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-full-1301,1301,pol:alodia,ALODIA,33.6652949,17.0945562,1,True,pol:alodia,True
+Nile-phone-day-full-1301,1301,pol:makuria,MAKURIA,32.661099,20.8645698,1,True,pol:makuria,True
+Nile-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,33.729153,23.3346231,1,True,pol:makuria,False
+Dadu-phone-day-map-1299,1299,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Dadu-phone-day-full-1299,1299,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Dadu-phone-day-map-1300,1300,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Dadu-phone-day-full-1300,1300,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Dadu-phone-day-map-1301,1301,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Dadu-phone-day-full-1301,1301,pol:yuan,YUAN DYNASTY,117.5392184,40.0064707,1,True,pol:yuan,True
+Tartary-phone-day-map-1299,1299,pol:yuan,YUAN DYNASTY,91.7671018,38.8162934,1,True,pol:yuan,True
+Tartary-phone-day-map-1299,1299,pol:golden_horde,GOLDEN HORDE,79.0644151,51.0419404,1,True,pol:golden_horde,True
+Tartary-phone-day-full-1299,1299,pol:yuan,YUAN DYNASTY,91.7671018,38.8162934,1,True,pol:yuan,True
+Tartary-phone-day-full-1299,1299,pol:golden_horde,GOLDEN HORDE,79.0644151,51.0419404,1,True,pol:golden_horde,True
+Tartary-phone-day-map-1300,1300,pol:yuan,YUAN DYNASTY,91.799619,38.855773,1,True,pol:yuan,True
+Tartary-phone-day-map-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,83.154118,40.8478372,1,True,pol:chagatai_khanate,True
+Tartary-phone-day-map-1300,1300,pol:golden_horde,GOLDEN HORDE,78.9279227,51.0705906,1,True,pol:golden_horde,True
+Tartary-phone-day-full-1300,1300,pol:yuan,YUAN DYNASTY,91.799619,38.855773,1,True,pol:yuan,True
+Tartary-phone-day-full-1300,1300,pol:chagatai_khanate,CHAGATAI KHANATE,83.154118,40.8478372,1,True,pol:chagatai_khanate,True
+Tartary-phone-day-full-1300,1300,pol:golden_horde,GOLDEN HORDE,78.9279227,51.0705906,1,True,pol:golden_horde,True
+Tartary-phone-day-map-1301,1301,pol:yuan,YUAN DYNASTY,91.7671018,38.8162934,1,True,pol:yuan,True
+Tartary-phone-day-map-1301,1301,pol:golden_horde,GOLDEN HORDE,79.0644151,51.0419404,1,True,pol:golden_horde,True
+Tartary-phone-day-full-1301,1301,pol:yuan,YUAN DYNASTY,91.7671018,38.8162934,1,True,pol:yuan,True
+Tartary-phone-day-full-1301,1301,pol:golden_horde,GOLDEN HORDE,79.0644151,51.0419404,1,True,pol:golden_horde,True
+Acre-phone-day-map-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Acre-phone-day-full-1299,1299,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Acre-phone-day-map-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Acre-phone-day-full-1300,1300,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Acre-phone-day-map-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Acre-phone-day-full-1301,1301,pol:mamluk_egypt,MAMLUK SULTANATE,35.198659,32.9222743,1,True,pol:mamluk_egypt,True
+Baghdad-phone-day-map-1300,1300,pol:ilkhanate,ILKHANATE,44.3906822,32.6159219,1,True,pol:ilkhanate,True
+Baghdad-phone-day-full-1300,1300,pol:ilkhanate,ILKHANATE,42.4756289,34.096866,1,True,pol:ilkhanate,True
+Bengal-phone-day-map-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-map-1299,1299,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bengal-phone-day-full-1299,1299,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-full-1299,1299,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bengal-phone-day-map-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-map-1300,1300,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bengal-phone-day-map-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,87.2329026,20.577734,1,False,,False
+Bengal-phone-day-full-1300,1300,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-full-1300,1300,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bengal-phone-day-full-1300,1300,pol:eastern_ganga_dynasty,EASTERN GANGA DYNASTY,87.2329026,20.577734,1,False,,False
+Bengal-phone-day-map-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-map-1301,1301,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bengal-phone-day-full-1301,1301,pol:delhi_sultanate,DELHI SULTANATE,87.7344405,23.8127678,1,True,pol:delhi_sultanate,True
+Bengal-phone-day-full-1301,1301,pol:yuan,YUAN DYNASTY,88.9713448,28.8254901,1,True,pol:yuan,True
+Bursa-phone-day-map-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Bursa-phone-day-full-1299,1299,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Bursa-phone-day-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Bursa-phone-day-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Bursa-phone-day-map-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Bursa-phone-day-full-1301,1301,pol:byzantium,BYZANTINE EMPIRE,29.2579491,40.4101876,1,True,pol:byzantium,True
+Buda-phone-day-map-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,18.1296367,49.2829512,1,True,pol:kingdom_of_bohemia,True
+Buda-phone-day-full-1300,1300,pol:kingdom_of_bohemia,KINGDOM OF BOHEMIA,18.1296367,49.2829512,1,True,pol:kingdom_of_bohemia,True
+Aegean-phone-dark-map-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.9684695,41.4228508,1,True,pol:byzantium,True
+Aegean-phone-dark-map-1300,1300,pol:venice,VENICE,25.2051271,35.1597201,1,True,pol:venice,True
+Aegean-phone-dark-full-1300,1300,pol:byzantium,BYZANTINE EMPIRE,24.9684695,41.4228508,1,True,pol:byzantium,True
+Aegean-phone-dark-full-1300,1300,pol:venice,VENICE,25.6608489,35.5291834,1,False,,False

@@ -1,0 +1,12 @@
+SELECT DISTINCT ?item ?label ?inc ?dis WHERE {
+ VALUES ?item {
+  wd:Q47261 wd:Q148499 wd:Q153091 wd:Q156199 wd:Q215530 wd:Q600093 wd:Q200464 wd:Q622783
+  wd:Q45670 wd:Q28025 wd:Q1709007 wd:Q1317991 wd:Q4919413 wd:Q519718 wd:Q1188459
+  wd:Q186096 wd:Q2301908 wd:Q2267508 wd:Q170072 wd:Q207521 wd:Q230791 wd:Q1059707
+  wd:Q1136188 wd:Q400998 wd:Q655621 wd:Q1588434 wd:Q68518 wd:Q12548 wd:Q28179 wd:Q62651
+  wd:Q23039102 wd:Q205662 wd:Q154849 wd:Q841337 wd:Q4526612 wd:Q1433867
+ }
+ ?item rdfs:label ?label . FILTER(lang(?label) = "en")
+ OPTIONAL { ?item wdt:P571 ?inc . }
+ OPTIONAL { ?item wdt:P576 ?dis . }
+} ORDER BY ?item ?inc ?dis

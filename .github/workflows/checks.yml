@@ -175,11 +175,15 @@ jobs:
         run: node .claude/atlas-build/check-relief.js
       - name: check-relief-detail (Atlas v2, the relief's 15″ hillshade tiles)
         if: ${{ !cancelled() }}
-        run: node .claude/atlas-build/check-relief-detail.js
+        run: |
+          node .claude/atlas-build/check-relief-detail.js
+          node .claude/atlas-build/check-relief-detail.js --fine
       # 2026-12-05: the biome land tint (build-biomes.js): the index, its sources, every class PNG's size and the 6 MB budget.
       - name: check-biomes (Atlas v2, the biome land tint)
         if: ${{ !cancelled() }}
-        run: node .claude/atlas-build/check-biomes.js
+        run: |
+          node .claude/atlas-build/check-biomes.js
+          node .claude/atlas-build/check-vegetation.js
       # THE GAZETTEER IS A GENERATED FILE TOO (Oct 2026, Phase 1c; docs/atlas-v2-design.md §7 "Phase 1c — as
       # built"). check-gazetteer.js reads atlas/data/gazetteer.js as the browser does and proves its header,
       # its table, that every country's label anchor lies in its own land in the z=4 partition (the United
@@ -319,6 +323,10 @@ jobs:
       - name: check-history (Atlas v2, the step topology)
         if: ${{ !cancelled() }}
         run: node --max-old-space-size=4000 .claude/atlas-build/check-history.js
+      - name: Glossary description limits
+        run: |
+          node .claude/test-gloss-prose.js
+          node .claude/gloss-length.js --sentences
       # The glossary's citations and illustrations live in the lazy glossary-extra.js. If either
       # table ever reappears in glossary.js it goes straight back onto the eager path -- 1.29 MB
       # for every visitor -- and the only symptom is a slower site.
@@ -627,6 +635,11 @@ jobs:
       # commit -- a data file put on the eager list, a translation table re-added. Raise it
       # DELIBERATELY, in the commit that spends it, and say in the message what was bought.
       #
+      # 5600 -> 5700 (31 Dec 2026). Main at fccc19deb measured 5621 KB.
+      # The first 100 Mesopotamia cards bring it to 5645 KB. The card data adds
+      # 15 KB, date clues and glossary rules 7 KB, and glossary metadata 2 KB.
+      # The same seven files load at startup. Backgrounds and sources stay lazy.
+      #
       # RAISES SO FAR, so the next session can see what the path is actually spent on rather
       # than re-deriving it. 3400 -> 5200 -> 3400 (Oct 2026). The step was simply RED for nine
       # days: PR #352 (gr-801–810) took the path from 3,333 KB to 3,494 KB on 24 September and
@@ -672,7 +685,7 @@ jobs:
       - name: eager path size
         if: ${{ !cancelled() }}
         env:
-          EAGER_GZ_MAX_KB: "5600"
+          EAGER_GZ_MAX_KB: "5700"
         run: |
           node .claude/check-sizes.js | tee /tmp/sizes.txt
           gz=$(node .claude/check-sizes.js --json | node -e '

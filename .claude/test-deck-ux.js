@@ -138,7 +138,7 @@ const deck = {
 
   /* ---- 1. THE STRUCTURE LINE, off a real revealed card ---------------------------------------- */
   console.log("\n=== 1. the structure line is a caption, not a heading");
-  const study = async () => {
+  const openLevel = async () => {
     await pg.goto(base + "#decks", { waitUntil: "load" });
     await pg.waitForTimeout(400);
     await pg.evaluate(() => {
@@ -146,6 +146,9 @@ const deck = {
       [...d.querySelectorAll(".udeck-subrow")].find((e) => e.getAttribute("data-usubtpl") === "-1").click();
     });
     await pg.waitForTimeout(700);
+  };
+  const study = async () => {
+    await openLevel();
     await pg.click("#reveal-btn");
     await pg.waitForTimeout(400);
   };
@@ -450,12 +453,8 @@ const deck = {
       await pg.waitForTimeout(450);
       await noBadge();
     }
-    /* THE PLACARD IS REACHED THE WAY THE READER REACHES IT — "Keep studying" on the completion screen,
-       which is the phrase in the bug report. The cram branch runs when a session is BUILT with an empty
-       queue, not when one drains, so grading to the end gives "Session complete" and the button re-routes
-       into a fresh session that has nothing left to offer. */
-    await pg.click("#more");
-    await pg.waitForTimeout(700);
+    // Keep studying now moves on. Open the spent subdeck explicitly to study ahead.
+    await openLevel();
     const placard = await pg.evaluate(() => {
       const b = document.querySelector("#cram");
       return { text: b ? b.textContent.trim() : null,

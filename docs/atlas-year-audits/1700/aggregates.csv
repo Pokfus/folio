@@ -1,0 +1,8 @@
+bracket,fid,km2,components,union_km2,overlap_km2,only_bracket_km2,only_components_km2,exact,explanation
+(Portuguese Empire),9386,1258906.97,8862 Kingdom of Portugal 101052.63 | 9375 Portuguese Empire 1135353.22 | 9406 Portuguese Colonies 27087.11,1263492.96,1258906.97,0.0,4585.99,False,"Muscat in Kingdom of Portugal, also wholly in Yarubid dynasty"
+(Kingdom of England),9387,563385.85,9312 Kingdom of England 341675.6 | 9394 English Colonial Empire 221710.25,563385.85,563385.85,0.0,0.0,True,Same land
+(Dutch Republic),9398,337230.42,9278 Dutch Ceylon 44121.15 | 9403 Dutch Republic 263166.73 | 9405 Dutch Cape Coast 29942.53,337230.42,337230.42,0.0,0.0,True,Same land
+(Kingdom of France),9399,680775.86,9190 French India 17789.93 | 9379 New France 140655.02 | 9380 Kingdom of France 532958.15,691403.09,680775.86,0.0,10627.23,False,Three French India components on or near Madagascar
+(Habsburg Monarchy),9400,527200.72,9396 Habsburg Monarchy 527200.72,527200.72,527200.72,0.0,0.0,True,Same land
+(Spanish Empire),9401,7563420.46,9388 Spanish Empire 6905916.84 | 9402 Kingdom of Spain 657503.62,7563420.46,7563420.46,0.0,0.0,True,Same land
+(Holy Roman Empire),9404,238714.96,9376 Holy Roman Empire Minor States 238714.96,238714.96,238714.96,0.0,0.0,True,Same land

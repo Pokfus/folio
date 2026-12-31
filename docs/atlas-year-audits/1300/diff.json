@@ -1,0 +1,1042 @@
+{
+ "status": "Original, isolated alternatives and installed result",
+ "baseline": "030c145ae3b80c609e2559c54f59d0d061720fcd",
+ "history_sha256": "b10d90106f90b3c14b0d5020185624efcdae758f0a1a43ae57e0342a9f539056",
+ "frames": [
+  {
+   "expected": 816,
+   "verified": 816,
+   "archiveSha256": "ab506a7e664814e2fb837d832dc5a2599a6f1472020be702c67f2aa43a2cd394",
+   "titles": 1145,
+   "offOwner": 99,
+   "water": 20,
+   "boxOverlaps": 399,
+   "memberOverlaps": 0,
+   "clips": 0,
+   "zoomAdjusted": 0,
+   "matchedYearDeltas": 6
+  },
+  {
+   "expected": 160,
+   "verified": 160,
+   "archiveSha256": "d55fc84982dcb1af24b27e83a5af852bc3d12963c55c8aa0edf7d1070ed12128",
+   "titles": 70,
+   "offOwner": 0,
+   "water": 0,
+   "boxOverlaps": 2,
+   "memberOverlaps": 0,
+   "clips": 0,
+   "zoomAdjusted": 0,
+   "matchedYearDeltas": 2
+  }
+ ],
+ "controls": 68,
+ "deltas": [
+  {
+   "Europe-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Baltic-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Rus-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Steppe-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Norway-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Rus-phone-day-full-1301": [
+    "labels",
+    "marks"
+   ]
+  },
+  {
+   "Ostashkov-desktop-day-full-1301": [
+    "labels",
+    "marks"
+   ],
+   "Ostashkov-phone-day-full-1301": [
+    "labels",
+    "marks"
+   ]
+  }
+ ],
+ "selections": {
+  "tap": {
+   "rows": 918,
+   "controls": 531,
+   "stats": {
+    "1299 full": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1299 map": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1299 personal": {
+     "inactiveExplicit": 43,
+     "active": 4,
+     "owner": 4,
+     "first": 4,
+     "any": 4,
+     "explicit": 4
+    },
+    "1300 full": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1300 map": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1300 personal": {
+     "inactiveExplicit": 43,
+     "active": 4,
+     "owner": 4,
+     "first": 4,
+     "any": 4,
+     "explicit": 4
+    },
+    "1301 full": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1301 map": {
+     "active": 26,
+     "owner": 26,
+     "first": 25,
+     "any": 25,
+     "explicit": 26,
+     "inactiveExplicit": 21
+    },
+    "1301 personal": {
+     "inactiveExplicit": 43,
+     "active": 4,
+     "owner": 4,
+     "first": 4,
+     "any": 4,
+     "explicit": 4
+    }
+   }
+  },
+  "close": {
+   "rows": 310,
+   "controls": 310,
+   "stats": {
+    "1300 full": {
+     "inactiveExplicit": 80
+    },
+    "1300 map": {
+     "inactiveExplicit": 80
+    },
+    "1300 personal": {}
+   }
+  }
+ },
+ "intervals": 1053,
+ "trials": {
+  "zero": {
+   "counts": {
+    "linked": 25,
+    "contested": 1
+   },
+   "trial": {
+    "group": "zero",
+    "band_bytes": "350984",
+    "delta": "0",
+    "projected_history": "12254844",
+    "index": "58797",
+    "credit_bytes": "14485",
+    "free_index": "1202",
+    "polities": "642",
+    "ranges": "852",
+    "seats": "129",
+    "unlinked": "261",
+    "entities1300": "26",
+    "steps": "69",
+    "faces": "68"
+   },
+   "added": [],
+   "changed": []
+  },
+  "recommended": {
+   "counts": {
+    "linked": 42,
+    "contested": 1,
+    "unlinked": 14
+   },
+   "trial": {
+    "group": "recommended",
+    "band_bytes": "431084",
+    "delta": "80100",
+    "projected_history": "12334944",
+    "index": "63076",
+    "credit_bytes": "17707",
+    "free_index": "-3077",
+    "polities": "654",
+    "ranges": "883",
+    "seats": "129",
+    "unlinked": "266",
+    "entities1300": "57",
+    "steps": "130",
+    "faces": "114"
+   },
+   "added": [
+    "pol:armenian_kingdom_of_cilicia",
+    "pol:chagatai_khanate",
+    "pol:chimu",
+    "pol:crown_of_aragon",
+    "pol:crown_of_castile",
+    "pol:eastern_ganga_dynasty",
+    "pol:emirate_of_granada",
+    "pol:empire_of_trebizond",
+    "pol:grand_duchy_of_lithuania",
+    "pol:hafsid_ifriqiya",
+    "pol:hanthawaddy_kingdom",
+    "pol:hoysala_empire",
+    "pol:ifat_sultanate",
+    "pol:ilkhanate",
+    "pol:kakatiya_dynasty",
+    "pol:kingdom_of_bohemia",
+    "pol:kingdom_of_cyprus",
+    "pol:kingdom_of_majorca",
+    "pol:kingdom_of_naples",
+    "pol:kingdom_of_sicily",
+    "pol:kingdom_of_tlemcen",
+    "pol:lan_na",
+    "pol:lordship_of_ireland",
+    "pol:myinsaing_kingdom",
+    "pol:pandya",
+    "pol:portugal_1800",
+    "pol:principality_of_tver",
+    "pol:scotland",
+    "pol:seuna_dynasty",
+    "pol:sukhothai_kingdom",
+    "pol:sunda_kingdom"
+   ],
+   "changed": [
+    "pol:byzantium",
+    "pol:delhi_sultanate",
+    "pol:england",
+    "pol:france",
+    "pol:genoa",
+    "pol:golden_horde",
+    "pol:majapahit",
+    "pol:mamluk_egypt",
+    "pol:novgorod",
+    "pol:vladimir_suzdal"
+   ]
+  },
+  "fuller": {
+   "counts": {
+    "linked": 42,
+    "contested": 1,
+    "unlinked": 15
+   },
+   "trial": {
+    "group": "fuller",
+    "band_bytes": "435228",
+    "delta": "84244",
+    "projected_history": "12339088",
+    "index": "62910",
+    "credit_bytes": "17515",
+    "free_index": "-2911",
+    "polities": "654",
+    "ranges": "884",
+    "seats": "129",
+    "unlinked": "266",
+    "entities1300": "58",
+    "steps": "133",
+    "faces": "116"
+   },
+   "added": [
+    "pol:armenian_kingdom_of_cilicia",
+    "pol:chagatai_khanate",
+    "pol:chimu",
+    "pol:crown_of_aragon",
+    "pol:crown_of_castile",
+    "pol:eastern_ganga_dynasty",
+    "pol:emirate_of_granada",
+    "pol:empire_of_trebizond",
+    "pol:grand_duchy_of_lithuania",
+    "pol:hafsid_ifriqiya",
+    "pol:hanthawaddy_kingdom",
+    "pol:hoysala_empire",
+    "pol:ifat_sultanate",
+    "pol:ilkhanate",
+    "pol:kakatiya_dynasty",
+    "pol:kingdom_of_bohemia",
+    "pol:kingdom_of_cyprus",
+    "pol:kingdom_of_hungary",
+    "pol:kingdom_of_majorca",
+    "pol:kingdom_of_naples",
+    "pol:kingdom_of_sicily",
+    "pol:kingdom_of_tlemcen",
+    "pol:lan_na",
+    "pol:lordship_of_ireland",
+    "pol:myinsaing_kingdom",
+    "pol:pandya",
+    "pol:portugal_1800",
+    "pol:principality_of_tver",
+    "pol:scotland",
+    "pol:seuna_dynasty",
+    "pol:sukhothai_kingdom",
+    "pol:sunda_kingdom"
+   ],
+   "changed": [
+    "pol:byzantium",
+    "pol:delhi_sultanate",
+    "pol:england",
+    "pol:france",
+    "pol:genoa",
+    "pol:golden_horde",
+    "pol:majapahit",
+    "pol:mamluk_egypt",
+    "pol:novgorod",
+    "pol:venice",
+    "pol:vladimir_suzdal"
+   ]
+  }
+ },
+ "points": {
+  "records": 4275,
+  "distinctCoordinates": 1248,
+  "controls": 911,
+  "new": 212,
+  "changes": [
+   [
+    "Chios (GR)",
+    "pol:genoa",
+    "pol:byzantium"
+   ],
+   [
+    "Dublin (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Drogheda (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Kilkenny (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Cork (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Waterford (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Limerick (IE)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Carrickfergus (GB)",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Tver (RU)",
+    "pol:novgorod",
+    "pol:principality_of_tver"
+   ],
+   [
+    "Palembang (ID)",
+    "pol:majapahit",
+    ""
+   ],
+   [
+    "Jambi (ID)",
+    "pol:majapahit",
+    ""
+   ],
+   [
+    "Muarabungo (ID)",
+    "pol:majapahit",
+    ""
+   ],
+   [
+    "Dharmasraya area only",
+    "pol:majapahit",
+    ""
+   ],
+   [
+    "Dublin registry city:1159151309",
+    "pol:england",
+    "pol:lordship_of_ireland"
+   ],
+   [
+    "Chios inland",
+    "pol:genoa",
+    "pol:byzantium"
+   ],
+   [
+    "Symi island control",
+    "pol:byzantium",
+    ""
+   ]
+  ]
+ },
+ "indirect": [
+  {
+   "trial": "recommended",
+   "original": "pol:byzantium",
+   "direction": "lost",
+   "counterpart": "unassigned",
+   "km2": "56.98976694071621",
+   "lon": "27.82429167",
+   "lat": "36.590625"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:byzantium",
+   "direction": "gained",
+   "counterpart": "pol:genoa",
+   "km2": "881.5086043408484",
+   "lon": "26.06453482",
+   "lat": "38.37425"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:delhi_sultanate",
+   "direction": "lost",
+   "counterpart": "unassigned",
+   "km2": "75.14349412570571",
+   "lon": "68.86031782",
+   "lat": "27.59225"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:delhi_sultanate",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "0.1380918179408908",
+   "lon": "68.73066839",
+   "lat": "27.707875"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:england",
+   "direction": "lost",
+   "counterpart": "pol:lordship_of_ireland",
+   "km2": "36017.59796082493",
+   "lon": "-7.04581624",
+   "lat": "53.36225"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:france",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "12.00205027930832",
+   "lon": "-0.99288428",
+   "lat": "42.834125"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:genoa",
+   "direction": "lost",
+   "counterpart": "pol:byzantium",
+   "km2": "881.5086043408484",
+   "lon": "26.06453482",
+   "lat": "38.37425"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:mamluk_egypt",
+   "direction": "lost",
+   "counterpart": "pol:hafsid_ifriqiya",
+   "km2": "66.56172470999908",
+   "lon": "18.84129549",
+   "lat": "30.19022662"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:mamluk_egypt",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "0.00046187164901802317",
+   "lon": "18.88191351",
+   "lat": "30.32947662"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:novgorod",
+   "direction": "lost",
+   "counterpart": "pol:principality_of_tver",
+   "km2": "61.364621009857174",
+   "lon": "35.91805808",
+   "lat": "56.920375"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:golden_horde",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "0.22931429079818727",
+   "lon": "74.11941968",
+   "lat": "46.7105"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:majapahit",
+   "direction": "lost",
+   "counterpart": "unassigned",
+   "km2": "318985.50508090237",
+   "lon": "102.91946238",
+   "lat": "-1.590625"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:majapahit",
+   "direction": "lost",
+   "counterpart": "pol:sunda_kingdom",
+   "km2": "6.658290572600186",
+   "lon": "109.96853138",
+   "lat": "-7.7075"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:majapahit",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "0.031146450818793848",
+   "lon": "109.94546094",
+   "lat": "-7.866125"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:vladimir_suzdal",
+   "direction": "lost",
+   "counterpart": "pol:principality_of_tver",
+   "km2": "0.10586506621170044",
+   "lon": "35.93281728",
+   "lat": "56.748125"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:vladimir_suzdal",
+   "direction": "gained",
+   "counterpart": "unassigned",
+   "km2": "0.0014752748341560363",
+   "lon": "36.04540287",
+   "lat": "56.76905405"
+  },
+  {
+   "trial": "recommended",
+   "original": "pol:vladimir_suzdal",
+   "direction": "gained",
+   "counterpart": "pol:vladimir_suzdal",
+   "km2": "5.66598125960327e-12",
+   "lon": "36.0560527",
+   "lat": "56.77102572"
+  }
+ ],
+ "after": {
+  "integratedMain": "5803a52914d11eab9613353860b298b30fa4ba01",
+  "release": "969324c4f",
+  "version": "1.2368",
+  "history_sha256": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
+  "historyBytes": 12295440,
+  "historyDelta": 40596,
+  "protected": 5691,
+  "trialDiscrepancies": [],
+  "allCompared": 5453,
+  "outside": {
+   "kind|cards": 1,
+   "cards": 7
+  },
+  "renumberedOnly": 2836,
+  "year1300": [
+   1300,
+   42,
+   14,
+   1,
+   0,
+   0,
+   0,
+   57,
+   57
+  ],
+  "counts": {
+   "vertices": 607806,
+   "arcs": 159213,
+   "faces": 4950,
+   "entities": 740,
+   "steps": 5353
+  },
+  "1299": {
+   "records": 911,
+   "occupied": 290,
+   "gains": 0,
+   "lost": 0,
+   "transfers": 0
+  },
+  "1300": {
+   "records": 911,
+   "occupied": 497,
+   "gains": 212,
+   "lost": 5,
+   "transfers": 11
+  },
+  "1301": {
+   "records": 911,
+   "occupied": 290,
+   "gains": 0,
+   "lost": 0,
+   "transfers": 0
+  },
+  "islands": {
+   "epochs": [
+    [
+     1279,
+     1284
+    ],
+    [
+     1285,
+     1293
+    ],
+    [
+     1294,
+     1299
+    ],
+    [
+     1300,
+     1300
+    ],
+    [
+     1301,
+     1304
+    ],
+    [
+     1305,
+     1313
+    ],
+    [
+     1314,
+     1314
+    ]
+   ],
+   "checked": 1013,
+   "unconfirmed": 0,
+   "partial": 2,
+   "samples": 18642,
+   "confirmed": 18640
+  },
+  "frames": [
+   {
+    "expected": 816,
+    "verified": 816,
+    "archiveSha256": "3b71405c9fa886ae3709af4a7047f541f4b8b6f8f3eab997184bfb0c7de4b3b3",
+    "titles": 1451,
+    "offOwner": 147,
+    "water": 45,
+    "boxOverlaps": 425,
+    "memberOverlaps": 0,
+    "clips": 0,
+    "zoomAdjusted": 0,
+    "matchedYearDeltas": 480
+   },
+   {
+    "expected": 160,
+    "verified": 160,
+    "archiveSha256": "e9c541b5d1a34f721ac4e489dddaeaffd0ad3ccb10fecca92833dc2612892615",
+    "titles": 84,
+    "offOwner": 2,
+    "water": 1,
+    "boxOverlaps": 4,
+    "memberOverlaps": 0,
+    "clips": 0,
+    "zoomAdjusted": 0,
+    "matchedYearDeltas": 40
+   }
+  ],
+  "controls": {
+   "count": 68,
+   "windows": 8,
+   "sha256": "93f715ece6abf2476792e849d823234ae54b0e1533e0a4ecd7293b7dbf496634"
+  },
+  "paired": {
+   "1292 full": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1292 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1293 full": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1293 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1298 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1298 map": {
+    "total": 13,
+    "pngChanged": 5,
+    "semantic": 0
+   },
+   "1299 full": {
+    "total": 130,
+    "pngChanged": 67,
+    "semantic": 0
+   },
+   "1299 map": {
+    "total": 130,
+    "pngChanged": 28,
+    "semantic": 0
+   },
+   "1300 full": {
+    "labels": 84,
+    "steps": 166,
+    "pick": 34,
+    "stack": 38,
+    "total": 166,
+    "pngChanged": 133,
+    "semantic": 166
+   },
+   "1300 map": {
+    "labels": 85,
+    "steps": 166,
+    "pick": 34,
+    "stack": 34,
+    "total": 166,
+    "pngChanged": 126,
+    "semantic": 166
+   },
+   "1300 personal": {
+    "total": 14,
+    "pngChanged": 10,
+    "semantic": 0
+   },
+   "1301 full": {
+    "total": 130,
+    "pngChanged": 70,
+    "semantic": 0
+   },
+   "1301 map": {
+    "total": 130,
+    "pngChanged": 27,
+    "semantic": 0
+   },
+   "1302 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1302 map": {
+    "total": 13,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1303 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1303 map": {
+    "total": 13,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1370 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1370 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1371 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1371 map": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1380 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1380 map": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1459 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1459 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1485 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1485 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1511 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1511 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   }
+  },
+  "selection": {
+   "tap": {
+    "rows": 866,
+    "controls": 531,
+    "stats": {
+     "1299 full": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1299 map": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1299 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     },
+     "1300 full": {
+      "active": 57,
+      "owner": 56,
+      "first": 54,
+      "any": 55,
+      "explicit": 57,
+      "inactiveExplicit": 2
+     },
+     "1300 map": {
+      "active": 57,
+      "owner": 56,
+      "first": 55,
+      "any": 55,
+      "explicit": 57,
+      "inactiveExplicit": 2
+     },
+     "1300 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     },
+     "1301 full": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1301 map": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1301 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     }
+    }
+   },
+   "close": {
+    "rows": 310,
+    "controls": 310,
+    "stats": {
+     "1300 full": {
+      "inactiveExplicit": 80
+     },
+     "1300 map": {
+      "inactiveExplicit": 80
+     },
+     "1300 personal": {}
+    }
+   }
+  },
+  "pairChanges": {
+   "1299 map tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1299 full tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1299 personal tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1300 map tap": {
+    "pairs": 59,
+    "ground": 32,
+    "selected": 32,
+    "card": 32,
+    "open": 30,
+    "explicit": 12,
+    "direct_open": 12,
+    "success": 32,
+    "active": 31
+   },
+   "1300 full tap": {
+    "pairs": 59,
+    "ground": 32,
+    "selected": 31,
+    "card": 31,
+    "open": 30,
+    "explicit": 12,
+    "direct_open": 12,
+    "success": 32,
+    "active": 31
+   },
+   "1300 personal tap": {
+    "pairs": 59,
+    "ground": 1,
+    "selected": 1,
+    "card": 1,
+    "open": 1,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 map tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 full tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 personal tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1300 map close": {
+    "pairs": 155,
+    "ground": 45,
+    "selected": 45,
+    "card": 45,
+    "open": 42
+   },
+   "1300 full close": {
+    "pairs": 155,
+    "ground": 45,
+    "selected": 44,
+    "card": 44,
+    "open": 41
+   }
+  },
+  "java": {
+   "pairs": 6,
+   "firstTry": 12,
+   "target": "6000.0"
+  },
+  "matchedArchiveSha256": "00d655b1922eed3610e16b9d7d16b52fb71089997982848f4b2bf3fb26153a97",
+  "details": [
+   "face-balance.csv",
+   "frame-diff.csv",
+   "control-diff.csv",
+   "installed-intervals.csv",
+   "outside.csv",
+   "pixels.csv",
+   "selection-diff.csv",
+   "java.csv",
+   "lemnos.csv",
+   "access.csv",
+   "sizes.csv"
+  ]
+ }
+}

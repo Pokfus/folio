@@ -14,6 +14,18 @@
     "why": "the raw row leaves it 186.1 km outside"
    }
   ],
+  "pol:ahmadnagar|Aurangabad|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1600,
+      1600
+     ]
+    ],
+    "why": "the raw row leaves it 3.9 km outside"
+   }
+  ],
   "pol:aztec|Tenochtitlan|capital": [
    {
     "cause": "source",
@@ -53,6 +65,27 @@
     ],
     "buildAddsKm": 7.1,
     "why": "the raw row leaves it 6.2 km outside"
+   }
+  ],
+  "pol:champa|Nanjing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1380,
+      1380
+     ],
+     [
+      1390,
+      1390
+     ],
+     [
+      1393,
+      1393
+     ]
+    ],
+    "buildAddsKm": 7.5,
+    "why": "the raw row leaves it 2033.3 km outside"
    }
   ],
   "pol:chola|Puhar|capital": [
@@ -172,6 +205,31 @@
     "why": "the raw row leaves it 166.0 km outside"
    }
   ],
+  "pol:japan_transition|Battle of Sekigahara|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1600,
+      1600
+     ]
+    ],
+    "why": "the raw row leaves it 40.3 km outside"
+   }
+  ],
+  "pol:joseon|Beijing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1645,
+      1645
+     ]
+    ],
+    "buildAddsKm": 3.5,
+    "why": "the raw row leaves it 671.9 km outside"
+   }
+  ],
   "pol:kanem_bornu|Kanem-Bornu|card": [
    {
     "cause": "source",
@@ -190,6 +248,22 @@
      ]
     ],
     "why": "the raw row leaves it 312.5 km outside"
+   }
+  ],
+  "pol:liao_dynasty|Kaesong|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1097,
+      1097
+     ],
+     [
+      1101,
+      1101
+     ]
+    ],
+    "why": "the raw row leaves it 158.3 km outside"
    }
   ],
   "pol:makuria|Old Dongola|capital": [
@@ -233,16 +307,16 @@
     "why": "the raw row leaves it 348.7 km outside"
    }
   ],
-  "pol:maratha|Maratha Empire|card": [
+  "pol:moghulistan|Saray-Jük|card": [
    {
     "cause": "source",
     "years": [
      [
-      1719,
-      1719
+      1399,
+      1399
      ]
     ],
-    "why": "the raw row leaves it 66.3 km outside"
+    "why": "the raw row leaves it 1476.1 km outside"
    }
   ],
   "pol:mughal|Agra|capital": [
@@ -267,6 +341,22 @@
      ]
     ],
     "why": "the raw row leaves it 29.9 km outside"
+   }
+  ],
+  "pol:nepal_1800|Beijing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1796,
+      1796
+     ],
+     [
+      1799,
+      1799
+     ]
+    ],
+    "why": "the raw row leaves it 2757.6 km outside"
    }
   ],
   "pol:northern_wei|Pingcheng|capital": [
@@ -317,6 +407,22 @@
     "why": "the raw row leaves it 98.8 km outside"
    }
   ],
+  "pol:oyo_empire|Abomey|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1724,
+      1724
+     ],
+     [
+      1727,
+      1727
+     ]
+    ],
+    "why": "the raw row leaves it 90.9 km outside"
+   }
+  ],
   "pol:pagan|Bagan|capital": [
    {
     "cause": "source",
@@ -335,6 +441,10 @@
     "years": [
      [
       1582,
+      1599
+     ],
+     [
+      1609,
       1639
      ]
     ],
@@ -467,10 +577,6 @@
      [
       224,
       224
-     ],
-     [
-      226,
-      226
      ]
     ],
     "why": "the raw row leaves it 347.7 km outside"
@@ -486,6 +592,18 @@
      ]
     ],
     "why": "the raw row leaves it 25.2 km outside"
+   }
+  ],
+  "pol:sena_dynasty|Odantapuri|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1200,
+      1200
+     ]
+    ],
+    "why": "the raw row leaves it 148.4 km outside"
    }
   ],
   "pol:song_state|Song|card": [
@@ -506,18 +624,6 @@
      ]
     ],
     "why": "the raw row leaves it 4.0 km outside"
-   }
-  ],
-  "pol:songhai|Gao|capital": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1595,
-      1608
-     ]
-    ],
-    "why": "the raw row leaves it 388.7 km outside"
    }
   ],
   "pol:spanish_empire|Madrid|capital": [
@@ -561,11 +667,15 @@
     "cause": "source",
     "years": [
      [
+      589,
+      589
+     ],
+     [
       711,
       711
      ]
     ],
-    "why": "the raw row leaves it 63.8 km outside"
+    "why": "the raw row leaves it 63.5 km outside"
    }
   ],
   "pol:vladimir_suzdal|Vladimir-Suzdal|card": [

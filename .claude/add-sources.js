@@ -36,7 +36,7 @@ const APP_SRC = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
 // PER CARD since Sep 2026: tiered by difficulty (1 → 9 … 5 → 5), SRC_TARGET the floor — see src-target.js
 const { SRC_TARGET, srcTargetFor } = require("./src-target.js");
 // the same, for a glossary term — a lower bar, for the reason given beside the constant in app.js
-const GLOSS_TARGET = (() => { const m = /const GLOSS_SRC_TARGET = (\d+);/.exec(APP_SRC); return m ? +m[1] : 2; })();
+const { MIN_SOURCES: GLOSS_TARGET } = require("./gloss-prose");
 // Every citation carries a link, so a reader can check the claim and follow it further — which also means
 // only publicly reachable scholarship is citable, and that a cited page number can always be verified.
 const SRC_URL = /https?:\/\/[^\s<>"']+/;
@@ -75,6 +75,8 @@ const batchFile = process.argv[2];
 if (!batchFile) die("usage: node .claude/add-sources.js <batch.json>");
 const batch = JSON.parse(fs.readFileSync(batchFile, "utf8"));
 if (!batch.cards && !batch.glossary) die("batch file needs a `cards` and/or a `glossary` object");
+// Check both halves before writing either one. Original citation titles are exempt.
+require("./date-line").checkDeepTime(batch, "batch", die);
 
 /* ---------------- cards -> data.js ---------------- */
 const cardIds = [];
@@ -172,10 +174,9 @@ if (batch.glossary && Object.keys(batch.glossary).length) {
     if (bad.length) die("term " + slug + " points at source " + bad[0] + ", but lists " + src.length + ". A marker with no entry behind it is dropped at render time.");
     const unused = src.map((_, i) => i + 1).filter((n) => marks.indexOf(n) < 0);
     if (unused.length) die("term " + slug + ": source " + unused.join(", ") + " is never referenced from the description. Every citation is a footnote to a specific claim — add a marker, or drop the source.");
+    require("./gloss-prose").check(slug, desc, src);
+    if (desc !== GLOSS[slug]) require("./gloss-length").warnLength(slug, desc);
     SOURCES[slug] = src;
-    // the term bar (GLOSS_SRC_TARGET in app.js). Lower than a card's because a description is three
-    // sentences, not ten — but a single work behind three sentences is a reading list, not an apparatus.
-    if (src.length < GLOSS_TARGET) console.warn("WARNING: term " + slug + " ends with " + src.length + " source(s), under the bar of " + GLOSS_TARGET + " (docs/glossary-citation-plan.md).");
     if (typeof u.description === "string") GLOSS[slug] = u.description;
     slugs.push(slug);
   }

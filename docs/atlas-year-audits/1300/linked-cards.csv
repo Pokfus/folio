@@ -1,0 +1,22 @@
+card,answer,first_tag,timeline,places_before,places_after,added,removed,index_before,index_after
+wh-594,Mongol Empire,state,null,pol:mongol,pol:chagatai_khanate|pol:ilkhanate|pol:mongol,pol:chagatai_khanate|pol:ilkhanate,,pol:mongol,pol:chagatai_khanate|pol:ilkhanate|pol:mongol
+wh-622,Italian city-states,state,null,pol:florence|pol:genoa|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice,pol:florence|pol:genoa|pol:kingdom_of_naples|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice,pol:kingdom_of_naples,,pol:florence|pol:genoa|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice,pol:florence|pol:genoa|pol:kingdom_of_naples|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice
+ru-116,Berke,ruler,"{""from"":""1257"",""to"":""1266""}",,pol:ilkhanate,pol:ilkhanate,,,pol:ilkhanate
+ru-134,Mikhail of Tver,ruler,null,city:1159149539,city:1159149539|pol:principality_of_tver,pol:principality_of_tver,,city:1159149539,city:1159149539|pol:principality_of_tver
+ru-165,Principality of Tver,state,null,city:1159149539,city:1159149539|pol:principality_of_tver,pol:principality_of_tver,,city:1159149539,city:1159149539|pol:principality_of_tver
+hs-401,Mongol Empire,empire,null,pol:mongol,pol:ilkhanate|pol:mongol,pol:ilkhanate,,pol:mongol,pol:ilkhanate|pol:mongol
+in-266,Madurai,city,null,city:1159150987|pol:madurai_nayaks,city:1159150987|pol:madurai_nayaks|pol:pandya,pol:pandya,,city:1159150987|pol:madurai_nayaks,city:1159150987|pol:madurai_nayaks|pol:pandya
+in-293,Jatavarman Sundara Pandyan I,ruler,null,city:1159150987,city:1159150987|pol:pandya,pol:pandya,,city:1159150987,city:1159150987|pol:pandya
+in-294,Ma'bar,place,null,,pol:pandya,pol:pandya,,,pol:pandya
+in-300,Pandyan Civil War,war,null,city:1159150987,city:1159150987|pol:pandya,pol:pandya,,city:1159150987,city:1159150987|pol:pandya
+in-219,Eastern Ganga dynasty,dynasty,null,,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,,,pol:eastern_ganga_dynasty
+in-220,Konark Sun Temple,building,null,,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,,,pol:eastern_ganga_dynasty
+in-243,Seuna dynasty,dynasty,null,,pol:seuna_dynasty,pol:seuna_dynasty,,,pol:seuna_dynasty
+in-244,Kakatiya dynasty,dynasty,null,,pol:kakatiya_dynasty,pol:kakatiya_dynasty,,,pol:kakatiya_dynasty
+in-245,Rudrama Devi,ruler,null,,pol:kakatiya_dynasty,pol:kakatiya_dynasty,,,pol:kakatiya_dynasty
+in-246,Warangal,city,null,,pol:kakatiya_dynasty,pol:kakatiya_dynasty,,,pol:kakatiya_dynasty
+in-247,Hoysala Empire,empire,null,,pol:hoysala_empire,pol:hoysala_empire,,,pol:hoysala_empire
+in-248,Hoysala architecture,architecture,null,,pol:hoysala_empire,pol:hoysala_empire,,,pol:hoysala_empire
+in-249,Chennakeshava Temple,building,null,,pol:hoysala_empire,pol:hoysala_empire,,,pol:hoysala_empire
+in-253,Motupalli,place,null,,pol:kakatiya_dynasty,pol:kakatiya_dynasty,,,pol:kakatiya_dynasty
+in-317,Malik Kafur's invasion of the Pandya kingdom,event,null,,pol:pandya,pol:pandya,,,pol:pandya

@@ -232,7 +232,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Naqada culture (the usual dates; newer radiocarbon work starts it near 3800 BCE) / its expansion (Naqada IIC–D) | c. 4000 – 3100 BCE / c. 3450 – 3325 BCE | the Ministry of Antiquities; Stevenson 2016 (`eg-028`) |
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
-| black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
+| black-topped pottery common / rare by (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
 | the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
 | Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
 | Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
@@ -285,6 +285,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
 | funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
 | the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
+| Ramesseum papyri, copying / burial / excavation | about a century, possibly as long as c. 1860 – 1650 BCE / c. 1700 BCE / 1895–1896 | Parkinson §3.6.2.3 dates the burial approximately. Miniaci discusses the longer span as a possibility and documents the excavation season (`eg-930`). |
 | Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
 | the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
 | the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
@@ -314,6 +315,8 @@ Every year before 664 BCE takes `c.`. The list spells the names its own way; the
 that turns on them says that the order is disputed. (2) Many now make Takelot II a king of the Theban line beside the 22nd Dynasty, not one of its kings.
 (3) The rulers and seat of the 23rd Dynasty are disputed. (4) Piye's campaign in Egypt is c. 727 BCE on the house's figures (`eg-488`, `eg-489`).
 (5) The Assyrian sack of Thebes is c. 663 BCE; 664 and 661 are also printed.
+
+The Banishment Stela (`eg-470`) opens on day 29 of the third month of summer in Year 25, possibly of Smendes. The year of the oracle is lost. For the proposed attribution to Amenemnisu, UCL gives 1044/43 to 1040/39 BCE. The house dates use c. 1043 – 1039 BCE and the Metropolitan Museum gives c. 1044 – 1040 BCE. The Louvre leaves the reign open and dates the discovery to February 1860. See Ritner no. 28 and Louvre E 7822.
 
 ## The 26th Dynasty to the Ptolemies, king by king
 
@@ -372,6 +375,12 @@ Roman section runs from 30 BCE to 395 CE); the joint rules are from Livius's pag
 **Settled: 641 and 642 are both right, for different events.** Alexandria capitulated by the treaty of November 641 (`eg-571`, `rm-765`, `rm-766`);
 the Roman army left, and the Arabs took possession, in September 642 (`gr-802`, `wh-335`, `wh-463`). A card says which it means. The burning of the
 Library by the Arabs is a tale of the 13th century, not believed today.
+
+### Benben and the Pyramid Texts
+
+The range c. 2375 – 2181 BCE on `eg-713` spans the reign of Unas through the end of the 6th Dynasty. The years c. 2345 – 2184 BCE on `eg-127` describe uninterrupted use from the end of Unas’s reign through Pepi II. Spell 600 is attested for Merenre and Pepi II. The glossary identifies the latter witness using Hays’s chronology, c. 2278 – 2184 BCE. The Metropolitan Museum gives c. 2246 – 2152 BCE for the same reign. Neither dates the origin of the cult. Iufaa’s pyramidion belongs to the much later 26th Dynasty.
+
+See Hays, *The Organization of the Pyramid Texts*, chronology and PT 600, and the Metropolitan Museum’s *List of Rulers of Ancient Egypt and Nubia* and object 21.2.66, linked on `eg-713`.
 
 ## Chronology pins
 
@@ -878,7 +887,6 @@ eg-657: 280; 452; 453
 eg-658: 395; 451; 619; 629; 641; 642
 eg-659: 639; 641; 642
 eg-660: 1505
-eg-661: 2350; 535; 537
 eg-662: 3300
 eg-663: 2494; 2345
 eg-664: 2112; 2063
@@ -909,7 +917,7 @@ eg-702: 1279; 1213
 eg-704: 1800
 eg-709: 1427; 1400
 eg-711: 2375; 2181
-eg-713: 2375; 2181
+eg-713: 2375; 2181; 2278; 2184; 2246; 2152
 eg-714: 2375; 2181
 eg-716: 716; 702
 eg-719: 2375; 2345
@@ -1017,7 +1025,7 @@ eg-837: 664; 525
 eg-838: 1347; 1332
 eg-839: 1850
 eg-840: 2667; 2648; 1327
-eg-841: 2890; 2686
+eg-841: 1350
 eg-842: 2686; 2160; 1850; 1650
 eg-843: 3764; 3537; 3000
 eg-844: 3482; 3102; 1400
@@ -1096,7 +1104,7 @@ eg-924: 2686; 2613
 eg-925: 1985; 1773
 eg-926: 3000
 eg-927: 200 CE
-eg-930: 1700
+eg-930: 1700; 1895; 1896
 eg-931: 3000; 2686
 eg-934: 2445; 2421
 eg-936: 2613; 2589

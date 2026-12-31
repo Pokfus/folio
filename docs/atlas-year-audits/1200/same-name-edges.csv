@@ -1,0 +1,2237 @@
+focal,fid,name,start,end,qid,seshat
+2212,1467,Alodia,347,601,Q449639,
+2212,2212,Alodia,602,1501,Q449639,sd_alodia
+2212,7723,Alodia,1502,1506,Q449639,sd_alodia
+3153,2067,Yenisei Kyrgyz,555,681,Q83142,
+3153,2585,Yenisei Kyrgyz,682,691,Q83142,
+3153,2624,Yenisei Kyrgyz,692,762,Q83142,
+3153,2974,Yenisei Kyrgyz,793,839,Q83142,
+3153,3129,Yenisei Kyrgyz,840,849,Q83142,
+3153,3153,Yenisei Kyrgyz,850,1205,Q83142,
+3153,5274,Yenisei Kyrgyz,1206,1209,Q83142,
+3153,5370,Yenisei Kyrgyz,1210,1215,Q83142,
+3153,5430,Yenisei Kyrgyz,1216,1219,Q83142,
+3750,1371,Tamna,263,681,Q28057,
+3750,3750,Tamna,936,1271,Q28057,
+3750,5844,Tamna,1272,1278,Q28057,
+3755,3755,Icelandic Commonwealth,936,1259,Q62389,is_icelandic_commonwealth
+3755,5803,Icelandic Commonwealth,1260,1271,Q62389,is_icelandic_commonwealth
+3879,3171,Later Mayan City-States,850,869,Q28567,
+3879,3273,Later Mayan City-States,870,959,Q28567,gt_tikal_terminal_classic
+3879,3879,Later Mayan City-States,960,1259,Q28567,gt_tikal_early_postclassic
+3879,5791,Later Mayan City-States,1260,1428,Q28567,
+3879,7091,Later Mayan City-States,1429,1430,Q28567,
+3879,7119,Later Mayan City-States,1431,1439,Q28567,
+3879,7167,Later Mayan City-States,1440,1449,Q28567,
+3879,7202,Later Mayan City-States,1450,1525,Q28567,
+3879,7970,Later Mayan City-States,1526,1528,Q28567,
+3879,7988,Later Mayan City-States,1529,1533,Q28567,
+3879,8042,Later Mayan City-States,1534,1539,Q28567,
+3879,8055,Later Mayan City-States,1540,1546,Q28567,
+4218,3222,Giudicato of Gallura,866,1014,Q2723760,
+4218,4179,Giudicato of Gallura,1015,1017,Q2723760,
+4218,4218,Giudicato of Gallura,1018,1205,Q2723760,
+4218,5329,Giudicato of Gallura,1206,1209,Q2723760,
+4257,2973,Viking settlements,793,799,Q12567,no_viking_settlements
+4257,3000,Viking settlements,800,805,Q12567,no_viking_settlements
+4257,3012,Viking settlements,806,813,Q12567,no_viking_settlements
+4257,3041,Viking settlements,814,824,Q12567,no_viking_settlements
+4257,3069,Viking settlements,825,839,Q12567,no_viking_settlements
+4257,3128,Viking settlements,840,849,Q12567,no_viking_settlements
+4257,3138,Viking settlements,850,859,Q12567,no_viking_settlements
+4257,3217,Viking settlements,860,865,Q12567,no_viking_settlements
+4257,3247,Viking settlements,866,869,Q12567,no_viking_settlements
+4257,3262,Viking settlements,870,874,Q12567,no_viking_settlements
+4257,3315,Viking settlements,875,875,Q12567,no_viking_settlements
+4257,3330,Viking settlements,876,877,Q12567,no_viking_settlements
+4257,3362,Viking settlements,878,879,Q12567,no_viking_settlements
+4257,3370,Viking settlements,880,881,Q12567,no_viking_settlements
+4257,3393,Viking settlements,882,885,Q12567,no_viking_settlements
+4257,3420,Viking settlements,886,891,Q12567,no_viking_settlements
+4257,3469,Viking settlements,892,910,Q12567,no_viking_settlements
+4257,3626,Viking settlements,911,921,Q12567,no_viking_settlements
+4257,3666,Viking settlements,922,925,Q12567,no_viking_settlements
+4257,3736,Viking settlements,926,935,Q12567,no_viking_settlements
+4257,3753,Viking settlements,936,946,Q12567,no_viking_settlements
+4257,3802,Viking settlements,947,979,Q12567,no_viking_settlements
+4257,4002,Viking settlements,980,999,Q12567,no_viking_settlements
+4257,4095,Viking settlements,1000,1002,Q12567,no_viking_settlements
+4257,4103,Viking settlements,1003,1017,Q12567,
+4257,4232,Viking settlements,1018,1027,Q12567,
+4257,4257,Viking settlements,1028,1325,Q12567,
+4257,6250,Viking settlements,1326,1332,Q12567,
+4287,2569,Sunda Kingdom,674,723,Q1469742,
+4287,2708,Sunda Kingdom,724,731,Q1469742,
+4287,2717,Sunda Kingdom,732,740,Q1469742,
+4287,2753,Sunda Kingdom,741,824,Q1469742,
+4287,3076,Sunda Kingdom,825,895,Q1469742,
+4287,3507,Sunda Kingdom,896,1027,Q1469742,
+4287,4287,Sunda Kingdom,1028,1293,Q1469742,
+4287,6024,Sunda Kingdom,1294,1474,Q1469742,
+4287,7460,Sunda Kingdom,1475,1481,Q1469742,
+4287,7530,Sunda Kingdom,1482,1518,Q1469742,
+4287,7878,Sunda Kingdom,1519,1528,Q1469742,
+4287,8001,Sunda Kingdom,1529,1571,Q1469742,
+4287,8321,Sunda Kingdom,1572,1578,Q1469742,
+4376,3399,Kievan Rus',882,883,Q1108445,ua_kievan_rus
+4376,3415,Kievan Rus',884,885,Q1108445,ua_kievan_rus
+4376,3425,Kievan Rus',886,886,Q1108445,ua_kievan_rus
+4376,3438,Kievan Rus',887,895,Q1108445,ua_kievan_rus
+4376,3510,Kievan Rus',896,899,Q1108445,ua_kievan_rus
+4376,3593,Kievan Rus',900,921,Q1108445,ua_kievan_rus
+4376,3656,Kievan Rus',922,969,Q1108445,ua_kievan_rus
+4376,3957,Kievan Rus',970,979,Q1108445,ua_kievan_rus
+4376,4007,Kievan Rus',980,989,Q1108445,ua_kievan_rus
+4376,4034,Kievan Rus',990,1017,Q1108445,ua_kievan_rus
+4376,4220,Kievan Rus',1018,1027,Q1108445,ua_kievan_rus
+4376,4270,Kievan Rus',1028,1033,Q1108445,ua_kievan_rus
+4376,4310,Kievan Rus',1034,1039,Q1108445,ua_kievan_rus
+4376,4376,Kievan Rus',1040,1235,Q1108445,ua_kievan_rus
+4376,5572,Kievan Rus',1236,1240,Q1108445,ua_kievan_rus
+4399,3669,Early Balinese Kingdoms,922,1009,Q12491027,
+4399,4399,Early Balinese Kingdoms,1046,1235,Q12491027,
+4399,5947,Early Balinese Kingdoms,1285,1332,Q12491027,
+4399,6319,Early Balinese Kingdoms,1333,1343,Q12491027,
+4497,3812,Kingdom of Dali,947,969,Q26472,cn_dali_k
+4497,3931,Kingdom of Dali,970,1055,Q26472,cn_dali_k
+4497,4497,Kingdom of Dali,1056,1249,Q26472,cn_dali_k
+4497,5709,Kingdom of Dali,1250,1259,Q26472,cn_dali_k
+4512,4011,Kingdom of Sweden,980,999,Q34,sv_swedish_k_1
+4512,4092,Kingdom of Sweden,1000,1002,Q34,sv_swedish_k_1
+4512,4099,Kingdom of Sweden,1003,1014,Q34,sv_swedish_k_1
+4512,4182,Kingdom of Sweden,1015,1027,Q34,sv_swedish_k_1
+4512,4263,Kingdom of Sweden,1028,1039,Q34,sv_swedish_k_1
+4512,4354,Kingdom of Sweden,1040,1045,Q34,sv_swedish_k_1
+4512,4417,Kingdom of Sweden,1046,1055,Q34,sv_swedish_k_1
+4512,4512,Kingdom of Sweden,1056,1205,Q34,sv_swedish_k_1
+4512,5283,Kingdom of Sweden,1206,1209,Q34,sv_swedish_k_1
+4512,5371,Kingdom of Sweden,1210,1219,Q34,sv_swedish_k_1
+4512,5457,Kingdom of Sweden,1220,1249,Q34,sv_swedish_k_1
+4512,5706,Kingdom of Sweden,1250,1284,Q34,sv_swedish_k_1
+4512,5953,Kingdom of Sweden,1285,1293,Q34,sv_swedish_k_1
+4512,5984,Kingdom of Sweden,1294,1313,Q34,sv_swedish_k_1
+4512,6165,Kingdom of Sweden,1314,1325,Q34,sv_swedish_k_1
+4512,6237,Kingdom of Sweden,1326,1332,Q34,sv_swedish_k_1
+4512,6301,Kingdom of Sweden,1333,1343,Q34,sv_swedish_k_1
+4512,6376,Kingdom of Sweden,1344,1374,Q34,sv_swedish_k_1
+4512,6582,Kingdom of Sweden,1375,1401,Q34,sv_swedish_k_1
+4512,7705,Kingdom of Sweden,1502,1520,Q34,
+4512,7957,Kingdom of Sweden,1526,1563,Q34,sv_swedish_k_2
+4512,8275,Kingdom of Sweden,1564,1571,Q34,sv_swedish_k_2
+4512,8297,Kingdom of Sweden,1572,1587,Q34,sv_swedish_k_2
+4512,8416,Kingdom of Sweden,1588,1594,Q34,sv_swedish_k_2
+4512,8482,Kingdom of Sweden,1595,1611,Q34,sv_swedish_k_2
+4512,12204,Kingdom of Sweden,1905,1907,Q34,
+4512,12244,Kingdom of Sweden,1908,1935,Q34,sv_sweden_k_modern
+4512,12712,Kingdom of Sweden,1936,1944,Q34,sv_sweden_k_modern
+4512,12935,Kingdom of Sweden,1945,2023,Q34,sv_sweden_k_modern
+4512,13745,Kingdom of Sweden,2024,2024,Q34,sv_sweden_k_modern
+4599,4599,Kingdom of Polonnaruwa,1072,1249,Q3167772,sl_polonnaruva
+4599,5712,Kingdom of Polonnaruwa,1250,1259,Q3167772,sl_polonnaruva
+4600,3235,Giudicato of Arborea,866,1014,Q1241847,
+4600,4198,Giudicato of Arborea,1015,1017,Q1241847,
+4600,4241,Giudicato of Arborea,1018,1065,Q1241847,
+4600,4541,Giudicato of Arborea,1066,1071,Q1241847,
+4600,4600,Giudicato of Arborea,1072,1325,Q1241847,
+4600,6233,Giudicato of Arborea,1326,1343,Q1241847,
+4600,6409,Giudicato of Arborea,1344,1374,Q1241847,
+4600,6592,Giudicato of Arborea,1375,1414,Q1241847,
+4600,6956,Giudicato of Arborea,1415,1421,Q1241847,
+4606,4500,Principality of Pereyaslavl,1056,1071,Q1261908,
+4606,4606,Principality of Pereyaslavl,1072,1235,Q1261908,
+4606,5610,Principality of Pereyaslavl,1236,1240,Q1261908,
+4612,2574,Volga Bulgaria,674,681,Q185488,
+4612,2607,Volga Bulgaria,682,1071,Q185488,
+4612,4612,Volga Bulgaria,1072,1226,Q185488,
+4612,5525,Volga Bulgaria,1227,1235,Q185488,
+4619,4619,Empire of Kanem,1072,1374,Q1139762,td_kanem
+4619,6621,Empire of Kanem,1375,1384,Q1139762,td_kanem
+4627,4627,Norse Greenland,1072,1271,Q582948,
+4627,6493,Norse Greenland,1363,1374,Q582948,
+4627,6633,Norse Greenland,1375,1384,Q582948,
+4635,3225,Giudicato of Logudoro,866,1014,Q1761381,
+4635,4171,Giudicato of Logudoro,1015,1017,Q1761381,
+4635,4214,Giudicato of Logudoro,1018,1065,Q1761381,
+4635,4635,Giudicato of Logudoro,1072,1249,Q1761381,
+4635,5751,Giudicato of Logudoro,1250,1259,Q1761381,
+4699,4481,Principality of Chernigov,1056,1071,Q1322662,
+4699,4620,Principality of Chernigov,1072,1093,Q1322662,
+4699,4699,Principality of Chernigov,1094,1235,Q1322662,
+4699,5587,Principality of Chernigov,1236,1240,Q1322662,
+4733,3573,Kingdom of Alba,900,959,Q1991742,gb_alba_k
+4733,3865,Kingdom of Alba,960,979,Q1991742,gb_alba_k
+4733,3986,Kingdom of Alba,980,1033,Q1991742,gb_alba_k
+4733,4300,Kingdom of Alba,1034,1071,Q1991742,gb_alba_k
+4733,4618,Kingdom of Alba,1072,1093,Q1991742,gb_alba_k
+4733,4697,Kingdom of Alba,1094,1098,Q1991742,gb_alba_k
+4733,4733,Kingdom of Alba,1099,1235,Q1991742,gb_alba_k
+4733,5584,Kingdom of Alba,1236,1271,Q1991742,gb_alba_k
+4733,5842,Kingdom of Alba,1272,1284,Q1991742,gb_alba_k
+4733,5937,Kingdom of Alba,1285,1293,Q1991742,gb_alba_k
+4757,1738,Brythons,439,440,Q849967,gb_brythonic_k
+4757,1748,Brythons,441,450,Q849967,gb_brythonic_k
+4757,1788,Brythons,451,451,Q849967,gb_brythonic_k
+4757,1798,Brythons,452,454,Q849967,gb_brythonic_k
+4757,1807,Brythons,455,461,Q849967,gb_brythonic_k
+4757,1840,Brythons,462,468,Q849967,gb_brythonic_k
+4757,1854,Brythons,469,479,Q849967,gb_brythonic_k
+4757,1891,Brythons,480,522,Q849967,gb_brythonic_k
+4757,1969,Brythons,523,533,Q849967,gb_brythonic_k
+4757,1976,Brythons,534,539,Q849967,gb_brythonic_k
+4757,2037,Brythons,540,554,Q849967,gb_brythonic_k
+4757,2087,Brythons,555,568,Q849967,gb_brythonic_k
+4757,2133,Brythons,569,576,Q849967,gb_brythonic_k
+4757,2149,Brythons,577,586,Q849967,gb_brythonic_k
+4757,2162,Brythons,587,591,Q849967,gb_brythonic_k
+4757,2186,Brythons,592,611,Q849967,gb_brythonic_k
+4757,2232,Brythons,612,616,Q849967,gb_brythonic_k
+4757,2274,Brythons,617,625,Q849967,gb_brythonic_k
+4757,2293,Brythons,626,632,Q849967,gb_brythonic_k
+4757,2352,Brythons,633,633,Q849967,gb_brythonic_k
+4757,2388,Brythons,634,637,Q849967,gb_brythonic_k
+4757,2402,Brythons,638,643,Q849967,gb_brythonic_k
+4757,2447,Brythons,644,859,Q849967,gb_brythonic_k
+4757,3178,Brythons,860,869,Q849967,gb_brythonic_k
+4757,3272,Brythons,870,874,Q849967,gb_brythonic_k
+4757,3292,Brythons,875,877,Q849967,gb_brythonic_k
+4757,3350,Brythons,878,935,Q849967,gb_brythonic_k
+4757,3772,Brythons,936,946,Q849967,gb_brythonic_k
+4757,3819,Brythons,947,959,Q849967,gb_brythonic_k
+4757,3880,Brythons,960,979,Q849967,gb_brythonic_k
+4757,3981,Brythons,980,1039,Q849967,gb_brythonic_k
+4757,4341,Brythons,1040,1065,Q849967,gb_brythonic_k
+4757,4554,Brythons,1066,1084,Q849967,gb_brythonic_k
+4757,4654,Brythons,1085,1098,Q849967,gb_brythonic_k
+4757,4757,Brythons,1099,1226,Q849967,gb_brythonic_k
+4757,5527,Brythons,1227,1235,Q849967,gb_brythonic_k
+4762,4722,Principality of Ryazan,1094,1098,Q269109,
+4762,4762,Principality of Ryazan,1099,1226,Q269109,ru_ryazan_principality
+4762,5507,Principality of Ryazan,1227,1235,Q269109,ru_ryazan_principality
+4762,5630,Principality of Ryazan,1236,1240,Q269109,ru_ryazan_principality
+4776,4776,Principality of Koknese,1111,1205,Q2502248,
+4776,5339,Principality of Koknese,1206,1209,Q2502248,
+4777,4777,Principality of Drutsk,1111,1240,Q2596884,
+4777,5641,Principality of Drutsk,1241,1249,Q2596884,
+4782,3836,Chaulukya Dynasty,947,959,Q18211496,in_chaulukya_dyn
+4782,3889,Chaulukya Dynasty,960,1110,Q18211496,in_chaulukya_dyn
+4782,4782,Chaulukya Dynasty,1111,1201,Q18211496,in_chaulukya_dyn
+4782,5234,Chaulukya Dynasty,1202,1209,Q18211496,in_chaulukya_dyn
+4782,5353,Chaulukya Dynasty,1210,1235,Q18211496,in_chaulukya_dyn
+4782,5577,Chaulukya Dynasty,1236,1240,Q18211496,in_chaulukya_dyn
+4782,5642,Chaulukya Dynasty,1241,1249,Q18211496,in_chaulukya_dyn
+4787,4787,Principality of Jersika,1111,1205,Q1687929,
+4787,5324,Principality of Jersika,1206,1209,Q1687929,
+4787,5351,Principality of Jersika,1210,1215,Q1687929,
+4791,2066,Classic Veracruz Culture,555,704,Q2379418,
+4791,2655,Classic Veracruz Culture,705,1110,Q2379418,
+4791,4791,Classic Veracruz Culture,1111,1226,Q2379418,
+4791,5515,Classic Veracruz Culture,1227,1235,Q2379418,
+4803,1468,Makuria,347,568,Q829356,
+4803,2140,Makuria,569,622,Q829356,sd_makuria_k_1
+4803,2286,Makuria,623,655,Q829356,sd_makuria_k_2
+4803,2506,Makuria,656,681,Q829356,sd_makuria_k_2
+4803,2592,Makuria,682,691,Q829356,sd_makuria_k_2
+4803,2628,Makuria,692,849,Q829356,sd_makuria_k_2
+4803,3144,Makuria,850,1110,Q829356,sd_makuria_k_3
+4803,4803,Makuria,1111,1278,Q829356,
+4803,6003,Makuria,1294,1406,Q829356,
+4803,6896,Makuria,1407,1414,Q829356,
+4836,4473,Principality of Rostov-Suzdal,1056,1071,Q83546,
+4836,4616,Principality of Rostov-Suzdal,1072,1093,Q83546,
+4836,4700,Principality of Rostov-Suzdal,1094,1125,Q83546,
+4836,4836,Principality of Rostov-Suzdal,1126,1226,Q83546,
+4836,5537,Principality of Rostov-Suzdal,1227,1235,Q83546,
+4836,5597,Principality of Rostov-Suzdal,1236,1240,Q83546,
+4853,4255,Southern Song,1028,1039,Q7462,
+4853,4359,Southern Song,1040,1055,Q7462,
+4853,4518,Southern Song,1056,1138,Q7462,
+4853,4853,Southern Song,1139,1240,Q7462,cn_southern_song_dyn
+4853,5684,Southern Song,1241,1249,Q7462,cn_southern_song_dyn
+4853,5692,Southern Song,1250,1259,Q7462,cn_southern_song_dyn
+4853,5811,Southern Song,1260,1271,Q7462,cn_southern_song_dyn
+4853,5855,Southern Song,1272,1278,Q7462,cn_southern_song_dyn
+4856,4041,Western Xia,990,1033,Q7427,
+4856,4314,Western Xia,1034,1039,Q7427,cn_xixia
+4856,4353,Western Xia,1040,1125,Q7427,cn_xixia
+4856,4808,Western Xia,1126,1138,Q7427,cn_xixia
+4856,4856,Western Xia,1139,1205,Q7427,cn_xixia
+4856,5282,Western Xia,1206,1215,Q7427,cn_xixia
+4856,5421,Western Xia,1216,1219,Q7427,cn_xixia
+4856,5458,Western Xia,1220,1226,Q7427,cn_xixia
+4858,4858,Kingdom of Navarre,1139,1201,Q200262,
+4858,5244,Kingdom of Navarre,1202,1284,Q200262,
+4858,6295,Kingdom of Navarre,1333,1362,Q200262,
+4858,6542,Kingdom of Navarre,1363,1374,Q200262,
+4858,6587,Kingdom of Navarre,1375,1421,Q200262,
+4858,7025,Kingdom of Navarre,1422,1428,Q200262,
+4860,2571,Srivijaya,674,681,Q234197,
+4860,2584,Srivijaya,682,691,Q234197,
+4860,2622,Srivijaya,692,717,Q234197,
+4860,2679,Srivijaya,718,859,Q234197,
+4860,3198,Srivijaya,860,1138,Q234197,id_srivijaya_emp
+4860,4860,Srivijaya,1139,1201,Q234197,id_srivijaya_emp
+4860,5246,Srivijaya,1202,1284,Q234197,
+4860,5957,Srivijaya,1285,1293,Q234197,
+4864,4821,Great Jin,1126,1138,Q5066,cn_later_great_jin
+4864,4864,Great Jin,1139,1205,Q5066,cn_later_great_jin
+4864,5298,Great Jin,1206,1215,Q5066,cn_later_great_jin
+4864,5438,Great Jin,1216,1226,Q5066,cn_later_great_jin
+4864,5524,Great Jin,1227,1235,Q5066,cn_later_great_jin
+4875,4875,(Allegiance of Southern Song to Great Jin),1139,1205,Q7462,cn_southern_song_dyn;cn_later_great_jin
+4875,5306,(Allegiance of Southern Song to Great Jin),1206,1215,Q7462,cn_southern_song_dyn;cn_later_great_jin
+4875,5395,(Allegiance of Southern Song to Great Jin),1216,1226,Q7462,cn_southern_song_dyn;cn_later_great_jin
+4875,5529,(Allegiance of Southern Song to Great Jin),1227,1235,Q7462,cn_southern_song_dyn;cn_later_great_jin
+4878,3079,Shirvan,825,839,Q638064,
+4878,3238,Shirvan,866,885,Q638064,
+4878,3426,Shirvan,886,946,Q638064,
+4878,3796,Shirvan,947,979,Q638064,
+4878,4006,Shirvan,980,1009,Q638064,
+4878,4155,Shirvan,1010,1027,Q638064,
+4878,4282,Shirvan,1028,1033,Q638064,
+4878,4297,Shirvan,1034,1045,Q638064,
+4878,4434,Shirvan,1046,1071,Q638064,
+4878,4621,Shirvan,1072,1084,Q638064,
+4878,4840,Shirvan,1126,1138,Q638064,
+4878,4878,Shirvan,1139,1226,Q638064,
+4878,5531,Shirvan,1227,1235,Q638064,
+4878,6342,Shirvan,1344,1384,Q638064,
+4878,6965,Shirvan,1415,1533,Q638064,
+4878,8024,Shirvan,1534,1539,Q638064,
+4880,3174,Tibetans,850,859,Q187985,
+4880,3181,Tibetans,860,865,Q187985,
+4880,3228,Tibetans,866,874,Q187985,
+4880,3293,Tibetans,875,959,Q187985,
+4880,3877,Tibetans,960,1009,Q187985,
+4880,4160,Tibetans,1010,1055,Q187985,
+4880,4470,Tibetans,1056,1138,Q187985,
+4880,4880,Tibetans,1139,1235,Q187985,
+4880,5580,Tibetans,1236,1240,Q187985,
+4880,5655,Tibetans,1241,1249,Q187985,
+4880,5732,Tibetans,1250,1259,Q187985,
+4882,4386,Takrur,1040,1055,Q2272880,
+4882,4467,Takrur,1056,1138,Q2272880,
+4882,4882,Takrur,1139,1226,Q2272880,
+4882,5538,Takrur,1227,1235,Q2272880,
+4883,4828,(Vassalage of Western Xia to Great Jin),1126,1138,Q7427,cn_xixia;cn_later_great_jin
+4883,4883,(Vassalage of Western Xia to Great Jin),1139,1205,Q7427,cn_xixia;cn_later_great_jin
+4883,5319,(Vassalage of Western Xia to Great Jin),1206,1215,Q7427,cn_xixia;cn_later_great_jin
+4883,5392,(Vassalage of Western Xia to Great Jin),1216,1219,Q7427,cn_xixia;cn_later_great_jin
+4883,5493,(Vassalage of Western Xia to Great Jin),1220,1226,Q7427,cn_xixia;cn_later_great_jin
+4887,4825,(Allegiance of Goryeo to Great Jin),1126,1138,Q28208,kr_goryeo_k;cn_later_great_jin
+4887,4887,(Allegiance of Goryeo to Great Jin),1139,1205,Q28208,kr_goryeo_k;cn_later_great_jin
+4887,5317,(Allegiance of Goryeo to Great Jin),1206,1215,Q28208,kr_goryeo_k;cn_later_great_jin
+4887,5389,(Allegiance of Goryeo to Great Jin),1216,1226,Q28208,kr_goryeo_k;cn_later_great_jin
+4887,5541,(Allegiance of Goryeo to Great Jin),1227,1235,Q28208,kr_goryeo_k;cn_later_great_jin
+4896,3807,Zagwe dynasty,947,1138,Q140446,
+4896,4896,Zagwe dynasty,1139,1259,Q140446,et_zagwe
+4896,5766,Zagwe dynasty,1260,1271,Q140446,et_zagwe
+4897,4897,Sultanate of Kedah,1139,1293,Q1317579,
+4897,6038,Sultanate of Kedah,1294,1374,Q1317579,
+4897,6649,Sultanate of Kedah,1375,1458,Q1317579,
+4897,7319,Sultanate of Kedah,1459,1511,Q1317579,
+4897,7780,Sultanate of Kedah,1512,1571,Q1317579,
+4897,8348,Sultanate of Kedah,1572,1587,Q1317579,
+4897,8449,Sultanate of Kedah,1588,1690,Q1317579,
+4897,9332,Sultanate of Kedah,1691,1799,Q1317579,
+4897,10535,Sultanate of Kedah,1800,1821,Q1317579,
+4897,11383,Sultanate of Kedah,1842,1894,Q1317579,
+4897,12134,Sultanate of Kedah,1895,1907,Q1317579,
+4897,12256,Sultanate of Kedah,1908,1910,Q1317579,
+4902,4423,Kediri Kingdom,1046,1055,Q756895,
+4902,4444,Kediri Kingdom,1056,1138,Q756895,id_kediri_k
+4902,4902,Kediri Kingdom,1139,1219,Q756895,id_kediri_k
+4902,5477,Kediri Kingdom,1220,1226,Q756895,id_kediri_k
+4903,3697,Goryeo,922,935,Q28208,
+4903,3787,Goryeo,936,1138,Q28208,kr_goryeo_k
+4903,4903,Goryeo,1139,1215,Q28208,kr_goryeo_k
+4903,5406,Goryeo,1216,1226,Q28208,kr_goryeo_k
+4903,5552,Goryeo,1227,1259,Q28208,kr_goryeo_k
+4903,6521,Goryeo,1363,1374,Q28208,
+4903,6660,Goryeo,1375,1384,Q28208,
+4903,6709,Goryeo,1385,1394,Q28208,
+4909,4886,Kingdom of Sicily,1139,1146,Q188586,it_sicily_k_1
+4909,4909,Kingdom of Sicily,1147,1201,Q188586,it_sicily_k_1
+4909,5207,Kingdom of Sicily,1202,1259,Q188586,it_sicily_k_2
+4909,5776,Kingdom of Sicily,1260,1271,Q188586,it_sicily_k_2
+4909,5843,Kingdom of Sicily,1272,1278,Q188586,it_sicily_k_2
+4909,5888,Kingdom of Sicily,1279,1284,Q188586,it_sicily_k_2
+4909,6102,Kingdom of Sicily,1305,1374,Q188586,
+4909,6643,Kingdom of Sicily,1375,1384,Q188586,
+4931,2781,Kimek-Kipchak confederation,750,792,Q2477776,
+4931,2986,Kimek-Kipchak confederation,793,849,Q2477776,
+4931,3157,Kimek-Kipchak confederation,850,879,Q2477776,
+4931,3381,Kimek-Kipchak confederation,880,895,Q2477776,kz_kimek_conf
+4931,3484,Kimek-Kipchak confederation,896,969,Q2477776,kz_kimek_conf
+4931,3943,Kimek-Kipchak confederation,970,989,Q2477776,kz_kimek_conf
+4931,4050,Kimek-Kipchak confederation,990,999,Q2477776,kz_kimek_conf
+4931,4077,Kimek-Kipchak confederation,1000,1045,Q2477776,kz_kimek_conf
+4931,4418,Kimek-Kipchak confederation,1046,1055,Q2477776,kz_kimek_conf
+4931,4456,Kimek-Kipchak confederation,1056,1065,Q2477776,kz_kimek_conf
+4931,4573,Kimek-Kipchak confederation,1066,1071,Q2477776,kz_kimek_conf
+4931,4631,Kimek-Kipchak confederation,1072,1084,Q2477776,kz_kimek_conf
+4931,4689,Kimek-Kipchak confederation,1085,1093,Q2477776,kz_kimek_conf
+4931,4693,Kimek-Kipchak confederation,1094,1138,Q2477776,kz_kimek_conf
+4931,4892,Kimek-Kipchak confederation,1139,1146,Q2477776,kz_kimek_conf
+4931,4931,Kimek-Kipchak confederation,1147,1209,Q2477776,kz_kimek_conf
+4931,5355,Kimek-Kipchak confederation,1210,1215,Q2477776,kz_kimek_conf
+4931,5417,Kimek-Kipchak confederation,1216,1219,Q2477776,kz_kimek_conf
+4931,5489,Kimek-Kipchak confederation,1220,1226,Q2477776,kz_kimek_conf
+4931,5548,Kimek-Kipchak confederation,1227,1235,Q2477776,kz_kimek_conf
+4936,2821,Papal States,755,756,Q170174,it_st_peter_rep_1
+4936,2832,Papal States,757,762,Q170174,it_st_peter_rep_1
+4936,2848,Papal States,763,774,Q170174,it_st_peter_rep_1
+4936,2901,Papal States,775,777,Q170174,it_st_peter_rep_1
+4936,2921,Papal States,778,782,Q170174,it_st_peter_rep_1
+4936,2942,Papal States,783,787,Q170174,it_st_peter_rep_1
+4936,2955,Papal States,788,792,Q170174,it_st_peter_rep_1
+4936,2970,Papal States,793,805,Q170174,it_st_peter_rep_1
+4936,3018,Papal States,806,849,Q170174,it_st_peter_rep_1
+4936,3145,Papal States,850,879,Q170174,it_st_peter_rep_1
+4936,3374,Papal States,880,881,Q170174,it_st_peter_rep_1
+4936,3397,Papal States,882,887,Q170174,it_st_peter_rep_1
+4936,3465,Papal States,888,899,Q170174,it_st_peter_rep_1
+4936,3590,Papal States,900,910,Q170174,it_st_peter_rep_1
+4936,3616,Papal States,911,921,Q170174,it_st_peter_rep_2
+4936,3676,Papal States,922,935,Q170174,it_st_peter_rep_2
+4936,3760,Papal States,936,960,Q170174,it_st_peter_rep_2
+4936,3905,Papal States,961,969,Q170174,it_st_peter_rep_2
+4936,3961,Papal States,970,989,Q170174,it_st_peter_rep_2
+4936,4025,Papal States,990,1033,Q170174,it_st_peter_rep_2
+4936,4313,Papal States,1034,1045,Q170174,it_st_peter_rep_2
+4936,4416,Papal States,1046,1055,Q170174,it_st_peter_rep_2
+4936,4511,Papal States,1056,1065,Q170174,it_st_peter_rep_2
+4936,4534,Papal States,1066,1084,Q170174,it_st_peter_rep_2
+4936,4640,Papal States,1085,1146,Q170174,it_st_peter_rep_2
+4936,4936,Papal States,1147,1201,Q170174,it_st_peter_rep_2
+4936,5238,Papal States,1202,1259,Q170174,it_papal_state_1
+4936,5806,Papal States,1260,1271,Q170174,it_papal_state_1
+4936,5873,Papal States,1272,1278,Q170174,it_papal_state_1
+4936,5903,Papal States,1279,1284,Q170174,it_papal_state_1
+4936,5954,Papal States,1285,1313,Q170174,it_papal_state_1
+4936,6162,Papal States,1314,1462,Q170174,it_papal_state_2
+4936,7365,Papal States,1463,1486,Q170174,it_papal_state_2
+4936,7557,Papal States,1487,1506,Q170174,it_papal_state_2
+4936,7758,Papal States,1507,1528,Q170174,it_papal_state_2
+4936,7974,Papal States,1529,1555,Q170174,it_papal_state_3
+4936,8234,Papal States,1556,1599,Q170174,it_papal_state_3
+4936,8522,Papal States,1600,1652,Q170174,it_papal_state_3
+4936,9002,Papal States,1653,1708,Q170174,it_papal_state_4
+4936,9505,Papal States,1709,1733,Q170174,it_papal_state_4
+4936,9684,Papal States,1734,1740,Q170174,it_papal_state_4
+4936,9779,Papal States,1741,1747,Q170174,it_papal_state_4
+4936,9833,Papal States,1748,1796,Q170174,it_papal_state_4
+4936,10467,Papal States,1797,1798,Q170174,it_papal_state_4
+4936,10529,Papal States,1800,1802,Q170174,it_papal_state_4
+4936,10599,Papal States,1803,1805,Q170174,it_papal_state_4
+4936,10672,Papal States,1806,1806,Q170174,it_papal_state_4
+4936,10707,Papal States,1807,1810,Q170174,it_papal_state_4
+4936,10906,Papal States,1814,1814,Q170174,
+4936,10952,Papal States,1815,1847,Q170174,
+4936,11433,Papal States,1848,1848,Q170174,
+4936,11475,Papal States,1849,1858,Q170174,
+4936,11639,Papal States,1859,1859,Q170174,
+4936,11656,Papal States,1860,1860,Q170174,
+4936,11681,Papal States,1861,1869,Q170174,
+4936,11839,Papal States,1870,1870,Q170174,
+4963,4122,Lohara Dynasty,1003,1045,Q1315339,in_lohara_dyn
+4963,4422,Lohara Dynasty,1046,1055,Q1315339,in_lohara_dyn
+4963,4443,Lohara Dynasty,1056,1065,Q1315339,in_lohara_dyn
+4963,4582,Lohara Dynasty,1066,1146,Q1315339,in_lohara_dyn
+4963,4923,Lohara Dynasty,1147,1151,Q1315339,in_lohara_dyn
+4963,4963,Lohara Dynasty,1152,1201,Q1315339,in_lohara_dyn
+4963,5222,Lohara Dynasty,1202,1205,Q1315339,in_lohara_dyn
+4963,5336,Lohara Dynasty,1206,1215,Q1315339,in_lohara_dyn
+4963,5407,Lohara Dynasty,1216,1219,Q1315339,in_lohara_dyn
+4963,5478,Lohara Dynasty,1220,1226,Q1315339,in_lohara_dyn
+4963,5553,Lohara Dynasty,1227,1235,Q1315339,in_lohara_dyn
+4963,5564,Lohara Dynasty,1236,1249,Q1315339,in_lohara_dyn
+4963,5747,Lohara Dynasty,1250,1259,Q1315339,in_lohara_dyn
+4970,4162,Republic of Genoa,1010,1033,Q174306,
+4970,4292,Republic of Genoa,1034,1039,Q174306,
+4970,4385,Republic of Genoa,1040,1098,Q174306,
+4970,4741,Republic of Genoa,1099,1146,Q174306,it_genoa_rep_1
+4970,4905,Republic of Genoa,1147,1151,Q174306,it_genoa_rep_1
+4970,4970,Republic of Genoa,1152,1201,Q174306,it_genoa_rep_1
+4970,5204,Republic of Genoa,1202,1249,Q174306,it_genoa_rep_1
+4970,5735,Republic of Genoa,1250,1259,Q174306,it_genoa_rep_1
+4970,5778,Republic of Genoa,1260,1271,Q174306,it_genoa_rep_1
+4970,5847,Republic of Genoa,1272,1284,Q174306,it_genoa_rep_1
+4970,5935,Republic of Genoa,1285,1304,Q174306,it_genoa_rep_2
+4970,6108,Republic of Genoa,1305,1313,Q174306,it_genoa_rep_2
+4970,6133,Republic of Genoa,1314,1351,Q174306,it_genoa_rep_2
+4970,6449,Republic of Genoa,1352,1362,Q174306,it_genoa_rep_2
+4970,6492,Republic of Genoa,1363,1374,Q174306,it_genoa_rep_2
+4970,6634,Republic of Genoa,1375,1384,Q174306,it_genoa_rep_2
+4970,6734,Republic of Genoa,1385,1394,Q174306,it_genoa_rep_2
+4970,6758,Republic of Genoa,1395,1401,Q174306,it_genoa_rep_2
+4970,6822,Republic of Genoa,1402,1414,Q174306,it_genoa_rep_2
+4970,6961,Republic of Genoa,1415,1421,Q174306,it_genoa_rep_2
+4970,6995,Republic of Genoa,1422,1439,Q174306,it_genoa_rep_2
+4970,7151,Republic of Genoa,1440,1449,Q174306,it_genoa_rep_2
+4970,7256,Republic of Genoa,1450,1452,Q174306,it_genoa_rep_2
+4970,7270,Republic of Genoa,1453,1525,Q174306,it_genoa_rep_2
+4970,7940,Republic of Genoa,1526,1528,Q174306,it_genoa_rep_2
+4970,7993,Republic of Genoa,1529,1539,Q174306,it_genoa_rep_3
+4970,8092,Republic of Genoa,1540,1546,Q174306,it_genoa_rep_3
+4970,8126,Republic of Genoa,1547,1563,Q174306,it_genoa_rep_3
+4970,8241,Republic of Genoa,1564,1631,Q174306,it_genoa_rep_3
+4970,8763,Republic of Genoa,1632,1641,Q174306,it_genoa_rep_3
+4970,8879,Republic of Genoa,1642,1644,Q174306,it_genoa_rep_3
+4970,8924,Republic of Genoa,1645,1708,Q174306,it_genoa_rep_3
+4970,9479,Republic of Genoa,1709,1733,Q174306,it_genoa_rep_3
+4970,9708,Republic of Genoa,1734,1737,Q174306,it_genoa_rep_3
+4970,9737,Republic of Genoa,1738,1740,Q174306,it_genoa_rep_3
+4970,9760,Republic of Genoa,1741,1747,Q174306,it_genoa_rep_3
+4970,9850,Republic of Genoa,1748,1793,Q174306,it_genoa_rep_3
+4970,10371,Republic of Genoa,1794,1795,Q174306,it_genoa_rep_3
+4972,3882,Chandela Kingdom,960,1084,Q2039087,in_chandela_k
+4972,4674,Chandela Kingdom,1085,1151,Q2039087,in_chandela_k
+4972,4972,Chandela Kingdom,1152,1201,Q2039087,in_chandela_k
+4972,5208,Chandela Kingdom,1202,1209,Q2039087,in_chandela_k
+4972,5347,Chandela Kingdom,1210,1215,Q2039087,in_chandela_k
+4972,5393,Chandela Kingdom,1216,1226,Q2039087,in_chandela_k
+4972,5540,Chandela Kingdom,1227,1235,Q2039087,in_chandela_k
+4972,5583,Chandela Kingdom,1236,1293,Q2039087,in_chandela_k
+4972,6025,Chandela Kingdom,1294,1304,Q2039087,in_chandela_k
+4972,6106,Chandela Kingdom,1305,1313,Q2039087,in_chandela_k
+4973,4466,Almoravid Dynasty,1056,1065,Q75613,ma_almoravid_dyn
+4973,4563,Almoravid Dynasty,1066,1071,Q75613,ma_almoravid_dyn
+4973,4622,Almoravid Dynasty,1072,1084,Q75613,ma_almoravid_dyn
+4973,4673,Almoravid Dynasty,1085,1093,Q75613,ma_almoravid_dyn
+4973,4704,Almoravid Dynasty,1094,1098,Q75613,ma_almoravid_dyn
+4973,4736,Almoravid Dynasty,1099,1110,Q75613,ma_almoravid_dyn
+4973,4767,Almoravid Dynasty,1111,1125,Q75613,ma_almoravid_dyn
+4973,4829,Almoravid Dynasty,1126,1138,Q75613,ma_almoravid_dyn
+4973,4884,Almoravid Dynasty,1139,1151,Q75613,ma_almoravid_dyn
+4973,4973,Almoravid Dynasty,1152,1201,Q75613,
+4973,5209,Almoravid Dynasty,1202,1205,Q75613,
+4986,4813,Kara-Khitans,1126,1138,Q862304,
+4986,4871,Kara-Khitans,1139,1146,Q862304,tm_kara_khitai_khanate
+4986,4953,Kara-Khitans,1147,1151,Q862304,tm_kara_khitai_khanate
+4986,4986,Kara-Khitans,1152,1201,Q862304,tm_kara_khitai_khanate
+4986,5263,Kara-Khitans,1202,1205,Q862304,tm_kara_khitai_khanate
+4986,5301,Kara-Khitans,1206,1209,Q862304,tm_kara_khitai_khanate
+4986,5388,Kara-Khitans,1210,1215,Q862304,tm_kara_khitai_khanate
+4986,5441,Kara-Khitans,1216,1219,Q862304,tm_kara_khitai_khanate
+4996,4508,Eastern Ganga Kingdom,1056,1151,Q250515,in_ganga_k
+4996,4996,Eastern Ganga Kingdom,1152,1259,Q250515,in_ganga_k
+4996,5805,Eastern Ganga Kingdom,1260,1293,Q250515,in_ganga_k
+4996,5986,Eastern Ganga Kingdom,1294,1313,Q250515,in_ganga_k
+4996,6164,Eastern Ganga Kingdom,1314,1325,Q250515,in_ganga_k
+4996,6236,Eastern Ganga Kingdom,1326,1343,Q250515,in_ganga_k
+4996,6374,Eastern Ganga Kingdom,1344,1351,Q250515,in_ganga_k
+5000,4057,County of Champagne,990,1002,Q546266,fr_capetian_k_1
+5000,4100,County of Champagne,1003,1027,Q546266,fr_capetian_k_1
+5000,4351,County of Champagne,1040,1055,Q546266,fr_capetian_k_1
+5000,4504,County of Champagne,1056,1065,Q546266,fr_capetian_k_1
+5000,4726,County of Champagne,1094,1125,Q546266,fr_capetian_k_1
+5000,5000,County of Champagne,1152,1205,Q546266,fr_capetian_k_2
+5000,5285,County of Champagne,1206,1215,Q546266,fr_capetian_k_2
+5000,5424,County of Champagne,1216,1259,Q546266,fr_capetian_k_2
+5000,5798,County of Champagne,1260,1278,Q546266,fr_capetian_k_2
+5000,5907,County of Champagne,1279,1284,Q546266,fr_capetian_k_2
+5007,5007,Puebloans - Aztec Regional System,1152,1293,Q478805,us_aztec_puebloan
+5007,5971,Puebloans - Aztec Regional System,1294,1304,Q478805,us_aztec_puebloan
+5013,4595,Uyunid Emirate,1072,1168,Q1448688,
+5013,5013,Uyunid Emirate,1169,1226,Q1448688,
+5013,5514,Uyunid Emirate,1227,1235,Q1448688,
+5018,4593,Sena Dynasty,1072,1098,Q2428714,
+5018,4763,Sena Dynasty,1099,1110,Q2428714,bd_sena_dyn
+5018,4796,Sena Dynasty,1111,1138,Q2428714,bd_sena_dyn
+5018,4851,Sena Dynasty,1139,1146,Q2428714,bd_sena_dyn
+5018,4944,Sena Dynasty,1147,1151,Q2428714,bd_sena_dyn
+5018,5008,Sena Dynasty,1152,1168,Q2428714,bd_sena_dyn
+5018,5018,Sena Dynasty,1169,1226,Q2428714,bd_sena_dyn
+5018,5502,Sena Dynasty,1227,1235,Q2428714,bd_sena_dyn
+5035,1734,(Brythonic Kingdoms),439,440,Q849967,gb_brythonic_k
+5035,1762,(Brythonic Kingdoms),441,450,Q849967,gb_brythonic_k
+5035,1783,(Brythonic Kingdoms),451,451,Q849967,gb_brythonic_k
+5035,1800,(Brythonic Kingdoms),452,454,Q849967,gb_brythonic_k
+5035,1818,(Brythonic Kingdoms),455,461,Q849967,gb_brythonic_k
+5035,1837,(Brythonic Kingdoms),462,468,Q849967,gb_brythonic_k
+5035,1847,(Brythonic Kingdoms),469,479,Q849967,gb_brythonic_k
+5035,1883,(Brythonic Kingdoms),480,522,Q849967,gb_brythonic_k
+5035,1957,(Brythonic Kingdoms),523,533,Q849967,gb_brythonic_k
+5035,2003,(Brythonic Kingdoms),534,539,Q849967,gb_brythonic_k
+5035,2017,(Brythonic Kingdoms),540,554,Q849967,gb_brythonic_k
+5035,2069,(Brythonic Kingdoms),555,568,Q849967,gb_brythonic_k
+5035,2141,(Brythonic Kingdoms),569,576,Q849967,gb_brythonic_k
+5035,2151,(Brythonic Kingdoms),577,586,Q849967,gb_brythonic_k
+5035,2178,(Brythonic Kingdoms),587,591,Q849967,gb_brythonic_k
+5035,2197,(Brythonic Kingdoms),592,601,Q849967,gb_brythonic_k
+5035,2211,(Brythonic Kingdoms),602,611,Q849967,gb_brythonic_k
+5035,2240,(Brythonic Kingdoms),612,616,Q849967,gb_brythonic_k
+5035,2254,(Brythonic Kingdoms),617,625,Q849967,gb_brythonic_k
+5035,2295,(Brythonic Kingdoms),626,627,Q849967,gb_brythonic_k
+5035,2325,(Brythonic Kingdoms),628,632,Q849967,gb_brythonic_k
+5035,2371,(Brythonic Kingdoms),633,633,Q849967,gb_brythonic_k
+5035,2389,(Brythonic Kingdoms),634,637,Q849967,gb_brythonic_k
+5035,2426,(Brythonic Kingdoms),638,643,Q849967,gb_brythonic_k
+5035,2464,(Brythonic Kingdoms),644,646,Q849967,gb_brythonic_k
+5035,2473,(Brythonic Kingdoms),647,655,Q849967,gb_brythonic_k
+5035,2511,(Brythonic Kingdoms),656,660,Q849967,gb_brythonic_k
+5035,2528,(Brythonic Kingdoms),661,704,Q849967,gb_brythonic_k
+5035,2651,(Brythonic Kingdoms),705,709,Q849967,gb_brythonic_k
+5035,2669,(Brythonic Kingdoms),710,740,Q849967,gb_brythonic_k
+5035,2739,(Brythonic Kingdoms),741,749,Q849967,gb_brythonic_k
+5035,2765,(Brythonic Kingdoms),750,754,Q849967,gb_brythonic_k
+5035,2820,(Brythonic Kingdoms),755,787,Q849967,gb_brythonic_k
+5035,2954,(Brythonic Kingdoms),788,805,Q849967,gb_brythonic_k
+5035,3016,(Brythonic Kingdoms),806,829,Q849967,gb_brythonic_k
+5035,3098,(Brythonic Kingdoms),830,839,Q849967,gb_brythonic_k
+5035,3123,(Brythonic Kingdoms),840,859,Q849967,gb_brythonic_k
+5035,3208,(Brythonic Kingdoms),860,865,Q849967,gb_brythonic_k
+5035,3255,(Brythonic Kingdoms),866,869,Q849967,gb_brythonic_k
+5035,3266,(Brythonic Kingdoms),870,874,Q849967,gb_brythonic_k
+5035,3307,(Brythonic Kingdoms),875,877,Q849967,gb_brythonic_k
+5035,3354,(Brythonic Kingdoms),878,883,Q849967,gb_brythonic_k
+5035,3407,(Brythonic Kingdoms),884,897,Q849967,gb_brythonic_k
+5035,3528,(Brythonic Kingdoms),898,898,Q849967,gb_brythonic_k
+5035,3551,(Brythonic Kingdoms),899,899,Q849967,gb_brythonic_k
+5035,3589,(Brythonic Kingdoms),900,910,Q849967,gb_brythonic_k
+5035,3612,(Brythonic Kingdoms),911,921,Q849967,gb_brythonic_k
+5035,3674,(Brythonic Kingdoms),922,925,Q849967,gb_brythonic_k
+5035,3727,(Brythonic Kingdoms),926,935,Q849967,gb_brythonic_k
+5035,3758,(Brythonic Kingdoms),936,946,Q849967,gb_brythonic_k
+5035,3799,(Brythonic Kingdoms),947,959,Q849967,gb_brythonic_k
+5035,3860,(Brythonic Kingdoms),960,979,Q849967,gb_brythonic_k
+5035,3988,(Brythonic Kingdoms),980,1039,Q849967,gb_brythonic_k
+5035,4346,(Brythonic Kingdoms),1040,1045,Q849967,gb_brythonic_k
+5035,4397,(Brythonic Kingdoms),1046,1055,Q849967,gb_brythonic_k
+5035,4502,(Brythonic Kingdoms),1056,1065,Q849967,gb_brythonic_k
+5035,4544,(Brythonic Kingdoms),1066,1071,Q849967,gb_brythonic_k
+5035,4603,(Brythonic Kingdoms),1072,1084,Q849967,gb_brythonic_k
+5035,4665,(Brythonic Kingdoms),1085,1098,Q849967,gb_brythonic_k
+5035,4747,(Brythonic Kingdoms),1099,1168,Q849967,gb_brythonic_k
+5035,5035,(Brythonic Kingdoms),1169,1209,Q849967,gb_brythonic_k
+5035,5380,(Brythonic Kingdoms),1210,1215,Q849967,gb_brythonic_k
+5035,5443,(Brythonic Kingdoms),1216,1235,Q849967,gb_brythonic_k
+5035,5609,(Brythonic Kingdoms),1236,1278,Q849967,gb_brythonic_k
+5035,5900,(Brythonic Kingdoms),1279,1284,Q849967,gb_brythonic_k
+5040,4024,County of Blôis,990,1027,Q19336869,fr_capetian_k_1
+5040,4288,County of Blôis,1028,1033,Q19336869,fr_capetian_k_1
+5040,4293,County of Blôis,1034,1045,Q19336869,fr_capetian_k_1
+5040,4440,County of Blôis,1046,1055,Q19336869,fr_capetian_k_1
+5040,4468,County of Blôis,1056,1065,Q19336869,fr_capetian_k_1
+5040,4572,County of Blôis,1066,1084,Q19336869,fr_capetian_k_1
+5040,4672,County of Blôis,1085,1110,Q19336869,fr_capetian_k_1
+5040,4768,County of Blôis,1111,1125,Q19336869,fr_capetian_k_1
+5040,4831,County of Blôis,1126,1146,Q19336869,fr_capetian_k_1
+5040,4906,County of Blôis,1147,1151,Q19336869,fr_capetian_k_1
+5040,4971,County of Blôis,1152,1168,Q19336869,fr_capetian_k_2
+5040,5040,County of Blôis,1169,1205,Q19336869,fr_capetian_k_2
+5040,5312,County of Blôis,1206,1219,Q19336869,fr_capetian_k_2
+5040,5490,County of Blôis,1220,1249,Q19336869,fr_capetian_k_2
+5040,5734,County of Blôis,1250,1293,Q19336869,fr_capetian_k_2
+5040,6021,County of Blôis,1294,1332,Q19336869,fr_capetian_k_2
+5040,6257,County of Blôis,1333,1362,Q19336869,fr_valois_k_1
+5040,6491,County of Blôis,1363,1394,Q19336869,fr_valois_k_1
+5040,6761,County of Blôis,1395,1401,Q19336869,fr_valois_k_1
+5043,4159,County of Nevers,1010,1017,Q2070440,fr_capetian_k_1
+5043,4210,County of Nevers,1018,1027,Q2070440,fr_capetian_k_1
+5043,4275,County of Nevers,1028,1033,Q2070440,fr_capetian_k_1
+5043,4301,County of Nevers,1034,1055,Q2070440,fr_capetian_k_1
+5043,4474,County of Nevers,1056,1138,Q2070440,fr_capetian_k_1
+5043,4879,County of Nevers,1139,1151,Q2070440,fr_capetian_k_1
+5043,4979,County of Nevers,1152,1168,Q2070440,fr_capetian_k_2
+5043,5043,County of Nevers,1169,1205,Q2070440,fr_capetian_k_2
+5043,5308,County of Nevers,1206,1219,Q2070440,fr_capetian_k_2
+5043,5498,County of Nevers,1220,1249,Q2070440,fr_capetian_k_2
+5043,5725,County of Nevers,1250,1271,Q2070440,fr_capetian_k_2
+5043,5943,County of Nevers,1285,1325,Q2070440,fr_capetian_k_2
+5043,6906,County of Nevers,1407,1414,Q2070440,fr_valois_k_1
+5043,6969,County of Nevers,1415,1421,Q2070440,fr_valois_k_1
+5043,7005,County of Nevers,1422,1430,Q2070440,fr_valois_k_1
+5043,7108,County of Nevers,1431,1439,Q2070440,fr_valois_k_1
+5043,7157,County of Nevers,1440,1452,Q2070440,fr_valois_k_1
+5043,7259,County of Nevers,1453,1481,Q2070440,fr_valois_k_2
+5043,7526,County of Nevers,1482,1518,Q2070440,fr_valois_k_2
+5043,7873,County of Nevers,1519,1520,Q2070440,fr_valois_k_2
+5048,5048,Mahdids,1169,1235,Q1884830,
+5048,5559,Mahdids,1236,1259,Q1884830,
+5048,5760,Mahdids,1260,1474,Q1884830,
+5048,7445,Mahdids,1475,1501,Q1884830,
+5048,7713,Mahdids,1502,1506,Q1884830,
+5049,2027,Kingdom of Gwynedd,540,591,Q816814,gb_brythonic_k
+5049,2201,Kingdom of Gwynedd,592,625,Q816814,gb_brythonic_k
+5049,2305,Kingdom of Gwynedd,626,632,Q816814,gb_brythonic_k
+5049,2365,Kingdom of Gwynedd,633,655,Q816814,gb_brythonic_k
+5049,2497,Kingdom of Gwynedd,656,660,Q816814,gb_brythonic_k
+5049,2515,Kingdom of Gwynedd,661,704,Q816814,gb_brythonic_k
+5049,2653,Kingdom of Gwynedd,705,859,Q816814,gb_brythonic_k
+5049,3197,Kingdom of Gwynedd,860,865,Q816814,gb_brythonic_k
+5049,3245,Kingdom of Gwynedd,866,869,Q816814,gb_brythonic_k
+5049,3260,Kingdom of Gwynedd,870,874,Q816814,gb_brythonic_k
+5049,3317,Kingdom of Gwynedd,875,877,Q816814,gb_brythonic_k
+5049,3365,Kingdom of Gwynedd,878,921,Q816814,gb_brythonic_k
+5049,3849,Kingdom of Gwynedd,960,1039,Q816814,gb_brythonic_k
+5049,4367,Kingdom of Gwynedd,1040,1045,Q816814,gb_brythonic_k
+5049,4425,Kingdom of Gwynedd,1046,1055,Q816814,gb_brythonic_k
+5049,4446,Kingdom of Gwynedd,1056,1065,Q816814,gb_brythonic_k
+5049,4581,Kingdom of Gwynedd,1066,1084,Q816814,gb_brythonic_k
+5049,4685,Kingdom of Gwynedd,1085,1093,Q816814,gb_brythonic_k
+5049,4730,Kingdom of Gwynedd,1099,1168,Q816814,gb_brythonic_k
+5049,5049,Kingdom of Gwynedd,1169,1209,Q816814,gb_brythonic_k
+5049,5361,Kingdom of Gwynedd,1210,1215,Q816814,gb_brythonic_k
+5049,5409,Kingdom of Gwynedd,1216,1235,Q816814,gb_brythonic_k
+5049,5561,Kingdom of Gwynedd,1236,1278,Q816814,gb_brythonic_k
+5049,5878,Kingdom of Gwynedd,1279,1284,Q816814,gb_brythonic_k
+5050,5050,Kingdom of Powys Wenwynwyn,1169,1205,Q2670639,gb_brythonic_k
+5050,5338,Kingdom of Powys Wenwynwyn,1206,1209,Q2670639,gb_brythonic_k
+5053,5053,Kingdom of Powys Fadog,1169,1209,Q2564694,gb_brythonic_k
+5053,5358,Kingdom of Powys Fadog,1210,1215,Q2564694,gb_brythonic_k
+5066,3159,Chola Empire,850,885,Q6806806,in_chola_emp
+5066,3432,Chola Empire,886,897,Q6806806,in_chola_emp
+5066,3539,Chola Empire,898,899,Q6806806,in_chola_emp
+5066,3566,Chola Empire,900,921,Q6806806,in_chola_emp
+5066,3694,Chola Empire,922,935,Q6806806,in_chola_emp
+5066,3783,Chola Empire,936,946,Q6806806,in_chola_emp
+5066,3838,Chola Empire,947,959,Q6806806,in_chola_emp
+5066,3887,Chola Empire,960,969,Q6806806,in_chola_emp
+5066,3944,Chola Empire,970,999,Q6806806,in_chola_emp
+5066,4085,Chola Empire,1000,1009,Q6806806,in_chola_emp
+5066,4134,Chola Empire,1010,1017,Q6806806,in_chola_emp
+5066,4236,Chola Empire,1018,1027,Q6806806,in_chola_emp
+5066,4249,Chola Empire,1028,1033,Q6806806,in_chola_emp
+5066,4321,Chola Empire,1034,1039,Q6806806,in_chola_emp
+5066,4340,Chola Empire,1040,1055,Q6806806,in_chola_emp
+5066,4488,Chola Empire,1056,1093,Q6806806,in_chola_emp
+5066,4716,Chola Empire,1094,1098,Q6806806,in_chola_emp
+5066,4758,Chola Empire,1099,1110,Q6806806,in_chola_emp
+5066,4801,Chola Empire,1111,1125,Q6806806,in_chola_emp
+5066,4819,Chola Empire,1126,1138,Q6806806,in_chola_emp
+5066,4868,Chola Empire,1139,1151,Q6806806,in_chola_emp
+5066,4983,Chola Empire,1152,1176,Q6806806,in_chola_emp
+5066,5066,Chola Empire,1177,1215,Q6806806,in_chola_emp
+5066,5435,Chola Empire,1216,1235,Q6806806,in_chola_emp
+5066,5602,Chola Empire,1236,1240,Q6806806,in_chola_emp
+5066,5668,Chola Empire,1241,1249,Q6806806,in_chola_emp
+5066,5720,Chola Empire,1250,1259,Q6806806,in_chola_emp
+5067,5067,Duchy of Opole,1177,1201,Q661980,pl_piast_dyn_2
+5067,5260,Duchy of Opole,1202,1205,Q661980,pl_piast_dyn_2
+5067,5296,Duchy of Opole,1206,1209,Q661980,pl_piast_dyn_2
+5067,5385,Duchy of Opole,1210,1215,Q661980,pl_piast_dyn_2
+5067,5439,Duchy of Opole,1216,1235,Q661980,pl_piast_dyn_2
+5067,5600,Duchy of Opole,1236,1240,Q661980,pl_piast_dyn_2
+5067,5667,Duchy of Opole,1241,1249,Q661980,pl_piast_dyn_2
+5067,5719,Duchy of Opole,1250,1271,Q661980,pl_piast_dyn_2
+5067,5854,Duchy of Opole,1272,1284,Q661980,pl_piast_dyn_2
+5067,5945,Duchy of Opole,1285,1293,Q661980,pl_piast_dyn_2
+5067,6004,Duchy of Opole,1294,1304,Q661980,pl_piast_dyn_2
+5070,5070,Kingdom of Mann,1177,1259,Q459188,
+5070,5787,Kingdom of Mann,1260,1271,Q459188,
+5106,2644,Republic of Venice,705,859,Q4948,
+5106,3216,Republic of Venice,860,874,Q4948,
+5106,3313,Republic of Venice,875,875,Q4948,
+5106,3332,Republic of Venice,876,877,Q4948,
+5106,3361,Republic of Venice,878,879,Q4948,
+5106,3369,Republic of Venice,880,886,Q4948,
+5106,3442,Republic of Venice,887,921,Q4948,
+5106,3665,Republic of Venice,922,935,Q4948,
+5106,3754,Republic of Venice,936,960,Q4948,
+5106,3902,Republic of Venice,961,999,Q4948,
+5106,4081,Republic of Venice,1000,1033,Q4948,
+5106,4299,Republic of Venice,1034,1039,Q4948,
+5106,4393,Republic of Venice,1040,1146,Q4948,
+5106,4912,Republic of Venice,1147,1151,Q4948,
+5106,4978,Republic of Venice,1152,1168,Q4948,
+5106,5045,Republic of Venice,1169,1187,Q4948,
+5106,5106,Republic of Venice,1188,1205,Q4948,
+5106,5303,Republic of Venice,1206,1209,Q4948,it_venetian_rep_3
+5106,5342,Republic of Venice,1210,1240,Q4948,it_venetian_rep_3
+5106,5663,Republic of Venice,1241,1249,Q4948,it_venetian_rep_3
+5106,5729,Republic of Venice,1250,1259,Q4948,it_venetian_rep_3
+5106,5786,Republic of Venice,1260,1278,Q4948,it_venetian_rep_3
+5106,5892,Republic of Venice,1279,1284,Q4948,it_venetian_rep_3
+5106,5938,Republic of Venice,1285,1304,Q4948,it_venetian_rep_3
+5106,6118,Republic of Venice,1305,1313,Q4948,it_venetian_rep_3
+5106,6126,Republic of Venice,1314,1325,Q4948,it_venetian_rep_3
+5106,6220,Republic of Venice,1326,1332,Q4948,it_venetian_rep_3
+5106,6271,Republic of Venice,1333,1343,Q4948,it_venetian_rep_3
+5106,6345,Republic of Venice,1344,1362,Q4948,it_venetian_rep_3
+5106,6483,Republic of Venice,1363,1374,Q4948,it_venetian_rep_3
+5106,6625,Republic of Venice,1375,1384,Q4948,it_venetian_rep_3
+5106,6721,Republic of Venice,1385,1394,Q4948,it_venetian_rep_3
+5106,6772,Republic of Venice,1395,1401,Q4948,it_venetian_rep_3
+5106,6836,Republic of Venice,1402,1406,Q4948,it_venetian_rep_3
+5106,6900,Republic of Venice,1407,1414,Q4948,it_venetian_rep_3
+5106,6966,Republic of Venice,1415,1421,Q4948,it_venetian_rep_3
+5106,7000,Republic of Venice,1422,1428,Q4948,it_venetian_rep_3
+5106,7059,Republic of Venice,1429,1439,Q4948,it_venetian_rep_3
+5106,7162,Republic of Venice,1440,1449,Q4948,it_venetian_rep_3
+5106,7249,Republic of Venice,1450,1452,Q4948,it_venetian_rep_3
+5106,7265,Republic of Venice,1453,1458,Q4948,it_venetian_rep_3
+5106,7324,Republic of Venice,1459,1462,Q4948,it_venetian_rep_3
+5106,7394,Republic of Venice,1463,1474,Q4948,it_venetian_rep_3
+5106,7475,Republic of Venice,1475,1481,Q4948,it_venetian_rep_3
+5106,7522,Republic of Venice,1482,1486,Q4948,it_venetian_rep_3
+5106,7583,Republic of Venice,1487,1491,Q4948,it_venetian_rep_3
+5106,7630,Republic of Venice,1492,1501,Q4948,it_venetian_rep_3
+5106,7724,Republic of Venice,1502,1506,Q4948,it_venetian_rep_3
+5106,7742,Republic of Venice,1507,1511,Q4948,it_venetian_rep_3
+5106,7796,Republic of Venice,1512,1525,Q4948,it_venetian_rep_3
+5106,7946,Republic of Venice,1526,1563,Q4948,it_venetian_rep_3
+5106,8250,Republic of Venice,1564,1571,Q4948,it_venetian_rep_4
+5106,8328,Republic of Venice,1572,1578,Q4948,it_venetian_rep_4
+5106,8368,Republic of Venice,1579,1599,Q4948,it_venetian_rep_4
+5106,8507,Republic of Venice,1600,1644,Q4948,it_venetian_rep_4
+5106,8920,Republic of Venice,1645,1647,Q4948,it_venetian_rep_4
+5106,8955,Republic of Venice,1648,1672,Q4948,it_venetian_rep_4
+5106,9159,Republic of Venice,1673,1686,Q4948,it_venetian_rep_4
+5106,9292,Republic of Venice,1687,1690,Q4948,it_venetian_rep_4
+5106,9341,Republic of Venice,1691,1695,Q4948,it_venetian_rep_4
+5106,9357,Republic of Venice,1696,1699,Q4948,it_venetian_rep_4
+5106,9390,Republic of Venice,1700,1708,Q4948,it_venetian_rep_4
+5106,9486,Republic of Venice,1709,1717,Q4948,it_venetian_rep_4
+5106,9586,Republic of Venice,1718,1733,Q4948,it_venetian_rep_4
+5106,9706,Republic of Venice,1734,1737,Q4948,it_venetian_rep_4
+5106,9731,Republic of Venice,1738,1740,Q4948,it_venetian_rep_4
+5106,9757,Republic of Venice,1741,1747,Q4948,it_venetian_rep_4
+5106,9861,Republic of Venice,1748,1771,Q4948,it_venetian_rep_4
+5106,10092,Republic of Venice,1772,1795,Q4948,it_venetian_rep_4
+5106,10400,Republic of Venice,1796,1796,Q4948,it_venetian_rep_4
+5107,3155,Pagan Kingdom,850,859,Q888574,
+5107,3193,Pagan Kingdom,860,959,Q888574,
+5107,3892,Pagan Kingdom,960,1045,Q888574,
+5107,4436,Pagan Kingdom,1046,1055,Q888574,mm_bagan
+5107,4482,Pagan Kingdom,1056,1065,Q888574,mm_bagan
+5107,4560,Pagan Kingdom,1066,1187,Q888574,mm_bagan
+5107,5107,Pagan Kingdom,1188,1284,Q888574,mm_bagan
+5107,5939,Pagan Kingdom,1285,1293,Q888574,mm_bagan
+5109,4913,Kingdom of Portugal,1147,1151,Q45670,pt_portugal_k
+5109,4980,Kingdom of Portugal,1152,1168,Q45670,pt_portugal_k
+5109,5042,Kingdom of Portugal,1169,1176,Q45670,pt_portugal_k
+5109,5101,Kingdom of Portugal,1177,1187,Q45670,pt_portugal_k
+5109,5109,Kingdom of Portugal,1188,1201,Q45670,pt_portugal_k
+5109,5214,Kingdom of Portugal,1202,1215,Q45670,pt_portugal_k
+5109,5399,Kingdom of Portugal,1216,1219,Q45670,pt_portugal_k
+5109,5497,Kingdom of Portugal,1220,1226,Q45670,pt_portugal_k
+5109,5536,Kingdom of Portugal,1227,1235,Q45670,pt_portugal_k
+5109,5598,Kingdom of Portugal,1236,1240,Q45670,pt_portugal_k
+5109,5659,Kingdom of Portugal,1241,1249,Q45670,pt_portugal_k
+5109,5724,Kingdom of Portugal,1250,1414,Q45670,pt_portugal_k
+5109,6968,Kingdom of Portugal,1415,1421,Q45670,pt_portugal_k
+5109,7006,Kingdom of Portugal,1422,1439,Q45670,pt_portugal_k
+5109,7158,Kingdom of Portugal,1440,1449,Q45670,pt_portugal_k
+5109,7246,Kingdom of Portugal,1450,1462,Q45670,pt_portugal_k
+5109,7391,Kingdom of Portugal,1463,1467,Q45670,pt_portugal_k
+5109,7441,Kingdom of Portugal,1468,1474,Q45670,pt_portugal_k
+5109,7469,Kingdom of Portugal,1475,1481,Q45670,pt_portugal_k
+5109,7527,Kingdom of Portugal,1482,1486,Q45670,pt_portugal_k
+5109,7588,Kingdom of Portugal,1487,1491,Q45670,pt_portugal_k
+5109,7635,Kingdom of Portugal,1492,1496,Q45670,pt_portugal_k
+5109,7644,Kingdom of Portugal,1497,1506,Q45670,pt_portuguese_emp_1
+5109,7738,Kingdom of Portugal,1507,1515,Q45670,pt_portuguese_emp_1
+5109,7843,Kingdom of Portugal,1516,1518,Q45670,pt_portuguese_emp_1
+5109,7874,Kingdom of Portugal,1519,1520,Q45670,pt_portuguese_emp_1
+5109,7910,Kingdom of Portugal,1521,1555,Q45670,pt_portuguese_emp_1
+5109,8206,Kingdom of Portugal,1556,1563,Q45670,pt_portuguese_emp_1
+5109,8253,Kingdom of Portugal,1564,1581,Q45670,pt_portuguese_emp_1
+5109,8862,Kingdom of Portugal,1640,1705,Q45670,pt_portuguese_emp_2
+5109,9461,Kingdom of Portugal,1706,1708,Q45670,pt_portuguese_emp_2
+5109,9489,Kingdom of Portugal,1709,1808,Q45670,pt_portuguese_emp_2
+5109,10760,Kingdom of Portugal,1809,1810,Q45670,pt_portuguese_emp_2
+5109,10800,Kingdom of Portugal,1811,1811,Q45670,pt_portuguese_emp_2
+5109,10874,Kingdom of Portugal,1812,1823,Q45670,pt_portuguese_emp_2
+5109,11121,Kingdom of Portugal,1824,1827,Q45670,pt_portuguese_emp_2
+5109,11177,Kingdom of Portugal,1828,1833,Q45670,
+5109,11249,Kingdom of Portugal,1834,1835,Q45670,
+5109,11273,Kingdom of Portugal,1836,1855,Q45670,
+5109,11573,Kingdom of Portugal,1856,1884,Q45670,
+5109,11994,Kingdom of Portugal,1885,1889,Q45670,
+5109,12057,Kingdom of Portugal,1890,1894,Q45670,
+5109,12122,Kingdom of Portugal,1895,1910,Q45670,
+5109,12275,Kingdom of Portugal,1911,1911,Q45670,
+5111,4082,County of Ampuria,1000,1002,Q1541699,
+5111,4119,County of Ampuria,1003,1027,Q1541699,
+5111,4279,County of Ampuria,1028,1039,Q1541699,
+5111,4389,County of Ampuria,1040,1125,Q1541699,
+5111,4838,County of Ampuria,1126,1168,Q1541699,
+5111,5041,County of Ampuria,1169,1176,Q1541699,
+5111,5102,County of Ampuria,1177,1187,Q1541699,
+5111,5111,County of Ampuria,1188,1235,Q1541699,
+5111,5593,County of Ampuria,1236,1278,Q1541699,
+5111,5894,County of Ampuria,1279,1343,Q1541699,
+5111,6351,County of Ampuria,1344,1394,Q1541699,
+5111,6838,County of Ampuria,1402,1406,Q1541699,
+5111,6904,County of Ampuria,1407,1414,Q1541699,
+5114,3010,Khmer Empire,800,805,Q201705,
+5114,3033,Khmer Empire,806,874,Q201705,kh_angkor_1
+5114,3298,Khmer Empire,875,1027,Q201705,kh_angkor_1
+5114,4285,Khmer Empire,1028,1055,Q201705,kh_angkor_1
+5114,4462,Khmer Empire,1056,1110,Q201705,kh_angkor_1
+5114,4765,Khmer Empire,1111,1187,Q201705,kh_angkor_2
+5114,5114,Khmer Empire,1188,1205,Q201705,kh_angkor_2
+5114,5316,Khmer Empire,1206,1219,Q201705,kh_angkor_2
+5114,5491,Khmer Empire,1220,1226,Q201705,kh_angkor_2
+5114,5542,Khmer Empire,1227,1240,Q201705,
+5114,5654,Khmer Empire,1241,1313,Q201705,
+5114,6128,Khmer Empire,1314,1351,Q201705,
+5114,6454,Khmer Empire,1352,1362,Q201705,
+5114,6501,Khmer Empire,1363,1374,Q201705,
+5114,6639,Khmer Empire,1375,1474,Q201705,
+5114,7462,Khmer Empire,1475,1539,Q201705,
+5114,8098,Khmer Empire,1540,1578,Q201705,
+5114,8371,Khmer Empire,1579,1587,Q201705,
+5114,8438,Khmer Empire,1588,1652,Q201705,
+5114,9021,Khmer Empire,1653,1690,Q201705,
+5114,9338,Khmer Empire,1691,1699,Q201705,
+5114,9392,Khmer Empire,1700,1701,Q201705,
+5114,9410,Khmer Empire,1702,1756,Q201705,
+5114,9947,Khmer Empire,1757,1795,Q201705,
+5114,10393,Khmer Empire,1796,1802,Q201705,
+5114,10572,Khmer Empire,1803,1858,Q201705,
+5114,11620,Khmer Empire,1859,1865,Q201705,
+5114,11767,Khmer Empire,1866,1867,Q201705,
+5116,3797,Ngô Dynasty,947,969,Q703919,
+5116,3959,Ngô Dynasty,970,979,Q703919,
+5116,3992,Ngô Dynasty,980,1055,Q703919,
+5116,4465,Ngô Dynasty,1056,1071,Q703919,
+5116,4623,Ngô Dynasty,1072,1187,Q703919,
+5116,5116,Ngô Dynasty,1188,1205,Q703919,
+5116,5318,Ngô Dynasty,1206,1219,Q703919,
+5116,5494,Ngô Dynasty,1220,1235,Q703919,
+5116,5582,Ngô Dynasty,1236,1240,Q703919,
+5116,5653,Ngô Dynasty,1241,1278,Q703919,
+5116,5891,Ngô Dynasty,1279,1293,Q703919,
+5116,6027,Ngô Dynasty,1294,1313,Q703919,
+5116,6131,Ngô Dynasty,1314,1362,Q703919,
+5116,6506,Ngô Dynasty,1363,1374,Q703919,
+5116,6636,Ngô Dynasty,1375,1384,Q703919,
+5116,6732,Ngô Dynasty,1385,1401,Q703919,
+5116,6825,Ngô Dynasty,1402,1406,Q703919,
+5118,3680,(Holy Roman Empire),922,925,Q12548,de_empire_1
+5118,3712,(Holy Roman Empire),926,935,Q12548,de_empire_1
+5118,3768,(Holy Roman Empire),936,946,Q12548,de_empire_1
+5118,3825,(Holy Roman Empire),947,959,Q12548,de_empire_1
+5118,3867,(Holy Roman Empire),960,960,Q12548,de_empire_1
+5118,3913,(Holy Roman Empire),961,961,Q12548,de_empire_1
+5118,3916,(Holy Roman Empire),962,969,Q12548,de_empire_1
+5118,3935,(Holy Roman Empire),970,979,Q12548,de_empire_1
+5118,3987,(Holy Roman Empire),980,989,Q12548,de_empire_1
+5118,4062,(Holy Roman Empire),990,1002,Q12548,de_empire_1
+5118,4123,(Holy Roman Empire),1003,1009,Q12548,de_empire_1
+5118,4147,(Holy Roman Empire),1010,1017,Q12548,de_empire_1
+5118,4221,(Holy Roman Empire),1018,1027,Q12548,de_empire_1
+5118,4267,(Holy Roman Empire),1028,1033,Q12548,de_empire_1
+5118,4308,(Holy Roman Empire),1034,1039,Q12548,de_empire_1
+5118,4378,(Holy Roman Empire),1040,1065,Q12548,de_empire_1
+5118,4578,(Holy Roman Empire),1066,1093,Q12548,de_empire_1
+5118,4690,(Holy Roman Empire),1094,1098,Q12548,de_empire_1
+5118,4729,(Holy Roman Empire),1099,1125,Q12548,de_empire_1
+5118,4846,(Holy Roman Empire),1126,1138,Q12548,de_empire_2
+5118,4890,(Holy Roman Empire),1139,1146,Q12548,de_empire_2
+5118,4926,(Holy Roman Empire),1147,1151,Q12548,de_empire_2
+5118,4965,(Holy Roman Empire),1152,1168,Q12548,de_empire_2
+5118,5060,(Holy Roman Empire),1169,1176,Q12548,de_empire_2
+5118,5087,(Holy Roman Empire),1177,1187,Q12548,de_empire_2
+5118,5118,(Holy Roman Empire),1188,1201,Q12548,de_empire_2
+5118,5225,(Holy Roman Empire),1202,1205,Q12548,de_empire_2
+5118,5321,(Holy Roman Empire),1206,1215,Q12548,de_empire_2
+5118,5412,(Holy Roman Empire),1216,1219,Q12548,de_empire_2
+5118,5481,(Holy Roman Empire),1220,1235,Q12548,de_empire_2
+5118,5575,(Holy Roman Empire),1236,1240,Q12548,de_empire_2
+5118,5650,(Holy Roman Empire),1241,1249,Q12548,de_empire_2
+5118,5743,(Holy Roman Empire),1250,1259,Q12548,de_empire_2
+5118,5769,(Holy Roman Empire),1260,1271,Q12548,de_empire_3
+5118,5828,(Holy Roman Empire),1272,1278,Q12548,de_empire_3
+5118,5880,(Holy Roman Empire),1279,1284,Q12548,de_empire_3
+5118,5932,(Holy Roman Empire),1285,1293,Q12548,de_empire_3
+5118,6034,(Holy Roman Empire),1294,1304,Q12548,de_empire_3
+5118,6099,(Holy Roman Empire),1305,1313,Q12548,de_empire_3
+5118,6139,(Holy Roman Empire),1314,1325,Q12548,de_empire_3
+5118,6199,(Holy Roman Empire),1326,1332,Q12548,de_empire_3
+5118,6289,(Holy Roman Empire),1333,1343,Q12548,de_empire_3
+5118,6367,(Holy Roman Empire),1344,1351,Q12548,de_empire_3
+5118,6479,(Holy Roman Empire),1352,1362,Q12548,de_empire_3
+5118,6509,(Holy Roman Empire),1363,1374,Q12548,de_empire_3
+5118,6646,(Holy Roman Empire),1375,1384,Q12548,de_empire_3
+5118,6703,(Holy Roman Empire),1385,1394,Q12548,de_empire_3
+5118,6748,(Holy Roman Empire),1395,1401,Q12548,de_empire_3
+5118,6816,(Holy Roman Empire),1402,1406,Q12548,de_empire_3
+5118,6917,(Holy Roman Empire),1407,1414,Q12548,de_empire_3
+5118,6988,(Holy Roman Empire),1415,1421,Q12548,de_empire_3
+5118,7017,(Holy Roman Empire),1422,1428,Q12548,de_empire_3
+5118,7068,(Holy Roman Empire),1429,1430,Q12548,de_empire_3
+5118,7100,(Holy Roman Empire),1431,1439,Q12548,de_empire_3
+5118,7145,(Holy Roman Empire),1440,1449,Q12548,de_empire_3
+5118,7232,(Holy Roman Empire),1450,1452,Q12548,de_empire_3
+5118,7280,(Holy Roman Empire),1453,1458,Q12548,de_empire_3
+5118,7314,(Holy Roman Empire),1459,1462,Q12548,de_empire_minor_1
+5118,7386,(Holy Roman Empire),1463,1467,Q12548,de_empire_minor_1
+5118,7425,(Holy Roman Empire),1468,1474,Q12548,de_empire_minor_1
+5118,7458,(Holy Roman Empire),1475,1481,Q12548,de_empire_minor_1
+5118,7509,(Holy Roman Empire),1482,1486,Q12548,de_empire_minor_1
+5118,7595,(Holy Roman Empire),1487,1491,Q12548,de_empire_minor_1
+5118,7622,(Holy Roman Empire),1492,1496,Q12548,de_empire_minor_1
+5118,7651,(Holy Roman Empire),1497,1501,Q12548,de_empire_minor_1
+5118,7707,(Holy Roman Empire),1502,1506,Q12548,de_empire_minor_1
+5118,7753,(Holy Roman Empire),1507,1511,Q12548,de_empire_minor_1
+5118,7784,(Holy Roman Empire),1512,1518,Q12548,de_empire_minor_1
+5118,7856,(Holy Roman Empire),1519,1525,Q12548,de_empire_minor_1
+5118,7954,(Holy Roman Empire),1526,1528,Q12548,de_empire_minor_1
+5118,8015,(Holy Roman Empire),1529,1539,Q12548,de_empire_minor_1
+5118,8076,(Holy Roman Empire),1540,1546,Q12548,de_empire_minor_1
+5118,8143,(Holy Roman Empire),1547,1551,Q12548,de_empire_minor_1
+5118,8174,(Holy Roman Empire),1552,1555,Q12548,de_empire_minor_1
+5118,8196,(Holy Roman Empire),1556,1563,Q12548,de_empire_minor_1
+5118,8264,(Holy Roman Empire),1564,1571,Q12548,de_empire_minor_1
+5118,8346,(Holy Roman Empire),1572,1578,Q12548,de_empire_minor_1
+5118,8379,(Holy Roman Empire),1579,1587,Q12548,de_empire_minor_1
+5118,8444,(Holy Roman Empire),1588,1594,Q12548,de_empire_minor_1
+5118,8478,(Holy Roman Empire),1595,1599,Q12548,de_empire_minor_1
+5118,8515,(Holy Roman Empire),1600,1601,Q12548,de_empire_minor_1
+5118,8560,(Holy Roman Empire),1602,1608,Q12548,de_empire_minor_1
+5118,8590,(Holy Roman Empire),1609,1618,Q12548,de_empire_minor_1
+5118,8643,(Holy Roman Empire),1619,1621,Q12548,de_empire_minor_1
+5118,8676,(Holy Roman Empire),1622,1625,Q12548,de_empire_minor_1
+5118,8691,(Holy Roman Empire),1626,1628,Q12548,de_empire_minor_1
+5118,8740,(Holy Roman Empire),1629,1631,Q12548,de_empire_minor_1
+5118,8749,(Holy Roman Empire),1632,1635,Q12548,de_empire_minor_1
+5118,8813,(Holy Roman Empire),1636,1639,Q12548,de_empire_minor_1
+5118,8871,(Holy Roman Empire),1640,1641,Q12548,de_empire_minor_1
+5118,8891,(Holy Roman Empire),1642,1644,Q12548,de_empire_minor_1
+5118,8912,(Holy Roman Empire),1645,1647,Q12548,de_empire_minor_1
+5118,8946,(Holy Roman Empire),1648,1652,Q12548,de_empire_minor_1
+5118,9011,(Holy Roman Empire),1653,1661,Q12548,de_empire_minor_2
+5118,9066,(Holy Roman Empire),1662,1669,Q12548,de_empire_minor_2
+5118,9099,(Holy Roman Empire),1670,1672,Q12548,de_empire_minor_2
+5118,9171,(Holy Roman Empire),1673,1676,Q12548,de_empire_minor_2
+5118,9199,(Holy Roman Empire),1677,1682,Q12548,de_empire_minor_2
+5118,9248,(Holy Roman Empire),1683,1686,Q12548,de_empire_minor_2
+5118,9277,(Holy Roman Empire),1687,1690,Q12548,de_empire_minor_2
+5118,9326,(Holy Roman Empire),1691,1695,Q12548,de_empire_minor_2
+5118,9366,(Holy Roman Empire),1696,1699,Q12548,de_empire_minor_2
+5118,9404,(Holy Roman Empire),1700,1701,Q12548,de_empire_minor_2
+5118,9418,(Holy Roman Empire),1702,1705,Q12548,de_empire_minor_2
+5118,9472,(Holy Roman Empire),1706,1708,Q12548,de_empire_minor_2
+5118,9499,(Holy Roman Empire),1709,1712,Q12548,de_empire_minor_2
+5118,9545,(Holy Roman Empire),1713,1720,Q12548,de_empire_minor_2
+5118,9620,(Holy Roman Empire),1721,1733,Q12548,de_empire_minor_2
+5118,9689,(Holy Roman Empire),1734,1737,Q12548,de_empire_minor_2
+5118,9740,(Holy Roman Empire),1738,1740,Q12548,de_empire_minor_2
+5118,9751,(Holy Roman Empire),1741,1743,Q12548,de_empire_minor_2
+5118,9823,(Holy Roman Empire),1744,1747,Q12548,de_empire_minor_2
+5118,9847,(Holy Roman Empire),1748,1751,Q12548,de_empire_minor_2
+5118,9875,(Holy Roman Empire),1752,1756,Q12548,de_empire_minor_2
+5118,9919,(Holy Roman Empire),1757,1761,Q12548,de_empire_minor_2
+5118,9977,(Holy Roman Empire),1762,1762,Q12548,de_empire_minor_2
+5118,10028,(Holy Roman Empire),1763,1768,Q12548,de_empire_minor_2
+5118,10060,(Holy Roman Empire),1769,1774,Q12548,de_empire_minor_2
+5118,10120,(Holy Roman Empire),1775,1777,Q12548,de_empire_minor_2
+5118,10174,(Holy Roman Empire),1778,1779,Q12548,de_empire_minor_2
+5118,10209,(Holy Roman Empire),1780,1790,Q12548,de_empire_minor_2
+5118,10294,(Holy Roman Empire),1791,1793,Q12548,de_empire_minor_2
+5118,10391,(Holy Roman Empire),1794,1795,Q12548,de_empire_minor_2
+5118,10409,(Holy Roman Empire),1796,1796,Q12548,de_empire_minor_2
+5118,10443,(Holy Roman Empire),1797,1802,Q12548,de_empire_minor_2
+5118,10577,(Holy Roman Empire),1803,1804,Q12548,de_empire_minor_2
+5118,10633,(Holy Roman Empire),1805,1805,Q12548,de_empire_minor_2
+5118,10691,(Holy Roman Empire),1806,1806,Q12548,de_empire_minor_2
+5119,5119,Shunten Dynasty,1188,1304,Q6151113,
+5119,6096,Shunten Dynasty,1305,1313,Q6151113,
+5120,4458,Principality of Kiev,1056,1093,Q1483430,
+5120,4691,Principality of Kiev,1094,1110,Q1483430,
+5120,4785,Principality of Kiev,1111,1146,Q1483430,
+5120,4927,Principality of Kiev,1147,1187,Q1483430,
+5120,5120,Principality of Kiev,1188,1201,Q1483430,
+5120,5227,Principality of Kiev,1202,1235,Q1483430,
+5120,5573,Principality of Kiev,1236,1240,Q1483430,
+5121,4784,Principality of Minsk,1111,1187,Q2662372,
+5121,5121,Principality of Minsk,1188,1201,Q2662372,
+5121,5226,Principality of Minsk,1202,1219,Q2662372,
+5121,5483,Principality of Minsk,1220,1240,Q2662372,
+5121,5649,Principality of Minsk,1241,1249,Q2662372,
+5121,5773,Principality of Minsk,1260,1284,Q2662372,
+5121,5930,Principality of Minsk,1285,1293,Q2662372,
+5121,6033,Principality of Minsk,1294,1304,Q2662372,
+5121,6098,Principality of Minsk,1305,1313,Q2662372,
+5122,5122,Banate of Bosnia,1188,1201,Q3627069,ba_bosnia_banate
+5122,5228,Banate of Bosnia,1202,1205,Q3627069,ba_bosnia_banate
+5122,5322,Banate of Bosnia,1206,1215,Q3627069,ba_bosnia_banate
+5122,5414,Banate of Bosnia,1216,1235,Q3627069,ba_bosnia_banate
+5122,5571,Banate of Bosnia,1236,1240,Q3627069,ba_bosnia_banate
+5122,5648,Banate of Bosnia,1241,1249,Q3627069,ba_bosnia_banate
+5122,5742,Banate of Bosnia,1250,1284,Q3627069,ba_bosnia_banate
+5122,5928,Banate of Bosnia,1285,1325,Q3627069,ba_bosnia_banate
+5122,6202,Banate of Bosnia,1326,1332,Q3627069,ba_bosnia_banate
+5122,6292,Banate of Bosnia,1333,1362,Q3627069,ba_bosnia_banate
+5122,6512,Banate of Bosnia,1363,1374,Q3627069,ba_bosnia_banate
+5122,6644,Banate of Bosnia,1375,1384,Q3627069,ba_bosnia_banate
+5123,5123,Principality of Turov and Pinsk,1188,1219,Q671362,
+5123,5484,Principality of Turov and Pinsk,1220,1235,Q671362,
+5123,5569,Principality of Turov and Pinsk,1236,1240,Q671362,
+5124,3766,(Kingdom of Denmark),936,946,Q756617,
+5124,3827,(Kingdom of Denmark),947,959,Q756617,
+5124,3870,(Kingdom of Denmark),960,969,Q756617,dk_danish_k
+5124,3936,(Kingdom of Denmark),970,989,Q756617,dk_danish_k
+5124,4060,(Kingdom of Denmark),990,1002,Q756617,dk_danish_k
+5124,4126,(Kingdom of Denmark),1003,1014,Q756617,dk_danish_k
+5124,4175,(Kingdom of Denmark),1015,1017,Q756617,dk_danish_k
+5124,4459,(Kingdom of Denmark),1056,1146,Q756617,dk_danish_k
+5124,4925,(Kingdom of Denmark),1147,1168,Q756617,dk_danish_k
+5124,5059,(Kingdom of Denmark),1169,1176,Q756617,dk_danish_k
+5124,5089,(Kingdom of Denmark),1177,1187,Q756617,dk_danish_k
+5124,5124,(Kingdom of Denmark),1188,1201,Q756617,dk_danish_k
+5124,5229,(Kingdom of Denmark),1202,1205,Q756617,dk_danish_k
+5124,5326,(Kingdom of Denmark),1206,1209,Q756617,dk_danish_k
+5124,5349,(Kingdom of Denmark),1210,1219,Q756617,dk_danish_k
+5124,5485,(Kingdom of Denmark),1220,1226,Q756617,dk_danish_k
+5124,5545,(Kingdom of Denmark),1227,1235,Q756617,dk_danish_k
+5124,5570,(Kingdom of Denmark),1236,1249,Q756617,dk_danish_k
+5124,5739,(Kingdom of Denmark),1250,1284,Q756617,dk_danish_k
+5124,5926,(Kingdom of Denmark),1285,1332,Q756617,dk_danish_k
+5124,6294,(Kingdom of Denmark),1333,1343,Q756617,dk_danish_k
+5124,6369,(Kingdom of Denmark),1344,1351,Q756617,dk_danish_k
+5124,6476,(Kingdom of Denmark),1352,1362,Q756617,dk_danish_k
+5124,6511,(Kingdom of Denmark),1363,1384,Q756617,dk_danish_k
+5124,6705,(Kingdom of Denmark),1385,1394,Q756617,dk_danish_k
+5124,6751,(Kingdom of Denmark),1395,1401,Q756617,dk_danish_k
+5124,6815,(Kingdom of Denmark),1402,1406,Q756617,
+5125,4889,Duchy of Greater Poland,1139,1176,Q1515009,pl_piast_dyn_2
+5125,5088,Duchy of Greater Poland,1177,1187,Q1515009,pl_piast_dyn_2
+5125,5125,Duchy of Greater Poland,1188,1201,Q1515009,pl_piast_dyn_2
+5125,5230,Duchy of Greater Poland,1202,1205,Q1515009,pl_piast_dyn_2
+5125,5323,Duchy of Greater Poland,1206,1209,Q1515009,pl_piast_dyn_2
+5125,5350,Duchy of Greater Poland,1210,1219,Q1515009,pl_piast_dyn_2
+5125,5486,Duchy of Greater Poland,1220,1226,Q1515009,pl_piast_dyn_2
+5125,5543,Duchy of Greater Poland,1227,1235,Q1515009,pl_piast_dyn_2
+5125,5567,Duchy of Greater Poland,1236,1249,Q1515009,pl_piast_dyn_2
+5125,5741,Duchy of Greater Poland,1250,1259,Q1515009,pl_piast_dyn_2
+5125,5775,Duchy of Greater Poland,1260,1271,Q1515009,pl_piast_dyn_2
+5125,5824,Duchy of Greater Poland,1272,1278,Q1515009,pl_piast_dyn_2
+5125,5882,Duchy of Greater Poland,1279,1293,Q1515009,pl_piast_dyn_2
+5125,6030,Duchy of Greater Poland,1294,1304,Q1515009,pl_piast_dyn_2
+5126,4051,(Kingdom of France),990,1002,Q207162,fr_capetian_k_1
+5126,4125,(Kingdom of France),1003,1009,Q207162,fr_capetian_k_1
+5126,4146,(Kingdom of France),1010,1017,Q207162,fr_capetian_k_1
+5126,4219,(Kingdom of France),1018,1027,Q207162,fr_capetian_k_1
+5126,4271,(Kingdom of France),1028,1033,Q207162,fr_capetian_k_1
+5126,4311,(Kingdom of France),1034,1039,Q207162,fr_capetian_k_1
+5126,4373,(Kingdom of France),1040,1045,Q207162,fr_capetian_k_1
+5126,4421,(Kingdom of France),1046,1055,Q207162,fr_capetian_k_1
+5126,4460,(Kingdom of France),1056,1065,Q207162,fr_capetian_k_1
+5126,4576,(Kingdom of France),1066,1084,Q207162,fr_capetian_k_1
+5126,4686,(Kingdom of France),1085,1110,Q207162,fr_capetian_k_1
+5126,4786,(Kingdom of France),1111,1138,Q207162,fr_capetian_k_1
+5126,4888,(Kingdom of France),1139,1146,Q207162,fr_capetian_k_1
+5126,4924,(Kingdom of France),1147,1151,Q207162,fr_capetian_k_1
+5126,4964,(Kingdom of France),1152,1168,Q207162,fr_capetian_k_2
+5126,5058,(Kingdom of France),1169,1187,Q207162,fr_capetian_k_2
+5126,5126,(Kingdom of France),1188,1205,Q207162,fr_capetian_k_2
+5126,5325,(Kingdom of France),1206,1209,Q207162,fr_capetian_k_2
+5126,5352,(Kingdom of France),1210,1215,Q207162,fr_capetian_k_2
+5126,5413,(Kingdom of France),1216,1219,Q207162,fr_capetian_k_2
+5126,5487,(Kingdom of France),1220,1226,Q207162,fr_capetian_k_2
+5126,5544,(Kingdom of France),1227,1235,Q207162,fr_capetian_k_2
+5126,5568,(Kingdom of France),1236,1240,Q207162,fr_capetian_k_2
+5126,5647,(Kingdom of France),1241,1249,Q207162,fr_capetian_k_2
+5126,5740,(Kingdom of France),1250,1259,Q207162,fr_capetian_k_2
+5126,5774,(Kingdom of France),1260,1271,Q207162,fr_capetian_k_2
+5126,5825,(Kingdom of France),1272,1278,Q207162,fr_capetian_k_2
+5126,5881,(Kingdom of France),1279,1284,Q207162,fr_capetian_k_2
+5126,5927,(Kingdom of France),1285,1293,Q207162,fr_capetian_k_2
+5126,6031,(Kingdom of France),1294,1304,Q207162,fr_capetian_k_2
+5126,6100,(Kingdom of France),1305,1313,Q207162,fr_capetian_k_2
+5126,6141,(Kingdom of France),1314,1325,Q207162,fr_capetian_k_2
+5126,6203,(Kingdom of France),1326,1332,Q207162,fr_capetian_k_2
+5126,6293,(Kingdom of France),1333,1343,Q207162,fr_valois_k_1
+5126,6370,(Kingdom of France),1344,1351,Q207162,fr_valois_k_1
+5126,6475,(Kingdom of France),1352,1362,Q207162,fr_valois_k_1
+5126,6510,(Kingdom of France),1363,1374,Q207162,fr_valois_k_1
+5126,6645,(Kingdom of France),1375,1384,Q207162,fr_valois_k_1
+5126,6704,(Kingdom of France),1385,1394,Q207162,fr_valois_k_1
+5126,6750,(Kingdom of France),1395,1401,Q207162,fr_valois_k_1
+5126,6814,(Kingdom of France),1402,1406,Q207162,fr_valois_k_1
+5126,6915,(Kingdom of France),1407,1414,Q207162,fr_valois_k_1
+5126,6989,(Kingdom of France),1415,1421,Q207162,fr_valois_k_1
+5126,7019,(Kingdom of France),1422,1428,Q207162,fr_valois_k_1
+5126,7067,(Kingdom of France),1429,1430,Q207162,fr_valois_k_1
+5126,7099,(Kingdom of France),1431,1439,Q207162,fr_valois_k_1
+5126,7146,(Kingdom of France),1440,1449,Q207162,fr_valois_k_1
+5126,7233,(Kingdom of France),1450,1452,Q207162,fr_valois_k_1
+5126,7279,(Kingdom of France),1453,1458,Q207162,fr_valois_k_2
+5126,7315,(Kingdom of France),1459,1462,Q207162,fr_valois_k_2
+5126,7388,(Kingdom of France),1463,1474,Q207162,fr_valois_k_2
+5126,7457,(Kingdom of France),1475,1481,Q207162,fr_valois_k_2
+5126,7508,(Kingdom of France),1482,1486,Q207162,fr_valois_k_2
+5126,7592,(Kingdom of France),1487,1491,Q207162,fr_valois_k_2
+5126,7621,(Kingdom of France),1492,1496,Q207162,fr_valois_k_2
+5126,7649,(Kingdom of France),1497,1501,Q207162,fr_valois_k_2
+5126,7710,(Kingdom of France),1502,1506,Q207162,fr_valois_k_2
+5126,7754,(Kingdom of France),1507,1511,Q207162,fr_valois_k_2
+5126,7786,(Kingdom of France),1512,1515,Q207162,fr_valois_k_2
+5126,7836,(Kingdom of France),1516,1518,Q207162,fr_valois_k_2
+5126,7852,(Kingdom of France),1519,1520,Q207162,fr_valois_k_2
+5126,7903,(Kingdom of France),1521,1525,Q207162,fr_valois_k_2
+5126,7950,(Kingdom of France),1526,1539,Q207162,fr_valois_k_2
+5126,8075,(Kingdom of France),1540,1546,Q207162,fr_valois_k_2
+5126,8145,(Kingdom of France),1547,1551,Q207162,fr_valois_k_2
+5126,8176,(Kingdom of France),1552,1555,Q207162,fr_valois_k_2
+5126,8198,(Kingdom of France),1556,1563,Q207162,fr_valois_k_2
+5126,8269,(Kingdom of France),1564,1571,Q207162,fr_valois_k_2
+5126,8341,(Kingdom of France),1572,1578,Q207162,fr_valois_k_2
+5126,8380,(Kingdom of France),1579,1587,Q207162,fr_valois_k_2
+5126,8442,(Kingdom of France),1588,1594,Q207162,fr_valois_k_2
+5126,8475,(Kingdom of France),1595,1601,Q207162,fr_bourbon_k_1
+5126,8559,(Kingdom of France),1602,1608,Q207162,fr_bourbon_k_1
+5126,8591,(Kingdom of France),1609,1611,Q207162,fr_bourbon_k_1
+5126,8609,(Kingdom of France),1612,1621,Q207162,fr_bourbon_k_1
+5126,8679,(Kingdom of France),1622,1625,Q207162,fr_bourbon_k_1
+5126,8694,(Kingdom of France),1626,1628,Q207162,fr_bourbon_k_1
+5126,8737,(Kingdom of France),1629,1631,Q207162,fr_bourbon_k_1
+5126,8752,(Kingdom of France),1632,1635,Q207162,fr_bourbon_k_1
+5126,8816,(Kingdom of France),1636,1639,Q207162,fr_bourbon_k_1
+5126,8874,(Kingdom of France),1640,1641,Q207162,fr_bourbon_k_1
+5126,8889,(Kingdom of France),1642,1644,Q207162,fr_bourbon_k_1
+5126,8917,(Kingdom of France),1645,1647,Q207162,fr_bourbon_k_1
+5126,8948,(Kingdom of France),1648,1652,Q207162,fr_bourbon_k_1
+5126,9008,(Kingdom of France),1653,1658,Q207162,fr_bourbon_k_1
+5126,9057,(Kingdom of France),1659,1661,Q207162,fr_bourbon_k_1
+5126,9070,(Kingdom of France),1662,1669,Q207162,fr_bourbon_k_2
+5126,9096,(Kingdom of France),1670,1672,Q207162,fr_bourbon_k_2
+5126,9177,(Kingdom of France),1673,1676,Q207162,fr_bourbon_k_2
+5126,9200,(Kingdom of France),1677,1682,Q207162,fr_bourbon_k_2
+5126,9244,(Kingdom of France),1683,1686,Q207162,fr_bourbon_k_2
+5126,9275,(Kingdom of France),1687,1690,Q207162,fr_bourbon_k_2
+5126,9327,(Kingdom of France),1691,1695,Q207162,fr_bourbon_k_2
+5126,9364,(Kingdom of France),1696,1699,Q207162,fr_bourbon_k_2
+5126,9399,(Kingdom of France),1700,1701,Q207162,fr_bourbon_k_2
+5126,9420,(Kingdom of France),1702,1705,Q207162,fr_bourbon_k_2
+5126,9475,(Kingdom of France),1706,1708,Q207162,fr_bourbon_k_2
+5126,9494,(Kingdom of France),1709,1712,Q207162,fr_bourbon_k_2
+5126,9548,(Kingdom of France),1713,1717,Q207162,fr_bourbon_k_2
+5126,9574,(Kingdom of France),1718,1720,Q207162,fr_bourbon_k_2
+5126,9623,(Kingdom of France),1721,1726,Q207162,fr_bourbon_k_2
+5126,9664,(Kingdom of France),1727,1733,Q207162,fr_bourbon_k_2
+5126,9695,(Kingdom of France),1734,1737,Q207162,fr_bourbon_k_2
+5126,9741,(Kingdom of France),1738,1740,Q207162,fr_bourbon_k_2
+5126,9749,(Kingdom of France),1741,1743,Q207162,fr_bourbon_k_2
+5126,9819,(Kingdom of France),1744,1747,Q207162,fr_bourbon_k_2
+5126,9846,(Kingdom of France),1748,1751,Q207162,fr_bourbon_k_2
+5126,9878,(Kingdom of France),1752,1756,Q207162,fr_bourbon_k_2
+5126,9923,(Kingdom of France),1757,1761,Q207162,fr_bourbon_k_2
+5126,9971,(Kingdom of France),1762,1762,Q207162,fr_bourbon_k_2
+5126,10024,(Kingdom of France),1763,1768,Q207162,fr_bourbon_k_2
+5126,10066,(Kingdom of France),1769,1779,Q207162,fr_bourbon_k_2
+5126,10208,(Kingdom of France),1780,1782,Q207162,fr_bourbon_k_2
+5126,10228,(Kingdom of France),1783,1787,Q207162,fr_bourbon_k_2
+5126,10249,(Kingdom of France),1788,1790,Q207162,fr_bourbon_k_2
+5126,10292,(Kingdom of France),1791,1791,Q207162,fr_bourbon_k_2
+5128,4780,County of Tripoli,1111,1125,Q272033,
+5128,4844,County of Tripoli,1126,1138,Q272033,
+5128,4898,County of Tripoli,1139,1187,Q272033,
+5128,5128,County of Tripoli,1188,1271,Q272033,
+5128,5820,County of Tripoli,1272,1284,Q272033,
+5128,5934,County of Tripoli,1285,1293,Q272033,
+5129,3903,Kingdom of Castile,961,1009,Q179293,
+5129,4148,Kingdom of Castile,1010,1027,Q179293,
+5129,4372,Kingdom of Castile,1040,1045,Q179293,
+5129,4419,Kingdom of Castile,1046,1065,Q179293,
+5129,4574,Kingdom of Castile,1066,1071,Q179293,es_castile_k
+5129,4630,Kingdom of Castile,1072,1084,Q179293,es_castile_k
+5129,4688,Kingdom of Castile,1085,1093,Q179293,es_castile_k
+5129,4692,Kingdom of Castile,1094,1098,Q179293,es_castile_k
+5129,4727,Kingdom of Castile,1099,1110,Q179293,es_castile_k
+5129,4783,Kingdom of Castile,1111,1125,Q179293,es_castile_k
+5129,4891,Kingdom of Castile,1139,1146,Q179293,es_castile_k
+5129,4929,Kingdom of Castile,1147,1151,Q179293,es_castile_k
+5129,4966,Kingdom of Castile,1152,1168,Q179293,es_castile_k
+5129,5056,Kingdom of Castile,1169,1187,Q179293,es_castile_k
+5129,5129,Kingdom of Castile,1188,1201,Q179293,es_castile_k
+5129,5233,Kingdom of Castile,1202,1215,Q179293,es_castile_k
+5129,5418,Kingdom of Castile,1216,1226,Q179293,es_castile_k
+5129,5549,Kingdom of Castile,1227,1235,Q179293,es_castile_k
+5131,2518,Haripuñjaya,661,665,Q255931,
+5131,2545,Haripuñjaya,666,1065,Q255931,th_haribhunjaya_k
+5131,4585,Haripuñjaya,1066,1187,Q255931,th_haribhunjaya_k
+5131,5131,Haripuñjaya,1188,1284,Q255931,th_haribhunjaya_k
+5131,5921,Haripuñjaya,1285,1293,Q255931,th_haribhunjaya_k
+5133,4040,County of Flanders,990,1009,Q157070,fr_capetian_k_1
+5133,4153,County of Flanders,1010,1151,Q157070,fr_capetian_k_1
+5133,4961,County of Flanders,1152,1168,Q157070,fr_capetian_k_2
+5133,5055,County of Flanders,1169,1187,Q157070,fr_capetian_k_2
+5133,5133,County of Flanders,1188,1215,Q157070,fr_capetian_k_2
+5133,5403,County of Flanders,1216,1219,Q157070,fr_capetian_k_2
+5133,5474,County of Flanders,1220,1259,Q157070,fr_capetian_k_2
+5133,5762,County of Flanders,1260,1271,Q157070,fr_capetian_k_2
+5133,5836,County of Flanders,1272,1304,Q157070,fr_capetian_k_2
+5133,6087,County of Flanders,1305,1325,Q157070,fr_capetian_k_2
+5133,6191,County of Flanders,1326,1332,Q157070,fr_capetian_k_2
+5133,6280,County of Flanders,1333,1374,Q157070,fr_valois_k_1
+5133,6656,County of Flanders,1375,1384,Q157070,fr_valois_k_1
+5135,4779,Hoysala Kingdom,1111,1125,Q466581,in_hoysala_k
+5135,4843,Hoysala Kingdom,1126,1187,Q466581,in_hoysala_k
+5135,5135,Hoysala Kingdom,1188,1240,Q466581,in_hoysala_k
+5135,5640,Hoysala Kingdom,1241,1249,Q466581,in_hoysala_k
+5135,5752,Hoysala Kingdom,1250,1259,Q466581,in_hoysala_k
+5135,5763,Hoysala Kingdom,1260,1284,Q466581,in_hoysala_k
+5135,5917,Hoysala Kingdom,1285,1325,Q466581,in_hoysala_k
+5135,6194,Hoysala Kingdom,1326,1332,Q466581,in_hoysala_k
+5135,6281,Hoysala Kingdom,1333,1343,Q466581,in_hoysala_k
+5135,6358,Hoysala Kingdom,1344,1351,Q466581,in_hoysala_k
+5136,4044,County of Vermandois,990,1033,Q26385,fr_capetian_k_1
+5136,4306,County of Vermandois,1034,1039,Q26385,fr_capetian_k_1
+5136,4370,County of Vermandois,1040,1084,Q26385,fr_capetian_k_1
+5136,4684,County of Vermandois,1085,1146,Q26385,fr_capetian_k_1
+5136,4917,County of Vermandois,1147,1151,Q26385,fr_capetian_k_1
+5136,4960,County of Vermandois,1152,1168,Q26385,fr_capetian_k_2
+5136,5136,County of Vermandois,1188,1209,Q26385,fr_capetian_k_2
+5136,5357,County of Vermandois,1210,1215,Q26385,fr_capetian_k_2
+5138,4900,Almohad Caliphate,1139,1146,Q199688,ma_almohad_emp
+5138,4922,Almohad Caliphate,1147,1151,Q199688,ma_almohad_emp
+5138,4962,Almohad Caliphate,1152,1168,Q199688,ma_almohad_emp
+5138,5051,Almohad Caliphate,1169,1176,Q199688,ma_almohad_emp
+5138,5096,Almohad Caliphate,1177,1187,Q199688,ma_almohad_emp
+5138,5138,Almohad Caliphate,1188,1201,Q199688,ma_almohad_emp
+5138,5220,Almohad Caliphate,1202,1205,Q199688,ma_almohad_emp
+5138,5334,Almohad Caliphate,1206,1215,Q199688,ma_almohad_emp
+5138,5408,Almohad Caliphate,1216,1219,Q199688,ma_almohad_emp
+5138,5475,Almohad Caliphate,1220,1226,Q199688,ma_almohad_emp
+5138,5555,Almohad Caliphate,1227,1235,Q199688,ma_almohad_emp
+5138,5565,Almohad Caliphate,1236,1240,Q199688,ma_almohad_emp
+5138,5638,Almohad Caliphate,1241,1249,Q199688,ma_almohad_emp
+5138,5749,Almohad Caliphate,1250,1259,Q199688,
+5138,5755,Almohad Caliphate,1260,1284,Q199688,
+5138,5924,Almohad Caliphate,1285,1332,Q199688,
+5138,6274,Almohad Caliphate,1333,1343,Q199688,
+5139,3779,Kingdom of Denmark,936,946,Q756617,
+5139,3839,Kingdom of Denmark,947,959,Q756617,
+5139,3891,Kingdom of Denmark,960,969,Q756617,dk_danish_k
+5139,3947,Kingdom of Denmark,970,989,Q756617,dk_danish_k
+5139,4048,Kingdom of Denmark,990,1002,Q756617,dk_danish_k
+5139,4121,Kingdom of Denmark,1003,1014,Q756617,dk_danish_k
+5139,4174,Kingdom of Denmark,1015,1017,Q756617,dk_danish_k
+5139,4442,Kingdom of Denmark,1056,1146,Q756617,dk_danish_k
+5139,4921,Kingdom of Denmark,1147,1168,Q756617,dk_danish_k
+5139,5052,Kingdom of Denmark,1169,1176,Q756617,dk_danish_k
+5139,5095,Kingdom of Denmark,1177,1187,Q756617,dk_danish_k
+5139,5139,Kingdom of Denmark,1188,1201,Q756617,dk_danish_k
+5139,5221,Kingdom of Denmark,1202,1205,Q756617,dk_danish_k
+5139,5335,Kingdom of Denmark,1206,1209,Q756617,dk_danish_k
+5139,5362,Kingdom of Denmark,1210,1219,Q756617,dk_danish_k
+5139,5476,Kingdom of Denmark,1220,1226,Q756617,dk_danish_k
+5139,5554,Kingdom of Denmark,1227,1235,Q756617,dk_danish_k
+5139,5566,Kingdom of Denmark,1236,1249,Q756617,dk_danish_k
+5139,5750,Kingdom of Denmark,1250,1284,Q756617,dk_danish_k
+5139,5925,Kingdom of Denmark,1285,1332,Q756617,dk_danish_k
+5139,6275,Kingdom of Denmark,1333,1343,Q756617,dk_danish_k
+5139,6360,Kingdom of Denmark,1344,1351,Q756617,dk_danish_k
+5139,6474,Kingdom of Denmark,1352,1362,Q756617,dk_danish_k
+5139,6522,Kingdom of Denmark,1363,1384,Q756617,dk_danish_k
+5139,6710,Kingdom of Denmark,1385,1394,Q756617,dk_danish_k
+5139,6738,Kingdom of Denmark,1395,1401,Q756617,dk_danish_k
+5139,6813,Kingdom of Denmark,1402,1406,Q756617,
+5140,4520,Novgorod Republic,1056,1084,Q151536,
+5140,4645,Novgorod Republic,1085,1110,Q151536,
+5140,4797,Novgorod Republic,1111,1125,Q151536,
+5140,4810,Novgorod Republic,1126,1138,Q151536,
+5140,4850,Novgorod Republic,1139,1187,Q151536,ru_novgorod_rep
+5140,5140,Novgorod Republic,1188,1201,Q151536,ru_novgorod_rep
+5140,5250,Novgorod Republic,1202,1215,Q151536,ru_novgorod_rep
+5140,5427,Novgorod Republic,1216,1219,Q151536,ru_novgorod_rep
+5140,5466,Novgorod Republic,1220,1235,Q151536,ru_novgorod_rep
+5140,5627,Novgorod Republic,1236,1240,Q151536,ru_novgorod_rep
+5140,5962,Novgorod Republic,1285,1293,Q151536,ru_novgorod_rep
+5140,5973,Novgorod Republic,1294,1313,Q151536,ru_novgorod_rep
+5140,6155,Novgorod Republic,1314,1325,Q151536,ru_novgorod_rep
+5140,6246,Novgorod Republic,1326,1332,Q151536,ru_novgorod_rep
+5140,6308,Novgorod Republic,1333,1343,Q151536,ru_novgorod_rep
+5140,6383,Novgorod Republic,1344,1374,Q151536,ru_novgorod_rep
+5140,6574,Novgorod Republic,1375,1428,Q151536,ru_novgorod_rep
+5140,7082,Novgorod Republic,1429,1439,Q151536,ru_novgorod_rep
+5140,7194,Novgorod Republic,1440,1462,Q151536,ru_novgorod_rep
+5140,7369,Novgorod Republic,1463,1467,Q151536,ru_novgorod_rep
+5140,7413,Novgorod Republic,1468,1474,Q151536,ru_novgorod_rep
+5140,7501,Novgorod Republic,1475,1481,Q151536,ru_novgorod_rep
+5143,3764,Kingdom of Arles,936,959,Q3271735,fr_arles_k
+5143,3856,Kingdom of Arles,960,960,Q3271735,fr_arles_k
+5143,3906,Kingdom of Arles,961,989,Q3271735,fr_arles_k
+5143,4028,Kingdom of Arles,990,1009,Q3271735,fr_arles_k
+5143,4137,Kingdom of Arles,1010,1033,Q3271735,de_empire_1
+5143,4317,Kingdom of Arles,1034,1039,Q3271735,fr_capetian_k_1
+5143,4364,Kingdom of Arles,1040,1055,Q3271735,fr_capetian_k_1
+5143,4522,Kingdom of Arles,1056,1146,Q3271735,fr_capetian_k_1
+5143,4941,Kingdom of Arles,1147,1151,Q3271735,fr_capetian_k_1
+5143,5003,Kingdom of Arles,1152,1187,Q3271735,fr_capetian_k_2
+5143,5143,Kingdom of Arles,1188,1205,Q3271735,fr_capetian_k_2
+5143,5272,Kingdom of Arles,1206,1259,Q3271735,fr_capetian_k_2
+5143,5816,Kingdom of Arles,1260,1284,Q3271735,fr_capetian_k_2
+5143,5959,Kingdom of Arles,1285,1332,Q3271735,fr_capetian_k_2
+5143,6315,Kingdom of Arles,1333,1374,Q3271735,fr_valois_k_1
+5143,6569,Kingdom of Arles,1375,1384,Q3271735,fr_valois_k_1
+5147,4141,Republic of Pisa,1010,1084,Q1365493,
+5147,4651,Republic of Pisa,1085,1187,Q1365493,
+5147,5147,Republic of Pisa,1188,1201,Q1365493,
+5147,5253,Republic of Pisa,1202,1209,Q1365493,
+5147,5369,Republic of Pisa,1210,1226,Q1365493,
+5147,5511,Republic of Pisa,1227,1259,Q1365493,
+5147,5808,Republic of Pisa,1260,1394,Q1365493,
+5147,6800,Republic of Pisa,1395,1401,Q1365493,
+5148,4852,Duchy of Silesia,1139,1146,Q568638,pl_piast_dyn_2
+5148,5016,Duchy of Silesia,1169,1176,Q568638,pl_piast_dyn_2
+5148,5079,Duchy of Silesia,1177,1187,Q568638,pl_piast_dyn_2
+5148,5148,Duchy of Silesia,1188,1201,Q568638,pl_piast_dyn_2
+5148,5254,Duchy of Silesia,1202,1205,Q568638,pl_piast_dyn_2
+5148,5278,Duchy of Silesia,1206,1209,Q568638,pl_piast_dyn_2
+5148,5368,Duchy of Silesia,1210,1219,Q568638,pl_piast_dyn_2
+5148,5471,Duchy of Silesia,1220,1226,Q568638,pl_piast_dyn_2
+5148,5510,Duchy of Silesia,1227,1235,Q568638,pl_piast_dyn_2
+5148,5633,Duchy of Silesia,1236,1240,Q568638,pl_piast_dyn_2
+5148,5687,Duchy of Silesia,1241,1249,Q568638,pl_piast_dyn_2
+5148,5693,Duchy of Silesia,1250,1278,Q568638,pl_piast_dyn_2
+5148,5915,Duchy of Silesia,1279,1293,Q568638,pl_piast_dyn_2
+5148,5980,Duchy of Silesia,1294,1304,Q568638,pl_piast_dyn_2
+5149,5149,Yadava Dynasty,1188,1235,Q5790,in_yadava_dyn
+5149,5619,Yadava Dynasty,1236,1259,Q5790,in_yadava_dyn
+5149,5804,Yadava Dynasty,1260,1313,Q5790,in_yadava_dyn
+5149,6163,Yadava Dynasty,1314,1325,Q5790,in_yadava_dyn
+5152,3995,Paramara Dynasty,980,1055,Q7135130,in_paramara_dyn
+5152,4510,Paramara Dynasty,1056,1110,Q7135130,in_paramara_dyn
+5152,4790,Paramara Dynasty,1111,1187,Q7135130,in_paramara_dyn
+5152,5152,Paramara Dynasty,1188,1201,Q7135130,in_paramara_dyn
+5152,5239,Paramara Dynasty,1202,1209,Q7135130,in_paramara_dyn
+5152,5372,Paramara Dynasty,1210,1226,Q7135130,in_paramara_dyn
+5152,5513,Paramara Dynasty,1227,1235,Q7135130,in_paramara_dyn
+5153,4513,Principality of Smolensk,1056,1084,Q1483495,
+5153,4638,Principality of Smolensk,1085,1110,Q1483495,
+5153,4793,Principality of Smolensk,1111,1187,Q1483495,
+5153,5153,Principality of Smolensk,1188,1201,Q1483495,
+5153,5240,Principality of Smolensk,1202,1240,Q1483495,
+5153,5985,Principality of Smolensk,1294,1313,Q1483495,
+5153,6166,Principality of Smolensk,1314,1325,Q1483495,
+5153,6239,Principality of Smolensk,1326,1343,Q1483495,
+5153,6377,Principality of Smolensk,1344,1362,Q1483495,
+5153,6538,Principality of Smolensk,1363,1374,Q1483495,
+5153,6583,Principality of Smolensk,1375,1401,Q1483495,
+5153,6862,Principality of Smolensk,1402,1406,Q1483495,
+5156,5156,Duchy of Kuyavia,1188,1201,Q11750543,pl_piast_dyn_2
+5156,5243,Duchy of Kuyavia,1202,1205,Q11750543,pl_piast_dyn_2
+5157,5157,Chimu Empire,1188,1201,Q581741,
+5157,5245,Chimu Empire,1202,1343,Q581741,
+5157,6378,Chimu Empire,1344,1374,Q581741,
+5157,6589,Chimu Empire,1375,1474,Q581741,
+5157,7494,Chimu Empire,1475,1481,Q581741,
+5158,5086,Kakatiya Dynasty,1177,1187,Q2086556,in_kakatiya_dyn
+5158,5158,Kakatiya Dynasty,1188,1259,Q2086556,in_kakatiya_dyn
+5158,5797,Kakatiya Dynasty,1260,1313,Q2086556,in_kakatiya_dyn
+5158,6160,Kakatiya Dynasty,1314,1325,Q2086556,in_kakatiya_dyn
+5159,4764,Principality of Antioch,1099,1110,Q235030,
+5159,4788,Principality of Antioch,1111,1138,Q235030,
+5159,4861,Principality of Antioch,1139,1151,Q235030,
+5159,5001,Principality of Antioch,1152,1168,Q235030,
+5159,5012,Principality of Antioch,1169,1176,Q235030,
+5159,5084,Principality of Antioch,1177,1187,Q235030,
+5159,5159,Principality of Antioch,1188,1259,Q235030,
+5159,5799,Principality of Antioch,1260,1271,Q235030,
+5160,4067,Kingdom of France,990,1002,Q207162,fr_capetian_k_1
+5160,4101,Kingdom of France,1003,1017,Q207162,fr_capetian_k_1
+5160,4223,Kingdom of France,1018,1027,Q207162,fr_capetian_k_1
+5160,4259,Kingdom of France,1028,1055,Q207162,fr_capetian_k_1
+5160,4505,Kingdom of France,1056,1084,Q207162,fr_capetian_k_1
+5160,4643,Kingdom of France,1085,1138,Q207162,fr_capetian_k_1
+5160,4859,Kingdom of France,1139,1151,Q207162,fr_capetian_k_1
+5160,5002,Kingdom of France,1152,1187,Q207162,fr_capetian_k_2
+5160,5160,Kingdom of France,1188,1205,Q207162,fr_capetian_k_2
+5160,5288,Kingdom of France,1206,1209,Q207162,fr_capetian_k_2
+5160,5378,Kingdom of France,1210,1215,Q207162,fr_capetian_k_2
+5160,5423,Kingdom of France,1216,1219,Q207162,fr_capetian_k_2
+5160,5461,Kingdom of France,1220,1226,Q207162,fr_capetian_k_2
+5160,5519,Kingdom of France,1227,1240,Q207162,fr_capetian_k_2
+5160,5679,Kingdom of France,1241,1249,Q207162,fr_capetian_k_2
+5160,5703,Kingdom of France,1250,1259,Q207162,fr_capetian_k_2
+5160,5800,Kingdom of France,1260,1271,Q207162,fr_capetian_k_2
+5160,5871,Kingdom of France,1272,1278,Q207162,fr_capetian_k_2
+5160,5905,Kingdom of France,1279,1284,Q207162,fr_capetian_k_2
+5160,5958,Kingdom of France,1285,1293,Q207162,fr_capetian_k_2
+5160,5991,Kingdom of France,1294,1304,Q207162,fr_capetian_k_2
+5160,6069,Kingdom of France,1305,1313,Q207162,fr_capetian_k_2
+5160,6159,Kingdom of France,1314,1332,Q207162,fr_capetian_k_2
+5160,6298,Kingdom of France,1333,1343,Q207162,fr_valois_k_1
+5160,6379,Kingdom of France,1344,1351,Q207162,fr_valois_k_1
+5160,6419,Kingdom of France,1352,1362,Q207162,fr_valois_k_1
+5160,6539,Kingdom of France,1363,1374,Q207162,fr_valois_k_1
+5160,6590,Kingdom of France,1375,1384,Q207162,fr_valois_k_1
+5160,6694,Kingdom of France,1385,1394,Q207162,fr_valois_k_1
+5160,6794,Kingdom of France,1395,1401,Q207162,fr_valois_k_1
+5160,6867,Kingdom of France,1402,1406,Q207162,fr_valois_k_1
+5160,6889,Kingdom of France,1407,1414,Q207162,fr_valois_k_1
+5160,6927,Kingdom of France,1415,1421,Q207162,fr_valois_k_1
+5160,7026,Kingdom of France,1422,1428,Q207162,fr_valois_k_1
+5160,7089,Kingdom of France,1429,1430,Q207162,fr_valois_k_1
+5160,7137,Kingdom of France,1431,1439,Q207162,fr_valois_k_1
+5160,7181,Kingdom of France,1440,1449,Q207162,fr_valois_k_1
+5160,7223,Kingdom of France,1450,1452,Q207162,fr_valois_k_1
+5160,7297,Kingdom of France,1453,1458,Q207162,fr_valois_k_2
+5160,7340,Kingdom of France,1459,1462,Q207162,fr_valois_k_2
+5160,7363,Kingdom of France,1463,1474,Q207162,fr_valois_k_2
+5160,7495,Kingdom of France,1475,1481,Q207162,fr_valois_k_2
+5160,7556,Kingdom of France,1482,1486,Q207162,fr_valois_k_2
+5160,7560,Kingdom of France,1487,1491,Q207162,fr_valois_k_2
+5160,7609,Kingdom of France,1492,1496,Q207162,fr_valois_k_2
+5160,7671,Kingdom of France,1497,1501,Q207162,fr_valois_k_2
+5160,7704,Kingdom of France,1502,1506,Q207162,fr_valois_k_2
+5160,7757,Kingdom of France,1507,1511,Q207162,fr_valois_k_2
+5160,7810,Kingdom of France,1512,1515,Q207162,fr_valois_k_2
+5160,7831,Kingdom of France,1516,1518,Q207162,fr_valois_k_2
+5160,7896,Kingdom of France,1519,1520,Q207162,fr_valois_k_2
+5160,7935,Kingdom of France,1521,1525,Q207162,fr_valois_k_2
+5160,7956,Kingdom of France,1526,1539,Q207162,fr_valois_k_2
+5160,8071,Kingdom of France,1540,1546,Q207162,fr_valois_k_2
+5160,8102,Kingdom of France,1547,1551,Q207162,fr_valois_k_2
+5160,8161,Kingdom of France,1552,1555,Q207162,fr_valois_k_2
+5160,8238,Kingdom of France,1556,1563,Q207162,fr_valois_k_2
+5160,8277,Kingdom of France,1564,1571,Q207162,fr_valois_k_2
+5160,8301,Kingdom of France,1572,1578,Q207162,fr_valois_k_2
+5160,8354,Kingdom of France,1579,1587,Q207162,fr_valois_k_2
+5160,8419,Kingdom of France,1588,1594,Q207162,fr_valois_k_2
+5160,8480,Kingdom of France,1595,1601,Q207162,fr_bourbon_k_1
+5160,8541,Kingdom of France,1602,1621,Q207162,fr_bourbon_k_1
+5160,8670,Kingdom of France,1622,1628,Q207162,fr_bourbon_k_1
+5160,8728,Kingdom of France,1629,1631,Q207162,fr_bourbon_k_1
+5160,8782,Kingdom of France,1632,1635,Q207162,fr_bourbon_k_1
+5160,8794,Kingdom of France,1636,1639,Q207162,fr_bourbon_k_1
+5160,8832,Kingdom of France,1640,1641,Q207162,fr_bourbon_k_1
+5160,8895,Kingdom of France,1642,1644,Q207162,fr_bourbon_k_1
+5160,8943,Kingdom of France,1645,1647,Q207162,fr_bourbon_k_1
+5160,8984,Kingdom of France,1648,1652,Q207162,fr_bourbon_k_1
+5160,9000,Kingdom of France,1653,1658,Q207162,fr_bourbon_k_1
+5160,9027,Kingdom of France,1659,1661,Q207162,fr_bourbon_k_1
+5160,9086,Kingdom of France,1662,1669,Q207162,fr_bourbon_k_2
+5160,9140,Kingdom of France,1670,1672,Q207162,fr_bourbon_k_2
+5160,9145,Kingdom of France,1673,1676,Q207162,fr_bourbon_k_2
+5160,9202,Kingdom of France,1677,1682,Q207162,fr_bourbon_k_2
+5160,9241,Kingdom of France,1683,1686,Q207162,fr_bourbon_k_2
+5160,9302,Kingdom of France,1687,1690,Q207162,fr_bourbon_k_2
+5160,9311,Kingdom of France,1691,1695,Q207162,fr_bourbon_k_2
+5160,9350,Kingdom of France,1696,1699,Q207162,fr_bourbon_k_2
+5160,9380,Kingdom of France,1700,1701,Q207162,fr_bourbon_k_2
+5160,9431,Kingdom of France,1702,1705,Q207162,fr_bourbon_k_2
+5160,9438,Kingdom of France,1706,1708,Q207162,fr_bourbon_k_2
+5160,9508,Kingdom of France,1709,1712,Q207162,fr_bourbon_k_2
+5160,9528,Kingdom of France,1713,1733,Q207162,fr_bourbon_k_2
+5160,9680,Kingdom of France,1734,1740,Q207162,fr_bourbon_k_2
+5160,9782,Kingdom of France,1741,1743,Q207162,fr_bourbon_k_2
+5160,9786,Kingdom of France,1744,1747,Q207162,fr_bourbon_k_2
+5160,9832,Kingdom of France,1748,1756,Q207162,fr_bourbon_k_2
+5160,9914,Kingdom of France,1757,1761,Q207162,fr_bourbon_k_2
+5160,9969,Kingdom of France,1762,1762,Q207162,fr_bourbon_k_2
+5160,10005,Kingdom of France,1763,1768,Q207162,fr_bourbon_k_2
+5160,10043,Kingdom of France,1769,1779,Q207162,fr_bourbon_k_2
+5160,10189,Kingdom of France,1780,1790,Q207162,fr_bourbon_k_2
+5160,10321,Kingdom of France,1791,1791,Q207162,fr_bourbon_k_2
+5161,4020,County of Toulouse,990,1027,Q1334322,fr_capetian_k_1
+5161,4260,County of Toulouse,1028,1039,Q1334322,fr_capetian_k_1
+5161,4350,County of Toulouse,1040,1065,Q1334322,fr_capetian_k_1
+5161,4530,County of Toulouse,1066,1146,Q1334322,fr_capetian_k_1
+5161,4938,County of Toulouse,1147,1151,Q1334322,fr_capetian_k_1
+5161,4999,County of Toulouse,1152,1187,Q1334322,fr_capetian_k_2
+5161,5161,County of Toulouse,1188,1205,Q1334322,fr_capetian_k_2
+5161,5289,County of Toulouse,1206,1209,Q1334322,fr_capetian_k_2
+5161,5375,County of Toulouse,1210,1215,Q1334322,fr_capetian_k_2
+5161,5462,County of Toulouse,1220,1226,Q1334322,fr_capetian_k_2
+5161,5621,County of Toulouse,1236,1240,Q1334322,fr_capetian_k_2
+5161,5676,County of Toulouse,1241,1249,Q1334322,fr_capetian_k_2
+5162,3538,County of Berga,898,921,Q15487,
+5162,3695,County of Berga,922,935,Q15487,
+5162,3782,County of Berga,936,959,Q15487,
+5162,4052,County of Berga,990,1002,Q15487,
+5162,4109,County of Berga,1003,1027,Q15487,
+5162,4348,County of Berga,1040,1055,Q15487,
+5162,4499,County of Berga,1056,1093,Q15487,
+5162,4708,County of Berga,1094,1098,Q15487,
+5162,4746,County of Berga,1099,1110,Q15487,
+5162,4807,County of Berga,1111,1125,Q15487,
+5162,5036,County of Berga,1169,1176,Q15487,
+5162,5061,County of Berga,1177,1187,Q15487,
+5162,5162,County of Berga,1188,1209,Q15487,
+5162,5381,County of Berga,1210,1215,Q15487,
+5162,5445,County of Berga,1216,1226,Q15487,
+5162,5522,County of Berga,1227,1235,Q15487,
+5163,1303,Chámpa,207,545,Q216786,
+5163,2045,Chámpa,546,554,Q216786,
+5163,2072,Chámpa,555,616,Q216786,
+5163,2257,Chámpa,617,640,Q216786,
+5163,2432,Chámpa,641,874,Q216786,
+5163,3306,Chámpa,875,1027,Q216786,
+5163,4245,Chámpa,1028,1055,Q216786,
+5163,4503,Chámpa,1056,1071,Q216786,
+5163,4601,Chámpa,1072,1187,Q216786,
+5163,5163,Chámpa,1188,1205,Q216786,
+5163,5454,Chámpa,1220,1313,Q216786,
+5163,6171,Chámpa,1314,1362,Q216786,
+5163,6546,Chámpa,1363,1428,Q216786,
+5163,7094,Chámpa,1429,1474,Q216786,
+5163,7490,Chámpa,1475,1539,Q216786,
+5163,8052,Chámpa,1540,1647,Q216786,
+5163,8966,Chámpa,1648,1652,Q216786,
+5164,3610,Kingdom of León,911,921,Q175276,es_leon_k
+5164,3673,Kingdom of León,922,925,Q175276,es_leon_k
+5164,3725,Kingdom of León,926,946,Q175276,es_leon_k
+5164,3800,Kingdom of León,947,960,Q175276,es_leon_k
+5164,3907,Kingdom of León,961,989,Q175276,es_leon_k
+5164,4023,Kingdom of León,990,1009,Q175276,es_leon_k
+5164,4127,Kingdom of León,1010,1033,Q175276,es_leon_k
+5164,4345,Kingdom of León,1040,1045,Q175276,es_leon_k
+5164,4539,Kingdom of León,1066,1071,Q175276,es_leon_k
+5164,4824,Kingdom of León,1126,1138,Q175276,es_leon_k
+5164,5033,Kingdom of León,1169,1187,Q175276,
+5164,5164,Kingdom of León,1188,1201,Q175276,
+5164,5264,Kingdom of León,1202,1215,Q175276,
+5164,5447,Kingdom of León,1216,1219,Q175276,
+5164,5455,Kingdom of León,1220,1226,Q175276,
+5164,5520,Kingdom of León,1227,1235,Q175276,
+5166,5166,County of Boulogne,1188,1235,Q1431527,fr_capetian_k_2
+5166,5672,County of Boulogne,1241,1249,Q1431527,fr_capetian_k_2
+5166,5711,County of Boulogne,1250,1259,Q1431527,fr_capetian_k_2
+5167,3234,Old Kingdom of Norway,866,869,Q202266,
+5167,3280,Old Kingdom of Norway,870,874,Q202266,
+5167,3284,Old Kingdom of Norway,875,898,Q202266,no_norway_k_1
+5167,3557,Old Kingdom of Norway,899,946,Q202266,no_norway_k_1
+5167,3834,Old Kingdom of Norway,947,969,Q202266,no_norway_k_1
+5167,3940,Old Kingdom of Norway,970,979,Q202266,no_norway_k_1
+5167,3969,Old Kingdom of Norway,980,989,Q202266,no_norway_k_1
+5167,4053,Old Kingdom of Norway,990,1002,Q202266,no_norway_k_1
+5167,4112,Old Kingdom of Norway,1003,1014,Q202266,no_norway_k_1
+5167,4204,Old Kingdom of Norway,1015,1039,Q202266,no_norway_k_1
+5167,4344,Old Kingdom of Norway,1040,1045,Q202266,no_norway_k_1
+5167,4495,Old Kingdom of Norway,1056,1065,Q202266,no_norway_k_1
+5167,4537,Old Kingdom of Norway,1066,1187,Q202266,no_norway_k_1
+5167,5167,Old Kingdom of Norway,1188,1271,Q202266,no_norway_k_1
+5167,5850,Old Kingdom of Norway,1272,1313,Q202266,no_norway_k_2
+5167,6167,Old Kingdom of Norway,1314,1325,Q202266,no_norway_k_2
+5167,6230,Old Kingdom of Norway,1326,1332,Q202266,no_norway_k_2
+5167,6326,Old Kingdom of Norway,1333,1343,Q202266,no_norway_k_2
+5167,6411,Old Kingdom of Norway,1344,1362,Q202266,no_norway_k_2
+5167,6550,Old Kingdom of Norway,1363,1394,Q202266,no_norway_k_2
+5167,6783,Old Kingdom of Norway,1395,1401,Q202266,no_norway_k_2
+5170,3926,Holy Roman Empire,962,969,Q12548,de_empire_1
+5170,3965,Holy Roman Empire,970,979,Q12548,de_empire_1
+5170,3999,Holy Roman Empire,980,989,Q12548,de_empire_1
+5170,4017,Holy Roman Empire,990,1002,Q12548,de_empire_1
+5170,4107,Holy Roman Empire,1003,1009,Q12548,de_empire_1
+5170,4136,Holy Roman Empire,1010,1017,Q12548,de_empire_1
+5170,4233,Holy Roman Empire,1018,1027,Q12548,de_empire_1
+5170,4247,Holy Roman Empire,1028,1033,Q12548,de_empire_1
+5170,4325,Holy Roman Empire,1034,1039,Q12548,de_empire_1
+5170,4335,Holy Roman Empire,1040,1065,Q12548,de_empire_1
+5170,4548,Holy Roman Empire,1066,1093,Q12548,de_empire_1
+5170,4719,Holy Roman Empire,1094,1098,Q12548,de_empire_1
+5170,4752,Holy Roman Empire,1099,1125,Q12548,de_empire_1
+5170,4811,Holy Roman Empire,1126,1138,Q12548,de_empire_2
+5170,4872,Holy Roman Empire,1139,1146,Q12548,de_empire_2
+5170,4954,Holy Roman Empire,1147,1151,Q12548,de_empire_2
+5170,4987,Holy Roman Empire,1152,1168,Q12548,de_empire_2
+5170,5024,Holy Roman Empire,1169,1176,Q12548,de_empire_2
+5170,5072,Holy Roman Empire,1177,1187,Q12548,de_empire_2
+5170,5170,Holy Roman Empire,1188,1201,Q12548,de_empire_2
+5170,5261,Holy Roman Empire,1202,1205,Q12548,de_empire_2
+5170,5299,Holy Roman Empire,1206,1215,Q12548,de_empire_2
+5170,5440,Holy Roman Empire,1216,1235,Q12548,de_empire_2
+5170,5607,Holy Roman Empire,1236,1240,Q12548,de_empire_2
+5170,5665,Holy Roman Empire,1241,1249,Q12548,de_empire_2
+5170,5718,Holy Roman Empire,1250,1259,Q12548,de_empire_2
+5170,8656,Holy Roman Empire,1619,1621,Q12548,de_empire_minor_1
+5173,4088,Kingdom of Hungary,1000,1002,Q171150,hu_arpad_dyn
+5173,4113,Kingdom of Hungary,1003,1009,Q171150,hu_arpad_dyn
+5173,4130,Kingdom of Hungary,1010,1014,Q171150,hu_arpad_dyn
+5173,4201,Kingdom of Hungary,1015,1017,Q171150,hu_arpad_dyn
+5173,4239,Kingdom of Hungary,1018,1027,Q171150,hu_arpad_dyn
+5173,4244,Kingdom of Hungary,1028,1039,Q171150,hu_arpad_dyn
+5173,4342,Kingdom of Hungary,1040,1065,Q171150,hu_arpad_dyn
+5173,4536,Kingdom of Hungary,1066,1084,Q171150,hu_arpad_dyn
+5173,4666,Kingdom of Hungary,1085,1093,Q171150,hu_arpad_dyn
+5173,4709,Kingdom of Hungary,1094,1098,Q171150,hu_arpad_dyn
+5173,4742,Kingdom of Hungary,1099,1138,Q171150,hu_arpad_dyn
+5173,4862,Kingdom of Hungary,1139,1146,Q171150,hu_arpad_dyn
+5173,4958,Kingdom of Hungary,1147,1168,Q171150,hu_arpad_dyn
+5173,5031,Kingdom of Hungary,1169,1176,Q171150,hu_arpad_dyn
+5173,5065,Kingdom of Hungary,1177,1187,Q171150,hu_arpad_dyn
+5173,5168,Kingdom of Hungary,1188,1191,Q171150,hu_arpad_dyn
+5173,5173,Kingdom of Hungary,1192,1201,Q171150,hu_arpad_dyn
+5173,5267,Kingdom of Hungary,1202,1205,Q171150,hu_arpad_dyn
+5173,5293,Kingdom of Hungary,1206,1209,Q171150,hu_arpad_dyn
+5173,5384,Kingdom of Hungary,1210,1215,Q171150,hu_arpad_dyn
+5173,5449,Kingdom of Hungary,1216,1219,Q171150,hu_arpad_dyn
+5173,5456,Kingdom of Hungary,1220,1235,Q171150,hu_arpad_dyn
+5173,5615,Kingdom of Hungary,1236,1240,Q171150,hu_arpad_dyn
+5173,5670,Kingdom of Hungary,1241,1249,Q171150,hu_arpad_dyn
+5173,5708,Kingdom of Hungary,1250,1259,Q171150,hu_arpad_dyn
+5173,5793,Kingdom of Hungary,1260,1271,Q171150,hu_arpad_dyn
+5173,5848,Kingdom of Hungary,1272,1278,Q171150,hu_arpad_dyn
+5173,5902,Kingdom of Hungary,1279,1293,Q171150,hu_arpad_dyn
+5173,5997,Kingdom of Hungary,1294,1304,Q171150,hu_arpad_dyn
+5173,6062,Kingdom of Hungary,1305,1313,Q171150,hu_later_dyn
+5173,6170,Kingdom of Hungary,1314,1325,Q171150,hu_later_dyn
+5173,6231,Kingdom of Hungary,1326,1332,Q171150,hu_later_dyn
+5173,6330,Kingdom of Hungary,1333,1343,Q171150,hu_later_dyn
+5173,6414,Kingdom of Hungary,1344,1351,Q171150,hu_later_dyn
+5173,6443,Kingdom of Hungary,1352,1362,Q171150,hu_later_dyn
+5173,6552,Kingdom of Hungary,1363,1374,Q171150,hu_later_dyn
+5173,6604,Kingdom of Hungary,1375,1384,Q171150,hu_later_dyn
+5173,6663,Kingdom of Hungary,1385,1394,Q171150,hu_later_dyn
+5173,6784,Kingdom of Hungary,1395,1401,Q171150,hu_later_dyn
+5173,6860,Kingdom of Hungary,1402,1414,Q171150,hu_later_dyn
+5173,6960,Kingdom of Hungary,1415,1421,Q171150,hu_later_dyn
+5173,7052,Kingdom of Hungary,1422,1439,Q171150,hu_later_dyn
+5173,7171,Kingdom of Hungary,1440,1449,Q171150,hu_later_dyn
+5173,7339,Kingdom of Hungary,1459,1462,Q171150,hu_later_dyn
+5173,7356,Kingdom of Hungary,1463,1467,Q171150,hu_later_dyn
+5173,7399,Kingdom of Hungary,1468,1474,Q171150,hu_later_dyn
+5173,7482,Kingdom of Hungary,1475,1481,Q171150,hu_later_dyn
+5173,7536,Kingdom of Hungary,1482,1486,Q171150,hu_later_dyn
+5173,7575,Kingdom of Hungary,1487,1491,Q171150,hu_later_dyn
+5173,7603,Kingdom of Hungary,1492,1520,Q171150,hu_later_dyn
+5173,7921,Kingdom of Hungary,1521,1525,Q171150,hu_later_dyn
+5173,7968,Kingdom of Hungary,1526,1528,Q171150,hu_later_dyn
+5173,7989,Kingdom of Hungary,1529,1533,Q171150,
+5173,8043,Kingdom of Hungary,1534,1539,Q171150,
+5173,8054,Kingdom of Hungary,1540,1546,Q171150,
+5174,4706,Khwarezmid Dynasty,1094,1146,Q486918,
+5174,4990,Khwarezmid Dynasty,1152,1168,Q486918,
+5174,5034,Khwarezmid Dynasty,1169,1176,Q486918,tm_khwarezmid_emp
+5174,5062,Khwarezmid Dynasty,1177,1187,Q486918,tm_khwarezmid_emp
+5174,5165,Khwarezmid Dynasty,1188,1191,Q486918,tm_khwarezmid_emp
+5174,5174,Khwarezmid Dynasty,1192,1201,Q486918,tm_khwarezmid_emp
+5175,3747,(Kingdom of England),936,946,Q179876,gb_anglo_saxon_2
+5175,3810,(Kingdom of England),947,959,Q179876,gb_anglo_saxon_2
+5175,3854,(Kingdom of England),960,979,Q179876,gb_anglo_saxon_2
+5175,3996,(Kingdom of England),980,1014,Q179876,gb_anglo_saxon_2
+5175,4195,(Kingdom of England),1015,1017,Q179876,gb_anglo_saxon_2
+5175,4400,(Kingdom of England),1046,1055,Q179876,gb_anglo_saxon_2
+5175,4485,(Kingdom of England),1056,1065,Q179876,gb_anglo_saxon_2
+5175,4546,(Kingdom of England),1066,1071,Q179876,gb_england_norman
+5175,4607,(Kingdom of England),1072,1084,Q179876,gb_england_norman
+5175,4658,(Kingdom of England),1085,1093,Q179876,gb_england_norman
+5175,4718,(Kingdom of England),1094,1098,Q179876,gb_england_norman
+5175,4749,(Kingdom of England),1099,1146,Q179876,gb_england_norman
+5175,4952,(Kingdom of England),1147,1151,Q179876,gb_england_plantagenet
+5175,4984,(Kingdom of England),1152,1168,Q179876,gb_england_plantagenet
+5175,5022,(Kingdom of England),1169,1176,Q179876,gb_england_plantagenet
+5175,5074,(Kingdom of England),1177,1187,Q179876,gb_england_plantagenet
+5175,5171,(Kingdom of England),1188,1191,Q179876,gb_england_plantagenet
+5175,5175,(Kingdom of England),1192,1201,Q179876,gb_england_plantagenet
+5175,5262,(Kingdom of England),1202,1205,Q179876,gb_england_plantagenet
+5175,5300,(Kingdom of England),1206,1215,Q179876,gb_england_plantagenet
+5175,5442,(Kingdom of England),1216,1219,Q179876,gb_england_plantagenet
+5175,5452,(Kingdom of England),1220,1235,Q179876,gb_england_plantagenet
+5175,5606,(Kingdom of England),1236,1249,Q179876,gb_england_plantagenet
+5175,5717,(Kingdom of England),1250,1271,Q179876,gb_england_plantagenet
+5175,5852,(Kingdom of England),1272,1278,Q179876,gb_england_plantagenet
+5175,5898,(Kingdom of England),1279,1284,Q179876,gb_england_plantagenet
+5175,5950,(Kingdom of England),1285,1293,Q179876,gb_england_plantagenet
+5175,6009,(Kingdom of England),1294,1304,Q179876,gb_england_plantagenet
+5175,6054,(Kingdom of England),1305,1313,Q179876,gb_england_plantagenet
+5175,6176,(Kingdom of England),1314,1325,Q179876,gb_england_plantagenet
+5175,6222,(Kingdom of England),1326,1332,Q179876,gb_england_plantagenet
+5175,6318,(Kingdom of England),1333,1343,Q179876,gb_england_plantagenet
+5175,6402,(Kingdom of England),1344,1351,Q179876,gb_england_plantagenet
+5175,6438,(Kingdom of England),1352,1362,Q179876,gb_england_plantagenet
+5175,6566,(Kingdom of England),1363,1374,Q179876,gb_england_plantagenet
+5175,6615,(Kingdom of England),1375,1384,Q179876,gb_england_plantagenet
+5175,6676,(Kingdom of England),1385,1394,Q179876,gb_england_plantagenet
+5175,6776,(Kingdom of England),1395,1401,Q179876,gb_england_plantagenet
+5175,6851,(Kingdom of England),1402,1414,Q179876,gb_england_plantagenet
+5175,6949,(Kingdom of England),1415,1421,Q179876,gb_england_plantagenet
+5175,7047,(Kingdom of England),1422,1428,Q179876,gb_england_plantagenet
+5175,7096,(Kingdom of England),1429,1430,Q179876,gb_england_plantagenet
+5175,7122,(Kingdom of England),1431,1439,Q179876,gb_england_plantagenet
+5175,7164,(Kingdom of England),1440,1458,Q179876,gb_england_plantagenet
+5175,7332,(Kingdom of England),1459,1481,Q179876,gb_england_plantagenet
+5175,7541,(Kingdom of England),1482,1486,Q179876,gb_england_plantagenet
+5175,7570,(Kingdom of England),1487,1501,Q179876,gb_tudor_stuart
+5175,7689,(Kingdom of England),1502,1539,Q179876,gb_tudor_stuart
+5175,8061,(Kingdom of England),1540,1546,Q179876,gb_tudor_stuart
+5175,8118,(Kingdom of England),1547,1551,Q179876,gb_tudor_stuart
+5175,8154,(Kingdom of England),1552,1555,Q179876,gb_tudor_stuart
+5175,8225,(Kingdom of England),1556,1563,Q179876,gb_tudor_stuart
+5175,8291,(Kingdom of England),1564,1578,Q179876,gb_tudor_stuart
+5175,8362,(Kingdom of England),1579,1581,Q179876,gb_tudor_stuart
+5175,8385,(Kingdom of England),1582,1587,Q179876,gb_tudor_stuart
+5175,8425,(Kingdom of England),1588,1594,Q179876,gb_tudor_stuart
+5175,8491,(Kingdom of England),1595,1599,Q179876,gb_tudor_stuart
+5175,8536,(Kingdom of England),1600,1601,Q179876,gb_tudor_stuart
+5175,8545,(Kingdom of England),1602,1608,Q179876,gb_tudor_stuart
+5175,8575,(Kingdom of England),1609,1611,Q179876,gb_tudor_stuart
+5175,8626,(Kingdom of England),1612,1618,Q179876,gb_tudor_stuart
+5175,8658,(Kingdom of England),1619,1621,Q179876,gb_tudor_stuart
+5175,8666,(Kingdom of England),1622,1625,Q179876,gb_tudor_stuart
+5175,8711,(Kingdom of England),1626,1628,Q179876,gb_tudor_stuart
+5175,8721,(Kingdom of England),1629,1631,Q179876,gb_tudor_stuart
+5175,8771,(Kingdom of England),1632,1635,Q179876,gb_tudor_stuart
+5175,8788,(Kingdom of England),1636,1639,Q179876,gb_tudor_stuart
+5175,8847,(Kingdom of England),1640,1641,Q179876,gb_tudor_stuart
+5175,8903,(Kingdom of England),1642,1644,Q179876,gb_tudor_stuart
+5175,8934,(Kingdom of England),1645,1647,Q179876,gb_tudor_stuart
+5175,8972,(Kingdom of England),1648,1652,Q179876,gb_tudor_stuart
+5175,8989,(Kingdom of England),1653,1658,Q179876,gb_tudor_stuart
+5175,9038,(Kingdom of England),1659,1661,Q179876,gb_tudor_stuart
+5175,9081,(Kingdom of England),1662,1669,Q179876,gb_tudor_stuart
+5175,9126,(Kingdom of England),1670,1672,Q179876,gb_tudor_stuart
+5175,9152,(Kingdom of England),1673,1676,Q179876,gb_tudor_stuart
+5175,9214,(Kingdom of England),1677,1682,Q179876,gb_tudor_stuart
+5175,9229,(Kingdom of England),1683,1686,Q179876,gb_tudor_stuart
+5175,9294,(Kingdom of England),1687,1690,Q179876,gb_tudor_stuart
+5175,9309,(Kingdom of England),1691,1695,Q179876,
+5175,9353,(Kingdom of England),1696,1699,Q179876,
+5175,9387,(Kingdom of England),1700,1701,Q179876,
+5175,9436,(Kingdom of England),1702,1705,Q179876,
+5175,9451,(Kingdom of England),1706,1708,Q179876,
+5176,4751,Kingdom of Jerusalem,1099,1110,Q55502,il_jerusalem_k_1
+5176,4798,Kingdom of Jerusalem,1111,1125,Q55502,il_jerusalem_k_1
+5176,4814,Kingdom of Jerusalem,1126,1168,Q55502,il_jerusalem_k_1
+5176,5021,Kingdom of Jerusalem,1169,1187,Q55502,il_jerusalem_k_1
+5176,5172,Kingdom of Jerusalem,1188,1191,Q55502,
+5176,5176,Kingdom of Jerusalem,1192,1235,Q55502,il_jerusalem_k_2
+5176,5605,Kingdom of Jerusalem,1236,1259,Q55502,il_jerusalem_k_2
+5176,5789,Kingdom of Jerusalem,1260,1271,Q55502,il_jerusalem_k_2
+5176,5851,Kingdom of Jerusalem,1272,1284,Q55502,il_jerusalem_k_2
+5176,5946,Kingdom of Jerusalem,1285,1293,Q55502,il_jerusalem_k_2
+5177,3276,County of Urgell,870,877,Q1514510,
+5177,3346,County of Urgell,878,895,Q1514510,
+5177,3496,County of Urgell,896,897,Q1514510,
+5177,3534,County of Urgell,898,959,Q1514510,
+5177,3914,County of Urgell,961,969,Q1514510,
+5177,4084,County of Urgell,1000,1014,Q1514510,
+5177,4194,County of Urgell,1015,1027,Q1514510,
+5177,4338,County of Urgell,1040,1065,Q1514510,
+5177,4550,County of Urgell,1066,1071,Q1514510,
+5177,4610,County of Urgell,1072,1093,Q1514510,
+5177,4713,County of Urgell,1094,1098,Q1514510,
+5177,4755,County of Urgell,1099,1110,Q1514510,
+5177,4804,County of Urgell,1111,1125,Q1514510,
+5177,4822,County of Urgell,1126,1168,Q1514510,
+5177,5026,County of Urgell,1169,1176,Q1514510,
+5177,5069,County of Urgell,1177,1187,Q1514510,
+5177,5169,County of Urgell,1188,1191,Q1514510,
+5177,5177,County of Urgell,1192,1201,Q1514510,
+5177,5259,County of Urgell,1202,1235,Q1514510,
+5177,5896,County of Urgell,1279,1343,Q1514510,
+5177,6399,County of Urgell,1344,1515,Q1514510,
+5177,7826,County of Urgell,1516,1518,Q1514510,
+5177,7884,County of Urgell,1519,1555,Q1514510,
+5177,8223,County of Urgell,1556,1639,Q1514510,
+5177,8850,County of Urgell,1640,1641,Q1514510,
+5177,8905,County of Urgell,1642,1701,Q1514510,
+5177,9437,County of Urgell,1702,1708,Q1514510,
+5177,9515,County of Urgell,1709,1712,Q1514510,
+5177,9523,County of Urgell,1713,1733,Q1514510,
+5177,9672,County of Urgell,1734,1795,Q1514510,
+5177,10433,County of Urgell,1796,1796,Q1514510,
+5177,10461,County of Urgell,1797,1802,Q1514510,
+5177,10611,County of Urgell,1803,1806,Q1514510,
+5177,10713,County of Urgell,1807,1808,Q1514510,
+5178,4949,Principality of Halych,1147,1168,Q3403551,
+5178,5025,Principality of Halych,1169,1176,Q3403551,
+5178,5068,Principality of Halych,1177,1187,Q3403551,
+5178,5178,Principality of Halych,1192,1201,Q3403551,
+5179,4132,Kingdom of Georgia,1010,1045,Q154667,ge_georgia_k_2
+5179,4405,Kingdom of Georgia,1046,1071,Q154667,ge_georgia_k_2
+5179,4613,Kingdom of Georgia,1072,1084,Q154667,ge_georgia_k_2
+5179,4653,Kingdom of Georgia,1085,1098,Q154667,ge_georgia_k_2
+5179,4756,Kingdom of Georgia,1099,1110,Q154667,ge_georgia_k_2
+5179,4802,Kingdom of Georgia,1111,1125,Q154667,ge_georgia_k_2
+5179,4820,Kingdom of Georgia,1126,1138,Q154667,ge_georgia_k_2
+5179,4865,Kingdom of Georgia,1139,1146,Q154667,ge_georgia_k_2
+5179,4951,Kingdom of Georgia,1147,1168,Q154667,ge_georgia_k_2
+5179,5028,Kingdom of Georgia,1169,1191,Q154667,ge_georgia_k_2
+5179,5179,Kingdom of Georgia,1192,1201,Q154667,ge_georgia_k_2
+5179,5258,Kingdom of Georgia,1202,1205,Q154667,ge_georgia_k_2
+5179,5295,Kingdom of Georgia,1206,1209,Q154667,ge_georgia_k_2
+5179,5386,Kingdom of Georgia,1210,1215,Q154667,ge_georgia_k_2
+5179,5436,Kingdom of Georgia,1216,1226,Q154667,ge_georgia_k_2
+5179,5526,Kingdom of Georgia,1227,1235,Q154667,ge_georgia_k_2
+5179,5603,Kingdom of Georgia,1236,1240,Q154667,ge_georgia_k_2
+5179,6322,Kingdom of Georgia,1333,1343,Q154667,ge_georgia_k_3
+5179,6395,Kingdom of Georgia,1344,1374,Q154667,ge_georgia_k_3
+5179,6612,Kingdom of Georgia,1375,1384,Q154667,ge_georgia_k_3
+5179,6679,Kingdom of Georgia,1385,1394,Q154667,ge_georgia_k_3
+5179,6778,Kingdom of Georgia,1395,1401,Q154667,ge_georgia_k_3
+5179,6848,Kingdom of Georgia,1402,1414,Q154667,ge_georgia_k_3
+5179,6945,Kingdom of Georgia,1415,1421,Q154667,ge_georgia_k_3
+5179,7044,Kingdom of Georgia,1422,1462,Q154667,ge_georgia_k_3
+5179,7404,Kingdom of Georgia,1468,1506,Q154667,
+5179,7769,Kingdom of Georgia,1507,1515,Q154667,
+5179,7825,Kingdom of Georgia,1516,1539,Q154667,
+5179,8057,Kingdom of Georgia,1540,1551,Q154667,
+5179,8150,Kingdom of Georgia,1552,1578,Q154667,
+5179,9453,Kingdom of Georgia,1706,1726,Q154667,
+5179,9643,Kingdom of Georgia,1727,1737,Q154667,
+5179,9795,Kingdom of Georgia,1744,1762,Q154667,
+5179,10010,Kingdom of Georgia,1763,1774,Q154667,
+5179,10146,Kingdom of Georgia,1775,1795,Q154667,
+5179,10432,Kingdom of Georgia,1796,1796,Q154667,
+5179,10460,Kingdom of Georgia,1797,1799,Q154667,
+5179,10516,Kingdom of Georgia,1800,1802,Q154667,
+5180,2984,Ghana Empire,793,1084,Q206789,mr_wagadu_2
+5180,4646,Ghana Empire,1085,1191,Q206789,mr_wagadu_3
+5180,5180,Ghana Empire,1192,1201,Q206789,mr_wagadu_3
+5181,2368,Byzantine Empire,633,633,Q112039853,tr_byzantine_emp_1
+5181,2394,Byzantine Empire,634,637,Q112039853,tr_byzantine_emp_1
+5181,2412,Byzantine Empire,638,640,Q112039853,tr_byzantine_emp_1
+5181,2435,Byzantine Empire,641,646,Q112039853,tr_byzantine_emp_1
+5181,2479,Byzantine Empire,647,655,Q112039853,tr_byzantine_emp_1
+5181,2495,Byzantine Empire,656,660,Q112039853,tr_byzantine_emp_1
+5181,2513,Byzantine Empire,661,665,Q112039853,tr_byzantine_emp_1
+5181,2553,Byzantine Empire,666,673,Q112039853,tr_byzantine_emp_1
+5181,2567,Byzantine Empire,674,681,Q112039853,tr_byzantine_emp_1
+5181,2587,Byzantine Empire,682,691,Q112039853,tr_byzantine_emp_1
+5181,2618,Byzantine Empire,692,704,Q112039853,tr_byzantine_emp_1
+5181,2652,Byzantine Empire,705,717,Q112039853,tr_byzantine_emp_1
+5181,2684,Byzantine Empire,718,723,Q112039853,tr_byzantine_emp_1
+5181,2709,Byzantine Empire,724,731,Q112039853,tr_byzantine_emp_1
+5181,2716,Byzantine Empire,732,740,Q112039853,tr_byzantine_emp_1
+5181,2752,Byzantine Empire,741,749,Q112039853,tr_byzantine_emp_1
+5181,2756,Byzantine Empire,750,750,Q112039853,tr_byzantine_emp_1
+5181,2795,Byzantine Empire,751,767,Q112039853,tr_byzantine_emp_1
+5181,2865,Byzantine Empire,768,777,Q112039853,tr_byzantine_emp_1
+5181,2917,Byzantine Empire,778,782,Q112039853,tr_byzantine_emp_1
+5181,2944,Byzantine Empire,783,787,Q112039853,tr_byzantine_emp_1
+5181,2964,Byzantine Empire,788,805,Q112039853,tr_byzantine_emp_1
+5181,3024,Byzantine Empire,806,813,Q112039853,tr_byzantine_emp_1
+5181,3044,Byzantine Empire,814,829,Q112039853,tr_byzantine_emp_1
+5181,3089,Byzantine Empire,830,839,Q112039853,tr_byzantine_emp_1
+5181,3136,Byzantine Empire,840,849,Q112039853,tr_byzantine_emp_1
+5181,3150,Byzantine Empire,850,859,Q112039853,tr_byzantine_emp_1
+5181,3202,Byzantine Empire,860,865,Q112039853,tr_byzantine_emp_1
+5181,3242,Byzantine Empire,866,869,Q112039853,tr_byzantine_emp_1
+5181,3257,Byzantine Empire,870,874,Q112039853,tr_byzantine_emp_2
+5181,3323,Byzantine Empire,875,875,Q112039853,tr_byzantine_emp_2
+5181,3328,Byzantine Empire,876,877,Q112039853,tr_byzantine_emp_2
+5181,3366,Byzantine Empire,878,879,Q112039853,tr_byzantine_emp_2
+5181,3378,Byzantine Empire,880,885,Q112039853,tr_byzantine_emp_2
+5181,3423,Byzantine Empire,886,895,Q112039853,tr_byzantine_emp_2
+5181,3506,Byzantine Empire,896,897,Q112039853,tr_byzantine_emp_2
+5181,3518,Byzantine Empire,898,910,Q112039853,tr_byzantine_emp_2
+5181,3606,Byzantine Empire,911,921,Q112039853,tr_byzantine_emp_2
+5181,3657,Byzantine Empire,922,925,Q112039853,tr_byzantine_emp_2
+5181,3720,Byzantine Empire,926,935,Q112039853,tr_byzantine_emp_2
+5181,3740,Byzantine Empire,936,946,Q112039853,tr_byzantine_emp_2
+5181,3795,Byzantine Empire,947,959,Q112039853,tr_byzantine_emp_2
+5181,3843,Byzantine Empire,960,960,Q112039853,tr_byzantine_emp_2
+5181,3908,Byzantine Empire,961,961,Q112039853,tr_byzantine_emp_2
+5181,3923,Byzantine Empire,962,969,Q112039853,tr_byzantine_emp_2
+5181,3952,Byzantine Empire,970,979,Q112039853,tr_byzantine_emp_2
+5181,4012,Byzantine Empire,980,989,Q112039853,tr_byzantine_emp_2
+5181,4036,Byzantine Empire,990,999,Q112039853,tr_byzantine_emp_2
+5181,4098,Byzantine Empire,1000,1002,Q112039853,tr_byzantine_emp_2
+5181,4104,Byzantine Empire,1003,1009,Q112039853,tr_byzantine_emp_2
+5181,4139,Byzantine Empire,1010,1014,Q112039853,tr_byzantine_emp_2
+5181,4191,Byzantine Empire,1015,1017,Q112039853,tr_byzantine_emp_2
+5181,4230,Byzantine Empire,1018,1027,Q112039853,tr_byzantine_emp_2
+5181,4253,Byzantine Empire,1028,1039,Q112039853,tr_byzantine_emp_2
+5181,4362,Byzantine Empire,1040,1045,Q112039853,tr_byzantine_emp_2
+5181,4408,Byzantine Empire,1046,1055,Q112039853,tr_byzantine_emp_2
+5181,4515,Byzantine Empire,1056,1065,Q112039853,tr_byzantine_emp_2
+5181,4527,Byzantine Empire,1066,1071,Q112039853,tr_byzantine_emp_2
+5181,4588,Byzantine Empire,1072,1084,Q112039853,tr_byzantine_emp_2
+5181,4650,Byzantine Empire,1085,1093,Q112039853,tr_byzantine_emp_3
+5181,4723,Byzantine Empire,1094,1098,Q112039853,tr_byzantine_emp_3
+5181,4760,Byzantine Empire,1099,1110,Q112039853,tr_byzantine_emp_3
+5181,4794,Byzantine Empire,1111,1125,Q112039853,tr_byzantine_emp_3
+5181,4809,Byzantine Empire,1126,1138,Q112039853,tr_byzantine_emp_3
+5181,4854,Byzantine Empire,1139,1146,Q112039853,tr_byzantine_emp_3
+5181,4946,Byzantine Empire,1147,1151,Q112039853,tr_byzantine_emp_3
+5181,5010,Byzantine Empire,1152,1168,Q112039853,tr_byzantine_emp_3
+5181,5017,Byzantine Empire,1169,1176,Q112039853,tr_byzantine_emp_3
+5181,5078,Byzantine Empire,1177,1187,Q112039853,tr_byzantine_emp_3
+5181,5145,Byzantine Empire,1188,1191,Q112039853,tr_byzantine_emp_3
+5181,5181,Byzantine Empire,1192,1201,Q112039853,tr_byzantine_emp_3
+5181,5251,Byzantine Empire,1202,1205,Q112039853,tr_byzantine_emp_3
+5181,5273,Byzantine Empire,1206,1226,Q112039853,
+5181,5911,Byzantine Empire,1279,1284,Q112039853,
+5181,5967,Byzantine Empire,1285,1293,Q112039853,
+5181,5983,Byzantine Empire,1294,1304,Q112039853,
+5181,6072,Byzantine Empire,1305,1313,Q112039853,
+5181,6151,Byzantine Empire,1314,1325,Q112039853,
+5181,6241,Byzantine Empire,1326,1332,Q112039853,
+5181,6302,Byzantine Empire,1333,1343,Q112039853,
+5181,6392,Byzantine Empire,1344,1351,Q112039853,
+5181,6433,Byzantine Empire,1352,1362,Q112039853,
+5181,6535,Byzantine Empire,1363,1374,Q112039853,
+5181,6581,Byzantine Empire,1375,1384,Q112039853,
+5181,6682,Byzantine Empire,1385,1394,Q112039853,
+5181,6799,Byzantine Empire,1395,1401,Q112039853,
+5181,6885,Byzantine Empire,1407,1414,Q112039853,
+5181,6942,Byzantine Empire,1415,1430,Q112039853,
+5181,7132,Byzantine Empire,1431,1439,Q112039853,
+5181,7189,Byzantine Empire,1440,1467,Q112039853,
+5181,7418,Byzantine Empire,1468,1474,Q112039853,
+5182,5182,Kingdom of Cyprus,1192,1362,Q213638,cy_cyprus_k
+5182,6531,Kingdom of Cyprus,1363,1486,Q213638,cy_cyprus_k
+5182,7563,Kingdom of Cyprus,1487,1491,Q213638,cy_cyprus_k
+5183,4849,(Duchies of Poland),1139,1146,Q2984183,pl_piast_dyn_2
+5183,4943,(Duchies of Poland),1147,1168,Q2984183,pl_piast_dyn_2
+5183,5020,(Duchies of Poland),1169,1176,Q2984183,pl_piast_dyn_2
+5183,5075,(Duchies of Poland),1177,1187,Q2984183,pl_piast_dyn_2
+5183,5141,(Duchies of Poland),1188,1191,Q2984183,pl_piast_dyn_2
+5183,5183,(Duchies of Poland),1192,1201,Q2984183,pl_piast_dyn_2
+5183,5249,(Duchies of Poland),1202,1205,Q2984183,pl_piast_dyn_2
+5183,5269,(Duchies of Poland),1206,1209,Q2984183,pl_piast_dyn_2
+5183,5364,(Duchies of Poland),1210,1215,Q2984183,pl_piast_dyn_2
+5183,5428,(Duchies of Poland),1216,1219,Q2984183,pl_piast_dyn_2
+5183,5467,(Duchies of Poland),1220,1226,Q2984183,pl_piast_dyn_2
+5183,5504,(Duchies of Poland),1227,1235,Q2984183,pl_piast_dyn_2
+5183,5629,(Duchies of Poland),1236,1240,Q2984183,pl_piast_dyn_2
+5183,5691,(Duchies of Poland),1241,1249,Q2984183,pl_piast_dyn_2
+5183,5697,(Duchies of Poland),1250,1259,Q2984183,pl_piast_dyn_2
+5183,5813,(Duchies of Poland),1260,1271,Q2984183,pl_piast_dyn_2
+5183,5868,(Duchies of Poland),1272,1278,Q2984183,pl_piast_dyn_2
+5183,5909,(Duchies of Poland),1279,1284,Q2984183,pl_piast_dyn_2
+5183,5963,(Duchies of Poland),1285,1293,Q2984183,pl_piast_dyn_2
+5183,5976,(Duchies of Poland),1294,1304,Q2984183,pl_piast_dyn_2
+5184,3213,Sind-Habbari Dynasty,860,874,Q5636647,pk_sind_abbasid_fatimid
+5184,3309,Sind-Habbari Dynasty,875,935,Q5636647,pk_sind_abbasid_fatimid
+5184,3746,Sind-Habbari Dynasty,936,979,Q5636647,pk_sind_abbasid_fatimid
+5184,3994,Sind-Habbari Dynasty,980,1014,Q5636647,pk_sind_abbasid_fatimid
+5184,4181,Sind-Habbari Dynasty,1015,1017,Q5636647,pk_sind_abbasid_fatimid
+5184,4225,Sind-Habbari Dynasty,1018,1027,Q5636647,pk_sind_abbasid_fatimid
+5184,4264,Sind-Habbari Dynasty,1028,1055,Q5636647,pk_sind_abbasid_fatimid
+5184,4514,Sind-Habbari Dynasty,1056,1110,Q5636647,pk_sind_abbasid_fatimid
+5184,4792,Sind-Habbari Dynasty,1111,1176,Q5636647,pk_sind_abbasid_fatimid
+5184,5082,Sind-Habbari Dynasty,1177,1187,Q5636647,pk_sind_abbasid_fatimid
+5184,5154,Sind-Habbari Dynasty,1188,1191,Q5636647,pk_sind_abbasid_fatimid
+5184,5184,Sind-Habbari Dynasty,1192,1201,Q5636647,pk_sind_abbasid_fatimid
+5185,5083,Ayyubid Sultanate,1177,1187,Q180114,eg_ayyubid_sultanate
+5185,5155,Ayyubid Sultanate,1188,1191,Q180114,eg_ayyubid_sultanate
+5185,5185,Ayyubid Sultanate,1192,1201,Q180114,eg_ayyubid_sultanate
+5185,5241,Ayyubid Sultanate,1202,1219,Q180114,eg_ayyubid_sultanate
+5185,5459,Ayyubid Sultanate,1220,1226,Q180114,eg_ayyubid_sultanate
+5185,5512,Ayyubid Sultanate,1227,1235,Q180114,eg_ayyubid_sultanate
+5185,5617,Ayyubid Sultanate,1236,1240,Q180114,eg_ayyubid_sultanate
+5185,5683,Ayyubid Sultanate,1241,1249,Q180114,eg_ayyubid_sultanate
+5186,4994,Ghurid Dynasty,1152,1176,Q199443,af_ghur_principality
+5186,5081,Ghurid Dynasty,1177,1187,Q199443,af_ghur_principality
+5186,5150,Ghurid Dynasty,1188,1191,Q199443,af_ghur_principality
+5186,5186,Ghurid Dynasty,1192,1201,Q199443,af_ghur_principality
+5186,5236,Ghurid Dynasty,1202,1205,Q199443,af_ghur_principality
+5186,5281,Ghurid Dynasty,1206,1209,Q199443,af_ghur_principality
+5187,4641,Gahadavala Dynasty,1085,1151,Q1147823,in_gahadavala_dyn
+5187,4998,Gahadavala Dynasty,1152,1191,Q1147823,in_gahadavala_dyn
+5187,5187,Gahadavala Dynasty,1192,1201,Q1147823,in_gahadavala_dyn
+5188,4455,Principality of Volhynia,1056,1191,Q680472,
+5188,5188,Principality of Volhynia,1192,1201,Q680472,
+5189,4893,Duchy of Sandomierz,1139,1146,Q16933165,pl_piast_dyn_2
+5189,4930,Duchy of Sandomierz,1147,1168,Q16933165,pl_piast_dyn_2
+5189,5092,Duchy of Sandomierz,1177,1187,Q16933165,pl_piast_dyn_2
+5189,5130,Duchy of Sandomierz,1188,1191,Q16933165,pl_piast_dyn_2
+5189,5189,Duchy of Sandomierz,1192,1201,Q16933165,pl_piast_dyn_2
+5189,5235,Duchy of Sandomierz,1202,1205,Q16933165,pl_piast_dyn_2
+5189,5331,Duchy of Sandomierz,1206,1209,Q16933165,pl_piast_dyn_2
+5189,5354,Duchy of Sandomierz,1210,1215,Q16933165,pl_piast_dyn_2
+5189,5416,Duchy of Sandomierz,1216,1219,Q16933165,pl_piast_dyn_2
+5189,5488,Duchy of Sandomierz,1220,1226,Q16933165,pl_piast_dyn_2
+5189,5547,Duchy of Sandomierz,1227,1240,Q16933165,pl_piast_dyn_2
+5189,5643,Duchy of Sandomierz,1241,1249,Q16933165,pl_piast_dyn_2
+5189,5736,Duchy of Sandomierz,1250,1271,Q16933165,pl_piast_dyn_2
+5189,5819,Duchy of Sandomierz,1272,1278,Q16933165,pl_piast_dyn_2
+5189,5886,Duchy of Sandomierz,1279,1284,Q16933165,pl_piast_dyn_2
+5189,5933,Duchy of Sandomierz,1285,1293,Q16933165,pl_piast_dyn_2
+5189,6035,Duchy of Sandomierz,1294,1304,Q16933165,pl_piast_dyn_2
+5190,2294,Kashmir,626,633,Q43100,
+5190,2385,Kashmir,634,655,Q43100,
+5190,2487,Kashmir,656,673,Q43100,
+5190,2577,Kashmir,674,681,Q43100,
+5190,2604,Kashmir,682,691,Q43100,
+5190,2612,Kashmir,692,731,Q43100,
+5190,2722,Kashmir,732,749,Q43100,
+5190,2774,Kashmir,750,750,Q43100,
+5190,2804,Kashmir,751,756,Q43100,
+5190,2843,Kashmir,757,771,Q43100,
+5190,2885,Kashmir,772,849,Q43100,
+5190,3167,Kashmir,850,859,Q43100,
+5190,3185,Kashmir,860,874,Q43100,
+5190,3297,Kashmir,875,959,Q43100,
+5190,3873,Kashmir,960,1009,Q43100,
+5190,4150,Kashmir,1010,1027,Q43100,
+5190,4265,Kashmir,1028,1055,Q43100,
+5190,4454,Kashmir,1056,1151,Q43100,
+5190,4967,Kashmir,1152,1176,Q43100,
+5190,5090,Kashmir,1177,1187,Q43100,
+5190,5127,Kashmir,1188,1191,Q43100,
+5190,5190,Kashmir,1192,1201,Q43100,
+5190,5232,Kashmir,1202,1209,Q43100,
+5190,5356,Kashmir,1210,1215,Q43100,
+5190,5415,Kashmir,1216,1226,Q43100,
+5190,5550,Kashmir,1227,1235,Q43100,
+5190,6037,Kashmir,1294,1325,Q43100,
+5190,6198,Kashmir,1326,1332,Q43100,
+5190,6286,Kashmir,1333,1343,Q43100,
+5191,4368,County of Pallars Sobirà,1040,1191,Q12719,
+5191,5191,County of Pallars Sobirà,1192,1201,Q12719,
+5192,5054,Crown of Aragon,1169,1176,Q204920,es_aragon_crown
+5192,5094,Crown of Aragon,1177,1187,Q204920,es_aragon_crown
+5192,5134,Crown of Aragon,1188,1191,Q204920,es_aragon_crown
+5192,5192,Crown of Aragon,1192,1201,Q204920,es_aragon_crown
+5192,5219,Crown of Aragon,1202,1205,Q204920,es_aragon_crown
+5192,5332,Crown of Aragon,1206,1215,Q204920,es_aragon_crown
+5192,5404,Crown of Aragon,1216,1235,Q204920,es_aragon_crown
+5192,5557,Crown of Aragon,1236,1240,Q204920,es_aragon_crown
+5192,5639,Crown of Aragon,1241,1249,Q204920,es_aragon_crown
+5192,5753,Crown of Aragon,1250,1259,Q204920,es_aragon_crown
+5192,5764,Crown of Aragon,1260,1278,Q204920,es_aragon_crown
+5192,5874,Crown of Aragon,1279,1284,Q204920,es_aragon_crown
+5192,5918,Crown of Aragon,1285,1293,Q204920,es_aragon_crown
+5192,6041,Crown of Aragon,1294,1304,Q204920,es_aragon_crown
+5192,6089,Crown of Aragon,1305,1325,Q204920,es_aragon_crown
+5192,6195,Crown of Aragon,1326,1343,Q204920,es_aragon_crown
+5192,6359,Crown of Aragon,1344,1362,Q204920,es_aragon_crown
+5192,6518,Crown of Aragon,1363,1374,Q204920,es_aragon_crown
+5192,6653,Crown of Aragon,1375,1384,Q204920,es_aragon_crown
+5192,6714,Crown of Aragon,1385,1394,Q204920,es_aragon_crown
+5192,6744,Crown of Aragon,1395,1401,Q204920,es_aragon_crown
+5192,6807,Crown of Aragon,1402,1406,Q204920,es_aragon_crown
+5192,6924,Crown of Aragon,1407,1414,Q204920,es_aragon_crown
+5192,6981,Crown of Aragon,1415,1421,Q204920,es_aragon_crown
+5192,7012,Crown of Aragon,1422,1428,Q204920,es_aragon_crown
+5192,7073,Crown of Aragon,1429,1449,Q204920,es_aragon_crown
+5192,7241,Crown of Aragon,1450,1452,Q204920,es_aragon_crown
+5192,7284,Crown of Aragon,1453,1458,Q204920,es_aragon_crown
+5192,7309,Crown of Aragon,1459,1462,Q204920,es_aragon_crown
+5192,7380,Crown of Aragon,1463,1481,Q204920,es_aragon_crown
+5192,7513,Crown of Aragon,1482,1496,Q204920,es_aragon_crown
+5192,7655,Crown of Aragon,1497,1501,Q204920,es_aragon_crown
+5192,7714,Crown of Aragon,1502,1506,Q204920,es_aragon_crown
+5192,7752,Crown of Aragon,1507,1511,Q204920,es_aragon_crown
+5192,7777,Crown of Aragon,1512,1515,Q204920,es_aragon_crown
+5193,4453,Halych-Volhynia occupation,1056,1065,Q239502,
+5193,4584,Halych-Volhynia occupation,1066,1071,Q239502,
+5193,4636,Halych-Volhynia occupation,1072,1084,Q239502,
+5193,4683,Halych-Volhynia occupation,1085,1093,Q239502,
+5193,4695,Halych-Volhynia occupation,1094,1146,Q239502,
+5193,4915,Halych-Volhynia occupation,1147,1187,Q239502,
+5193,5137,Halych-Volhynia occupation,1188,1191,Q239502,
+5193,5193,Halych-Volhynia occupation,1192,1205,Q239502,
+5193,5333,Halych-Volhynia occupation,1206,1235,Q239502,
+5193,5556,Halych-Volhynia occupation,1236,1240,Q239502,
+5194,5132,Kamakura Shogunate,1188,1191,Q736839,jp_kamakura
+5194,5194,Kamakura Shogunate,1192,1325,Q736839,jp_kamakura
+5194,6189,Kamakura Shogunate,1326,1332,Q736839,jp_kamakura
+5195,5110,Kingdom of Serbia,1188,1191,Q241748,rs_serbia_k
+5195,5195,Kingdom of Serbia,1192,1201,Q241748,rs_serbia_k
+5195,5216,Kingdom of Serbia,1202,1205,Q241748,rs_serbia_k
+5195,5309,Kingdom of Serbia,1206,1209,Q241748,rs_serbia_k
+5195,5344,Kingdom of Serbia,1210,1215,Q241748,rs_serbia_k
+5195,5397,Kingdom of Serbia,1216,1219,Q241748,rs_serbia_k
+5195,5500,Kingdom of Serbia,1220,1226,Q241748,rs_serbia_k
+5195,5535,Kingdom of Serbia,1227,1235,Q241748,rs_serbia_k
+5195,5594,Kingdom of Serbia,1236,1240,Q241748,rs_serbia_k
+5195,5657,Kingdom of Serbia,1241,1249,Q241748,rs_serbia_k
+5195,5723,Kingdom of Serbia,1250,1271,Q241748,rs_serbia_k
+5195,5840,Kingdom of Serbia,1272,1284,Q241748,rs_serbia_k
+5195,5942,Kingdom of Serbia,1285,1293,Q241748,rs_serbia_k
+5195,6017,Kingdom of Serbia,1294,1304,Q241748,rs_serbia_k
+5195,6111,Kingdom of Serbia,1305,1313,Q241748,rs_serbia_k
+5195,6121,Kingdom of Serbia,1314,1325,Q241748,rs_serbia_k
+5195,6213,Kingdom of Serbia,1326,1332,Q241748,rs_serbia_k
+5195,6264,Kingdom of Serbia,1333,1351,Q241748,rs_serbia_k
+5195,11991,Kingdom of Serbia,1880,1884,Q241748,
+5196,4696,Sultanate of Rum,1094,1098,Q975405,tr_rum_sultanate
+5196,4732,Sultanate of Rum,1099,1138,Q975405,tr_rum_sultanate
+5196,4873,Sultanate of Rum,1139,1146,Q975405,tr_rum_sultanate
+5196,4910,Sultanate of Rum,1147,1151,Q975405,tr_rum_sultanate
+5196,4976,Sultanate of Rum,1152,1176,Q975405,tr_rum_sultanate
+5196,5100,Sultanate of Rum,1177,1187,Q975405,tr_rum_sultanate
+5196,5108,Sultanate of Rum,1188,1191,Q975405,tr_rum_sultanate
+5196,5196,Sultanate of Rum,1192,1201,Q975405,tr_rum_sultanate
+5196,5213,Sultanate of Rum,1202,1205,Q975405,tr_rum_sultanate
+5196,5305,Sultanate of Rum,1206,1209,Q975405,tr_rum_sultanate
+5196,5340,Sultanate of Rum,1210,1215,Q975405,tr_rum_sultanate
+5196,5396,Sultanate of Rum,1216,1226,Q975405,tr_rum_sultanate
+5196,5530,Sultanate of Rum,1227,1249,Q975405,tr_rum_sultanate
+5196,5727,Sultanate of Rum,1250,1259,Q975405,
+5196,6120,Sultanate of Rum,1305,1313,Q975405,
+5197,5047,Duchy of Wrocław,1169,1176,Q568638,pl_piast_dyn_2
+5197,5098,Duchy of Wrocław,1177,1191,Q568638,pl_piast_dyn_2
+5197,5197,Duchy of Wrocław,1192,1201,Q568638,pl_piast_dyn_2
+5198,3773,Hamdanid Emirates,936,946,Q837187,
+5198,3821,Hamdanid Emirates,947,959,Q837187,
+5198,3878,Hamdanid Emirates,960,961,Q837187,
+5198,3919,Hamdanid Emirates,962,969,Q837187,
+5198,3933,Hamdanid Emirates,970,979,Q837187,
+5198,3979,Hamdanid Emirates,980,989,Q837187,
+5198,4069,Hamdanid Emirates,990,1027,Q837187,
+5198,4283,Hamdanid Emirates,1028,1033,Q837187,
+5198,4296,Hamdanid Emirates,1034,1045,Q837187,
+5198,4433,Hamdanid Emirates,1046,1055,Q837187,
+5198,4480,Hamdanid Emirates,1056,1065,Q837187,
+5198,4559,Hamdanid Emirates,1066,1125,Q837187,
+5198,4839,Hamdanid Emirates,1126,1138,Q837187,
+5198,4877,Hamdanid Emirates,1139,1191,Q837187,
+5198,5198,Hamdanid Emirates,1192,1201,Q837187,
+5198,5212,Hamdanid Emirates,1202,1205,Q837187,
+5198,5304,Hamdanid Emirates,1206,1209,Q837187,
+5198,5341,Hamdanid Emirates,1210,1215,Q837187,
+5198,5394,Hamdanid Emirates,1216,1219,Q837187,
+5198,5496,Hamdanid Emirates,1220,1226,Q837187,
+5198,5532,Hamdanid Emirates,1227,1235,Q837187,
+5198,5588,Hamdanid Emirates,1236,1249,Q837187,
+5198,5728,Hamdanid Emirates,1250,1259,Q837187,
+5199,5117,Second Bulgarian Empire,1188,1191,Q420759,
+5199,5199,Second Bulgarian Empire,1192,1201,Q420759,
+5199,5210,Second Bulgarian Empire,1202,1205,Q420759,
+5199,5320,Second Bulgarian Empire,1206,1209,Q420759,
+5199,5346,Second Bulgarian Empire,1210,1215,Q420759,
+5199,5391,Second Bulgarian Empire,1216,1219,Q420759,
+5199,5495,Second Bulgarian Empire,1220,1226,Q420759,
+5199,5539,Second Bulgarian Empire,1227,1235,Q420759,
+5199,5581,Second Bulgarian Empire,1236,1240,Q420759,
+5199,5652,Second Bulgarian Empire,1241,1249,Q420759,
+5199,5730,Second Bulgarian Empire,1250,1278,Q420759,
+5199,5889,Second Bulgarian Empire,1279,1284,Q420759,
+5199,5936,Second Bulgarian Empire,1285,1293,Q420759,
+5199,6023,Second Bulgarian Empire,1294,1304,Q420759,
+5199,6105,Second Bulgarian Empire,1305,1313,Q420759,
+5199,6129,Second Bulgarian Empire,1314,1325,Q420759,
+5199,6207,Second Bulgarian Empire,1326,1343,Q420759,
+5199,6340,Second Bulgarian Empire,1344,1351,Q420759,
+5199,6450,Second Bulgarian Empire,1352,1362,Q420759,
+5199,6504,Second Bulgarian Empire,1363,1374,Q420759,
+5199,6638,Second Bulgarian Empire,1375,1384,Q420759,
+5199,6731,Second Bulgarian Empire,1385,1394,Q420759,
+5200,4907,Angevin Empire,1147,1151,Q538677,fr_capetian_k_1
+5200,4975,Angevin Empire,1152,1168,Q538677,gb_england_plantagenet
+5200,5037,Angevin Empire,1169,1176,Q538677,gb_england_plantagenet
+5200,5104,Angevin Empire,1177,1187,Q538677,gb_england_plantagenet
+5200,5115,Angevin Empire,1188,1191,Q538677,gb_england_plantagenet
+5200,5200,Angevin Empire,1192,1201,Q538677,gb_england_plantagenet
+5200,5206,Angevin Empire,1202,1205,Q538677,gb_england_plantagenet
+5200,5315,Angevin Empire,1206,1209,Q538677,gb_england_plantagenet
+5201,4381,Great Seljuk Empire,1040,1045,Q3708094,ir_seljuk_sultanate
+5201,4438,Great Seljuk Empire,1046,1055,Q3708094,ir_seljuk_sultanate
+5201,4463,Great Seljuk Empire,1056,1065,Q3708094,ir_seljuk_sultanate
+5201,4565,Great Seljuk Empire,1066,1071,Q3708094,ir_seljuk_sultanate
+5201,4624,Great Seljuk Empire,1072,1084,Q3708094,ir_seljuk_sultanate
+5201,4675,Great Seljuk Empire,1085,1093,Q3708094,ir_seljuk_sultanate
+5201,4705,Great Seljuk Empire,1094,1098,Q3708094,ir_seljuk_sultanate
+5201,4738,Great Seljuk Empire,1099,1110,Q3708094,ir_seljuk_sultanate
+5201,4766,Great Seljuk Empire,1111,1125,Q3708094,ir_seljuk_sultanate
+5201,4827,Great Seljuk Empire,1126,1138,Q3708094,ir_seljuk_sultanate
+5201,4885,Great Seljuk Empire,1139,1146,Q3708094,ir_seljuk_sultanate
+5201,4908,Great Seljuk Empire,1147,1151,Q3708094,ir_seljuk_sultanate
+5201,4974,Great Seljuk Empire,1152,1168,Q3708094,ir_seljuk_sultanate
+5201,5038,Great Seljuk Empire,1169,1176,Q3708094,
+5201,5105,Great Seljuk Empire,1177,1187,Q3708094,
+5201,5113,Great Seljuk Empire,1188,1191,Q3708094,
+5201,5201,Great Seljuk Empire,1192,1201,Q3708094,
+5202,4004,Chauhan Dynasty,980,1027,Q1068371,in_chauhana_dyn
+5202,4289,Chauhan Dynasty,1028,1055,Q1068371,in_chauhana_dyn
+5202,4471,Chauhan Dynasty,1056,1176,Q1068371,in_chauhana_dyn
+5202,5103,Chauhan Dynasty,1177,1191,Q1068371,in_chauhana_dyn
+5202,5202,Chauhan Dynasty,1192,1201,Q1068371,in_chauhana_dyn
+5203,4739,Armenian Kingdom of Cilicia,1099,1110,Q335088,
+5203,4771,Armenian Kingdom of Cilicia,1111,1138,Q335088,
+5203,4881,Armenian Kingdom of Cilicia,1139,1146,Q335088,
+5203,4904,Armenian Kingdom of Cilicia,1147,1151,Q335088,
+5203,4969,Armenian Kingdom of Cilicia,1152,1187,Q335088,
+5203,5112,Armenian Kingdom of Cilicia,1188,1191,Q335088,
+5203,5203,Armenian Kingdom of Cilicia,1192,1201,Q335088,
+5203,5205,Armenian Kingdom of Cilicia,1202,1249,Q335088,
+5203,5731,Armenian Kingdom of Cilicia,1250,1259,Q335088,
+5203,5781,Armenian Kingdom of Cilicia,1260,1271,Q335088,
+5203,5845,Armenian Kingdom of Cilicia,1272,1293,Q335088,
+5203,6018,Armenian Kingdom of Cilicia,1294,1304,Q335088,
+5203,6109,Armenian Kingdom of Cilicia,1305,1325,Q335088,
+5203,6210,Armenian Kingdom of Cilicia,1326,1343,Q335088,
+5203,6335,Armenian Kingdom of Cilicia,1344,1362,Q335088,
+5203,6494,Armenian Kingdom of Cilicia,1363,1374,Q335088,

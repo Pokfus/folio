@@ -41,7 +41,16 @@ const clioFile = path.join(__dirname, "src", "cliopatria", "cliopatria_polities_
 if (!fs.existsSync(clioFile)) { console.error("run `node .claude/atlas-build/fetch-sources.js cliopatria` first"); process.exit(2); }
 const GJ = JSON.parse(fs.readFileSync(clioFile, "utf8"));
 const byName = new Map(); for (const f of GJ.features) { const n = f.properties.Name; let l = byName.get(n); if (!l) byName.set(n, l = []); l.push(f); }
-const rawRows = (key, y) => { const p = spec.polities[key], out = []; for (const nm of (p && p.cliopatria) || []) for (const f of byName.get(nm) || []) { let a = f.properties.FromYear, b = f.properties.ToYear; if (p.years) { a = Math.max(a, p.years[0]); b = Math.min(b, p.years[1]); } if (a <= y && y <= b) out.push(f); } return out; };
+// Match the builder's selected row, including disjoint intervals such as Oyo in 1724 and 1727.
+const rawRows = (key, y) => {
+  const p = spec.polities[key];
+  if (!p) return [];
+  const step = (p.rowsAt || []).find(([a, b]) => a <= y && y <= b);
+  if (!step && (p.years ? y < p.years[0] || y > p.years[1] : p.rowsAt)) return [];
+  const year = step ? step[2] ?? step[0] : y;
+  const names = step && step[3] ? [step[3]] : p.cliopatria || [];
+  return names.flatMap((name) => (byName.get(name) || []).filter(({ properties: r }) => r.FromYear <= year && year <= r.ToYear));
+};
 const ringsOfRow = (f) => { const g = f.geometry, polys = g.type === "Polygon" ? [g.coordinates] : g.coordinates, rs = []; for (const pl of polys) for (const r of pl) rs.push(r); return rs; };
 /* the raw row's verdict on a seat in a year: { n rows alive, dist (m; 0 inside) } */
 const rawVerdict = (key, y, lon, lat) => { const fs_ = rawRows(key, y); let best = Infinity; for (const f of fs_) { const rs = ringsOfRow(f); const d = S.inRings(rs, lon, lat) ? 0 : S.distToRings(rs, lon, lat); if (d < best) best = d; } return { n: fs_.length, dist: fs_.length ? best : Infinity }; };

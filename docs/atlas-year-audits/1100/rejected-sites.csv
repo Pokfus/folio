@@ -1,0 +1,168 @@
+seq,target,candidate,geonames,lon,lat,reason
+4,Ramla,Ramallah,282239,35.20422,31.89964,other match or superseded by site
+11,Caesarea,Sdot Yam,293608,34.892,32.49167,other match or superseded by site
+35,Kerak,Karak City,6946409,35.76204,31.16368,other match or superseded by site
+54,Hisn Kayfa,Hasankeyf,13715556,44.08817,39.56016,other match or superseded by site
+110,Kars,Kadirli,310892,36.09611,37.37389,other match or superseded by site
+154,Modon,Methóni,735157,22.59004,40.4474,other match or superseded by site
+163,Lemnos,Mýrina,256919,21.96301,39.40769,other match or superseded by site
+186,London,City of London,2643741,-0.09184,51.51279,other match or superseded by site
+249,Tours,Tours-sur-Marne,2972186,4.1206,49.04873,other match or superseded by site
+249,Tours,Tours-en-Savoie,2972188,6.44127,45.6536,other match or superseded by site
+249,Tours,Tours-en-Vimeu,2972187,1.68394,50.03517,other match or superseded by site
+249,Tours,Tours-sur-Meymont,2972185,3.57623,45.67203,other match or superseded by site
+260,Montpellier,Montpellier-de-Médillan,2992163,-0.74588,45.63555,other match or superseded by site
+286,Salamanca,Salamanca,6544491,-3.67975,40.42972,other match or superseded by site
+291,Cuenca,Cuenca de Campos,3124128,-5.05539,42.05927,other match or superseded by site
+293,San Sebastián,San Sebastián de la Gomera,2511230,-17.11331,28.09163,other match or superseded by site
+320,Ibiza,Ibiza,11549939,-3.67434,40.41888,other match or superseded by site
+335,Évora,Évora,2268405,-8.97095,39.51595,other match or superseded by site
+352,Ferrara,Ferrara di Monte Baldo,3177087,10.85911,45.67408,other match or superseded by site
+448,Pest,Pest,3046446,19.08333,47.5,other match or superseded by site
+465,Solkhat,Staryi Krym,692713,37.48808,47.16105,other match or superseded by site
+493,Königsberg,Korolev,554233,37.82556,55.91417,other match or superseded by site
+499,Vladimir,Vladivostok,2013348,131.87353,43.10562,other match or superseded by site
+499,Vladimir,Port-Vladimir,506182,33.11478,69.4152,other match or superseded by site
+499,Vladimir,Vladimiro-Aleksandrovskoye,2013362,133.07768,42.89199,other match or superseded by site
+523,Shiraz,Shīrāz,115018,45.9095,37.4344,other match or superseded by site
+539,Kashgar,Shule,1279987,76.05336,39.40144,other match or superseded by site
+540,Khotan,Hetan,1808269,117.29607,28.36818,other match or superseded by site
+547,Kherlen,Hulstay,2030392,114.86667,48.43333,other match or superseded by site
+548,Tuul,Dzuunmod,2031517,106.95278,47.70694,other match or superseded by site
+554,Altai,Har-Us,1515806,92.03333,49.03333,other match or superseded by site
+568,Siri,Shirgaon,1256486,72.71527,19.69589,other match or superseded by site
+580,Pandua,Pandua,1260527,88.28637,23.07492,other match or superseded by site
+581,Srinagar,Srīnagar,1255635,78.78341,30.22243,other match or superseded by site
+582,Anahilavada Patan,Jhālrapātan,1269020,76.17242,24.54205,other match or superseded by site
+582,Anahilavada Patan,Pattan,1260050,74.55634,34.16125,other match or superseded by site
+582,Anahilavada Patan,Pātan,1260174,79.68962,23.28636,other match or superseded by site
+582,Anahilavada Patan,Pātan,1260177,73.90143,17.37513,other match or superseded by site
+582,Anahilavada Patan,Pātan,1260176,81.53333,21.03333,other match or superseded by site
+585,Surat,Jalalpore,1269439,72.89829,20.94896,other match or superseded by site
+593,Mandu,Māndu,1263832,85.46872,23.79459,other match or superseded by site
+605,Bijapur,Bījāpur,1275700,80.81599,18.79387,other match or superseded by site
+645,Luoyang,Luoyang,1801799,114.27342,23.16244,other match or superseded by site
+645,Luoyang,Luoyang,1801797,118.683,24.95938,other match or superseded by site
+645,Luoyang,Luoyang,6999282,102.80522,24.92974,other match or superseded by site
+645,Luoyang,Luoyang,1801798,113.04364,24.67827,other match or superseded by site
+645,Luoyang,Luoyang,1801794,119.71139,27.56139,other match or superseded by site
+645,Luoyang,Luoyang,1801793,120.07651,31.647,other match or superseded by site
+645,Luoyang,Luoyang,1801791,113.42532,31.47293,other match or superseded by site
+645,Luoyang,Luoyang,1550044,119.10702,34.71081,other match or superseded by site
+648,Liao Shangjing,Linxi,1803334,118.44954,39.71183,other match or superseded by site
+648,Liao Shangjing,Linxi,2036062,118.03333,43.51667,other match or superseded by site
+648,Liao Shangjing,Linxi,8404735,108.3502,30.40644,other match or superseded by site
+648,Liao Shangjing,Linxi,6912520,106.01167,32.55906,other match or superseded by site
+648,Liao Shangjing,Linxi,1919629,116.71134,23.65513,other match or superseded by site
+648,Liao Shangjing,Linxi,1803335,118.5353,29.99023,other match or superseded by site
+648,Liao Shangjing,Linxi,1792690,115.49474,36.86554,other match or superseded by site
+649,Nanjing,Nanjing,1919759,116.29713,23.33989,other match or superseded by site
+649,Nanjing,Nanjing,1799963,114.40129,24.68629,other match or superseded by site
+649,Nanjing,Shancheng,1796341,117.34568,24.49155,other match or superseded by site
+650,Xiangyang,Biyang,1816316,117.94638,29.92885,other match or superseded by site
+650,Xiangyang,Xiangyang,9014697,103.25395,26.75991,other match or superseded by site
+650,Xiangyang,Xiangyang,8525920,129.75706,49.18081,other match or superseded by site
+650,Xiangyang,Xiangyang,8523223,130.2862,47.34009,other match or superseded by site
+650,Xiangyang,Xiangyang,8522898,130.35704,46.80554,other match or superseded by site
+650,Xiangyang,Xiangyang,8428841,121.39388,37.53157,other match or superseded by site
+650,Xiangyang,Xiangyang,7630148,126.92304,45.75297,other match or superseded by site
+650,Xiangyang,Xiangyang,2034005,127.42198,44.62086,other match or superseded by site
+650,Xiangyang,Xiangyang,1911932,115.95651,39.7423,other match or superseded by site
+650,Xiangyang,Xiangyang,1883420,120.92915,28.0343,other match or superseded by site
+650,Xiangyang,Xiangyang,1790460,121.78778,31.87222,other match or superseded by site
+650,Xiangyang,Xiangyang,1552266,118.86678,30.89564,other match or superseded by site
+650,Xiangyang,Aimin,8527332,129.57977,44.58799,other match or superseded by site
+650,Xiangyang,Pozhang,8308921,91.83393,29.11381,other match or superseded by site
+650,Xiangyang,Keluo,2036306,125.76046,49.26767,other match or superseded by site
+652,Xi’an,Xi’an,8527333,129.60862,44.57568,other match or superseded by site
+652,Xi’an,Xi’an,2053185,122.23481,40.92265,other match or superseded by site
+652,Xi’an,Xi’an,1790633,112.28844,24.92056,other match or superseded by site
+652,Xi’an,Xi’an,1790631,111.05,28.46667,other match or superseded by site
+653,Datong,Datong,1813451,117.06319,32.62082,other match or superseded by site
+653,Datong,Datong,8549394,106.66749,28.59648,other match or superseded by site
+653,Datong,Xiaochang,8408655,108.51231,29.34272,other match or superseded by site
+653,Datong,Datong,8570083,115.80023,30.49695,other match or superseded by site
+653,Datong,Datong,2037797,124.80603,46.03709,other match or superseded by site
+653,Datong,Datong,1927679,112.41611,29.06083,other match or superseded by site
+653,Datong,Datong,1921621,116.35886,25.84231,other match or superseded by site
+653,Datong,Datong,1813459,118.14303,24.73483,other match or superseded by site
+653,Datong,Datong,1813456,105.67694,28.50139,other match or superseded by site
+653,Datong,Datong,1813455,119.10698,29.31092,other match or superseded by site
+653,Datong,Datong,1813450,118.84443,32.82808,other match or superseded by site
+654,Taiyuan,Taiyuan,12489732,108.28045,29.69382,other match or superseded by site
+654,Taiyuan,Taiyuan,1924132,117.50778,28.00917,other match or superseded by site
+654,Taiyuan,Taiyuan,1552307,118.40049,30.71093,other match or superseded by site
+654,Taiyuan,Jinyuan,1805310,112.47083,37.72694,other match or superseded by site
+655,Quanzhou,Quanzhou,1797352,111.06752,25.93545,other match or superseded by site
+661,Dali,Dali,1916873,113.11673,23.11974,other match or superseded by site
+661,Dali,Dali,1814092,109.93895,34.79586,other match or superseded by site
+665,Shangdu,Shangdu,8054418,116.00798,42.25005,other match or superseded by site
+665,Shangdu,Qitai,2035032,113.53389,41.54944,other match or superseded by site
+666,Liaodong,Lüeyang Chengguanzhen,1802136,106.15496,33.33205,other match or superseded by site
+666,Liaodong,Liaoyang,1783600,113.33986,37.07977,other match or superseded by site
+668,Taiwan,Xinying,1668353,120.31056,23.30694,other match or superseded by site
+679,Sakai,Sakai,11611626,136.19408,36.1473,other match or superseded by site
+679,Sakai,Sakaiminato,1853174,133.23094,35.53774,other match or superseded by site
+679,Sakai,Sakai-nakajima,1853192,139.25,36.26667,other match or superseded by site
+679,Sakai,Sakai,1853193,139.8,36.1,other match or superseded by site
+679,Sakai,Sakai,8572855,139.54381,35.70571,other match or superseded by site
+679,Sakai,Sakaki,1853163,138.18333,36.46667,other match or superseded by site
+679,Sakai,Sakai,1853194,133.9117,34.95535,other match or superseded by site
+679,Sakai,Sakai,10412940,139.21012,35.35323,other match or superseded by site
+692,Thăng Long,Hanoi,8554466,106.01208,20.32773,other match or superseded by site
+695,Thanh Hóa,Thạnh Hóa,9101395,106.18081,10.65744,other match or superseded by site
+730,Daha,Kediri,1640658,116.1515,-8.6343,other match or superseded by site
+734,Sunda,Bogor,7780016,105.8684,-6.3314,other match or superseded by site
+747,Sulu,Bayanan,1725854,121.1699,13.3592,other match or superseded by site
+750,Namayan,Taguig,1684308,121.0792,14.5243,other match or superseded by site
+750,Namayan,Santa Ana,1688398,120.767,15.0955,other match or superseded by site
+750,Namayan,Santa Ana,1688393,122.14775,18.46986,other match or superseded by site
+750,Namayan,Santa Ana,1688414,124.78333,8.51667,other match or superseded by site
+750,Namayan,Santa Ana,1688411,125.56444,9.19278,other match or superseded by site
+795,Shewa,Sheno,328598,39.29337,9.32936,other match or superseded by site
+808,Mayapán,Mayapan,3523430,-89.21395,20.46839,other match or superseded by site
+814,Tenayuca,Tenayuca,3971782,-102.65799,21.50318,other match or superseded by site
+817,Tlacopan,Tacuba,3982665,-107.4745,28.35145,other match or superseded by site
+818,Tlaxcala,San Agustín Tlaxiaca,3519972,-98.88549,20.11683,other match or superseded by site
+818,Tlaxcala,Ejido Tlaxcala,4011421,-115.11349,32.44594,other match or superseded by site
+826,Nojpetén,Flores Costa Cuca,3595721,-91.86341,14.63238,other match or superseded by site
+828,Cusco,Cusco,3697554,-76.47555,-7.25556,other match or superseded by site
+835,Lake Titicaca,Puno,3931277,-75.70767,-14.14548,other match or superseded by site
+852,Porto Seguro,Porto Firme,3452774,-43.08444,-20.67333,other match or superseded by site
+852,Porto Seguro,Guadalupe,3398619,-43.57064,-6.79092,other match or superseded by site
+856,São Vicente,Araguatins,3407353,-48.11119,-5.65084,other match or superseded by site
+856,São Vicente,São Vicente Férrer,3388059,-35.49139,-7.59111,other match or superseded by site
+856,São Vicente,Alto Garças,3472448,-53.52806,-16.94389,other match or superseded by site
+856,São Vicente,São Vicente do Seridó,3388073,-36.4022,-6.93434,other match or superseded by site
+856,São Vicente,São Vicente do Sul,3462486,-54.67944,-29.69167,other match or superseded by site
+856,São Vicente,São Vicente,3388076,-36.68444,-6.21722,other match or superseded by site
+858,Marajó,Caucaia,3402429,-38.65306,-3.73611,other match or superseded by site
+858,Marajó,Nova Soure,3456115,-38.48333,-11.23333,other match or superseded by site
+861,Cahokia,Cahokia,4234969,-90.19011,38.57088,other match or superseded by site
+862,Moundville,Moundville,4077349,-87.63001,32.99762,other match or superseded by site
+862,Moundville,Mound City,4275784,-94.81357,38.14281,other match or superseded by site
+863,Mesa Verde,Mesa Verde,5372433,-114.73107,33.60586,other match or superseded by site
+865,Boston,Boston,5109797,-78.73753,42.62895,other match or superseded by site
+865,Boston,Boston,4183849,-83.78989,30.79186,other match or superseded by site
+865,Boston,Boston Heights,5147904,-81.51317,41.26478,other match or superseded by site
+865,Boston,Brilliant,4051827,-87.75836,34.02538,other match or superseded by site
+865,Boston,Owensville,4520741,-84.13577,39.12256,other match or superseded by site
+865,Boston,Boston,5181238,-79.8231,40.31201,other match or superseded by site
+865,Boston,Boston,4748439,-75.84271,37.6093,other match or superseded by site
+866,New York,York,5082331,-97.592,40.86807,other match or superseded by site
+866,New York,Clinton,5248969,-88.86511,42.55779,other match or superseded by site
+867,Jamestown,Jamestown,5122534,-79.23533,42.097,other match or superseded by site
+867,Jamestown,Jamestown,5059836,-98.70844,46.91054,other match or superseded by site
+867,Jamestown,Jamestown,5222866,-71.36728,41.49705,other match or superseded by site
+867,Jamestown,Dayton,4289629,-84.47272,39.11284,other match or superseded by site
+867,Jamestown,Jamestown,4473158,-79.93531,35.9943,other match or superseded by site
+867,Jamestown,Riverton,4248205,-89.53954,39.84422,other match or superseded by site
+867,Jamestown,Jamestown,5360382,-120.4227,37.95326,other match or superseded by site
+867,Jamestown,Summit Hill,5214775,-75.87103,40.82481,other match or superseded by site
+867,Jamestown,Jamestown,4515427,-83.73492,39.65812,other match or superseded by site
+867,Jamestown,Jamestown,4632852,-84.93189,36.42757,other match or superseded by site
+867,Jamestown,Jamestown,4296173,-85.06301,36.98479,other match or superseded by site
+867,Jamestown,Jamestown,4259636,-86.62889,39.92671,other match or superseded by site
+867,Jamestown,Jamestown,5195239,-80.43757,41.48478,other match or superseded by site
+867,Jamestown,James Town,5828717,-109.5168,41.55524,other match or superseded by site
+867,Jamestown,Galena,4387557,-93.46658,36.80534,other match or superseded by site

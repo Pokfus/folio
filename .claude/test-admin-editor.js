@@ -59,6 +59,16 @@ const edited = await p.evaluate(()=>{
 });
 check("typing saves to the admin overlay", edited.saved, JSON.stringify(edited));
 check("edit marks the card as edited", edited.rowEdited && edited.revertShown, JSON.stringify(edited));
+const ageField = p.locator('.ces-field[data-field="answerDate"]');
+await ageField.dblclick();
+await ageField.evaluate(el => {
+  el.querySelector(".dt-v").textContent = "625–500 kya";
+  el.dispatchEvent(new Event("input", { bubbles:true }));
+});
+await ageField.blur();
+await p.waitForFunction(()=>localStorage.getItem("folio_admin_v1").includes("625.000–500.000 years ago"));
+check("the card and its saved edit expand both ends of a range",
+  await ageField.locator(".dt-v").first().textContent() === "625.000–500.000 years ago");
 // undo it so the overlay is left clean
 await p.evaluate(()=>{const b=document.querySelector("#adminRevert"); if(b) b.click();});
 await p.waitForTimeout(400);
@@ -69,6 +79,33 @@ await p.waitForTimeout(300);
 check("HTML source box opens and fills", await p.evaluate(()=>{
   const ta=document.querySelector("#cesSrcTa"); return !!ta && !ta.hidden && /<!-- QUESTION -->/.test(ta.value) && /<!-- ABSTRACT -->/.test(ta.value);
 }));
+
+// The same alternate names are bold on the card and in its editable background.
+const bg = p.locator('.ces-field[data-field="abstract"]');
+await p.fill("#adminSearch","eg-093");
+await p.click('[data-open="eg-093"]');
+await bg.filter({hasText:"Netjerikhet"}).waitFor();
+const names = () => bg.locator("b, strong").allTextContents();
+check("alternate names show up in the editor", (await names()).join() === "Djoser,Netjerikhet,Tosorthros");
+await p.click("#cesSrcToggle");
+const source = p.locator("#cesSrcTa");
+check("generated formatting stays out of the source", !/ans-term|data-auto|<b>Netjerikhet/.test(await source.inputValue()));
+await source.fill((await source.inputValue()).replace("<b>Djoser</b> was", "<b>Djoser</b> was also"));
+check("source changes reapply the same formatting", (await bg.textContent()).includes("was also") && (await names()).includes("Netjerikhet"));
+await bg.evaluate(el => {
+  el.dispatchEvent(new MouseEvent("dblclick", {bubbles:true}));
+  const text = [...el.querySelectorAll("b")].find(b => b.textContent === "Netjerikhet").firstChild;
+  getSelection().setBaseAndExtent(text, 0, text, text.length);
+  document.execCommand("bold");
+});
+check("turning off a generated bold name records a plain name", (await source.inputValue()).includes('<span class="ans-term">Netjerikhet</span>'));
+await p.goto("http://127.0.0.1:5603/#card/eg-093");
+await p.waitForSelector("#cpgBack .abstract");
+check("the card respects the edit and keeps the remaining name bold",
+  (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Djoser,Tosorthros");
+await p.goto("http://127.0.0.1:5603/#card/wh-208");
+await p.waitForSelector("#cpgBack .abstract");
+check("papyri is a plural, not an alternate name", (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Papyrus");
 
 // 2) glossary popup from a study card: click a .ttip and confirm the window opens with nested links
 await p.goto("http://127.0.0.1:5603/#decks",{waitUntil:"load"});await p.waitForTimeout(700);
@@ -99,6 +136,29 @@ await p.click('[data-atab="glossary"]');
 await p.locator(".gloss-row[data-gkey]").first().click();
 await p.waitForSelector("#adminGlossTitle",{timeout:60000});
 check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"));
+const glossAge = await p.evaluate(()=>{
+  const date = document.querySelector("#adminGlossDates"), desc = document.querySelector("#adminGlossField");
+  date.focus(); date.value = "4.5 Bya"; date.dispatchEvent(new Event("input", { bubbles:true }));
+  desc.focus(); desc.textContent = "Fossils date to 2.6 Mya and 625 kya.";
+  desc.dispatchEvent(new Event("input", { bubbles:true })); desc.blur();
+  return [date.value, desc.textContent, document.querySelector("#adminGlossPreview").textContent];
+});
+check("glossary headings and descriptions expand on edit", glossAge[0] === "4.5 billion years ago"
+  && glossAge[1] === "Fossils date to 2.6 million years ago and 625.000 years ago."
+  && glossAge[2].includes("625.000 years ago"));
+await p.evaluate(()=>document.querySelector("#adminRevert").click());
+// Isolate the editor's chronological sort from future revisions to the actual heading dates.
+const byDate=await p.evaluate(()=>{
+  const dates=window.GLOSSARY_DATES, saved=Object.keys(dates).slice(0,5), original=saved.map(k=>dates[k]);
+  const examples=["c. 780,000 – 33,500 years ago","c. 54,000 years ago","500 BCE","1610s, traditionally 1616","1612"];
+  const picker=document.querySelector("#adminGlossSort");
+  try {
+    saved.forEach((k,i)=>{dates[k]=examples[i];});
+    picker.value="date";picker.dispatchEvent(new Event("change",{bubbles:true}));
+    return [...document.querySelectorAll(".gloss-row[data-gkey]")].map(e=>saved.indexOf(e.dataset.gkey)).filter(i=>i>=0);
+  } finally { saved.forEach((k,i)=>{dates[k]=original[i];}); }
+});
+check("editor sorts ages, ranges and decades by their earliest date", byDate.join()==="0,1,2,3,4", byDate.join());
 
 /* 4) the DASHBOARD is the tab the editor opens on (Aug 2026, on request), and its content figures are
       derived from the shipped files — exact, instant, no network. The People panel needs the account
@@ -160,6 +220,9 @@ await p.locator("[data-qopen]").first().click();
 check("the quote form fits the mobile pane", await p.isVisible("#qForm") && await p.locator("#adminListItems").evaluate(el=>el.scrollWidth<=el.clientWidth));
 await p.click("#qCancel");
 await p.click('.tabbar [data-route="home"]');
+// A fresh profile can land on the welcome screen before the daily dashboard.
+await p.waitForSelector("#welcome-dashboard, #admin-edit-fab");
+if (await p.isVisible("#welcome-dashboard")) await p.click("#welcome-dashboard");
 await p.click("#admin-edit-fab");
 check("the phone's Admin button opens the dashboard after visiting Quotes", await p.isVisible(".dsh-wrap"));
 await p.setViewportSize(desktop);

@@ -224,9 +224,8 @@ They are usually taught apart, in the plant chapter and the animal chapter, whic
 away thinking one is a plant process and the other an animal one. Plants respire.
 
 **The plant KINGDOM is in the diversity deck and plant PHYSIOLOGY is its own deck.** The split follows
-the two questions: what plants there are, and how a plant works. `bio-521` (the flower as an
-evolutionary innovation) is diversity; `bio-634` (the flower) is anatomy, and they are written as a
-pair.
+two questions about the kinds of plants that exist and how they work. Card `bio-521` treats the
+flower as an evolutionary innovation and `bio-634` examines its anatomy.
 
 **Human biology is not a deck.** Humans appear throughout deck 7 as the worked example, and `bio-946` to
 `bio-970` card human health as its own subject. A separate human deck would either duplicate the
@@ -952,7 +951,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-473  Bacteria and human health
     bio-474  The microbiome
     bio-475  Antibiotics
-    bio-476  Antibiotic resistance
+    bio-476  Multidrug resistance and its consequences for treatment
     bio-477  Culturing bacteria
     bio-478  Aseptic technique
     bio-479  Viruses
@@ -1099,14 +1098,14 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-600  Source and sink
     bio-601  Mineral nutrition in plants
     bio-602  Nitrogen and plant growth
-    bio-603  Mineral deficiencies
-    bio-604  Soil and plant roots
+    bio-603  Chlorosis and mineral deficiencies
+    bio-604  Soil texture and plant roots
     bio-605  Root nodules and nitrogen fixation
     bio-606  Mycorrhizal nutrition
-    bio-607  Xerophytes
-    bio-608  Hydrophytes
+    bio-607  Succulent plants as xerophytes
+    bio-608  Aerenchyma in hydrophytes
     bio-609  Halophytes
-    bio-610  Plant water relations
+    bio-610  Turgor pressure and plant water relations
 
 ### Plant growth and hormones — `bio-plantgrowth`
 
@@ -1122,7 +1121,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-620  Apical dominance
     bio-621  Photoperiodism
     bio-622  Phytochrome
-    bio-623  Flowering time
+    bio-623  Florigen and flowering time
     bio-624  Vernalisation
     bio-625  Dormancy
     bio-626  Germination
@@ -1136,7 +1135,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-631  Plant reproduction
     bio-632  Asexual reproduction in plants
     bio-633  Vegetative propagation
-    bio-634  The flower
+    bio-634  Floral anatomy
     bio-635  Stamens and carpels
     bio-636  Pollen
     bio-637  Pollination
@@ -1195,7 +1194,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-682  Dietary fibre
     bio-683  Malnutrition
     bio-684  Digestion in ruminants
-    bio-685  Feeding adaptations in animals
+    bio-685  Filter feeding in animals
 
 ### Gas exchange and circulation — `bio-circulation`
 
@@ -1206,7 +1205,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-690  The human respiratory system
     bio-691  The alveolus
     bio-692  Ventilation
-    bio-693  Lung volumes
+    bio-693  Tidal volume and other lung volumes
     bio-694  Smoking and lung disease
     bio-695  The circulatory system
     bio-696  Open and closed circulation
@@ -1229,23 +1228,23 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-711  Excretion
     bio-712  Nitrogenous waste
-    bio-713  Ammonia, urea and uric acid
+    bio-713  Urea, ammonia and uric acid
     bio-714  The kidney
     bio-715  The nephron
-    bio-716  Ultrafiltration
+    bio-716  Glomerular filtration
     bio-717  Selective reabsorption
     bio-718  The loop of Henle
     bio-719  Osmoregulation
     bio-720  Antidiuretic hormone
     bio-721  Kidney failure and dialysis
-    bio-722  Osmoregulation in freshwater and marine animals
-    bio-723  The liver and detoxification
-    bio-724  Excretion in insects
-    bio-725  Water balance in desert animals
+    bio-722  Osmoregulation in freshwater and marine fish
+    bio-723  Hepatic detoxification
+    bio-724  Malpighian tubules and excretion in insects
+    bio-725  Water balance in the kangaroo rat
 
 ### Support and movement — `bio-movement`
 
-    bio-726  Support and movement in animals
+    bio-726  The musculoskeletal system
     bio-727  Skeletons
     bio-728  The hydrostatic skeleton
     bio-729  The exoskeleton
@@ -1256,9 +1255,9 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-734  Skeletal muscle structure
     bio-735  The sarcomere
     bio-736  The sliding filament theory
-    bio-737  Muscle contraction and ATP
-    bio-738  Fast and slow muscle fibres
-    bio-739  Antagonistic muscle pairs
+    bio-737  The cross-bridge cycle and ATP
+    bio-738  Muscle fibre types
+    bio-739  Antagonistic muscles
     bio-740  Locomotion
 
 ### Nerves, senses and hormones — `bio-nervous`
@@ -1278,7 +1277,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-753  The eye
     bio-754  The retina and photoreception
     bio-755  The ear and hearing
-    bio-756  Balance
+    bio-756  The vestibular system and balance
     bio-757  Chemoreception
     bio-758  Mechanoreception
     bio-759  The endocrine system
@@ -1286,23 +1285,23 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-761  The pituitary gland
     bio-762  The adrenal glands
     bio-763  The thyroid gland
-    bio-764  Comparing nervous and hormonal control
+    bio-764  Neuroendocrine control
     bio-765  Pheromones
 
 ### Immunity and disease — `bio-immunity`
 
     bio-766  Health and disease
     bio-767  Pathogens
-    bio-768  Transmission of disease
+    bio-768  Disease transmission
     bio-769  The immune system
-    bio-770  Physical and chemical barriers
+    bio-770  Physical and chemical barrier defences
     bio-771  Phagocytes
-    bio-772  The inflammatory response
+    bio-772  Inflammation
     bio-773  Lymphocytes
     bio-774  B cells and antibodies
     bio-775  Antibody structure
     bio-776  T cells
-    bio-777  The primary and secondary immune response
+    bio-777  Primary and secondary immune responses
     bio-778  Immunological memory
     bio-779  Vaccination
     bio-780  Herd immunity
@@ -1322,12 +1321,12 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-791  Spermatogenesis
     bio-792  Oogenesis
     bio-793  The menstrual cycle
-    bio-794  Hormonal control of reproduction
+    bio-794  The hypothalamic–pituitary–gonadal axis
     bio-795  Fertilisation
     bio-796  Contraception
-    bio-797  Assisted reproduction
+    bio-797  Assisted reproductive technology
     bio-798  Pregnancy and the placenta
-    bio-799  Birth and lactation
+    bio-799  Oxytocin in birth and lactation
     bio-800  Embryonic development
     bio-801  Gastrulation
     bio-802  Differentiation

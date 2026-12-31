@@ -1596,10 +1596,6 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
   /* The floating Edit button occupies the top-right corner on editable cards. */
   body:has(.admin-edit-fab) .study-bar{padding-top:40px;}
 }
-@media(max-width:374px){
-  /* With Undo and Suspend, use two rows of three on narrow phones. */
-  body:not(.grading) .study-actions:has(.undobtn):has(.suspendbtn) .backbtn{flex-basis:26%;}
-}
 .backbtn{
   appearance:none; border:1px solid var(--rule); background:var(--card); cursor:pointer;
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);
@@ -1766,6 +1762,7 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    and "2 / 3" then breaks across two lines — which makes the whole header two lines tall. */
 .study-card .qc-n{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; min-width:30px; text-align:center; white-space:nowrap;}
 .study-card .question{font-size:calc(18px * var(--fs)); line-height:1.62; margin:0 0 20px; color:var(--ink);}
+.study-card .date-term{color:var(--ochre); font-weight:900;}
 /* THE WRITING BAND — empty space under the question to work an answer out on, drawn only while the
    marker's pen is down (Sep 2026, on request). Three things decide its shape.
    IT IS NOT DRAWN AT ALL BY DEFAULT: `body.wb-down` is set by applyWBState the moment the pen goes down
@@ -1806,26 +1803,12 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .answer-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; flex:0 1 auto; min-width:0;}
 .answer-main .label{margin:0; line-height:1.5; padding-top:0;}
 .answer-av{min-width:0;}
-/* THE LEDGER (2026-12-14, on request — design 1 of the answer box redesigns): the term on the left, the number
-   section in its own panel on the right behind a hairline, the card's kind under the term. `buildBack` adds
-   `.ans-ledger` to every answer box but one carrying a figures grid (`.card-facts` keeps the old row). The box
-   loses its padding to its two halves so the panel's tint and hairline run edge to edge. */
-.answer.ans-ledger{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:0; padding:0; align-items:stretch;}
-.ans-ledger .answer-main{padding:15px 20px 16px; gap:6px;}
-.ans-ledger .answer-av{width:100%;}
 /* the ANSWER label and, at the right, the kind — one line, vertically centred on each other (2026-12-14) */
 .ans-head{display:flex; align-items:center; justify-content:space-between; gap:10px; align-self:stretch; min-width:0;}
 .ans-head .label{flex:0 1 auto; min-width:0;}
-/* a card with no data section has no panel: its term takes the whole box, so the kind reaches the right edge */
 .answer-main:has(> .ans-head){flex:1 1 auto;}
 .ans-kind{display:flex; align-items:center; gap:7px; flex:none; line-height:1.5; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 .ans-kind svg{width:calc(12px * var(--fs)); height:calc(12px * var(--fs)); flex:none;}
-.ans-side{display:flex; flex-direction:column; justify-content:center; min-width:0; padding:15px 18px 16px;
-  border-left:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); background:color-mix(in srgb, var(--card) 45%, transparent); border-radius:0 8px 8px 0;}
-.night .study-card .ans-side{background:transparent;}
-.ans-side .av-row{margin-top:0;}
-.ans-side .dt{row-gap:4px;}
-.ans-side .dt-v{color:var(--ink-soft);}
 /* The answer term and, where the card has one, its flag — a row so the flag is centred on the term rather
    than on the block below it. Only emitted on a card that carries a flag (see cardFlagHTML), so nothing
    else in the answer box changes shape. `min-width:0` on the term is what lets a long name ellipsise
@@ -1912,6 +1895,8 @@ body.night .crit-row.done .crit-lbl{color:#8FA2FF;}
 /* …and the one exception, set by buildBack: a term whose own lower-case initial is part of its name
    (pH, mRNA, tRNA), recognised by a lower-case letter followed immediately by a capital. */
 .answer .val.nocap::first-letter{text-transform:none;}
+/* Keep a derivative answer's source numbers beside its last word. */
+.answer-av > .val:has(+ sup.fn){display:inline;}
 .answer .val a{color:inherit; text-decoration:none; border-bottom:1px solid rgba(200,69,60,.34);}
 .night .answer .val a{border-bottom-color:rgba(240,147,139,.42);}
 /* column-gap 16, not the 7 it was: the label is a small-caps mono word and the value beside it is mono
@@ -1932,35 +1917,6 @@ body.night .crit-row.done .crit-lbl{color:#8FA2FF;}
 .tr-lit{color:var(--ink-soft); font-style:italic; font-family:var(--serif); font-size:calc(13.5px * var(--fs));}
 .tr-k{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:500; flex:none; align-self:center;}
 .py{font-family:var(--sans); font-style:normal; font-weight:400;}
-
-/* ---------- the figures box beside an answer (map cards; see cardFactsHTML) ----------
-   Tiles rather than the date line's two aligned columns, and deliberately so: `.dt` answers "when", in one
-   narrow key/value list, and this answers "how many" — a capital, a population, an area — which reads far
-   better as small facts than as more rows under the same labels.
-
-   IT IS A GRID ON THE RIGHT OF THE ANSWER BOX, a sibling of `.answer-main` in `.answer`'s flex row — the
-   slot `.answer-tr` takes on a Chinese card, and `.answer` is `space-between`, so it goes to the far edge
-   with no rule of its own. TWO COLUMNS RATHER THAN `auto-fit`: the tiles are different widths (a capital
-   against an area with its conversion), so an auto-fitting track count re-flows between one card and the
-   next and the box stops being a shape a reader recognises. `minmax(0,1fr)` because a grid item's
-   automatic minimum is its content's, and without it a long value pushes the column past its share and
-   squeezes the answer beside it.
-
-   `align-self:center` CENTRES the box against the answer beside it (Aug 2026, on request; it was
-   `align-content:start`, which lined the tiles up with the answer term's first line). The two properties
-   answer different questions and only the second one can do this: `align-content` distributes the grid's
-   own tracks inside the grid's own height, which is its content's, so it moves nothing — the box is a flex
-   item of `.answer`, whose `align-items:flex-start` is what was holding it to the top. */
-.card-facts{
-  display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:6px;
-  align-content:start; align-self:center; flex:0 1 auto; min-width:0; max-width:min(58%, 340px);
-}
-.cf-tile{
-  display:flex; flex-direction:column; gap:1px; min-width:0; padding:5px 10px 6px;
-  border:1px solid var(--rule); border-radius:7px; background:var(--card);
-}
-.cf-k{font-family:var(--mono); font-size:calc(8.5px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); font-weight:600; opacity:.62; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-.cf-v{font-family:var(--mono); font-size:calc(12px * var(--fs)); color:var(--ink-soft); line-height:1.35; overflow-wrap:anywhere;}
 
 /* ---------- the answer's Chinese name (see answerNameHTML) ----------
    A TRANSLATE ICON BEHIND THE ANSWER TERM, AND A SPEECH BUBBLE OFF IT (Oct 2026, on request; it was the
@@ -2023,6 +1979,10 @@ body.no-tts .ans-cn .ac-say{display:none;}
   position:relative; margin:2px 0 16px; border-radius:10px; overflow:hidden;
   border:1px solid var(--rule); background:var(--paper-2); box-shadow:var(--shadow-sm);
 }
+.mc-caption{margin:0 0 9px; font:400 calc(13px * var(--fs))/1.5 var(--sans); letter-spacing:normal; color:var(--ink-soft); overflow-wrap:anywhere;}
+.mc-caption b{font-weight:600; color:var(--ink);}
+.mc-caption .wk-sw{display:inline-block; margin-right:6px; vertical-align:baseline;}
+.mc-context:not([hidden]){display:block; flex-basis:100%; color:var(--ink-soft); font:400 calc(12px * var(--fs))/1.5 var(--sans); margin-top:3px;}
 .study-card .map-card{box-shadow:none;}
 .mc-canvas{
   display:block; width:100%; height:clamp(210px, 42vh, 340px);
@@ -2030,12 +1990,12 @@ body.no-tts .ans-cn .ac-say{display:none;}
 }
 .mc-canvas:active{cursor:grabbing;}
 .mc-canvas:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:-2px;}
-.mc-zoom{position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;}
-/* the + / − buttons (2026-12-16, on request): on a tablet, laptop or desktop only — a phone pinches (removed everywhere on 2026-12-15) */
-@media (max-width:640px){ .mc-zoom .mc-zstep{display:none;} }
-/* …and with them the column can be taller than a short window (a glossary popup's is 150–200 px): it wraps into a second column to its LEFT rather than running off the bottom */
-.mc-zoom{max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;}
-/* the scope switch, top-left (2026-11-18): this collection's studied places, or every studied place in History, Science and Philosophy (atlas-windows.js mountScope) */
+/* In short windows such as glossary maps, the controls wrap into a second column on the left. */
+.mc-zoom{
+  position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;
+  max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;
+}
+/* Top left: the card's places alone or with studied places from this collection (atlas-windows.js mountScope). */
 .mc-scope{position:absolute; left:9px; top:9px; display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:color-mix(in srgb, var(--card) 88%, transparent);}
 .mc-scope button{border:0; background:transparent; color:var(--ink-soft); font:600 calc(11px * var(--fs, 1))/1 var(--sans); padding:7px 9px; min-height:29px; cursor:pointer;}
 .mc-scope button + button{border-left:1px solid var(--rule);}
@@ -2403,7 +2363,7 @@ body.wb-down .study-card.draw-card .scratch{display:none;}
 /* above the window, under the section's heading (2026-11-18): a little air below it, none above */
 .card-loc > .war-key{margin:4px 0 10px;}
 .war-key .wk-side{display:inline-flex; align-items:baseline; gap:6px; font:400 calc(12px * var(--fs))/1.5 var(--sans); color:var(--ink-soft);}
-.war-key .wk-sw{
+.war-key .wk-sw, .mc-caption .wk-sw{
   flex:none; width:calc(11px * var(--fs)); height:calc(11px * var(--fs)); border-radius:3px;
   border:1.5px solid; align-self:center;
 }
@@ -2617,6 +2577,18 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
   display:flex; flex-direction:column;
 }
 .img-viewer.show{opacity:1;}
+dialog.img-viewer{
+  width:100vw; height:100vh; height:100dvh; max-width:100%; max-height:100%;
+  margin:0; border:0; padding:0; overflow:hidden; background:var(--card);
+}
+dialog.img-viewer .iv-stage{padding:60px 0;}
+dialog.img-viewer .iv-close{
+  top:max(12px, env(safe-area-inset-top)); right:max(12px, env(safe-area-inset-right));
+  background:var(--paper-2); border:1px solid var(--rule); color:var(--ink);
+}
+dialog.img-viewer .iv-close:hover{background:var(--indigo-wash);}
+dialog.img-viewer .iv-curve{width:100%; max-width:100%; height:auto; background:var(--card); padding:1vmin;}
+@media (max-width:640px){.iv-curve text{font-size:14px;}}
 /* A COLUMN, because the caption is inside it (Sep 2026, on request: the title, description and source
    "should stick to the bottom of the image rather than the bottom of the page"). The picture and its
    words are one centred group, so the caption is directly under the image whatever shape the image is —
@@ -2704,8 +2676,6 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
 .grades{display:grid; grid-template-columns:repeat(4,1fr); gap:10px;}
 .grade-wrap{display:grid; gap:12px;}
 .grade-wrap .grades{justify-self:center; grid-template-columns:repeat(4, minmax(96px, 132px));}
-/* On phones, keep Undo within reach below the grades on long cards. */
-.grade-wrap .gb-undo{display:none;}
 kbd{font-family:var(--mono); font-size:.86em; line-height:1; padding:1.5px 5px; border-radius:4px; border:1px solid currentColor; opacity:.9; white-space:nowrap;}
 .ah-tip kbd{color:var(--ink-soft); border-color:var(--rule); background:var(--paper-2);}
 .grade{
@@ -2783,25 +2753,8 @@ body.grading .stage{padding-bottom:150px;}
 .session-summary .ss-hard a:hover{text-decoration:underline;}
 .session-summary .ss-miss{flex:none; font-family:var(--mono); font-size:calc(11px * var(--fs)); color:var(--ink-faint);}
 .placard .session-summary .ss-clean{margin:12px 0 0; text-align:center; font-size:calc(14px * var(--fs));}
-/* "Continue with" on the completion screen (Aug 2026, on request) sits BELOW the three above it and is
-   separated by a hairline rather than by a gap alone: the row above answers "what do I do with THIS session"
-   and this one answers "what next". It was a button naming the deck; since Oct 2026 (on request) it is THE
-   NEXT ROW OF THE HOME LIST ITSELF, drawn by adRowBannerHTML with the list's own markup under a small label,
-   so it takes `.review-group .active-deck`'s styling through the wrapper and needs only the few lines below:
-   the row is one block standing alone (its own top border, since a list row has none under the banner),
-   left-aligned where the placard centres, and a pointer because it is tapped like the row it copies. */
-.placard .sc-next{margin-top:18px; padding-top:16px; border-top:1px solid var(--rule); text-align:left;}
-.placard .sc-next-label{display:block; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 8px 2px;}
-.placard .sc-next .review-group{display:block;}
-.placard .sc-next .active-deck.sc-next-row{cursor:pointer; margin:0; border-top:1px solid var(--rule); border-radius:12px;}
-.placard .sc-next .active-deck.sc-next-row:hover{border-color:var(--indigo);}
-/* every unfinished row is offered, not the next alone (Oct 2026, on request) — stacked with a little air, each
-   its own block rather than a list's touching rows */
-.placard .sc-next .active-deck.sc-next-row + .active-deck.sc-next-row{margin-top:8px;}
-/* no chevron column on a row standing alone — the gap exists to line a list's bars up, and here it only took
-   width from the title on a phone */
-.placard .sc-next .active-deck.sc-next-row > .dk-chev-gap{display:none;}
-.placard .sc-next .active-deck.sc-next-row:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
+/* Keep studying leaves the grid when no other subject has work today. */
+.placard .sc-actions [hidden]{display:none;}
 
 /* lazy-data loading state — shown while a DATA_BUNDLES fetch is in flight (currently only the Atlas,
    whose map layers are several MB and no longer ship with the page). */
@@ -2889,6 +2842,28 @@ body.grading .stage{padding-bottom:150px;}
 .opt.wrong{background:var(--zh-wash); border-color:var(--zh); color:var(--zh);}
 .opt.wrong .key{border-color:var(--zh); color:var(--zh);}
 .opt[disabled]{cursor:default;}
+.study-choices{grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:16px;}
+.study-choices .opt{
+  min-width:0; min-height:46px; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;
+  justify-content:center; text-align:center; font-weight:600;
+}
+:is(.study-choices,.welcome-options):not(.answered) > button{
+  background:var(--card); color:var(--ink); border:1px solid var(--rule);
+}
+:is(.study-choices,.welcome-options):not(.answered) > button:hover{box-shadow:var(--shadow-sm);}
+:is(.study-choices,.welcome-options):not(.answered) > button:active{box-shadow:none;}
+.study-choices .opt.picked{outline:2px solid var(--ink); outline-offset:2px;}
+.study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}
+.study-choices .opt:is(.correct,.wrong) .key{font-size:15px;}
+.study-card .blank-graded.choice-answer{display:inline; white-space:normal; overflow-wrap:anywhere;}
+.flag-choices img{min-width:0; width:100%; height:clamp(62px,14vw,100px); object-fit:contain;}
+.flag-choices .opt[title]{cursor:zoom-in;}
+@media(max-width:600px){
+  .study-choices:not(.flag-choices){grid-template-columns:minmax(0,1fr);}
+  .study-choices{gap:8px;}
+  .study-choices .opt{padding:10px 12px;}
+  .flag-choices .opt{flex-direction:column-reverse; gap:6px; padding:8px;}
+}
 .dc-meta{display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 
 /* True or False minigame */
@@ -2958,6 +2933,12 @@ body.night .gshare-text{background:#ffffff0d;}
 .th-dots{display:flex; gap:6px;}
 .th-dot{width:9px; height:9px; border-radius:99px; background:var(--indigo); transition:background .25s, transform .25s var(--ease);}
 .th-dot.gone{background:var(--rule); transform:scale(.7);}
+.th-instruction{font-size:calc(14px * var(--fs)); margin:0 0 12px; color:var(--ink-soft);}
+.th-instruction:empty,.th-lives:empty{display:none;}
+.th-note{margin-top:8px; font-size:calc(13px * var(--fs)); line-height:1.5;}
+.th-note summary{font-weight:600; cursor:pointer;}
+.th-note p{text-align:left; margin:6px 0;}
+.th-final .th-tile{opacity:1;}
 .th-board{display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:18px;}
 .th-tile{
   appearance:none; cursor:pointer; border:1px solid var(--rule); background:var(--card); color:var(--ink);
@@ -3169,6 +3150,31 @@ body.night .gshare-text{background:#ffffff0d;}
 .pie-key-ans{border:2px dashed var(--ink);}
 .pie-actions{justify-content:center; margin-top:14px;}
 .pie-actions .btn{min-width:160px;}
+.pie-wrap.answered .pie-readrow{margin-top:4px;}
+.pie-wrap.answered .wy-step,.pie-actions:empty{display:none;}
+.pie-wrap.answered .pie-hint{margin:4px 0;}
+.pie-wrap.answered .pie-key-ans{margin-left:0;}
+.pie-wrap.answered .pie-key-you{margin-left:10px;}
+.pie-game .tf-reveal{margin-top:12px;}
+.pie-game .tf-sum-row .btn{margin-top:10px;}
+.pie-game{scroll-margin-top:84px;}
+@media(max-width:640px){
+  .pie-game .pie-chart{width:clamp(200px,30dvh,260px); max-width:100%;}
+  .pie-game .pie-readrow{margin-top:4px;}
+  .pie-game .dc-q .qtext{font-size:calc(17px * var(--fs)) !important; line-height:1.4; margin-bottom:8px;}
+  .pie-game .page-head{padding-block:12px;}
+  .pie-game .dc-q{padding:18px;}
+  .pie-game .pie-actions{margin-top:10px;}
+  .pie-game .pie-hint{margin-top:4px;}
+  .pie-game{scroll-margin-top:12px;}
+}
+@media(max-width:640px) and (max-height:760px){
+  .pie-game:has(.pie-wrap) .page-head{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px; padding:10px 16px; margin-bottom:8px !important;}
+  .pie-game:has(.pie-wrap) .page-head::after{display:none;}
+  .pie-game:has(.pie-wrap) .page-head h1{margin:0; font-size:calc(21px * var(--fs)) !important;}
+  .pie-game .tf-pips{margin-bottom:10px;}
+  .pie-game .pie-chart{width:clamp(162px,27dvh,210px);}
+}
 .pie-guess{font-weight:700;}
 .pie-guess.ok{color:var(--good);}
 .pie-guess.no{color:var(--zh);}
@@ -3550,18 +3556,6 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .ci-sum{font-family:var(--sans); font-size:calc(12px * var(--fs)); color:var(--ink-soft); margin:0; padding:6px 14px 0;}
 /* the Info button in the study bar wears the same quiet chrome as Undo beside it */
 .infobtn svg{opacity:.85;}
-/* …and so does the Flag button, until the card HAS a flag, at which point the button becomes the one place
-   on the study page that says so — the flag is invisible otherwise, and a marker nobody can see mid-review
-   is a marker nobody trusts. The colour is on the mark and the label, never a fill: this bar is four small
-   controls in a row and a filled one would read as the selected tab of something. */
-/* THE TIME BOX (Sep 2026). It says "Time" at rest and counts down once set, so the bar reports how
-   long is left without being opened — which is the only reason to spend a study-bar cell on it. */
-.boxbtn svg{opacity:.85;}
-.boxbtn.on{color:var(--geo);}
-.boxbtn.on svg{opacity:1;}
-.flagbtn svg{opacity:.85;}
-.flagbtn.on{color:var(--flag);}
-.flagbtn.on svg{opacity:1; fill:color-mix(in srgb,var(--flag) 30%,transparent);}
 .ci-flag{display:inline-flex; align-items:center; gap:7px;}
 
 /* ---------- deck statistics: a picker over collections/decks and the panel it drives ---------- */
@@ -4023,12 +4017,15 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
    column is narrow enough already */
 @media (min-width:641px){ .daily-quote{max-width:70%; margin-left:auto; margin-right:auto;} }
 .daily-quote blockquote{margin:0; text-wrap:balance; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
-.daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
+.dq-next{align-self:center; width:44px; padding:16px 0 8px; margin:-16px 0 0; border:0; background:none; cursor:pointer;
+  font-family:var(--display); font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75;}
+.dq-next:is(:hover,:focus-visible){opacity:1;}
+.dq-next:focus-visible{outline:2px solid var(--zh); outline-offset:-2px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
-.daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
-  transform-origin:100% 50%; animation:dq-dash 60s linear forwards;}
-/* the dash is the countdown to the next quote: it runs out from its left edge to its right over 60 s
-   (DQ_PERIOD in app.js). Two identical keyframe sets, swapped by .dq-dash-b, restart it without
+.daily-quote figcaption::before{content:""; display:inline-block; flex:none; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
+  transform-origin:100% 50%; animation:dq-dash var(--dq-period) linear forwards;}
+/* The dash counts down to the next quote using DQ_PERIOD from app.js.
+   Two identical keyframe sets, swapped by .dq-dash-b, restart it without
    re-rendering — used when the advance is held back (hidden tab, a selection). */
 @keyframes dq-dash{from{transform:scaleX(1);} to{transform:scaleX(0);}}
 @keyframes dq-dash-b{from{transform:scaleX(1);} to{transform:scaleX(0);}}
@@ -4039,17 +4036,16 @@ body.no-anim .daily-quote figcaption::before{animation:none;}
 .daily-quote.dq-in blockquote, .daily-quote.dq-in figcaption{opacity:0; transform:translateY(6px); transition:none;}
 /* where the words come from, small under the speaker — italic serif, since most of these are work titles */
 .daily-quote .dq-src{display:block; margin-top:5px; font-family:var(--serif); font-style:italic; font-size:calc(11.5px * var(--fs)); letter-spacing:0; text-transform:none; color:var(--ink-faint);}
-/* click the quote to read it in its original language. The original is set in its own script's natural
-   face: no mono and no uppercasing in the caption (which mangles the accents on a Greek name), and no
-   synthetic oblique on Chinese — the body serif chain ends in generic `serif`, so CJK falls through to
-   the reader's own system font, as everywhere else on the site. */
-/* THE WORDS ARE SELECTABLE (Aug 2026, on request). This carried `user-select:none` from the day the flip
-   shipped, on the grounds that the figure is a button and clicking it twice to toggle back would sweep the
-   ::selection wash across the whole quote — which is true, and the wrong trade: a quotation is the one thing
-   on the home page a reader might want to copy, and the site's own read-aloud menu is built on selecting
-   prose. The flip is guarded in JS instead (wireDailyQuote): a click that ends a selection, or that ends a
-   drag, does not turn the page over. */
-.daily-quote{cursor:pointer; -webkit-tap-highlight-color:transparent;}
+/* Keep the quote selectable and the translation control separate from the author's glossary link. */
+.dq-translate{
+  display:inline-grid; flex:none; place-items:center; vertical-align:middle; width:28px; height:28px;
+  margin:-5px 0 -5px 3px; padding:0; border:0; border-radius:7px; cursor:pointer;
+  background:transparent; color:#A9ADB5;
+}
+.dq-translate svg{width:11px; height:11px;}
+body.hc .dq-translate{color:var(--ink-soft);}
+.dq-translate:is(:hover,:focus-visible){background:var(--indigo-wash);}
+.dq-translate:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:1px;}
 .daily-quote:focus{outline:none;}
 .daily-quote:focus-visible{outline:2px solid var(--zh); outline-offset:8px; border-radius:4px;}
 /* The two languages dissolve into each other rather than cutting: the words on screen fade out and
@@ -4726,6 +4722,19 @@ body.hc:not(.night){
 
 /* ---- the profile showcase: four slots, filled or empty ---- */
 .showcase{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:10px;}
+.showcase .ar-tname, .showcase .ar-trar{text-align:center;}
+/* The account showcase stays above every tab, with all four slots on one row. */
+#showcase .showcase{grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px;}
+#showcase .ar-tile{min-width:0; overflow-wrap:anywhere;}
+#showcase .ar-slot{min-height:84px;}
+#showcase .ar-tname{display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden;}
+#showcase .ar-trar{margin-top:auto;}
+@media (min-width:960px){
+  #showcase .ar-tile:not(.ar-slot){display:grid; grid-template-columns:min(36%,78px) minmax(0,1fr); gap:4px 10px; align-content:center;}
+  #showcase .ar-img{grid-row:1 / 3; align-self:center;}
+  #showcase .ar-tname{align-self:end;}
+  #showcase .ar-trar{margin-top:0; align-self:start;}
+}
 /* the way in to the whole collection. It sits ABOVE the four slots and to the right, where a "see the
    rest of this" control belongs — under them it would read as a caption on the fourth tile. */
 /* The showcase's heading and its one button on a single line, centred against each other (Sep 2026, on
@@ -4947,7 +4956,11 @@ body.no-anim .ar-frame.ar-loading::after{animation:none;}
   .artefact-pop:not(.collection-pop) > .ar-win{max-height:none; overflow:visible; margin:auto;}
   .ar-winart{width:100%; max-width:260px; align-self:center;}
   .ar-close + .ar-winart{max-width:min(260px, calc(100% - 44px));}
-  .showcase{grid-template-columns:repeat(2,1fr);}
+  #fShowcase .showcase{grid-template-columns:repeat(2,1fr);}
+  #showcase .showcase{gap:6px;}
+  #showcase .ar-tile{padding:5px; gap:5px;}
+  #showcase .ar-tname{font-size:calc(12px * var(--fs));}
+  #showcase .ar-trar{letter-spacing:normal; text-transform:none;}
   .ar-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));}
   .ar-collwin{padding:18px 16px;}
 }
@@ -4956,7 +4969,7 @@ body.no-anim .ar-frame.ar-loading::after{animation:none;}
    Phase 1 waits, phase 2 opens (its LENGTH is set in JS, from the rarity rolled), phase 3 reveals. The
    overlay is NOT dismissed by clicking the backdrop: unlike the level-up popup it holds buttons, and an
    overlay where a stray tap outside the card takes the reward away is one nobody trusts. */
-.chest-pop{position:fixed; inset:0; z-index:9750; display:flex; align-items:center; justify-content:center; padding:22px; background:color-mix(in srgb,#000 58%,transparent); opacity:0; transition:opacity .2s ease; overflow:hidden;}
+.chest-pop{position:fixed; inset:0; z-index:9750; display:flex; align-items:center; justify-content:center; padding:22px; background:#061331ad; backdrop-filter:blur(5px); opacity:0; transition:opacity .2s ease; overflow:hidden;}
 .chest-pop.show{opacity:1;}
 /* THE BADGE OVERLAY (openAchPop): the account page's own tile, larger, which turns over into its chest. */
 .ach-pop{position:fixed; inset:0; z-index:9750; display:flex; align-items:center; justify-content:center; padding:22px;
@@ -4984,7 +4997,6 @@ body.night .ach-chest{color:var(--gold-n);}
 .ach-hint{font-size:calc(12.5px * var(--fs)); color:var(--ink-soft); line-height:1.45;}
 .ach-acts{display:flex; justify-content:center;}
 .chest-stage{position:relative; z-index:1; width:min(420px,94vw); max-height:92vh; overflow-y:auto; text-align:center; background:var(--card); border:1px solid var(--rule); border-radius:16px; box-shadow:0 26px 64px rgba(0,0,0,.45); padding:26px 24px 20px;}
-.chest-pop.opened .chest-stage{border-color:color-mix(in srgb,var(--rar,var(--rule)) 55%,transparent); border-top:4px solid var(--rar,var(--indigo));}
 .chest-lvl{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:14px;}
 body.night .chest-lvl{color:var(--gold-n);}
 .chest-body{position:relative; display:grid; place-items:center; min-height:132px;}
@@ -5003,57 +5015,147 @@ body.night .chest-btn{color:var(--gold-n);}
 @keyframes chest-shake{10%,90%{transform:translateX(-2px) rotate(-1deg);} 30%,70%{transform:translateX(3px) rotate(1.4deg);} 50%{transform:translateX(-3px) rotate(-1.4deg);}}
 .chest-pop.opening .chest-lid{animation:chest-open .5s cubic-bezier(.3,-.4,.4,1.5) .55s both; transform-origin:50% 92%;}
 @keyframes chest-open{0%{transform:rotate(0) translateY(0); opacity:1;} 100%{transform:rotate(-118deg) translateY(-16px); opacity:.15;}}
-/* once the lid is off, the chest's own slot collapses — leaving its 132px reserved would sit the
-   artefact under a band of nothing, which is exactly where the eye is at that moment */
-.chest-pop.opened .chest-btn{display:none;}
-.chest-pop.opened .chest-body{min-height:0;}
-/* the light out of the box — legendary only, where the wait is long enough for it to be worth the room */
-.chest-rays{position:absolute; left:50%; top:52%; width:280px; height:280px; margin:-140px 0 0 -140px; border-radius:50%; pointer-events:none; opacity:0;
-  background:radial-gradient(circle,color-mix(in srgb,var(--rar,var(--gold)) 55%,transparent),transparent 62%);}
-.chest-pop.opening[data-rar="epic"] .chest-rays{animation:chest-rays 1.5s ease-out .5s both;}
-.chest-pop.opening[data-rar="legendary"] .chest-rays{animation:chest-rays 2.1s ease-out .5s both;}
-@keyframes chest-rays{0%{transform:scale(.2); opacity:0;} 40%{opacity:1;} 100%{transform:scale(2.4); opacity:0;}}
+/* Light rises behind the lid, reaching full strength with the find. Keep it lit
+   through a slow image load. The opening time comes from the same clock as the lid. */
+.chest-pop:not(.opening) .chest-rays{display:none;}
+.chest-rays{
+  position:absolute; z-index:-1; left:50%; top:48%; width:340px; aspect-ratio:1; translate:-50% -50%;
+  pointer-events:none; color:var(--rar); background:radial-gradient(currentColor,transparent 65%);
+  mask-image:radial-gradient(closest-side,#000 22%,transparent);
+  animation:chest-rays var(--opening) ease-out both;
+}
+.chest-rays .reward-rays::before{opacity:.55;}
+@keyframes chest-rays{0%,30%{transform:scale(.18); opacity:0;} 100%{transform:scale(1.2); opacity:.85;}}
 .chest-hint{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); margin-top:12px; min-height:1em;}
 .chest-more{font-size:calc(11.5px * var(--fs)); color:var(--ink-faint); margin-top:6px;}
-/* The reveal is the artefact's first plate, so it is washed in its rarity exactly as `.ar-win` is (Aug 2026,
-   on request) — the same gradient, the same direction, and the same weaker mix at night. It carries its own
-   `data-rar`, so `--rar` is already here. It is boxed as well as washed: the reveal floats on the chest
-   overlay's dark backdrop rather than on a card, so without a surface under it a gradient fading to
-   transparent would fade into the backdrop instead of into paper. */
-.chest-reveal{margin-top:10px; padding:16px 18px 18px; border-radius:14px;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--rar,transparent) 24%,var(--card)),var(--card) 72%);
-  border:1px solid color-mix(in srgb,var(--rar,var(--rule)) 42%,transparent); border-top:4px solid var(--rar,var(--indigo));
-  opacity:0; transform:translateY(14px) scale(.94); animation:chest-reveal .5s cubic-bezier(.18,1.35,.34,1) both;}
-body.night .chest-reveal{background:linear-gradient(180deg,color-mix(in srgb,var(--rar,transparent) 17%,var(--card)),var(--card) 72%);}
-@keyframes chest-reveal{to{opacity:1; transform:none;}}
-.chest-art{width:min(190px,52vw); margin:12px auto 0;}
-.chest-name{font-family:var(--display); font-weight:600; font-size:calc(21px * var(--fs)); letter-spacing:-.01em; margin:12px 0 5px;}
-.chest-meta{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); margin-bottom:3px;}
+/* One surface for the find. Keep the actions available even when long text or a large
+   type setting makes the story scroll. The old lid and its loader leave no empty slot. */
+.chest-pop.opened{padding:12px;}
+.chest-pop.opened .chest-stage{
+  --gutter:clamp(16px,5vw,28px);
+  display:flex; flex-direction:column; width:460px; max-width:100%; max-height:100%; padding:0;
+  overflow:hidden; border:0; border-radius:24px;
+  box-shadow:0 28px 80px #020c2c80,0 0 62px color-mix(in srgb,var(--rar) 38%,transparent);
+}
+.chest-pop.opened :is(.chest-body,.chest-why,.chest-lvl,.chest-loader,.chest-hint,.chest-more){display:none;}
+.chest-reveal{
+  padding:0 var(--gutter) 4px; overflow:auto; overscroll-behavior:contain;
+  overflow-wrap:anywhere;
+}
+.chest-reveal:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:-3px;}
+/* The chips and the reveal share a wheel of light. Clip only the decoration, never the
+   chip's focus outline or the pointer to its progress bubble. */
+.reward-rays{position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:-1;}
+.reward-rays::before{
+  content:""; position:absolute; width:120%; aspect-ratio:1; top:50%; left:50%; translate:-50% -50%;
+  background:repeating-conic-gradient(currentColor 0deg 9deg,transparent 9.5deg 24deg);
+}
+.chest-hero{
+  position:relative; isolation:isolate; overflow:hidden; margin:0 calc(-1 * var(--gutter));
+  padding:20px 0 8px; color:white;
+  background:linear-gradient(#0b133c80,transparent 36%),
+    radial-gradient(ellipse at 50% 70%,#fff8c4,var(--chest-light,var(--rar)) 44%,color-mix(in srgb,var(--rar) 32%,#10173a));
+}
+[data-rar="legendary"] .chest-hero{--chest-light:color-mix(in srgb,var(--rar) 20%,#ffb400);}
+.chest-hero .reward-rays{
+  color:#fff9db36; mask-image:radial-gradient(ellipse at center,#000 40%,transparent 92%);
+}
+.chest-hero::before{
+  content:""; position:absolute; inset:18% 0 11%; z-index:-1;
+  background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cpath id='s' fill='%23ffed99' d='M0-15Q1-2 12 0Q1 2 0 15Q-1 2-12 0Q-1-2 0-15'/%3E%3C/defs%3E%3Cuse href='%23s' x='52' y='60'/%3E%3Cuse href='%23s' x='378' y='123'/%3E%3Cuse href='%23s' transform='translate(360 32) scale(.7)'/%3E%3Cuse href='%23s' transform='translate(60 154) scale(.6)'/%3E%3Cg fill='white'%3E%3Ccircle cx='28' cy='118' r='3'/%3E%3Ccircle cx='74' cy='32' r='2'/%3E%3Ccircle cx='36' cy='80' r='1.5'/%3E%3Ccircle cx='381' cy='69' r='2.5'/%3E%3Ccircle cx='351' cy='144' r='2'/%3E%3Ccircle cx='369' cy='164' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+.chest-hero::after{
+  content:""; position:absolute; inset:auto -10% -55px; height:100px; z-index:-1;
+  border-radius:50%; background:var(--card);
+}
+.chest-kicker{
+  font:700 calc(19px * var(--fs))/1.2 var(--display); letter-spacing:-.02em; text-wrap:balance;
+  padding:0 50px; margin:0 0 18px; text-shadow:0 2px 4px #0815345c;
+}
+.chest-art{
+  position:relative; overflow:hidden; width:min(56vw,clamp(140px,26vh,224px)); aspect-ratio:1;
+  margin:auto; padding:5px; border-radius:24px; background:linear-gradient(145deg,#fff,#fff9df 45%,#ffda80);
+  box-shadow:0 0 0 2px #fff9,0 6px 0 color-mix(in srgb,var(--rar) 70%,#342345),0 12px 24px #14173559;
+}
+.chest-art .ar-img,.chest-art .mark-svg{border-radius:19px;}
+.chest-art .mark-svg{padding:10%; background:var(--ice); color:var(--ocean);}
+.chest-art .ar-noimg span{font-size:calc(68px * var(--fs));}
+.chest-hero .ar-chip{
+  position:relative; display:inline-flex; gap:9px; margin-top:-13px; padding:6px 16px;
+  border:2px solid #fff9e2; box-shadow:0 3px 6px #14173538;
+  color:white; background:color-mix(in srgb,var(--rar) 60%,#080e28);
+  font:900 calc(11px * var(--fs))/1.2 var(--sans); letter-spacing:.12em;
+}
+.chest-hero .ar-chip::before,.chest-hero .ar-chip::after{content:""; width:6px; height:6px; rotate:45deg; background:#ffe491;}
+.chest-name{font:700 calc(24px * var(--fs))/1.2 var(--display); letter-spacing:-.035em; margin:10px 0 6px; text-wrap:balance;}
+.chest-meta{font-size:calc(12px * var(--fs)); font-weight:700; line-height:1.4; color:var(--ink-quiet); text-wrap:balance;}
+.chest-lede{font-size:calc(14px * var(--fs)); line-height:1.48; color:var(--ink-soft); margin:14px auto 0; text-wrap:pretty;}
+.chest-set{
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:7px; justify-content:space-between;
+  color:var(--ink-quiet); font:700 calc(12px * var(--fs))/1.25 var(--sans); margin-top:18px;
+}
+.chest-set b{color:var(--ink); font-weight:800;}
+.chest-set.done{color:var(--good);}
+.chest-meter{flex-basis:100%; background:var(--paper-2); border-radius:8px; overflow:hidden;}
+.chest-meter i{display:block; height:8px; background:var(--rar); border-radius:inherit; transform-origin:left;}
+.chest-set.done i{background:var(--good);}
 .chest-acts{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:16px;}
 .chest-acts .btn{font-size:calc(13px * var(--fs)); padding:8px 16px;}
-/* Nov 2026, on request — the chest's source line, the reveal's first sentence and set line, the gilded
-   chest, the curator's mark and "Open all"'s grid of finds (openChestPop). */
+.chest-pop.opened .chest-acts{flex:none; padding:16px var(--gutter) 24px; gap:12px; margin:0;}
+.chest-pop.opened .btn:not(.chest-close){
+  flex:1 1 0; padding:12px 6px; min-height:44px; font-size:calc(14px * var(--fs)); line-height:1.2;
+}
+.chest-pop.opened .btn.chest-close{
+  position:absolute; right:8px; top:8px; width:40px; height:40px; padding:0; border-radius:50%;
+  color:#fff; font:600 26px/1 var(--sans); border:1px solid #ffffff47; background:#10163699; box-shadow:none;
+}
+.chest-pop.opened .btn.chest-close:is(:hover,:focus-visible){background:#101636c9; outline:2px solid white;}
+@media (max-height:540px){
+  /* On a short screen the story scrolls all the way to the top edge. */
+  .chest-pop.opened .chest-acts{padding-block:10px 16px; gap:8px;}
+  .chest-pop.opened .btn.chest-close{position:static; align-self:center; background:var(--ink-soft); color:var(--card);}
+}
 .chest-why{font-size:calc(12.5px * var(--fs)); line-height:1.45; color:var(--ink-soft); margin:8px auto 0; max-width:34ch;}
-.chest-pop.opened .chest-why{display:none;}
-.chest-lede{font-size:calc(13.5px * var(--fs)); line-height:1.5; color:var(--ink-soft); margin:10px auto 0; max-width:40ch; text-align:left;}
-.chest-set{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.04em; color:var(--ink-faint); margin-top:10px;}
-.chest-set.done{color:var(--rar-legendary); font-weight:600;}
 .chest-pop.gilded .chest-btn{color:var(--gold); filter:drop-shadow(0 0 10px color-mix(in srgb,var(--gold-2) 60%,transparent));}
-.chest-pop.gilded .chest-stage{border-top:4px solid var(--gold);}
+.chest-pop.gilded:not(.opened) .chest-stage{border-top:4px solid var(--gold);}
 .chest-mark{color:var(--rar,var(--indigo));}
 .mark-svg{display:block; width:100%; height:auto;}
-.chest-art.chest-mark{width:min(120px,36vw);}
-.chest-pop.batch .chest-stage{width:min(560px,94vw);}
-.chest-batch{display:grid; grid-template-columns:repeat(auto-fill,minmax(112px,1fr)); gap:10px; margin-top:12px; text-align:left;}
-.cb-find{display:flex; flex-direction:column; gap:4px; padding:8px; border-radius:10px; background:var(--card); color:var(--ink); font:inherit;
-  border:1px solid color-mix(in srgb,var(--rar,var(--rule)) 45%,var(--rule)); border-top:3px solid var(--rar,var(--rule));}
+.chest-pop.batch .chest-stage{width:560px;}
+.chest-pop.batch .chest-hero{
+  padding-block:26px 30px;
+  background:linear-gradient(115deg,var(--rar),color-mix(in srgb,var(--rar) 38%,#10173a) 42% 58%,var(--rar));
+}
+.chest-pop.batch .chest-hero::before{display:none;}
+.chest-pop.batch .chest-kicker{margin:0; font-size:calc(19px * var(--fs));}
+.chest-pop.batch .ar-trar{font-weight:800; color:color-mix(in srgb,var(--rar) 60%,var(--ink));}
+.chest-pop.batch .chest-hero::after{bottom:-86px;}
+.chest-batch{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr)); gap:12px; margin-top:8px; text-align:left;}
+.cb-find{display:flex; flex-direction:column; gap:4px; padding:8px; border-radius:14px; background:var(--card); color:var(--ink); font:inherit;
+  border:2px solid color-mix(in srgb,var(--rar) 45%,var(--rule)); box-shadow:0 3px 0 color-mix(in srgb,var(--rar) 55%,var(--rule));}
 button.cb-find{cursor:pointer;}
 button.cb-find:hover{transform:translateY(-1px);}
 button.cb-find:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
-.cb-art{aspect-ratio:1; overflow:hidden; border-radius:7px;}
+.cb-art{width:100%; aspect-ratio:1; overflow:hidden; border-radius:7px;}
 .cb-art.chest-mark{padding:12%;}
 .cb-name{font-family:var(--display); font-weight:600; font-size:calc(12.5px * var(--fs)); line-height:1.25;}
 .cb-src{font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); line-height:1.3;}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.no-anim) .reward-rays::before{animation:reward-turn 18s linear infinite;}
+  body:not(.no-anim) .chest-hero .reward-rays::before{animation-duration:36s;}
+  body:not(.no-anim) .chest-pop.opened .chest-stage{animation:chest-land .32s ease-out;}
+  body:not(.no-anim) .chest-art{animation:chest-lift .55s cubic-bezier(.15,1.42,.38,1);}
+  body:not(.no-anim) .chest-art::after{
+    content:""; position:absolute; inset:0; background:linear-gradient(115deg,transparent 32%,#fff9,transparent 65%);
+    animation:chest-gleam .8s .38s both;
+  }
+  body:not(.no-anim) .chest-hero .ar-chip,body:not(.no-anim) .cb-find{animation:chest-lift .38s cubic-bezier(.18,1.35,.34,1) .22s backwards;}
+  body:not(.no-anim) .chest-meter i{animation:chest-fill .65s ease-out .42s backwards;}
+}
+@keyframes reward-turn{to{transform:rotate(1turn);}}
+@keyframes chest-land{from{transform:scale(.92);}}
+@keyframes chest-lift{from{opacity:0; transform:translateY(20px) scale(.62);}}
+@keyframes chest-gleam{from{transform:translateX(-100%);} to{transform:translateX(100%);}}
+@keyframes chest-fill{from{transform:scaleX(var(--from));}}
 /* the tiles' "New" and "Not in yours" words, and a friend's comparison line (Nov 2026) */
 .ar-new{position:absolute; top:7px; left:8px; font-family:var(--mono); font-size:calc(8.5px * var(--fs)); letter-spacing:.12em; text-transform:uppercase;
   background:var(--indigo); color:#fff; border-radius:99px; padding:2px 7px; pointer-events:none;}
@@ -5749,8 +5851,9 @@ body.grading .wb-tools{bottom:108px;}
 }
 .bg-toggle svg{width:15px; height:15px;}
 .bg-toggle.collapsed{transform:rotate(-90deg);}
-.bg-collapse{overflow:hidden; display:grid; grid-template-rows:1fr; transition:grid-template-rows .42s var(--ease);}
-.bg-collapse.collapsed{grid-template-rows:0fr;}
+/* Keep links and footnotes out of the tab order once the fold closes. */
+.bg-collapse{overflow:hidden; display:grid; grid-template-rows:1fr; transition:grid-template-rows .42s var(--ease), visibility .42s;}
+.bg-collapse.collapsed{grid-template-rows:0fr; visibility:hidden;}
 /* min-width:0 — see .reveal-inner, or a wide child clips the whole section. `flow-root` is what CONTAINS
    the floated `.card-imgslot`: without it a picture taller than the prose beside it hangs below this box
    and is cut off by the overflow:hidden above, which is also what the collapse animation needs. */
@@ -6086,20 +6189,14 @@ button.game-tile .gt-glyph{opacity:.14;}
 .tts-mute:hover{color:var(--ink); border-color:var(--ink-faint);}
 .tts-mute.muted{color:var(--zh); border-color:color-mix(in srgb, var(--zh) 40%, var(--rule));}
 .tts-mute svg{width:17px; height:17px;}
-/* tiny play triangle behind the section titles (Question / Answer / Background) + the gloss-popup title */
-.tts-play{appearance:none; border:none; background:transparent; padding:2px; margin-left:7px; color:var(--ink-faint); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; vertical-align:-1px; opacity:.8; border-radius:4px;}
-.tts-play svg{width:9px; height:9px; fill:currentColor; display:block;}
-/* a wider tap target than the 9px triangle, which a pen or a thumb cannot hit (and which the whiteboard marker hit-tests) */
-.tts-play, .tts-pause{position:relative;}
-.tts-play::before, .tts-pause::before{content:""; position:absolute; inset:-6px;}
+/* Section headphones with a wider tap target for a pen or thumb (also hit-tested by the marker). */
+.tts-play{appearance:none; border:none; background:transparent; padding:2px; margin-left:7px; color:var(--ink-faint); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; vertical-align:middle; border-radius:4px;}
+.tts-play svg{width:15px; height:15px; display:block;}
+.tts-play{position:relative;}
+.tts-play::before{content:""; position:absolute; inset:-6px;}
 .tts-play:hover{color:var(--indigo); opacity:1;}
 .tts-play.tts-playing{color:var(--indigo); opacity:1; animation:tts-pulse 1.1s ease-in-out infinite;}
 .tts-play.tts-paused{animation:none;}
-/* the pause control: drawn like the play one, but only while its neighbour is playing */
-.tts-pause{appearance:none; border:none; background:transparent; padding:2px; margin-left:2px; color:var(--ink-faint); cursor:pointer; display:none; align-items:center; justify-content:center; vertical-align:-1px; opacity:.8; border-radius:4px;}
-.tts-play.tts-playing + .tts-pause{display:inline-flex;}
-.tts-pause svg{width:9px; height:9px; fill:currentColor; display:block;}
-.tts-pause:hover, .tts-pause.on{color:var(--indigo); opacity:1;}
 @keyframes tts-pulse{50%{opacity:.45;}}
 .gloss-bar .tts-play{margin-left:2px; flex:none;}
 .gloss-bar .tts-play svg{width:10px; height:10px;}
@@ -6209,6 +6306,8 @@ button.game-tile .gt-glyph{opacity:.14;}
   background:color-mix(in srgb, var(--msn-accent, var(--indigo)) 12%, transparent); color:var(--msn-accent, var(--indigo));}
 .msn-chip svg{width:18px; height:18px; display:block;}
 .msn-curve{margin:22px 0 4px; padding:18px 16px 14px; background:color-mix(in srgb, var(--indigo) 5%, transparent); border-radius:12px;}
+.msn-curve-open{display:block; width:100%; padding:0; border:0; border-radius:6px; background:transparent; cursor:zoom-in;}
+.msn-curve-open:focus-visible{outline:2px solid var(--indigo); outline-offset:4px;}
 .msn-curve svg{display:block; width:100%; height:auto;}
 .msn-curve figcaption{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint); text-align:center; margin-top:10px;}
 /* editorial drop cap on the intro's first paragraph (suppressed while that paragraph is being edited) */
@@ -6316,6 +6415,13 @@ button.game-tile .gt-glyph{opacity:.14;}
    pointer-events alone would still leave the keyboard able to press an arrow. */
 .chrono-list.chrono-done .ci-grip,.chrono-list.chrono-done .ci-arrows{opacity:.32; pointer-events:none;}
 .chrono-list.chrono-done .ci-grip{cursor:default;}
+/* Give the full date its own line under the clue on narrow screens. */
+@media (max-width:560px){
+  .chrono-done .chrono-item{display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-auto-flow:column; row-gap:6px;}
+  .chrono-done .ci-text{grid-area:1/2; overflow-wrap:anywhere;}
+  .chrono-done .ci-year{grid-area:2/2; align-items:flex-start;}
+  .chrono-done :is(.ci-grip,.ci-admin,.ci-arrows){grid-row:1/3;}
+}
 /* the admin's Remove / Restore (see chronoAdminBtn); a removed row stays in today's list, struck through */
 .ci-admin{flex:none; padding:5px 8px;}
 .chrono-item.ci-removed .ci-name{text-decoration:line-through; color:var(--ink-faint);}
@@ -6404,23 +6510,9 @@ button.game-tile .gt-glyph{opacity:.14;}
   .answer{flex-direction:column; align-items:stretch; gap:0;}
   .answer-main{flex-direction:column; align-items:flex-start; gap:5px; width:100%;}
   .av-row{flex-direction:column; align-items:flex-start; gap:10px;}
-  /* .answer stacks here, so "on the right" has nowhere to be — the figures go back under the answer and
-     take the full width. Two columns still, which at 390px is what the tiles were sized for anyway. */
-  .card-facts{max-width:none; width:100%; margin-top:12px;}
-  /* the ledger stacks: the panel under the term, its hairline turned horizontal */
-  .answer.ans-ledger{grid-template-columns:1fr;}
-  .ans-side{border-left:0; border-top:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); border-radius:0 0 8px 8px;}
   .grades{grid-template-columns:repeat(2,1fr);}
   .grade-wrap{gap:10px;}
   .grade-wrap .grades{justify-self:stretch; grid-template-columns:repeat(2,1fr);}
-  .grade-wrap .gb-undo{justify-content:center; min-height:44px;
-    display:inline-flex; align-items:center; gap:5px; white-space:nowrap;
-    border:1px dashed var(--rule); background:var(--card); border-radius:9px; padding:7px 11px; margin:0;
-    font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600;
-    color:var(--ink-faint);}
-  .grade-wrap .gb-undo svg{width:12px; height:12px;}
-  /* the study bar's copy steps aside while the grade bar carries one, so a card never shows two Undos */
-  body.grading .study-shell .undobtn{display:none;}
   .study-shell .undobtn{margin-left:0;}
 
   /* (The shortcut digits are hidden across the whole TOUCH range — phone and
@@ -6715,6 +6807,8 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
 .gloss-map:focus-visible{ outline:2px solid var(--ochre); outline-offset:1px; }
 .gloss-body{ padding:4px 16px 16px; max-height:48vh; overflow-y:auto; }
 .gloss-desc{ margin:0; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); line-height:1.58; color:var(--ink-soft); }
+.gloss-lang-context{font-size:calc(14px * var(--fs)); line-height:1.55; color:var(--ink);}
+.gloss-lang-article{margin:12px 0 6px; padding-top:10px; border-top:1px solid var(--rule); font-size:calc(12px * var(--fs)); font-weight:700; color:var(--ink-soft);}
 /* a term's illustration: the same frame + fullscreen viewer as a card image, but FLOATED to the top-right of
    the popup body (it is first in the DOM, which is what a float needs) rather than sized by a fixed 16:9 box.
    The opening sentences run down its left, and the description resumes the popup's full width below it.
@@ -6731,7 +6825,13 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
    this hides. The body is revealed once the picture's size is known (see GLOSS_IMG_WAIT in app.js), and
    the slot holds its maximum height in the meantime so the popup's own box barely moves when it is. */
 .gloss-body{ transition:opacity .14s var(--ease); }
-.gloss-win[data-imgwait] .gloss-body{ opacity:0; }
+.gloss-loading{ min-height:88px; padding:16px; gap:8px; color:var(--ink-soft); font:calc(13px * var(--fs)) var(--sans); }
+.gloss-loading .dl-globe{ width:26px; height:26px; }
+/* Share the body's space while the illustration determines its size. */
+.gloss-win[data-imgwait]{ display:grid; grid-template-columns:minmax(0,1fr); }
+.gloss-win[data-imgwait] > .gloss-loading,
+.gloss-win[data-imgwait] > .gloss-body{ grid-area:2/1; }
+.gloss-win[data-imgwait] .gloss-body{ opacity:0; pointer-events:none; }
 .gloss-win[data-imgwait] .gloss-imgslot{ min-height:150px; }
 .gloss-imgslot .card-img{
   margin:0; border-radius:8px; line-height:0;
@@ -8736,13 +8836,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 
 .pt-you{color:var(--ink-faint); font-style:italic;}
 
-/* ANSWER BEFORE REVEALING (see deckAttempt in app.js) — the held-back Reveal, its escape hatch and the
-   hint that says why. The hint is `hidden` rather than removed, so nothing reflows when it goes. */
-.reveal-cta{display:flex; gap:10px; align-items:center; flex-wrap:wrap; justify-content:center;}
-.reveal-cta .btn:disabled{opacity:.45; cursor:not-allowed;}
-.reveal-hint{font-size:calc(12.5px * var(--fs)); color:var(--ink-faint); flex-basis:100%; text-align:center;}
-.reveal-hint[hidden]{display:none;}
-/* the grade the "I don't know" button suggests — a ring, never a fill: the reader still chooses */
+/* Highlight Again after a wrong choice. */
 .grade.grade-suggest{box-shadow:inset 0 0 0 2px currentColor;}
 
 /* ELABORATION PROMPTS (see elabPromptHTML in app.js) — one per session, between the answer and the
@@ -8834,7 +8928,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 /* CAUSAL CHAINS — "what came of this" (see cardLeadsToHTML in app.js). A list of links at the foot of
    the answer, outside the Background fold. Set as rows rather than as a sentence: each edge is a
    separate claim about the past and reads as one. */
-/* THE EXAMPLE SECTION (see cardExampleHTML in app.js): a worked example under the Background fold —
+/* THE EXAMPLE SECTION (see cardExampleHTML in app.js): a table at the end of the Background fold —
    a small ruled table that scrolls sideways on its own rather than widening a phone's page. */
 /* THE EXAMPLE IS A PANEL (2026-11-26, on request, phi-049: "ensure the table is centered, the text is smaller, the entire
    section has a colored background, and in the table: T cells should have a green filling, F cells red") */
@@ -8853,17 +8947,26 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
   .card-langpromo .lp-ic{width:calc(34px * var(--fs)); height:calc(34px * var(--fs));}
   .card-langpromo .lp-add{display:block; width:100%; padding:12px 10px; letter-spacing:.04em; font-size:calc(11.5px * var(--fs));}
 }
-.card-example{margin-top:18px; padding:14px 16px 6px; border-radius:10px; background:var(--indigo-wash); font-size:calc(15px * var(--fs));}
+.card-example{clear:both; margin-top:18px; padding:14px 16px 6px; border-radius:10px; background:var(--indigo-wash); font-size:calc(15px * var(--fs));}
 .card-example .ex-text{margin:0 0 10px; line-height:1.55;}
 /* NOT a centring flex box (2026-12-15, on request: a wide table could be scrolled right on a phone but never back to its
    left edge — `justify-content:center` overflows both ways and the left half is unreachable). The table's own
    `margin:0 auto` centres a narrow one; a wide one starts at the box's left edge and scrolls right. */
 .card-example .ex-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 10px;}
 .card-example .ex-table{border-collapse:collapse; font-family:var(--mono); font-size:calc(12.5px * var(--fs)); margin:0 auto; background:var(--card);}
-.card-compare .ex-table{width:100%; font:inherit; font-size:calc(14px * var(--fs)); line-height:1.45; overflow-wrap:normal;}
-.card-example.card-compare .ex-table :is(th,td){text-align:left; padding:8px 10px; vertical-align:top;}
-.card-compare .ex-table tbody th{width:38%; background:transparent; color:inherit;}
-.compare-link{border:0; background:none; padding:0; font:inherit; text-align:inherit; color:var(--indigo); text-decoration:underline; text-underline-offset:3px; cursor:pointer;}
+.card-history .ex-table{width:100%; table-layout:fixed; font:inherit; font-size:calc(14px * var(--fs)); line-height:1.5; overflow-wrap:anywhere;}
+.card-example.card-history .ex-table :is(th,td){text-align:left; padding:9px 11px; vertical-align:top;}
+.card-history .ex-table thead th:first-child{width:25%;}
+.card-history .ex-table tbody th{background:transparent; color:inherit; font-variant-numeric:tabular-nums;}
+@media (max-width:560px){
+  /* Keep the column headings available to screen readers while each
+     row stacks its date above the event on a narrow card. */
+  .card-history .ex-table thead{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);}
+  .card-history .ex-table tbody tr{display:grid; grid-template-columns:minmax(0,1fr);}
+  .card-example.card-history .ex-table tbody th{border-bottom:0; color:var(--indigo); padding:9px 11px 2px;}
+  .card-example.card-history .ex-table tbody td{border-top:0; padding:2px 11px 10px;}
+  .card-example.card-history .ex-table tbody tr+tr th{border-top:0;}
+}
 .card-example .ex-table td.ex-t{background:#2e9e4f33; color:inherit; font-weight:600;}
 .card-example .ex-table td.ex-f{background:#d6453d33; color:inherit; font-weight:600;}
 .card-example .ex-table th,.card-example .ex-table td{border:1px solid var(--rule); padding:6px 14px; text-align:center;}
@@ -8874,6 +8977,18 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
    colour. The winner is on the left in blue, the loser on the right in red, including the share bars. */
 .card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(11.5px * var(--fs));   /* the date line's size (.dt-v), on request 2026-12-03 */}
 .card-overview > .label{display:block; margin-bottom:9px;}
+/* A compact outline keeps related branches and their examples together at phone widths. */
+.card-langtree{margin:0 0 22px; padding:14px 16px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(14px * var(--fs)); line-height:1.55; overflow-wrap:anywhere;}
+.card-langtree .label{display:block; margin-bottom:8px;}
+.lang-root{font-weight:700;}
+.card-langtree ul{list-style:none; margin:0 0 0 .4em; padding:0;}
+.card-langtree li{position:relative; margin:0; padding:.4em 0 0 1.15em; font-weight:600;}
+.card-langtree li::before, .card-langtree li::after{content:""; position:absolute; left:0; border-left:1px solid var(--ink-quiet);}
+.card-langtree li::before{top:0; height:1.15em; width:.8em; border-bottom:1px solid var(--ink-quiet); border-radius:0 0 0 4px;}
+.card-langtree li:not(:last-child)::after{top:1.15em; bottom:0;}
+.lang-examples{display:block; font-weight:400; color:var(--ink-soft);}
+.lang-focus{display:inline; background:var(--indigo-wash); color:var(--indigo); padding:.08em .35em; border-radius:4px; font-weight:700;}
+
 /* the family tree — the explorer (cardFamilyHTML / famMount, 2026-12-12): one generation up and one down around the focus, the lines an SVG under the names */
 .card-family{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(12.5px * var(--fs));}
 .card-family > .label{display:block; margin-bottom:9px;}
@@ -8968,7 +9083,6 @@ body.night .ov-sides{--ov-left:#79B4FF; --ov-right:#FF858D;}
 .lt-term{font-family:var(--display); font-weight:600; font-size:calc(15px * var(--fs)); color:var(--zh);}
 .lt-how{font-size:calc(13px * var(--fs)); line-height:1.5; color:var(--ink-soft);}
 /* the peek sheet a causal link opens */
-.cp-dates{margin:2px 0 10px;}
 .cp-lead{margin:0 0 4px; font-size:calc(14.5px * var(--fs)); line-height:1.62; color:var(--ink-soft);}
 
 /* the wrong option a reader actually chose, explained (see PAGES.challenge). Set apart from the answer's
@@ -10371,6 +10485,11 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .ld-a{display:flex; gap:6px; align-items:center;}
 .ld-also{min-width:0; background:var(--card); border:1px solid var(--rule); border-radius:20px; padding:18px 20px 8px;}
 .ld-also h2{margin:0 0 4px; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); font-weight:500; line-height:1; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-quiet);}
+.ld-also-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:-10px -8px -4px 0;}
+.ld-also-head h2{margin:0; line-height:1.35; text-wrap:balance;}
+.ld-clear{flex:none; min-height:44px; padding:0 8px; border:0; border-radius:8px; background:none; color:var(--indigo); font:600 calc(12.5px * var(--fs))/1.3 var(--sans); cursor:pointer;}
+.ld-clear:hover{background:var(--indigo-wash);}
+.ld-clear:focus-visible{outline:2px solid var(--indigo);}
 .ld-row{position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 14px; align-items:center; width:100%; padding:12px 0 12px 16px;
   border:0; background:none; font:inherit; color:inherit; text-align:left; cursor:pointer;}
 .ld-row + .ld-row{border-top:1px solid var(--rule);}
@@ -10444,7 +10563,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-phone .atlas2-perf{font-size:calc(10.5px * var(--fs, 1)); line-height:1.3; padding:5px 6px;}
 /* the Atlas v2 layers control (Phase 1b, docs/atlas-v2-design.md §7): a button under the zoom stack and a small sheet
    of toggles — relief with its strength, rivers, lakes, graticule — remembered per reader. The full legend is 1c. */
-.atlas2-layers{position:absolute; right:12px; top:138px; display:flex; flex-direction:column; align-items:flex-end; gap:6px;}
+.atlas2-layers{position:absolute; right:12px; top:98px; display:flex; flex-direction:column; align-items:flex-end; gap:6px;}
 .atlas2-sheet{display:flex; flex-direction:column; gap:8px; padding:10px 12px; border-radius:10px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:calc(14px * var(--fs, 1))/1.3 var(--sans); min-width:150px;}
 .atlas2-sheet[hidden]{display:none;}
 .atlas2-sheet label{display:flex; align-items:center; gap:8px; cursor:pointer;}
@@ -10652,7 +10771,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .cred-foot a, .credits .msn-card a{color:var(--indigo);}
 
 /* ---------- Atlas v2, Phase 1d: the About sheet, the announcer (Oct 2026) ---------- */
-.atlas2-help{position:absolute; right:12px; top:180px; display:flex; flex-direction:column; align-items:flex-end; gap:6px; z-index:4;}
+.atlas2-help{position:absolute; right:12px; top:140px; display:flex; flex-direction:column; align-items:flex-end; gap:6px; z-index:4;}
 /* Phase 2a: the legend and About columns end above the rail, so an open sheet scrolls inside its column instead of running under the rail (the About switch sat under the rail's › button at 1280×800) */
 .atlas2-layers, .atlas2-help{bottom:calc(24px + var(--atlas2-rail-h, 52px)); pointer-events:none;}
 .atlas2-layers > *, .atlas2-help > *{pointer-events:auto;}
@@ -10680,26 +10799,28 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* The rail sits along the foot of the Atlas (the design: "along the bottom runs a year rail"); the status line, the caption, the
    mode note and the perf overlay step up above it (--atlas2-rail-h), the card column stops it on the right, and on a phone the
    card sheet sits above it. Its rectangle is one of the chrome rectangles the label layout keeps clear. */
-.atlas2{--atlas2-rail-h:52px;}
+/* The track and controls each take one row. The other overlays reserve both rows, the bottom padding and the border. */
+.atlas2{--atlas2-rail-size:36px; --atlas2-rail-h:calc(2 * var(--atlas2-rail-size) + 10px);}
 .atlas2-rail{position:absolute; left:12px; right:12px; bottom:12px; z-index:4; display:flex; flex-direction:column; gap:4px; pointer-events:none;}
-.atlas2-rail-row{display:flex; align-items:center; gap:6px; padding:6px 8px; border-radius:12px; border:1px solid var(--rule); background:var(--card); box-shadow:var(--shadow-sm); pointer-events:auto;}
+.atlas2-rail-row{display:grid; grid-template-columns:minmax(0, 7.5em) auto auto auto 1fr; grid-auto-rows:var(--atlas2-rail-size); align-items:center; column-gap:6px; padding:0 10px 8px; border-radius:12px; border:1px solid var(--rule); background:var(--card); box-shadow:var(--shadow-sm); pointer-events:auto;}
 .atlas2-rail-note{align-self:flex-start; margin:0; padding:5px 10px; border-radius:9px; background:var(--card); border:1px solid var(--rule); color:var(--ink-soft); font:calc(12.5px * var(--fs, 1))/1.4 var(--sans); pointer-events:auto;}
 .atlas2-rail-note[hidden]{display:none;}
-.atlas2-rail-btn{appearance:none; flex:none; width:36px; height:36px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:600 calc(16px * var(--fs, 1))/1 var(--sans); cursor:pointer; display:inline-flex; align-items:center; justify-content:center;}
+.atlas2-rail-btn{appearance:none; width:var(--atlas2-rail-size); height:100%; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:600 calc(16px * var(--fs, 1))/1 var(--sans); cursor:pointer; display:inline-flex; align-items:center; justify-content:center;}
 .atlas2-rail-btn:hover{background:var(--paper-2);}
-.atlas2-rail-play{font-size:calc(13px * var(--fs, 1));}
+.atlas2-rail-btn svg{width:1em; height:1em;}
+.atlas2-rail-play[aria-pressed="false"] path:last-child, .atlas2-rail-play[aria-pressed="true"] path:first-child{display:none;}
 .atlas2-rail-play[aria-pressed="true"]{background:var(--indigo-wash); border-color:var(--indigo);}
-.atlas2-rail-track{position:relative; flex:1 1 auto; height:30px; min-width:80px; cursor:pointer; touch-action:none;}
+.atlas2-rail-track{position:relative; grid-column:1 / -1; height:100%; margin-inline:2px; cursor:pointer; touch-action:none;}
 .atlas2-rail-track::before{content:""; position:absolute; left:0; right:0; top:50%; border-top:1px solid var(--ink-soft); opacity:.45; pointer-events:none;}   /* the track is a plain line with the pin — no ticks of any kind (Oct 2026, decision c) */
 .atlas2-rail-pin{position:absolute; top:50%; left:0; width:14px; height:22px; margin:-11px 0 0 -7px; border-radius:7px; border:2px solid var(--indigo); background:var(--card); box-sizing:border-box; cursor:grab; outline:none;}
 .atlas2-rail-pin:focus-visible{box-shadow:0 0 0 3px var(--indigo-wash), 0 0 0 4px var(--indigo);}
 .atlas2-rail-pin.atlas2-rail-live{background:var(--indigo); cursor:grabbing;}
 .atlas2-rail-mag{position:absolute; bottom:calc(100% + 8px); left:0; transform:translateX(-50%); padding:4px 10px; border-radius:9px; border:1px solid var(--indigo); background:var(--card); color:var(--ink); font:700 calc(18px * var(--fs, 1))/1.2 var(--display); white-space:nowrap; pointer-events:none; box-shadow:var(--shadow-md);}
 .atlas2-rail-mag[hidden]{display:none;}
-.atlas2-rail-year{flex:none; width:7.5em; box-sizing:border-box; padding:5px 8px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(13.5px * var(--fs, 1))/1.3 var(--mono); text-align:center;}
+.atlas2-rail-year{min-width:0; width:100%; height:100%; box-sizing:border-box; padding:0 4px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(13.5px * var(--fs, 1))/1.3 var(--mono); text-align:center;}
 .atlas2-rail-year:focus-visible{box-shadow:0 0 0 2px var(--indigo); outline:none;}
 .atlas2-rail-year.atlas2-rail-bad{border-color:var(--zh); color:var(--zh);}
-.atlas2-rail-speed{flex:none; appearance:auto; padding:4px 4px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(12.5px * var(--fs, 1))/1.3 var(--sans);}
+.atlas2-rail-speed{height:100%; appearance:auto; padding:0 6px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(12.5px * var(--fs, 1))/1.3 var(--sans);}
 .atlas2-status, .atlas2-mode{bottom:calc(12px + var(--atlas2-rail-h) + 8px);}
 .atlas2-caption{bottom:calc(12px + var(--atlas2-rail-h) + 8px);}
 /* the playback's bar (2026-11): above the rail, centred; the hover caption and the rail's note step aside while it plays */
@@ -10718,17 +10839,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-touring .atlas2-caption, .atlas2-touring .atlas2-rail-note{display:none;}
 .atlas2-perf{bottom:calc(12px + var(--atlas2-rail-h) + 8px); max-height:calc(100% - 24px - var(--atlas2-rail-h) - 8px);}
 .atlas2-has-card .atlas2-rail{right:calc(min(380px, calc(100% - 24px)) + 24px);}
-/* two lines under 600 px (atlas.js sets .atlas2-narrow from the container's width, phone flag or not — Phase 2b, the 2a review): ‹ track ›
-   above, then year · play · speed. The track's basis is the whole first line, so the wrap is forced rather than left to the content
-   (at 390 px the controls fitted one line at their minimum widths and the speed select was clipped to "25/"); nothing shrinks below
-   its content on the second line, and the year box takes what is left. */
-.atlas2-narrow .atlas2-rail-row{gap:4px; padding:5px 6px; flex-wrap:wrap;}
-.atlas2-narrow .atlas2-rail-track{flex:1 0 calc(100% - 72px - 8px);}
-.atlas2-narrow .atlas2-rail-year{flex:1 1 6.2em; width:auto; min-width:5.5em;}
-.atlas2-narrow .atlas2-rail-speed, .atlas2-narrow .atlas2-rail-play{flex:none;}
-.atlas2-narrow:not(.atlas2-phone){--atlas2-rail-h:90px;}   /* 5 + 36 + 4 + 36 + 5 + the border, with the desktop's 36 px targets */
-.atlas2-phone .atlas2-rail-btn{width:44px; height:44px;}   /* the phone target size (test-atlas-phone) */
-.atlas2-narrow.atlas2-has-card .atlas2-rail{right:12px;}   /* a narrow screen the phone flag missed: the card covers the width, the rail keeps its own */
+.atlas2-narrow.atlas2-has-card .atlas2-rail{right:12px;}
+.atlas2-narrow:not(.atlas2-phone) .atlas2-card{bottom:calc(24px + var(--atlas2-rail-h));}
 .atlas2-phone.atlas2-has-card .atlas2-card{z-index:5;}
 /* the historical place card */
 /* Phase 2c: where a people or a culture is a presence and not a border, and the audit's note on how sure its extent is */
@@ -10777,8 +10889,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* a sheet's height is bounded by the ATLAS, not by its chip's container (which is only as tall as the chip: the first cut read
    max-height:calc(100% - 24px) against a 34 px container and showed the About sheet as a one-line strip): --atlas2-h is the
    Atlas's own height, set by atlas.js on every layout */
-.atlas2-layers .atlas2-sheet{max-height:calc(var(--atlas2-h, 100vh) - 150px);}
-.atlas2-help .atlas2-about{max-height:calc(var(--atlas2-h, 100vh) - 192px - var(--atlas2-rail-h, 52px) - 12px);}   /* Phase 2a: the rail's height too, so the sheet never runs under it */
+.atlas2-layers .atlas2-sheet{max-height:calc(var(--atlas2-h, 100vh) - 110px);}
+.atlas2-help .atlas2-about{max-height:calc(var(--atlas2-h, 100vh) - 152px - var(--atlas2-rail-h, 52px) - 12px);}   /* Phase 2a: the rail's height too, so the sheet never runs under it */
 .atlas2-layers, .atlas2-help{max-height:none;}
 .atlas2-phone.atlas2-sheet-open .atlas2-zoom, .atlas2-phone.atlas2-sheet-open .atlas2-layers-btn, .atlas2-phone.atlas2-sheet-open .atlas2-about-btn, .atlas2-phone.atlas2-sheet-open .atlas2-caption, .atlas2-phone.atlas2-sheet-open .atlas2-stack{display:none;}   /* (Oct 2026: not .atlas2-study — on a phone it lives in the menu, which holds the legend and About) */
 /* (2026-10-18: the raised sheet hides the zoom pill instead of stopping short of it — pinch zooms; see the bottom-sheet block) */
@@ -10786,8 +10898,6 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    and no body. There the up sheet takes the height below the search box and the zoom stack steps out from under it */
 @media (orientation: landscape) and (max-height: 500px){
   /* (2026-10-18: the sheet's full height is the frame less 68 px on its side too, set by atlas.js) */
-  /* Phase 2a: the rail is one line again on a phone on its side (844 px holds it; two lines put the ? button under the rail),
-     and it stops 68 px short of the right edge, where the control stack (search, zoom, home, legend, ?) reaches the bottom */
   /* the legend chip sits in a flex column 32 px tall here (top 168, bottom 24 + the rail, in a 280 px atlas) and shrank to it:
      a button never shrinks; the About sheet is bounded by the atlas height less the search box and the rail (42vh ran 8 px
      under the search box); the zoom stack steps out while any card is open (the shut strip alone covers it — pinch zooms) */
@@ -10803,10 +10913,10 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    bottom padding less the bar's 4).
    (b) DECLUTTERED, on a phone (the `.atlas2-phone` flag, atlas.js PHONE): top left ONE search button that opens into the input; top right ONE menu button
    whose sheet holds the Map / Personal / Full switch and its count line, the layers and the legend, and the help (the same study panel, legend and About
-   elements, moved in by atlas.js); the zoom stack as one vertical pill on the right edge; the year rail as ONE row — scrubber, year (an input: tap to
-   type), play, "more" — with the step arrows and the speed on a second line behind "more". While the map is dragged or pinched the controls fade to 35 %
+   elements, moved in by atlas.js); the zoom stack as one vertical pill on the right edge.
+   While the map is dragged or pinched the controls fade to 35 %
    and return 1.5 s after the last finger lifts. Every target is 44 px (the brief asked for 40 at least); every size that is text follows Text size. */
-.atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-rail-more{display:none;}
+.atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu{display:none;}
 /* FULL-BLEED ON EVERY SCREEN (2026-12-10, on request: "it should be fullscreen, except for the menu"): above 640 px the Atlas was an 800 px rounded card
    inside the stage's padding, the page background showing round it; now it is the whole page below the top bar, as on a phone below the tab bar */
 @media (min-width:641px){
@@ -10819,16 +10929,15 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
   html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
   .atlas2{border-radius:0; min-height:0; margin-top:env(safe-area-inset-top); height:calc(100vh - var(--tabbar-h) - env(safe-area-inset-top) - env(safe-area-inset-bottom)); height:calc(100dvh - var(--tabbar-h) - env(safe-area-inset-top) - env(safe-area-inset-bottom));}
 }
-.atlas2.atlas2-phone{--atlas2-sl:max(12px, env(safe-area-inset-left)); --atlas2-sr:max(12px, env(safe-area-inset-right)); --atlas2-tl:var(--atlas2-sl); --atlas2-rail-h:54px;}   /* 4 + 44 + 4 + the border */
+.atlas2.atlas2-phone{--atlas2-sl:max(12px, env(safe-area-inset-left)); --atlas2-sr:max(12px, env(safe-area-inset-right)); --atlas2-tl:var(--atlas2-sl); --atlas2-rail-size:44px;}
 .atlas2.atlas2-phone.atlas2-has-back{--atlas2-tl:calc(max(12px, env(safe-area-inset-left)) + 80px);}   /* the Back button (a window's way home) takes the top-left corner and the search button steps right of it */
-.atlas2.atlas2-phone.atlas2-rail-more-open{--atlas2-rail-h:106px;}   /* two rows of 44 */
 .atlas2-phone .atlas2-layers, .atlas2-phone .atlas2-help{display:none;}   /* their buttons are the menu's rows now; the legend and About elements live in the menu */
 .atlas2-phone .atlas2-back{left:var(--atlas2-sl); min-height:44px;}
 /* the search: a button, then the input beside it */
 .atlas2.atlas2-phone .atlas2-search{left:var(--atlas2-tl); top:12px; width:auto; display:flex; align-items:center; gap:8px;}
 .atlas2.atlas2-phone .atlas2-search-open{width:calc(100% - var(--atlas2-tl) - var(--atlas2-sr) - 52px);}   /* up to the menu button */
 .atlas2-phone .atlas2-search-btn, .atlas2-phone .atlas2-menu-btn{display:inline-flex; align-items:center; justify-content:center; flex:none; box-sizing:border-box; width:44px; height:44px; padding:0; border-radius:999px; border:1px solid var(--rule); background:var(--card); color:var(--ink); box-shadow:var(--shadow-sm); cursor:pointer;}
-.atlas2-phone .atlas2-search-btn:focus-visible, .atlas2-phone .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible, .atlas2-rail-more:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
+.atlas2-phone .atlas2-search-btn:focus-visible, .atlas2-phone .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
 .atlas2-phone .atlas2-search:not(.atlas2-search-open) .atlas2-search-in{display:none;}
 .atlas2-phone .atlas2-search-in{flex:1 1 0; width:auto; min-width:0;}
 .atlas2-phone .atlas2-search-note{right:auto; width:max-content; max-width:min(340px, calc(100vw - 24px));}   /* under the button when the input is shut */
@@ -10838,19 +10947,17 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-phone .atlas2-zoom .atlas2-btn{width:44px; height:44px; border:0; border-radius:0; background:none;}
 .atlas2-phone .atlas2-zoom .atlas2-btn + .atlas2-btn{border-top:1px solid var(--rule);}
 .atlas2-phone .atlas2-zoom .atlas2-btn:focus-visible{outline-offset:-4px;}
-/* the year rail: one row */
-.atlas2.atlas2-phone .atlas2-rail{left:var(--atlas2-sl); right:var(--atlas2-sr); bottom:12px;}
-.atlas2.atlas2-phone .atlas2-rail-row{flex-wrap:wrap; align-items:center; gap:4px 6px; padding:4px 6px;}
-.atlas2.atlas2-phone .atlas2-rail-track{order:1; flex:1 1 0; min-width:56px; height:44px;}
-.atlas2.atlas2-phone .atlas2-rail-year{order:2; flex:none; width:6.4em; min-width:0; min-height:44px; padding:0 4px;}
-.atlas2.atlas2-phone .atlas2-rail-play{order:3;}
-.atlas2.atlas2-phone .atlas2-rail-more{order:4; display:inline-flex;}
-.atlas2.atlas2-phone .atlas2-rail-prev{order:6;} .atlas2.atlas2-phone .atlas2-rail-speed{order:7; flex:1 1 0; min-width:0; min-height:44px;} .atlas2.atlas2-phone .atlas2-rail-next{order:8;}
-.atlas2.atlas2-phone .atlas2-rail-prev, .atlas2.atlas2-phone .atlas2-rail-next, .atlas2.atlas2-phone .atlas2-rail-speed{display:none;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-prev, .atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-next{display:inline-flex;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-speed{display:block;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-row::before{content:""; order:5; flex:0 0 100%; height:0;}   /* the line break between the two rows */
-.atlas2-rail-more[aria-expanded="true"]{background:var(--indigo-wash); border-color:var(--indigo);}
+.atlas2.atlas2-phone .atlas2-rail{left:var(--atlas2-sl); right:var(--atlas2-sr);}
+.atlas2-phone .atlas2-rail-row{grid-template-columns:minmax(0, 11em) auto auto auto 1fr; padding-inline:8px;}
+@media (max-width:359px){
+  .atlas2-rail-row, .atlas2-phone .atlas2-rail-row{column-gap:2px; padding-inline:4px;}
+  .atlas2-rail-track{margin-inline:6px;}
+  .atlas2-rail-speed, .atlas2-rail-year{padding-inline:1px;}
+}
+/* The zoom stack reaches the lower corner on short landscape phones. */
+@media (orientation:landscape) and (max-height:345px){
+  .atlas2.atlas2-phone .atlas2-rail{right:calc(var(--atlas2-sr) + 56px);}
+}
 .atlas2.atlas2-phone .atlas2-status, .atlas2.atlas2-phone .atlas2-caption, .atlas2.atlas2-phone .atlas2-mode{left:var(--atlas2-sl); right:auto; bottom:calc(12px + var(--atlas2-rail-h) + 8px); max-width:calc(100% - var(--atlas2-sl) - var(--atlas2-sr));}
 /* the menu's sheet */
 .atlas2-phone .atlas2-menu{position:absolute; left:0; right:0; bottom:0; z-index:6; display:flex; flex-direction:column; box-sizing:border-box; max-height:calc(100% - 208px); border-radius:16px 16px 0 0; border:1px solid var(--rule); border-bottom:0; background:var(--card); color:var(--ink); font:calc(14px * var(--fs, 1))/1.3 var(--sans); box-shadow:0 -8px 24px rgba(0,0,0,.18);}
@@ -10875,8 +10982,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
   .atlas2-phone.atlas2-menu-open .atlas2-zoom{display:none;}
 }
 @media (forced-colors:active){
-  .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-menu-row, .atlas2-rail-more, .atlas2-zoom{border:1px solid CanvasText; box-shadow:none; background:Canvas; color:CanvasText;}
-  .atlas2-search-btn:focus-visible, .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible, .atlas2-rail-more:focus-visible{outline:2px solid Highlight;}
+  .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-menu-row, .atlas2-zoom{border:1px solid CanvasText; box-shadow:none; background:Canvas; color:CanvasText;}
+  .atlas2-search-btn:focus-visible, .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible{outline:2px solid Highlight;}
 }
 
 /* axe (Phase 1d): the licence chip's link read 3.5:1 in indigo at 10 px — ink, and a size up */
@@ -10915,6 +11022,35 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* the reader's guess on the reveal: green inside the 10 % margin, red outside it — the games' own pair (True or False's verdict, Multiple Choice's options) */
 .hf-guess.ok{color:var(--good);}
 .hf-guess.no{color:var(--zh);}
+.hf-mark.ok{color:var(--good);}
+.hf-mark.no{color:var(--spark-red);}
+.night .hf-mark.no{color:#ff6155;}
+.game-cue,.hf-reference{color:var(--ink-soft); font-size:calc(13px * var(--fs)); line-height:1.4;}
+.hf-reference{margin-top:4px; padding-top:5px; border-top:1px solid var(--rule);}
+.hf-bar{display:grid; grid-template-columns:45px minmax(0,1fr) 9ch; align-items:center; gap:8px; margin-top:5px; font-variant-numeric:tabular-nums;}
+.hf-bar b{text-align:right; overflow-wrap:anywhere;}
+.hf-bar meter{width:100%; min-width:0; height:15px;}
+.hf-bar meter::-webkit-meter-optimum-value{background:var(--indigo);}
+.hf-bar+.hf-bar meter::-webkit-meter-optimum-value{background:var(--ink-soft);}
+.findit2 .map-game{max-height:calc(100% - 28px); display:flex; flex-direction:column;}
+.findit2 .map-game[hidden]{display:none;}
+.findit2 .mg-card{overflow:auto; overscroll-behavior:contain;}
+.findit2 .mg-card > *{flex-shrink:0;}
+/* Guess and Next replace each other under the pointer. Keep their hit areas still. */
+.findit2 .mg-acts .btn:hover:not(:active){transform:none;}
+.findit2 .mg-card:not(:has(.map-recap)) .daily-award{display:none;}
+.map-recap{margin:8px 0; list-style:none; padding:0; color:var(--ink);}
+.map-recap li{display:flex; align-items:center; justify-content:space-between; gap:6px; padding:6px 0; border-top:1px solid var(--rule);}
+.map-recap li span{flex:1; min-width:0; overflow-wrap:anywhere;}
+.map-recap small{color:var(--ink-soft); display:block; font-size:calc(12px * var(--fs));}
+.findit2 .map-recap .btn,.findit2 .game-cue .btn{font-size:calc(13px * var(--fs)); min-height:38px; padding:6px 10px;}
+.findit2 .daily-next,.findit2 .daily-complete{display:flex; margin-top:8px;}
+.howfar .daily-chest{width:100%; justify-content:center;}
+.daily-award{display:block; margin:8px auto 16px;}
+.findit2 .daily-award{margin:0;}
+@media(max-width:640px){
+  .findit2 .mg-card{padding:12px 14px;}
+}
 
 /* True or False: the admin's Edit / Remove beside a statement in the game and on its results (Oct 2026) */
 .tf-adminbar{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:10px 0 16px;}
@@ -11027,7 +11163,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    that keep a long list to what a reader came for. See acctSelfView in app.js. */
 .ph-stats{grid-template-columns:repeat(6, minmax(0, 1fr)); gap:10px;}
 .ph-stats.ph-five{grid-template-columns:repeat(5, minmax(0, 1fr));}
-.section-label + .ph-stats{margin-top:0;}
+.section-label + .ph-stats, #showcase + .ph-stats{margin-top:0;}
 .ph-stat{padding:13px 14px; min-width:0;}
 .ph-stat.st-due{--ph:#DB8B3A;}
 .ph-stat.st-mature{--ph:#2BA6A0;}
@@ -11102,36 +11238,54 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* eight tiles fit one row of the page's width rather than seven and one */
 .ex-tiles{grid-template-columns:repeat(auto-fit, minmax(88px, 1fr));}
 
-/* Session progress. Greens are learned, blue is in progress, and gold
-   marks the first encounter. Keep the full track proportional, even for one card. */
-.sc-progress{margin:20px auto 22px; max-width:520px; text-align:left;}
-.sc-decks{display:grid; gap:14px; margin:14px 0 0 4px; padding-left:16px; border-left:2px solid var(--rule);}
-.sc-decks .sc-prog-t{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
-.sc-prog-h{display:flex; flex-wrap:wrap; justify-content:space-between; gap:3px 12px; align-items:baseline; margin-bottom:6px;}
-.sc-prog-t{font-weight:600; overflow-wrap:anywhere;}
-.sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint);}
-.sc-prog-gain{color:var(--ochre); font-weight:600;}
-/* Darken the bar's green on light backgrounds for small text. */
-.sc-prog-gain .sc-learn-new{color:color-mix(in srgb,var(--segment) 55%,black);}
-.night .sc-prog-gain .sc-learn-new{color:var(--segment);}
-.sc-key{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; font-size:calc(12px * var(--fs)); color:var(--ink-soft);}
-.sc-key button{padding:0; border:0; background:none; color:inherit; font:inherit; display:inline-flex; align-items:center; gap:5px;}
-.sc-key button::before{content:""; width:10px; height:10px; background:var(--segment); border-radius:3px;}
-.sc-prog-track{display:flex; align-items:center;}
-.sc-seg{
-  appearance:none; flex:0 1 0; min-width:0; height:16px; padding:0; border:0;
-  position:relative; border-radius:0; background:var(--segment);
+/* Session progress. Today's two gains sit above overall subject coverage.
+   One bar per deck, with the day's change on a line of its own. */
+.sc-progress{
+  --sc-track:color-mix(in srgb,var(--rule) 87%,var(--ink-soft));
+  --sc-muted:color-mix(in srgb,var(--ink-soft) 64%,var(--ink-faint));
+  margin:20px auto 24px; max-width:500px; text-align:left; font-variant-numeric:tabular-nums;
 }
-.sc-seg:first-child{border-top-left-radius:9px; border-bottom-left-radius:9px;}
-.sc-seg:last-child{border-top-right-radius:9px; border-bottom-right-radius:9px;}
-.sc-seg::before{content:""; position:absolute; inset:-8px 0;}
-.sc-seg:hover,.sc-seg[aria-expanded="true"]{outline:2px solid var(--ink); outline-offset:1px;}
-.sc-learn{--segment:#0BA781;}
-.sc-learn-new{--segment:#90D839;}
-.sc-seen{--segment:#4299F5;}
-.sc-seen-new{--segment:#FFB52E;}
-.sc-unseen{--segment:#DCE3EF;}
-.night .sc-unseen{--segment:#52637C;}
+.sc-progress button{
+  display:block; appearance:none; padding:0; border:0; background:none; color:inherit;
+  font:inherit; width:100%; min-width:0; text-align:inherit; overflow-wrap:anywhere;
+}
+.sc-progress button[aria-expanded="true"]{outline:2px solid var(--indigo); outline-offset:3px;}
+@media (hover:hover){.sc-progress button:hover{background:color-mix(in srgb,var(--indigo) 6%,transparent);}}
+.sc-today{font:700 calc(11px * var(--fs))/1.4 var(--sans); text-transform:uppercase; letter-spacing:.1em; color:var(--sc-muted); margin-bottom:8px;}
+.sc-metrics{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:13px 0; margin-bottom:20px;
+  background:color-mix(in srgb,var(--paper) 70%,var(--card)); border-radius:13px;
+  text-align:center; font-size:calc(14px * var(--fs)); color:var(--sc-muted);
+}
+.sc-metrics button{padding:0 6px;}
+.sc-metrics button + button{border-left:1px solid var(--rule); border-radius:0 6px 6px 0;}
+.sc-metrics b{display:block; font:600 calc(29px * var(--fs))/1.2 var(--display); letter-spacing:-.035em; margin-bottom:3px;}
+.sc-metrics .sc-new b,.sc-prog-gain .sc-new{color:color-mix(in srgb,var(--ochre) 84%,black);}
+.sc-metrics .sc-learned b,.sc-prog-gain .sc-learned{color:color-mix(in srgb,var(--good) 75%,black);}
+.night .sc-metrics .sc-new b,.night .sc-prog-gain .sc-new{color:var(--ochre);}
+.night .sc-metrics .sc-learned b,.night .sc-prog-gain .sc-learned{color:color-mix(in srgb,var(--good) 85%,white);}
+.sc-progress .sc-subject{display:flex; align-items:center; justify-content:center; gap:clamp(12px,4vw,17px);}
+.sc-ring{
+  position:relative; flex:none; width:calc(74px * var(--fs)); aspect-ratio:1; display:grid; place-items:center;
+  color:var(--indigo); font:600 calc(18px * var(--fs))/1 var(--display); letter-spacing:-.035em;
+}
+.sc-ring svg{position:absolute; inset:0; width:100%; height:100%; transform:rotate(-90deg); fill:none; stroke:var(--sc-track); stroke-width:7;}
+.sc-ring circle + circle{stroke:currentColor; stroke-linecap:round;}
+.sc-coverage{min-width:0; color:var(--sc-muted); font-size:calc(14px * var(--fs));}
+.sc-coverage b{display:block; font:600 calc(18px * var(--fs))/1.3 var(--display); letter-spacing:-.03em; margin-bottom:5px; color:var(--ink);}
+.sc-coverage strong{color:var(--ink); font-weight:800;}
+.sc-decks{margin-top:20px;}
+.sc-decks .sc-prog{font-size:calc(14px * var(--fs)); line-height:1.45; padding:12px 0; border-radius:0;}
+.sc-decks .sc-prog + .sc-prog{border-top:1px solid var(--rule);}
+.sc-decks .sc-prog:last-child{padding-bottom:0;}
+.sc-prog-h{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px;}
+.sc-prog-t{flex:1 1 11ch; font-weight:600;}
+.sc-prog-n{margin-left:auto; font-size:calc(13px * var(--fs)); color:var(--sc-muted);}
+.sc-prog-track{display:block; height:6px; border-radius:6px; background:var(--sc-track); margin:7px 0;}
+.sc-prog-track span{display:block; height:100%; border-radius:inherit; background:var(--indigo);}
+.sc-prog-gain{display:flex; flex-wrap:wrap; gap:3px 14px; font-size:calc(13px * var(--fs)); font-weight:700; color:var(--sc-muted);}
+.sc-prog-gain > span{display:inline-flex; align-items:center; gap:6px;}
+.sc-prog-gain > span::before{content:""; flex:none; width:6px; height:6px; border-radius:50%; background:currentColor;}
 
 /* ============================================================
    THE READ-ALOUD PLAYER (Dec 2026, listen/listen.js; docs/library-feature.md "The read-aloud player").
@@ -11239,6 +11393,31 @@ body.night .ls-seg button[aria-pressed="true"]{color:var(--paper);}
 }
 @keyframes lsSheetIn{from{transform:translateY(40px); opacity:0;} to{transform:none; opacity:1;}}
 @media (prefers-reduced-motion:reduce){ .ls-sheet:not([hidden]){animation:none;} }
+
+/* Card sections use one compact Library strip, above either the tabs or the study grades. */
+.tts-dock{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 10px); padding:0 10px;}
+body.grading .tts-dock{bottom:calc(var(--tts-grade-h, 108px) + 8px);}
+.tts-dock .ls-desk{display:block; max-width:500px; border:1px solid var(--rule); border-radius:16px; padding:4px 14px 9px;}
+.tts-timeline{display:flex; align-items:center; gap:10px; font:calc(12px * var(--fs)) var(--mono); color:var(--ink-soft); font-variant-numeric:tabular-nums;}
+.tts-seek{flex:1; min-width:0; height:32px; margin:0; padding:0; cursor:pointer; touch-action:none; accent-color:var(--indigo);
+  appearance:none; -webkit-appearance:none; background:transparent;
+  --track:linear-gradient(to right, var(--indigo) var(--tts-progress), var(--rule) var(--tts-progress));}
+.tts-seek::-webkit-slider-runnable-track{height:5px; border-radius:5px; background:var(--track);}
+.tts-seek::-moz-range-track{height:5px; border-radius:5px; background:var(--track);}
+.tts-seek::-webkit-slider-thumb{-webkit-appearance:none; width:17px; height:17px; margin-top:-6px; border-radius:50%; background:var(--indigo);}
+.tts-seek::-moz-range-thumb{width:17px; height:17px; border:0; border-radius:50%; background:var(--indigo);}
+.tts-seek:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
+.tts-dock .ls-row{grid-template-columns:1fr auto 1fr; gap:8px; margin-top:0;}
+.tts-dock .ls-where-s{display:block;}
+.tts-dock .ls-close{justify-self:end;}
+.tts-dock .ls-play{width:46px; height:46px;}
+.tts-dock .ls-play svg{fill:currentColor;}
+.tts-dock .ls-play:disabled{opacity:.6; cursor:wait;}
+body.tts-listening .stage, body.tts-listening .wb-tools{margin-bottom:104px;}
+body.tts-listening .smp-acts{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 104px);}
+@media (max-width:480px){
+  .tts-dock .ls-row{grid-template-columns:minmax(0,1fr) auto auto;}
+}
 
 /* ---------- THE GRAPHS SECTION (2026-12-10, on request) — a country card's climate, population pyramid, religion and
    ethnic groups, right above the Sources (app.js cardGraphsHTML / mountCardGraphs). One column on a phone, two from
@@ -11382,12 +11561,26 @@ body[data-theme="spark"].night.hc{
   --ink-soft:#FFFFFF; --ink-quiet:#EFEEFF; --ink-faint:#D7D6E8; --rule:#8C8CAB;
   --indigo:#C2E8FF; --indigo-bright:#C2E8FF; --zh:#FFB1CE; --good:#7DFFBE;
 }
-body[data-theme="spark"] :is(.game-tile,.active-deck){
-  --gt-gold:#E49804; --dk-gold:var(--gt-gold); --mastered:linear-gradient(110deg,#FFCB42,#FFE688);
-  --done-bg:#AFF8CC; --done-edge:#19D879;
+/* The two award finishes share their ink, enamel and rim across games and study. */
+body[data-theme="spark"] :is(.game-tile.done,.active-deck.dk-done){
+  --award-size:34px; --award-ink:#064A39; --award-edge:#12B17B; --award-depth:#09845D;
+  --award-face:linear-gradient(112deg,#D3FFEC 0%,#A4F8D1 62%,#67EBB9);
+  --award-light:#FFFFFF70; --award-shine:#FFFFFF94;
 }
-body[data-theme="spark"].night :is(.game-tile,.active-deck){
-  --gt-gold:#FFD54A; --mastered:linear-gradient(110deg,#835203,#72510B); --done-bg:#06452A;
+body[data-theme="spark"] :is(.game-tile.won,.active-deck.dk-won){
+  --award-ink:#653602; --award-edge:#F6AA15; --award-depth:#D67B02;
+  --award-face:linear-gradient(112deg,#FFF3BF 0%,#FFE47E 62%,#FFC532);
+  --award-light:#FFFFDBA0; --award-shine:#FFFFFFBD;
+}
+body[data-theme="spark"].night :is(.game-tile.done,.active-deck.dk-done){
+  --award-ink:#D2FFE9; --award-edge:#33DCA0; --award-depth:#026749;
+  --award-face:linear-gradient(112deg,#0C3336,#074B41 62%,#08624A);
+  --award-light:#A8FFCE33; --award-shine:#ADFFDA45;
+}
+body[data-theme="spark"].night :is(.game-tile.won,.active-deck.dk-won){
+  --award-ink:#FFF1BA; --award-edge:#FFCC4D; --award-depth:#9C5500;
+  --award-face:linear-gradient(112deg,#452B22,#614014 62%,#805008);
+  --award-light:#FFDF702E; --award-shine:#FFEB9A55;
 }
 body[data-theme="spark"]::before{display:none;}
 
@@ -11500,6 +11693,221 @@ body[data-theme="spark"] :is(.set-card h2,.set-title,.study-card .question,.card
 body[data-theme="spark"] .switch.on{background:var(--spark-blue);}
 body[data-theme="spark"] .xp-fill{background:var(--spark-blue);}
 
+/* First visit. Leave the normal page width and navigation intact everywhere else. */
+body.first-home .stage{max-width:none; padding:0;}
+.welcome{background:var(--card); color:var(--ink); font:16px/1.45 var(--sans);}
+.welcome-wrap{width:min(1120px,89%); margin:auto;}
+.welcome-phone{display:none;}
+.welcome :is(h1,h2,p){margin:0;}
+.welcome :where(h1,h2,b,.welcome-label,.welcome-action,.welcome-link,.welcome-grades button){
+  font-family:var(--display); font-weight:700; letter-spacing:-.03em;
+}
+.welcome :where(h1,h2){line-height:1.2; text-wrap:balance; letter-spacing:-.043em;}
+.welcome h2{font-size:clamp(24px,2.1vw,32px);}
+.welcome p,.welcome small{color:var(--ink-quiet); line-height:1.5; text-wrap:pretty;}
+.welcome a{text-decoration:none;}
+.welcome button{border:0; cursor:pointer;}
+.welcome :where(a,button):focus-visible{outline:3px solid var(--indigo); outline-offset:4px;}
+.welcome-link{background:transparent; padding:0;}
+:is(.welcome-label,.welcome-action,.welcome-link){
+  display:inline-flex; gap:8px; align-items:center; justify-content:center;
+}
+.welcome-link{font-size:15px; color:var(--indigo); min-height:40px;}
+.welcome-link:hover,.welcome-more a:hover b{text-decoration:underline;}
+.welcome-link span,.welcome-action span{font:700 1.25em/1 var(--sans);}
+.welcome-label{color:var(--indigo); text-transform:uppercase; font-size:12px; line-height:1.25;}
+.welcome .welcome-label{letter-spacing:.1em;}
+.welcome svg{width:1.3em; height:1.3em; flex:none;}
+.welcome-hero{
+  background:radial-gradient(#3274d813 1px,transparent 1px) 0 0/22px 22px,linear-gradient(115deg,#eef8ff,#e1f1ff 65%,#cde9ff);
+  overflow:hidden;
+}
+.night .welcome-hero{background:linear-gradient(115deg,var(--paper),var(--indigo-wash));}
+.welcome-hero .welcome-wrap{
+  display:grid; grid-template-columns:1.02fr 1fr; align-items:center; gap:6%; padding-block:46px 50px;
+}
+.welcome-copy h1{position:relative; font-size:clamp(36px,4.35vw,66px); line-height:1.13; letter-spacing:-.06em; margin-top:17px;}
+.welcome-copy h1 span{display:inline-block; position:relative; color:var(--indigo); white-space:nowrap;}
+.welcome-copy h1 svg{position:absolute; width:100%; height:.28em; left:0; top:.94em;}
+.welcome-copy p{font-size:21px; max-width:min(82%,435px); margin:23px 0;}
+.welcome-copy .welcome-link{font-size:16px;}
+.welcome-stack{position:relative; isolation:isolate; margin-right:17px;}
+.welcome-stack::before,.welcome-stack::after{
+  content:""; position:absolute; inset:2px; z-index:-1; border-radius:28px; transform:rotate(5deg);
+  background:#a2cdff; box-shadow:0 4px 0 #88b9f4;
+}
+.welcome-stack::after{transform:rotate(2.6deg); background:#f8fbff; box-shadow:0 3px 0 #bbd4f4;}
+.night .welcome-stack::before,.night .welcome-stack::after{background:var(--rule); box-shadow:0 3px var(--paper);}
+.welcome-friend{position:absolute; bottom:-11px; left:-127px; width:164px; z-index:1; pointer-events:none;}
+.welcome-card{position:relative; padding:10px; background:var(--card); border-radius:26px; box-shadow:0 4px 0 var(--rule),0 12px 30px #125ba91a;}
+.welcome-desert{height:126px; border-radius:18px; background:#ff984b url("spark/study/phone/egypt.webp") center 55%/cover;}
+.welcome-desert .welcome-label{margin:14px; padding:8px 12px; background:#fff9ed; color:#9e451a; font-size:11px; border-radius:10px;}
+.welcome-demo{
+  scroll-margin:calc(var(--bar-h) + 10px) 0 calc(var(--tabbar-h) + 14px);
+  display:flex; flex-direction:column; gap:10px; align-items:center; justify-content:center;
+  text-align:center; min-height:202px; padding:18px 18px 16px;
+}
+.welcome-demo h2{font-size:clamp(22px,1.85vw,27px); line-height:1.33; letter-spacing:-.035em;}
+.welcome-demo .welcome-answer{color:var(--indigo); font-size:30px;}
+.welcome .welcome-action{
+  width:100%; margin-top:5px; background:var(--action,#125de0); color:white; box-shadow:0 4px 0 var(--depth,#0944ad);
+  font-size:16px; line-height:1.3; border-radius:14px; padding:12px;
+}
+.welcome-action:hover{filter:brightness(1.08);}
+.welcome-grades{align-self:stretch; display:grid; grid-template-columns:repeat(4,1fr); gap:7px;}
+.welcome-grades button{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; border:0;
+  border-radius:11px; padding:9px 3px; font:700 14px/1.2 var(--display); min-height:48px; cursor:pointer;
+}
+.welcome-grades button span{font:500 12px/1.2 var(--sans); letter-spacing:0;}
+.welcome-options{grid-template-columns:repeat(2,minmax(0,1fr));}
+.welcome-options button{font-size:16px;}
+.welcome-grades [data-demo="again"]{background:#ffebed; color:#b51c40;}
+.welcome-grades [data-demo="hard"]{background:#fff0d6; color:#984801;}
+.welcome-grades [data-demo="good"]{background:#e2f1ff; color:#104dc0;}
+.welcome-grades [data-demo="easy"]{background:#dbf8e9; color:#006648;}
+.welcome-grades button:hover{box-shadow:inset 0 0 0 2px;}
+.welcome-row{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0 12px;}
+.welcome-row h2{scroll-margin-top:calc(var(--bar-h) + 22px);}
+.welcome-subjects p{margin-top:5px;}
+.welcome .welcome-save{font-size:14px;}
+.welcome-save a{color:var(--indigo); text-decoration:underline; text-underline-offset:2px;}
+.welcome-short .welcome-wrap{
+  display:block; padding-block:28px; background:url("spark/book.webp") right center/auto 84% no-repeat;
+}
+.welcome-short .welcome-copy h1{margin-top:0; font-size:38px;}
+.welcome-short p{max-width:75%; margin:8px 0 0; font-size:18px;}
+.welcome-subjects{padding-block:31px 41px;}
+.welcome-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:20px;}
+.welcome-subject{
+  display:flex; flex-direction:column; overflow:hidden; background:var(--card); color:var(--ink);
+  padding:0; border-radius:24px; font:inherit; text-align:center;
+  box-shadow:0 4px var(--rule),0 10px 24px #26427910,0 0 0 1px var(--rule);
+  transition:transform .18s;
+}
+.welcome-subject:hover{transform:translateY(-3px);}
+.welcome-subject[data-subject="geo-world"]{--action:#008369; --depth:#005d48;}
+.welcome-subject[data-subject="astro"]{--action:#7244d7; --depth:#4b269f;}
+.welcome-scene{position:relative; width:100%; height:clamp(128px,10.2vw,155px);}
+.welcome-scene img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.welcome-scene img+img{object-fit:contain; height:91%; top:6%;}
+.welcome-caption{display:flex; flex-direction:column; gap:5px; flex:1; width:100%; padding:17px 22px 8px; color:var(--ink-quiet);}
+.welcome-caption .welcome-link{margin-top:5px; font-size:14px; min-height:42px;}
+.welcome-caption b{font-size:clamp(19px,1.58vw,24px); color:var(--ink); line-height:1.2;}
+.welcome-caption > span:first-of-type{margin-bottom:auto; padding-bottom:4px;}
+.welcome-more{
+  padding-block:34px 44px; border-block:1px solid var(--rule);
+  background:radial-gradient(#2053b412 1px,transparent 1px) 0 0/22px 22px,var(--paper);
+}
+.welcome-more a{display:flex; align-items:center; gap:14px; font-size:15px; color:var(--ink-quiet);}
+.welcome-more b{display:block; font-size:17px; color:var(--ink);}
+.welcome-more svg{width:50px; height:50px; padding:12px; border-radius:16px; color:#bd285a; background:#ffe8ef;}
+.welcome-more [href="#map"] svg{background:#dcf8ec; color:#087357;}
+.welcome-more [href="#library"] svg{background:#f0e9ff; color:#6c42bf;}
+.welcome .home-foot{padding-block:22px 30px;}
+@media (min-width:801px) and (max-width:1230px){
+  .welcome-copy p{font-size:18px;}
+  .welcome-friend{width:120px; left:-98px; bottom:-17px;}
+  .welcome-grid{gap:17px;}
+  .welcome-caption{padding-inline:13px;}
+  .welcome-caption b{font-size:18px;}
+}
+@media (min-width:801px) and (max-height:840px){
+  .welcome-hero .welcome-wrap{padding-block:32px 38px;}
+  .welcome-desert{height:108px;}
+  .welcome-demo{padding:13px 15px 15px; min-height:186px;}
+  .welcome-scene{height:119px;}
+  .welcome-subjects{padding-block:21px 31px;}
+  .welcome-grid{margin-top:14px;}
+  .welcome-caption{padding-block:12px 16px; font-size:15px;}
+}
+@media (max-width:800px){
+  .welcome-wrap{width:min(92%,560px);}
+  .welcome-hero .welcome-wrap{display:block; padding-block:18px 21px;}
+  .welcome .welcome-copy :is(.welcome-link,.welcome-label),.welcome-friend{display:none;}
+  .welcome-copy h1{font-size:min(8.35vw,41px); margin:0;}
+  .welcome-copy h1::after{content:""; position:absolute; right:0; bottom:0; width:22%; height:123%; background:url("spark/book.webp") right bottom/contain no-repeat;}
+  .welcome-copy p{max-width:420px; margin:12px 0 15px; font-size:16px; line-height:1.42;}
+  .welcome-stack{margin-right:6px;}
+  .welcome-stack::before,.welcome-stack::after{transform:rotate(2.6deg); border-radius:21px;}
+  .welcome-stack::after{transform:rotate(1.3deg);}
+  .welcome-card{padding:7px; border-radius:20px;}
+  .welcome-desert{height:84px; border-radius:15px;}
+  .welcome-desert .welcome-label{font-size:10px; padding:6px 9px; margin:10px;}
+  .welcome-demo{min-height:0; padding:15px 10px 14px; gap:9px; font-size:14px;}
+  .welcome .welcome-demo .welcome-action{font-size:15px;}
+  .welcome h2{font-size:21px;}
+  .welcome-demo h2{font-size:20px;}
+  .welcome-grades{gap:5px;}
+  .welcome-grades button{font-size:13px;}
+  .welcome-grades button span{font-size:11px; text-wrap:balance;}
+  .welcome-short .welcome-wrap{background:none; padding-block:18px 12px;}
+  .welcome-short .welcome-copy h1{font-size:min(8vw,32px);}
+  .welcome-short .welcome-copy h1::after{height:160%; bottom:-14px;}
+  .welcome-short .welcome-copy p{margin-bottom:0; max-width:76%;}
+  .welcome .welcome-short .welcome-copy .welcome-link{display:inline-flex; font-size:14px;}
+  .welcome-subjects p{font-size:15px;}
+  .welcome-subjects{display:flex; flex-direction:column;}
+  .welcome-subjects .welcome-save{order:1; margin-top:20px;}
+  .welcome .welcome-save{font-size:14px;}
+  .welcome-row .welcome-link{gap:3px; font-size:12px;}
+  .welcome-subjects{padding-block:19px 31px;}
+  .welcome-grid{grid-template-columns:1fr; gap:15px; margin-top:12px;}
+  .welcome-link{font-size:13px;}
+  .welcome-subject{flex-direction:row; text-align:left; border-radius:16px;}
+  .welcome-scene{width:34%; height:auto; min-height:116px;}
+  .welcome-scene img+img{inset:0; width:92%; margin:auto;}
+  .welcome-caption{padding:12px 12px 4px 15px; gap:3px; font-size:13px;}
+  .welcome-caption b{font-size:17px;}
+  .welcome-caption > span:first-of-type{padding:0;}
+  .welcome-caption .welcome-action{font-size:14px; padding:9px 12px; max-width:185px; min-height:42px; justify-content:space-between; border-radius:10px;}
+  .welcome-caption .welcome-link{align-self:flex-start; font-size:13px; margin-top:3px;}
+  .welcome-more{padding-block:26px;}
+  .welcome-more .welcome-grid{margin-top:18px;}
+}
+@media (max-width:640px){
+  .welcome{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom));}
+  .welcome-phone{display:flex; align-items:center; justify-content:space-between; padding-top:env(safe-area-inset-top); min-height:calc(62px + env(safe-area-inset-top));}
+  .welcome-phone span{font:700 13px var(--display); color:var(--ink-quiet);}
+}
+@media (max-width:375px){
+  .welcome-caption{padding-inline:10px; font-size:12px;}
+  .welcome-caption b{font-size:15px;}
+  .welcome h2{font-size:18px;}
+}
+
+
+/* Preview controls stay above the phone tabs even when a long card is expanded. */
+.smp-acts{
+  position:sticky; bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom)); z-index:4;
+  display:grid; gap:11px; padding:13px 0; margin-top:8px; background:var(--paper);
+}
+.smp-nav{display:grid; grid-template-columns:1fr 1fr 1.25fr; gap:10px;}
+.smp-acts .btn{min-height:44px; padding-inline:8px;}
+.smp-ratings{text-align:center; font:600 16px/1.4 var(--sans); margin:18px 0 6px; color:var(--ink);}
+.smp-ratings .welcome-grades{margin-top:10px;}
+.smp-more{margin-top:15px;}
+.smp-more summary{cursor:pointer; color:var(--indigo); font:700 15px/1.4 var(--display); padding:12px 0;}
+.sample-page .answer,.smp-ratings,.smp-more summary{scroll-margin:calc(var(--bar-h) + 12px) 0 calc(var(--tabbar-h) + 92px);}
+@media (max-width:640px){
+  .smp-nav{gap:6px;}
+  .smp-nav .btn{font-size:13px; padding:10px 4px; letter-spacing:0;}
+  .smp-ratings{font-size:14px;}
+}
+@media (max-width:480px), (min-width:801px) and (max-width:1080px){
+  .welcome-grades{grid-template-columns:repeat(2,1fr);}
+  .welcome-grades button span{font-size:12px;}
+}
+@media (max-width:370px){
+  .welcome-row .welcome-link{min-height:32px;}
+  .welcome-hero .welcome-wrap{padding-block:14px 18px;}
+  .welcome-copy p{font-size:15px; margin:10px 0 12px;}
+  .welcome-desert{height:68px;}
+  .welcome-demo{gap:7px; padding-block:10px;}
+  .welcome-phone{min-height:calc(50px + env(safe-area-inset-top));}
+  .smp-nav .btn{font-size:12px;}
+}
+
 /* Today */
 body[data-theme="spark"] .stage:has(.spark-head){max-width:1180px; padding-top:32px;}
 body[data-theme="spark"] .spark-head{
@@ -11523,6 +11931,16 @@ body[data-theme="spark"] .spark-chip::before{
   content:""; width:22px; height:22px; margin-right:2px; background:center/contain no-repeat;
 }
 body[data-theme="spark"] .spark-chip .chest-svg{width:28px; height:22px; margin-block:-2px;}
+/* Ready chests alone have a halo, behind the whole chip and outside its edge. */
+.spark-streak{--glow:#ffa312;}
+.spark-level{--glow:#3ca7ff;}
+.spark-chip .reward-rays{
+  inset:-19px -12px; border-radius:50%; color:var(--glow);
+  background:radial-gradient(closest-side,currentColor 40%,transparent 100%);
+  mask-image:radial-gradient(closest-side,#000 48%,transparent 100%);
+}
+.spark-chip .reward-rays::before{opacity:.68;}
+.spark-chip:has(> .reward-rays){box-shadow:0 0 12px color-mix(in srgb,var(--glow) 65%,transparent);}
 body[data-theme="spark"] .spark-stats .spark-streak::before{
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff612e' d='M13 1C14 7 9 6 10 11Q7 10 7 6C-4 19 9 26 17 22Q25 16 17 7C18 14 16 11 16 7Q16 3 13 1'/%3E%3Cpath fill='%23ffdc3d' d='M12 12Q12 15 9 17C5 23 19 26 16 17Q15 14 12 12'/%3E%3C/svg%3E");
 }
@@ -11542,8 +11960,24 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
   background:var(--sky);
   text-shadow:0 1px 2px #080E20ED,0 1px 5px #080E20A6;
 }
-.rv-banner .study-scene, .rv-banner .study-subject{position:absolute; pointer-events:none; user-select:none;}
-.rv-banner .study-scene{inset:0;}
+.rv-banner .study-art, .rv-banner .study-scene, .rv-banner .study-subject{position:absolute; pointer-events:none; user-select:none;}
+.rv-banner .study-art, .rv-banner .study-scene{inset:0;}
+/* Keep the marks in the narrow margins, with a larger tap target on each side. */
+.rv-banner[data-own-swipe]{touch-action:pan-y pinch-zoom; user-select:none;}
+.rv-banner .study-chevron{
+  position:absolute; top:50%; transform:translateY(-50%); z-index:2;
+  width:44px; height:48px; display:flex; align-items:center; padding:0 clamp(7px,1.3vw,16px);
+  border:0; border-radius:10px; background:transparent; color:#FFF; cursor:pointer;
+}
+.rv-banner .study-prev{left:0;}
+.rv-banner .study-next{right:0; justify-content:flex-end;}
+.rv-banner .study-chevron::before{
+  content:""; flex:none; width:8px; height:8px; border:solid currentColor; border-width:0 2.5px 2.5px 0;
+  transform:rotate(135deg); filter:drop-shadow(0 1px 2px #080E20);
+}
+.rv-banner .study-next::before{transform:rotate(-45deg);}
+.rv-banner .study-chevron:focus-visible{outline:2px solid #FFF; outline-offset:-3px;}
+.rv-banner .study-chevron:is(:hover,:focus-visible){color:#FFEB66;}
 .rv-banner .study-scene img{display:block; width:100%; height:100%; object-fit:cover;}
 .rv-banner .study-scene::after{
   content:""; position:absolute; inset:0;
@@ -11650,7 +12084,7 @@ body[data-theme="spark"] .spark-sample:hover{transform:translateY(-3px); border-
 body[data-theme="spark"] .spark-sample:hover .spark-forward{background:var(--indigo); color:var(--card);}
 body[data-theme="spark"] .spark-sample:active{transform:translateY(2px); box-shadow:none;}
 
-/* The four daily games retain the tap, hold-to-flip, green completion and gold seal. */
+/* The four daily games retain the tap and hold-to-flip gestures. */
 body[data-theme="spark"] .games-sec{order:0; gap:15px;}
 /* The same treasure chest runs from the progress bars to the animated reveal. */
 body[data-theme="spark"] .chest-svg{fill:url(#spark-red);}
@@ -11681,21 +12115,103 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-title{
   font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:0 1.5px 0 #10244526; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
-  border-color:var(--done-edge); background:var(--done-bg);
+  --gt-accent:var(--award-edge); --award-size:40px; padding:8px 12px;
+  border-color:var(--award-edge); background:var(--award-face);
+  box-shadow:inset 0 2px var(--award-light),0 4px var(--award-depth);
 }
-body[data-theme="spark"] .games-sec button.game-tile.won{
-  border-color:var(--gt-gold); background:var(--mastered);
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:9px;}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-title{
+  color:var(--award-ink); text-shadow:none;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-title,
 body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{
-  color:var(--ink); background:none; box-shadow:none; text-shadow:none;
+  width:36px; height:36px; border-radius:11px; background:var(--award-light);
+  color:var(--award-ink); box-shadow:0 2px 0 #112B471A;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:auto;}
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-face::after{
-  display:block; position:static; transform:none; order:3; flex:0 0 min(18%,42px); height:auto;
-  background:var(--ink); opacity:.27;
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{
+  flex-direction:column; align-items:flex-start; flex-wrap:nowrap; gap:4px;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done :is(.gt-check,.gt-seal){clip-path:inset(50%);}
+body[data-theme="spark"] .games-sec .gt-result,
+body[data-theme="spark"] .active-deck .tile-award::after{
+  color:var(--award-ink); font:900 max(10px,calc(10px * var(--fs)))/1.1 var(--sans);
+  letter-spacing:.09em; text-transform:uppercase;
+}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-face::after,
+body[data-theme="spark"] .banners .active-deck.dk-done::after{content:none;}
+
+/* Keep the award in the flex row so long names, a chevron or an update button
+   cannot sit under it. The rays and small glints are free to extend beyond it. */
+body[data-theme="spark"] .banners :is(.game-tile.done,.active-deck.dk-done) .tile-award{
+  position:relative; inset:auto; z-index:3; order:3; flex:none;
+  width:auto; height:var(--award-size); min-width:0;
+  display:flex; align-items:center; gap:23px; overflow:visible; clip-path:none;
+  padding:0; border:0; box-shadow:none; filter:none; background:none; animation:none;
+}
+body[data-theme="spark"] .banners .tile-award .award-symbol{
+  display:block; width:var(--award-size); height:var(--award-size);
+  overflow:visible; color:#FFF; filter:drop-shadow(0 2px 1px #0F342426);
+}
+.banners .tile-award::before{
+  content:""; position:absolute; right:calc(-1.05 * var(--award-size)); z-index:-1;
+  width:calc(3.1 * var(--award-size)); aspect-ratio:1;
+  background:repeating-conic-gradient(from 6deg,var(--award-light) 0deg 10deg,transparent 11deg 30deg);
+  mask-image:radial-gradient(closest-side,#000 12%,transparent 100%);
+}
+.banners .tile-award.gt-check::before{
+  background:radial-gradient(closest-side,var(--award-light) 0 45%,transparent 46% 58%,var(--award-light) 59% 69%,transparent 70%);
+}
+.banners .active-deck .tile-award::after{
+  content:"Done today"; order:-1; white-space:nowrap;
+}
+.banners .active-deck.dk-won .tile-award::after{content:"Learned";}
+@media (max-width:640px){
+  .banners .active-deck .tile-award::after{display:none;}
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:32px; padding:5px 9px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:6px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{gap:2px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:24px; height:30px; background:none; box-shadow:none;}
+}
+@media (max-width:379px){
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:27px;}
+}
+@media (max-width:359px){
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:24px; padding-inline:6px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:18px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph svg{width:17px;}
+}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.no-anim) .award-in .award-symbol{
+    animation:awardStamp .6s var(--award-delay) backwards;
+  }
+  body:not(.no-anim) .award-in:not(.dk-att) .award-gleams{
+    transform-origin:24px 24px;
+    animation:awardGlints .8s calc(.2s + var(--award-delay)) backwards;
+  }
+  body:not(.no-anim) .banners .award-in:not(.dk-att)::before{
+    content:""; position:absolute; inset:0; z-index:1; pointer-events:none; mask:none;
+    background:linear-gradient(112deg,transparent 35%,var(--award-shine) 47%,transparent 48% 51%,var(--award-shine) 52%,transparent 65%);
+    opacity:0; animation:awardShine .9s calc(.22s + var(--award-delay));
+  }
+  body:not(.no-anim) .banners .award-symbol{transition:rotate .28s, scale .28s cubic-bezier(.3,1.8,.5,1);}
+  body:not(.no-anim) .banners :is(.game-tile,.active-deck):is(:hover,:focus-visible) .award-symbol{
+    rotate:8deg; scale:1.1;
+  }
+}
+@keyframes awardStamp{
+  0%{transform:rotate(-30deg) scale(.45); opacity:0;}
+  48%{transform:rotate(9deg) scale(1.18); opacity:1;}
+  72%{transform:rotate(-5deg) scale(.92);}
+  100%{transform:none;}
+}
+@keyframes awardGlints{
+  0%{opacity:0; transform:scale(.6);}
+  48%{opacity:1; transform:scale(1.24);}
+  100%{transform:scale(1);}
+}
+@keyframes awardShine{
+  from{transform:translateX(-75%); opacity:0;}
+  40%{opacity:.75;}
+  to{transform:translateX(75%); opacity:0;}
+}
 body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px);}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done):hover{border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
@@ -11747,12 +12263,10 @@ body[data-theme="spark"] .page :is(.collection-add,.node-add).added{color:var(--
 body[data-theme="spark"] .page .collection-add:hover{filter:brightness(1.13);}
 body[data-theme="spark"] .page .collection-add:active{transform:translateY(2px); box-shadow:none;}
 body[data-theme="spark"] .page .collection .chev{background:var(--paper); color:var(--ink-soft); border-radius:11px;}
-/* Home uses the collection hue for progress. Collections uses it for the added banner. */
-body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+/* Home uses the collection hue for progress. */
+body[data-theme="spark"] .review-group .active-deck{
   --band:var(--coll-bg,#1557C4);
   --light:color-mix(in srgb,var(--band),#2588FA);
-}
-body[data-theme="spark"] .review-group .active-deck{
   --studied:color-mix(in srgb,var(--light) 43%,var(--card));
   --learned:color-mix(in srgb,var(--light) 80%,var(--card));
 }
@@ -11761,7 +12275,7 @@ body[data-theme="spark"].night .review-group .active-deck{
   --learned:color-mix(in srgb,var(--light) 52%,var(--card));
 }
 @supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
-  body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+  body[data-theme="spark"] .review-group .active-deck{
     /* Nudge earthy tones towards orange and green tones towards teal. */
     --band:oklch(from var(--coll-bg,#1557C4) .50 .20 calc(h - 29 * cos(h * 1deg)));
     --light:oklch(from var(--coll-bg,#1557C4) .71 .21 calc(h - 14 * cos(h * 1deg)));
@@ -11781,9 +12295,6 @@ body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev{
   background:var(--paper); color:var(--ink-soft); border-radius:50%;
 }
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev:hover{background:var(--rule);}
-body[data-theme="spark"] .review-group .active-deck.dk-done:has(.dk-prog)::after{
-  z-index:2; height:100%; background:var(--ink); opacity:.27;
-}
 body[data-theme="spark"] .review-group .active-deck .dk-counts{
   background-color:inherit; border-radius:10px;
 }
@@ -11792,23 +12303,57 @@ body[data-theme="spark"] .review-group .active-deck .dk-counts{
 body[data-theme="spark"].night .review-group .active-deck.dk-att{
   --studied:#1D5481; --learned:#086B5B;
 }
-/* Keep both progress widths visible in green when today's piles are empty. */
-body[data-theme="spark"] .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  --dk-accent:var(--done-edge);
-  --studied:color-mix(in srgb,var(--dk-accent) 48%,var(--card));
-  --learned:color-mix(in srgb,var(--dk-accent) 75%,var(--card));
-  background:var(--done-bg);
-  border-color:var(--dk-accent);
+/* The tint shows today's result. Both lifetime progress widths stay on top,
+   with the gold face itself filling the row once every card is learned. */
+body[data-theme="spark"] .banners .review-group .active-deck.dk-done:not(.dk-into,.dk-pending){
+  --dk-accent:var(--award-edge);
+  --studied:#00BE8040; --learned:#00B56554;
+  background:var(--award-face); border-color:var(--award-edge);
+  box-shadow:inset 0 1px var(--award-light);
 }
-body[data-theme="spark"].night .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  --studied:#095938; --learned:#086B42;
+body[data-theme="spark"].night .banners .review-group .active-deck.dk-done{
+  --studied:#0089624D; --learned:#008F585C;
 }
+/* Let the parent carry the full effect in an expanded collection. */
+body[data-theme="spark"] .banners .active-deck.dk-done.dk-att{
+  --award-face:color-mix(in srgb,var(--award-edge) 16%,var(--card));
+}
+/* The chevron and award each keep a 34px column, even on a leaf. */
+.banners .active-deck.dk-done .dk-chev-gap{width:34px;}
+body[data-theme="spark"] .banners .active-deck.dk-att .award-symbol{width:26px; height:26px; margin-inline:4px;}
+.banners .active-deck.dk-att .tile-award::before,
+.banners .active-deck.dk-att .tile-award::after,
+.banners .active-deck.dk-att .award-gleams{display:none;}
+body[data-theme="spark"] .banners .review-group .active-deck.dk-done :is(.dk-title,.dk-ic){color:var(--award-ink);}
+body[data-theme="spark"].hc .banners :is(.game-tile.done,.active-deck.dk-done){--award-ink:#111923;}
+body[data-theme="spark"].hc.night .banners :is(.game-tile.done,.active-deck.dk-done){--award-ink:#FFF;}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{background:var(--studied);}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{background:var(--learned);}
-body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--mastered);}
-body[data-theme="spark"] .review-group .active-deck .dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--ink);}
+body[data-theme="spark"] .banners .active-deck.dk-won .dk-prog .fill{background:none;}
+body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--award-face);}
 body[data-theme="spark"] .review-group .dk-prog:not([data-studied="0"]) .fill,
 body[data-theme="spark"] .review-group .dk-prog:not([data-learned="0"]) .fill-l{min-width:3px;}
+/* Silk on Home only. Both tints keep their collection colour under the
+   diagonal fold. A mastered row keeps its own gold finish. */
+.banners .active-decks .dk-prog:not(.prog-done) :is(.fill,.fill-l)::before,
+.banners .active-decks .dk-silk::after{
+  position:absolute; inset:0; pointer-events:none;
+}
+.banners .active-decks .dk-prog:not(.prog-done) :is(.fill,.fill-l)::before{
+  content:"";
+  background:linear-gradient(118deg, transparent 17%, #ffffff35 52%, transparent 53%, transparent 58%, #ffffff21 59%, transparent 82%);
+}
+body.night .banners .active-decks .dk-prog :is(.fill,.fill-l)::before,
+body.night .banners .active-decks .dk-silk::after{opacity:.55;}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.no-anim) .banners .active-decks .dk-silk{overflow:hidden;}
+  body:not(.no-anim) .banners .active-decks .dk-silk::after{
+    content:"";
+    background:linear-gradient(115deg, transparent 26%, #ffffff60 49%, transparent 72%);
+    animation:dk-silk-pass 1s .1s ease-in-out both;
+  }
+}
+@keyframes dk-silk-pass{from{transform:translateX(-100%);} to{transform:translateX(100%);}}
 body[data-theme="spark"] .review-group .dk-title{white-space:normal; overflow-wrap:anywhere; line-height:1.3;}
 body[data-theme="spark"] .review-group .dk-counts .dkc{font-weight:800;}
 body[data-theme="spark"] .rv-legend{font-size:calc(12px * var(--fs)); letter-spacing:0;}
@@ -11898,6 +12443,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .page .rv-banner.hero .meta{min-height:clamp(80px,25vw,117px); align-items:flex-start;}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0;}
   .rv-banner .study-subject{--top:8px; --counts:60px; top:var(--top); height:calc(100% - var(--top) - var(--counts));}
+  .rv-banner .study-chevron{top:calc(50% + 10px);}
   .rv-banner.done .study-subject{--top:42px;} /* leave the corner clear for the check or seal */
   body[data-theme="spark"] .page .rv-banner:not(.hero) .body{padding-top:18px;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) :is(.hero-eyebrow,.review-title,.desc){margin-inline:17px 37%;}
@@ -12029,7 +12575,18 @@ body[data-theme="spark"] .review-group .active-deck .dk-ic svg{stroke-width:1.9;
 body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:var(--spark-green);}
 body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:var(--spark-tile-blue);}
 body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:var(--spark-red);}
-body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:var(--spark-yellow); --symbol:#BF7100;}
+body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:var(--spark-yellow); --symbol:#855000;}
+#welcome-games{border:0; background:none; padding:8px 0; cursor:pointer;}
+.games-count,.daily-complete{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
+.games-count{display:inline-flex; align-items:center; gap:6px;}
+.games-count .sweep-chest{flex:none;}
+@media (max-width:380px){
+  .games-sec .games-top{column-gap:8px;}
+  .games-count{font-size:calc(12px * var(--fs)); letter-spacing:-.01em;}
+}
+.daily-links{display:flex; align-items:center; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:12px;}
+.daily-links a,.daily-next{text-decoration:none;}
+.daily-stat{padding:12px 16px; border-radius:12px; background:var(--paper-2); font-size:calc(15px * var(--fs));}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   background:radial-gradient(circle at 96% 120%,#ffffff20 0 29%,transparent 29.5%),
     radial-gradient(circle at 10% -40%,#ffffff14 0 36%,transparent 36.5%),var(--game,var(--tile));
@@ -12044,6 +12601,8 @@ body[data-theme="spark"] .daily-quote{
   width:100%; max-width:none;
 }
 body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */
+/* Wrap long names between the countdown and the button, keeping both beside the name. */
+body[data-theme="spark"] .daily-quote.dq-flip figcaption{display:flex; justify-content:center; align-items:center; margin-inline:-12px;}
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    illustration in proportion. The foreground is cropped on phones. */
@@ -12106,22 +12665,23 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
   display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,302px),1fr)); gap:16px;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list > .collection{
+  display:flex; flex-direction:column;
   border:2px solid var(--rule); border-radius:18px; box-shadow:var(--shadow-md);
   background:var(--card);
 }
 /* Keep the title, add button and chevron together on the first row.
-   The progress meter shares the second row with Try ten when available. */
+   The progress meter shares the second row with Preview when available. */
 body[data-theme="spark"] .page .collection-group-fold:not(.community-group) .collection.open{grid-column:1/-1;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{
-  --badge:color-mix(in srgb,var(--band) 35%,var(--light));
-  display:grid; grid-template-columns:52px minmax(0,1fr) 36px 36px;
+  flex:1 auto; display:grid; grid-template-columns:52px minmax(0,1fr) 36px 36px;
   align-items:center; gap:5px 8px; padding:8px 10px 10px 0;
+  background:linear-gradient(to left,#080E2000,#080E208F 42%,#080E20DE),
+    var(--collection-scene,none) center/cover no-repeat #18233E;
 }
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:focus-visible{outline-color:white;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic{
   grid-area:1/1/3/2; align-self:stretch; margin-block:-8px -10px; width:auto; height:auto; border-radius:0;
-  background:radial-gradient(circle at 20% 5%,#ffffff24 0 22%, transparent 22.5%),
-    radial-gradient(circle at 94% 95%,#ffffff20 0 31%, transparent 31.5%),linear-gradient(155deg,#ffffff12,#00004032),var(--badge);
-  color:white;
+  background:none; color:white;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic svg{width:30px; height:30px; stroke-width:1.8;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > :is(.collection-main,.collection-actions){display:contents;}
@@ -12141,21 +12701,16 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp{display:flex; grid-area:2/2/3/-1;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-try) .xp{grid-column-end:3;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .xp-head{flex-wrap:wrap; gap:0 4px;}
-/* The progress line starts under the count, clear of the coloured icon strip. */
+/* Keep the progress line under the count and above the scenery. */
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > .collection-deco{display:none;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp-track{
-  display:block; height:5px; background:var(--study-track,var(--rule)); border:none; margin-top:5px;
+  display:block; height:5px; background:#FFFFFF40; border:none; margin-top:5px;
 }
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:var(--badge);}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:white;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-fill{min-width:3px;}
 body[data-theme="spark"] .page .collection-row .collection-title{overflow-wrap:anywhere; line-height:1.25;}
-body[data-theme="spark"] .collection-row:has(.xp.prog-done){--band:#A95700; --light:#FFBD14;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added){
-  background:linear-gradient(110deg,var(--band) 28%,var(--light)); --badge:white; --study-track:#10235266;
-}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .coll-ic{background:none;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
-  color:white; font-weight:700;
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
+  color:white; font-weight:700; text-shadow:0 1px 3px #080E20A6;
 }
 @media(max-width:640px){
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list{gap:12px;}
@@ -12230,11 +12785,6 @@ body[data-theme="spark"] .study-card .answer{
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
-body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
-body[data-theme="spark"]:not(.night) .study-card .ans-side{background:var(--data-blue);}
-/* The panel shares the 16px corners of the answer box behind it. */
-body[data-theme="spark"] .study-card .ans-side{border-radius:0 16px 16px 0;}
-@media(max-width:640px){ body[data-theme="spark"] .study-card .ans-side{border-radius:0 0 16px 16px;} }
 /* "Up for review" and "Learned" share the bright green of Reveal answer and Good. By day the count's
    figure keeps the deep green, as bright green text cannot be read on white; so do all of them in
    high contrast by day. */

@@ -170,6 +170,9 @@ the whole Save-to-project and auto-save account, verbatim.
 card-styled surface (`.admin-live-card`) whose question / answer / answerDate / abstract are `.ces-field`
 contenteditables, **double-click to edit in place** (blur locks again; every keystroke saves). Above it: the
 formatting ribbon + a meta row (id, chronology, plain `answerText`) + a collapsible "Appears in N decks" picker.
+The Background uses the reader's `formatBackground` on opening and after changes in the HTML source.
+`fieldVal` strips generated bold and glossary links from the saved copy. Turning bold off on an alternate
+name leaves a plain `span.ans-term` so the next render respects the edit.
 Below: a collapsible **whole-card HTML source** (`#cesSrcTa`, sections delimited by `<!-- QUESTION -->`-style
 markers, two-way synced; `.af-src[hidden]{display:none}` is required — the author `display:block` would defeat the
 hidden attribute and leave it permanently expanded). The picture or clip renders in place in **ONE media slot**
@@ -200,9 +203,14 @@ boot, the shipped files fell further behind with each edit, and a session baking
 that had changed since (the bake of 2026-12-17 met 44 such fields). Now an edit to an existing card's fields **changes
 `data.js` and `data-extra/<prefix>.js` themselves**, in one commit to `main`, and Pages deploys it like any other merge.
 
+**Prehistoric dates.** Both editors load `admin/card-lines.js` before editing. The saved text spells out
+millions and billions of years ago and expands both ends of ranges in thousands of years. For example,
+`625–500 kya` becomes `625.000–500.000 years ago`. The field updates when it loses focus to keep the
+caret in place. The card save API also checks the submitted text. Citation titles keep their original wording.
+
 **The flow.** Edits stay local while typing (the `ADMIN_EDITS` delta, as before). The card editor's head carries a
 **Save** button (`cardSaveHeadHTML`, armed by `adminSaveRefresh` whenever the card has unsaved fields). Save
-(`adminSaveCard`) lazy-loads `admin/card-lines.js` (bundle `cardLines`), computes the card's **base** — sha256 of its
+(`adminSaveCard`) uses the same `cardLines` bundle to compute the card's **base** — sha256 of its
 shipped light line + `"\n"` + its heavy row, rebuilt from `PRISTINE_CARDS` by `FolioCardLines.baseOf`, no refetch — and
 POSTs `{ id, fields, base }` to `/api/admin-save` with the Supabase access token. The Pages Function
 (`functions/api/admin-save.js`) checks the token at `/auth/v1/user`, reads `profiles.role == "admin"`, reads both files from

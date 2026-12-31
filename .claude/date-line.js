@@ -6,6 +6,14 @@
   term and nothing else. It grew into a paragraph once, one card at a time, and nothing was checking —
   these numbers are the check.
 */
+const { deepTimeError } = require("../admin/card-lines.js");
+function checkDeepTime(value, field, fail) {
+  const error = deepTimeError(value, field);
+  if (!error) return;
+  if (fail) return fail(error);
+  console.error("ERROR: " + error);
+  process.exit(1);
+}
 const MAX_ROWS = 4;        // labelled rows, excluding place continuations
 /* THE PERSON TEMPLATE (Nov 2026, on request) — a card about one individual carries
      Birth  <date>  / <place>   (the place a continuation line, drawn at lowered opacity)
@@ -46,6 +54,9 @@ const LABEL_MAX = 16;      // "Way of life" was a category label; "Born" / "Name
 const VALUE_MAX = 64;
 const VALUE_MAX_WORDS = 10;
 
+// Count a spelled-out geological unit as one unit so two dated estimates still fit a row.
+const measureValue = (v) => v.replace(/(\d) (million|billion) years ago\b/g, "$1 $2");
+
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 // [label, value] rows -> the markup. A row with an EMPTY label is a continuation line under the value
@@ -54,6 +65,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 function buildDateLine(id, rows, fail) {
   if (!Array.isArray(rows)) fail(id + ": value must be an array of [label, value] rows (or [] for no date line)");
   if (!rows.length) return "";
+  checkDeepTime(rows, id + ".answerDate", fail);
   const maxRows = maxRowsFor(Array.isArray(rows[0]) ? rows[0][0] : "");
   if (rows.filter(r => Array.isArray(r) && r[0]).length > maxRows) fail(id + ": " + rows.length + " rows — at most " + maxRows + ". Keep the dates worth memorising and drop the rest.");
   let html = '<div class="dt">';
@@ -63,8 +75,9 @@ function buildDateLine(id, rows, fail) {
     const value = String(row[1] == null ? "" : row[1]).trim();
     if (!value) fail(id + " row " + (i + 1) + ": the value is empty — drop the row, or pass [] for no date line at all");
     if (/[<>]/.test(label + value)) fail(id + " row " + (i + 1) + ": no markup in a date line — the writer builds the tags");
-    if (value.length > VALUE_MAX) fail(id + " row " + (i + 1) + ": the value is " + value.length + " characters — at most " + VALUE_MAX + ". A date line states dates, not what happened on them.");
-    if (value.split(/\s+/).length > VALUE_MAX_WORDS) fail(id + " row " + (i + 1) + ": the value runs to " + value.split(/\s+/).length + " words — at most " + VALUE_MAX_WORDS + ". The background is where the prose goes.");
+    const measured = measureValue(value);
+    if (measured.length > VALUE_MAX) fail(id + " row " + (i + 1) + ": the value is " + measured.length + " characters — at most " + VALUE_MAX + ". A date line states dates, not what happened on them.");
+    if (measured.split(/\s+/).length > VALUE_MAX_WORDS) fail(id + " row " + (i + 1) + ": the value runs to " + measured.split(/\s+/).length + " words — at most " + VALUE_MAX_WORDS + ". The background is where the prose goes.");
     // A trailing full stop after a WORD is a sentence; after an abbreviation it is spelling ("…Roberts
     // Jr.", "Washington, D.C."), so only the first is refused.
     if (/(?:^|\s)[A-Za-z]{4,}\.$/.test(value)) fail(id + " row " + (i + 1) + ": the value ends in a full stop — it is a list entry, not a sentence.");
@@ -88,9 +101,9 @@ const SHAPE = /^<div class="dt">(?:<span class="dt-k">[^<]*<\/span><span class="
 function isDateList(html) {
   if (!html) return true;                                 // an empty line is a finished line
   if (!SHAPE.test(html)) return false;
-  const vals = [...html.matchAll(/<span class="dt-v[^"]*">([^<]*)<\/span>/g)].map((m) => m[1]);
+  const vals = [...html.matchAll(/<span class="dt-v[^"]*">([^<]*)<\/span>/g)].map((m) => measureValue(m[1]));
   const first = (html.match(/^<div class="dt"><span class="dt-k">([^<]*)<\/span>/) || [])[1];
   return (html.match(/class="dt-k"/g) || []).length <= maxRowsFor(first) && vals.every((v) => v.length <= VALUE_MAX && v.split(/\s+/).length <= VALUE_MAX_WORDS);
 }
 
-module.exports = { MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList };
+module.exports = { MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList, checkDeepTime };

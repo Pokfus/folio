@@ -51,6 +51,7 @@ const EXCLUDE = {
   "ru-051": "a coin with a bust of Christ on one face and a tiny enthroned prince on the other, not a likeness",
   "ru-045": "a monument to Prince Mal, not Igor",
   "ww2-382": "a group photograph of Weidling and his staff: no single face to name",
+  "ko-847": "Kim Young-sam and Kim Dae-jung face each other, and either could be the answer",
 };
 
 const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

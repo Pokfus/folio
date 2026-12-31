@@ -1,0 +1,19 @@
+baseline,exit_or_result,notes,file,sha256
+check-sizes,0,see scripts/checks.sh,logs/gates/check-sizes,9f70370f0676977514d22297c32b80793e9085a2cef3689667d6b56f07b2cf99
+check-places,0,see scripts/checks.sh,logs/gates/check-places,7c71192c15b2a2410b83d7ca7f775133273fcbe60cb53d6861090f60eb9c9674
+migrate-places,0,see scripts/checks.sh,logs/gates/migrate-places,e93453f711705dd94eb7d3389dca4c05ba97c2cd2f6c605c32bfe322da31d45b
+gloss-audit,1,60 stale reviews before changes. See gloss-all-details,logs/gates/gloss-audit,f9bd2ee1822739e4bcb0ffd133d5006ef65ad8cc4e8abf8d484cd9f0f9599b74
+audit-polity-names,0,see scripts/checks.sh,logs/gates/audit-polity-names,d9f0754b712086793b8b601c9a53113d628dac29fa20d2c18fa3095bf226026b
+build-polity-index,0,see scripts/checks.sh,logs/gates/build-polity-index,8295810ab55e3311a1153aa81b6e5236fb944fbf2bc16a1057a2f1b676907f91
+build-card-faces,0,see scripts/checks.sh,logs/gates/build-card-faces,41b9c83c531acc952d264abbc4a1406b42dc6dd7450129a2538e6cc70d990f49
+build-card-places,0,see scripts/checks.sh,logs/gates/build-card-places,46ae6e439ad8daaeef137ea33c5ac0928981cd62cd5818605f98ff3aa12bb62a
+build-glossary-places,0,see scripts/checks.sh,logs/gates/build-glossary-places,8b8a820c17ecce905b13cc4b29d80d5f057eb7fbea3df41e4c2eac5db22dfae0
+build-polity-names,0,--rows --check,logs/gates/build-polity-names,52cbc53c907a21044235f2a045823819d445121e74baeaf104daac1df8c3b9a1
+check-credits,0,see scripts/checks.sh,logs/gates/check-credits,5361a227e155e1f7aa42cd5e9e77c824ccf3d5d12c50ede18a8ccc3bbefaf781
+check-docs,0,see scripts/checks.sh,logs/gates/check-docs,e3ca6e2f7ed91c054af4cb7ca060e4865e8a587538afe8a87fae6991bd89d1cc
+history,0,"61 ok, finest includes two exact Greenland exceptions",logs/history,3227cc731c741a83d53aedd760e09022946d6f31289a9bea7120030ce0f79a94
+study-before,0,166 ok,logs/study-before,ae1af9be2bfd3a0882ce2416449b14948a125190e86b713be73ea27b879427e4
+trial name check,failed,"4 CLASS failures in projection, unapproved",logs/qtrial4,8ac533bef58ce74c496c3c68a5e577ad4322aae8ac4dd74d46488d16ebeea467
+packing,pass,268 HTTP and file delivery checks,logs/transport-complete,8e9b9d1e71cc7d35a5125ffbc42a300a5fa9a696cd0f095947506ca770dc3f19
+class-only projection,pass,"isolated allowances only, no installed approval",logs/classprojection2,cb59691d2ab147a253a89bef9822d7e49534a13a46f11aca0ac2c9b555818465
+place names,pass,"isolated projection, control byte equality",logs/placetrial,af375cfc4af179481899eebcfcc0770c9d7df0b528494f5b99f409301546d257

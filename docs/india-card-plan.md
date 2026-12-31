@@ -385,7 +385,7 @@ description that must not be written from one tradition's usage alone.
     in-048  Jana, the Vedic tribe
     in-049  Battle of the Ten Kings
     in-050  Sapta Sindhu
-    in-051  Historical Vedic religion
+    in-051  Vedic religion
     in-052  Indra
     in-053  Agni
     in-054  Varuna
@@ -433,7 +433,7 @@ description that must not be written from one tradition's usage alone.
     in-093  Northern Black Polished Ware
     in-094  Punch-marked coins
     in-095  Shreni
-    in-096  The sramana movement
+    in-096  The shramana movement
     in-097  The Buddha
     in-098  The Great Renunciation: the life as the traditions tell it
     in-099  Four Noble Truths

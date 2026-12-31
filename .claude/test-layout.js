@@ -73,10 +73,16 @@ async function addFirstCollection(page, base) {
 }
 // grade `n` cards Easy — Easy graduates a new card outright, so each grade is a DISTINCT card
 // (Good makes it a learning step that comes back later in the same queue)
-async function studyEasy(page, base, n) {
+async function studyEasy(page, base, n, write = false) {
   await addFirstCollection(page, base);
   await page.goto(base + "#home", { waitUntil: "load" });
   await page.waitForTimeout(1300);
+  if (write) {
+    await page.locator(".active-deck[data-review]").first().dispatchEvent("contextmenu");
+    await page.waitForTimeout(750);   // let the sheet arm and the guard for the opening gesture expire
+    await page.click('.deck-menu [data-act="answer"]');
+    await page.keyboard.press("Escape");
+  }
   // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
   await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
   await page.waitForTimeout(900);
@@ -145,8 +151,7 @@ function scrimCheck() {
   /* …and suppresses the LIBRARY's first-visit coach marks (Aug 2026). They are a full-screen overlay on
      document.body, and the swipe section below lands on #library — a scrim there swallows every gesture
      after it, which reads as the swipe having broken rather than as an overlay being in the way. The
-     home page's walkthrough OFFER is left alone deliberately: it is inline markup, it blocks nothing, and
-     section 6 asserts the home page as a first-time reader actually meets it. */
+     home page uses the same phone tabs before and after the first study session. */
   /* …AND THE MARKER'S OWN COACH MARKS (Sep 2026). They open the first time the marker's panel is opened
      and they are a full-screen card on `document.body`, so from the second press onward every click aimed
      at the marker landed on the card instead: section 5d's "putting the tools away leaves the pen down"
@@ -304,7 +309,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
-    await studyEasy(page, base, 0);
+    await studyEasy(page, base, 0, true);
 
     /* THE CLOZE FIELD IS AS WIDE AS WHAT IS TYPED IN IT (Aug 2026, on a bug report: "the blank underscores
        always extend far beyond the typed text"). It was sized in `ch`, the advance of the digit "0", which
@@ -363,11 +368,7 @@ function scrimCheck() {
   }
 
 
-  /* ================= 5b. Undo, in the grade bar on a phone =================
-     The study bar sits above a card that runs several screens, so on a phone the one way back from a
-     misclicked grade was scrolled off the top at exactly the moment it was wanted. It is repeated in the
-     grade bar, and the study bar's copy steps aside while it is there, so
-     a card never shows two. Both halves have to hold, or a reader gets a duplicate or nothing at all. */
+  /* ================= 5b. Undo stays above the card through reveal ================= */
   for (const vp of [PHONE, DESKTOP]) {
     const page = await browser.newPage({ viewport: vp });
     await watch(page);
@@ -377,28 +378,17 @@ function scrimCheck() {
       return buttons.map(b => ({ id: b.id, top: b.offsetTop, fits: b.scrollWidth <= b.clientWidth }));
     });
     check("[" + vp.width + "px] the study buttons fit one row with Undo and Suspend",
-      actions.length === 6 && actions.every(b => b.top === actions[0].top && b.fits), JSON.stringify(actions));
-    await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
-    await page.waitForTimeout(700);
-    const u = await page.evaluate(() => {
-      const gbU = document.querySelector("#undoGradeBar"), sbU = document.querySelector("#undoGrade");
-      const r = (e) => { const b = e.getBoundingClientRect(); return { l: Math.round(b.left), t: Math.round(b.top), w: Math.round(b.width) }; };
-      return {
-        inBar: !!gbU && gbU.checkVisibility(), inStudyBar: !!sbU && sbU.checkVisibility(),
-        pos: gbU && gbU.checkVisibility() ? r(gbU) : null,
-        grades: r(document.querySelector(".grades")),
-      };
-    });
-    const tag = vp.width + "px";
-    if (vp === PHONE) {
-      check("[" + tag + "] Undo is in the grade bar", u.inBar);
-      check("[" + tag + "] Undo spans the row below the grades",
-        !!u.pos && u.pos.t > u.grades.t && Math.abs(u.pos.l - u.grades.l) <= 1 && Math.abs(u.pos.w - u.grades.w) <= 1, JSON.stringify(u));
-      check("[" + tag + "] ...and the study bar's copy has stepped aside", !u.inStudyBar);
-    } else {
-      check("[" + tag + "] the grade bar carries no second Undo", !u.inBar);
-      check("[" + tag + "] ...the study bar keeps the only one", u.inStudyBar);
-    }
+      actions.length === 4 && actions.every(b => b.top === actions[0].top && b.fits), JSON.stringify(actions));
+    if (await page.locator(".ach-pop").count()) await page.keyboard.press("Escape");
+    const undo = page.locator(".study-bar #undoGrade");
+    const before = await undo.boundingBox();
+    await page.locator("#reveal-btn").click();
+    await page.waitForSelector("#gradebar .grade.easy");
+    const after = await undo.boundingBox();
+    check("[" + vp.width + "px] Undo stays in place above the card after reveal",
+      before && after && near(before.x, after.x) && near(before.y, after.y), JSON.stringify({ before, after }));
+    check("[" + vp.width + "px] the grade bar has no second Undo",
+      await page.locator("#gradebar").getByRole("button", { name: /undo/i }).count() === 0);
     await page.close();
   }
 
@@ -929,6 +919,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
+    await page.addInitScript(() => { if (!localStorage.folio_v1) localStorage.folio_v1 = JSON.stringify({ active: ["egypt"] }); });
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1600);
     const h = await page.evaluate(() => {
@@ -1331,7 +1322,7 @@ function scrimCheck() {
      never goes green looks exactly like a reader with work left. A row that goes green and then paints
      itself in its collection's hue anyway is a specificity accident — the group and language headers
      declare a `--dk-accent` of their own at the SAME two classes, which is the fault this caught while it
-     was being written. A tick with no mask is an invisible `::after`. And a mark that stops being in the
+     was being written. A mark that stops being in the
      accessibility tree leaves a row that has changed colour and says nothing to a reader who cannot see
      colour, which no rendering test would ever notice.
 
@@ -1367,6 +1358,12 @@ function scrimCheck() {
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(1300);
       // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
+      await page.evaluate(() => {
+        window.silkPasses = [];
+        document.addEventListener("animationstart", (e) => {
+          if (e.animationName === "dk-silk-pass") window.silkPasses.push(e.target.closest(".dk-prog").dataset.studied);
+        });
+      });
       await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
       await page.waitForTimeout(1500);
       await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
@@ -1378,6 +1375,11 @@ function scrimCheck() {
         await page.waitForTimeout(700);
       }
       await page.goto(base + "#home", { waitUntil: "load" });
+      // Check the return from study before the reload drops the previous bar values.
+      await page.locator(".banners .active-deck[data-review]:not(.dk-shut)").first().waitFor();
+      await page.waitForFunction(() => window.silkPasses.length, null, { timeout: 2000 }).catch(() => {});
+      const passes = await page.evaluate(() => window.silkPasses);
+      check("the newly studied card gets one Silk sweep on Home", passes.length === 1 && passes[0] === "1", JSON.stringify(passes));
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(1600);
       /* …with the folds opened first. An added collection is drawn as a group header and its decks start
@@ -1396,20 +1398,18 @@ function scrimCheck() {
       return page.evaluate(() => {
         const rows = [...document.querySelectorAll(".active-deck:not(.dk-shut)")];
         const read = (r) => {
-          const a = getComputedStyle(r, "::after"), m = r.querySelector(".gt-check, .gt-seal");
+          const m = r.querySelector(".tile-award");
+          const icon = m && m.querySelector("svg");
           return {
             title: (r.querySelector(".dk-title") || {}).textContent || "",
             done: r.classList.contains("dk-done"), won: r.classList.contains("dk-won"),
             piles: [...r.querySelectorAll(".dkc")].map((x) => +x.textContent.trim()),
             border: getComputedStyle(r).borderLeftColor,
-            tickColour: a.backgroundColor,
-            tickMasked: (a.maskImage || a.webkitMaskImage || "none") !== "none",
-            // the ::after must actually be INSIDE the row: `overflow:hidden` clips it, so a box placed
-            // past the right edge is a tick nobody will ever see
-            tickRight: parseFloat(a.right) || 0,
+            symbol: icon && icon.querySelector("use")?.getAttribute("href"),
+            visible: icon && getComputedStyle(m).clipPath === "none" && icon.getBoundingClientRect().width >= 18,
+            markRight: m && r.getBoundingClientRect().right - m.getBoundingClientRect().right,
             markLabel: m ? m.getAttribute("aria-label") : null,
             markRole: m ? m.getAttribute("role") : null,
-            markWidth: m ? Math.round(m.getBoundingClientRect().width) : null,
             markInTree: m ? !m.hasAttribute("aria-hidden") : false,
             // the progress bar's own bottom edge against the ROW's — see the assertion below
             barGap: (() => {
@@ -1431,20 +1431,11 @@ function scrimCheck() {
     /* A CLEAN DAY IS GREEN SINCE SEP 2026 (on request): gold now means every card in the deck has its three
        dots — see adDay — so a perfect day on a deck with cards still unlearned is finished, not complete. */
     check("...a clean day is GREEN, not gold — gold is a whole deck learned", g.won === false, JSON.stringify({ won: g.won, border: g.border }));
-    /* The gold has to reach the row's own WASH, not just the class. The group and language headers declare
-       a `--dk-accent` of their own at the same specificity further down the stylesheet, so this is the
-       assertion that catches a finished row painting itself in its collection's hue. */
-    check("...with the row's left bar in that green rather than the collection's hue",
-      /^rgb\(78, 155, 126\)$|^rgb\(79, 157, 103\)$/.test(g.border), g.border);
-    check("...and a tick masked into the background at the right of the row",
-      g.tickMasked === true && g.tickRight > 0 && g.tickRight < 200, JSON.stringify({ masked: g.tickMasked, right: g.tickRight }));
-    check("...in the same colour as the rest of the state", g.tickColour === g.border, g.tickColour + " / " + g.border);
-    /* THE MARK IS THE ONLY THING THAT SAYS IT IN WORDS, and it is clipped to 1px rather than removed —
-       the tile's own trade. A row that has changed colour and carries no name for the change has told
-       half its readers nothing. */
+    check("...with a green edge", g.border === "rgb(18, 177, 123)", g.border);
+    check("...and a visible check at the right of the row",
+      g.visible && g.symbol === "#spark-check" && g.markRight > 0 && g.markRight < 200, JSON.stringify(g));
     check("...and the state is NAMED for a reader who cannot see colour",
-      g.markRole === "img" && /finished for today/i.test(g.markLabel || ""), JSON.stringify({ role: g.markRole, label: g.markLabel }));
-    check("...with that name clipped rather than drawn", g.markWidth === 1 && g.markInTree === true, JSON.stringify({ w: g.markWidth, inTree: g.markInTree }));
+      g.markInTree && g.markRole === "img" && /finished for today/i.test(g.markLabel || ""), JSON.stringify({ role: g.markRole, label: g.markLabel }));
     /* THE BAR STAYS ON THE ROW'S OWN BOTTOM EDGE (Sep 2026, on a bug report: finishing a deck for the day
        moved its progress bar up to a line under the title). `.dk-prog .track` is `position:absolute;
        bottom:0`, so it anchors to the nearest POSITIONED ancestor — and it lives inside `.dk-body`, which
@@ -1479,7 +1470,7 @@ function scrimCheck() {
     const n = green.rows.find((r) => r.done) || {};
     check("a day with a miss in it finishes GREEN and not gold",
       n.done === true && n.won === false, JSON.stringify({ done: n.done, won: n.won, border: n.border }));
-    check("...in the site's own green", /^rgb\(78, 155, 126\)$|^rgb\(79, 157, 103\)$/.test(n.border || ""), n.border);
+    check("...with the same green check", n.border === g.border && n.symbol === "#spark-check", JSON.stringify(n));
     check("...and says so rather than claiming the deck is learned",
       /finished/i.test(n.markLabel || "") && !/learned/i.test(n.markLabel || ""), n.markLabel);
 
@@ -1509,11 +1500,12 @@ function scrimCheck() {
         if (!r) return null;
         const m = r.querySelector(".gt-check, .gt-seal"), p = r.querySelector(".dk-prog");
         return { won: r.classList.contains("dk-won"), border: getComputedStyle(r).borderLeftColor,
+                 star: !!m && getComputedStyle(m).clipPath === "none" && m.querySelector("use")?.getAttribute("href") === "#spark-star",
                  label: m ? m.getAttribute("aria-label") : null, done: !!p && p.classList.contains("prog-done"),
                  pctl: p ? p.getAttribute("data-pctl") : null };
       }, leaf.id);
       check("a deck whose every card is learned is GOLD", !!L && L.won === true, JSON.stringify(L));
-      check("...in the gold", !!L && /^rgb\(184, 137, 42\)$|^rgb\(216, 179, 85\)$/.test(L.border), L && L.border);
+      check("...with a gold edge and a star", !!L && L.star && L.border === "rgb(246, 170, 21)", JSON.stringify(L));
       check("...named as such", !!L && /every card learned/i.test(L.label || ""), L && L.label);
       check("...with its bar's learned layer full and gold", !!L && L.done && Number(L.pctl) === 100, JSON.stringify(L));
     }
@@ -1677,6 +1669,7 @@ function scrimCheck() {
     const asked = [];
     const page = await browser.newPage({ viewport: DESKTOP });
     await watch(page);
+    await page.addInitScript(() => { if (!localStorage.folio_v1) localStorage.folio_v1 = JSON.stringify({ active: ["egypt"] }); });
     page.on("request", (r) => asked.push(r.url()));
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(2500);
@@ -1829,7 +1822,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE, hasTouch: true });
     await watch(page);
-    await studyEasy(page, base, 0);
+    await studyEasy(page, base, 0, true);
     const place = await page.evaluate(() => {
       const w = document.querySelector(".wb-tools").getBoundingClientRect();
       const t = document.querySelector(".tabbar").getBoundingClientRect();
@@ -2125,30 +2118,26 @@ function scrimCheck() {
     await page.close();
   }
 
-  /* ================= 7f. the daily quote does not resize the page =================
-     Flipping the quote to its original language swaps in a block that rarely wraps to the same number of
-     lines, and everything under it — the review banner and the games below it — used to lift or drop by one. */
+  /* ================= 7f. advancing the daily quote does not resize the page ================= */
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
+    await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));
     await page.goto(base, { waitUntil: "load" });
-    await page.waitForTimeout(1700);
-    const q = await page.evaluate(async () => {
-      const fig = document.querySelector(".daily-quote.dq-flip");
-      if (!fig) return null;   // not every day's quote has a documented original
-      const below = document.querySelector(".review-group");   // the first thing under the quote on a phone
-      const before = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
-      fig.click();
-      await new Promise((r) => setTimeout(r, 900));
-      const after = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
-      return { before, after, flipped: fig.classList.contains("dq-showing-original") };
+    const fig = page.locator(".daily-quote");
+    const measure = () => fig.evaluate(async (el) => {
+      const below = el.nextElementSibling;
+      // Measure after the banner's entrance animation has settled.
+      await Promise.all(below.getAnimations().map((animation) => animation.finished));
+      return { h: el.getBoundingClientRect().height, y: below.getBoundingClientRect().top + scrollY };
     });
-    if (!q) check("the day's quote has no original to flip to — skipped", true);
-    else {
-      check("flipping the quote does flip it", q.flipped, JSON.stringify(q));
-      check("...without changing the height of its box", Math.abs(q.after.h - q.before.h) <= 1, JSON.stringify(q));
-      check("...so nothing below it moves", Math.abs(q.after.y - q.before.y) <= 1, JSON.stringify(q));
-    }
+    const before = await measure();
+    const first = await fig.elementHandle();
+    await fig.press("ArrowRight");
+    await first.waitForElementState("hidden");
+    const after = await measure();
+    check("advancing the quote keeps its height", Math.abs(after.h - before.h) <= 1, JSON.stringify({ before, after }));
+    check("...so nothing below it moves", Math.abs(after.y - before.y) <= 1, JSON.stringify({ before, after }));
     await page.close();
   }
 

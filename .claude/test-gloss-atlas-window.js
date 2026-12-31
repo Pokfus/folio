@@ -8,8 +8,8 @@
    a pure function of the glossary, the cards, the registry and history.bin (build-glossary-places.js --check).
      1  the table: in step; no window for a term tagged an event, a person or a thing (unless it is one of the input file's own pins); a year only on an entity; the pin's ids resolve and never name a polity;
         Rome's greatest extent is 117 (Trajan: the data's own answer, pinned so a drift in the arithmetic is seen).
-     2  a COUNTRY (Tanzania, on wh-016): engine "v2", the four buttons (each one works, none closes the popup), the highlight is adm0:tza, the name is drawn, the wheel raises the zoom, a drag moves the view; the pin is still in the bar; placesSeen stays empty.
-     3  a POINT (Olduvai Gorge): the gold circle and its name (the square is a present-day capital's alone — Athens, on gr-805), no highlight, no "Discovered!" chip; a term with no window (Louis Leakey, a person) shows no block.
+     2  a COUNTRY (Tanzania, on wh-016): engine "v2", the window controls, the highlight is adm0:tza, the name is drawn, the wheel raises the zoom, a drag moves the view; the pin is still in the bar; placesSeen stays empty.
+     3  a POINT (Olduvai Gorge): the red circle and its name (the square is a present-day capital's alone — Athens, on gr-805), no highlight, no "Discovered!" chip; a term with no window (Louis Leakey, a person) shows no block.
      4  a STATE (the Byzantine Empire, on wh-498): the spec's year is the table's (561), the whole history lands (settled), the highlight is pol:byzantium drawn `exact`, other states neutral, and the selection gold is on the
         pixels; a PEOPLE (the Yangshao culture, on cnh-046): peoples "all" with peopleOnly pol:yangshao at −4000.
      5  the PHONE (390 × 844): a drag on the map pans the map and does not move the sheet (--gs-dy unchanged); a drag on the title still does.
@@ -45,12 +45,21 @@ async function hostState(page, key, timeout) {
   return page.evaluate((k) => {
     const w = document.querySelector(`.gloss-win[data-k="${k}"]`), slot = w && w.querySelector(".gloss-atlas"), h = slot && slot.querySelector(".map-card");
     const M = h && h._folioMap;
-    return { slotHidden: slot ? slot.hidden : null, slotEmpty: slot ? !slot.firstChild : null, host: !!h, engine: h ? h.getAttribute("data-map-engine") : null, failed: !!(h && h.classList.contains("mc-failed")), buttons: slot ? [...slot.querySelectorAll("button")].filter((b) => !b.hidden && !b.classList.contains("mc-zstep")).map((b) => b.getAttribute("data-mc") || "?").join(",") : null, relief: slot && slot.querySelector(".mc-relief") ? slot.querySelector(".mc-relief").getAttribute("aria-pressed") : null,
+    return { slotHidden: slot ? slot.hidden : null, slotEmpty: slot ? !slot.firstChild : null, host: !!h, engine: h ? h.getAttribute("data-map-engine") : null, failed: !!(h && h.classList.contains("mc-failed")), buttons: slot ? [...slot.querySelectorAll("button")].filter((b) => b.checkVisibility()).map((b) => b.getAttribute("data-mc") || "?").join(",") : null, relief: slot && slot.querySelector(".mc-relief") ? slot.querySelector(".mc-relief").getAttribute("aria-pressed") : null,
       chip: !!(w && w.querySelector(".mc-new")), pin: !!(w && w.querySelector(".gloss-map")), ready: M ? M.ready() : null, settled: M ? M.settled() : null, view: M ? M.view() : null, boxes: M ? M.boxes() : null, probe: M && M.probe() ? { year: M.probe().spec.year, hl: M.probe().spec.highlights, layers: M.probe().spec.layers } : null };
   }, key);
 }
 const progress = (page) => page.evaluate(() => { const p = JSON.parse(localStorage.getItem("folio_v1") || "{}"); return { placesSeen: Object.keys(p.placesSeen || {}), cards: Object.keys(p.cards || {}) }; });
 const settle = (page, key, ms) => page.waitForFunction((k) => { const h = document.querySelector(`.gloss-win[data-k="${k}"] .gloss-atlas .map-card`); return !!(h && h._folioMap && h._folioMap.settled()); }, key, { timeout: ms || 180000 }).then(() => true).catch(() => false);
+async function checkRedPoint(page, key) {
+  const rgb = await page.locator(SEL(key) + " .gloss-atlas .map-card").evaluate((h) => {
+    const cv = h.querySelector(".mc-canvas");
+    const [x0, y0, x1, y1] = h._folioMap.boxes().marks[0].box;
+    const x = (x0 + x1) / 2 * cv.width / cv.clientWidth, y = (y0 + y1) / 2 * cv.height / cv.clientHeight;
+    return [...cv.getContext("2d").getImageData(x, y, 1, 1).data].slice(0, 3).join();
+  });
+  check(key + " has a red location marker", rgb === "200,69,60", rgb);
+}
 /* the share of the canvas's pixels that carry the selection gold (a warm tint over the land: red well above blue) */
 async function goldShare(page, key) {
   return page.evaluate((k) => {
@@ -95,7 +104,7 @@ async function goldShare(page, key) {
     const { page, errors } = await openPopup(ctx, "wh-016", "Tanzania");
     const s = await hostState(page, "Tanzania");
     check("the popup carries a window on the engine", s.host && s.engine === "v2", s.engine);
-    check("the card windows' buttons: recentre, relief, biomes, full screen (no globe button since 2026-12-15; the + / − back above 640 px 2026-12-16, checked apart)", s.buttons === "home,relief,biome,full", String(s.buttons));
+    check("the card windows' buttons: zoom in, zoom out, recentre, relief, biomes, full screen", s.buttons === "in,out,home,relief,biome,full", String(s.buttons));
     check("the highlight is Tanzania's face and nothing else", s.probe && s.probe.hl.length === 1 && s.probe.hl[0].ids.join() === "adm0:tza" && !s.probe.year, JSON.stringify(s.probe && s.probe.hl.map((h) => h.ids)));
     check("the name is drawn, and only the name", s.boxes && s.boxes.names.length === 1 && s.boxes.names[0].text === "Tanzania" && s.boxes.marks.length === 0, JSON.stringify(s.boxes && s.boxes.names.map((n) => n.text)));
     check("the bar keeps the Atlas pin", s.pin);
@@ -108,7 +117,6 @@ async function goldShare(page, key) {
     check("a drag moves the view", Math.abs(v2.lon - v1.lon) > 0.3 && Math.abs(v2.lat - v1.lat) > 0.1, v1.lon.toFixed(2) + "," + v1.lat.toFixed(2) + " → " + v2.lon.toFixed(2) + "," + v2.lat.toFixed(2));
     check("the popup is still open after the gestures (a drag is not a tap, a wheel not a scroll of the page)", await page.$(SEL("Tanzania")) != null);
     const B = (w) => SEL("Tanzania") + ` .gloss-atlas .mc-btn[data-mc="${w}"]`;
-    check("the window's zoom buttons show above 640 px and are hidden on a phone (CHANGED 2026-12-16, on request; gone everywhere 2026-12-15)", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, B("in") + ", " + B("out"))));
     await page.click(B("home")); await sleep(900);
     const v5 = (await hostState(page, "Tanzania")).view;
     check("recentre goes back to the window's home", Math.abs(v5.lon - v5.home[0]) < 0.05 && Math.abs(v5.lat - v5.home[1]) < 0.05 && Math.abs(v5.zoom - v5.home[2]) < 0.05 * v5.home[2], JSON.stringify(v5));
@@ -129,8 +137,9 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-016", "Olduvai_Gorge");
     const s = await hostState(page, "Olduvai_Gorge");
-    check("Olduvai Gorge: a window with its buttons, no highlight", s.host && s.engine === "v2" && s.buttons === "home,relief,biome,full" && s.probe && s.probe.hl.length === 0, s.engine);
-    check("the gold mark and its name, nothing else", s.boxes && s.boxes.marks.length === 1 && s.boxes.names.length === 1 && s.boxes.names[0].text === "Olduvai Gorge", JSON.stringify(s.boxes && { m: s.boxes.marks.length, n: s.boxes.names.map((n) => n.text) }));
+    await checkRedPoint(page, "Olduvai_Gorge");
+    check("Olduvai Gorge: a window with its buttons, no highlight", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome,full" && s.probe && s.probe.hl.length === 0, s.engine);
+    check("the red mark and its name, nothing else", s.boxes && s.boxes.marks.length === 1 && s.boxes.names.length === 1 && s.boxes.names[0].text === "Olduvai Gorge", JSON.stringify(s.boxes && { m: s.boxes.marks.length, n: s.boxes.names.map((n) => n.text) }));
     // the square is a present-day national capital's alone (2026-11-16, on request): a site is the circle
     check("…the circle, not the square (a site is no capital)", s.boxes && s.boxes.marks.length === 1 && s.boxes.marks[0].kind === "dot", JSON.stringify(s.boxes && s.boxes.marks.map((m) => m.kind)));
     check("no \"Discovered!\" chip", !s.chip);
@@ -142,11 +151,12 @@ async function goldShare(page, key) {
     allErrors.push(...errors); await ctx.close();
   }
   {
-    // a present-day national capital (Athens, on gr-805): the gold square (2026-11-16, on request)
+    // a present-day national capital (Athens, on gr-805): the red square (2026-11-16, on request)
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "gr-805", "Athens");
     const s = await hostState(page, "Athens");
-    check("Athens (a capital): the gold square and its name", s.boxes && s.boxes.marks.length === 1 && s.boxes.marks[0].kind === "square" && s.boxes.names.some((n) => n.text === "Athens"), JSON.stringify(s.boxes && { m: s.boxes.marks.map((m) => m.kind), n: s.boxes.names.map((n) => n.text) }));
+    await checkRedPoint(page, "Athens");
+    check("Athens (a capital): the red square and its name", s.boxes && s.boxes.marks.length === 1 && s.boxes.marks[0].kind === "square" && s.boxes.names.some((n) => n.text === "Athens"), JSON.stringify(s.boxes && { m: s.boxes.marks.map((m) => m.kind), n: s.boxes.names.map((n) => n.text) }));
     allErrors.push(...errors); await ctx.close();
   }
 
@@ -155,7 +165,7 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-498", "Byzantine_Empire");
     const s0 = await hostState(page, "Byzantine_Empire");
-    check("the Byzantine Empire: a window on the engine, with its buttons", s0.host && s0.engine === "v2" && s0.buttons === "home,relief,biome,full", s0.engine);
+    check("the Byzantine Empire: a window on the engine, with its buttons", s0.host && s0.engine === "v2" && s0.buttons === "in,out,home,relief,biome,full", s0.engine);
     const ok = await settle(page, "Byzantine_Empire", 240000);
     const s = await hostState(page, "Byzantine_Empire");
     check("the whole history lands and the window settles", ok && s.settled);
@@ -171,7 +181,7 @@ async function goldShare(page, key) {
     const r2 = await openPopup(ctx2, "cnh-046", "Yangshao_culture");
     const ok2 = await settle(r2.page, "Yangshao_culture", 240000);
     const s2 = await hostState(r2.page, "Yangshao_culture");
-    check("the Yangshao culture: at −4000, its presence alone (peoples all, peopleOnly pol:yangshao), settled", ok2 && s2.probe && s2.probe.year === -4000 && s2.probe.layers.peoples === "all" && s2.probe.layers.peopleOnly === "pol:yangshao" && s2.buttons === "home,relief,biome,full", JSON.stringify(s2.probe && s2.probe.layers));
+    check("the Yangshao culture: at −4000, its presence alone (peoples all, peopleOnly pol:yangshao), settled", ok2 && s2.probe && s2.probe.year === -4000 && s2.probe.layers.peoples === "all" && s2.probe.layers.peopleOnly === "pol:yangshao" && s2.buttons === "in,out,home,relief,biome,full", JSON.stringify(s2.probe && s2.probe.layers));
     allErrors.push(...r2.errors); await ctx2.close();
   }
 
@@ -180,7 +190,7 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     const { page, errors } = await openPopup(ctx, "wh-016", "Tanzania");
     const s = await hostState(page, "Tanzania");
-    check("the sheet carries the window, with its buttons", s.host && s.engine === "v2" && s.buttons === "home,relief,biome,full", s.engine);
+    check("the sheet carries the window, with its buttons", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome,full", s.engine);
     const dy0 = await page.evaluate(() => document.querySelector('.gloss-win[data-k="Tanzania"]').style.getPropertyValue("--gs-dy") || "0px");
     const cv = await page.$(SEL("Tanzania") + " .gloss-atlas .mc-canvas"); await cv.scrollIntoViewIfNeeded(); await sleep(200); const bb = await cv.boundingBox();   // the window sits below the description: the body scrolls to it
     await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await page.mouse.down(); await page.mouse.move(bb.x + bb.width / 2 + 10, bb.y + bb.height / 2 + 60, { steps: 8 }); await page.mouse.up(); await sleep(400);
@@ -203,7 +213,7 @@ async function goldShare(page, key) {
     const ctx = await b2.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-016", "Olduvai_Gorge");
     const s = await hostState(page, "Olduvai_Gorge");
-    check("a point term's window runs on the still renderer: recentre and full screen, no relief button", s.host && s.engine === "v2-2d" && s.buttons === "home,full", s.engine);
+    check("a point term's window runs on the still renderer: zoom, recentre and full screen, no relief button", s.host && s.engine === "v2-2d" && s.buttons === "in,out,home,full", s.engine);
     await page.click(SEL("Olduvai_Gorge") + " .gloss-close"); await sleep(300);
     allErrors.push(...errors);
     const r2 = await openPopup(ctx, "wh-498", "Byzantine_Empire");

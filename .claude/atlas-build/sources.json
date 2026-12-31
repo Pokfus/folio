@@ -6,6 +6,7 @@
     "whose publisher regenerates the file (OSM land polygons, daily) therefore goes stale deliberately:",
     "re-pin it in a commit that says so. Every generated file under atlas/data/ copies the entries it",
     "used into its own header, and the credits page is rendered from those headers.",
+    "COP-DEM-GLO-90-F applies only to fine relief, with Article 6 terms in its header and credits.",
     "Licence identifiers accepted: PD, CC0, CC-BY-3.0, CC-BY-4.0 (no conditions beyond credit);",
     "ODbL-1.0, CC-BY-SA-4.0, GPL-3.0 (share-alike: only as a data file of its own carrying the licence).",
     "`bytes` is the Content-Length the host reported when the hash was taken; `reachable` records the",
@@ -1759,6 +1760,68 @@
       ],
       "usedBy": [
         "build-area-sets.js (2026-11-20: atlas/data/us-reservations.js, the reservations window of us-084)"
+      ]
+    },
+    {
+      "id": "copernicus-dem-glo90",
+      "name": "Copernicus DEM GLO-90",
+      "version": "Global 90m Full, Free & Open, AWS COG first overview",
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/",
+      "sha256": "07bd29fb6746f7008b6d787986fa3ed3d818bca5995fd9cf89cd7e226e1d28ff",
+      "rangeManifest": "dem-ranges.txt",
+      "tileChecksums": "0e9dab4b4adccbe4e19e72571bbc604489ea36aad1777a82fa3e812d289a374d",
+      "licence": "COP-DEM-GLO-90-F",
+      "licenceUrl": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N46_00_E008_00_DEM/INFO/eula_F.pdf",
+      "attribution": "Terrain produced using Copernicus WorldDEM™-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM™-90. No official endorsement is implied. Permission to redistribute or communicate this data or its derivatives to the public is conditional on compliance with Article 6, including passing on these obligations.",
+      "retrieved": "2026-12-29",
+      "usedBy": [
+        "build-atlas-coverage.py"
+      ]
+    },
+    {
+      "id": "esa-worldcover-2021",
+      "name": "ESA WorldCover 10 m 2021",
+      "version": "v200, 2021 map, 16× overview",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/",
+      "sha256": "e78cc63a7ba0ffe57c69c4d16944832657f9a6232339e10b4528ee43716bf083",
+      "rangeManifest": "esa-ranges.txt",
+      "tileChecksums": "a58679d6d5dfff9180c1e2b9529247be8045d81a0908bc3712fed1d6806b965a",
+      "licence": "CC-BY-4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Zanaga et al. (2022), doi:10.5281/zenodo.7254221. Classes aggregated, smoothed and recoloured by Folio.",
+      "retrieved": "2026-12-29",
+      "usedBy": [
+        "build-atlas-coverage.py"
+      ]
+    },
+    {
+      "id": "chelsa-bio01",
+      "name": "CHELSA-Bioclim mean annual air temperature",
+      "version": "2.1 (1981–2010)",
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio01/1981-2010/CHELSA_bio01_1981-2010_V.2.1.tif",
+      "sha256": "5b2c7b9fcaa2dfaf1b49a4f943e779b9b0b9ebb35b21824b48b1c2ce1e8e629a",
+      "bytes": 152228318,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Brun et al. (2022), CHELSA-BIOCLIM+, doi:10.16904/envidat.332. Folio blends climate normals with rasterised RESOLVE ecoregions and elevation to illustrate potential vegetation.",
+      "retrieved": "2026-12-22",
+      "usedBy": [
+        "build-vegetation.py"
+      ]
+    },
+    {
+      "id": "chelsa-bio12",
+      "name": "CHELSA-Bioclim annual precipitation",
+      "version": "2.1 (1981–2010)",
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio12/1981-2010/CHELSA_bio12_1981-2010_V.2.1.tif",
+      "sha256": "918441cac0b633227d2a6dcc0ddcfb5efd40e015a426951a01cfbf9ba2f7a22c",
+      "bytes": 349254899,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Brun et al. (2022), CHELSA-BIOCLIM+, doi:10.16904/envidat.332. Folio blends climate normals with rasterised RESOLVE ecoregions and elevation to illustrate potential vegetation.",
+      "retrieved": "2026-12-22",
+      "usedBy": [
+        "build-vegetation.py"
       ]
     },
     {

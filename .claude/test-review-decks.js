@@ -161,6 +161,21 @@ const SETTINGS = {
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
     const edge = () => page.locator("#b-review").evaluate((el) => getComputedStyle(el).boxShadow);
     const worldEdge = await edge();
+    const banner = page.locator("#b-review");
+    const nextScene = banner.getByRole("button", { name: "Next subject illustration" });
+    const prevScene = banner.getByRole("button", { name: "Previous subject illustration" });
+    const shown = (id) => banner.locator('.study-subject[src$="/' + id + '.webp"]').waitFor({ timeout: 5000 });
+    const counts = await banner.locator(".body").innerText();
+    await nextScene.click();
+    await shown("astro");
+    check("the right chevron changes both layers and the edge, leaving the totals alone",
+      await art() === "astro" && await edge() !== worldEdge && await banner.locator(".body").innerText() === counts);
+    await nextScene.press("ArrowRight");
+    await shown("egypt");
+    check("the scene wraps to the first subject, including finished subjects", await art() === "egypt");
+    await prevScene.click();
+    await shown("astro");
+    check("the left chevron wraps back to the last subject", await art() === "astro");
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
     check("Egypt has its own banner edge", await edge() !== worldEdge);
@@ -171,12 +186,46 @@ const SETTINGS = {
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
     check("folding restores the world banner edge", await edge() === worldEdge);
+    // Send actual touch input so page navigation and browser gesture handling are both in play.
+    const cdp = await page.context().newCDPSession(page);
+    const swipe = async (dx, dy = 0) => {
+      await banner.scrollIntoViewIfNeeded();
+      const box = await banner.boundingBox();
+      for (let i = 0; i <= 5; i++) {
+        const x = box.x + box.width / 2 + dx * (i / 5 - .5), y = box.y + box.height / 2 + dy * (i / 5 - .5);
+        await cdp.send("Input.dispatchTouchEvent", { type: i ? "touchMove" : "touchStart", touchPoints: [{ x, y }] });
+      }
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    };
+    await swipe(140);
+    await shown("egypt");
+    check("swiping right shows the previous subject after a fold", await art() === "egypt");
+    await swipe(-140);
+    await shown("geo-world");
+    check("swiping left skips duplicate subdeck pictures and stays on Home",
+      await art() === "geo-world" && await page.evaluate(() => location.hash === "#home"));
+    await swipe(-12, -90);
+    await page.waitForTimeout(250);
+    check("vertical scrolling leaves the illustration alone", await art() === "geo-world");
+    await cdp.detach();
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
       await page.locator('.active-deck[data-review="' + id + '"]').dispatchEvent("contextmenu");
       await page.locator('.dm-item[data-act="skip"]').dispatchEvent("click");
       await page.locator('.active-deck[data-review="' + id + '"] .dkc-new.dkc-zero').waitFor({ state: "attached" });
       check("after skipping " + id + " Spark shows " + next, await art() === next);
     }
+    await page.waitForTimeout(750);  // wireHoldMenu swallows the click after a context menu for 700 ms
+    await nextScene.click();
+    await shown("egypt");
+    check("on an empty day the reader can still browse the listed subjects", await art() === "egypt");
+    await page.close();
+  }
+  {
+    const page = await newPage({ settings: SETTINGS, active: ["egypt", "eg-early"] });
+    await page.goto(base + "#home");
+    await page.waitForSelector("#b-review .study-subject");
+    check("a single subject with subdecks has no scene controls or swipe override",
+      !await page.$("#b-review .study-chevron, #b-review[data-own-swipe]"));
     await page.close();
   }
 
@@ -329,9 +378,152 @@ const SETTINGS = {
     await page.close();
   }
 
+  /* Answer mode follows the individual card, including in sessions started outside a deck.
+     Seed only once so reloads also check that the Home controls persist. */
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.on("pageerror", (e) => errs.push(e.message));
+    await page.addInitScript((settings) => {
+      if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({
+        cards: {}, active: ["col-8", "wh-origins", "wh-evolution", "psych", "geo-world", "phil", "art"],
+        settings: { ...settings, attemptFirst: true, animations: false }
+      }));
+      localStorage.setItem("folio_tour_v1", "1");
+    }, SETTINGS);
+    await page.goto(base + "#home");
+    const hold = async (id) => {
+      await page.locator('[data-review="' + id + '"]').first().dispatchEvent("contextmenu");
+      await page.waitForSelector(".deck-menu");
+    };
+    const study = async (id) => {
+      await page.evaluate((id) => {
+        const scope = { type: "ids", ids: [id] };
+        sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope, queue: [id], id, qi: 0, rev: false, studied: 0 }));
+        location.hash = "#study";
+      }, id);
+      await page.waitForSelector(".study-card");
+    };
+    const home = async () => { await page.click("#exit"); await page.waitForSelector(".active-deck"); };
+    const mode = page.locator('.deck-menu [data-act="answer"]');
+    const options = page.locator(".study-choices .opt");
+    await study("wh-001");
+    const terms = () => options.locator("span:last-child").allTextContents();
+    const initial = await terms();
+    check("History offers four distinct answers in place of the input",
+      new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
+    const plainChoices = () => options.evaluateAll((buttons) => buttons.length === 4 && buttons.every((b) =>
+      getComputedStyle(b).backgroundColor === getComputedStyle(b.closest(".study-card")).backgroundColor &&
+      getComputedStyle(b, "::before").content === "none"));
+    check("plain choice buttons show just the answer",
+      await plainChoices() && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
+    await page.reload();
+    await options.first().waitFor();
+    check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
+    check("even a save with the old answer requirement can reveal without a choice",
+      await page.locator("#actions button").count() === 1 && await page.locator("#reveal-btn").isEnabled() &&
+      !await page.$("#revealHint"));
+    await options.filter({ hasNotText: "Prehistory" }).first().click();
+    await page.waitForSelector("#reveal.show");
+    check("the result uses a tick and cross and announces the answer without a letter",
+      await options.locator(".key").count() === 2 && await page.locator(".opt.correct .key").textContent() === "✓" &&
+      await page.locator(".opt.wrong .key").textContent() === "✕" && await page.locator(".choice-feedback").textContent() === "Incorrect. The answer is Prehistory.");
+    check("a miss marks both options, fills the blank and leaves grading to the reader",
+      await page.locator(".opt.wrong:disabled").count() === 1 && await page.locator(".opt.correct:disabled").count() === 1 &&
+      await page.locator(".question .blank-graded").textContent() === "Prehistory" && !!await page.$(".grade.again.grade-suggest") &&
+      await page.evaluate(() => !JSON.parse(localStorage.folio_v1).cards["wh-001"]));
+    await page.reload();
+    await page.waitForSelector("#reveal.show");
+    check("a reload keeps the marked answer", await page.locator(".opt.wrong").count() === 1);
+    await home();
+    await study("ps-001");
+    const correct = (await terms()).indexOf("Psychology");
+    check("Science offers four answers", correct >= 0 && await options.count() === 4);
+    await page.keyboard.press("abcd"[correct]);
+    await page.waitForSelector("#reveal.show");
+    check("the matching letter answers without grading", !!await page.$(".opt.correct") && !await page.$(".opt.wrong"));
+    await home();
+    await study("ps-019");
+    const definitions = await terms();
+    check("all four choices fit the 'an' before operational definition",
+      definitions.length === 4 && definitions.every((s) => /^[aeiou]/i.test(s)), JSON.stringify(definitions));
+    await home();
+    await study("ps-017");
+    const theories = await terms();
+    check("a singular 'A' prompt avoids vowel sounds and the hypothesis already named in the question",
+      theories.length === 4 && theories.every((s) => !/^(?:[aeiou]|hypothesis$)/i.test(s)), JSON.stringify(theories));
+    await home();
+    await study("gr-500");
+    const architects = await terms();
+    check("the two architects compete against other names joined by 'and'",
+      architects.length === 4 && architects.every((s) => /\band\b/.test(s)), JSON.stringify(architects));
+    await home();
+    await study("geo-902");
+    const canyons = await terms();
+    const peers = await page.evaluate(() => window.CARD_DATA.filter((c) => /canyon or gorge marked/.test(c.question)).map((c) => c.answer));
+    check("a small collection borrows canyon and gorge choices from other geography decks",
+      canyons.length === 4 && canyons.every((s) => peers.includes(s)), JSON.stringify(canyons));
+    await home();
+    await study("gw-001");
+    check("Geography keeps the map and offers choices", !!await page.$(".map-card") && await options.count() === 4);
+    await options.first().click();
+    await page.waitForSelector("#reveal.show");
+    await home();
+    // Keep this check about the four flag choices, independent of the image host.
+    await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
+    await study("fd-001");
+    check("flag options use plain buttons without letter labels",
+      await plainChoices() && (await options.allTextContents()).every((text) => !text.trim()));
+    check("a reverse flag card offers four flags without a drawing pad",
+      await options.locator("img").count() === 4 && !await page.$(".draw-pad") && !/draw/i.test(await page.locator(".question").textContent()));
+    await options.first().click();
+    await page.waitForSelector("#reveal.show");
+    await page.click(".study-choices .correct");
+    await page.waitForSelector(".img-viewer .iv-credit");
+    check("the revealed flag opens with its credit", /India/.test(await page.locator(".iv-credit").textContent()));
+    await page.keyboard.press("Escape");
+    await home();
+    await study("phi-001");
+    const philosophy = await terms();
+    check("an existing reader still sees four Philosophy choices",
+      new Set(philosophy).size === 4 && philosophy.includes("Philosophy") && !await page.$(".blank-input"));
+    await home();
+    await hold("phil");
+    check("Philosophy keeps the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    await mode.dispatchEvent("click");
+    await page.reload();
+    await study("phi-001");
+    check("Philosophy honours a saved Write setting", !!await page.$(".blank-input") && !await options.count());
+    await home();
+    await hold("art");
+    check("Visual Art supports derivative questions and answer mode", !!await mode.count() &&
+      await page.getByRole("switch", { name: "Derivative questions" }).count() === 1);
+    await page.keyboard.press("Escape");
+    await hold("col-8");
+    check("collections keep the previous profile default", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    await mode.dispatchEvent("click");
+    check("switching to Write leaves the menu open", await mode.locator(".dm-cyval").textContent() === "Write");
+    await page.reload();
+    await study("wh-001");
+    check("Write persists and reaches the collection's nested cards", !!await page.$(".blank-input") && !await options.count());
+    await home();
+    await hold("wh-evolution");
+    check("a deck shows where its mode comes from", /World History/.test(await mode.locator(".dm-inherit").textContent()));
+    await mode.dispatchEvent("click");
+    await page.reload();
+    await study("wh-001");
+    check("a deck can override its collection", await options.count() === 4 && !await page.$(".blank-input"));
+    await page.click("#reveal-btn");
+    await page.waitForSelector("#reveal.show");
+    check("revealing without a choice shows the answer without suggesting or submitting a grade",
+      await options.locator(".key").count() === 1 && !await page.$(".grade-suggest, .opt.wrong") &&
+      await page.evaluate(() => !JSON.parse(localStorage.folio_v1).cards["wh-001"]));
+    await page.close();
+  }
+
   /* ================= 4. the row's options sheet ================= */
   {
-    const page = await newPage(seeded);
+    // Keep this menu in History. The Derivative questions row depends on the section.
+    const page = await newPage({ ...seeded, active: ["wh-evolution", "wh-neolithic"] });
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
     await page.waitForTimeout(1400);
@@ -354,10 +546,10 @@ const SETTINGS = {
        both curated and imported") — it used to be containers only. It sits before Remove, which stays
        last, being the one row that takes the deck off the list. */
     /* COLOUR AND ICON LEFT BOTH SHEETS in Oct 2026 (on request: "remove the following options. Icon. Color."), and
-       ANSWER BEFORE REVEALING, RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
+       RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),   // Export for Anki joined it in Nov 2026 (ankiExportEntry; 2026-12-22)
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Derivative questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
@@ -1100,8 +1292,8 @@ const SETTINGS = {
       const b = document.querySelector("#schedOpen");
       return { present: !!b, label: b ? b.textContent.trim() : "", attempt: !!document.querySelector("#sw-attempt"), recall: !!document.querySelector("#sw-recall") };
     });
-    check("Settings carries a Scheduling row reading SM-2, beside Answer before revealing and Recall in full",
-      setRow.present && setRow.label === "SM-2" && setRow.attempt && setRow.recall, JSON.stringify(setRow));
+    check("Settings keeps Scheduling and Recall in full without the answer requirement",
+      setRow.present && setRow.label === "SM-2" && !setRow.attempt && setRow.recall, JSON.stringify(setRow));
     await page.evaluate(() => document.querySelector("#schedOpen")?.click());
     await page.waitForTimeout(500);
     const both = await page.evaluate(() => [...document.querySelectorAll("[data-sched]")].map((x) => x.querySelector("b").textContent + (x.classList.contains("on") ? "*" : "")));
@@ -1710,7 +1902,7 @@ const SETTINGS = {
 
   /* ================= 22. the session summary, and CRAM (Nov 2026, on request) =================
      A finished session shows what it was: cards reviewed, the share not answered Again, the time, and the
-     cards with the most Agains as links — from in-memory tallies, nothing stored. A CRAM (the deck sheet's
+     cards with the most Agains as links — across visits to the subject today. A CRAM (the deck sheet's
      "Cram") deals the cards already studied in the deck, says "Cram — not scheduled" for the whole run,
      brings an Again back later in the run, takes any other grade out, and WRITES NOTHING: the stored
      record's cards, review log, per-review rows, streak, study time, new-card tally and handoff are
@@ -1722,9 +1914,11 @@ const SETTINGS = {
     await fixture.goto(base);
     const group = await fixture.evaluate(() => {
       const ids = (n) => n.children?.length ? n.children.flatMap(ids) : n.cardIds || [];
-      const c = window.COLLECTION_TREE.collections.find((n) => n.children?.filter((d) => ids(d).length).length >= 4);
+      // The third deck must have a learned-only gain. Geography doesn't unlock
+      // a follow-up date on that grade (covered by test-world-dates.js).
+      const c = window.COLLECTION_TREE.collections.find((n) => n.id === "geo-world");
       const decks = c.children.filter((d) => ids(d).length).slice(0, 3);
-      return { id: c.id, titles: decks.map((d) => d.title), cards: decks.map((d) => ids(d)[0]), all: ids(c) };
+      return { id: c.id, titles: decks.map((d) => d.title), cards: decks.map((d) => ids(d)[0]), all: [...new Set(ids(c))] };
     });
     await fixture.close();
     const suspended = Object.fromEntries(group.all.filter((id) => !group.cards.includes(id)).map((id) => [id, true]));
@@ -1762,37 +1956,130 @@ const SETTINGS = {
       JSON.stringify({ graded, wantAcc, sum }));
     const rows = await page.locator(".sc-decks .sc-prog").evaluateAll((els) => els.map((el) =>
       [el.querySelector(".sc-prog-t").textContent, el.querySelector(".sc-prog-gain").textContent]));
-    check("only decks with gains appear beneath the collection, including a learned-only gain",
-      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
+    check("decks studied today appear beneath the collection, including a learned-only gain",
+      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "1 card learned" : "1 new card"])),
       JSON.stringify(rows));
-    const bar = page.locator(".sc-progress > .sc-prog");
-    const distinct = await bar.locator(".sc-prog-gain").evaluate((gain) => {
-      const learned = gain.querySelector(".sc-learn-new");
-      return learned && learned.textContent === "+1 learned" && getComputedStyle(learned).color !== getComputedStyle(gain).color;
+    const progress = page.locator(".sc-progress");
+    const centred = (el) => {
+      const left = el.querySelector(".sc-ring").getBoundingClientRect().left;
+      const right = el.querySelector(".sc-coverage").getBoundingClientRect().right;
+      return Math.abs((left + right) / 2 - document.documentElement.clientWidth / 2) < 1;
+    };
+    check("the ring and subject text are centred together on desktop", await progress.evaluate(centred));
+    const layout = await progress.evaluate((el) => {
+      const tiles = [...el.querySelectorAll(".sc-metrics b")], ring = el.querySelector(".sc-ring");
+      return {
+        counts: tiles.map((tile) => tile.textContent),
+        colours: tiles.map((tile) => getComputedStyle(tile).color),
+        above: tiles.every((tile) => tile.getBoundingClientRect().bottom < ring.getBoundingClientRect().top),
+        share: parseFloat(ring.querySelector("circle + circle").getAttribute("stroke-dasharray")),
+        total: el.querySelector(".sc-coverage strong").textContent,
+      };
     });
-    check("learned and studied gains use different colours in the session summary", distinct);
-    const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
-    check("progress splits learned, first studied and untouched cards without double counting",
-      labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
-      labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
-    const proportional = await bar.locator(".sc-prog-track").evaluate((track) => {
-      const width = track.getBoundingClientRect().width;
-      const parts = [...track.children], total = parts.reduce((sum, el) => sum + Number(el.style.flexGrow), 0);
-      return parts.every((el) => Math.abs(el.getBoundingClientRect().width - width * Number(el.style.flexGrow) / total) < 0.02);
-    });
-    check("even one card takes exactly its share of the progress bar", proportional);
-    const first = bar.locator(".sc-seg.sc-seen-new");
+    check("today's new and learned boxes use distinct colours above the subject ring",
+      layout.above && layout.counts.join() === "2,1" && layout.colours[0] !== layout.colours[1], JSON.stringify(layout));
+    check("the ring counts every studied card once, including today's newly learned card",
+      layout.total === "3" && Math.abs(layout.share - 300 / group.all.length) < 0.0001);
+    const proportional = await progress.locator(".sc-prog").evaluateAll((decks) => decks.every((deck) => {
+      const track = deck.querySelector(".sc-prog-track");
+      const total = Number(deck.querySelector(".sc-prog-n").textContent.split(" of ")[1].replace(/,/g, ""));
+      return track.children.length === 1 && Math.abs(track.firstElementChild.getBoundingClientRect().width -
+        track.getBoundingClientRect().width / total) < 0.02 &&
+        deck.querySelector(".sc-prog-gain").getBoundingClientRect().top > track.getBoundingClientRect().bottom;
+    }));
+    check("each deck has a single proportional bar with today's change below it", proportional);
+    const first = progress.locator(".sc-metrics .sc-new");
     await first.evaluate((el) => el.click());
-    check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied this session · 2 cards");
+    check("a daily count explains what it measures", /first time today/.test(await page.locator(".info-bubble").textContent()));
     await page.keyboard.press("Escape");
     check("Escape closes the progress bubble", await first.getAttribute("aria-expanded") === "false");
+    await progress.locator(".sc-subject").evaluate((el) => el.click());
+    check("the subject ring keeps the full breakdown available on tap",
+      await page.locator(".info-bubble").textContent() === "1 learned · 2 still learning · " + (group.all.length - 3).toLocaleString("en-GB") + " not yet studied");
+    await page.keyboard.press("Escape");
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
-      await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => /keep the chests/i.test(x.textContent)); if (b) b.click(); });
+      await page.evaluate(() => document.querySelectorAll(".ach-pop [data-act=later], .chest-pop [data-act=later]").forEach(b => b.click()));
       await page.waitForTimeout(600);
       await page.screenshot({ path: path.join(SHOT, "session-summary.png") });
     }
+    check("no Keep studying detour when the last subject is finished",
+      !await page.locator("#more").isVisible() && !await page.locator(".sc-next").count());
+
+    // A second visit, with only one additional card available. Keep the first
+    // visit's real grades, including the Again, and a long active reading time.
+    const saved = await page.evaluate(() => JSON.parse(localStorage.folio_v1));
     await page.close();
+    const [extra, old] = group.all.filter((id) => !group.cards.includes(id));
+    delete saved.suspended[extra];
+    const today = saved.cards[group.cards[0]].first;
+    delete saved.cards[group.cards[0]].dayStats;  // older device, only its local review log
+    saved.cards[group.cards[1]].dayStats[2] = 125000;
+    saved.cards[old] = { ...done(), dayStats: [3, 3, 1000000] };
+    saved.active = ["astro", group.id, "egypt", "eg-early", "flags", "bio"];
+    saved.settings = { ...SETTINGS, animations: false, theme: "spark", night: true };
+    saved.orderPicked = Object.fromEntries(saved.active.map((id) => [id, ""]));
+    saved.deckOpts = { flags: { newPerDay: 0 }, astro: { newPerDay: 1 }, egypt: { newPerDay: 1 } };
+    saved.deckDay = { bio: { d: today, skip: true, extra: 0 } };
+    const again = await newPage(saved);
+    await again.setViewportSize({ width: 390, height: 844 });
+    await again.goto(base + "#home");
+    const egypt = again.locator('.active-deck[data-review="egypt"]');
+    const rowLook = (el) => {
+      const css = getComputedStyle(el);
+      return [el.dataset.depth, el.offsetWidth, el.offsetHeight, css.padding, css.borderRadius, css.background,
+        el.querySelector(".dk-ic")?.outerHTML, el.querySelector(".dk-title").textContent,
+        el.querySelector(".dk-counts").innerText, el.querySelector(".dk-prog").dataset.total,
+        el.querySelector(".dk-chev")?.getAttribute("aria-expanded")];
+    };
+    await egypt.waitFor();
+    await again.evaluate(() => document.fonts.ready);
+    const homeLook = await egypt.evaluate(rowLook);
+    await again.locator('.active-deck[data-review="' + group.id + '"]').evaluate((el) => el.click());
+    const answer = async () => {
+      await again.locator("#reveal-btn").evaluate((el) => el.click());
+      await again.locator(".grade.easy").evaluate((el) => el.click());
+      await again.locator(".session-summary").waitFor();
+    };
+    await answer();
+    const day = await again.locator(".ss-stat b").allTextContents();
+    check("the subject totals span visits, including the first miss and uncapped time, excluding yesterday",
+      day[0] === "4" && day[1] === Math.round(100 * graded / (graded + 1)) + "%" && day[2] === "2m" &&
+      await again.locator(".ss-hard a").getAttribute("data-card") === group.cards[0], JSON.stringify(day));
+    check("the earlier learned card and all three introductions appear in today's progress",
+      (await again.locator(".sc-metrics b").allTextContents()).join() === "3,1");
+    check("the ring and subject text are centred together on a phone", await again.locator(".sc-progress").evaluate(centred));
+    check("progress fits on the phone without horizontal scrolling", await again.locator(".sc-progress").evaluate((el) =>
+      el.scrollWidth <= el.clientWidth && [...el.querySelectorAll("button")].every((b) => b.scrollWidth <= b.clientWidth)));
+    check("Continue with uses the same phone row as Home", JSON.stringify(await egypt.evaluate(rowLook)) === JSON.stringify(homeLook));
+    const visibleRows = () => again.locator(".sc-next [data-review]:visible").evaluateAll((els) => els.map(el => el.dataset.review));
+    check("Continue with omits the finished, skipped, spent and folded rows",
+      JSON.stringify(await visibleRows()) === JSON.stringify(["egypt", "astro"]), JSON.stringify(await visibleRows()));
+    const toggle = egypt.locator(".dk-chev");
+    await toggle.evaluate((el) => el.click());
+    check("a collection can be unfolded in Continue with", (await visibleRows()).includes("eg-early"));
+    await toggle.evaluate((el) => el.click());
+    if (SHOT) {
+      await again.evaluate(() => document.querySelectorAll(".ach-pop [data-act=later], .chest-pop [data-act=later]").forEach(b => b.click()));
+      await again.locator(".sc-next").scrollIntoViewIfNeeded();
+      await again.locator("#toast.show").waitFor({ state: "hidden" });
+      await again.screenshot({ path: path.join(SHOT, "complete-phone.png") });
+    }
+    await again.locator("#undoLast").evaluate((el) => el.click());
+    await again.waitForTimeout(500);
+    await answer();
+    check("undo and regrade replace the last answer in today's total",
+      await again.locator(".ss-stat b").nth(1).textContent() === day[1]);
+    const advance = async () => {
+      await again.locator("#more").evaluate((el) => el.click());
+      await again.locator("#reveal-btn").waitFor({ timeout: 6000 });
+      return again.evaluate(() => JSON.parse(sessionStorage.folio_study_v1).scope.id);
+    };
+    check("Keep studying moves down Home's list, skipping subjects with no work", await advance() === "astro");
+    await answer();
+    check("the new subject starts with its own totals and wraps to the first unfinished subject",
+      (await again.locator(".ss-stat b").allTextContents())[0] === "1" && await advance() === "egypt");
+    await again.close();
 
     // CRAM: three of deckA's cards studied, the rest not
     const probe2 = await newPage({ active: [deckA], settings: SETTINGS, cards: {} });

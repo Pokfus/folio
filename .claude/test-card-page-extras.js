@@ -92,7 +92,7 @@ const srv = http.createServer((rq, rs) => {
       fns: ex ? [...ex.querySelectorAll("td sup.fn")].map((x) => x.textContent.trim()) : [],
       escaped: ex ? /&lt;|<b>|<sup/.test(ex.textContent) : true,
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
-      bronze: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /3300/.test(x)) || "",
+      data: !!document.querySelector("#cpgBack .dt, #cpgBack .card-facts"),
     };
   });
   check("wh-003's table is labelled by its own label, not 'Example'", t.label === "Two ways to divide it", t.label);
@@ -100,7 +100,8 @@ const srv = http.createServer((rq, rs) => {
   check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  check("wh-003's Ended row (the Bronze Age, c. 3300 BCE) cites source 13 only (dateCites)", /3300 BCE, region by region\s*13$/.test(t.bronze.trim()), t.bronze);
+  // test-date-cites exercises the manual citation overrides on the actual derivative answers.
+  check("wh-003's answer omits the data section", !t.data);
   /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
@@ -110,13 +111,12 @@ const srv = http.createServer((rq, rs) => {
       label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
       fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
       nsrc: document.querySelectorAll("#cpgBack .sources li, #cpgBack .src-list li").length,
-      all, sp: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /300,000/.test(x)) || "",
+      all,
     };
   });
   check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
   check("…every footnote in it resolves to one of the card's own sources", h.fns.length > 20 && await inList("wh-004", h.fns), JSON.stringify(h.fns));
   check("wh-004 links Skull (now a general entry, 2026-12-12), Omo_remains, Lactase_persistence, Hominini and Chimpanzee", ["Skull", "Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
-  check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */
   const cells = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .card-example td .ttip")].map((s) => s.dataset.k));
   check("wh-004's table links each hominin in its own cell", ["Sahelanthropus", "Ardipithecus", "Australopithecus", "Paranthropus", "Homo_habilis", "Homo_erectus", "Neanderthal", "Homo_sapiens"].every((k) => cells.includes(k)), JSON.stringify(cells));
@@ -163,14 +163,14 @@ const srv = http.createServer((rq, rs) => {
       fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
       all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
-      dt: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).join(" | "),
+      dt: window.CARD_DATA.find(c => c.id === "wh-051").answerDate,
     };
   });
   check("wh-051's window: the ice sheets as shaded shelf rings", ia.area >= 8 && ia.kind === "shelf", JSON.stringify(ia).slice(0, 200));
   check("wh-051's table: Earth's ice ages, six rows, every footnote one of its own sources", ia.label === "Earth's great ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && await inList("wh-051", ia.fns), JSON.stringify(ia.fns));
   check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
   check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
-  check("wh-051's data section writes deep time in the compact notation, c. 34 Mya (docs/date-lines.md; spelt out until the December 2026 audit)", /c\. 34 Mya/.test(ia.dt) && !/million years ago/.test(ia.dt), ia.dt);
+  check("wh-051 spells out both ages in the data section", /c\. 34 million years ago/.test(ia.dt) && /c\. 2\.4 billion years ago/.test(ia.dt), ia.dt);
   /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
   await open("wh-054");
   const hg = await page.evaluate(() => {
@@ -265,7 +265,7 @@ const srv = http.createServer((rq, rs) => {
     also: ((((window.CARD_DATA || []).find((c) => c.id === "wh-124") || {}).locator || {}).also || []).length,
   }));
   check("wh-124 quotes Joshua 6:20: the wall fell down flat", /the wall fell down flat/.test(jr.quote), jr.quote.slice(0, 60));
-  check("wh-124's map shows Jericho alone: no other place, no legend line", jr.map && !jr.note && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
+  check("wh-124's map explains Jericho and shows no other place", jr.map && /Jericho/.test(jr.note) && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
   check("wh-124 links Tower_of_Jericho and Plastered_human_skulls, not Water", ["Tower_of_Jericho", "Plastered_human_skulls"].every((k) => jr.all.includes(k)) && !jr.all.includes("Water"), JSON.stringify(jr.all));
   /* 17. wh-128 (2026-12-12): the first pots region by region, Jeremiah at the potter's house, the sites as gold dots, the new terms, not Ivan Pavlov or Korea's Sabi */
   await open("wh-128");
@@ -439,6 +439,79 @@ const srv = http.createServer((rq, rs) => {
   check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
   check("wh-191's data section carries its pinned reigns and its fall", bb.dates, String(bb.dates));
   check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
+  await open("rm-092");
+  check("What came of this immediately precedes the Atlas window", await page.locator("#cpgBack .leadsto + .card-loc").count() === 1);
+  check("a plural is not a second answer name", (await page.locator("#cpgBack .abstract .ans-term").allTextContents()).join() === "consul");
+  check("the language tag or a mention alone does not add a tree", !await page.locator("#cpgBack .card-langtree").count());
+
+  await open("rm-179");
+  const tree = page.locator("#cpgBack .card-langtree");
+  const latin = await tree.textContent();
+  check("Latin has a focused branch, local forms, relatives and descendants", await tree.locator(".lang-focus").textContent() === "Latin" &&
+    ["Indo-European", "Italic", "Faliscan", "Oscan", "Umbrian", "Praeneste", "Romanian"].every((x) => latin.includes(x)), latin);
+  const treeLinks = tree.locator(".ttip[data-k]");
+  const treeLink = (name) => treeLinks.filter({ hasText: new RegExp("^" + name + "$") });
+  check("each family in the root, the subject and the names in mixed headings are separate links",
+    (await tree.locator(".lang-root .ttip").allTextContents()).join() === "Indo-European,Italic" &&
+    await tree.locator('.ttip[data-k="Latin"] .lang-focus').count() === 1 &&
+    (await treeLinks.allTextContents()).join() === "Indo-European,Italic,Latino-Faliscan,Latin,Old Latin,Classical Latin,Late Latin,Roman Latin,Latin of Praeneste,Romance,Vulgar Latin,Italian,French,Spanish,Portuguese,Romanian,Faliscan,Sabellic,Oscan,Umbrian");
+  await treeLink("French").click();
+  await page.waitForSelector(".gloss-win .gloss-lang-context");
+  check("French opens the Romance language, even though France has the alias French",
+    await page.locator(".gloss-win .gloss-title").textContent() === "French" &&
+    (await page.locator(".gloss-win .gloss-lang-context").textContent()).includes("Romance language"));
+  check("opening French leaves Italian unvisited",
+    await treeLink("French").getAttribute("data-seen") === "1" && !await treeLink("Italian").getAttribute("data-seen"));
+  await treeLink("Italian").press("Enter");
+  check("two languages covered by one article open independently",
+    (await page.locator(".gloss-win .gloss-title").allTextContents()).join() === "French,Italian");
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 360, height: 800 });
+  check("the language tree fits a phone", await tree.evaluate((el) => el.scrollWidth <= el.clientWidth && el.getBoundingClientRect().right <= innerWidth));
+  await treeLink("Italic").click();
+  await page.waitForSelector(".gloss-sheet.show .gloss-lang-context");
+  await page.reload();
+  await page.waitForSelector("#cpgBack .card-langtree");
+  await page.waitForSelector(".gloss-sheet.show .gloss-desc .ttip[role=button]");
+  check("reloading a tree link keeps the selected family and restores the related entry’s links",
+    await page.locator(".gloss-sheet.show .gloss-title").textContent() === "Italic");
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 900, height: 1000 });
+  await open("eg-644");
+  check("Coptic has a language tree without a language deck promotion", await page.locator("#cpgBack .lang-focus").textContent() === "Coptic" &&
+    (await tree.textContent()).includes("Sahidic") && !await page.locator("#cpgBack .card-langpromo").count());
+  check("Egyptian and Coptic use the language entries and each Coptic dialect has its own link",
+    await treeLink("Egyptian").getAttribute("data-k") === "Egyptian_language" &&
+    await tree.locator('.ttip[data-k="Coptic_language"] .lang-focus').count() === 1 &&
+    (await treeLinks.allTextContents()).join().includes("Sahidic,Bohairic,Akhmimic,Fayyumic"));
+
+  const names = () => page.locator("#cpgBack .abstract .ans-term").allTextContents();
+  for (const [id, keys] of [
+    ["wh-466", ["Barada", "Ancient_Egypt", "Arameans", "Hazael", "Ancient_Greece", "Ancient_Rome",
+      "Paul_the_Apostle", "Muslims", "Muawiya_I", "Umayyad_Caliphate", "Caliphate", "Abbasid_Caliphate",
+      "Al-Walid_I", "Umayyad_Mosque", "John_the_Baptist", "Jupiter_(god)", "Samarkand"]],
+    ["wh-495", ["Franks", "Einhard", "Pepin_the_Short", "Carloman_I", "Pavia", "Lombards", "Saxons",
+      "Verden,_Aller", "Christmas", "Pope_Leo_III", "Old_St._Peter's_Basilica", "Louis_the_Pious", "Aachen"]],
+    ["wh-206", ["Ancient_Greek", "Ancient_Greece"]],
+    ["wh-208", ["Pith"]],
+  ]) {
+    await open(id);
+    const linked = await page.locator("#cpgBack .abstract .ttip").evaluateAll(els => els.map(el => el.dataset.k));
+    const missing = keys.filter(k => !linked.includes(k));
+    check(id + " links the requested glossary senses", !missing.length, missing.join(", "));
+  }
+  await open("rm-309");
+  check("a full Roman name is bold and another consul stays linked", (await names()).join() === "Sulla,Lucius Cornelius Sulla" &&
+    !!await page.locator('#cpgBack .abstract [data-k="Gaius_Marius"]').count(), JSON.stringify(await names()));
+  await open("eg-093");
+  check("each name appears in bold once across the whole background", (await names()).join() === "Djoser,Netjerikhet,Tosorthros", JSON.stringify(await names()));
+  await open("eg-092");
+  await page.locator('#cpgBack .abstract [data-k="Djoser"]').first().click();
+  await page.waitForSelector(".gloss-win .gloss-desc b");
+  const popupNames = await page.locator(".gloss-win .gloss-desc b").allTextContents();
+  check("the glossary shows the same names in bold", popupNames.join() === "Djoser,Netjerikhet,Tosorthros", JSON.stringify(popupNames));
+
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

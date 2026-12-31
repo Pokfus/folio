@@ -34,7 +34,18 @@ const NBw = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas/da
 const NBR = (NBw.ATLAS_CARD_NEIGHBOURS.layers || {})["past-states"] || {};
 const CARDS = require("./card-io.js").loadCards().cards.filter((c) => c.map && c.map.layer === "past-states");
 const byEntity = new Map(Object.entries(LAYER).map(([k, row]) => [row[0], { key: k, row }]));
-const rowOf = (c) => { const ids = (c.places || []).filter((id) => byEntity.has(id)); return ids.length === 1 ? byEntity.get(ids[0]) : null; };
+const unlinked = Object.keys(require("./atlas-build/unlinked-series.json").polities);
+check("card windows exclude every unlinked state, including Lorraine in 1700",
+  unlinked.includes("lorraine") && unlinked.every((key) => !byEntity.has("pol:" + key)));
+check("the 1600 geographic selections in western Japan and Trier stay outside every past-state window",
+  ["japan_west", "trier"].every((key) => unlinked.includes(key) && !byEntity.has("pol:" + key)));
+const MP = require("./map-places.js"), join = MP.loadJoin();
+const rowOf = (c) => {
+  const keys = MP.mapKeys(c, join);
+  if (keys.length !== 1 || !LAYER[keys[0]]) return null;
+  const row = LAYER[keys[0]];
+  return (c.places || []).includes(row[0]) ? byEntity.get(row[0]) : null;
+};
 
 async function open(browser, base, id, o) {
   o = o || {};
@@ -58,6 +69,14 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
   {
     const keys = Object.keys(LAYER);
     check("card-faces.js carries the past-states layer", keys.length > 100, keys.length + " keys");
+    check("both Saxony keys resolve to the intended selection and keep the later key stable",
+      LAYER["Electorate of Saxony"]?.[0] === "pol:saxony_1800" &&
+      LAYER["Electorate of Saxony (1399)"]?.[0] === "pol:electorate_of_saxony" &&
+      LAYER["Electorate of Saxony (1399)"][7] === 1399);
+    check("both Naples keys resolve to separate states at their maximum-area years",
+      LAYER["Kingdom of Naples"]?.[0] === "pol:naples_1800" &&
+      LAYER["Kingdom of Naples (1300)"]?.[0] === "pol:kingdom_of_naples" &&
+      LAYER["Kingdom of Naples (1300)"][7] === 1300);
     const rome = LAYER["Roman Empire"];
     check("the Roman Empire is pol:rome at 117 CE, with a view and a zoom", !!rome && rome[0] === "pol:rome" && rome[7] === 117 && rome.length === 11 && rome[10] > 0, JSON.stringify(rome));
     check("every row has an entity, a year, a view and a zoom inside the window's range", keys.every((k) => { const r = LAYER[k]; return /^pol:/.test(r[0]) && Number.isInteger(r[7]) && isFinite(r[8]) && isFinite(r[9]) && r[10] >= 0.85 && r[10] <= 400; }));
@@ -73,7 +92,18 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
 
     check("the collection has cards", CARDS.length >= 1, CARDS.length + " cards");
     const noRow = CARDS.filter((c) => !rowOf(c));
-    check("every card's places name exactly one state of the layer, and it carries no map.key", noRow.length === 0 && CARDS.every((c) => c.map.key == null), noRow.map((c) => c.id).join(", "));
+    check("every card shades exactly one state named by its places", noRow.length === 0, noRow.map((c) => c.id).join(", "));
+    // Background associations must not become extra answers.
+    const mongol = CARDS.find((c) => c.id === "hs-401"), yuan = CARDS.find((c) => c.id === "hs-402");
+    check("only the Mongol and Yuan questions need a key to disambiguate their places",
+      CARDS.filter((c) => c.map.key != null).map((c) => c.id).sort().join() === "hs-401,hs-402");
+    check("the Ilkhanate association keeps the Mongol Empire highlight in 1279",
+      mongol.map.key === "Mongol Empire" && mongol.places.join() === "pol:ilkhanate,pol:mongol" &&
+      rowOf(mongol)?.row[0] === "pol:mongol" && rowOf(mongol).row[7] === 1279);
+    check("the Champa association keeps the Yuan highlight in 1352",
+      yuan.map.key === "Yuan dynasty" && yuan.places.join() === "pol:champa,pol:yuan" &&
+      rowOf(yuan)?.row[0] === "pol:yuan" && rowOf(yuan).row[7] === 1352);
+    check("the Ottoman window includes Chios at its new largest drawn area", LAYER["Ottoman Empire"][7] === 1600);
     const live = CARDS.filter((c) => rowOf(c));
     const qBad = live.filter((c) => !namesYear(c.question, rowOf(c).row[7]));
     check("every question names the year its window is drawn in", qBad.length === 0, qBad.map((c) => c.id + " wants " + yearText(rowOf(c).row[7])).join("; "));
@@ -99,7 +129,7 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
       let gold = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 215 && d[i + 1] > 150 && d[i + 1] < 235 && d[i + 2] < 190 && d[i] - d[i + 2] > 45) gold++;
       return { engine: h.getAttribute("data-map-engine"), year: h.getAttribute("data-map-year"), key: h.getAttribute("data-map-key"), plain: h.classList.contains("mc-plain"), names: m.boxes().names.map((n) => n.text), states: m.stateNames().length,
         spec: p ? { year: p.spec.year, neutral: !!p.spec.layers.neutral, provinces: !!p.spec.layers.provinces, hl: (p.spec.highlights || []).map((x) => ({ ids: x.ids, exact: !!x.exact })) } : null,
-        view: m.view(), scope: !!h.querySelector(".mc-scope"), gold: gold / (d.length / 4), label: c.getAttribute("aria-label"), q: (document.querySelector(".card") || document.body).textContent };
+        view: m.view(), scope: !!h.querySelector(".mc-scope"), gold: gold / (d.length / 4), label: c.getAttribute("aria-label"), q: h.closest(".question").textContent };
     });
     check("drawn by the engine with WebGL2, not the plain sentence", front.engine === "v2" && !front.plain, front.engine);
     check("the window stands on the layer's year", front.year === String(year) && !!front.spec && front.spec.year === year, front.year + " / " + (front.spec && front.spec.year));
@@ -110,7 +140,8 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("NOTHING is named before the answer — no name of its own, no other state's", front.names.length === 0 && front.states === 0, front.names.join(", "));
     check("no Collection / All switch: a place studied in another year is not on this map", !front.scope);
     check("the canvas says what it shows without naming it", /year of the past/.test(front.label || "") && front.label.indexOf(answer) < 0);
-    check("the question on the card names the year", namesYear(front.q, year));
+    const displayedYear = await page.evaluate((s) => window.FolioEraText(s), yearText(year));
+    check("the question on the card names the year", front.q.includes("In " + displayedYear + ","), front.q);
     await page.evaluate(() => document.querySelector("#reveal-btn").click());
     await page.waitForFunction((a) => { const h = document.querySelector(".map-card"); return !!(h && h._folioMap && h._folioMap.boxes().names.some((n) => n.text === a)); }, answer, { timeout: 60000 });
     await page.waitForFunction(() => { const h = document.querySelector(".map-card"); return h._folioMap.stateNames().length > 0; }, null, { timeout: 60000 }).catch(() => {});
@@ -120,6 +151,14 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("the state itself is named ONCE: neither its answer nor the Atlas's key for it is among the other states", back.states.indexOf(answer) < 0 && back.states.indexOf(R.key) < 0 && back.names.filter((n) => n === answer).length === 1, back.states.join(", "));
     check("the year did not move on the reveal", back.year === String(year));
     check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
+    for (const [id, entity, y] of [["hs-401", "pol:mongol", 1279], ["hs-402", "pol:yuan", 1352], ["hs-502", "pol:ottoman", 1600]]) {
+      const probe = await open(browser, base, id);
+      await settled(probe.page);
+      const spec = await probe.page.evaluate(() => document.querySelector(".map-card")._folioMap.probe().spec);
+      check(id + " shades only its answer in " + y, spec.year === y && spec.highlights.length === 1 &&
+        spec.highlights[0].exact && spec.highlights[0].ids.join() === entity && !probe.errs.length);
+      await probe.ctx.close();
+    }
     await browser.close();
   }
 

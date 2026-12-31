@@ -1,0 +1,2 @@
+label,i,j,start,end,entity,raw_parts,face_parts,raw_area,face_area,a_minus_b,b_minus_a,xor,equal,exact,normalized
+leon,4023,72,990,1009,pol:kingdom_of_leon,1,6,132774.38458372874,130546.862518025,2980.51905024011,773.4380869448236,3753.957137184934,False,False,False

@@ -6752,6 +6752,4697 @@
    "end": [],
    "state": false,
    "people": false
+  },
+  "Q347": {
+   "label": "Liechtenstein",
+   "desc": "country in Central Europe",
+   "enwiki": "Liechtenstein",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1806-07-12"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q424": {
+   "label": "Cambodia",
+   "desc": "country in Southeast Asia",
+   "enwiki": "Cambodia",
+   "classes": [
+    "country",
+    "realm",
+    "sovereign state"
+   ],
+   "start": [
+    "1953-11-09"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q817": {
+   "label": "Kuwait",
+   "desc": "sovereign state in Western Asia",
+   "enwiki": "Kuwait",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-02-26"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q842": {
+   "label": "Oman",
+   "desc": "sovereign state in western Asia",
+   "enwiki": "Oman",
+   "classes": [
+    "country",
+    "sovereign state",
+    "sultanate"
+   ],
+   "start": [
+    "1970-07-23"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q9326": {
+   "label": "Vientiane",
+   "desc": "capital of Laos",
+   "enwiki": "Vientiane",
+   "classes": [
+    "big city",
+    "border city",
+    "conurbation",
+    "largest city",
+    "urban area"
+   ],
+   "start": [
+    "1560-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q12548": {
+   "label": "Holy Roman Empire",
+   "desc": "multi-ethnic complex of territories in Western and Central Europe (800/962–1806)",
+   "enwiki": "Holy Roman Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0962-02-07"
+   ],
+   "end": [
+    "1806-08-06"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q27306": {
+   "label": "Kingdom of Prussia",
+   "desc": "former European state (1701–1918), part of the German Empire after 1871",
+   "enwiki": "Kingdom of Prussia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1701-01-18"
+   ],
+   "end": [
+    "1918-11-09"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28179": {
+   "label": "Joseon",
+   "desc": "Korean dynasty / kingdom (1392–1897)",
+   "enwiki": "Joseon",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1392-08-13"
+   ],
+   "end": [
+    "1897-10-12"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q43292": {
+   "label": "sultan",
+   "desc": "noble title with several historical meanings",
+   "enwiki": "Sultan",
+   "classes": [
+    "honorific",
+    "noble title",
+    "position"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q47261": {
+   "label": "Duchy of Bavaria",
+   "desc": "Duchy of the Holy Roman Empire (907–1805)",
+   "enwiki": "Duchy of Bavaria",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0907-01-01"
+   ],
+   "end": [
+    "1805-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q52028": {
+   "label": "Chiang Mai",
+   "desc": "city in Chiang Mai province, Thailand",
+   "enwiki": "Chiang Mai",
+   "classes": [
+    "big city",
+    "thesaban nakhon"
+   ],
+   "start": [
+    "1201-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q58296": {
+   "label": "French First Republic",
+   "desc": "republic governing France, 1792–1804",
+   "enwiki": "French First Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1792-09-21"
+   ],
+   "end": [
+    "1804-05-18"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q83572": {
+   "label": "Sikh Empire",
+   "desc": "empire on the Indian subcontinent (1799–1849)",
+   "enwiki": "Sikh Empire",
+   "classes": [
+    "empire"
+   ],
+   "start": [
+    "1733-01-01"
+   ],
+   "end": [
+    "1849-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q146871": {
+   "label": "First Saudi State",
+   "desc": "1727–1818 included most of Arabian Peninsula",
+   "enwiki": "First Saudi state",
+   "classes": [
+    "former entity",
+    "historical country"
+   ],
+   "start": [
+    "1744-01-01"
+   ],
+   "end": [
+    "1818-09-09"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q153136": {
+   "label": "Habsburg monarchy",
+   "desc": "monarchy in Europe (1282–1918)",
+   "enwiki": "Habsburg monarchy",
+   "classes": [
+    "composite monarchy",
+    "historical country",
+    "personal union",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1526-09-08"
+   ],
+   "end": [
+    "1918-11-12"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q154849": {
+   "label": "Grand Duchy of Tuscany",
+   "desc": "former Italian state (1569–1801; 1815–1859)",
+   "enwiki": "Grand Duchy of Tuscany",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1569-09-06"
+   ],
+   "end": [
+    "1860-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q156199": {
+   "label": "Electorate of Saxony",
+   "desc": "state of the Holy Roman Empire, established when Emperor Charles IV raised the Ascanian duchy of Saxe-Wittenberg to the status of an Electorate 1356",
+   "enwiki": "Electorate of Saxony",
+   "classes": [
+    "electoral principate",
+    "historical country",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1356-01-01"
+   ],
+   "end": [
+    "1806-12-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q156418": {
+   "label": "Kingdom of Hawaiʻi",
+   "desc": "historical kingdom in the Hawaiian Islands (1778–1893)",
+   "enwiki": "Hawaiian Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1795-05-01"
+   ],
+   "end": [
+    "1895-01-24"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q161885": {
+   "label": "Kingdom of Great Britain",
+   "desc": "constitutional monarchy in Western Europe (1707–1800)",
+   "enwiki": "Kingdom of Great Britain",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "sovereign state"
+   ],
+   "start": [
+    "1707-05-12"
+   ],
+   "end": [
+    "1801-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q171393": {
+   "label": "Wallachia",
+   "desc": "historical and geographical region of Romania",
+   "enwiki": "Wallachia",
+   "classes": [
+    "historical region"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q173065": {
+   "label": "Kingdom of Naples",
+   "desc": "Italian state (1282–1816)",
+   "enwiki": "Kingdom of Naples",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1282-04-06"
+   ],
+   "end": [
+    "1816-12-12"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q188553": {
+   "label": "Batavian Republic",
+   "desc": "republic of the Netherlands in Western Europe between 1795–1806",
+   "enwiki": "Batavian Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1795-01-19"
+   ],
+   "end": [
+    "1806-06-05"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q188953": {
+   "label": "Perak",
+   "desc": "state of Malaysia",
+   "enwiki": "Perak",
+   "classes": [
+    "state of Malaysia"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q190165": {
+   "label": "Luang Prabang",
+   "desc": "The municipality is located in north-central Laos",
+   "enwiki": "Luang Prabang",
+   "classes": [
+    "city",
+    "district of Laos"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q206696": {
+   "label": "Helvetic Republic",
+   "desc": "former Swiss polity under Napoleonic domination",
+   "enwiki": "Helvetic Republic",
+   "classes": [
+    "historical country",
+    "sister republic"
+   ],
+   "start": [
+    "1798-04-12"
+   ],
+   "end": [
+    "1803-02-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q208169": {
+   "label": "Republic of Ragusa",
+   "desc": "former maritime republic in southeast Europe (1358–1808)",
+   "enwiki": "Republic of Ragusa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1358-06-04"
+   ],
+   "end": [
+    "1806-05-27"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q213893": {
+   "label": "Negeri Sembilan",
+   "desc": "state of Malaysia",
+   "enwiki": "Negeri Sembilan",
+   "classes": [
+    "federation",
+    "state of Malaysia"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q215443": {
+   "label": "Swedish Empire",
+   "desc": "the years 1611–1721 in the history of Sweden",
+   "enwiki": "Swedish Empire",
+   "classes": [
+    "aspect of history",
+    "historical country",
+    "history of a country or state"
+   ],
+   "start": [
+    "1611-01-01"
+   ],
+   "end": [
+    "1721-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q215530": {
+   "label": "Kingdom of Ireland",
+   "desc": "kingdom on the island of Ireland between 1542 and 1801",
+   "enwiki": "Kingdom of Ireland",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1542-01-01"
+   ],
+   "end": [
+    "1801-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q248572": {
+   "label": "Sultanate of Maguindanao",
+   "desc": "former sultanate in the Philippines",
+   "enwiki": "Sultanate of Maguindanao",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1515-01-01"
+   ],
+   "end": [
+    "1889-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q256961": {
+   "label": "Electorate of Bavaria",
+   "desc": "state in the Holy Roman Empire",
+   "enwiki": "Electorate of Bavaria",
+   "classes": [
+    "historical country",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1623-02-25"
+   ],
+   "end": [
+    "1805-12-31"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q338248": {
+   "label": "Kingdom of Luang Phrabang",
+   "desc": "Lao kingdom formed in 1707",
+   "enwiki": "Kingdom of Luang Phrabang",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1707-01-01"
+   ],
+   "end": [
+    "1893-10-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q370736": {
+   "label": "Cape Colony",
+   "desc": "British colony in Southern Africa",
+   "enwiki": "Cape Colony",
+   "classes": [
+    "colony",
+    "crown colony",
+    "historical country"
+   ],
+   "start": [
+    "1795-01-01"
+   ],
+   "end": [
+    "1910-05-31"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q382593": {
+   "label": "New Netherland",
+   "desc": "17th-century Dutch colony on the East Coast of North America",
+   "enwiki": "New Netherland",
+   "classes": [
+    "colony",
+    "historical country"
+   ],
+   "start": [
+    "1609-01-01"
+   ],
+   "end": [
+    "1667-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q389004": {
+   "label": "Principality of Wallachia",
+   "desc": "principality in Southeast Europe between 1310–1859",
+   "enwiki": "Principality of Wallachia",
+   "classes": [
+    "historical country",
+    "principality",
+    "vassal and tributary state of the Ottoman Empire"
+   ],
+   "start": [
+    "1330-01-01"
+   ],
+   "end": [
+    "1859-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q403369": {
+   "label": "Champasak",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Champasak",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q422065": {
+   "label": "Sultanate of Sulu",
+   "desc": "historic sultanate state based on the islands of Sulu, Palawan, and northeastern Borneo",
+   "enwiki": "Sultanate of Sulu",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1405-01-01"
+   ],
+   "end": [
+    "1915-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q463289": {
+   "label": "Cispadane Republic",
+   "desc": "former country",
+   "enwiki": "Cispadane Republic",
+   "classes": [
+    "historical country",
+    "sister republic"
+   ],
+   "start": [
+    "1796-12-27"
+   ],
+   "end": [
+    "1797-06-27"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q467627": {
+   "label": "Durrani Empire",
+   "desc": "1747–1823 Afghan empire founded by Ahmad Shah Durrani",
+   "enwiki": "Durrani Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1747-01-01"
+   ],
+   "end": [
+    "1826-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q491106": {
+   "label": "Khanate of Khiva",
+   "desc": "khanate in Khwarazm, Central Asia (1511–1920)",
+   "enwiki": "Khanate of Khiva",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1511-01-01"
+   ],
+   "end": [
+    "1920-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q646374": {
+   "label": "French India",
+   "desc": "former French colony",
+   "enwiki": "French India",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1668-01-01"
+   ],
+   "end": [
+    "1954-11-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q658054": {
+   "label": "Louisiana",
+   "desc": "district of New France",
+   "enwiki": "Louisiana (New France)",
+   "classes": [
+    "administrative territorial entity"
+   ],
+   "start": [
+    "1682-01-01"
+   ],
+   "end": [
+    "1804-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q696241": {
+   "label": "Khanate of Kokand",
+   "desc": "former state in Central Asia",
+   "enwiki": "Khanate of Kokand",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1709-01-01"
+   ],
+   "end": [
+    "1876-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q706018": {
+   "label": "Electorate of Hanover",
+   "desc": "former principality of the Holy Roman Empire",
+   "enwiki": "Electorate of Hanover",
+   "classes": [
+    "electoral principate",
+    "historical territory",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1692-01-01"
+   ],
+   "end": [
+    "1814-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q734867": {
+   "label": "Banten Sultanate",
+   "desc": "sultanate located in north west Java, which functioned as one of the main hubs of the early modern spice trade",
+   "enwiki": "Banten Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1527-01-01"
+   ],
+   "end": [
+    "1813-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q746558": {
+   "label": "Emirate of Bukhara",
+   "desc": "state in Central Asia (1785–1920)",
+   "enwiki": "Emirate of Bukhara",
+   "classes": [
+    "historical country",
+    "protectorate"
+   ],
+   "start": [
+    "1785-01-01"
+   ],
+   "end": [
+    "1920-10-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q762084": {
+   "label": "Bamana Empire",
+   "desc": "Bambara state in West Africa (1712–1861)",
+   "enwiki": "Ségou Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1712-01-01"
+   ],
+   "end": [
+    "1861-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q849623": {
+   "label": "Oyo Empire",
+   "desc": "former imperial state",
+   "enwiki": "Oyo Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1400-01-01"
+   ],
+   "end": [
+    "1905-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q861551": {
+   "label": "Saint-Domingue",
+   "desc": "French colony on the isle of Hispaniola",
+   "enwiki": "Saint-Domingue",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1626-01-01"
+   ],
+   "end": [
+    "1804-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q877619": {
+   "label": "French Consulate",
+   "desc": "former government of France",
+   "enwiki": "French Consulate",
+   "classes": [
+    "historical country",
+    "regime",
+    "time interval"
+   ],
+   "start": [
+    "1799-11-09"
+   ],
+   "end": [
+    "1804-05-18"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q887803": {
+   "label": "Bruneian Sultanate",
+   "desc": "Malay sultanate, centred in Brunei on the northern coast of Borneo island in Southeast Asia from 1368 to 1888",
+   "enwiki": "Sultanate of Brunei (1368–1888)",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1368-01-01"
+   ],
+   "end": [
+    "1888-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q892292": {
+   "label": "Bone Sultanate",
+   "desc": "former country in Indonesia",
+   "enwiki": "Bone State",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1330-01-01"
+   ],
+   "end": [
+    "1946-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q912382": {
+   "label": "Danish India",
+   "desc": "settlements and trading posts of Denmark and Norway on the Indian subcontinent",
+   "enwiki": "Danish India",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1620-01-01"
+   ],
+   "end": [
+    "1869-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q918153": {
+   "label": "British Ceylon",
+   "desc": "Sri Lankan British Crown colony",
+   "enwiki": "British Ceylon",
+   "classes": [
+    "administrative territorial entity",
+    "crown colony",
+    "former entity"
+   ],
+   "start": [
+    "1815-03-10"
+   ],
+   "end": [
+    "1948-02-04"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1034173": {
+   "label": "Tây Sơn dynasty",
+   "desc": "peasant rebellion then the decentralized imperial dynasty in Vietnam, 1778 to 1802",
+   "enwiki": "Tây Sơn dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1778-01-01"
+   ],
+   "end": [
+    "1802-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1050326": {
+   "label": "Hamengkubuwono",
+   "desc": "royal dynasty in Yogyakarta, Java, Indonesia",
+   "enwiki": "Hamengkubuwono",
+   "classes": [
+    "Wikimedia list article",
+    "dynasty"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1062415": {
+   "label": "Kingdom of Champasak",
+   "desc": "Lao kingdom (1713–1904)",
+   "enwiki": "Kingdom of Champasak",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1713-01-01"
+   ],
+   "end": [
+    "1904-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1062422": {
+   "label": "Konbaung dynasty",
+   "desc": "last dynasty of Myanmar, that ruled the Third Empire of Myanmar",
+   "enwiki": "Konbaung dynasty",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1752-01-01"
+   ],
+   "end": [
+    "1885-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1069959": {
+   "label": "Kingdom of Imereti",
+   "desc": "former kingdom in Georgia",
+   "enwiki": "Kingdom of Imereti",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1463-01-01"
+   ],
+   "end": [
+    "1810-02-20"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1071439": {
+   "label": "Merina Kingdom",
+   "desc": "kingdom in Madagascar (1540–1897)",
+   "enwiki": "Imerina",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1540-01-01"
+   ],
+   "end": [
+    "1897-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1077630": {
+   "label": "Septinsular Republic",
+   "desc": "former Russo-Ottoman client state in the Greek islands",
+   "enwiki": "Septinsular Republic",
+   "classes": [
+    "Napoleonic client state",
+    "historical country",
+    "protectorate"
+   ],
+   "start": [
+    "1800-03-21"
+   ],
+   "end": [
+    "1807-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1141632": {
+   "label": "Kingdom of Vientiane",
+   "desc": "Lao kingdom (1707–1828)",
+   "enwiki": "Kingdom of Vientiane",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1707-01-01"
+   ],
+   "end": [
+    "1828-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1150344": {
+   "label": "Johor Sultanate",
+   "desc": "Malay sultanate founded in 1528",
+   "enwiki": "Johor Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1528-01-01"
+   ],
+   "end": [
+    "1946-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1317991": {
+   "label": "Mạc dynasty",
+   "desc": "Vietnamese northern dynasty ruled from 1527 to 1677",
+   "enwiki": "Mạc dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "1527-01-01"
+   ],
+   "end": [
+    "1677-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1433867": {
+   "label": "Kazakh Khanate",
+   "desc": "former Islamic monarchy in Central Asia, a successor to the Golden Horde",
+   "enwiki": "Kazakh Khanate",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1465-01-01"
+   ],
+   "end": [
+    "1847-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1474791": {
+   "label": "Sultanate of Darfur",
+   "desc": "sultanate in western Sudan",
+   "enwiki": "Sultanate of Darfur",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1603-01-01",
+    "1898-01-01"
+   ],
+   "end": [
+    "1874-01-01",
+    "1916-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1475713": {
+   "label": "Sennar Sultanate",
+   "desc": "Funj sultanate in Sudan (1505–1821)",
+   "enwiki": "Funj Sultanate",
+   "classes": [
+    "sultanate"
+   ],
+   "start": [
+    "1505-01-01"
+   ],
+   "end": [
+    "1821-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1514510": {
+   "label": "County of Urgell",
+   "desc": "Medieval Catalonian county (785–1413)",
+   "enwiki": "County of Urgell",
+   "classes": [
+    "condado",
+    "historical country"
+   ],
+   "start": [
+    "0785-01-01"
+   ],
+   "end": [
+    "1413-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1660566": {
+   "label": "Sultanate of Banjar",
+   "desc": "sultanate based in South Kalimantan (1520–1860/1905), restored in 2010",
+   "enwiki": "Sultanate of Banjar",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1526-01-01"
+   ],
+   "end": [
+    "1860-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1760473": {
+   "label": "Principality of Abkhazia",
+   "desc": "principality on the Black Sea coast of the Caucasus",
+   "enwiki": "Principality of Abkhazia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1463-01-01"
+   ],
+   "end": [
+    "1570-01-01",
+    "1810-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1794655": {
+   "label": "Kutai",
+   "desc": "ancient former kingdom in East Kalimantan, Indonesia",
+   "enwiki": "Kutai",
+   "classes": [
+    "Indonesian monarchy",
+    "historical country",
+    "region"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [
+    "1844-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1796223": {
+   "label": "Kingdom of Lunda",
+   "desc": "pre-colonial African confederation of states in what is now the Democratic Republic of Congo, Angola and Zambia",
+   "enwiki": "Lunda Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1665-01-01"
+   ],
+   "end": [
+    "1884-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1929987": {
+   "label": "Karamanli dynasty",
+   "desc": "ruling dynasty of Ottoman Tripolitania from 1711 to 1832",
+   "enwiki": "Karamanli dynasty",
+   "classes": [
+    "family"
+   ],
+   "start": [
+    "1711-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q2114397": {
+   "label": "Yogyakarta Sultanate",
+   "desc": "Javanese monarchy in Yogyakarta Special Region, Indonesia",
+   "enwiki": "Yogyakarta Sultanate",
+   "classes": [
+    "Indonesian monarchy",
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1755-01-01"
+   ],
+   "end": [
+    "1950-08-15"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2122499": {
+   "label": "Surakarta Sunanate",
+   "desc": "kingdom-level entity in Java, ruled by a Sunan, the jurisdiction is called Sunanate",
+   "enwiki": "Surakarta Sunanate",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1745-02-17"
+   ],
+   "end": [
+    "1946-06-16"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2195101": {
+   "label": "Principality of Guria",
+   "desc": "historical state in the Caucasus",
+   "enwiki": "Principality of Guria",
+   "classes": [
+    "historical country",
+    "principality"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1829-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2301908": {
+   "label": "Nguyễn lords",
+   "desc": "noble feudal clan of Southern Vietnam, 1558 to 1774",
+   "enwiki": "Nguyễn lords",
+   "classes": [
+    "dynasty",
+    "lord",
+    "noble title"
+   ],
+   "start": [
+    "1558-01-01"
+   ],
+   "end": [
+    "1802-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q2577303": {
+   "label": "Kingdom of Sardinia",
+   "desc": "kingdom from 1720 to 1861",
+   "enwiki": "Kingdom of Sardinia (1720–1861)",
+   "classes": [
+    "Savoyard state",
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1720-08-24"
+   ],
+   "end": [
+    "1861-03-17"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2578028": {
+   "label": "Sikh Confederacy",
+   "desc": "Sikh military confederation (1748 – 1799)",
+   "enwiki": "Sikh Confederacy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1748-03-29"
+   ],
+   "end": [
+    "1799-07-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2614237": {
+   "label": "Nawab of Awadh",
+   "desc": "title of the rulers of the state of Awadh (Oudh) in India (1722–1858)",
+   "enwiki": "Nawab of Awadh",
+   "classes": [
+    "noble title"
+   ],
+   "start": [
+    "1732-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q2649311": {
+   "label": "Sultan of Perak",
+   "desc": "King of Perak",
+   "enwiki": "Sultan of Perak",
+   "classes": [
+    "position"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q2817348": {
+   "label": "Bima Sultanate",
+   "desc": "precolonial state of Indonesia",
+   "enwiki": "Bima Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1621-01-01"
+   ],
+   "end": [
+    "1958-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2907860": {
+   "label": "Principality of Mingrelia",
+   "desc": "historical state in the Caucasus",
+   "enwiki": "Principality of Mingrelia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1442-01-01"
+   ],
+   "end": [
+    "1803-12-16"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2919545": {
+   "label": "Principality of Svaneti",
+   "desc": "former Georgian princedom in the Caucasus",
+   "enwiki": "Principality of Svaneti",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1463-01-01"
+   ],
+   "end": [
+    "1859-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3045696": {
+   "label": "Regency of Algiers",
+   "desc": "1516–1830 autonomous state in North Africa",
+   "enwiki": "Regency of Algiers",
+   "classes": [
+    "Barbary Coast",
+    "historical country",
+    "regency",
+    "vassal and tributary state of the Ottoman Empire"
+   ],
+   "start": [
+    "1516-01-01"
+   ],
+   "end": [
+    "1830-07-05"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3048747": {
+   "label": "Pontianak Sultanate",
+   "desc": "former state in Indonesia",
+   "enwiki": "Pontianak Sultanate",
+   "classes": [
+    "sultanate"
+   ],
+   "start": [
+    "1771-01-01"
+   ],
+   "end": [
+    "1950-08-17"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q3109927": {
+   "label": "Sultanate of Sambas",
+   "desc": "1609–1956 Malay state in western Borneo",
+   "enwiki": "Sultanate of Sambas",
+   "classes": [
+    "sultanate"
+   ],
+   "start": [
+    "1609-01-01"
+   ],
+   "end": [
+    "1956-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q3277580": {
+   "label": "Carnatic state",
+   "desc": "nawabs who ruled the Carnatic region of South India between 1690 and 1801",
+   "enwiki": "Carnatic Sultanate",
+   "classes": [
+    "princely state"
+   ],
+   "start": [
+    "1692-01-01"
+   ],
+   "end": [
+    "1855-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3446232": {
+   "label": "Tanjungpura Kingdom",
+   "desc": "Malay kingdom in West Kalimantan, Indonesia",
+   "enwiki": "Tanjungpura Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q3480281": {
+   "label": "Sheikhdom of Kuwait",
+   "desc": "sheikhdom in the Arabian peninsula (1752-1961), precursor of Kuwait",
+   "enwiki": "Emirate of Kuwait",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1752-01-01",
+    "1899-01-01"
+   ],
+   "end": [
+    "1961-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3503555": {
+   "label": "Palembang Sultanate",
+   "desc": "Malay Sultanate in Southeast Asia",
+   "enwiki": "Palembang Sultanate",
+   "classes": [
+    "historical country",
+    "principality"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q4202331": {
+   "label": "Kingdom of Chiangmai",
+   "desc": "1802–1899 vassal state in Thailand",
+   "enwiki": "Nakhon Chiang Mai (1775–1899)",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1802-01-01"
+   ],
+   "end": [
+    "1884-01-01",
+    "1899-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4806993": {
+   "label": "British Cape Colony",
+   "desc": "British colony in Southern Africa, 1795–1802 and 1806–1910",
+   "enwiki": "British Cape Colony",
+   "classes": [
+    "colony"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q4899891": {
+   "label": "Beylik of Tunis",
+   "desc": "monarchy in Tunisia between 1705 and 1881",
+   "enwiki": "Beylik of Tunis",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1705-07-15"
+   ],
+   "end": [
+    "1881-05-12"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4919413": {
+   "label": "Post-Angkor Cambodia",
+   "desc": "aspect of Cambodian history",
+   "enwiki": "Post-Angkor period",
+   "classes": [
+    "historical country",
+    "time interval"
+   ],
+   "start": [
+    "1431-01-01"
+   ],
+   "end": [
+    "1863-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5261548": {
+   "label": "Rassid dynasty",
+   "desc": "Zaidiyyah rulers in Yemen (897–1962)",
+   "enwiki": "Rassid dynasty",
+   "classes": [
+    "family name",
+    "list of Muslim states and dynasties"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q5501836": {
+   "label": "French Louisiana",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "French Louisiana",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q6500483": {
+   "label": "Nguyen dynasty",
+   "desc": "imperial Vietnamese dynasty, 1802-1945",
+   "enwiki": "Nguyễn dynasty",
+   "classes": [
+    "dynasty",
+    "former administrative territorial entity",
+    "historical country"
+   ],
+   "start": [
+    "1802-06-01"
+   ],
+   "end": [
+    "1945-08-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7636765": {
+   "label": "Sultan of Selangor",
+   "desc": "King of Selangor",
+   "enwiki": "Sultan of Selangor",
+   "classes": [
+    "position"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q10957559": {
+   "label": "Principality of Moldavia",
+   "desc": "principality in Southeast Europe between 1346–1859",
+   "enwiki": "Moldavia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1346-01-01"
+   ],
+   "end": [
+    "1859-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q11299497": {
+   "label": "Kingdom of Klungkung",
+   "desc": null,
+   "enwiki": null,
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q12491027": {
+   "label": "Bali Kingdom",
+   "desc": "series of Hindu-Buddhist kingdoms that once ruled some parts of the volcanic island of Bali",
+   "enwiki": "Bali Kingdom",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "0914-01-01"
+   ],
+   "end": [
+    "1908-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q18129046": {
+   "label": "Oudh State",
+   "desc": "former Indian princely state",
+   "enwiki": "Oudh State",
+   "classes": [
+    "historical country",
+    "princely state"
+   ],
+   "start": [
+    "1732-01-01"
+   ],
+   "end": [
+    "1859-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q19746028": {
+   "label": "Mempawah Kingdom",
+   "desc": "Islamic Dayak kingdom",
+   "enwiki": "Mempawah Kingdom",
+   "classes": [
+    "Indonesian monarchy",
+    "historical country"
+   ],
+   "start": [
+    "1740-01-01"
+   ],
+   "end": [
+    "1945-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q21569087": {
+   "label": "Swaziland Protectorate",
+   "desc": null,
+   "enwiki": null,
+   "classes": [
+    "colony"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q22684779": {
+   "label": "Omani Empire",
+   "desc": "Omani maritime empire (1696–1856)",
+   "enwiki": "Omani Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1692-01-01",
+    "1696-01-01"
+   ],
+   "end": [
+    "1856-10-28",
+    "1862-03-10"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q48779892": {
+   "label": "Kingdom of Naples",
+   "desc": "former country, established in 1806 as Napoleonic client state and dissolved in 1815 by the Congress of Vienna",
+   "enwiki": "Kingdom of Naples (Napoleonic)",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1806-05-11"
+   ],
+   "end": [
+    "1815-03-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q66504140": {
+   "label": "Habsburg Austria",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Habsburg Austria",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q85816686": {
+   "label": "Yemeni Zaidi State",
+   "desc": "1597–1849 state in southwest Arabia",
+   "enwiki": "Qasimid State",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1597-01-01"
+   ],
+   "end": [
+    "1849-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q140570478": {
+   "label": "Selangor Sultanate",
+   "desc": null,
+   "enwiki": "Selangor Sultanate",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q3037": {
+   "label": "Kathmandu",
+   "desc": "capital of Nepal",
+   "enwiki": "Kathmandu",
+   "classes": [
+    "big city",
+    "city",
+    "federal capital",
+    "largest city",
+    "municipality"
+   ],
+   "start": [
+    "0723-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q68518": {
+   "label": "Iroquois",
+   "desc": "confederacy of northeast Native American people",
+   "enwiki": "Haudenosaunee",
+   "classes": [
+    "hexad",
+    "nation"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q148499": {
+   "label": "Margraviate of Brandenburg",
+   "desc": "Holy Roman Empire principality (1157–1806)",
+   "enwiki": "Margraviate of Brandenburg",
+   "classes": [
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "1157-06-18"
+   ],
+   "end": [
+    "1806-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q153091": {
+   "label": "Duchy of Prussia",
+   "desc": "historical state (1525–1701)",
+   "enwiki": "Duchy of Prussia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1525-01-01"
+   ],
+   "end": [
+    "1618-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q155019": {
+   "label": "Duchy of Lorraine",
+   "desc": "former state",
+   "enwiki": "Duchy of Lorraine",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0959-01-01"
+   ],
+   "end": [
+    "1766-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157367": {
+   "label": "Brandenburg-Prussia",
+   "desc": "former country (1618–1701)",
+   "enwiki": "Brandenburg–Prussia",
+   "classes": [
+    "historical country",
+    "personal union",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1618-01-01"
+   ],
+   "end": [
+    "1701-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q170072": {
+   "label": "Dutch Republic",
+   "desc": "predecessor state of the Netherlands (1581–1795)",
+   "enwiki": "Dutch Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1581-08-05"
+   ],
+   "end": [
+    "1795-01-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q170604": {
+   "label": "New France",
+   "desc": "area colonized by France in North America",
+   "enwiki": "New France",
+   "classes": [
+    "colony",
+    "viceroyalty"
+   ],
+   "start": [
+    "1534-01-01"
+   ],
+   "end": [
+    "1763-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q172107": {
+   "label": "Polish–Lithuanian Commonwealth",
+   "desc": "historical multinational monarchist state in Eastern Europe (Crown of the Kingdom of Poland and the Grand Duchy of Lithuania)",
+   "enwiki": "Polish–Lithuanian Commonwealth",
+   "classes": [
+    "historical country",
+    "rump state",
+    "sovereign state"
+   ],
+   "start": [
+    "1569-06-21"
+   ],
+   "end": [
+    "1795-10-24"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q186096": {
+   "label": "Tsardom of Russia",
+   "desc": "Russian state from 1547 to 1721",
+   "enwiki": "Tsardom of Russia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1547-01-01"
+   ],
+   "end": [
+    "1721-11-02"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q195972": {
+   "label": "Kingdom of Kartli",
+   "desc": "late medieval monarchy in the Caucasus",
+   "enwiki": "Kingdom of Kartli",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "vassal state"
+   ],
+   "start": [
+    "1466-01-01"
+   ],
+   "end": [
+    "1762-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q200229": {
+   "label": "House of Savoy",
+   "desc": "royal dynasty of Southern Europe",
+   "enwiki": "House of Savoy",
+   "classes": [
+    "noble family"
+   ],
+   "start": [
+    "1003-01-01"
+   ],
+   "end": [
+    "1946-06-12"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q210163": {
+   "label": "Astrakhan Khanate",
+   "desc": "Tatar khanate on the lower Volga (1466–1556)",
+   "enwiki": "Astrakhan Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1466-01-01"
+   ],
+   "end": [
+    "1556-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q221283": {
+   "label": "Cape Coast",
+   "desc": "capital city of Central Region in Ghana",
+   "enwiki": "Cape Coast",
+   "classes": [
+    "big city",
+    "metropolitan area"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q230791": {
+   "label": "Kingdom of Scotland",
+   "desc": "historic sovereign kingdom on the British Isles from the 9th century and up to 1707",
+   "enwiki": "Kingdom of Scotland",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0843-01-01"
+   ],
+   "end": [
+    "1707-04-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q266923": {
+   "label": "Kingdom of Mysore",
+   "desc": "monarchy in India (1399–1947)",
+   "enwiki": "Kingdom of Mysore",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "princely state",
+    "vassal state"
+   ],
+   "start": [
+    "1399-01-01"
+   ],
+   "end": [
+    "1950-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q287996": {
+   "label": "Kingdom of Blambangan",
+   "desc": "Javanese Hindu kingdom (c. 13th-18th centuries CE)",
+   "enwiki": "Blambangan Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "1743-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q402145": {
+   "label": "Mataram Sultanate",
+   "desc": "former sovereign state in Java",
+   "enwiki": "Mataram Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1586-01-01"
+   ],
+   "end": [
+    "1755-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q435583": {
+   "label": "Old Swiss Confederacy",
+   "desc": "confederation of cantons (1291-1798)",
+   "enwiki": "Old Swiss Confederacy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1291-08-01"
+   ],
+   "end": [
+    "1798-03-05"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q465960": {
+   "label": "Jesuit missions among the Guaraní",
+   "desc": "Catholic missionary initiative and set of missions in Paraguay, Argentina and Brazil",
+   "enwiki": "Jesuit missions among the Guaraní",
+   "classes": [
+    "cultural heritage",
+    "mission station",
+    "transboundary site"
+   ],
+   "start": [
+    "1609-12-29"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q519718": {
+   "label": "Taungoo dynasty",
+   "desc": "ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752",
+   "enwiki": "Toungoo dynasty",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1485-01-01"
+   ],
+   "end": [
+    "1752-03-23"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q577668": {
+   "label": "Khanate of Bukhara",
+   "desc": "former state (16th–18th century) in Central Asia, centered on Bukhara",
+   "enwiki": "Khanate of Bukhara",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1500-01-01"
+   ],
+   "end": [
+    "1785-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q598570": {
+   "label": "Sloboda Ukraine",
+   "desc": "historical region, now located in northeastern Ukraine and southwestern Russia",
+   "enwiki": "Sloboda Ukraine",
+   "classes": [
+    "Euroregion",
+    "Ukrainian historical regions",
+    "region"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q617219": {
+   "label": "English overseas possession",
+   "desc": "overseas territories that were colonised, conquered, or otherwise acquired by the former Kingdom of England",
+   "enwiki": "English overseas possessions",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1580-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q631210": {
+   "label": "Nogai Horde",
+   "desc": "Turkic confederation north of the Caspian Sea (1440–1634)",
+   "enwiki": "Nogai Horde",
+   "classes": [
+    "historical country",
+    "horde"
+   ],
+   "start": [
+    "1440-01-01"
+   ],
+   "end": [
+    "1634-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q770776": {
+   "label": "Dutch Gold Coast",
+   "desc": "Dutch possession in Western Africa between 1598 and 1872",
+   "enwiki": "Dutch Gold Coast",
+   "classes": [
+    "colony",
+    "historical country"
+   ],
+   "start": [
+    "1598-01-01"
+   ],
+   "end": [
+    "1872-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q770833": {
+   "label": "Danish Gold Coast",
+   "desc": "Danish colony in Africa from 1658 to 1850",
+   "enwiki": "Danish Gold Coast",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1658-01-01"
+   ],
+   "end": [
+    "1850-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q841364": {
+   "label": "Ayutthaya Kingdom",
+   "desc": "1350–1767 Siamese kingdom in Southeast Asia",
+   "enwiki": "Ayutthaya Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1350-01-01"
+   ],
+   "end": [
+    "1767-04-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q853477": {
+   "label": "Lan Xang",
+   "desc": "unified kingdom from 1354 to 1707, one of the largest kingdoms in Southeast Asia",
+   "enwiki": "Lan Xang",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1354-01-01"
+   ],
+   "end": [
+    "1707-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1076173": {
+   "label": "Zaporozhian Cossacks",
+   "desc": "group of Cossacks prominent in Central Ukraine in the 16th, 17th, and 18th centuries",
+   "enwiki": "Zaporozhian Cossacks",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q1122980": {
+   "label": "Comtat Venaissin",
+   "desc": "historical countship",
+   "enwiki": "Comtat Venaissin",
+   "classes": [
+    "countship",
+    "enclave",
+    "historical country",
+    "parçan of Occitania",
+    "vassal state"
+   ],
+   "start": [
+    "1274-01-01"
+   ],
+   "end": [
+    "1791-09-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1136188": {
+   "label": "Saadi dynasty",
+   "desc": "ruling dynasty of Morocco (1549–1659)",
+   "enwiki": "Saadi Sultanate",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1549-01-01"
+   ],
+   "end": [
+    "1659-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1530762": {
+   "label": "Kingdom of Kandy",
+   "desc": "former Sinhalese kingdom in Sri Lanka",
+   "enwiki": "Kingdom of Kandy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1469-01-01"
+   ],
+   "end": [
+    "1815-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1530838": {
+   "label": "Madurai Nayak dynasty",
+   "desc": "Telugu dynasty in southern India (16th–18th centuries)",
+   "enwiki": "Madurai Nayak dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1752110": {
+   "label": "Yaruba dynasty",
+   "desc": "rulers of Oman between 1624 and 1742",
+   "enwiki": "Ya'rubids",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [
+    "1742-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1841483": {
+   "label": "Dutch Ceylon",
+   "desc": "period of Dutch control of Ceylon",
+   "enwiki": "Dutch Ceylon",
+   "classes": [
+    "colony",
+    "historical period"
+   ],
+   "start": [
+    "1640-01-01"
+   ],
+   "end": [
+    "1796-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1923401": {
+   "label": "Dzungar Khanate",
+   "desc": "Oirat Mongolian Khanate based in Dzungaria from 1634–1758, referred as the Last great Nomadic empire",
+   "enwiki": "Dzungar Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1634-01-01"
+   ],
+   "end": [
+    "1758-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2267508": {
+   "label": "Trịnh lords",
+   "desc": "noble feudal Vietnamese clan",
+   "enwiki": "Trịnh lords",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q3332217": {
+   "label": "Gorkha Kingdom",
+   "desc": "former kingdom located in present-day western Nepal",
+   "enwiki": "Gorkha kingdom",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1559-01-01"
+   ],
+   "end": [
+    "1768-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3530610": {
+   "label": "Thanjavur Maratha kingdom",
+   "desc": "Maratha principality in what is now Tamil Nadu, India",
+   "enwiki": "Thanjavur Maratha kingdom",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "princely state",
+    "principality"
+   ],
+   "start": [
+    "1674-01-01"
+   ],
+   "end": [
+    "1855-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4210248": {
+   "label": "Kalmyk Khanate",
+   "desc": "former Oirat khanate on the Eurasian steppe",
+   "enwiki": "Kalmyk Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1630-01-01"
+   ],
+   "end": [
+    "1771-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4807130": {
+   "label": "Dutch Cape Colony",
+   "desc": "Dutch colony in Southern Africa, 1652–1795 and 1802–1806",
+   "enwiki": "Dutch Cape Colony",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1652-04-06"
+   ],
+   "end": [
+    "1795-08-07"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q6365496": {
+   "label": "Kantipur",
+   "desc": "kingdom in Medieval Nepal",
+   "enwiki": "Kingdom of Kantipur",
+   "classes": [],
+   "start": [
+    "1560-01-01"
+   ],
+   "end": [
+    "1826-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q10791211": {
+   "label": "Kingdom of Mrauk U",
+   "desc": "kingdom in Arakan, Myanmar (1429–1785)",
+   "enwiki": "Kingdom of Mrauk U",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1429-01-01"
+   ],
+   "end": [
+    "1785-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q17500081": {
+   "label": "Ganden Phodrang",
+   "desc": "last period of monarchic and theocratic Tibet",
+   "enwiki": "Ganden Phodrang",
+   "classes": [
+    "historical period",
+    "organization",
+    "theocracy"
+   ],
+   "start": [
+    "1642-01-01"
+   ],
+   "end": [
+    "1959-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q23039102": {
+   "label": "First Toungoo Empire",
+   "desc": "16th-century Southeast Asian kingdom",
+   "enwiki": "First Toungoo Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1510-10-26"
+   ],
+   "end": [
+    "1599-12-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28025": {
+   "label": "Ryukyu Kingdom",
+   "desc": "historical kingdom in parts of present-day Japan",
+   "enwiki": "Ryukyu Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1429-01-01"
+   ],
+   "end": [
+    "1879-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q83821": {
+   "label": "Bijapur Sultanate",
+   "desc": "sultanate in southern India (1490-1686); based in the city of Bijapur",
+   "enwiki": "Bijapur Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1686-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q204023": {
+   "label": "Sengoku period",
+   "desc": "period of Japanese history from 1467 to 1615",
+   "enwiki": "Sengoku period",
+   "classes": [
+    "historical period"
+   ],
+   "start": [
+    "1467-01-01"
+   ],
+   "end": [
+    "1590-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q377350": {
+   "label": "Iberian Union",
+   "desc": "union of Castile, Aragon and Portugal, 1580–1640",
+   "enwiki": "Iberian Union",
+   "classes": [
+    "dynastic union",
+    "historical country",
+    "historical period",
+    "personal union"
+   ],
+   "start": [
+    "1580-09-22"
+   ],
+   "end": [
+    "1640-12-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q400998": {
+   "label": "Ahmadnagar Sultanate",
+   "desc": "southern Indian kingdom (1490–1636)",
+   "enwiki": "Ahmadnagar Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1636-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q584435": {
+   "label": "Patani Kingdom",
+   "desc": "former Malay sultanate in what is now southern Thailand",
+   "enwiki": "Patani Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1516-01-01"
+   ],
+   "end": [
+    "1902-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q606377": {
+   "label": "Itza people",
+   "desc": "ethnic group",
+   "enwiki": "Itza people",
+   "classes": [
+    "ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q622783": {
+   "label": "Spanish Netherlands",
+   "desc": "parts of the Netherlands held by the Spanish crown (1581-1714)",
+   "enwiki": "Spanish Netherlands",
+   "classes": [
+    "personal union",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1581-01-01"
+   ],
+   "end": [
+    "1714-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q655621": {
+   "label": "Principality of Transylvania",
+   "desc": "semi-independent principality in Eastern Europe between 1570 and 1711",
+   "enwiki": "Principality of Transylvania (1570–1711)",
+   "classes": [
+    "historical country",
+    "principality",
+    "vassal and tributary state of the Ottoman Empire",
+    "vassal state"
+   ],
+   "start": [
+    "1111-01-01",
+    "1570-08-26"
+   ],
+   "end": [
+    "1711-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q669317": {
+   "label": "Bidar Sultanate",
+   "desc": "Deccan sultanate in India",
+   "enwiki": "Bidar Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1527-01-01"
+   ],
+   "end": [
+    "1619-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q841337": {
+   "label": "Japanese archipelago",
+   "desc": "East Asian archipelago in the North Pacific Ocean",
+   "enwiki": "Japanese archipelago",
+   "classes": [
+    "archipelago"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1057292": {
+   "label": "Don Cossacks",
+   "desc": "ethnic group that originated in Southern Russia",
+   "enwiki": "Don Cossacks",
+   "classes": [
+    "branch of service",
+    "cossack host",
+    "dependent territory",
+    "ethnic group",
+    "social group"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q1059707": {
+   "label": "Lanna",
+   "desc": "Indianized state centered in present-day Northern Thailand from the 13th to 18th centuries",
+   "enwiki": "Lanna Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1292-01-01"
+   ],
+   "end": [
+    "1775-01-15"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1148042": {
+   "label": "Qutb Shahi dynasty",
+   "desc": "Muslim royal dynasty, rulers of the Golconda Sultanate from 1518-1687",
+   "enwiki": "Qutb Shahi dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "1518-01-01"
+   ],
+   "end": [
+    "1687-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1188459": {
+   "label": "Yarkent Khanate",
+   "desc": "former khanate in Central Asia, ruled by descendants of Chagatai Khan",
+   "enwiki": "Yarkent Khanate",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1514-01-01"
+   ],
+   "end": [
+    "1679-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1191125": {
+   "label": "Moghulistan",
+   "desc": "Mongol breakaway khanate of the Chagatai Khanate",
+   "enwiki": "Moghulistan",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1347-01-01"
+   ],
+   "end": [
+    "1570-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1408641": {
+   "label": "Sultanate of Gowa",
+   "desc": "former kingdom in South Sulawesi, Indonesia",
+   "enwiki": "Sultanate of Gowa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1320-01-01"
+   ],
+   "end": [
+    "1911-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1588434": {
+   "label": "Thanjavur Nayak kingdom",
+   "desc": "Telugu kingdom and rulers of Thanjavur principality of Tamil Nadu in the 16th and 17th centuries",
+   "enwiki": "Thanjavur Nayak kingdom",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1532-01-01"
+   ],
+   "end": [
+    "1673-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1709007": {
+   "label": "Portuguese Ceylon",
+   "desc": "former Portuguese possession in Southern Asia",
+   "enwiki": "Portuguese Ceylon",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1505-01-01"
+   ],
+   "end": [
+    "1658-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1794352": {
+   "label": "Electorate of Trier",
+   "desc": "former archdiocese and state of the Holy Roman Empire (898–1801)",
+   "enwiki": "Electorate of Trier",
+   "classes": [
+    "Prince-Archbishopric",
+    "electoral principate",
+    "historical country",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "0898-01-01"
+   ],
+   "end": [
+    "1801-11-29"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2077648": {
+   "label": "Sultanate of Cirebon",
+   "desc": "15th century Sultanate in Java",
+   "enwiki": "Sultanate of Cirebon",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1447-01-01"
+   ],
+   "end": [
+    "1677-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3402317": {
+   "label": "Tumed",
+   "desc": "ethnic group",
+   "enwiki": "Tumed",
+   "classes": [
+    "isolated human group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q4526612": {
+   "label": "Sri Lanka",
+   "desc": "main island in the nation of Sri Lanka",
+   "enwiki": "Sri Lanka (island)",
+   "classes": [
+    "island"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q2288": {
+   "label": "Tver",
+   "desc": "town and administrative center of Tver region in western Russia",
+   "enwiki": "Tver",
+   "classes": [
+    "City of oblast significance",
+    "big city",
+    "city or town"
+   ],
+   "start": [
+    "1135-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q8959": {
+   "label": "Northern Yuan dynasty",
+   "desc": "former empire in East Asia",
+   "enwiki": "Northern Yuan",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "1368-01-31"
+   ],
+   "end": [
+    "1691-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q27260": {
+   "label": "Samma dynasty",
+   "desc": "former 15th century dynasty of Sindh in Pakistan",
+   "enwiki": "Samma dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1335-01-01"
+   ],
+   "end": [
+    "1520-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q42585": {
+   "label": "Kingdom of Bohemia",
+   "desc": "monarchy in Central Europe, predecessor of modern Czechia",
+   "enwiki": "Kingdom of Bohemia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1198-01-01"
+   ],
+   "end": [
+    "1918-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q48189": {
+   "label": "Teutonic Order",
+   "desc": "medieval military order founded c. 1190",
+   "enwiki": "Teutonic Order",
+   "classes": [
+    "hospitaller order",
+    "religious military order"
+   ],
+   "start": [
+    "1190-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q49683": {
+   "label": "Grand Duchy of Lithuania",
+   "desc": "Eastern European monarchical state that existed from 1236 to 1795",
+   "enwiki": "Grand Duchy of Lithuania",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1236-01-01"
+   ],
+   "end": [
+    "1795-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q55521": {
+   "label": "Chūzan",
+   "desc": "14th century kingdom",
+   "enwiki": "Chūzan",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1314-01-01"
+   ],
+   "end": [
+    "1429-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q55522": {
+   "label": "Nanzan",
+   "desc": "14th century kingdom",
+   "enwiki": "Nanzan",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1314-01-01"
+   ],
+   "end": [
+    "1429-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q55523": {
+   "label": "Hokuzan",
+   "desc": "14th century kingdom",
+   "enwiki": "Hokuzan",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1314-01-01"
+   ],
+   "end": [
+    "1416-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q71747": {
+   "label": "Duchy of Brittany",
+   "desc": "former European sovereign state 939–1547, then dukedom of the Kingdom of France",
+   "enwiki": "Duchy of Brittany",
+   "classes": [
+    "duchy",
+    "historical country"
+   ],
+   "start": [
+    "0939-01-01"
+   ],
+   "end": [
+    "1547-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q149846": {
+   "label": "County palatine of Cephalonia and Zakynthos",
+   "desc": "former country",
+   "enwiki": "County Palatine of Cephalonia and Zakynthos",
+   "classes": [
+    "County palatine",
+    "historical country"
+   ],
+   "start": [
+    "1185-01-01"
+   ],
+   "end": [
+    "1479-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q156020": {
+   "label": "State of the Teutonic Order",
+   "desc": "crusader state formed by the Teutonic Order during the 13th century Northern Crusades",
+   "enwiki": "State of the Teutonic Order",
+   "classes": [
+    "Crusader states",
+    "fiefdom",
+    "historical country"
+   ],
+   "start": [
+    "1230-01-01"
+   ],
+   "end": [
+    "1525-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q163268": {
+   "label": "Principality of Tver",
+   "desc": "Russian principality",
+   "enwiki": "Principality of Tver",
+   "classes": [
+    "historical country",
+    "principality"
+   ],
+   "start": [
+    "1247-01-01"
+   ],
+   "end": [
+    "1485-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q167134": {
+   "label": "Jaunpur Sultanate",
+   "desc": "sultanate",
+   "enwiki": "Jaunpur Sultanate",
+   "classes": [
+    "sultanate"
+   ],
+   "start": [
+    "1394-01-01",
+    "1399-01-01"
+   ],
+   "end": [
+    "1479-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q170770": {
+   "label": "Grand Principality of Moscow",
+   "desc": "Russian principality (1263–1547)",
+   "enwiki": "Grand Principality of Moscow",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1263-01-01"
+   ],
+   "end": [
+    "1547-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q171150": {
+   "label": "Kingdom of Hungary",
+   "desc": "Central European monarchy (1000–1946)",
+   "enwiki": "Kingdom of Hungary",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1000-01-01"
+   ],
+   "end": [
+    "1946-02-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q178913": {
+   "label": "Empire of Trebizond",
+   "desc": "Byzantine Greek state on Black Sea coast",
+   "enwiki": "Empire of Trebizond",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1204-01-01"
+   ],
+   "end": [
+    "1461-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q188586": {
+   "label": "Kingdom of Sicily",
+   "desc": "former state in southern Italy, 1130–1816",
+   "enwiki": "Kingdom of Sicily",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1130-01-01"
+   ],
+   "end": [
+    "1816-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q200262": {
+   "label": "Kingdom of Navarre",
+   "desc": "Basque medieval kingdom that occupied lands on either side of the western Pyrenees, alongside the Atlantic Ocean (1162–1512)",
+   "enwiki": "Kingdom of Navarre",
+   "classes": [
+    "historical country",
+    "realm",
+    "rump state"
+   ],
+   "start": [
+    "1162-01-01"
+   ],
+   "end": [
+    "1841-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q204920": {
+   "label": "Crown of Aragon",
+   "desc": "composite monarchy which existed between 1137–1715",
+   "enwiki": "Crown of Aragon",
+   "classes": [
+    "composite monarchy",
+    "historical country"
+   ],
+   "start": [
+    "1137-01-01"
+   ],
+   "end": [
+    "1715-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q213638": {
+   "label": "Kingdom of Cyprus",
+   "desc": "crusader kingdom on Cyprus (1192–1489)",
+   "enwiki": "Kingdom of Cyprus",
+   "classes": [
+    "Crusader states",
+    "historical country"
+   ],
+   "start": [
+    "1192-01-01"
+   ],
+   "end": [
+    "1489-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q217196": {
+   "label": "Crown of Castile",
+   "desc": "former country (1230-1715)",
+   "enwiki": "Crown of Castile",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1230-01-01"
+   ],
+   "end": [
+    "1715-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q238445": {
+   "label": "Emirate of Granada",
+   "desc": "historic Iberian state (1238–1492)",
+   "enwiki": "Emirate of Granada",
+   "classes": [
+    "Emirate",
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1238-01-01"
+   ],
+   "end": [
+    "1492-01-11"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q307697": {
+   "label": "Zayyanid Dynasty",
+   "desc": "Amazigh (Berber) dynasty that ruled Kingdom of Tlemcen",
+   "enwiki": "Zayyanid dynasty",
+   "classes": [
+    "dynasty",
+    "former or current state"
+   ],
+   "start": [
+    "1236-01-01"
+   ],
+   "end": [
+    "1556-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q317078": {
+   "label": "Pskov Republic",
+   "desc": "Russian city-state",
+   "enwiki": "Pskov Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1348-01-01"
+   ],
+   "end": [
+    "1510-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q374521": {
+   "label": "Bahmani Sultanate",
+   "desc": "former South Asian country in South India",
+   "enwiki": "Bahmani Kingdom",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1347-01-01"
+   ],
+   "end": [
+    "1527-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q487829": {
+   "label": "Chagatai Khanate",
+   "desc": "1226–1347 Turkicized Mongol khanate in Central Asia",
+   "enwiki": "Chagatai Khanate",
+   "classes": [
+    "historical country",
+    "horde",
+    "khanate"
+   ],
+   "start": [
+    "1225-01-01"
+   ],
+   "end": [
+    "1687-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q577867": {
+   "label": "Kingdom of Poland",
+   "desc": "Polish state from the coronation of the first King Bolesław I the Brave in 1025 to the union with Lithuania and the rule of the Jagiellon dynasty in 1385",
+   "enwiki": null,
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1025-04-24"
+   ],
+   "end": [
+    "1385-08-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q581741": {
+   "label": "Chimor",
+   "desc": "political grouping of the Chimú culture that ruled the northern coast of Peru beginning around 850 and ending around 1470",
+   "enwiki": "Chimor",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0850-01-01",
+    "0900-01-01"
+   ],
+   "end": [
+    "1470-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q582861": {
+   "label": "Marinid dynasty",
+   "desc": "Muslim Berber dynasty (1244–1465)",
+   "enwiki": "Marinid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1215-01-01"
+   ],
+   "end": [
+    "1465-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q752662": {
+   "label": "Hafsid dynasty",
+   "desc": "Sunni Muslim dynasty of Amazigh (Berber) descent",
+   "enwiki": "Hafsid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1229-01-01"
+   ],
+   "end": [
+    "1574-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q836894": {
+   "label": "Patriarchate of Aquileia",
+   "desc": "Catholic patriarchate in north-eastern Italy until 18th century",
+   "enwiki": "Patriarchate of Aquileia",
+   "classes": [
+    "patriarchate"
+   ],
+   "start": [
+    "0300-01-01"
+   ],
+   "end": [
+    "1751-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q844250": {
+   "label": "Lordship of Ireland",
+   "desc": "1171–1542 English-ruled territory in Ireland",
+   "enwiki": "Lordship of Ireland",
+   "classes": [
+    "client state",
+    "historical country"
+   ],
+   "start": [
+    "1171-01-01"
+   ],
+   "end": [
+    "1542-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q874954": {
+   "label": "Principality of Theodoro",
+   "desc": "former country on the Crimea Peninsula",
+   "enwiki": "Principality of Theodoro",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1360-01-01"
+   ],
+   "end": [
+    "1475-12-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1154406": {
+   "label": "Ashikaga shogunate",
+   "desc": "feudal military government of Japan (1336–1573)",
+   "enwiki": "Ashikaga shogunate",
+   "classes": [
+    "feudal monarchy",
+    "historical country",
+    "shogunate"
+   ],
+   "start": [
+    "1336-06-15"
+   ],
+   "end": [
+    "1573-09-04"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1241847": {
+   "label": "Judicate of Arborea",
+   "desc": "historical kingdom of Sardinia",
+   "enwiki": "Judicate of Arborea",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1420-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1311219": {
+   "label": "Jaffna kingdom",
+   "desc": "Tamil kingdom in present-day Sri Lanka (1215–1619)",
+   "enwiki": "Jaffna kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1215-01-01"
+   ],
+   "end": [
+    "1624-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1469742": {
+   "label": "Sunda Kingdom",
+   "desc": "former kingdom in Indonesia",
+   "enwiki": "Sunda Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0669-01-01"
+   ],
+   "end": [
+    "1579-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1572529": {
+   "label": "Hanthawaddy Kingdom",
+   "desc": "dominant Mon kingdom, founded as Ramaññadesa by King Wareru, that ruled lower Burma (Myanmar) from 1287 to 1539 and from 1550 to 1552",
+   "enwiki": "Hanthawaddy kingdom",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1287-01-01"
+   ],
+   "end": [
+    "1552-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1649871": {
+   "label": "Kingdom of Poland",
+   "desc": "Jagiellon kingdom of Poland, 1386-1569",
+   "enwiki": "Kingdom of Poland (1385–1569)",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1386-03-12"
+   ],
+   "end": [
+    "1569-07-11"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2132267": {
+   "label": "Rasulid dynasty",
+   "desc": "Yemeni Muslim dynasty",
+   "enwiki": "Rasulid dynasty",
+   "classes": [
+    "historical country",
+    "realm",
+    "sultanate"
+   ],
+   "start": [
+    "1229-01-01"
+   ],
+   "end": [
+    "1454-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2500952": {
+   "label": "Ava Kingdom",
+   "desc": "polity in upper Myanmar (1365–1555)",
+   "enwiki": "Kingdom of Ava",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1364-01-01"
+   ],
+   "end": [
+    "1555-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2670751": {
+   "label": "Margraviate of Moravia",
+   "desc": "historic state",
+   "enwiki": "Margraviate of Moravia",
+   "classes": [
+    "crown land of Austria",
+    "historical country",
+    "march",
+    "marquisate",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1182-01-01"
+   ],
+   "end": [
+    "1918-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4083686": {
+   "label": "Sultanate of Bengal",
+   "desc": "1352–1576 state in Bengal",
+   "enwiki": "Bengal Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1352-01-01"
+   ],
+   "end": [
+    "1576-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q17030701": {
+   "label": "Kingdom of Tlemcen",
+   "desc": "Zayyanid kingdom",
+   "enwiki": "Kingdom of Tlemcen",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1235-01-01"
+   ],
+   "end": [
+    "1556-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q123027565": {
+   "label": "Kashmir Sultanate",
+   "desc": "1320–1589 Islamic state in Kashmir",
+   "enwiki": "Kashmir Sultanate",
+   "classes": [
+    "country",
+    "historical country"
+   ],
+   "start": [
+    "1320-01-01"
+   ],
+   "end": [
+    "1589-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5790": {
+   "label": "Seuna Dynasty",
+   "desc": "Indian dynasty (c. 1187–1317)",
+   "enwiki": "Seuna dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1173-01-01"
+   ],
+   "end": [
+    "1317-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157727": {
+   "label": "Ifat Sultanate",
+   "desc": "1275–1415 Muslim state in the Horn of Africa",
+   "enwiki": "Sultanate of Ifat",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1285-01-01"
+   ],
+   "end": [
+    "1415-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q178084": {
+   "label": "Ilkhanate",
+   "desc": "breakaway khanate of the Mongol Empire ruler of Iran (1256–1335)",
+   "enwiki": "Ilkhanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1256-01-01"
+   ],
+   "end": [
+    "1335-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q250515": {
+   "label": "Eastern Ganga dynasty",
+   "desc": "Indian dynasty that ruled Kalinga (1078–1434)",
+   "enwiki": "Eastern Ganga dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1078-01-01"
+   ],
+   "end": [
+    "1434-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q335088": {
+   "label": "Armenian Kingdom of Cilicia",
+   "desc": "Armenian Middle Ages state (1080–1375)",
+   "enwiki": "Armenian Kingdom of Cilicia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1080-01-01"
+   ],
+   "end": [
+    "1375-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q466581": {
+   "label": "Hoysala Empire",
+   "desc": "prominent empire that ruled most of the what is now Karnataka, India between the 10th and the 14th centuries",
+   "enwiki": "Hoysala Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1026-01-01"
+   ],
+   "end": [
+    "1343-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q836676": {
+   "label": "Kingdom of Majorca",
+   "desc": "constitutional monarchy which existed between 1229–1715",
+   "enwiki": "Kingdom of Majorca",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1229-01-01"
+   ],
+   "end": [
+    "1715-07-11"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q863279": {
+   "label": "Sukhothai Kingdom",
+   "desc": "early kingdom in the area around the city Sukhothai, in north central Thailand",
+   "enwiki": "Sukhothai Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1238-01-01"
+   ],
+   "end": [
+    "1438-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2086556": {
+   "label": "Kakatiya dynasty",
+   "desc": "12th–14th century Indian dynasty",
+   "enwiki": "Kakatiya dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1163-01-01"
+   ],
+   "end": [
+    "1323-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3446205": {
+   "label": "Myinsaing Kingdom",
+   "desc": "kingdom that ruled central Burma (Myanmar) from 1297 to 1313",
+   "enwiki": "Myinsaing Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1297-01-01"
+   ],
+   "end": [
+    "1313-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5066": {
+   "label": "Jin dynasty",
+   "desc": "Jurchen dynasty that ruled in northern China 1115–1234 and its eponymous empire",
+   "enwiki": "Jin dynasty (1115–1234)",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "1115-01-01"
+   ],
+   "end": [
+    "1234-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7427": {
+   "label": "Western Xia",
+   "desc": "kingdom or empire in ancient China (1038–1227)",
+   "enwiki": "Western Xia",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "1038-01-01"
+   ],
+   "end": [
+    "1227-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q26472": {
+   "label": "Dali Kingdom",
+   "desc": "former kingdom, situated roughly in modern Yunnan province, China, from 937 to 1254",
+   "enwiki": "Dali Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0937-01-01"
+   ],
+   "end": [
+    "1253-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q55502": {
+   "label": "Kingdom of Jerusalem",
+   "desc": "medieval Christian kingdom in the Middle East",
+   "enwiki": "Kingdom of Jerusalem",
+   "classes": [
+    "Crusader states",
+    "historical country"
+   ],
+   "start": [
+    "1099-07-21"
+   ],
+   "end": [
+    "1291-05-25"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q62389": {
+   "label": "Icelandic Commonwealth",
+   "desc": "predecessor state of Iceland",
+   "enwiki": "Icelandic Commonwealth",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0930-01-01"
+   ],
+   "end": [
+    "1262-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q75613": {
+   "label": "Almoravid dynasty",
+   "desc": "Berber dynasty that once ruled over Al-Andalus and Maghreb",
+   "enwiki": "Almoravid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1040-01-01"
+   ],
+   "end": [
+    "1147-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157070": {
+   "label": "County of Flanders",
+   "desc": "county and historic territory in the Low Countries",
+   "enwiki": "County of Flanders",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "0866-01-01"
+   ],
+   "end": [
+    "1797-10-17"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q175276": {
+   "label": "Kingdom of Leon",
+   "desc": "independent medieval kingdom in the northwest of the Iberian Peninsula (910–1230), capital León",
+   "enwiki": "Kingdom of León",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0910-01-01"
+   ],
+   "end": [
+    "1833-11-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q179293": {
+   "label": "Kingdom of Castile",
+   "desc": "European sovereign state (1065–1230)",
+   "enwiki": "Kingdom of Castile",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1065-01-01"
+   ],
+   "end": [
+    "1833-11-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q180114": {
+   "label": "Ayyubid dynasty",
+   "desc": "Islamic dynasty from 1171 to 1341",
+   "enwiki": "Ayyubid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1171-01-01"
+   ],
+   "end": [
+    "1341-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q199443": {
+   "label": "Ghurid dynasty",
+   "desc": "late 8th-century–1215 Iranian dynasty from Ghor, modern Afghanistan",
+   "enwiki": "Ghurid dynasty",
+   "classes": [
+    "Ghurid Empire",
+    "dynasty"
+   ],
+   "start": [
+    "1011-01-01"
+   ],
+   "end": [
+    "1215-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q199688": {
+   "label": "Almohad Caliphate",
+   "desc": "1121–1269 Berber empire in North Africa and Iberia",
+   "enwiki": "Almohad Caliphate",
+   "classes": [
+    "caliphate",
+    "historical country"
+   ],
+   "start": [
+    "1121-01-01"
+   ],
+   "end": [
+    "1269-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q202266": {
+   "label": "Margaret I of Denmark",
+   "desc": "Queen of Denmark, Norway, and Sweden",
+   "enwiki": "Margaret I of Denmark",
+   "classes": [
+    "human"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q235030": {
+   "label": "Principality of Antioch",
+   "desc": "Crusader state formed by Bohemond of Taranto",
+   "enwiki": "Principality of Antioch",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1098-01-01"
+   ],
+   "end": [
+    "1268-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q255931": {
+   "label": "Haripuñjaya",
+   "desc": "Mon kingdom in the north of present day Thailand, in the centuries before the Thais moved into the area",
+   "enwiki": "Haripuñjaya",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0661-01-01"
+   ],
+   "end": [
+    "1292-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q272033": {
+   "label": "County of Tripoli",
+   "desc": "last of the Crusader states",
+   "enwiki": "County of Tripoli",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "1102-01-01"
+   ],
+   "end": [
+    "1289-05-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q420759": {
+   "label": "Second Bulgarian Empire",
+   "desc": "medieval Bulgarian state (1185–1396)",
+   "enwiki": "Second Bulgarian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1185-01-01"
+   ],
+   "end": [
+    "1396-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q459188": {
+   "label": "Kingdom of the Isles",
+   "desc": "comprised the Hebrides, the islands of the Firth of Clyde and the Isle of Man from the 9th to the 13th centuries AD",
+   "enwiki": "Kingdom of the Isles",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0900-01-01"
+   ],
+   "end": [
+    "1266-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q486918": {
+   "label": "Anushtegin dynasty",
+   "desc": "dynasty",
+   "enwiki": "Anushtegin dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1231-01-01",
+    "1260-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q538677": {
+   "label": "Angevin Empire",
+   "desc": "former collection of states in north-western Europe during the High Middle Ages",
+   "enwiki": "Angevin Empire",
+   "classes": [
+    "kingdom",
+    "personal union",
+    "retrospective label"
+   ],
+   "start": [
+    "1154-01-01"
+   ],
+   "end": [
+    "1242-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q546266": {
+   "label": "County of Champagne",
+   "desc": "countship",
+   "enwiki": "County of Champagne",
+   "classes": [
+    "comté (France)",
+    "historical country"
+   ],
+   "start": [
+    "0967-01-01"
+   ],
+   "end": [
+    "1314-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q638064": {
+   "label": "Shirvan",
+   "desc": "historical region in Azerbaijan",
+   "enwiki": "Shirvan",
+   "classes": [
+    "historical country",
+    "historical region"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q756895": {
+   "label": "Kediri",
+   "desc": "former country",
+   "enwiki": "Kediri kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1045-01-01"
+   ],
+   "end": [
+    "1221-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q862304": {
+   "label": "Qara Khitai",
+   "desc": "former country in Central Asia",
+   "enwiki": "Qara Khitai",
+   "classes": [
+    "historical Chinese state",
+    "khanate"
+   ],
+   "start": [
+    "1124-01-01"
+   ],
+   "end": [
+    "1218-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q975405": {
+   "label": "Sultanate of Rum",
+   "desc": "former sultanate in Anatolia",
+   "enwiki": "Sultanate of Rum",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1307-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1311990": {
+   "label": "Grand Principality of Serbia",
+   "desc": "Medieval principality in Southeastern Europe",
+   "enwiki": "Grand Principality of Serbia",
+   "classes": [
+    "principality"
+   ],
+   "start": [
+    "1084-01-01"
+   ],
+   "end": [
+    "1217-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1334322": {
+   "label": "County of Toulouse",
+   "desc": "countship",
+   "enwiki": "County of Toulouse",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0778-01-01"
+   ],
+   "end": [
+    "1271-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1431527": {
+   "label": "County of Boulogne",
+   "desc": "countship",
+   "enwiki": "County of Boulogne",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0896-01-01"
+   ],
+   "end": [
+    "1501-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1761381": {
+   "label": "Giudicato of Logudoro",
+   "desc": "historical state of Sardinia",
+   "enwiki": "Judicate of Logudoro",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country",
+    "judicial district"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1259-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1991742": {
+   "label": "Kingdom of Alba",
+   "desc": "medieval kingdom in Scotland",
+   "enwiki": "Kingdom of Alba",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0900-01-01"
+   ],
+   "end": [
+    "1286-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2039087": {
+   "label": "Chandelas of Jejakabhukti",
+   "desc": "mediaeval Indian dynasty",
+   "enwiki": "Chandela Empire",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0831-01-01"
+   ],
+   "end": [
+    "1311-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2070440": {
+   "label": "County of Nevers",
+   "desc": "County of Burgundy, France",
+   "enwiki": "County of Nevers",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0801-01-01"
+   ],
+   "end": [
+    "1789-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2196956": {
+   "label": "Kingdom of Norway",
+   "desc": "former Kingdom from 872 to 1397",
+   "enwiki": "Kingdom of Norway (872–1397)",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0872-01-01"
+   ],
+   "end": [
+    "1397-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2272880": {
+   "label": "Takrur",
+   "desc": "historical state in West Africa",
+   "enwiki": "Takrur",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "1285-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2428714": {
+   "label": "Sena dynasty",
+   "desc": "sena Empire",
+   "enwiki": "Sena dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q2723760": {
+   "label": "Giudicato of Gallura",
+   "desc": "medieval kingdom in Sardinia",
+   "enwiki": "Judicate of Gallura",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1296-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2895891": {
+   "label": "Banu Ghaniya",
+   "desc": "Sanhaja Amazigh (Berber) dynasty",
+   "enwiki": "Banu Ghaniya",
+   "classes": [
+    "dynasty",
+    "family branch"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q3167772": {
+   "label": "Kingdom of Polonnaruwa",
+   "desc": "sinhalese kingdom in present-day Sri Lanka (1055-1232)",
+   "enwiki": "Kingdom of Polonnaruwa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1017-01-01"
+   ],
+   "end": [
+    "1236-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3627069": {
+   "label": "Banate of Bosnia",
+   "desc": "Bosnian de-facto independent feudal state during Middle Ages",
+   "enwiki": "Banate of Bosnia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1136-01-01"
+   ],
+   "end": [
+    "1377-11-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7135130": {
+   "label": "Paramara dynasty",
+   "desc": "10th-14th century dynasty of Malwa in central India",
+   "enwiki": "Paramara dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [
+    "1305-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q17526620": {
+   "label": "Kingdom of Shirvan",
+   "desc": "historical country in the southeastern Caucasus",
+   "enwiki": "Shirvanshahs",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0861-01-01"
+   ],
+   "end": [
+    "1538-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q18211496": {
+   "label": "Chaulukya dynasty",
+   "desc": "Indian dynasty that ruled Gujarat from c. 940 to 1244",
+   "enwiki": "Chaulukya dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0940-01-01"
+   ],
+   "end": [
+    "1244-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q19336869": {
+   "label": "County of Blois",
+   "desc": "historical province in the Kingdom of France",
+   "enwiki": "County of Blois",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [
+    "1660-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q63134381": {
+   "label": "Khwarazmian Empire",
+   "desc": "former empire in Central Asia",
+   "enwiki": "Khwarazmian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1231-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4958": {
+   "label": "Liao dynasty",
+   "desc": "Khitan imperial dynasty in East Asia (916-1125), controlling northern and northeastern China, Mongolia, Russian Far East and North Korea",
+   "enwiki": "Liao dynasty",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "0916-01-01"
+   ],
+   "end": [
+    "1125-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q33061": {
+   "label": "Taifa of Zaragoza",
+   "desc": "Iberic emirate 1018–1110",
+   "enwiki": "Taifa of Zaragoza",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1018-01-01"
+   ],
+   "end": [
+    "1110-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q199442": {
+   "label": "Kingdom of Aragon",
+   "desc": "medieval and early modern state in the Iberian Peninsula (1035-1707)",
+   "enwiki": "Kingdom of Aragon",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1035-01-01"
+   ],
+   "end": [
+    "1707-06-29"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q200485": {
+   "label": "Norman conquest of England",
+   "desc": "1066 invasion and conquest of England by Normans",
+   "enwiki": "Norman Conquest",
+   "classes": [
+    "conquest"
+   ],
+   "start": [
+    "1066-10-04"
+   ],
+   "end": [
+    "1075-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q232806": {
+   "label": "County of Edessa",
+   "desc": "crusader state in the 12th century",
+   "enwiki": "County of Edessa",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "1098-01-01"
+   ],
+   "end": [
+    "1150-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q668412": {
+   "label": "Pala Empire",
+   "desc": "kingdom In North India",
+   "enwiki": "Pala Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0750-01-01"
+   ],
+   "end": [
+    "1174-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q846670": {
+   "label": "Danishmendid dynasty",
+   "desc": "dynasty",
+   "enwiki": "Danishmendids",
+   "classes": [
+    "Anatolian beyliks",
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1071-01-01"
+   ],
+   "end": [
+    "1178-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2060937": {
+   "label": "Taifa of Albarracín",
+   "desc": "Iberian kingdom",
+   "enwiki": "Taifa of Albarracín",
+   "classes": [
+    "historical country",
+    "taifa"
+   ],
+   "start": [
+    "1012-01-01"
+   ],
+   "end": [
+    "1104-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2297073": {
+   "label": "Giudicato of Cagliari",
+   "desc": "medieval kingdom in Sardinia",
+   "enwiki": "Judicate of Cagliari",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country"
+   ],
+   "start": [
+    "1000-01-01"
+   ],
+   "end": [
+    "1258-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q14624218": {
+   "label": "Western Chalukya Empire",
+   "desc": "empire which ruled most of the western Deccan, South India, between the 10th and 12th centuries",
+   "enwiki": "Western Chalukya Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0973-01-01"
+   ],
+   "end": [
+    "1189-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q15714699": {
+   "label": "Lordship of Valencia",
+   "desc": "(1094-1102)",
+   "enwiki": "Lordship of Valencia",
+   "classes": [
+    "historical country",
+    "lordship"
+   ],
+   "start": [
+    "1094-01-01"
+   ],
+   "end": [
+    "1102-01-01"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }

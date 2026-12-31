@@ -1,0 +1,74 @@
+[
+ {
+  "k": "past-states",
+  "f": "Southern Song",
+  "l": [
+   "Dai Viet"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Holy Roman Empire",
+  "l": [
+   "France",
+   "Genoa",
+   "Papal States",
+   "Pisa",
+   "Venice"
+  ],
+  "r": [
+   "Genoa",
+   "Papal States",
+   "Pisa",
+   "Venice"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Kingdom of Dali",
+  "l": [
+   "Dai Viet",
+   "Southern Song"
+  ],
+  "r": [
+   "Dai Viet",
+   "Northern Song dynasty"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Northern Song dynasty",
+  "r": [
+   "Dai Viet"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Liao dynasty",
+  "r": [
+   "Goryeo",
+   "Northern Song dynasty",
+   "Western Xia"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Pala dynasty",
+  "r": []
+ },
+ {
+  "k": "past-states",
+  "f": "County of Edessa",
+  "r": [
+   "Byzantine Empire",
+   "Seljuk Empire"
+  ]
+ },
+ {
+  "k": "past-states",
+  "f": "Western Chalukyas",
+  "r": [
+   "Chola dynasty"
+  ]
+ }
+]

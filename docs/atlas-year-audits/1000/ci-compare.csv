@@ -1,0 +1,1104 @@
+run,assertion_key,seen_main,seen_previous_main
+52645793634-1,...and every measurement-looking bracket is one the engine RECOGNISES,True,True
+52645793634-1,...and no ink is laid,True,True
+52645793634-1,...and so does the pane's button,False,True
+52645793634-1,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True
+52645793634-1,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True
+52645793634-1,...titled Collections,True,True
+52645793634-1,...where the reader is and when they were last there,False,True
+52645793634-1,...with a Collections <title>,True,True
+52645793634-1,...with no imperial bracket left behind,True,True
+52645793634-1,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",True,True
+52645793634-1,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",True,True
+52645793634-1,"1. Clear puts the light out (the grey again, ±3)",True,True
+52645793634-1,1. a tap on another country lights it and the first goes out (only the picked region is lit),True,True
+52645793634-1,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",True,True
+52645793634-1,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",True,True
+52645793634-1,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",True,True
+52645793634-1,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),True,True
+52645793634-1,"2. Clear puts the state's light out (the grey again, ±2)",True,True
+52645793634-1,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",True,True
+52645793634-1,24 km/px: 41 of 42 capitals in their own country,False,True
+52645793634-1,"ArrowRight steps on (216 BCE, step 2 of 8)",True,True
+52645793634-1,"Card: ...but the collection's home city is always on the map, as a square",True,True
+52645793634-1,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms,False,True
+52645793634-1,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",True,True
+52645793634-1,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52645793634-1,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52645793634-1,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",True,True
+52645793634-1,[390px] ...at the TOP right,True,True
+52645793634-1,[390px] Home carries the editor button,True,True
+52645793634-1,[390px] the review title is on one line,True,True
+52645793634-1,[home] a Who is this? tile,True,True
+52645793634-1,"[phone] On your desk: the text last read, and when",False,True
+52645793634-1,"[tablet] On your desk: the text last read, and when",False,True
+52645793634-1,[wy] …and the answer is a readable year,True,True
+52645793634-1,a double click opens a text,False,True
+52645793634-1,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,True,True
+52645793634-1,a point with two states under it,True,True
+52645793634-1,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),True,True
+52645793634-1,"first account: home shows the ordinary review banner, not the first-run hero",True,True
+52645793634-1,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",True,True
+52645793634-1,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52645793634-1,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52645793634-1,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",True,True
+52645793634-1,"gr-1000 has its table, Who was cursed, and why?",True,True
+52645793634-1,"gr-231 has Sparta's rise and fall, the League first and Alaric last",True,True
+52645793634-1,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",True,True
+52645793634-1,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",True,True
+52645793634-1,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",True,True
+52645793634-1,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",True,True
+52645793634-1,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",True,True
+52645793634-1,gr-403's data section is four rows and its date is no day,True,True
+52645793634-1,gr-422's data section is four rows and its date is no day (the days are disputed),True,True
+52645793634-1,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",True,True
+52645793634-1,"gr-440's data section is birth, Thurii, still writing and death",True,True
+52645793634-1,"gr-495 has its history as a table, the older temple first and the restorations last",True,True
+52645793634-1,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",True,True
+52645793634-1,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",True,True
+52645793634-1,gr-587's data section holds the prose's three dates,True,True
+52645793634-1,gr-595's data section gives the birth as c. 497 BCE,True,True
+52645793634-1,"gr-600 has his life and dated plays, from his birth to the Bacchae",True,True
+52645793634-1,"gr-607 has his plays year by year, 427 to 388 BCE",True,True
+52645793634-1,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,True,True
+52645793634-1,"gr-627 has his life, from his birth to his death",True,True
+52645793634-1,"gr-677 has his life, from his birth to his death",True,True
+52645793634-1,"gr-682 has his life, from Stagira to Chalcis",True,True
+52645793634-1,"gr-692 has his life and speeches, from 384 to 322 BCE",True,True
+52645793634-1,"gr-701 has his reign year by year, from 356 to 323 BCE",True,True
+52645793634-1,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",True,True
+52645793634-1,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",True,True
+52645793634-1,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",True,True
+52645793634-1,"gr-876 has her life, the birth first and her death last",True,True
+52645793634-1,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True
+52645793634-1,lines on a GitHub runner (one suite varies by 30-70 % from runner to runner),True,True
+52645793634-1,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,True,True
+52645793634-1,night: the river names' own colour is unchanged (#7eb6e4),True,True
+52645793634-1,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",True,True
+52645793634-1,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",True,True
+52645793634-1,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",True,True
+52645793634-1,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",True,True
+52645793634-1,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",True,True
+52645793634-1,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",True,True
+52645793634-1,"rm-073 has the citizen counts, tradition to 74 CE",True,True
+52645793634-1,rm-083 has the patrician order from Romulus to Claudius,True,True
+52645793634-1,"rm-084 has the quarrel of the orders, 494 to 27 BCE",True,True
+52645793634-1,"rm-088 has the Forum through the ages, landfill to 1803",True,True
+52645793634-1,rm-092 has the consulship from 509 BCE to late antiquity,True,True
+52645793634-1,rm-103 has the tribunate from the secession to Augustus,True,True
+52645793634-1,"rm-108 has his life as tradition tells it, birth to the second dictatorship",True,True
+52645793634-1,rm-109 has the dictatorship from 501 to 44 BCE,True,True
+52645793634-1,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",True,True
+52645793634-1,"rm-138 has the road stage by stage, 312 BCE to Procopius",True,True
+52645793634-1,rm-164 has his life from birth to Argos,True,True
+52645793634-1,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",True,True
+52645793634-1,"rm-181's data section gives the destruction, 146 BCE",True,True
+52645793634-1,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",True,True
+52645793634-1,rm-182 shades Carthage on the borders of 264 BCE,True,True
+52645793634-1,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",True,True
+52645793634-1,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",True,True
+52645793634-1,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",True,True
+52645793634-1,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",True,True
+52645793634-1,"rm-224's data section and background agree on his birth, Zama and death",True,True
+52645793634-1,rm-224's life table runs from his birth at Rome to his death at Liternum,True,True
+52645793634-1,"rm-271 sets out what Rome took from the Greeks, field by field",True,True
+52645793634-1,rm-273's life table opens with Cato's birth and runs to his death,True,True
+52645793634-1,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",True,True
+52645793634-1,rm-281's life table opens with Tiberius's birth and ends with his killing,True,True
+52645793634-1,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,True,True
+52645793634-1,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),True,True
+52645793634-1,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,True,True
+52645793634-1,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,True,True
+52645793634-1,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",True,True
+52645793634-1,rm-326's life table opens with Crassus's birth and ends at Carrhae,True,True
+52645793634-1,"rm-336 has a new man's career, the quaestorship first and his death last",True,True
+52645793634-1,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,True,True
+52645793634-1,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,True,True
+52645793634-1,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",True,True
+52645793634-1,rm-344 sets out the course of the alliance from 60 to 53 BCE,True,True
+52645793634-1,rm-348 sets out landmarks of the violence from 133 to 52 BCE,True,True
+52645793634-1,"rm-350 has the war year by year, 58 to 51 BCE",True,True
+52645793634-1,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",True,True
+52645793634-1,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",True,True
+52645793634-1,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",True,True
+52645793634-1,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",True,True
+52645793634-1,rm-370 sets out Brutus's life from his birth to Philippi,True,True
+52645793634-1,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",True,True
+52645793634-1,rm-374 sets out the course of the triumvirate,True,True
+52645793634-1,rm-382 sets out Agrippa's life from his birth to his death,True,True
+52645793634-1,"rm-383 has Antony's career, Gaul to his death at Alexandria",True,True
+52645793634-1,"rm-383's data section is birth, triumvir, Actium and death, four rows",True,True
+52645793634-1,"rm-384's data section is birth, reign, Met Antony and death, four rows",True,True
+52645793634-1,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",True,True
+52645793634-1,rm-399 sets out the landmarks of the guard,True,True
+52645793634-1,rm-417 sets out Tiberius's life from his birth to Misenum,True,True
+52645793634-1,rm-421 sets out Arminius's career,True,True
+52645793634-1,"rm-427 has four years in power, 37 to 41 CE",True,True
+52645793634-1,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,True,True
+52645793634-1,rm-430's data section has Britain 43 CE and four rows,True,True
+52645793634-1,"rm-439 has fourteen years, 54 to 68 CE",True,True
+52645793634-1,"rm-439's data section is birth, the name he was born with, accession, the fire and death",True,True
+52645793634-1,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",True,True
+52645793634-1,"rm-446's data section gives the outbreak, 19 July 64 CE",True,True
+52645793634-1,rm-451 sets out the course of the war,True,True
+52645793634-1,rm-465 sets out Vespasian's life from his birth to his death near Reate,True,True
+52645793634-1,rm-471 sets out Titus's life from his birth to his death,True,True
+52645793634-1,rm-472 sets out Masada through time,True,True
+52645793634-1,"rm-474's data section is the victory, the building, the rebuilding and the size",True,True
+52645793634-1,"rm-475's data section gives begun, dedicated, size and seating",True,True
+52645793634-1,"rm-478's data section gives the colony, the burial, the excavation and the population",True,True
+52645793634-1,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",True,True
+52645793634-1,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",True,True
+52645793634-1,rm-508 sets out the Pantheon through time,True,True
+52645793634-1,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",True,True
+52645793634-1,rm-525 shows the realm in 143 CE,True,True
+52645793634-1,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",True,True
+52645793634-1,rm-619 lists six bishops of Rome from Linus to Gelasius,True,True
+52645793634-1,"rm-621 has Rome's falls one by one, Britain to the western empire",True,True
+52645793634-1,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",True,True
+52645793634-1,"rm-630 has Attila's career, joint rule first and the death last",True,True
+52645793634-1,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",True,True
+52645793634-1,rm-637 shows the realm in 395 CE,True,True
+52645793634-1,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",True,True
+52645793634-1,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",True,True
+52645793634-1,rm-670 sets out towers at four sieges,True,True
+52645793634-1,rm-697 counts the senators from Romulus to Augustus,True,True
+52645793634-1,"rm-716 has who had which rights, citizens to peregrines",True,True
+52645793634-1,rm-757 follows Britain and Rome in eight steps,True,True
+52645793634-1,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",True,True
+52645793634-1,rm-770 lists who governed Judaea in seven rows,True,True
+52645793634-1,rm-901 lists the Vestals who were put on trial,True,True
+52645793634-1,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",True,True
+52645793634-1,rm-905 lists five of Juno's titles,True,True
+52645793634-1,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",True,True
+52645793634-1,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",True,True
+52645793634-1,rm-910 tells the temple's story in seven rows,True,True
+52645793634-1,rm-949 tells Virgil's life from his birth,True,True
+52645793634-1,rm-959 tells Seneca's life from his birth,True,True
+52645793634-1,rows left uncited stay at or under the ceiling,True,True
+52645793634-1,"test-a11y (47s, exit 1)",False,True
+52645793634-1,"test-account-switch (134s, exit 1)",False,True
+52645793634-1,"test-atlas-dark-labels (19s, exit 1)",False,True
+52645793634-1,"test-atlas-embed (128s, exit 1)",True,True
+52645793634-1,"test-atlas-mark-outline (48s, exit 1)",False,True
+52645793634-1,"test-atlas-popups (543s, exit 1)",False,True
+52645793634-1,"test-atlas-relief (68s, exit 1)",False,True
+52645793634-1,"test-atlas-render (180s, exit 1)",False,True
+52645793634-1,"test-atlas-rivers (30s, exit 1)",True,True
+52645793634-1,"test-atlas-study (42s, exit 1)",True,True
+52645793634-1,"test-atlas-undiscovered (182s, exit 1)",False,True
+52645793634-1,"test-atlas-windows (474s, exit 1)",False,True
+52645793634-1,"test-card-locator (96s, exit 1)",False,True
+52645793634-1,"test-findit-pick (363s, exit 1)",False,True
+52645793634-1,"test-greece-card-extras (482s, exit 1)",False,True
+52645793634-1,"test-land-changes (48s, exit 1)",False,True
+52645793634-1,"test-layout (94s, exit 1)",True,True
+52645793634-1,"test-library (151s, exit 1)",False,True
+52645793634-1,"test-library-room (52s, exit 1)",False,True
+52645793634-1,"test-library-sort (22s, exit 1)",True,True
+52645793634-1,"test-media-source (62s, exit 1)",True,True
+52645793634-1,"test-minigames (117s, exit 1)",False,True
+52645793634-1,"test-past-states (39s, exit 1)",False,True
+52645793634-1,"test-review-decks (245s, exit 1)",False,True
+52645793634-1,"test-rome-card-extras (547s, exit 1)",False,True
+52645793634-1,"test-units (19s, exit 1)",True,True
+52645793634-1,"test-whiteboard (27s, exit 1)",True,True
+52645793634-1,"test-whoisthis (13s, exit 1)",False,True
+52645793634-1,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True
+52645793634-1,"the eager path is ${gz} KB gzipped, past the ${EAGER_GZ_MAX_KB} KB ceiling""",True,True
+52645793634-1,"the flag is only ever written as true, never as a note or a falsy leftover",True,True
+52645793634-1,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",True,True
+52645793634-1,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",True,True
+52645793634-1,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52645793634-1,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52645793634-1,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",True,True
+52645793634-1,the new rule (6 of 1150 = 0.52 %),True,True
+52645793634-1,the next button steps on,True,True
+52645793634-1,the question on the card names the year,True,True
+52645793634-1,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",True,True
+52645793634-1,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",True,True
+52645793634-1,"with High contrast on, every text colour clears its WCAG ratio",True,True
+52645793634-1,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",True,True
+52645793634-1,"…with Caesarion born in 47 BCE, probably in summer",True,True
+52645793634-1,…with Chrysippus head from around 230 to 206 BCE,True,True
+52645793634-1,"…with Kylon in the 7th century BCE, never c. 632",True,True
+52645793634-1,…with Nestor's Cup c. 750 – 700 BCE and linked,True,True
+52645793634-1,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,True,True
+52645793634-1,…with the Garden bought in 307/306 BCE,True,True
+52645793634-1,"…with the years 813, 753, 751, 750, 747 and 728 BCE",True,True
+52649045566-1,...and every measurement-looking bracket is one the engine RECOGNISES,True,True
+52649045566-1,...and no ink is laid,True,True
+52649045566-1,"...and one button back into it, naming the place",False,False
+52649045566-1,"...how often it has been opened, where the database says",False,False
+52649045566-1,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True
+52649045566-1,...shelved by tradition and form,False,False
+52649045566-1,"...the pane sets the text out: written, translator, length, original, where it is shelved",False,False
+52649045566-1,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True
+52649045566-1,...titled Collections,True,True
+52649045566-1,...where the reader is and when they were last there,False,True
+52649045566-1,...with a Collections <title>,True,True
+52649045566-1,...with no imperial bracket left behind,True,True
+52649045566-1,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",True,True
+52649045566-1,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",True,True
+52649045566-1,"1. Clear puts the light out (the grey again, ±3)",True,True
+52649045566-1,1. a tap on another country lights it and the first goes out (only the picked region is lit),True,True
+52649045566-1,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",True,True
+52649045566-1,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",True,True
+52649045566-1,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",True,True
+52649045566-1,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),True,True
+52649045566-1,"2. Clear puts the state's light out (the grey again, ±2)",True,True
+52649045566-1,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",True,True
+52649045566-1,"ArrowRight steps on (216 BCE, step 2 of 8)",True,True
+52649045566-1,"Card: ...but the collection's home city is always on the map, as a square",True,True
+52649045566-1,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms,False,True
+52649045566-1,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",True,True
+52649045566-1,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52649045566-1,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52649045566-1,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",True,True
+52649045566-1,[390px] ...at the TOP right,True,True
+52649045566-1,[390px] Home carries the editor button,True,True
+52649045566-1,[390px] the review title is on one line,True,True
+52649045566-1,[home] a Who is this? tile,True,True
+52649045566-1,[wy] …and the answer is a readable year,True,True
+52649045566-1,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,True,True
+52649045566-1,a point with two states under it,True,True
+52649045566-1,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),True,True
+52649045566-1,"first account: home shows the ordinary review banner, not the first-run hero",True,True
+52649045566-1,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",True,True
+52649045566-1,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52649045566-1,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52649045566-1,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",True,True
+52649045566-1,"gr-1000 has its table, Who was cursed, and why?",True,True
+52649045566-1,"gr-231 has Sparta's rise and fall, the League first and Alaric last",True,True
+52649045566-1,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",True,True
+52649045566-1,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",True,True
+52649045566-1,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",True,True
+52649045566-1,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",True,True
+52649045566-1,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",True,True
+52649045566-1,gr-403's data section is four rows and its date is no day,True,True
+52649045566-1,gr-422's data section is four rows and its date is no day (the days are disputed),True,True
+52649045566-1,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",True,True
+52649045566-1,"gr-440's data section is birth, Thurii, still writing and death",True,True
+52649045566-1,"gr-495 has its history as a table, the older temple first and the restorations last",True,True
+52649045566-1,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",True,True
+52649045566-1,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",True,True
+52649045566-1,gr-587's data section holds the prose's three dates,True,True
+52649045566-1,gr-595's data section gives the birth as c. 497 BCE,True,True
+52649045566-1,"gr-600 has his life and dated plays, from his birth to the Bacchae",True,True
+52649045566-1,"gr-607 has his plays year by year, 427 to 388 BCE",True,True
+52649045566-1,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,True,True
+52649045566-1,"gr-627 has his life, from his birth to his death",True,True
+52649045566-1,"gr-677 has his life, from his birth to his death",True,True
+52649045566-1,"gr-682 has his life, from Stagira to Chalcis",True,True
+52649045566-1,"gr-692 has his life and speeches, from 384 to 322 BCE",True,True
+52649045566-1,"gr-701 has his reign year by year, from 356 to 323 BCE",True,True
+52649045566-1,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",True,True
+52649045566-1,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",True,True
+52649045566-1,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",True,True
+52649045566-1,"gr-876 has her life, the birth first and her death last",True,True
+52649045566-1,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True
+52649045566-1,lines on a GitHub runner (one suite varies by 30-70 % from runner to runner),True,True
+52649045566-1,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,True,True
+52649045566-1,night: the river names' own colour is unchanged (#7eb6e4),True,True
+52649045566-1,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",True,True
+52649045566-1,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",True,True
+52649045566-1,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",True,True
+52649045566-1,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",True,True
+52649045566-1,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",True,True
+52649045566-1,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",True,True
+52649045566-1,"rm-073 has the citizen counts, tradition to 74 CE",True,True
+52649045566-1,rm-083 has the patrician order from Romulus to Claudius,True,True
+52649045566-1,"rm-084 has the quarrel of the orders, 494 to 27 BCE",True,True
+52649045566-1,"rm-088 has the Forum through the ages, landfill to 1803",True,True
+52649045566-1,rm-092 has the consulship from 509 BCE to late antiquity,True,True
+52649045566-1,rm-103 has the tribunate from the secession to Augustus,True,True
+52649045566-1,"rm-108 has his life as tradition tells it, birth to the second dictatorship",True,True
+52649045566-1,rm-109 has the dictatorship from 501 to 44 BCE,True,True
+52649045566-1,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",True,True
+52649045566-1,"rm-138 has the road stage by stage, 312 BCE to Procopius",True,True
+52649045566-1,rm-164 has his life from birth to Argos,True,True
+52649045566-1,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",True,True
+52649045566-1,"rm-181's data section gives the destruction, 146 BCE",True,True
+52649045566-1,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",True,True
+52649045566-1,rm-182 shades Carthage on the borders of 264 BCE,True,True
+52649045566-1,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",True,True
+52649045566-1,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",True,True
+52649045566-1,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",True,True
+52649045566-1,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",True,True
+52649045566-1,"rm-224's data section and background agree on his birth, Zama and death",True,True
+52649045566-1,rm-224's life table runs from his birth at Rome to his death at Liternum,True,True
+52649045566-1,"rm-271 sets out what Rome took from the Greeks, field by field",True,True
+52649045566-1,rm-273's life table opens with Cato's birth and runs to his death,True,True
+52649045566-1,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",True,True
+52649045566-1,rm-281's life table opens with Tiberius's birth and ends with his killing,True,True
+52649045566-1,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,True,True
+52649045566-1,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),True,True
+52649045566-1,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,True,True
+52649045566-1,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,True,True
+52649045566-1,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",True,True
+52649045566-1,rm-326's life table opens with Crassus's birth and ends at Carrhae,True,True
+52649045566-1,"rm-336 has a new man's career, the quaestorship first and his death last",True,True
+52649045566-1,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,True,True
+52649045566-1,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,True,True
+52649045566-1,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",True,True
+52649045566-1,rm-344 sets out the course of the alliance from 60 to 53 BCE,True,True
+52649045566-1,rm-348 sets out landmarks of the violence from 133 to 52 BCE,True,True
+52649045566-1,"rm-350 has the war year by year, 58 to 51 BCE",True,True
+52649045566-1,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",True,True
+52649045566-1,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",True,True
+52649045566-1,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",True,True
+52649045566-1,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",True,True
+52649045566-1,rm-370 sets out Brutus's life from his birth to Philippi,True,True
+52649045566-1,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",True,True
+52649045566-1,rm-374 sets out the course of the triumvirate,True,True
+52649045566-1,rm-382 sets out Agrippa's life from his birth to his death,True,True
+52649045566-1,"rm-383 has Antony's career, Gaul to his death at Alexandria",True,True
+52649045566-1,"rm-383's data section is birth, triumvir, Actium and death, four rows",True,True
+52649045566-1,"rm-384's data section is birth, reign, Met Antony and death, four rows",True,True
+52649045566-1,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",True,True
+52649045566-1,rm-399 sets out the landmarks of the guard,True,True
+52649045566-1,rm-417 sets out Tiberius's life from his birth to Misenum,True,True
+52649045566-1,rm-421 sets out Arminius's career,True,True
+52649045566-1,"rm-427 has four years in power, 37 to 41 CE",True,True
+52649045566-1,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,True,True
+52649045566-1,rm-430's data section has Britain 43 CE and four rows,True,True
+52649045566-1,"rm-439 has fourteen years, 54 to 68 CE",True,True
+52649045566-1,"rm-439's data section is birth, the name he was born with, accession, the fire and death",True,True
+52649045566-1,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",True,True
+52649045566-1,"rm-446's data section gives the outbreak, 19 July 64 CE",True,True
+52649045566-1,rm-451 sets out the course of the war,True,True
+52649045566-1,rm-465 sets out Vespasian's life from his birth to his death near Reate,True,True
+52649045566-1,rm-471 sets out Titus's life from his birth to his death,True,True
+52649045566-1,rm-472 sets out Masada through time,True,True
+52649045566-1,"rm-474's data section is the victory, the building, the rebuilding and the size",True,True
+52649045566-1,"rm-475's data section gives begun, dedicated, size and seating",True,True
+52649045566-1,"rm-478's data section gives the colony, the burial, the excavation and the population",True,True
+52649045566-1,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",True,True
+52649045566-1,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",True,True
+52649045566-1,rm-508 sets out the Pantheon through time,True,True
+52649045566-1,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",True,True
+52649045566-1,rm-525 shows the realm in 143 CE,True,True
+52649045566-1,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",True,True
+52649045566-1,rm-619 lists six bishops of Rome from Linus to Gelasius,True,True
+52649045566-1,"rm-621 has Rome's falls one by one, Britain to the western empire",True,True
+52649045566-1,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",True,True
+52649045566-1,"rm-630 has Attila's career, joint rule first and the death last",True,True
+52649045566-1,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",True,True
+52649045566-1,rm-637 shows the realm in 395 CE,True,True
+52649045566-1,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",True,True
+52649045566-1,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",True,True
+52649045566-1,rm-670 sets out towers at four sieges,True,True
+52649045566-1,rm-697 counts the senators from Romulus to Augustus,True,True
+52649045566-1,"rm-716 has who had which rights, citizens to peregrines",True,True
+52649045566-1,rm-757 follows Britain and Rome in eight steps,True,True
+52649045566-1,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",True,True
+52649045566-1,rm-770 lists who governed Judaea in seven rows,True,True
+52649045566-1,rm-901 lists the Vestals who were put on trial,True,True
+52649045566-1,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",True,True
+52649045566-1,rm-905 lists five of Juno's titles,True,True
+52649045566-1,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",True,True
+52649045566-1,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",True,True
+52649045566-1,rm-910 tells the temple's story in seven rows,True,True
+52649045566-1,rm-949 tells Virgil's life from his birth,True,True
+52649045566-1,rm-959 tells Seneca's life from his birth,True,True
+52649045566-1,rows left uncited stay at or under the ceiling,True,True
+52649045566-1,"test-a11y (47s, exit 1)",False,True
+52649045566-1,"test-account-switch (138s, exit 1)",False,False
+52649045566-1,"test-atlas-dark-labels (15s, exit 1)",False,False
+52649045566-1,"test-atlas-embed (118s, exit 1)",False,False
+52649045566-1,"test-atlas-mark-outline (42s, exit 1)",False,False
+52649045566-1,"test-atlas-popups (546s, exit 1)",False,False
+52649045566-1,"test-atlas-relief (35s, exit 1)",False,False
+52649045566-1,"test-atlas-rivers (27s, exit 1)",False,False
+52649045566-1,"test-atlas-study (38s, exit 1)",False,False
+52649045566-1,"test-atlas-undiscovered (162s, exit 1)",False,False
+52649045566-1,"test-atlas-windows (392s, exit 1)",False,False
+52649045566-1,"test-card-locator (97s, exit 1)",False,False
+52649045566-1,"test-findit-pick (378s, exit 1)",False,False
+52649045566-1,"test-greece-card-extras (505s, exit 1)",False,False
+52649045566-1,"test-land-changes (49s, exit 1)",False,False
+52649045566-1,"test-layout (92s, exit 1)",False,False
+52649045566-1,"test-library (153s, exit 1)",False,False
+52649045566-1,"test-library-room (53s, exit 1)",False,False
+52649045566-1,"test-library-sort (23s, exit 1)",False,False
+52649045566-1,"test-media-source (60s, exit 1)",False,False
+52649045566-1,"test-minigames (90s, exit 1)",False,False
+52649045566-1,"test-past-states (41s, exit 1)",False,False
+52649045566-1,"test-review-decks (249s, exit 1)",False,False
+52649045566-1,"test-rome-card-extras (571s, exit 1)",False,False
+52649045566-1,"test-units (19s, exit 1)",True,True
+52649045566-1,"test-whiteboard (27s, exit 1)",True,True
+52649045566-1,"test-whoisthis (11s, exit 1)",False,False
+52649045566-1,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True
+52649045566-1,"the eager path is ${gz} KB gzipped, past the ${EAGER_GZ_MAX_KB} KB ceiling""",True,True
+52649045566-1,"the flag is only ever written as true, never as a note or a falsy leftover",True,True
+52649045566-1,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",True,True
+52649045566-1,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",True,True
+52649045566-1,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52649045566-1,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52649045566-1,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",True,True
+52649045566-1,the new rule (6 of 1150 = 0.52 %),True,True
+52649045566-1,the next button steps on,True,True
+52649045566-1,the question on the card names the year,True,True
+52649045566-1,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",True,True
+52649045566-1,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",True,True
+52649045566-1,"with High contrast on, every text colour clears its WCAG ratio",True,True
+52649045566-1,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",True,True
+52649045566-1,"…with Caesarion born in 47 BCE, probably in summer",True,True
+52649045566-1,…with Chrysippus head from around 230 to 206 BCE,True,True
+52649045566-1,"…with Kylon in the 7th century BCE, never c. 632",True,True
+52649045566-1,…with Nestor's Cup c. 750 – 700 BCE and linked,True,True
+52649045566-1,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,True,True
+52649045566-1,…with the Garden bought in 307/306 BCE,True,True
+52649045566-1,"…with the years 813, 753, 751, 750, 747 and 728 BCE",True,True
+52649045566-2,...and every measurement-looking bracket is one the engine RECOGNISES,True,True
+52649045566-2,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True
+52649045566-2,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True
+52649045566-2,...titled Collections,True,True
+52649045566-2,...with a Collections <title>,True,True
+52649045566-2,...with no imperial bracket left behind,True,True
+52649045566-2,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",True,True
+52649045566-2,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",True,True
+52649045566-2,"1. Clear puts the light out (the grey again, ±3)",True,True
+52649045566-2,1. a tap on another country lights it and the first goes out (only the picked region is lit),True,True
+52649045566-2,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",True,True
+52649045566-2,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",True,True
+52649045566-2,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",True,True
+52649045566-2,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),True,True
+52649045566-2,"2. Clear puts the state's light out (the grey again, ±2)",True,True
+52649045566-2,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",True,True
+52649045566-2,"ArrowRight steps on (216 BCE, step 2 of 8)",True,True
+52649045566-2,"Card: ...but the collection's home city is always on the map, as a square",True,True
+52649045566-2,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms,False,True
+52649045566-2,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",True,True
+52649045566-2,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52649045566-2,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52649045566-2,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",True,True
+52649045566-2,[390px] ...at the TOP right,True,True
+52649045566-2,[390px] Home carries the editor button,True,True
+52649045566-2,[390px] the review title is on one line,True,True
+52649045566-2,[home] a Who is this? tile,True,True
+52649045566-2,[wy] …and the answer is a readable year,True,True
+52649045566-2,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,True,True
+52649045566-2,a point with two states under it,True,True
+52649045566-2,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),True,True
+52649045566-2,"first account: home shows the ordinary review banner, not the first-run hero",True,True
+52649045566-2,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",True,True
+52649045566-2,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52649045566-2,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52649045566-2,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",True,True
+52649045566-2,"gr-1000 has its table, Who was cursed, and why?",True,True
+52649045566-2,"gr-231 has Sparta's rise and fall, the League first and Alaric last",True,True
+52649045566-2,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",True,True
+52649045566-2,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",True,True
+52649045566-2,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",True,True
+52649045566-2,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",True,True
+52649045566-2,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",True,True
+52649045566-2,gr-403's data section is four rows and its date is no day,True,True
+52649045566-2,gr-422's data section is four rows and its date is no day (the days are disputed),True,True
+52649045566-2,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",True,True
+52649045566-2,"gr-440's data section is birth, Thurii, still writing and death",True,True
+52649045566-2,"gr-495 has its history as a table, the older temple first and the restorations last",True,True
+52649045566-2,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",True,True
+52649045566-2,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",True,True
+52649045566-2,gr-587's data section holds the prose's three dates,True,True
+52649045566-2,gr-595's data section gives the birth as c. 497 BCE,True,True
+52649045566-2,"gr-600 has his life and dated plays, from his birth to the Bacchae",True,True
+52649045566-2,"gr-607 has his plays year by year, 427 to 388 BCE",True,True
+52649045566-2,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,True,True
+52649045566-2,"gr-627 has his life, from his birth to his death",True,True
+52649045566-2,"gr-677 has his life, from his birth to his death",True,True
+52649045566-2,"gr-682 has his life, from Stagira to Chalcis",True,True
+52649045566-2,"gr-692 has his life and speeches, from 384 to 322 BCE",True,True
+52649045566-2,"gr-701 has his reign year by year, from 356 to 323 BCE",True,True
+52649045566-2,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",True,True
+52649045566-2,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",True,True
+52649045566-2,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",True,True
+52649045566-2,"gr-876 has her life, the birth first and her death last",True,True
+52649045566-2,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True
+52649045566-2,lines on a GitHub runner (one suite varies by 30-70 % from runner to runner),True,True
+52649045566-2,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,True,True
+52649045566-2,night: the river names' own colour is unchanged (#7eb6e4),True,True
+52649045566-2,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",True,True
+52649045566-2,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",True,True
+52649045566-2,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",True,True
+52649045566-2,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",True,True
+52649045566-2,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",True,True
+52649045566-2,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",True,True
+52649045566-2,"rm-073 has the citizen counts, tradition to 74 CE",True,True
+52649045566-2,rm-083 has the patrician order from Romulus to Claudius,True,True
+52649045566-2,"rm-084 has the quarrel of the orders, 494 to 27 BCE",True,True
+52649045566-2,"rm-088 has the Forum through the ages, landfill to 1803",True,True
+52649045566-2,rm-092 has the consulship from 509 BCE to late antiquity,True,True
+52649045566-2,rm-103 has the tribunate from the secession to Augustus,True,True
+52649045566-2,"rm-108 has his life as tradition tells it, birth to the second dictatorship",True,True
+52649045566-2,rm-109 has the dictatorship from 501 to 44 BCE,True,True
+52649045566-2,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",True,True
+52649045566-2,"rm-138 has the road stage by stage, 312 BCE to Procopius",True,True
+52649045566-2,rm-164 has his life from birth to Argos,True,True
+52649045566-2,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",True,True
+52649045566-2,"rm-181's data section gives the destruction, 146 BCE",True,True
+52649045566-2,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",True,True
+52649045566-2,rm-182 shades Carthage on the borders of 264 BCE,True,True
+52649045566-2,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",True,True
+52649045566-2,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",True,True
+52649045566-2,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",True,True
+52649045566-2,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",True,True
+52649045566-2,"rm-224's data section and background agree on his birth, Zama and death",True,True
+52649045566-2,rm-224's life table runs from his birth at Rome to his death at Liternum,True,True
+52649045566-2,"rm-271 sets out what Rome took from the Greeks, field by field",True,True
+52649045566-2,rm-273's life table opens with Cato's birth and runs to his death,True,True
+52649045566-2,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",True,True
+52649045566-2,rm-281's life table opens with Tiberius's birth and ends with his killing,True,True
+52649045566-2,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,True,True
+52649045566-2,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),True,True
+52649045566-2,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,True,True
+52649045566-2,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,True,True
+52649045566-2,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",True,True
+52649045566-2,rm-326's life table opens with Crassus's birth and ends at Carrhae,True,True
+52649045566-2,"rm-336 has a new man's career, the quaestorship first and his death last",True,True
+52649045566-2,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,True,True
+52649045566-2,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,True,True
+52649045566-2,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",True,True
+52649045566-2,rm-344 sets out the course of the alliance from 60 to 53 BCE,True,True
+52649045566-2,rm-348 sets out landmarks of the violence from 133 to 52 BCE,True,True
+52649045566-2,"rm-350 has the war year by year, 58 to 51 BCE",True,True
+52649045566-2,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",True,True
+52649045566-2,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",True,True
+52649045566-2,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",True,True
+52649045566-2,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",True,True
+52649045566-2,rm-370 sets out Brutus's life from his birth to Philippi,True,True
+52649045566-2,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",True,True
+52649045566-2,rm-374 sets out the course of the triumvirate,True,True
+52649045566-2,rm-382 sets out Agrippa's life from his birth to his death,True,True
+52649045566-2,"rm-383 has Antony's career, Gaul to his death at Alexandria",True,True
+52649045566-2,"rm-383's data section is birth, triumvir, Actium and death, four rows",True,True
+52649045566-2,"rm-384's data section is birth, reign, Met Antony and death, four rows",True,True
+52649045566-2,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",True,True
+52649045566-2,rm-399 sets out the landmarks of the guard,True,True
+52649045566-2,rm-417 sets out Tiberius's life from his birth to Misenum,True,True
+52649045566-2,rm-421 sets out Arminius's career,True,True
+52649045566-2,"rm-427 has four years in power, 37 to 41 CE",True,True
+52649045566-2,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,True,True
+52649045566-2,rm-430's data section has Britain 43 CE and four rows,True,True
+52649045566-2,"rm-439 has fourteen years, 54 to 68 CE",True,True
+52649045566-2,"rm-439's data section is birth, the name he was born with, accession, the fire and death",True,True
+52649045566-2,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",True,True
+52649045566-2,"rm-446's data section gives the outbreak, 19 July 64 CE",True,True
+52649045566-2,rm-451 sets out the course of the war,True,True
+52649045566-2,rm-465 sets out Vespasian's life from his birth to his death near Reate,True,True
+52649045566-2,rm-471 sets out Titus's life from his birth to his death,True,True
+52649045566-2,rm-472 sets out Masada through time,True,True
+52649045566-2,"rm-474's data section is the victory, the building, the rebuilding and the size",True,True
+52649045566-2,"rm-475's data section gives begun, dedicated, size and seating",True,True
+52649045566-2,"rm-478's data section gives the colony, the burial, the excavation and the population",True,True
+52649045566-2,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",True,True
+52649045566-2,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",True,True
+52649045566-2,rm-508 sets out the Pantheon through time,True,True
+52649045566-2,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",True,True
+52649045566-2,rm-525 shows the realm in 143 CE,True,True
+52649045566-2,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",True,True
+52649045566-2,rm-619 lists six bishops of Rome from Linus to Gelasius,True,True
+52649045566-2,"rm-621 has Rome's falls one by one, Britain to the western empire",True,True
+52649045566-2,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",True,True
+52649045566-2,"rm-630 has Attila's career, joint rule first and the death last",True,True
+52649045566-2,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",True,True
+52649045566-2,rm-637 shows the realm in 395 CE,True,True
+52649045566-2,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",True,True
+52649045566-2,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",True,True
+52649045566-2,rm-670 sets out towers at four sieges,True,True
+52649045566-2,rm-697 counts the senators from Romulus to Augustus,True,True
+52649045566-2,"rm-716 has who had which rights, citizens to peregrines",True,True
+52649045566-2,rm-757 follows Britain and Rome in eight steps,True,True
+52649045566-2,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",True,True
+52649045566-2,rm-770 lists who governed Judaea in seven rows,True,True
+52649045566-2,rm-901 lists the Vestals who were put on trial,True,True
+52649045566-2,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",True,True
+52649045566-2,rm-905 lists five of Juno's titles,True,True
+52649045566-2,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",True,True
+52649045566-2,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",True,True
+52649045566-2,rm-910 tells the temple's story in seven rows,True,True
+52649045566-2,rm-949 tells Virgil's life from his birth,True,True
+52649045566-2,rm-959 tells Seneca's life from his birth,True,True
+52649045566-2,rows left uncited stay at or under the ceiling,True,True
+52649045566-2,"test-a11y (47s, exit 1)",False,True
+52649045566-2,"test-account-switch (138s, exit 1)",False,False
+52649045566-2,"test-atlas-dark-labels (16s, exit 1)",False,False
+52649045566-2,"test-atlas-embed (118s, exit 1)",False,False
+52649045566-2,"test-atlas-mark-outline (42s, exit 1)",False,False
+52649045566-2,"test-atlas-popups (546s, exit 1)",False,False
+52649045566-2,"test-atlas-relief (35s, exit 1)",False,False
+52649045566-2,"test-atlas-rivers (27s, exit 1)",False,False
+52649045566-2,"test-atlas-study (38s, exit 1)",False,False
+52649045566-2,"test-atlas-undiscovered (162s, exit 1)",False,False
+52649045566-2,"test-atlas-windows (423s, exit 1)",False,False
+52649045566-2,"test-card-locator (97s, exit 1)",False,False
+52649045566-2,"test-findit-pick (378s, exit 1)",False,False
+52649045566-2,"test-greece-card-extras (505s, exit 1)",False,False
+52649045566-2,"test-land-changes (49s, exit 1)",False,False
+52649045566-2,"test-layout (92s, exit 1)",False,False
+52649045566-2,"test-library (153s, exit 1)",False,False
+52649045566-2,"test-library-sort (23s, exit 1)",False,False
+52649045566-2,"test-media-source (60s, exit 1)",False,False
+52649045566-2,"test-minigames (90s, exit 1)",False,False
+52649045566-2,"test-past-states (41s, exit 1)",False,False
+52649045566-2,"test-review-decks (249s, exit 1)",False,False
+52649045566-2,"test-rome-card-extras (571s, exit 1)",False,False
+52649045566-2,"test-units (19s, exit 1)",True,True
+52649045566-2,"test-whoisthis (11s, exit 1)",False,False
+52649045566-2,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True
+52649045566-2,"the eager path is ${gz} KB gzipped, past the ${EAGER_GZ_MAX_KB} KB ceiling""",True,True
+52649045566-2,"the flag is only ever written as true, never as a note or a falsy leftover",True,True
+52649045566-2,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",True,True
+52649045566-2,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",True,True
+52649045566-2,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52649045566-2,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52649045566-2,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",True,True
+52649045566-2,the new rule (6 of 1150 = 0.52 %),True,True
+52649045566-2,the next button steps on,True,True
+52649045566-2,the question on the card names the year,True,True
+52649045566-2,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",True,True
+52649045566-2,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",True,True
+52649045566-2,"with High contrast on, every text colour clears its WCAG ratio",True,True
+52649045566-2,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",True,True
+52649045566-2,"…with Caesarion born in 47 BCE, probably in summer",True,True
+52649045566-2,…with Chrysippus head from around 230 to 206 BCE,True,True
+52649045566-2,"…with Kylon in the 7th century BCE, never c. 632",True,True
+52649045566-2,…with Nestor's Cup c. 750 – 700 BCE and linked,True,True
+52649045566-2,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,True,True
+52649045566-2,…with the Garden bought in 307/306 BCE,True,True
+52649045566-2,"…with the years 813, 753, 751, 750, 747 and 728 BCE",True,True
+52744386225-1,...and every measurement-looking bracket is one the engine RECOGNISES,True,True
+52744386225-1,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True
+52744386225-1,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True
+52744386225-1,...titled Collections,True,True
+52744386225-1,...with a Collections <title>,True,True
+52744386225-1,...with no imperial bracket left behind,True,True
+52744386225-1,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",True,True
+52744386225-1,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",True,True
+52744386225-1,"1. Clear puts the light out (the grey again, ±3)",True,True
+52744386225-1,1. a tap on another country lights it and the first goes out (only the picked region is lit),True,True
+52744386225-1,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",True,True
+52744386225-1,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",True,True
+52744386225-1,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",True,True
+52744386225-1,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),True,True
+52744386225-1,"2. Clear puts the state's light out (the grey again, ±2)",True,True
+52744386225-1,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",True,True
+52744386225-1,"ArrowRight steps on (216 BCE, step 2 of 8)",True,True
+52744386225-1,"Card: ...but the collection's home city is always on the map, as a square",True,True
+52744386225-1,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms,False,True
+52744386225-1,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",True,True
+52744386225-1,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52744386225-1,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (n) — at most 0.50 % over 100 ms, none over 200 ms",False,True
+52744386225-1,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",True,True
+52744386225-1,[390px] ...at the TOP right,True,True
+52744386225-1,[390px] Home carries the editor button,True,True
+52744386225-1,[390px] the review title is on one line,True,True
+52744386225-1,[home] a Who is this? tile,True,True
+52744386225-1,[wy] …and the answer is a readable year,True,True
+52744386225-1,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,True,True
+52744386225-1,a point with two states under it,True,True
+52744386225-1,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),True,True
+52744386225-1,"first account: home shows the ordinary review banner, not the first-run hero",True,True
+52744386225-1,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",True,True
+52744386225-1,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52744386225-1,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52744386225-1,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",True,True
+52744386225-1,"gr-1000 has its table, Who was cursed, and why?",True,True
+52744386225-1,"gr-231 has Sparta's rise and fall, the League first and Alaric last",True,True
+52744386225-1,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",True,True
+52744386225-1,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",True,True
+52744386225-1,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",True,True
+52744386225-1,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",True,True
+52744386225-1,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",True,True
+52744386225-1,gr-403's data section is four rows and its date is no day,True,True
+52744386225-1,gr-422's data section is four rows and its date is no day (the days are disputed),True,True
+52744386225-1,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",True,True
+52744386225-1,"gr-440's data section is birth, Thurii, still writing and death",True,True
+52744386225-1,"gr-495 has its history as a table, the older temple first and the restorations last",True,True
+52744386225-1,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",True,True
+52744386225-1,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",True,True
+52744386225-1,gr-587's data section holds the prose's three dates,True,True
+52744386225-1,gr-595's data section gives the birth as c. 497 BCE,True,True
+52744386225-1,"gr-600 has his life and dated plays, from his birth to the Bacchae",True,True
+52744386225-1,"gr-607 has his plays year by year, 427 to 388 BCE",True,True
+52744386225-1,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,True,True
+52744386225-1,"gr-627 has his life, from his birth to his death",True,True
+52744386225-1,"gr-677 has his life, from his birth to his death",True,True
+52744386225-1,"gr-682 has his life, from Stagira to Chalcis",True,True
+52744386225-1,"gr-692 has his life and speeches, from 384 to 322 BCE",True,True
+52744386225-1,"gr-701 has his reign year by year, from 356 to 323 BCE",True,True
+52744386225-1,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",True,True
+52744386225-1,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",True,True
+52744386225-1,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",True,True
+52744386225-1,"gr-876 has her life, the birth first and her death last",True,True
+52744386225-1,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True
+52744386225-1,lines on a GitHub runner (one suite varies by 30-70 % from runner to runner),True,True
+52744386225-1,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,True,True
+52744386225-1,night: the river names' own colour is unchanged (#7eb6e4),True,True
+52744386225-1,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",True,True
+52744386225-1,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",True,True
+52744386225-1,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",True,True
+52744386225-1,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",True,True
+52744386225-1,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",True,True
+52744386225-1,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",True,True
+52744386225-1,"rm-073 has the citizen counts, tradition to 74 CE",True,True
+52744386225-1,rm-083 has the patrician order from Romulus to Claudius,True,True
+52744386225-1,"rm-084 has the quarrel of the orders, 494 to 27 BCE",True,True
+52744386225-1,"rm-088 has the Forum through the ages, landfill to 1803",True,True
+52744386225-1,rm-092 has the consulship from 509 BCE to late antiquity,True,True
+52744386225-1,rm-103 has the tribunate from the secession to Augustus,True,True
+52744386225-1,"rm-108 has his life as tradition tells it, birth to the second dictatorship",True,True
+52744386225-1,rm-109 has the dictatorship from 501 to 44 BCE,True,True
+52744386225-1,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",True,True
+52744386225-1,"rm-138 has the road stage by stage, 312 BCE to Procopius",True,True
+52744386225-1,rm-164 has his life from birth to Argos,True,True
+52744386225-1,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",True,True
+52744386225-1,"rm-181's data section gives the destruction, 146 BCE",True,True
+52744386225-1,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",True,True
+52744386225-1,rm-182 shades Carthage on the borders of 264 BCE,True,True
+52744386225-1,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",True,True
+52744386225-1,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",True,True
+52744386225-1,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",True,True
+52744386225-1,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",True,True
+52744386225-1,"rm-224's data section and background agree on his birth, Zama and death",True,True
+52744386225-1,rm-224's life table runs from his birth at Rome to his death at Liternum,True,True
+52744386225-1,"rm-271 sets out what Rome took from the Greeks, field by field",True,True
+52744386225-1,rm-273's life table opens with Cato's birth and runs to his death,True,True
+52744386225-1,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",True,True
+52744386225-1,rm-281's life table opens with Tiberius's birth and ends with his killing,True,True
+52744386225-1,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,True,True
+52744386225-1,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),True,True
+52744386225-1,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,True,True
+52744386225-1,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,True,True
+52744386225-1,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",True,True
+52744386225-1,rm-326's life table opens with Crassus's birth and ends at Carrhae,True,True
+52744386225-1,"rm-336 has a new man's career, the quaestorship first and his death last",True,True
+52744386225-1,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,True,True
+52744386225-1,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,True,True
+52744386225-1,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",True,True
+52744386225-1,rm-344 sets out the course of the alliance from 60 to 53 BCE,True,True
+52744386225-1,rm-348 sets out landmarks of the violence from 133 to 52 BCE,True,True
+52744386225-1,"rm-350 has the war year by year, 58 to 51 BCE",True,True
+52744386225-1,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",True,True
+52744386225-1,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",True,True
+52744386225-1,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",True,True
+52744386225-1,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",True,True
+52744386225-1,rm-370 sets out Brutus's life from his birth to Philippi,True,True
+52744386225-1,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",True,True
+52744386225-1,rm-374 sets out the course of the triumvirate,True,True
+52744386225-1,rm-382 sets out Agrippa's life from his birth to his death,True,True
+52744386225-1,"rm-383 has Antony's career, Gaul to his death at Alexandria",True,True
+52744386225-1,"rm-383's data section is birth, triumvir, Actium and death, four rows",True,True
+52744386225-1,"rm-384's data section is birth, reign, Met Antony and death, four rows",True,True
+52744386225-1,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",True,True
+52744386225-1,rm-399 sets out the landmarks of the guard,True,True
+52744386225-1,rm-417 sets out Tiberius's life from his birth to Misenum,True,True
+52744386225-1,rm-421 sets out Arminius's career,True,True
+52744386225-1,"rm-427 has four years in power, 37 to 41 CE",True,True
+52744386225-1,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,True,True
+52744386225-1,rm-430's data section has Britain 43 CE and four rows,True,True
+52744386225-1,"rm-439 has fourteen years, 54 to 68 CE",True,True
+52744386225-1,"rm-439's data section is birth, the name he was born with, accession, the fire and death",True,True
+52744386225-1,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",True,True
+52744386225-1,"rm-446's data section gives the outbreak, 19 July 64 CE",True,True
+52744386225-1,rm-451 sets out the course of the war,True,True
+52744386225-1,rm-465 sets out Vespasian's life from his birth to his death near Reate,True,True
+52744386225-1,rm-471 sets out Titus's life from his birth to his death,True,True
+52744386225-1,rm-472 sets out Masada through time,True,True
+52744386225-1,"rm-474's data section is the victory, the building, the rebuilding and the size",True,True
+52744386225-1,"rm-475's data section gives begun, dedicated, size and seating",True,True
+52744386225-1,"rm-478's data section gives the colony, the burial, the excavation and the population",True,True
+52744386225-1,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",True,True
+52744386225-1,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",True,True
+52744386225-1,rm-508 sets out the Pantheon through time,True,True
+52744386225-1,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",True,True
+52744386225-1,rm-525 shows the realm in 143 CE,True,True
+52744386225-1,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",True,True
+52744386225-1,rm-619 lists six bishops of Rome from Linus to Gelasius,True,True
+52744386225-1,"rm-621 has Rome's falls one by one, Britain to the western empire",True,True
+52744386225-1,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",True,True
+52744386225-1,"rm-630 has Attila's career, joint rule first and the death last",True,True
+52744386225-1,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",True,True
+52744386225-1,rm-637 shows the realm in 395 CE,True,True
+52744386225-1,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",True,True
+52744386225-1,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",True,True
+52744386225-1,rm-670 sets out towers at four sieges,True,True
+52744386225-1,rm-697 counts the senators from Romulus to Augustus,True,True
+52744386225-1,"rm-716 has who had which rights, citizens to peregrines",True,True
+52744386225-1,rm-757 follows Britain and Rome in eight steps,True,True
+52744386225-1,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",True,True
+52744386225-1,rm-770 lists who governed Judaea in seven rows,True,True
+52744386225-1,rm-901 lists the Vestals who were put on trial,True,True
+52744386225-1,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",True,True
+52744386225-1,rm-905 lists five of Juno's titles,True,True
+52744386225-1,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",True,True
+52744386225-1,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",True,True
+52744386225-1,rm-910 tells the temple's story in seven rows,True,True
+52744386225-1,rm-949 tells Virgil's life from his birth,True,True
+52744386225-1,rm-959 tells Seneca's life from his birth,True,True
+52744386225-1,rows left uncited stay at or under the ceiling,True,True
+52744386225-1,"test-a11y (48s, exit 1)",False,False
+52744386225-1,"test-account-switch (133s, exit 1)",False,False
+52744386225-1,"test-atlas-dark-labels (19s, exit 1)",False,True
+52744386225-1,"test-atlas-embed (128s, exit 1)",True,True
+52744386225-1,"test-atlas-mark-outline (48s, exit 1)",False,True
+52744386225-1,"test-atlas-popups (552s, exit 1)",False,False
+52744386225-1,"test-atlas-relief (70s, exit 1)",False,False
+52744386225-1,"test-atlas-rivers (32s, exit 1)",False,False
+52744386225-1,"test-atlas-study (44s, exit 1)",False,False
+52744386225-1,"test-atlas-undiscovered (183s, exit 1)",True,False
+52744386225-1,"test-atlas-windows (459s, exit 1)",False,False
+52744386225-1,"test-card-locator (98s, exit 1)",False,False
+52744386225-1,"test-findit-pick (374s, exit 1)",False,False
+52744386225-1,"test-greece-card-extras (457s, exit 1)",False,False
+52744386225-1,"test-land-changes (49s, exit 1)",False,False
+52744386225-1,"test-layout (97s, exit 1)",False,False
+52744386225-1,"test-library (154s, exit 1)",False,False
+52744386225-1,"test-library-sort (23s, exit 1)",False,False
+52744386225-1,"test-media-source (62s, exit 1)",True,True
+52744386225-1,"test-minigames (118s, exit 1)",False,False
+52744386225-1,"test-past-states (41s, exit 1)",False,False
+52744386225-1,"test-review-decks (248s, exit 1)",False,False
+52744386225-1,"test-rome-card-extras (573s, exit 1)",False,False
+52744386225-1,"test-units (18s, exit 1)",False,False
+52744386225-1,"test-whoisthis (14s, exit 1)",True,False
+52744386225-1,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True
+52744386225-1,"the eager path is ${gz} KB gzipped, past the ${EAGER_GZ_MAX_KB} KB ceiling""",True,True
+52744386225-1,"the flag is only ever written as true, never as a note or a falsy leftover",True,True
+52744386225-1,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",True,True
+52744386225-1,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",True,True
+52744386225-1,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52744386225-1,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52744386225-1,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",True,True
+52744386225-1,the new rule (6 of 1150 = 0.52 %),True,True
+52744386225-1,the next button steps on,True,True
+52744386225-1,the question on the card names the year,True,True
+52744386225-1,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",True,True
+52744386225-1,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",True,True
+52744386225-1,"with High contrast on, every text colour clears its WCAG ratio",True,True
+52744386225-1,…and a new card arrives before the reviews are finished,False,False
+52744386225-1,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",True,True
+52744386225-1,"…with Caesarion born in 47 BCE, probably in summer",True,True
+52744386225-1,…with Chrysippus head from around 230 to 206 BCE,True,True
+52744386225-1,"…with Kylon in the 7th century BCE, never c. 632",True,True
+52744386225-1,…with Nestor's Cup c. 750 – 700 BCE and linked,True,True
+52744386225-1,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,True,True
+52744386225-1,…with the Garden bought in 307/306 BCE,True,True
+52744386225-1,"…with the years 813, 753, 751, 750, 747 and 728 BCE",True,True
+52744572789-1,...and every measurement-looking bracket is one the engine RECOGNISES,True,True
+52744572789-1,...and no ink is laid,True,True
+52744572789-1,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True
+52744572789-1,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True
+52744572789-1,...titled Collections,True,True
+52744572789-1,...with a Collections <title>,True,True
+52744572789-1,...with no imperial bracket left behind,True,True
+52744572789-1,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",True,True
+52744572789-1,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",True,True
+52744572789-1,"1. Clear puts the light out (the grey again, ±3)",True,True
+52744572789-1,1. a tap on another country lights it and the first goes out (only the picked region is lit),True,True
+52744572789-1,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",True,True
+52744572789-1,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",True,True
+52744572789-1,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",True,True
+52744572789-1,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),True,True
+52744572789-1,"2. Clear puts the state's light out (the grey again, ±2)",True,True
+52744572789-1,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",True,True
+52744572789-1,"ArrowRight steps on (216 BCE, step 2 of 8)",True,True
+52744572789-1,"Card: ...but the collection's home city is always on the map, as a square",True,True
+52744572789-1,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",True,True
+52744572789-1,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",True,True
+52744572789-1,[390px] ...at the TOP right,True,True
+52744572789-1,[390px] Home carries the editor button,True,True
+52744572789-1,[390px] the review title is on one line,True,True
+52744572789-1,[home] a Who is this? tile,True,True
+52744572789-1,[wy] …and the answer is a readable year,True,True
+52744572789-1,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,True,True
+52744572789-1,a point with two states under it,True,True
+52744572789-1,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),True,True
+52744572789-1,"first account: home shows the ordinary review banner, not the first-run hero",True,True
+52744572789-1,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",True,True
+52744572789-1,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52744572789-1,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52744572789-1,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",True,True
+52744572789-1,"gr-1000 has its table, Who was cursed, and why?",True,True
+52744572789-1,"gr-231 has Sparta's rise and fall, the League first and Alaric last",True,True
+52744572789-1,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",True,True
+52744572789-1,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",True,True
+52744572789-1,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",True,True
+52744572789-1,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",True,True
+52744572789-1,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",True,True
+52744572789-1,gr-403's data section is four rows and its date is no day,True,True
+52744572789-1,gr-422's data section is four rows and its date is no day (the days are disputed),True,True
+52744572789-1,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",True,True
+52744572789-1,"gr-440's data section is birth, Thurii, still writing and death",True,True
+52744572789-1,"gr-495 has its history as a table, the older temple first and the restorations last",True,True
+52744572789-1,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",True,True
+52744572789-1,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",True,True
+52744572789-1,gr-587's data section holds the prose's three dates,True,True
+52744572789-1,gr-595's data section gives the birth as c. 497 BCE,True,True
+52744572789-1,"gr-600 has his life and dated plays, from his birth to the Bacchae",True,True
+52744572789-1,"gr-607 has his plays year by year, 427 to 388 BCE",True,True
+52744572789-1,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,True,True
+52744572789-1,"gr-627 has his life, from his birth to his death",True,True
+52744572789-1,"gr-677 has his life, from his birth to his death",True,True
+52744572789-1,"gr-682 has his life, from Stagira to Chalcis",True,True
+52744572789-1,"gr-692 has his life and speeches, from 384 to 322 BCE",True,True
+52744572789-1,"gr-701 has his reign year by year, from 356 to 323 BCE",True,True
+52744572789-1,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",True,True
+52744572789-1,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",True,True
+52744572789-1,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",True,True
+52744572789-1,"gr-876 has her life, the birth first and her death last",True,True
+52744572789-1,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True
+52744572789-1,lines on a GitHub runner (one suite varies by 30-70 % from runner to runner),True,True
+52744572789-1,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,True,True
+52744572789-1,night: the river names' own colour is unchanged (#7eb6e4),True,True
+52744572789-1,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",True,True
+52744572789-1,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",True,True
+52744572789-1,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",True,True
+52744572789-1,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",True,True
+52744572789-1,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",True,True
+52744572789-1,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",True,True
+52744572789-1,"rm-073 has the citizen counts, tradition to 74 CE",True,True
+52744572789-1,rm-083 has the patrician order from Romulus to Claudius,True,True
+52744572789-1,"rm-084 has the quarrel of the orders, 494 to 27 BCE",True,True
+52744572789-1,"rm-088 has the Forum through the ages, landfill to 1803",True,True
+52744572789-1,rm-092 has the consulship from 509 BCE to late antiquity,True,True
+52744572789-1,rm-103 has the tribunate from the secession to Augustus,True,True
+52744572789-1,"rm-108 has his life as tradition tells it, birth to the second dictatorship",True,True
+52744572789-1,rm-109 has the dictatorship from 501 to 44 BCE,True,True
+52744572789-1,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",True,True
+52744572789-1,"rm-138 has the road stage by stage, 312 BCE to Procopius",True,True
+52744572789-1,rm-164 has his life from birth to Argos,True,True
+52744572789-1,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",True,True
+52744572789-1,"rm-181's data section gives the destruction, 146 BCE",True,True
+52744572789-1,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",True,True
+52744572789-1,rm-182 shades Carthage on the borders of 264 BCE,True,True
+52744572789-1,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",True,True
+52744572789-1,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",True,True
+52744572789-1,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",True,True
+52744572789-1,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",True,True
+52744572789-1,"rm-224's data section and background agree on his birth, Zama and death",True,True
+52744572789-1,rm-224's life table runs from his birth at Rome to his death at Liternum,True,True
+52744572789-1,"rm-271 sets out what Rome took from the Greeks, field by field",True,True
+52744572789-1,rm-273's life table opens with Cato's birth and runs to his death,True,True
+52744572789-1,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",True,True
+52744572789-1,rm-281's life table opens with Tiberius's birth and ends with his killing,True,True
+52744572789-1,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,True,True
+52744572789-1,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),True,True
+52744572789-1,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,True,True
+52744572789-1,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,True,True
+52744572789-1,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",True,True
+52744572789-1,rm-326's life table opens with Crassus's birth and ends at Carrhae,True,True
+52744572789-1,"rm-336 has a new man's career, the quaestorship first and his death last",True,True
+52744572789-1,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,True,True
+52744572789-1,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,True,True
+52744572789-1,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",True,True
+52744572789-1,rm-344 sets out the course of the alliance from 60 to 53 BCE,True,True
+52744572789-1,rm-348 sets out landmarks of the violence from 133 to 52 BCE,True,True
+52744572789-1,"rm-350 has the war year by year, 58 to 51 BCE",True,True
+52744572789-1,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",True,True
+52744572789-1,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",True,True
+52744572789-1,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",True,True
+52744572789-1,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",True,True
+52744572789-1,rm-370 sets out Brutus's life from his birth to Philippi,True,True
+52744572789-1,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",True,True
+52744572789-1,rm-374 sets out the course of the triumvirate,True,True
+52744572789-1,rm-382 sets out Agrippa's life from his birth to his death,True,True
+52744572789-1,"rm-383 has Antony's career, Gaul to his death at Alexandria",True,True
+52744572789-1,"rm-383's data section is birth, triumvir, Actium and death, four rows",True,True
+52744572789-1,"rm-384's data section is birth, reign, Met Antony and death, four rows",True,True
+52744572789-1,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",True,True
+52744572789-1,rm-399 sets out the landmarks of the guard,True,True
+52744572789-1,rm-417 sets out Tiberius's life from his birth to Misenum,True,True
+52744572789-1,rm-421 sets out Arminius's career,True,True
+52744572789-1,"rm-427 has four years in power, 37 to 41 CE",True,True
+52744572789-1,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,True,True
+52744572789-1,rm-430's data section has Britain 43 CE and four rows,True,True
+52744572789-1,"rm-439 has fourteen years, 54 to 68 CE",True,True
+52744572789-1,"rm-439's data section is birth, the name he was born with, accession, the fire and death",True,True
+52744572789-1,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",True,True
+52744572789-1,"rm-446's data section gives the outbreak, 19 July 64 CE",True,True
+52744572789-1,rm-451 sets out the course of the war,True,True
+52744572789-1,rm-465 sets out Vespasian's life from his birth to his death near Reate,True,True
+52744572789-1,rm-471 sets out Titus's life from his birth to his death,True,True
+52744572789-1,rm-472 sets out Masada through time,True,True
+52744572789-1,"rm-474's data section is the victory, the building, the rebuilding and the size",True,True
+52744572789-1,"rm-475's data section gives begun, dedicated, size and seating",True,True
+52744572789-1,"rm-478's data section gives the colony, the burial, the excavation and the population",True,True
+52744572789-1,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",True,True
+52744572789-1,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",True,True
+52744572789-1,rm-508 sets out the Pantheon through time,True,True
+52744572789-1,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",True,True
+52744572789-1,rm-525 shows the realm in 143 CE,True,True
+52744572789-1,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",True,True
+52744572789-1,rm-619 lists six bishops of Rome from Linus to Gelasius,True,True
+52744572789-1,"rm-621 has Rome's falls one by one, Britain to the western empire",True,True
+52744572789-1,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",True,True
+52744572789-1,"rm-630 has Attila's career, joint rule first and the death last",True,True
+52744572789-1,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",True,True
+52744572789-1,rm-637 shows the realm in 395 CE,True,True
+52744572789-1,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",True,True
+52744572789-1,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",True,True
+52744572789-1,rm-670 sets out towers at four sieges,True,True
+52744572789-1,rm-697 counts the senators from Romulus to Augustus,True,True
+52744572789-1,"rm-716 has who had which rights, citizens to peregrines",True,True
+52744572789-1,rm-757 follows Britain and Rome in eight steps,True,True
+52744572789-1,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",True,True
+52744572789-1,rm-770 lists who governed Judaea in seven rows,True,True
+52744572789-1,rm-901 lists the Vestals who were put on trial,True,True
+52744572789-1,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",True,True
+52744572789-1,rm-905 lists five of Juno's titles,True,True
+52744572789-1,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",True,True
+52744572789-1,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",True,True
+52744572789-1,rm-910 tells the temple's story in seven rows,True,True
+52744572789-1,rm-949 tells Virgil's life from his birth,True,True
+52744572789-1,rm-959 tells Seneca's life from his birth,True,True
+52744572789-1,rows left uncited stay at or under the ceiling,True,True
+52744572789-1,"test-a11y (44s, exit 1)",True,False
+52744572789-1,"test-account-switch (136s, exit 1)",True,False
+52744572789-1,"test-atlas-dark-labels (18s, exit 1)",True,False
+52744572789-1,"test-atlas-embed (128s, exit 1)",True,True
+52744572789-1,"test-atlas-mark-outline (49s, exit 1)",True,False
+52744572789-1,"test-atlas-popups (430s, exit 1)",True,False
+52744572789-1,"test-atlas-relief (66s, exit 1)",True,False
+52744572789-1,"test-atlas-rivers (30s, exit 1)",True,True
+52744572789-1,"test-atlas-study (42s, exit 1)",True,True
+52744572789-1,"test-atlas-undiscovered (183s, exit 1)",True,False
+52744572789-1,"test-atlas-windows (455s, exit 1)",True,False
+52744572789-1,"test-card-locator (91s, exit 1)",True,False
+52744572789-1,"test-findit-pick (310s, exit 1)",True,False
+52744572789-1,"test-greece-card-extras (483s, exit 1)",True,False
+52744572789-1,"test-land-changes (34s, exit 1)",True,False
+52744572789-1,"test-layout (94s, exit 1)",True,True
+52744572789-1,"test-library (157s, exit 1)",True,False
+52744572789-1,"test-library-sort (22s, exit 1)",True,True
+52744572789-1,"test-media-source (62s, exit 1)",True,True
+52744572789-1,"test-minigames (123s, exit 1)",True,False
+52744572789-1,"test-past-states (46s, exit 1)",True,False
+52744572789-1,"test-review-decks (216s, exit 1)",True,False
+52744572789-1,"test-rome-card-extras (588s, exit 1)",True,False
+52744572789-1,"test-units (19s, exit 1)",True,True
+52744572789-1,"test-whiteboard (27s, exit 1)",True,True
+52744572789-1,"test-whoisthis (14s, exit 1)",True,False
+52744572789-1,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True
+52744572789-1,"the eager path is ${gz} KB gzipped, past the ${EAGER_GZ_MAX_KB} KB ceiling""",True,True
+52744572789-1,"the flag is only ever written as true, never as a note or a falsy leftover",True,True
+52744572789-1,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",True,True
+52744572789-1,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",True,True
+52744572789-1,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",True,True
+52744572789-1,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",True,True
+52744572789-1,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",True,True
+52744572789-1,the new rule (6 of 1150 = 0.52 %),True,True
+52744572789-1,the next button steps on,True,True
+52744572789-1,the question on the card names the year,True,True
+52744572789-1,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",True,True
+52744572789-1,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",True,True
+52744572789-1,"with High contrast on, every text colour clears its WCAG ratio",True,True
+52744572789-1,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",True,True
+52744572789-1,"…with Caesarion born in 47 BCE, probably in summer",True,True
+52744572789-1,…with Chrysippus head from around 230 to 206 BCE,True,True
+52744572789-1,"…with Kylon in the 7th century BCE, never c. 632",True,True
+52744572789-1,…with Nestor's Cup c. 750 – 700 BCE and linked,True,True
+52744572789-1,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,True,True
+52744572789-1,…with the Garden bought in 307/306 BCE,True,True
+52744572789-1,"…with the years 813, 753, 751, 750, 747 and 728 BCE",True,True

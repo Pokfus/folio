@@ -236,7 +236,7 @@ const badgeCount = (page) => page.evaluate(() => {
 const homeState = async (page, base) => {
   await gotoFresh(page, base + "#home");
   return page.evaluate(() => ({
-    hero: !!document.querySelector(".banner.hero"),
+    hero: !!document.querySelector(".welcome-subjects"),
     // The banner's big numeral went in Aug 2026, so what says "this account has studied before" is the xp
     // bar: its level text, and the fact that the review banner is there at all rather than the first-run hero.
     badge: !!document.querySelector(".banner .xp"),

@@ -4,6 +4,7 @@
 
      node .claude/check-links.js [--only=cards|glossary|artefacts|atlas]
                                  [--limit=N] [--all] [--refresh] [--json]
+     node .claude/check-links.js --batch=pilot  (glossary only, all results, independent of the monthly cache)
 
    WHY THIS EXISTS. Every citation in Folio is required to end in a URL a reader
    can open — that requirement is what the whole apparatus rests on, and
@@ -132,7 +133,7 @@ function readGlobals(file, names) {
   return out;
 }
 
-function gather(only) {
+function gather(only, slugs) {
   const rx = srcUrlRx();
   const seen = new Map();   // url -> [where, …]
   const add = (where, text) => {
@@ -158,8 +159,11 @@ function gather(only) {
       const { loadGlossary } = require("./gloss-io.js");
       const g = loadGlossary();
       const T = g.GLOSSARY_SOURCES || g.sources || {};
-      Object.keys(T).forEach((k) => (T[k] || []).forEach((s) => add("gloss:" + k, s)));
-    } catch (e) { /* the glossary helper's own shape is its business — skip rather than guess */ }
+      for (const k of slugs || Object.keys(T)) {
+        if (slugs && !Object.hasOwn(g.GLOSSARY, k)) throw Error("Stale batch entry " + k);
+        (T[k] || []).forEach(s => add("gloss:" + k, s));
+      }
+    } catch (e) { if (slugs) throw e; }
   }
   if (!only || only === "artefacts") {
     try {
@@ -224,14 +228,22 @@ function verdict(u, r) {
 }
 
 async function main() {
-  const only = arg("only", "");
+  const batch = arg("batch", "");
+  const only = arg("only", batch ? "glossary" : "");
+  let slugs;
+  if (batch) {
+    if (only !== "glossary") throw Error("--batch selects glossary citations only");
+    slugs = fs.readFileSync(path.join(__dirname, "gloss-audit.jsonl"), "utf8").trim()
+      .split("\n").map(line => JSON.parse(line)).filter(row => row[2] === batch).map(row => row[0]);
+    if (!slugs.length) throw Error("Unknown glossary batch " + batch);
+  }
   const limit = parseInt(arg("limit", "0"), 10) || 0;
-  const urls = gather(only);
+  const urls = gather(only, slugs);
   const list = [...urls.keys()].sort();
   const work = limit ? list.slice(0, limit) : list;
 
   let cache = {};
-  if (!has("refresh")) { try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) { cache = {}; } }
+  if (!batch && !has("refresh")) { try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) { cache = {}; } }
   const first = !Object.keys(cache).length;
 
   // one cheap probe first: with no network at all this is a report about nothing, and saying so is
@@ -262,7 +274,7 @@ async function main() {
     }
   }
   await Promise.all(Array.from({ length: CONC }, worker));
-  try { fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1)); } catch (e) {}
+  if (!batch) try { fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1)); } catch (e) {}
 
   if (has("json")) { console.log(JSON.stringify(out, null, 1)); process.exit(0); }
 

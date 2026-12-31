@@ -1,0 +1,30 @@
+event,reported,Gregorian_if_Julian,source,card,answer,first_tag,timeline,places,locator,expected_saltire,eligible_saltire,assessment
+Acre,1291-05-18,1291-05-25,Siege_of_Acre_(1291) ¶37,wh-506,Crusades,event,"{""from"":""1095"",""to"":""1291""}",,null,0,0,"city falls before Templar redoubt, timeline endpoint only"
+Stirling Bridge,1297-09-11,1297-09-18,Battle_of_Stirling_Bridge ¶3,,,,null,,null,0,0,no dated card
+Falkirk,1298-07-22,1298-07-29,Battle_of_Falkirk ¶3,,,,null,,null,0,0,no dated card
+Curzola,1298-09-08,1298-09-15,Battle_of_Curzola table 4,,,,null,,null,0,0,date variant
+Curzola,1298-09-09,1298-09-16,Battle_of_Curzola ¶1,,,,null,,null,0,0,date variant
+Kili,1299,,"Battle_of_Kili ¶1,5",in-310,Mongol invasions of India,event,null,,null,0,0,"campaign context only, reject wh-150"
+Wadi al-Khaznadar,1299-12-22,1299-12-29,Battle_of_Wadi_al-Khaznadar ¶9,,,,null,,null,0,0,"Tuesday, conflicts with Wednesday in AH record"
+Wadi al-Khaznadar,1299-12-23,1299-12-30,Battle_of_Wadi_al-Khaznadar table 4,,,,null,,null,0,0,Wednesday agrees with AH record
+Jubilee,1300-02-22,1300-03-01,it:Antiquorum_habet_fida_relatio ¶1,,,,null,,null,0,0,"bull, pilgrimage, no battle"
+Caerlaverock,1300-07,,Siege_of_Caerlaverock ¶10,,,,null,,null,0,0,"siege, no dated card"
+Flanders,1300,,Franco-Flemish_War ¶13–16,,,,null,,null,0,0,"occupation, no single battle"
+Polish coronation,1300,,Wenceslaus_II_of_Bohemia ¶6,,,,null,,null,0,0,coronation
+Chaka,1300,,Chaka_of_Bulgaria,,,,null,,null,0,0,succession
+Nogai,1299/1300,,Nogai_Khan,ru-128,Daniel of Moscow,person,"{""from"":""1263"",""to"":""1303""}",city:1159148121,"[40.4058,56.1286]",0,0,"death year contested, context only"
+Tortosa,1300-11,,Fall_of_Ruad ¶19,,,,null,,null,0,0,"landing, reject wh-293"
+Ruad,1302/03,,Fall_of_Ruad ¶28–29,,,,null,,null,0,0,"final loss uncertain, 1302 in cited passage"
+Myinsaing,1300,,Second_Mongol_invasion_of_Burma ¶5,,,,null,,null,0,0,campaign distinct from siege
+Myinsaing,1301-01-25,1301-02-02,Second_Mongol_invasion_of_Burma ¶5,,,,null,,null,0,0,"arrival, check date convention"
+Gujarat,1299,,Alauddin_Khalji's_conquest_of_Gujarat,in-315,Khalji conquest of Gujarat,event,null,,"[72.125,23.85]",0,0,Patan regional campaign locator
+Ranthambore,1301-07,,Siege_of_Ranthambore_(1301) ¶3,in-311,Khalji dynasty,dynasty,null,,null,0,0,1300 campaign distinct from capture
+Ranthambore,1301-07,,Siege_of_Ranthambore_(1301) ¶3,in-312,Alauddin Khalji,ruler,null,,null,0,0,1300 campaign distinct from capture
+Ranthambore,1301-07,,Siege_of_Ranthambore_(1301) ¶3,in-315,Khalji conquest of Gujarat,event,null,,"[72.125,23.85]",0,0,1300 campaign distinct from capture
+Golden Spurs,1302-07-11,1302-07-19,Battle_of_the_Golden_Spurs ¶1,,,,null,,null,0,0,no dated card
+Bapheus,1302-07-27,1302-08-04,Battle_of_Bapheus ¶5 / Osman_I ¶43,,,,null,,null,0,0,"lead gives 1299, ¶15 Osman allows 1301 or 1302"
+Shaqhab,1303-04-20,1303-04-28,"Battle_of_Marj_al-Saffar_(1303) ¶5,8",,,,null,,null,0,0,compare AH
+Chittor,1303-08-26,1303-09-03,Siege_of_Chittorgarh_(1303) ¶6,in-316,Siege of Chittorgarh,battle,null,,null,0,0,"battle tag without dated site, distinguish later siege"
+Chittor,1303-08-26,1303-09-03,Siege_of_Chittorgarh_(1303) ¶6,in-312,Alauddin Khalji,ruler,null,,null,0,0,"battle tag without dated site, distinguish later siege"
+Bannockburn,1314-06-23,1314-07-01,Battle_of_Bannockburn ¶1,,,,null,,null,0,0,first of two days
+Morgarten,1315-11-15,1315-11-23,Battle_of_Morgarten ¶1,,,,null,,null,0,0,no dated card

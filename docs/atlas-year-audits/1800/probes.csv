@@ -1,0 +1,161 @@
+place,lon,lat,source_rows_1800,before_1799,before_1800,before_1801,after_1799,after_1800,after_1801,1800_grouping
+Paris,2.35,48.86,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Amsterdam,4.895,52.37,"60,114",—,—,—,Batavian Republic,Batavian Republic,Batavian Republic,State row
+Bern,7.45,46.95,91,—,—,—,—,Helvetic Republic,Helvetic Republic,State row
+Milan,9.19,45.46,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Genoa,8.93,44.41,—,—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Turin,7.68,45.07,88,—,—,—,—,Kingdom of Sardinia,Kingdom of Sardinia,State row
+Venice,12.33,45.44,—,—,—,—,—,—,—,No face at point
+Rome,12.49,41.89,99,—,Papal States,Papal States,—,Papal States,Papal States,State row
+Naples,14.26,40.85,—,—,—,—,—,Kingdom of Naples,Kingdom of Naples,State row
+Vienna,16.37,48.21,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Berlin,13.4,52.52,70,—,—,—,Kingdom of Prussia,Kingdom of Prussia,Kingdom of Prussia,State row
+Munich,11.58,48.14,74,—,—,—,Electorate of Bavaria,Electorate of Bavaria,Electorate of Bavaria,State row
+Dresden,13.74,51.05,51,—,—,—,Electorate of Saxony,Electorate of Saxony,Electorate of Saxony,State row
+Hanover,9.74,52.37,95,—,—,—,—,Electorate of Hanover,Electorate of Hanover,State row
+Warsaw,21.01,52.23,70,—,—,—,Kingdom of Prussia,Kingdom of Prussia,Kingdom of Prussia,State row
+Kraków,19.94,50.06,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Vilnius,25.28,54.68,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+St Petersburg,30.32,59.94,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+Copenhagen,12.57,55.68,—,—,—,—,Denmark–Norway,Denmark–Norway,Denmark–Norway,State row
+Oslo,10.75,59.91,40,—,—,—,Denmark–Norway,Denmark–Norway,Denmark–Norway,State row
+Stockholm,18.06,59.33,30,—,—,—,Sweden,Sweden,Sweden,State row
+Helsinki,24.94,60.17,—,—,—,—,Sweden,Sweden,Sweden,State row
+London,-0.13,51.51,"98,121",—,—,—,Kingdom of Great Britain,Kingdom of Great Britain,United Kingdom of Great Britain and Ireland,Great Britain row
+Dublin,-6.26,53.35,"98,121",—,—,—,Kingdom of Ireland,Kingdom of Ireland,United Kingdom of Great Britain and Ireland,Separate kingdom
+Edinburgh,-3.19,55.95,"98,121",—,—,—,Kingdom of Great Britain,Kingdom of Great Britain,United Kingdom of Great Britain and Ireland,Great Britain row
+Madrid,-3.69,40.41,"101,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Kingdom of Spain,Kingdom of Spain,State row
+Lisbon,-9.14,38.71,"18,79",Portuguese Empire,Portuguese Empire,Portuguese Empire,Portuguese Empire,Kingdom of Portugal,Kingdom of Portugal,State row
+Malta (Mdina),14.403,35.885,"98,121",—,—,—,—,Kingdom of Great Britain,United Kingdom of Great Britain and Ireland,Great Britain row
+Constantinople,28.976,41.0122,—,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,State row
+Belgrade,20.46,44.81,125,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,State row
+Bucharest,26.1,44.43,54,—,—,—,Principality of Wallachia,Principality of Wallachia,Principality of Wallachia,State row
+Athens,23.73,37.98,125,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,State row
+Cairo,31.24,30.04,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Alexandria,29.92,31.19,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Tunis,10.17,36.8,63,—,—,—,Beylik of Tunis,Beylik of Tunis,Beylik of Tunis,State row
+Algiers,3.06,36.75,—,—,—,—,Regency of Algiers,Regency of Algiers,Regency of Algiers,State row
+Tripoli,13.18,32.88,68,—,—,—,Tripoli,Tripoli,Tripoli,State row
+Baghdad,44.37,33.32,125,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,State row
+Mecca,39.83,21.42,125,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,Ottoman Empire,State row
+Diriyah,46.57,24.73,82,—,—,—,—,First Saudi State,First Saudi State,State row
+Tbilisi,44.7925,41.7225,86,Kingdom of Georgia,Kingdom of Georgia,Kingdom of Georgia,Kingdom of Kartli-Kakheti,Kingdom of Kartli-Kakheti,Russian Empire,State row
+Tehran,51.39,35.69,84,—,—,—,—,Qajar Iran,Qajar Iran,State row
+Kabul,69.17,34.53,111,—,—,—,—,Durrani Empire,Durrani Empire,State row
+Kandahar,65.71,31.62,111,—,—,—,—,Durrani Empire,Durrani Empire,State row
+Lahore,74.34,31.55,107,—,—,—,—,Sikh Empire,Sikh Empire,State row
+Delhi,77.23,28.66,122,Mughal Empire,Mughal Empire,Mughal Empire,Mughal Empire,Mughal Empire,Mughal Empire,State row
+Pune,73.86,18.52,80,Maratha Empire,Maratha Empire,Maratha Empire,Maratha Empire,Maratha Empire,Maratha Empire,State row
+Srirangapatna,76.69,12.42,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Hyderabad,78.49,17.39,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Calcutta,88.36,22.57,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Madras,80.27,13.08,—,—,—,—,—,—,—,No face at point
+Bombay,72.83,18.94,—,—,—,—,—,British Empire,British Empire,British Empire row
+Kandy,80.64,7.29,"65,98",—,—,—,British Ceylon,British Ceylon,British Ceylon,Separate colony
+Colombo,79.86,6.93,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Bangkok,100.5,13.75,66,—,—,—,Rattanakosin Kingdom,Rattanakosin Kingdom,Rattanakosin Kingdom,State row
+Amarapura,96.05,21.9,57,—,—,—,Konbaung dynasty,Konbaung dynasty,Konbaung dynasty,State row
+Huế,107.58,16.47,127,—,—,—,—,Tây Sơn dynasty,Tây Sơn dynasty,State row
+Saigon,106.7,10.78,100,—,—,—,—,Nguyễn lords,Nguyễn lords,State row
+Beijing,116.39,39.91,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Lhasa,91.12,29.65,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Kashgar,75.99,39.47,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Seoul,126.98,37.57,11,—,—,—,Joseon,Joseon,Joseon,State row
+Edo,139.77,35.68,76,Tokugawa shogunate,Tokugawa shogunate,Tokugawa shogunate,Tokugawa shogunate,Tokugawa shogunate,Tokugawa shogunate,State row
+Batavia,106.82,-6.14,"60,114,115",—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+Manila,120.98,14.59,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Washington,-77.04,38.9,94,United States,United States,—,United States,United States,United States,State row
+New Orleans,-90.07,29.96,117,Spanish Empire,—,—,Spanish Empire,French Louisiana,French Louisiana,French Louisiana group
+St Louis,-90.19,38.63,—,—,—,—,—,—,—,No face at point
+Mexico City,-99.13,19.43,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Havana,-82.37,23.13,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Port-au-Prince,-72.33,18.54,109,—,—,—,—,Saint-Domingue,Saint-Domingue,Separate colony
+Cap-Français,-72.2,19.76,109,—,—,—,—,Saint-Domingue,Saint-Domingue,Separate colony
+Rio de Janeiro,-43.18,-22.91,"44,79",Portuguese Empire,Portuguese Empire,Portuguese Empire,Portuguese Empire,Portuguese possessions in America and Africa,Portuguese possessions in America and Africa,Portuguese Empire row
+Buenos Aires,-58.38,-34.61,—,Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Lima,-77.04,-12.05,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Bogotá,-74.07,4.61,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Quebec,-71.21,46.81,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Sitka,-135.33,57.05,77,—,—,—,—,—,—,No face at point
+Honolulu,-157.86,21.31,62,—,—,—,Kingdom of Hawaiʻi,Kingdom of Hawaiʻi,Kingdom of Hawaiʻi,State row
+Sydney,151.21,-33.87,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Cape Town,18.42,-33.93,"71,98",—,—,—,British Cape Colony,British Cape Colony,British Cape Colony,Separate colony
+Kumasi,-1.625,6.7,31,Ashanti Empire,Ashanti Empire,Ashanti Empire,Ashanti Empire,Ashanti Empire,Ashanti Empire,State row
+Old Oyo,4.3075,8.97472,—,—,—,—,—,—,—,No face at point
+Oyo,3.93,7.85,32,—,—,—,Oyo Empire,Oyo Empire,Oyo Empire,State row
+Abomey,1.99,7.18,32,—,—,—,Oyo Empire,Oyo Empire,Oyo Empire,State row
+Gondar,37.47,12.6,35,—,—,—,Ethiopian Empire,Ethiopian Empire,Ethiopian Empire,State row
+Zanzibar,39.19,-6.16,97,—,—,—,—,Omani Empire,Omani Empire,Omani Empire row
+Antananarivo,47.52,-18.91,61,—,—,—,Merina Kingdom,Merina Kingdom,Merina Kingdom,State row
+Marengo,8.68,44.89,88,—,—,—,—,Kingdom of Sardinia,Kingdom of Sardinia,State row
+Hohenlinden,11.99,48.16,74,—,—,—,Electorate of Bavaria,Electorate of Bavaria,Electorate of Bavaria,State row
+Abukir,30.07,31.32,—,—,—,—,—,French First Republic,French First Republic,Consulate row
+Rosetta,30.42,31.4,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Philadelphia,-75.16,39.95,94,United States,United States,—,United States,United States,United States,State row
+Richmond,-77.44,37.54,94,United States,United States,—,United States,United States,United States,State row
+Mount Vernon,-77.09,38.71,94,United States,United States,—,United States,United States,United States,State row
+Monticello,-78.45,38.01,94,United States,United States,—,United States,United States,United States,State row
+Mukden,123.42,41.79,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Frankfurt,8.68,50.11,"69,75",—,—,—,Holy Roman Empire Minor States,Holy Roman Empire Minor States,Holy Roman Empire Minor States,State row
+Hamburg,9.99,53.55,"69,75",—,—,—,Holy Roman Empire Minor States,Holy Roman Empire Minor States,Holy Roman Empire Minor States,State row
+Florence,11.26,43.77,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Parma,10.33,44.8,87,—,—,—,—,Cispadane Republic,Cispadane Republic,State row
+Bologna,11.34,44.49,99,—,Papal States,Papal States,—,Papal States,Papal States,State row
+Ljubljana,14.51,46.05,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Venice (Mestre),12.24,45.49,—,—,—,—,—,—,—,No face at point
+Kuwait City,47.98,29.37,28,—,—,—,Sheikhdom of Kuwait,Sheikhdom of Kuwait,Sheikhdom of Kuwait,State row
+Lucknow,80.95,26.85,85,—,—,—,—,Awadh,Awadh,State row
+Mysore,76.64,12.3,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Arcot,79.33,12.9,113,—,—,—,—,Carnatic Sultanate,Carnatic Sultanate,State row
+Pondicherry,79.81,11.93,—,—,—,—,—,—,—,No face at point
+Phnom Penh,104.93,11.56,58,—,—,—,Post-Angkor Cambodia,Post-Angkor Cambodia,Post-Angkor Cambodia,State row
+Hanoi,105.85,21.03,127,—,—,—,—,Tây Sơn dynasty,Tây Sơn dynasty,State row
+Malacca,102.25,2.2,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Singapore,103.85,1.29,22,—,—,—,Sultanate of Johor,Sultanate of Johor,Sultanate of Johor,State row
+Jakarta (centre),106.82,-6.18,"60,114,115",—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+Yogyakarta,110.37,-7.8,25,—,—,—,Yogyakarta Sultanate,Yogyakarta Sultanate,Yogyakarta Sultanate,State row
+Macau,113.55,22.19,"79,110",Portuguese Empire,Portuguese Empire,Portuguese Empire,Portuguese Empire,Portuguese possessions in Asia,Portuguese possessions in Asia,Portuguese Colonies row
+San Juan,-66.11,18.46,"89,103",—,—,—,—,—,—,No face at point
+Santo Domingo,-69.9,18.48,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Kingston,-76.79,17.99,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Fort-de-France,-61.07,14.61,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Guadeloupe,-61.68,16.17,117,—,—,—,—,French Louisiana,French Louisiana,French Louisiana group
+Port of Spain,-61.51,10.66,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Paramaribo,-55.17,5.85,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Cayenne,-52.33,4.94,—,—,—,—,—,French Louisiana,French Louisiana,French Louisiana group
+Bombay (Salsette),72.88,19.1,"98,123",—,—,—,—,British Empire,British Empire,British Empire row
+Sydney (Parramatta),151,-33.81,"90,98",—,—,—,—,British colonies,British colonies,British colonial group
+Saint-Cloud,2.2153,48.8464,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Novhorod-Siverskyi,33.2667,51.9972,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+She County (Anhui),118.422,29.8697,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Changzhou,119.968,31.782,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Moscow,37.614,55.754,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+Old Sitka,-135.371,57.125,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+Padua,11.88,45.41,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Verona,10.99,45.44,"102,124",—,—,—,—,Habsburg monarchy,Habsburg monarchy,State row
+Madras (Fort St George),80.287,13.08,—,—,—,—,—,—,—,No face at point
+San Juan (interior),-66.07,18.4,"89,103",Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+St Louis (west),-90.3,38.63,—,United States,—,—,United States,—,—,No face at point
+Vieques,-65.5585,18.08675,—,Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Saona,-68.772,18.16925,—,Spanish Empire,Spanish Empire,Spanish Empire,Spanish Empire,Spanish colonies,Spanish colonies,Spanish Empire row
+Île à Vache,-73.704,18.105,109,—,—,—,—,Saint-Domingue,Saint-Domingue,Separate colony
+Selayar,120.43725,-6.179,—,—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+Rote,122.843,-10.91,—,—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+Laut,116.024,-3.7,—,—,—,—,Sultanate of Banjar,Sultanate of Banjar,Sultanate of Banjar,State row
+Bali (Denpasar),115.216,-8.65,17,—,—,—,Bali Kingdom,Bali Kingdom,Bali Kingdom,State row
+Makassar,119.42,-5.14,"60,114,115",—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+Ambon,128.18,-3.7,"60,114,115",—,—,—,Batavian Republic,Dutch East Indies,Dutch East Indies,Separate colony
+United States of America (card point),-97.163,39.132,—,—,—,—,—,—,—,No face at point
+United Kingdom (card point),-1.501,52.485,"98,121",—,—,—,Kingdom of Great Britain,Kingdom of Great Britain,United Kingdom of Great Britain and Ireland,Great Britain row
+South Carolina (card point),-80.556,33.745,94,United States,United States,—,United States,United States,United States,State row
+Indiana (card point),-86.169,39.63,—,—,—,—,—,—,—,No face at point
+Kentucky (card point),-84.473,37.709,94,United States,United States,—,United States,United States,United States,State row
+Turks and Caicos Islands (card point),-71.975,21.894,—,—,—,—,—,British colonies,British colonies,British colonial group
+Amsterdam (card point),4.915,52.352,"60,114",—,—,—,Batavian Republic,Batavian Republic,Batavian Republic,State row
+Beijing (card point),116.386,39.931,73,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,Qing Dynasty,State row
+Paris (card point),2.331,48.869,"93,120",—,—,—,—,French First Republic,French First Republic,Consulate row
+Cap-Haïtien (card point),-72.213,19.759,109,—,—,—,—,Saint-Domingue,Saint-Domingue,Separate colony
+Republic of North Ossetia-Alania (card point),44.269,42.99,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+Saint Petersburg (card point),30.314,59.941,77,—,—,—,Russian Empire,Russian Empire,Russian Empire,Russian Empire row
+Richmond (card point),-77.452,37.552,94,United States,United States,—,United States,United States,United States,State row
+Lahore (card point),74.348,31.562,107,—,—,—,—,Sikh Empire,Sikh Empire,State row

@@ -24,6 +24,7 @@ const byId = new Map(cards.map(c => [c.id, c]));
 const applied = [];
 for (const u of updates) {
   if (!u.id) { console.error("ERROR: an update entry has no id"); process.exit(1); }
+  require("./date-line").checkDeepTime(u, u.id);
   const card = byId.get(u.id);
   if (!card) { console.error("ERROR: no card with id", u.id); process.exit(1); }
   const before = { ...card };

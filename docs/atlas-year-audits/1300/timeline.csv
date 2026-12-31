@@ -1,0 +1,12 @@
+card,answer,first_tag,timeline,places,locator
+us-026,Ancestral Puebloan migrations,event,"{""from"":""1200"",""to"":""1300""}",pl:q49693597,"{""name"":""Mesa Verde"",""at"":[-108.4887,37.1838],""zoom"":6}"
+wh-506,Crusades,event,"{""from"":""1095"",""to"":""1291""}",,null
+wh-537,Mongol invasions of Japan,event,"{""from"":""1274"",""to"":""1281""}",pl:q2344806,"{""name"":""Hakata Bay"",""kind"":""point"",""at"":[130.3833,33.6],""within"":""Fukuoka""}"
+wh-570,Mansa Musa,person,"{""from"":""1312"",""to"":""1337""}",city:1159151603,"{""name"":""Cairo"",""at"":[31.2358,30.0444]}"
+wh-621,Renaissance,era,"{""from"":""1300"",""to"":""1600""}",,null
+cnh-485,Kublai Khan,person,"{""from"":""1260-04-15"",""to"":""1294-02-18""}",pl:q471765,"{""name"":""Shangdu"",""at"":[116.1852,42.358],""zoom"":7,""also"":[{""name"":""Khanbaliq"",""at"":[116.4,39.9333],""role"":""capital""}]}"
+cnh-491,Ayurbarwada,ruler,"{""from"":""1311-04-07"",""to"":""1320-03-01""}",city:1159151595,"{""name"":""Dadu"",""at"":[116.4,39.9333],""role"":""capital""}"
+cnh-494,Mongol invasion of Java,war,"{""from"":""1292"",""to"":""1293""}",pl:q11443,"{""name"":""Kediri"",""at"":[112.0047,-7.8111],""zoom"":7}"
+ru-111,Swedish–Novgorodian Wars,war,"{""from"":""1293"",""to"":""1351""}",,"{""name"":""Shlisselburg"",""at"":[31.0347,59.945],""zoom"":7}"
+ru-117,Uzbeg Khan,ruler,"{""from"":""1313"",""to"":""1341""}",,null
+ru-128,Daniel of Moscow,person,"{""from"":""1263"",""to"":""1303""}",city:1159148121,"{""name"":""Vladimir"",""at"":[40.4058,56.1286],""also"":[{""name"":""Moscow"",""at"":[37.6175,55.7506],""role"":""death""}]}"

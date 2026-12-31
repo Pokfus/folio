@@ -87,7 +87,7 @@ const SHIPPED = (() => { const i = APP.indexOf("const SHIPPED_QUOTES = ["), j = 
     ["British, metric", { spelling: "en-GB", units: "metric", newPerDay: 5 }],
     ["American, imperial", { spelling: "en-US", units: "imperial", newPerDay: 5 }],
   ];
-  const SETTINGS = (settings) => `localStorage.setItem("folio_v1", JSON.stringify({ cards: {}, settings: ${JSON.stringify(settings)} }));`;
+  const SETTINGS = (settings) => `localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"], cards: {}, settings: ${JSON.stringify(settings)} }));`;
 
   /* ---- B: Home, both readers, the daily pool is King's and Du Bois's ---- */
   console.log("\n\x1b[1mB) Home: the daily quote, a British and an American reader, fixed clock\x1b[0m\n");

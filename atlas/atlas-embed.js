@@ -108,10 +108,9 @@
       E.setHook(() => { if (pending) return; pending = true; requestAnimationFrame(() => { pending = false; if (h.disposed) return; for (const fn of [...listeners]) { try { fn(); } catch (e) { /* a window's redraw must not stop the others */ } } }); });
       // the hub is usable when its first level is on the GPU; until then ensure() waits, and the windows are told by onChange
       const t0 = performance.now();
-      const tick = () => { if (h.disposed) { resolve(null); return; } if (h.ready()) { try { performance.mark("a2:hub-ready"); } catch (e) {} h.readyMs = Math.round(performance.now() - t0); starting = null; resolve(h); } else setTimeout(tick, 30); };
+      const tick = () => { if (h.disposed) { resolve(null); return; } if (h.ready()) { clearTimeout(giveUp); try { performance.mark("a2:hub-ready"); } catch (e) {} h.readyMs = Math.round(performance.now() - t0); starting = null; resolve(h); } else setTimeout(tick, 30); };
       // the controller reports failure by showing a message and never becoming ready: give up after a minute
       const giveUp = setTimeout(() => { if (!h.ready() && !h.disposed) { h.ok = false; starting = null; failed = true; dispose(h); resolve(null); } }, 60000);
-      const done = resolve; void done; void giveUp;
       tick();
     });
     return starting;
@@ -131,7 +130,8 @@
     prune();
     if (windows.size || holds.size || !hub) return;
     if (idleTimer) clearTimeout(idleTimer);
-    idleTimer = setTimeout(() => { idleTimer = 0; if (!windows.size && !holds.size && hub) dispose(hub); }, ms || idleMs);
+    const delay = root.AtlasV2.compactWindows && root.AtlasV2.compactWindows() ? Math.min(idleMs, 3000) : idleMs;
+    idleTimer = setTimeout(() => { idleTimer = 0; if (!windows.size && !holds.size && hub) dispose(hub); }, ms || delay);
   }
   /* the page's idle warm-up (app.js): create the hub now, with no window, and let it go after `ms` if none comes — the first window then draws at once instead of waiting for the worker */
   function warm(opts, ms) {
@@ -152,6 +152,9 @@
     const ctl = h.ctl, v = ctl.view, L = ctl.layers;
     fit(h, spec);
     const lay = spec.layers || {};
+    // Games and study maps share a renderer. Restore its usual colours on the next non-game draw.
+    const nightGame = !!spec.game && document.body.classList.contains("night");
+    h.E.setNightGame?.(nightGame);
     L.borders = lay.borders !== false; L.provinces = !!lay.provinces; L.admin1Max = lay.admin1Max || 0; L.neutral = !!lay.neutral;
     /* `admin1Box` (2026-11-18, on request: "all atlas windows within the World War II collection should also show US state borders"): [lon0, lat0, lon1, lat1] — the core admin-1
        lines are drawn only inside it (the core carries the USA's, China's, Russia's and Britain's), and in a past year too, since a box's lines are the caller's claim for its years */
@@ -166,7 +169,7 @@
     L.relief = !!lay.relief && !h.canvas2d; if (lay.relief && lay.strength > 0) L.strength = Math.max(0.2, Math.min(1, Number(lay.strength) || 0.7));
     /* THE BIOMES IN A WINDOW (2026-12-05): `biome: true` in a spec draws the biome tint (card and glossary maps ask through biomeSetting() below: the window's
        own switch, off unless the reader turned it on — since 2026-12-06); never on the still renderer */
-    L.biomes = !!lay.biome && !h.canvas2d;
+    L.biomes = !!lay.biome && !h.canvas2d && !nightGame;   // keep hillshading over the grey game board
     v.graticule = false; v.rivers = L.rivers; v.lakes = L.lakes;
     v.riverLevelBias = lay.riverFine ? 1 : 0;   // Phase 4c: the Atlas's own density by default; one resident level finer only for a card whose subject is water (atlas-windows.js)
     v.lon = spec.lon; v.lat = spec.lat; v.zoom = spec.zoom;
@@ -544,7 +547,7 @@
     });
     let ro = null;
     if (typeof ResizeObserver === "function") { ro = new ResizeObserver(() => { dirty = true; schedule(); }); ro.observe(cv); }
-    w.stop = () => { stopped = true; if (raf) cancelAnimationFrame(raf); raf = 0; if (w.fastTimer) clearTimeout(w.fastTimer); if (w.retry) clearTimeout(w.retry); if (off) off(); if (ro) ro.disconnect(); windows.delete(w); release0(); };
+    w.stop = () => { if (stopped) return; stopped = true; w.rims.clear(); if (raf) cancelAnimationFrame(raf); raf = 0; if (w.fastTimer) clearTimeout(w.fastTimer); if (w.retry) clearTimeout(w.retry); if (off) off(); if (ro) ro.disconnect(); windows.delete(w); release0(); };
     w.isSettled = () => settled;
     return w;
   }

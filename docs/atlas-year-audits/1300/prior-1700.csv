@@ -1,0 +1,359 @@
+point,lon,lat,1690,1691,1699,1700,1701,1702,1705,1706,1707,1708,1716,1717,1718,1755,1756,1757
+Paris,2.35,48.86,france,france,france,france,france,,,france,france,france,france,france,france,france,france,france
+Amsterdam,4.895,52.37,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Bern,7.45,46.95,,,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,old_swiss_confederacy,,,
+Milan,9.19,45.46,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,,,,,,,,,
+Genoa,8.93,44.41,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa
+Turin,7.68,45.07,,,duchy_of_savoy,duchy_of_savoy,duchy_of_savoy,,,,,,,,,,,
+Venice,12.33,45.44,,,,,,,,,,,,,,,,
+Rome,12.49,41.89,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Naples,14.26,40.85,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,,,,spanish_empire,spanish_empire,spanish_empire
+Vienna,16.37,48.21,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Berlin,13.4,52.52,,,,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,,,,
+Munich,11.58,48.14,bavaria_1800,bavaria_1800,bavaria_1800,bavaria_1800,bavaria_1800,,,,,,,,,,,
+Dresden,13.74,51.05,,,,saxony_1800,saxony_1800,,,,,,,,,,,
+Hanover,9.74,52.37,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Warsaw,21.01,52.23,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Kraków,19.94,50.06,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Vilnius,25.28,54.68,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Neva delta,30.32,59.94,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Copenhagen,12.57,55.68,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,,,,,,
+Christiania,10.75,59.91,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,,,,,,
+Stockholm,18.06,59.33,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Helsinki,24.94,60.17,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+London,-0.13,51.51,england,england,england,england,england,england,england,england,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Dublin,-6.26,53.35,england,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,
+Edinburgh,-3.19,55.95,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Madrid,-3.69,40.41,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Lisbon,-9.14,38.71,portuguese_empire,portuguese_empire,portuguese_empire,portugal_1800,portugal_1800,portugal_1800,portugal_1800,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+Malta (Mdina),14.403,35.885,,,,,,,,,,,,,,,,
+Constantinople,28.976,41.0122,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Belgrade,20.46,44.81,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,ottoman,ottoman,ottoman
+Bucharest,26.1,44.43,,,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,wallachia_1800,,,,
+Athens,23.73,37.98,venice,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Cairo,31.24,30.04,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Alexandria,29.92,31.19,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Tunis,10.17,36.8,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,,,,,,,,
+Algiers,3.06,36.75,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,,,,,,,,
+Tripoli,13.18,32.88,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,,,,,
+Baghdad,44.37,33.32,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Mecca,39.83,21.42,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Diriyah,46.57,24.73,,,,,,,,,,,,,,,,
+Tbilisi,44.7925,41.7225,safavid,safavid,safavid,safavid,safavid,safavid,safavid,georgia,georgia,georgia,georgia,georgia,georgia,georgia,georgia,georgia
+Tehran,51.39,35.69,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,,,
+Kabul,69.17,34.53,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Kandahar,65.71,31.62,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Lahore,74.34,31.55,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal
+Delhi,77.23,28.66,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal
+Pune,73.86,18.52,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha
+Srirangapatna,76.69,12.42,,mysore,mysore,mysore,mysore,mysore,mysore,mysore,mysore,mysore,,,,,,
+Hyderabad,78.49,17.39,,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Calcutta,88.36,22.57,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Madras,80.27,13.08,,mughal,mughal,english_colonies,english_colonies,,,,,,,,,,,
+Bombay,72.83,18.94,,,,,,,,,,,,,,,,
+Kandy,80.64,7.29,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy
+Colombo,79.86,6.93,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Bangkok,100.5,13.75,,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,,,,,,
+Amarapura,96.05,21.9,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,,,
+Huế,107.58,16.47,,,,nguyen_lords,nguyen_lords,,,,,,,,,,,
+Gia Định,106.7,10.78,,,,nguyen_lords,nguyen_lords,,,,,,,,,,,
+Beijing,116.39,39.91,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Lhasa,91.12,29.65,,,,ganden_phodrang,ganden_phodrang,,,,,,,,,,,
+Kashgar,75.99,39.47,,,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,,,,,,qing
+Seoul,126.98,37.57,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon,joseon
+Edo,139.77,35.68,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa
+Batavia,106.82,-6.14,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Manila,120.98,14.59,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Washington,-77.04,38.9,,,,english_colonies,english_colonies,,,,,,,,,,,
+New Orleans,-90.07,29.96,,,,,,,,,,,,,,,,
+St Louis,-90.19,38.63,,,,,,,,,,,,,,,,
+Mexico City,-99.13,19.43,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Havana,-82.37,23.13,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Port-au-Prince,-72.33,18.54,,,,new_france,new_france,,,,,,,,,,,
+Cap-Français,-72.2,19.76,,,,new_france,new_france,,,,,,,,,,,
+Rio de Janeiro,-43.18,-22.91,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_overseas,portuguese_overseas,portuguese_overseas,portuguese_overseas,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+Buenos Aires,-58.38,-34.61,,,,,,,,,,,,,,,,
+Lima,-77.04,-12.05,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Bogotá,-74.07,4.61,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Québec,-71.21,46.81,,,,new_france,new_france,,,,,,,,,,,
+Sitka,-135.33,57.05,,,,,,,,,,,,,,,,
+Honolulu,-157.86,21.31,,,,,,,,,,,,,,,,
+Sydney,151.21,-33.87,,,,,,,,,,,,,,,,
+Cape Town,18.42,-33.93,,,,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,,,
+Kumasi,-1.625,6.7,,,,,,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti,ashanti
+Old Oyo,4.3075,8.97472,,,,,,,,,,,,,,,,
+Oyo,3.93,7.85,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,oyo_empire,,,
+Abomey,1.99,7.18,,,,,,,,,,,,,,,,
+Gondar,37.47,12.6,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire
+Zanzibar,39.19,-6.16,portuguese_empire,portuguese_empire,portuguese_empire,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Antananarivo,47.52,-18.91,,,,,,,,,,,,,,,,
+Marengo,8.68,44.89,,,duchy_of_savoy,duchy_of_savoy,duchy_of_savoy,,,,,,,,,,,
+Hohenlinden,11.99,48.16,bavaria_1800,bavaria_1800,bavaria_1800,bavaria_1800,bavaria_1800,,,,,,,,,,,
+Abukir,30.07,31.32,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Rosetta,30.42,31.4,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Philadelphia,-75.16,39.95,,,,english_colonies,english_colonies,,,,,,,,,,,
+Richmond,-77.44,37.54,,,,english_colonies,english_colonies,,,,,,,,,,,
+Mount Vernon,-77.09,38.71,,,,english_colonies,english_colonies,,,,,,,,,,,
+Monticello,-78.45,38.01,,,,,,,,,,,,,,,,
+Mukden,123.42,41.79,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Frankfurt,8.68,50.11,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Hamburg,9.99,53.55,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Florence,11.26,43.77,florence,florence,florence,florence,florence,florence,florence,florence,florence,florence,florence,florence,florence,,,
+Parma,10.33,44.8,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Bologna,11.34,44.49,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Ljubljana,14.51,46.05,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Venice (Mestre),12.24,45.49,,,,,,,,,,,,,,,,
+Kuwait City,47.98,29.37,,,,,,,,,,,,,,,,sheikhdom_of_kuwait
+Lucknow,80.95,26.85,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Mysore,76.64,12.3,,mysore,mysore,mysore,mysore,mysore,mysore,mysore,mysore,mysore,,,,,,
+Arcot,79.33,12.9,,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,,,
+Pondicherry,79.81,11.93,,,,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,,,
+Phnom Penh,104.93,11.56,,,,post_angkor,post_angkor,,,,,,,,,,,
+Hanoi,105.85,21.03,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,trinh_lords,,,,,,
+Malacca,102.25,2.2,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Singapore,103.85,1.29,,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor
+Jakarta (centre),106.82,-6.18,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Yogyakarta,110.37,-7.8,mataram_sultanate,mataram_sultanate,mataram_sultanate,mataram_sultanate,mataram_sultanate,mataram_sultanate,mataram_sultanate,,,,,,,yogyakarta_sultanate,yogyakarta_sultanate,yogyakarta_sultanate
+Macau,113.55,22.19,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+San Juan,-66.11,18.46,,,,,,,,,,,,,,,,
+Santo Domingo,-69.9,18.48,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Kingston,-76.79,17.99,,,,english_colonies,english_colonies,,,,,,,,,,,
+Fort-de-France,-61.07,14.61,,,,new_france,new_france,,,,,,,,,,,
+Guadeloupe,-61.68,16.17,,,,new_france,new_france,,,,,,,,,,,
+Port of Spain,-61.51,10.66,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Paramaribo,-55.17,5.85,,new_netherland,new_netherland,new_netherland,new_netherland,,,,,,,,,,,
+Cayenne,-52.33,4.94,,,,new_france,new_france,,,,,,,,,,,
+Bombay (Salsette),72.88,19.1,,,,english_colonies,english_colonies,,,,,,,,,,,
+Sydney (Parramatta),151.0,-33.81,,,,,,,,,,,,,,,,
+Saint-Cloud,2.2153,48.8464,france,france,france,france,france,,,france,france,france,france,france,france,france,france,france
+Novhorod-Siverskyi,33.2667,51.9972,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+She County (Anhui),118.422,29.8697,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Changzhou,119.968,31.782,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Moscow,37.614,55.754,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Old Sitka,-135.371,57.125,,,,,,,,,,,,,,,,
+Padua,11.88,45.41,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Verona,10.99,45.44,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Madras (Fort St George),80.287,13.08,,mughal,mughal,english_colonies,english_colonies,,,,,,,,,,,
+San Juan (interior),-66.07,18.4,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+St Louis (west),-90.3,38.63,,,,new_france,new_france,,,,,,,,,,,
+Vieques,-65.5585,18.08675,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Saona,-68.772,18.16925,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Île à Vache,-73.704,18.105,,,,new_france,new_france,,,,,,,,,,,
+Selayar,120.43725,-6.179,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Rote,122.843,-10.91,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Laut,116.024,-3.7,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar
+Bali (Denpasar),115.216,-8.65,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom,bali_kingdom
+Makassar,119.42,-5.14,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Ambon,128.18,-3.7,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Cardiff,-3.18,51.48,england,england,england,england,england,england,england,england,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Belfast,-5.93,54.6,england,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,ireland_1800,
+Berwick-upon-Tweed,-2.002,55.77,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Carlisle,-2.94,54.89,england,england,england,england,england,england,england,england,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Kelso,-2.43,55.6,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Dunbar,-2.51,55.99,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Dumfries,-3.61,55.07,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Alnwick,-1.7,55.41,england,england,england,england,england,england,england,england,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Strasbourg,7.75,48.58,france,france,france,france,france,,,france,france,france,france,france,france,france,france,france
+Barcelona,2.17,41.39,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,,,,,,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Gibraltar,-5.35,36.14,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Brussels,4.35,50.85,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,,,,,,,,,
+The Hague,4.31,52.08,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Narva,28.19,59.38,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Ivangorod,28.22,59.37,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Riga,24.11,56.95,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Reval,24.75,59.44,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Königsberg,20.51,54.71,,,,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,ducal_prussia,,,,
+Prague,14.42,50.08,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Palermo,13.36,38.12,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,,,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Cagliari,9.12,39.23,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,,,spanish_empire,,,
+Valletta,14.51,35.9,,,,,,,,,,,,,,,,
+Buda,19.04,47.5,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Temesvár,21.23,45.75,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,,,
+Sarajevo,18.41,43.86,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Kolozsvár,23.59,46.77,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Kamianets-Podilskyi,26.57,48.68,ottoman,ottoman,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Kyiv,30.52,50.45,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Azov,39.42,47.11,ottoman,ottoman,tsardom_russia,tsardom_russia,tsardom_russia,small_horde,small_horde,small_horde,small_horde,small_horde,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Bakhchysarai,33.88,44.75,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate
+Iași,27.59,47.16,,,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,principality_of_moldavia,,,,,,
+Ragusa,18.11,42.64,,,,,,,,,,,,,,,,
+Zadar,15.23,44.12,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Nafplio,22.8,37.57,,,,,,,,,,,,,,,,
+Muscat,58.59,23.61,,,,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Isfahan,51.68,32.65,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,safavid,,,
+Agra,78.02,27.18,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal
+Aurangabad,75.34,19.88,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Satara,74.0,17.68,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha,maratha
+Raigad,73.45,18.23,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha
+Bijapur,75.71,16.83,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Madurai,78.12,9.93,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,,,,,,
+Thanjavur,79.14,10.79,,,,thanjavur_maratha,thanjavur_maratha,thanjavur_maratha,thanjavur_maratha,thanjavur_maratha,thanjavur_maratha,thanjavur_maratha,,,,,,
+Goa,73.91,15.5,maratha,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha
+Surat,72.83,21.17,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha
+Dhaka,90.41,23.71,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Kathmandu,85.32,27.71,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur,,,
+Gorkha,84.63,28.0,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,,,,
+Ava,95.98,21.86,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,taungoo,,,
+Ayutthaya,100.57,14.35,,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,ayutthaya,,,,,,
+Johor,103.73,1.48,,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor,sultanate_of_johor
+Hami,93.51,42.83,,,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,dzungar,,,,,,qing
+Urga,106.92,47.92,,,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Tainan,120.21,22.99,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Nagasaki,129.87,32.75,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa,tokugawa
+Montreal,-73.56,45.51,,,,new_france,new_france,,,,,,,,,,,
+Onondaga,-76.15,42.97,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,,,,,,,,,,,
+Boston,-71.06,42.36,,,,english_colonies,english_colonies,,,,,,,,,,,
+New York,-74.01,40.71,,,,english_colonies,english_colonies,,,,,,,,,,,
+Jamestown,-76.78,37.21,,,,english_colonies,english_colonies,,,,,,,,,,,
+Williamsburg,-76.71,37.27,,,,english_colonies,english_colonies,,,,,,,,,,,
+Charleston,-79.93,32.78,,,,english_colonies,english_colonies,,,,,,,,,,,
+St Augustine,-81.31,29.89,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,,,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Santa Fe,-105.94,35.69,,,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Biloxi,-88.89,30.4,,,,new_france,new_france,,,,,,,,,,,
+Detroit,-83.05,42.33,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,,,,,,,,,,,
+Port Royal,-76.84,17.94,,,,,,,,,,,,,,,,
+Bridgetown,-59.61,13.1,,,,english_colonies,english_colonies,,,,,,,,,,,
+Cartagena,-75.55,10.42,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Potosí,-65.75,-19.58,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Salvador,-38.51,-12.97,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_overseas,portuguese_overseas,portuguese_overseas,portuguese_overseas,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+San Ignacio Miní,-55.53,-27.255,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,jesuit_reductions,,,
+Cape Coast,-1.245,5.105,,,,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,,,
+Elmina,-1.35,5.085,,,,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,,,
+Benin City,5.63,6.34,,,,,,,,,,,,,,,,
+Timbuktu,-3.0,16.77,,,,,,,,,,,,,,,,
+Mombasa,39.67,-4.05,portuguese_empire,portuguese_empire,portuguese_empire,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Meknes,-5.55,33.895,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,morocco_1800,,,
+Astrakhan,48.04,46.35,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Andorra la Vella,1.52,42.51,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,,,,,,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+La Seu d'Urgell,1.46,42.36,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,,,,,,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Avignon,4.81,43.95,nested:comtat_venaissin+france,nested:comtat_venaissin+france,nested:comtat_venaissin+france,comtat_venaissin,comtat_venaissin,,,,,,,,,,,
+Carpentras,5.05,44.06,nested:comtat_venaissin+france,nested:comtat_venaissin+france,nested:comtat_venaissin+france,comtat_venaissin,comtat_venaissin,,,,,,,,,,,
+Nancy,6.18,48.69,france,france,france,lorraine,lorraine,,,france,france,france,france,france,france,france,france,france
+Bremen,8.8,53.08,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Stade,9.47,53.6,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Wismar,11.46,53.89,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Stralsund,13.09,54.31,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Szczecin,14.55,53.43,,,,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,,,,
+Danzig,18.65,54.35,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Memel,21.14,55.71,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Magdeburg,11.63,52.13,,,,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,,,,
+Kazan,49.12,55.79,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Zaporizhzhia,35.14,47.84,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,,,
+Poltava,34.55,49.59,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,,,
+Kharkiv,36.23,49.99,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,sloboda_ukraine,,,
+Edirne,26.56,41.68,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Corinth,22.93,37.94,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,ottoman,ottoman,ottoman,ottoman
+Split,16.44,43.51,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Naples inland,14.26,40.9,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,,,,spanish_empire,spanish_empire,spanish_empire
+Kandy upland,80.71,7.3,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy
+Jaffna,80.01,9.67,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Galle,80.22,6.04,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Trincomalee,81.23,8.58,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Malacca inland,102.28,2.26,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Palembang,104.75,-2.98,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang,sultanate_of_palembang
+Banten,106.15,-6.05,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten,sultanate_of_banten
+Banda Aceh,95.32,5.55,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh,sultanate_of_aceh
+Ternate,127.36,0.79,,,,,,,,,,,,,,,,
+Makassar inland,119.47,-5.16,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Mombasa inland,39.6,-4.02,portuguese_empire,portuguese_empire,portuguese_empire,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Elmina inland,-1.37,5.15,,,,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,dutch_gold_coast,,,
+Cape Town inland,18.59,-33.89,,,,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,dutch_cape,,,
+Muscat inland,58.55,23.51,,,,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Muscat component,58.73,23.32,,,,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Curaçao,-68.96,12.15,,new_netherland,new_netherland,new_netherland,new_netherland,,,,,,,,,,,
+Aruba,-69.98,12.52,,new_netherland,new_netherland,new_netherland,new_netherland,,,,,,,,,,,
+Kolkata inland,88.4,22.53,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Fort Maurepas,-88.83,30.41,,,,new_france,new_france,,,,,,,,,,,
+Fort Detroit,-83.05,42.33,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,haudenosaunee,,,,,,,,,,,
+Fort Orange,-73.75,42.65,,,,,,,,,,,,,,,,
+Albany,-73.76,42.65,,,,,,,,,,,,,,,,
+Quebec inland,-71.3,46.8,,,,new_france,new_france,,,,,,,,,,,
+Macau inland,113.55,22.2,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+Tainan inland,120.29,23.0,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing,qing
+Narva west,28.1,59.4,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Neva south,30.3,59.78,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Neva north,30.31,60.08,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Nyen,30.4,59.94,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Fort William,88.35,22.57,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Raigarh coast,73.05,18.5,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,maratha,maratha,maratha
+Corfu,19.9,39.62,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Gotland,18.5,57.5,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Man,-4.55,54.24,england,england,england,england,england,england,england,england,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Java east,114.3,-8.2,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,blambangan,,,
+Sardinia inland,9.0,39.35,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,,,spanish_empire,,,
+Gibraltar hinterland,-5.4,36.22,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Saadi remnant,-5.86,29.76,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,saadi,,,
+Don control,42.05,49.33,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate,astrakhan_khanate
+Phan Rang,108.99,11.57,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800,dai_viet_1800
+Saray,47.25,47.2,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Lalibela,39.0462,12.0356,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire,ethiopian_empire
+Yorktown,-76.51,37.24,,,,english_colonies,english_colonies,,,,,,,,,,,
+Genoa inland,8.94,44.48,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa,genoa
+Veneto (Treviso),12.25,45.67,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Zealand (Roskilde),12.08,55.64,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,,,,,,
+Helsinki inland (Vantaa),25.04,60.29,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Malta interior (Rabat),14.39,35.88,,,,,,,,,,,,,,,,
+Thrace (Çatalca),28.46,41.14,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Algiers inland (Blida),2.83,36.47,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,,,,,,,,,
+Bombay inland (Thane),72.97,19.22,,,,english_colonies,english_colonies,,,,,,,,,,,
+Louisiana interior,-90.3,30.0,,,,,,,,,,,,,,,,
+Buenos Aires inland (Morón),-58.62,-34.65,,,,,,,,,,,,,,,,
+Oahu interior,-158.0,21.48,,,,,,,,,,,,,,,,
+Oyo northern control,4.12,8.9,,,,,,,,,,,,,,,,
+Pondicherry inland (Villianur),79.76,11.91,,,,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,,,
+Cayenne inland,-52.39,4.86,,,,new_france,new_france,,,,,,,,,,,
+Barcelona inland (Sabadell),2.11,41.55,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,,,england,great_britain,great_britain,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Gibraltar inland (San Roque),-5.39,36.21,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Ragusa inland,18.13,42.68,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa
+Morea (Argos),22.72,37.63,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,ottoman,ottoman,ottoman,ottoman
+Barbados interior,-59.55,13.16,,,,english_colonies,english_colonies,,,,,,,,,,,
+Cartagena inland,-75.43,10.37,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Split inland (Klis),16.52,43.56,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Ternate interior,127.34,0.81,,,,,,,,,,,,,,,,
+Albany inland,-73.9,42.68,,,,english_colonies,english_colonies,,,,,,,,,,,
+A Coruña,-8.41,43.36,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Riga left bank,24.05,56.95,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Chiari,9.933,45.533,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Carpi near Legnago,11.39486,45.13719,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice,venice
+Traventhal,10.32,53.9,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,,,,,,
+Klagenfurt,14.31,46.62,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Baden,8.25,48.76,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Dacca inland,90.4,23.8,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Anyer,105.88,-6.07,,,,,,,,,,,,,,,,
+Bremen-Verden (Verden),9.23,52.92,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Fort Jesus,39.68,-4.06,portuguese_empire,portuguese_empire,portuguese_empire,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,yarubid,,,,
+Goa inland (Ponda),74.01,15.4,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_colonies_1800,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire
+Leipzig,12.37,51.34,,,,saxony_1800,saxony_1800,,,,,,,,,,,
+Potsdam,13.06,52.4,,,,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,brandenburg_electorate,,,,
+Białystok,23.16,53.13,,,,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth,,,,,,,,,,,
+Speyer,8.43,49.32,,,,hre_minor_states,hre_minor_states,,,,,,,,,,,
+Cádiz,-6.29,36.53,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Arad,21.32,46.18,ottoman,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Petrovaradin,19.86,45.25,ottoman,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Buda east bank,19.08,47.49,,,,habsburg_1800,habsburg_1800,,,,,,,,,,,
+Serbia (Niš),21.9,43.32,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Rhodes,28.12,36.3,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Öland,16.53,56.72,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Åland,19.96,60.18,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Bornholm,14.91,55.12,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,denmark_norway,,,,,,
+Islay,-6.24,55.76,england,scotland,scotland,scotland,scotland,scotland,scotland,scotland,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,great_britain,
+Jaffna (Delft),79.7,9.52,,,,dutch_republic,dutch_republic,,,,,,,,,,,
+Mannar,79.98,8.98,,,,,,,,,,,,,,,,
+Kandy south (Nuwara Eliya),80.78,6.97,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy,kandy
+Curaçao interior,-69.0,12.17,,new_netherland,new_netherland,new_netherland,new_netherland,,,,,,,,,,,
+Oran,-0.64,35.7,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Chandernagore,88.36,22.86,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,,
+Pondicherry (French component),79.8,11.9,french_india,french_india,french_india,mughal,mughal,mughal,mughal,mughal,mughal,mughal,french_india,french_india,french_india,,,
+Montreal (us-052),-73.5554,45.5022,,,,new_france,new_france,,,,,,,,,,,
+Montreal (card point),-73.585,45.502,,,,new_france,new_france,,,,,,,,,,,
+Santa Fe (us-059),-105.9385,35.6876,,,spanish_empire,spanish_overseas,spanish_overseas,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_empire
+Khuldabad (wh-704),75.1888,20.0095,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Khuldabad (card point),75.1888,20.0095,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,mughal,,,
+Salem (us-193),-70.8972,42.5194,,,,english_colonies,english_colonies,,,,,,,,,,,
+Azov (ru-282),39.4181,47.1083,ottoman,ottoman,tsardom_russia,tsardom_russia,tsardom_russia,small_horde,small_horde,small_horde,small_horde,small_horde,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Streltsy uprising of 1698 (ru-284),36.8459,55.9216,,,tsardom_russia,tsardom_russia,tsardom_russia,,,,,,,,,,,
+Stockholm (ru-287),18.0686,59.3294,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Stockholm (card point),18.095,59.353,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Narva (ru-288),28.1961,59.3758,swedish_empire,swedish_empire,swedish_empire,swedish_empire,swedish_empire,,,,,,,,,,,
+Poltava (ru-292),34.5514,49.5894,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,,,
+Poltava (card point),34.57,49.574,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,zaporozhian_cossacks,,,

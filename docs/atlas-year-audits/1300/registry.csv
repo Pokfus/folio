@@ -1,0 +1,42 @@
+id,kind,title,qid,alias_or_item_neighbours,pack,cards,old_key,old_year,candidate_key,max_year,km2,current_glossary,current_title_matches
+pol:armenian_kingdom_of_cilicia,unlinked,Armenian Kingdom of Cilicia,Q335088,,False,,,,,1300,45516,,
+pol:byzantium,linked,Eastern Roman Empire,Q12544,nested:byzantium+genoa|nested:byzantium+ottoman,False,wh-436|wh-463,Eastern Roman Empire,561,Eastern Roman Empire,561,2641728,Byzantine_Empire,
+pol:chagatai_khanate,linked,Chagatai Khanate,Q487829,pol:moghulistan,False,wh-594,,,Chagatai Khanate,1300,2460894,,
+pol:chimu,unlinked,Chimú,Q581741,,False,,,,,1399,81596,,
+pol:crown_of_aragon,linked,Crown of Aragon,Q204920,pol:kingdom_of_sicily,False,wh-520,Crown of Aragon,1399,Crown of Aragon,1399,109005,,
+pol:crown_of_castile,linked,Crown of Castile,Q217196,,False,wh-520,Crown of Castile,1399,Crown of Castile,1399,356810,,
+pol:delhi_sultanate,linked,Delhi Sultanate,Q229411,,False,in-333|in-334|wh-548,Delhi Sultanate,1333,Delhi Sultanate,1333,2435414,Delhi_Sultanate,Delhi_Sultanate
+pol:eastern_ganga_dynasty,linked,Eastern Ganga dynasty,Q250515,,False,in-219|in-220,,,Eastern Ganga dynasty,1300,206352,,
+pol:emirate_of_granada,linked,Emirate of Granada,Q238445,,False,wh-520,Emirate of Granada,1399,Emirate of Granada,1300,32606,,
+pol:empire_of_trebizond,linked,Empire of Trebizond,Q178913,,False,wh-688,Empire of Trebizond,1399,Empire of Trebizond,1399,27001,,
+pol:england,linked,England,Q179876,pol:english_pale|pol:great_britain|pol:ireland_1800,False,fd-021|fl-021|wh-504|wh-518,England,1429,England,1429,326309,,England
+pol:france,linked,France,Q70972,pol:france_1920|pol:france_third_republic,False,wh-518,France,1691,France,1691,570628,,France
+pol:genoa,linked,Genoa,Q174306,nested:genoa+france,False,wh-622,Genoa,1399,Genoa,1399,23742,,Genoa
+pol:golden_horde,linked,Golden Horde,Q79965,,False,wh-598,Golden Horde,1294,Golden Horde,1300,4934149,Golden_Horde,Golden_Horde
+pol:grand_duchy_of_lithuania,linked,Grand Duchy of Lithuania,Q49683,,False,ru-113|ru-114|ru-115|ru-146,Grand Duchy of Lithuania,1399,Grand Duchy of Lithuania,1399,805026,Grand_Duchy_of_Lithuania,Grand_Duchy_of_Lithuania
+pol:hafsid_ifriqiya,unlinked,Hafsid Ifriqiya,Q752662,,False,,,,,1300,228087,,
+pol:hanthawaddy_kingdom,unlinked,Hanthawaddy Kingdom,Q1572529,,False,,,,,1399,76998,,
+pol:hoysala_empire,linked,Hoysala Empire,Q466581,,False,in-247|in-248|in-249,,,Hoysala Empire,1300,54736,,
+pol:ifat_sultanate,unlinked,Ifat Sultanate,Q157727,,False,,,,,1300,118957,,
+pol:ilkhanate,linked,Ilkhanate,Q178084,,False,hs-401|ru-116|wh-594,,,Ilkhanate,1300,3943589,,
+pol:kakatiya_dynasty,linked,Kakatiya dynasty,Q2086556,,False,in-244|in-245|in-246|in-253,,,Kakatiya dynasty,1300,298343,,
+pol:kingdom_of_bohemia,linked,Kingdom of Bohemia,Q42585,,False,wh-497,Kingdom of Bohemia,1399,Kingdom of Bohemia,1399,105973,,
+pol:kingdom_of_cyprus,unlinked,Kingdom of Cyprus,Q213638,,False,,,,,1399,9612,,
+pol:kingdom_of_majorca,unlinked,Kingdom of Majorca,Q836676,,False,,,,,1300,11563,,
+pol:kingdom_of_naples,linked,Kingdom of Naples,Q173065,pol:naples_1800,False,wh-622,,,Kingdom of Naples,1300,74608,,
+pol:kingdom_of_sicily,unlinked,Kingdom of Sicily,Q188586,pol:crown_of_aragon,False,,,,,1300,25712,,
+pol:kingdom_of_tlemcen,unlinked,Kingdom of Tlemcen,Q17030701,,False,,,,,1300,127163,,
+pol:lan_na,unlinked,Lan Na,Q1059707,,False,,,,,1300,74357,,
+pol:lordship_of_ireland,unlinked,Lordship of Ireland,Q844250,pol:england|pol:english_pale|pol:great_britain|pol:ireland_1800,False,,,,,1300,35871,,
+pol:majapahit,linked,Majapahit,Q49326,,False,wh-555,Majapahit,1363,Majapahit,1363,920434,Majapahit,Majapahit
+pol:mamluk_egypt,linked,Mamluk Sultanate,Q282428,,False,wh-485,Mamluk Sultanate,1516,Mamluk Sultanate,1516,1851917,Mamluk_Sultanate,Mamluk_Sultanate
+pol:myinsaing_kingdom,unlinked,Myinsaing Kingdom,Q3446205,,False,,,,,1300,194103,,
+pol:novgorod,linked,Novgorod Republic,Q151536,,False,ru-076,Novgorod Republic,1468,Novgorod Republic,1468,1560077,Novgorod_Republic,Novgorod_Republic
+pol:pandya,linked,Pandya dynasty,Q844910,,False,in-265|in-266|in-293|in-294|in-300|in-317,Pandya dynasty,592,Pandya dynasty,1300,217823,Pandya_dynasty,Pandya_dynasty
+pol:portugal_1800,linked,Kingdom of Portugal,Q45670,pol:portugal,False,wh-675|wh-726,Kingdom of Portugal,1600,Kingdom of Portugal,1600,94329,,
+pol:principality_of_tver,linked,Principality of Tver,Q163268,,False,ru-134|ru-135|ru-138|ru-165,Principality of Tver,1399,Principality of Tver,1399,7131,,
+pol:scotland,linked,Kingdom of Scotland,Q230791,,False,fd-021|fl-021|gw-021,Kingdom of Scotland,1595,Kingdom of Scotland,1595,78164,,
+pol:seuna_dynasty,linked,Seuna dynasty,Q5790,,False,in-243,,,Seuna dynasty,1300,485869,,
+pol:sukhothai_kingdom,unlinked,Sukhothai Kingdom,Q863279,,False,,,,,1300,391455,,
+pol:sunda_kingdom,unlinked,Sunda Kingdom,Q1469742,,False,,,,,1300,57068,,
+pol:vladimir_suzdal,linked,Vladimir-Suzdal,Q83546,nested:vladimir_suzdal+rus,False,ru-079,Principality of Rostov-Suzdal,1236,Principality of Rostov-Suzdal,1236,249170,Vladimir-Suzdal,Vladimir-Suzdal

@@ -1,0 +1,137 @@
+region,lon,lat,km2,trial_assignment,installed_owner
+East Indies,120.90650000000001,5.72925,32.10,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,120.28175,5.21325,30.88,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,122.10475,14.822000000000001,92.73,Spanish Empire,pol:spanish_overseas
+East Indies,103.77550000000001,10.47475,39.30,Khmer Empire,pol:post_angkor
+Caribbean,-82.32625,9.40625,62.35,Spanish Empire,pol:spanish_overseas
+Caribbean,-87.9345,17.23875,368.63,British Colonial Empire,pol:british_colonies_1800
+Caribbean,-74.94075000000001,23.6595,78.27,British Colonial Empire,pol:british_colonies_1800
+Caribbean,-68.772,18.16925,108.73,Spanish Empire,pol:spanish_overseas
+East Indies,98.59625,8.12625,37.36,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,98.5415,8.06775,88.12,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,99.39575,7.233750000000001,32.95,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,113.274,-8.49775,79.61,Dutch East Indies,pol:dutch_indies_1800
+East Indies,114.03425,-7.10625,49.83,Dutch East Indies,pol:dutch_indies_1800
+East Indies,114.27975,-7.1105,126.44,Dutch East Indies,pol:dutch_indies_1800
+East Indies,129.92025,-8.1045,46.37,Dutch East Indies,pol:dutch_indies_1800
+East Indies,127.78475,-8.133000000000001,361.94,Dutch East Indies,pol:dutch_indies_1800
+East Indies,127.1435,-8.06575,81.08,Portuguese Colonies,pol:portuguese_colonies_1800
+Caribbean,-61.49175,12.4465,32.39,British Colonial Empire,pol:british_colonies_1800
+Caribbean,-72.03825,21.909,206.60,British Colonial Empire,pol:british_colonies_1800
+Caribbean,-71.89625,21.7875,285.13,British Colonial Empire,pol:british_colonies_1800
+East Indies,116.024,-3.7,2098.09,Sultanate of Banjar,pol:sultanate_of_banjar
+East Indies,122.95725,-4.1365,694.05,Dutch East Indies,pol:dutch_indies_1800
+East Indies,127.1485,-3.85475,70.34,Dutch East Indies,pol:dutch_indies_1800
+East Indies,102.53975,11.649750000000001,109.51,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,127.28875000000001,-1.4155,64.75,Dutch East Indies,pol:dutch_indies_1800
+East Indies,127.48,-1.2545,172.35,Dutch East Indies,pol:dutch_indies_1800
+East Indies,128.3355,-1.62625,38.29,Dutch East Indies,pol:dutch_indies_1800
+East Indies,128.41,-3.6270000000000002,175.00,Dutch East Indies,pol:dutch_indies_1800
+East Indies,128.566,-3.5365,160.49,Dutch East Indies,pol:dutch_indies_1800
+East Indies,103.319,1.0535,127.19,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,103.148,0.5377500000000001,307.96,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,107.36625000000001,-2.90425,119.72,Sultanate of Palembang,pol:sultanate_of_palembang
+East Indies,106.7215,-2.973,213.61,Sultanate of Palembang,pol:sultanate_of_palembang
+East Indies,107.05875,-2.86775,48.44,Sultanate of Palembang,pol:sultanate_of_palembang
+East Indies,118.64975,4.42075,52.55,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.75875,3.529,113.27,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.337,6.66225,168.90,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.3,7.03925,37.43,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,134.80325,-6.4405,138.91,Dutch East Indies,pol:dutch_indies_1800
+East Indies,134.77875,-6.522,37.61,Dutch East Indies,pol:dutch_indies_1800
+East Indies,134.648,-6.4955,109.09,Dutch East Indies,pol:dutch_indies_1800
+East Indies,123.61875,13.915000000000001,31.62,Spanish Empire,pol:spanish_overseas
+Caribbean,-79.613,22.797250000000002,88.40,Spanish Empire,pol:spanish_overseas
+Caribbean,-80.91,23.240000000000002,40.24,Spanish Empire,pol:spanish_overseas
+Caribbean,-80.31925,23.12375,79.89,Spanish Empire,pol:spanish_overseas
+East Indies,134.5045,-5.4677500000000006,288.94,Dutch East Indies,pol:dutch_indies_1800
+East Indies,104.08975,0.9500000000000001,157.03,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,104.25925000000001,0.67475,32.15,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,119.837,4.91075,38.96,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,132.74625,-5.6435,93.95,Dutch East Indies,pol:dutch_indies_1800
+East Indies,132.86475000000002,-5.961,546.34,Dutch East Indies,pol:dutch_indies_1800
+East Indies,130.98175,-7.487,158.50,Dutch East Indies,pol:dutch_indies_1800
+East Indies,131.73075,-7.1690000000000005,213.70,Dutch East Indies,pol:dutch_indies_1800
+East Indies,131.99075,-6.992,32.22,Dutch East Indies,pol:dutch_indies_1800
+Caribbean,-73.70425,18.1045,46.24,Haiti,pol:saint_domingue
+East Indies,99.03,7.6175,78.04,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,121.19925,19.082,65.27,Spanish Empire,pol:spanish_overseas
+East Indies,121.28775,18.85225,95.95,Spanish Empire,pol:spanish_overseas
+East Indies,125.33475,5.3875,53.64,Spanish Empire,pol:spanish_overseas
+East Indies,103.4535,0.86825,45.09,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,103.35425000000001,0.74875,314.80,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,103.44575,0.85775,45.26,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,103.72475,0.86075,92.54,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,104.38525,0.116,71.02,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,104.49125000000001,0.23325,137.61,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,125.669,10.76425,103.81,Spanish Empire,pol:spanish_overseas
+Caribbean,-74.32825,22.78225,264.06,British Colonial Empire,pol:british_colonies_1800
+East Indies,120.85075,5.676,36.32,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,105.1105,-6.6105,123.18,Sultanate of Banten,pol:sultanate_of_banten
+East Indies,122.31450000000001,14.67925,51.41,Spanish Empire,pol:spanish_overseas
+East Indies,117.423,3.54425,54.65,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.6345,3.5692500000000003,46.54,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.5385,3.4925,34.41,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,125.1275,10.08325,203.12,Spanish Empire,pol:spanish_overseas
+East Indies,117.68125,2.829,38.97,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,117.58275,2.9115,33.54,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,107.40425,20.90275,72.06,Tây Sơn dynasty,pol:tay_son_dynasty
+East Indies,102.97475,11.388250000000001,103.47,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,122.4625,-5.6855,52.24,Dutch East Indies,pol:dutch_indies_1800
+Caribbean,-71.52075,17.586750000000002,41.20,Spanish Empire,pol:spanish_overseas
+Caribbean,-63.993,10.7815,54.98,Spanish Empire,pol:spanish_overseas
+Caribbean,-82.1555,9.162,50.90,Spanish Empire,pol:spanish_overseas
+East Indies,115.458,-8.7365,196.55,Bali,pol:bali_kingdom
+Caribbean,-62.30075,9.964500000000001,51.96,Spanish Empire,pol:spanish_overseas
+Caribbean,-60.689750000000004,9.12625,45.73,Spanish Empire,pol:spanish_overseas
+East Indies,134.53325,-5.3855,47.69,Dutch East Indies,pol:dutch_indies_1800
+East Indies,126.474,-1.8295000000000001,31.42,Dutch East Indies,pol:dutch_indies_1800
+East Indies,127.498,-3.31025,112.81,Dutch East Indies,pol:dutch_indies_1800
+East Indies,116.885,7.2445,102.62,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,110.598,20.86925,49.85,Qing Dynasty,pol:qing
+Caribbean,-78.31325,22.402250000000002,296.03,Spanish Empire,pol:spanish_overseas
+East Indies,124.28025000000001,10.59375,97.07,Spanish Empire,pol:spanish_overseas
+Caribbean,-79.09875,8.28025,43.96,Spanish Empire,pol:spanish_overseas
+Caribbean,-62.33925,9.84575,47.23,Spanish Empire,pol:spanish_overseas
+East Indies,99.926,9.4895,236.86,Rattanakosin Kingdom,pol:rattanakosin_kingdom
+East Indies,95.2255,5.882000000000001,121.90,Sultanate of Aceh,pol:sultanate_of_aceh
+East Indies,98.23925,13.199,96.23,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.17,11.4505,254.89,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,97.892,10.85525,36.75,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.47375,10.988,64.67,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.495,10.7975,58.00,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.05250000000001,12.20875,115.71,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,97.94800000000001,12.322750000000001,115.72,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.21225,10.159,44.27,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.464,12.3615,35.20,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,98.467,12.414,50.14,Konbaung Dynasty,pol:konbaung_dynasty
+East Indies,120.43725,-6.179,650.39,Dutch East Indies,pol:dutch_indies_1800
+East Indies,95.01975,5.73125,59.23,Sultanate of Aceh,pol:sultanate_of_aceh
+East Indies,120.2085,11.9295,72.43,Spanish Empire,pol:spanish_overseas
+East Indies,119.72200000000001,11.47475,98.83,Spanish Empire,pol:spanish_overseas
+East Indies,116.93900000000001,7.923,303.86,Spanish Empire,pol:spanish_overseas
+East Indies,123.92025,13.268,89.45,Spanish Empire,pol:spanish_overseas
+East Indies,124.06825,13.20625,63.89,Spanish Empire,pol:spanish_overseas
+Caribbean,-82.1985,9.34525,49.38,Spanish Empire,pol:spanish_overseas
+East Indies,109.30025,12.216000000000001,34.76,Nguyễn dynasty,pol:nguyen_lords
+East Indies,119.59100000000001,11.0635,42.15,Spanish Empire,pol:spanish_overseas
+East Indies,125.13575,1.8275000000000001,42.47,Dutch East Indies,pol:dutch_indies_1800
+East Indies,121.0395,12.2345,74.57,Spanish Empire,pol:spanish_overseas
+East Indies,124.5245,10.75,33.52,Spanish Empire,pol:spanish_overseas
+East Indies,122.843,-10.91,1210.52,Dutch East Indies,pol:dutch_indies_1800
+East Indies,124.7335,11.66775,94.70,Spanish Empire,pol:spanish_overseas
+East Indies,121.3505,12.091000000000001,76.53,Spanish Empire,pol:spanish_overseas
+East Indies,104.17975,0.76775,84.64,Sultanate of Johor,pol:sultanate_of_johor
+East Indies,123.84575000000001,13.3465,68.17,Spanish Empire,pol:spanish_overseas
+East Indies,117.56975,2.9505,66.08,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,125.46925,5.39975,34.83,Spanish Empire,pol:spanish_overseas
+East Indies,124.40325,10.632,96.39,Spanish Empire,pol:spanish_overseas
+East Indies,120.86775,13.65325,32.72,Spanish Empire,pol:spanish_overseas
+East Indies,121.1645,5.81425,44.99,Sultanate of Sulu,pol:sultanate_of_sulu
+East Indies,125.65725,9.8375,46.29,Spanish Empire,pol:spanish_overseas
+Caribbean,-73.066,21.4835,130.90,British Colonial Empire,pol:british_colonies_1800
+East Indies,125.17675,1.40375,54.80,Dutch East Indies,pol:dutch_indies_1800
+East Indies,103.815,0.8935000000000001,56.24,Sultanate of Johor,pol:sultanate_of_johor
+Caribbean,-65.5585,18.086750000000002,134.19,Spanish Empire,pol:spanish_overseas
+East Indies,106.92075,20.827,167.30,Tây Sơn dynasty,pol:tay_son_dynasty
+East Indies,123.6975,11.22925,113.61,Spanish Empire,pol:spanish_overseas

@@ -1,0 +1,56 @@
+{
+  "phase": "original",
+  "expected": 1508,
+  "accepted": 1508,
+  "missing": [],
+  "unexpected": [],
+  "bounds_misses": 0,
+  "year_pairs": 1068,
+  "title_centers": 3315,
+  "envelopes": 814,
+  "tight_envelopes": 0,
+  "clipped_labels": 0,
+  "installed": null,
+  "title": {
+    "owner": 2213,
+    "different": 62,
+    "blank land": 253,
+    "outside z4": 198
+  },
+  "seat": {
+    "owner": 352,
+    "blank land": 136,
+    "outside z4": 101
+  },
+  "other": {},
+  "999 transition": {
+    "face": 440,
+    "renamed": 0,
+    "appear": 17,
+    "vanish": 30,
+    "moved": 127,
+    "marks": 0,
+    "painted": 0,
+    "selection": 0,
+    "stack": 0,
+    "center": 21,
+    "seats": 0,
+    "changedPixels": 440,
+    "pairs": 440
+  },
+  "1000 transition": {
+    "face": 0,
+    "renamed": 0,
+    "appear": 0,
+    "vanish": 0,
+    "moved": 0,
+    "marks": 0,
+    "painted": 0,
+    "selection": 0,
+    "stack": 0,
+    "center": 0,
+    "seats": 0,
+    "changedPixels": 440,
+    "pairs": 440
+  }
+}

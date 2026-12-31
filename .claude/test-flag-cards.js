@@ -199,6 +199,7 @@ const server = http.createServer((req, res) => {
   let visit = 0;
   const study = async (id) => {
     await page.addInitScript((cid) => {
+      localStorage.setItem("folio_v1", JSON.stringify({ deckOpts: { "flags-world": { answerMode: "write" } } }));
       localStorage.setItem("folio_tour_v1", "1");
       localStorage.setItem("folio_marker_tour_v1", "1");
       sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope: { type: "card", id: cid }, queue: [cid], id: cid, qi: 0, rev: false, studied: 0 }));
@@ -270,8 +271,8 @@ const server = http.createServer((req, res) => {
   ok("the prompt is there and says what to do", /whose flag is shown/i.test(front.qtext), front.qtext.slice(0, 90));
   ok("…with a blank to type the answer into", front.blanks >= 1, front.blanks);
 
-  /* ---------- 3. the reveal is the World Geography answer side ----------------------------- */
-  sect("3. the reveal is its twin's answer side, and the credit is one press away");
+  /* ---------- 3. the reveal keeps the flag and credits -------------------------------- */
+  sect("3. the reveal names the country and the credit is one press away");
   await page.fill(".blank-input", card.answerText);
   await page.evaluate(() => document.querySelector("#reveal-btn").click());
   await page.waitForTimeout(400);
@@ -291,10 +292,9 @@ const server = http.createServer((req, res) => {
       why: !!document.querySelector(".elab-box, .elab-tab"),
     };
   });
-  const twin = byId.get("gw-" + card.id.slice(3));
   ok("the answer names the country", back.term.trim().toLowerCase() === String(card.answerText).toLowerCase(), back.term);
-  ok("…with the twin's figures grid beside it", back.facts.join("|") === (twin.facts || []).map((r) => r[0]).join("|"), back.facts);
-  ok("…and its date line", back.dates.length > 0, back.dates);
+  ok("…without the country’s figures grid", !back.facts.length, back.facts);
+  ok("…without a separate data section", !back.dates.length, back.dates);
   ok("…and its citations", back.sources === (card.sources || []).length, [back.sources, (card.sources || []).length]);
   /* THE ANSWER BOX DRAWS NO FLAG (Sep 2026, on request): the front's own flag is two inches above it. */
   ok("the answer box draws no flag of its own", !back.avFlag);

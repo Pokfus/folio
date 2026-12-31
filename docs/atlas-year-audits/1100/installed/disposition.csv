@@ -1,0 +1,148 @@
+fid,source_id,raw,group,approved,expected,installed
+2212,sd_alodia,Alodia,13,retain,"[""pol:alodia""]","[[""pol:alodia"",""Alodia"",""linked"",""Q449639"",347,1414,892,[]]]"
+2655,,Classic Veracruz Culture,14,retain,"[""pol:classic_veracruz""]","[[""pol:classic_veracruz"",""Classic Veracruz culture"",""unlinked"",""Q2379418"",705,1110,1551,[]]]"
+3144,sd_makuria_k_3,Makuria,13,retain,"[""pol:makuria""]","[[""pol:makuria"",""Makuria"",""linked"",""Q829356"",911,1168,1617,[""Old Dongola""]]]"
+3153,,Yenisei Kyrgyz,10,retain,"[""pol:yenisei_kyrgyz""]","[[""pol:yenisei_kyrgyz"",""Yenisei Kyrgyz"",""unlinked"",""Q83142"",850,1205,1537,[]]]"
+3198,id_srivijaya_emp,Srivijaya,12,retain,"[""pol:srivijaya""]","[[""pol:srivijaya"",""Srivijaya"",""linked"",""Q234197"",718,1138,1576,[""Palembang""]]]"
+3587,mx_toltec,Toltec,14,gap,[],[]
+3637,,Chimor,14,gap,[],[]
+3750,,Tamna,10,retain,"[""pol:tamna""]","[[""pol:tamna"",""Tamna"",""linked"",""Q28057"",936,1278,830,[]]]"
+3755,is_icelandic_commonwealth,Icelandic Commonwealth,14,add,"[""pol:icelandic_commonwealth""]","[[""pol:icelandic_commonwealth"",""Icelandic Commonwealth"",""unlinked"",""Q62389"",1094,1110,2033,[]]]"
+3787,kr_goryeo_k,Goryeo,10,retain,"[""pol:goryeo""]","[[""pol:goryeo"",""Goryeo"",""linked"",""Q28208"",1094,1110,2032,[]]]"
+3807,,Zagwe dynasty,13,retain,"[""pol:zagwe""]","[[""pol:zagwe"",""Zagwe dynasty"",""linked"",""Q140446"",947,1271,1877,[""Lalibela""]]]"
+3879,gt_tikal_early_postclassic,Later Mayan City-States,14,gap,[],[]
+3889,in_chaulukya_dyn,Chaulukya Dynasty,11,gap,[],[]
+4063,fr_capetian_k_1,Duchy of Brittany,5,gap,[],[]
+4153,fr_capetian_k_1,County of Flanders,5,gap,[],[]
+4205,,Jaemtland,8,gap,[],[]
+4213,,Giudicato of Cagliari,7,add,"[""pol:judicate_of_cagliari""]","[[""pol:judicate_of_cagliari"",""Judicate of Cagliari"",""unlinked"",""Q2297073"",1094,1110,2035,[]]]"
+4218,,Giudicato of Gallura,7,add,"[""pol:judicate_of_gallura""]","[[""pol:judicate_of_gallura"",""Judicate of Gallura"",""unlinked"",""Q2723760"",1094,1110,2036,[]]]"
+4257,,Viking settlements,4,gap,[],[]
+4287,,Sunda Kingdom,12,gap,[],[]
+4295,,Duchy of Naples,7,gap,[],[]
+4353,cn_xixia,Western Xia,10,add,"[""pol:western_xia""]","[[""pol:western_xia"",""Western Xia"",""linked"",""Q7427"",1094,1110,2046,[]]]"
+4355,us_chaco_2,Puebloans - Chaco Regional System,14,gap,[],[]
+4366,,County of Pallars Jussà,5,gap,[],[]
+4368,,County of Pallars Sobirà,5,gap,[],[]
+4376,ua_kievan_rus,Kievan Rus',8,retain,"[""pol:rus""]","[[""pol:rus"",""Kievan Rus'"",""linked"",""Q1108445"",1094,1110,2041,[""Kyiv""]]]"
+4380,cn_qocho_k,Qocho Kingdom,9,gap,[],[]
+4387,mn_khitan_1,Liao Dynasty,10,add,"[""pol:liao_dynasty""]","[[""pol:liao_dynasty"",""Liao dynasty"",""linked"",""Q4958"",1094,1110,2039,[]]]"
+4389,,County of Ampuria,5,gap,[],[]
+4393,,Republic of Venice,3,retain,"[""pol:venice""]","[[""pol:venice"",""Venice"",""linked"",""Q4948"",1099,1110,2071,[]]]"
+4395,,Kingdom of Janggala,12,gap,[],[]
+4399,,Early Balinese Kingdoms,12,gap,[],[]
+4442,dk_danish_k,Kingdom of Denmark,8,gap,[],[]
+4444,id_kediri_k,Kediri Kingdom,12,gap,[],[]
+4454,,Kashmir,11,gap,[],[]
+4455,,Principality of Volhynia,8,gap,[],[]
+4459,dk_danish_k,(Kingdom of Denmark),8,no overlay,[],[]
+4462,kh_angkor_1,Khmer Empire,12,retain,"[""pol:khmer""]","[[""pol:khmer"",""Khmer Empire"",""linked"",""Q201705"",1056,1187,1773,[""Yasodharapura""]]]"
+4467,,Takrur,13,add,"[""pol:takrur""]","[[""pol:takrur"",""Takrur"",""linked"",""Q2272880"",1094,1110,2045,[]]]"
+4470,,Tibetans,10,gap,[],[]
+4471,in_chauhana_dyn,Chauhan Dynasty,11,gap,[],[]
+4474,fr_capetian_k_1,County of Nevers,5,gap,[],[]
+4475,pl_piast_dyn_1,Kingdom of Poland,8,gap,[],[]
+4491,pl_piast_dyn_1,(Kingdom of Poland),8,no overlay,[],[]
+4497,cn_dali_k,Kingdom of Dali,10,add,"[""pol:kingdom_of_dali""]","[[""pol:kingdom_of_dali"",""Kingdom of Dali"",""linked"",""Q26472"",1096,1107,2048,[]]]"
+4508,in_ganga_k,Eastern Ganga Kingdom,11,add,"[""pol:eastern_ganga_dynasty""]","[[""pol:eastern_ganga_dynasty"",""Eastern Ganga dynasty"",""linked"",""Q250515"",1099,1110,2055,[]]]"
+4510,in_paramara_dyn,Paramara Dynasty,11,gap,[],[]
+4512,sv_swedish_k_1,Kingdom of Sweden,8,gap,[],[]
+4514,pk_sind_abbasid_fatimid,Sind-Habbari Dynasty,11,gap,[],[]
+4518,,Southern Song,10,rename,"[""pol:song""]","[[""pol:song"",""Northern Song dynasty"",""linked"",""Q7462"",1096,1107,2049,[]]]"
+4522,fr_capetian_k_1,Kingdom of Arles,5,gap,[],[]
+4530,fr_capetian_k_1,County of Toulouse,5,gap,[],[]
+4532,es_taifas,Taifa of Dénia,6,gap,[],[]
+4537,no_norway_k_1,Old Kingdom of Norway,8,gap,[],[]
+4547,th_lavo_k_2,Lavo Kingdom,12,gap,[],[]
+4558,gb_england_norman,County of Maine,4,gap,[],[]
+4559,,Hamdanid Emirates,2,gap,[],[]
+4560,mm_bagan,Pagan Kingdom,12,retain,"[""pol:pagan""]","[[""pol:pagan"",""Pagan Kingdom"",""linked"",""Q888574"",1066,1187,1994,[""Bagan""]]]"
+4569,,County of Rosellón,5,gap,[],[]
+4580,tn_zirid_dyn,Zirid dynasty,6,gap,[],[]
+4582,in_lohara_dyn,Lohara Dynasty,11,gap,[],[]
+4585,th_haribhunjaya_k,Haripuñjaya,12,gap,[],[]
+4587,fr_capetian_k_1,County of Anjou,5,gap,[],[]
+4595,,Uyunid Emirate,2,gap,[],[]
+4599,sl_polonnaruva,Kingdom of Polonnaruwa,11,add,"[""pol:kingdom_of_polonnaruwa""]","[[""pol:kingdom_of_polonnaruwa"",""Kingdom of Polonnaruwa"",""unlinked"",""Q3167772"",1094,1109,2038,[]]]"
+4600,,Giudicato of Arborea,7,add,"[""pol:judicate_of_arborea""]","[[""pol:judicate_of_arborea"",""Judicate of Arborea"",""unlinked"",""Q1241847"",1094,1110,2034,[]]]"
+4601,,Chámpa,12,retain,"[""pol:champa""]","[[""pol:champa"",""Champa"",""linked"",""Q216786"",1072,1187,2000,[]]]"
+4606,,Principality of Pereyaslavl,8,gap,[],[]
+4609,,Hammadid Dynasty,6,gap,[],[]
+4612,,Volga Bulgaria,8,retain,"[""pol:volga_bulgaria""]","[[""pol:volga_bulgaria"",""Volga Bulgaria"",""linked"",""Q185488"",1072,1235,2014,[]]]"
+4619,td_kanem,Empire of Kanem,13,retain,"[""pol:kanem_bornu""]","[[""pol:kanem_bornu"",""Empire of Kanem"",""linked"",""Q1139762"",1072,1384,2009,[]]]"
+4623,,Ngô Dynasty,12,retain,"[""pol:dai_viet""]","[[""pol:dai_viet"",""Dai Viet"",""linked"",""Q703919"",1096,1107,2047,[]]]"
+4627,,Norse Greenland,14,gap,[],[]
+4633,in_kamarupa_k,Kamarupa Kingdom,11,retain,"[""pol:kamarupa""]","[[""pol:kamarupa"",""Kamarupa"",""unlinked"",""Q1194765"",1072,1138,2008,[]]]"
+4635,,Giudicato of Logudoro,7,add,"[""pol:judicate_of_logudoro""]","[[""pol:judicate_of_logudoro"",""Judicate of Logudoro"",""unlinked"",""Q1761381"",1094,1110,2037,[]]]"
+4638,,Principality of Smolensk,8,gap,[],[]
+4640,it_st_peter_rep_2,Papal States,7,retain,"[""pol:papal_states""]","[[""pol:papal_states"",""Papal States"",""linked"",""Q170174"",1099,1110,2062,[]]]"
+4641,in_gahadavala_dyn,Gahadavala Dynasty,11,gap,[],[]
+4643,fr_capetian_k_1,Kingdom of France,5,retain,"[""pol:france""]","[[""pol:france"",""France"",""linked"",""Q70972"",1100,1105,2076,[]]]"
+4645,,Novgorod Republic,8,gap,[],[]
+4646,mr_wagadu_3,Ghana Empire,13,retain,"[""pol:ghana_empire""]","[[""pol:ghana_empire"",""Ghana Empire"",""linked"",""Q206789"",793,1201,1680,[""Koumbi Saleh""]]]"
+4648,,Principality of Polotsky,8,retain,"[""pol:polotsk""]","[[""pol:polotsk"",""Principality of Polotsk"",""linked"",""Q517333"",1085,1110,2021,[]]]"
+4651,,Republic of Pisa,7,retain,"[""pol:pisa""]","[[""pol:pisa"",""Pisa"",""linked"",""Q1365493"",1099,1110,2063,[]]]"
+4655,,Principality of Peremyshl,8,gap,[],[]
+4659,,Ziyadid dynasty,2,gap,[],[]
+4660,,Zurayid dynasty,2,gap,[],[]
+4672,fr_capetian_k_1,County of Blôis,5,gap,[],[]
+4674,in_chandela_k,Chandela Kingdom,11,gap,[],[]
+4678,fr_aquitania_duc_2;fr_capetian_k_1,(Allegiance of Duchy of Aquitaine to Kingdom of France),5,no overlay,[],[]
+4680,fr_aquitania_duc_2,Duchy of Aquitaine,5,gap,[],[]
+4681,in_pala_emp,Pala Empire,11,add,"[""pol:pala_dynasty""]","[[""pol:pala_dynasty"",""Pala dynasty"",""linked"",""Q668412"",1094,1110,2040,[]]]"
+4684,fr_capetian_k_1,County of Vermandois,5,gap,[],[]
+4686,fr_capetian_k_1,(Kingdom of France),5,no overlay,[],[]
+4691,,Principality of Kiev,8,gap,[],[]
+4693,kz_kimek_conf,Kimek-Kipchak confederation,8,gap,[],[]
+4694,,Principality of Terebovlia,8,gap,[],[]
+4695,,Halych-Volhynia occupation,8,gap,[],[]
+4699,,Principality of Chernigov,8,retain,"[""pol:chernigov""]","[[""pol:chernigov"",""Principality of Chernigov"",""linked"",""Q1322662"",1094,1235,2028,[""Chernihiv""]]]"
+4700,,Principality of Rostov-Suzdal,8,retain,"[""pol:vladimir_suzdal""]","[[""pol:vladimir_suzdal"",""Principality of Rostov-Suzdal"",""linked"",""Q83546"",1056,1125,1987,[]]]"
+4701,,Kingdom of Duklja,3,gap,[],[]
+4703,it_sicily_k_1,Norman Italy,7,gap,[],[]
+4706,,Khwarezmid Dynasty,9,gap,[],[]
+4711,jp_heian,Heian Japan,10,gap,[],[]
+4712,,Kingdom of the Isles,4,gap,[],[]
+4715,,Eastern Kara-Khanids,9,gap,[],[]
+4720,,Northern Fujiwara,10,gap,[],[]
+4721,rs_serbia_k,Grand Principality of Serbia,3,gap,[],[]
+4724,af_ghaznavid_emp,Ghaznavid Empire,9,gap,[],[]
+4726,fr_capetian_k_1,County of Champagne,5,gap,[],[]
+4727,es_castile_k,Kingdom of Castile,5,add,"[""pol:leon_castile"",""pol:valencia""]","[[""pol:leon_castile"",""León and Castile"",""unlinked"",""Q179293"",1100,1101,2078,[]],[""pol:valencia"",""Valencia under Jimena"",""unlinked"",""Q15714699"",1099,1101,2070,[]]]"
+4728,,County of Edessa,2,add,"[""pol:county_of_edessa""]","[[""pol:county_of_edessa"",""County of Edessa"",""linked"",""Q232806"",1099,1103,2053,[]]]"
+4729,de_empire_1,(Holy Roman Empire),7,no overlay,[],[]
+4730,gb_brythonic_k,Kingdom of Gwynedd,4,retain,"[""pol:gwynedd""]","[[""pol:gwynedd"",""Kingdom of Gwynedd"",""unlinked"",""Q816814"",1100,1105,2077,[]]]"
+4731,es_taifas,Taifa of Zaragoza,6,add,"[""pol:taifa_of_zaragoza""]","[[""pol:taifa_of_zaragoza"",""Taifa of Zaragoza"",""unlinked"",""Q33061"",1100,1101,2082,[]]]"
+4732,tr_rum_sultanate,Sultanate of Rum,3,add,"[""pol:sultanate_of_rum""]","[[""pol:sultanate_of_rum"",""Sultanate of Rum"",""linked"",""Q975405"",1099,1106,2067,[]]]"
+4733,gb_alba_k,Kingdom of Alba,4,add,"[""pol:scotland""]","[[""pol:scotland"",""Kingdom of Scotland"",""linked"",""Q230791"",1100,1105,2081,[]]]"
+4734,,Danishmendids,3,add,"[""pol:danishmendids""]","[[""pol:danishmendids"",""Danishmendids"",""unlinked"",""Q846670"",1099,1106,2054,[]]]"
+4735,es_taifas,Taifa of Tortosa,6,gap,[],[]
+4736,ma_almoravid_dyn,Almoravid Dynasty,6,gap,[],[]
+4737,es_taifas,Taifa of Albarracín,6,add,"[""pol:taifa_of_albarrac_n""]","[[""pol:taifa_of_albarrac_n"",""Taifa of Albarracín"",""unlinked"",""Q2060937"",1099,1101,2068,[]]]"
+4738,ir_seljuk_sultanate,Great Seljuk Empire,9,retain,"[""pol:seljuk""]","[[""pol:seljuk"",""Seljuk Empire"",""linked"",""Q3708094"",1099,1103,2066,[""Isfahan""]]]"
+4739,,Armenian Kingdom of Cilicia,2,gap,[],[]
+4740,,County of Barcelona,5,gap,[],[]
+4741,it_genoa_rep_1,Republic of Genoa,7,retain,"[""pol:genoa""]","[[""pol:genoa"",""Genoa"",""linked"",""Q174306"",1099,1110,2057,[]]]"
+4742,hu_arpad_dyn,Kingdom of Hungary,8,gap,[],[]
+4743,tn_fatimid_cal,Fatimid Caliphate,1,retain,"[""pol:fatimid""]","[[""pol:fatimid"",""Fatimid Caliphate"",""linked"",""Q160307"",1099,1110,2056,[""Cairo""]]]"
+4744,gb_england_norman,Norman England,4,add,"[""pol:england"",""pol:normandy""]","[[""pol:england"",""England"",""linked"",""Q179876"",1100,1105,2075,[]],[""pol:normandy"",""Normandy"",""linked"",""Q842091"",1100,1105,2079,[]]]"
+4745,,County of Osona,5,gap,[],[]
+4746,,County of Berga,5,gap,[],[]
+4747,gb_brythonic_k,(Brythonic Kingdoms),4,no overlay,[],[]
+4748,es_aragon_k,Kingdom of Aragon,5,add,"[""pol:aragon_and_pamplona""]","[[""pol:aragon_and_pamplona"",""Aragon and Pamplona"",""unlinked"",""Q199442"",1100,1101,2073,[]]]"
+4749,gb_england_norman,(Kingdom of England),4,no overlay,[],[]
+4750,in_kalyani_chalukya_emp,Western Chalukya Empire,11,add,"[""pol:western_chalukyas""]","[[""pol:western_chalukyas"",""Western Chalukyas"",""linked"",""Q14624218"",1099,1110,2072,[]]]"
+4751,il_jerusalem_k_1,Kingdom of Jerusalem,1,gap,[],[]
+4752,de_empire_1,Holy Roman Empire,7,add,"[""pol:holy_roman_empire""]","[[""pol:holy_roman_empire"",""Holy Roman Empire"",""linked"",""Q12548"",1099,1110,2060,[]]]"
+4753,gb_brythonic_k,Kingdom of Powys,4,retain,"[""pol:powys""]","[[""pol:powys"",""Kingdom of Powys"",""unlinked"",""Q769782"",1100,1105,2080,[]]]"
+4754,es_taifas,(Taifas of Iberia),6,no overlay,[],[]
+4755,,County of Urgell,5,gap,[],[]
+4756,ge_georgia_k_2,Kingdom of Georgia,9,retain,"[""pol:georgia""]","[[""pol:georgia"",""Kingdom of Georgia"",""linked"",""Q154667"",1099,1110,2058,[""Kutaisi""]]]"
+4757,gb_brythonic_k,Brythons,4,retain,"[""pol:brythons""]","[[""pol:brythons"",""Brythons"",""unlinked"",""Q849967"",1100,1105,2074,[]]]"
+4758,in_chola_emp,Chola Empire,11,retain,"[""pol:chola""]","[[""pol:chola"",""Chola dynasty"",""linked"",""Q6806806"",1099,1109,2052,[""Puhar""]]]"
+4759,es_taifas,Taifa of Alpuente,6,gap,[],[]
+4760,tr_byzantine_emp_3,Byzantine Empire,3,retain,"[""pol:byzantium""]","[[""pol:byzantium"",""Byzantine Empire"",""linked"",""Q12544"",1099,1103,2051,[""Constantinople""]]]"
+4761,,Najahid Dynasty,2,gap,[],[]
+4762,ru_ryazan_principality,Principality of Ryazan,8,gap,[],[]
+4763,bd_sena_dyn,Sena Dynasty,11,gap,[],[]
+4764,,Principality of Antioch,2,gap,[],[]

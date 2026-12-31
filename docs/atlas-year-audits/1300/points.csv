@@ -1,0 +1,1426 @@
+control,proxy,lon,lat,source,region
+Cairo (EG),Cairo,31.24967,30.06263,GeoNames 360630,1
+Alexandria (EG),Alexandria,29.91582,31.20176,GeoNames 361058,1
+Gaza (PS),Gaza,34.46672,31.50161,GeoNames 281133,1
+Hebron (PS),Hebron,35.0938,31.52935,GeoNames 285066,1
+Nablus (PS),Nablus,35.25444,32.22111,GeoNames 282615,1
+Damascus (SY),Damascus,36.29128,33.5102,GeoNames 170654,1
+Homs (SY),Homs,36.72559,34.72405,GeoNames 169577,1
+Hama (SY),Ḩamāh,36.75783,35.13179,GeoNames 170017,1
+Aleppo (SY),Aleppo,37.16117,36.20124,GeoNames 170063,1
+Raqqa (SY),Ar Raqqah,39.00788,35.95283,GeoNames 172955,1
+Tartus (SY),Ţarţūs,35.88659,34.88902,GeoNames 163345,1
+Arwad (SY),Arwād,35.85854,34.85604,GeoNames 172880,1
+Birecik (TR),Birecik,37.97841,37.02577,GeoNames 321062,1
+Mardin (TR),Mardin,40.74357,37.31309,GeoNames 304797,1
+Mosul (IQ),Mosul,43.11889,36.335,GeoNames 99072,1
+Baghdad (IQ),Baghdad,44.40088,33.34058,GeoNames 98182,1
+Basra (IQ),Basrah,47.7804,30.50852,GeoNames 99532,1
+Mecca (SA),Makkah,39.82563,21.42664,GeoNames 104515,1
+Medina (SA),Madinah,39.61417,24.46861,GeoNames 109223,1
+Jeddah (SA),Jeddah,39.18624,21.49012,GeoNames 105343,1
+Aden (YE),Aden,45.03852,12.77957,GeoNames 415189,1
+Ta'izz (YE),Taiz,44.02091,13.57952,GeoNames 70225,1
+Sana'a (YE),Sanaa,44.20646,15.35452,GeoNames 71137,1
+Zabid (YE),Zabīd,43.31518,14.1951,GeoNames 69500,1
+Muscat (OM),Muscat,58.40778,23.58413,GeoNames 287286,1
+Hormuz (IR),Hormoz,56.4529,27.095,GeoNames 131231,1
+Tripoli (LB),Tripoli,35.84415,34.43352,GeoNames 266826,1
+Tyre (LB),Tyre,35.19389,33.27333,GeoNames 267008,1
+Sidon (LB),Sidon,35.37148,33.55751,GeoNames 268064,1
+Beirut (LB),Beirut,35.50157,33.89332,GeoNames 276781,1
+Acre (IL),Acre,35.07647,32.92814,GeoNames 295721,1
+Haifa (IL),Haifa,34.99928,32.81303,GeoNames 294801,1
+Jaffa (IL),Jaffa,34.75224,32.05043,GeoNames 293253,1
+Caesarea (IL),Caesarea,34.90459,32.51888,GeoNames 7117228,1
+Atlit (IL),Atlit,34.94236,32.68889,GeoNames 295613,1
+Famagusta (CY),Famagusta,33.94135,35.12489,GeoNames 146617,1
+Nicosia (CY),Nicosia,33.35397,35.17284,GeoNames 146268,1
+Limassol (CY),Limassol,33.03794,34.68406,GeoNames 146384,1
+Paphos (CY),Paphos,32.42451,34.77679,GeoNames 146214,1
+Sogut (TR),Söğüt,30.18486,40.0143,GeoNames 300468,2
+Bilecik (TR),Bilecik,29.97932,40.14192,GeoNames 750598,2
+Yenisehir (TR),Yenişehir,29.65306,40.26444,GeoNames 737611,2
+Iznik (TR),İznik,29.72111,40.42861,GeoNames 745026,2
+Izmit (TR),İzmit,29.92928,40.76499,GeoNames 745028,2
+Bursa (TR),Bursa,29.06013,40.19559,GeoNames 750269,2
+Eskisehir (TR),Eskişehir,30.52056,39.77667,GeoNames 315202,2
+Konya (TR),Konya,32.48464,37.87135,GeoNames 306571,2
+Kayseri (TR),Kayseri,35.48528,38.73222,GeoNames 308464,2
+Sivas (TR),Sivas,37.01611,39.74833,GeoNames 300619,2
+Erzurum (TR),Erzurum,41.27694,39.90861,GeoNames 315368,2
+Erzincan (TR),Erzincan,39.49015,39.73919,GeoNames 315373,2
+Ankara (TR),Ankara,32.85427,39.91987,GeoNames 323786,2
+Amasya (TR),Amasya,35.83306,40.65333,GeoNames 752015,2
+Sinop (TR),Sinop,35.16253,42.02683,GeoNames 739600,2
+Kastamonu (TR),Kastamonu,33.77528,41.37805,GeoNames 743882,2
+Tokat (TR),Tokat,36.55444,40.31389,GeoNames 738743,2
+Karaman (TR),Karaman,33.215,37.18111,GeoNames 309527,2
+Kutahya (TR),Kütahya,29.98333,39.42417,GeoNames 305268,2
+Manisa (TR),Manisa,27.42647,38.61202,GeoNames 304827,2
+Birgi (TR),Birgi,28.05917,38.25028,GeoNames 321059,2
+Izmir (TR),İzmir,27.13838,38.41273,GeoNames 311046,2
+Selcuk (TR),Selçuk,27.36849,37.95137,GeoNames 301256,2
+Didim (TR),Didim,27.25643,37.38496,GeoNames 297090,2
+Antalya (TR),Antalya,30.69556,36.90812,GeoNames 323777,2
+Alanya (TR),Alanya,31.99982,36.54375,GeoNames 324190,2
+Tarsus (TR),Tarsus,34.89277,36.91766,GeoNames 299817,2
+Adana (TR),Adana,35.32531,36.98615,GeoNames 325363,2
+Kozan (TR),Kozan,35.81573,37.45517,GeoNames 306112,2
+Yumurtalik (TR),Yumurtalık,35.78938,36.76863,GeoNames 296137,2
+Kizkalesi (TR),Kızkalesi,34.14199,36.46192,GeoNames 437794,2
+Istanbul (TR),Istanbul,28.94966,41.01384,GeoNames 745044,2
+Edirne (TR),Edirne,26.55597,41.67719,GeoNames 747712,2
+Gelibolu (TR),Gelibolu,26.67174,40.40836,GeoNames 746983,2
+Trabzon (TR),Trabzon,39.72694,41.005,GeoNames 738648,2
+Thessaloniki (GR),Thessaloníki,22.93493,40.64072,GeoNames 734077,2
+Serres (GR),Sérres,23.54757,41.08499,GeoNames 734330,2
+Mystras (GR),Mystrás,22.37216,37.06853,GeoNames 256886,2
+Patras (GR),Pátra,21.73508,38.2462,GeoNames 255683,2
+Kyllini (GR),Kyllíni,21.14503,37.93542,GeoNames 259813,2
+Athens (GR),Athens,23.72784,37.98376,GeoNames 264371,2
+Thebes (GR),Thívai,23.31889,38.325,GeoNames 252910,2
+Arta (GR),Árta,20.98561,39.16014,GeoNames 264559,2
+Ioannina (GR),Ioánnina,20.85187,39.66341,GeoNames 261779,2
+Corfu (GR),Corfu,19.92016,39.62441,GeoNames 2463679,2
+Zakynthos (GR),Zakynthos,20.89555,37.78022,GeoNames 251280,2
+Argostoli (GR),Argostólion,20.48903,38.18109,GeoNames 264668,2
+Methoni (GR),Methóni,21.70486,36.81973,GeoNames 257122,2
+Koroni (GR),Koróni,21.95794,36.79526,GeoNames 259265,2
+Chalkida (GR),Chalkída,23.60284,38.46354,GeoNames 260133,2
+Naxos (GR),Náxos,25.37639,37.10556,GeoNames 256632,2
+Heraklion (GR),Irákleion,25.14341,35.32787,GeoNames 261745,2
+Rhodes (GR),Rhodes,28.22199,36.43556,GeoNames 400666,2
+Kos (GR),Kos,27.28768,36.89295,GeoNames 259245,2
+Chios (GR),Chios,26.13718,38.36875,GeoNames 259973,2
+Mytilene (GR),Mytilene,26.55529,39.10772,GeoNames 256866,2
+Myrina (GR),Mýrina,25.06359,39.87483,GeoNames 256930,2
+Samothraki (GR),Samothráki,25.52222,40.47333,GeoNames 734359,2
+Ohrid (MK),Ohrid,20.80175,41.11701,GeoNames 787487,2
+Skopje (MK),Skopje,21.43141,41.99646,GeoNames 785842,2
+Prizren (XK),Prizren,20.73972,42.21389,GeoNames 786712,2
+Krusevac (RS),Kruševac,21.33389,43.58,GeoNames 788975,2
+Belgrade (RS),Belgrade,20.46513,44.80401,GeoNames 792680,2
+Vidin (BG),Vidin,22.88236,43.99159,GeoNames 725905,2
+Veliko Tarnovo (BG),Veliko Tŭrnovo,25.62904,43.08124,GeoNames 725993,2
+Sofia (BG),Sofia,23.32415,42.69751,GeoNames 727011,2
+Varna (BG),Varna,27.91024,43.21912,GeoNames 726050,2
+Nesebar (BG),Nesebar,27.73602,42.65921,GeoNames 728825,2
+Visoko (BA),Visoko,18.17806,43.98889,GeoNames 3187609,2
+Kotor (ME),Kotor,18.76825,42.42067,GeoNames 3197538,2
+Podgorica (ME),Podgorica,19.26309,42.44124,GeoNames 3193044,2
+Shkoder (AL),Shkodër,19.51258,42.06828,GeoNames 3184081,2
+Durres (AL),Durrës,19.45469,41.32355,GeoNames 3185728,2
+Dubrovnik (HR),Dubrovnik,18.10909,42.64125,GeoNames 3201047,2
+Split (HR),Split,16.43915,43.50891,GeoNames 3190261,2
+Zadar (HR),Zadar,15.22514,44.11578,GeoNames 3186952,2
+Korcula (HR),Korčula,17.13525,42.96038,GeoNames 3197710,2
+Feodosiya (UA),Feodosiya,35.38153,45.03199,GeoNames 709161,2
+Sudak (UA),Sudak,34.97471,44.84924,GeoNames 692315,2
+Balaklava (UA),Balaklava,33.59942,44.51118,GeoNames 712930,2
+Kerch (UA),Kerch,36.47542,45.35675,GeoNames 706524,2
+Azov (RU),Azov,39.41486,47.1069,GeoNames 580054,2
+Taman (RU),Taman,36.71609,45.2117,GeoNames 484670,2
+London (GB),London,-0.12574,51.50853,GeoNames 2643743,3
+York (GB),York,-1.08271,53.95763,GeoNames 2633352,3
+Chester (GB),Chester,-2.89189,53.1905,GeoNames 2653228,3
+Conwy (GB),Conwy,-3.83039,53.28077,GeoNames 2652426,3
+Caernarfon (GB),Caernarfon,-4.27016,53.14126,GeoNames 2654092,3
+Harlech (GB),Harlech,-4.10831,52.85941,GeoNames 2647471,3
+Cardiff (GB),Cardiff,-3.18,51.48,GeoNames 2653822,3
+Berwick-upon-Tweed (GB),Berwick-Upon-Tweed,-2.00537,55.76868,GeoNames 2655819,3
+Kelso (GB),Kelso,-2.43382,55.59814,GeoNames 2645849,3
+Carlisle (GB),Carlisle,-2.9382,54.8951,GeoNames 2653775,3
+Dumfries (GB),Dumfries,-3.61139,55.06959,GeoNames 2650798,3
+Edinburgh (GB),Edinburgh,-3.19648,55.95206,GeoNames 2650225,3
+Stirling (GB),Stirling,-3.93682,56.11903,GeoNames 2636910,3
+Glasgow (GB),Glasgow,-4.25763,55.86515,GeoNames 2648579,3
+Perth (GB),Perth,-3.43139,56.39522,GeoNames 2640358,3
+Scone (GB),Scone,-3.40507,56.41942,GeoNames 2641577,3
+Aberdeen (GB),Aberdeen,-2.09814,57.14369,GeoNames 2657832,3
+Inverness (GB),Inverness,-4.22398,57.47908,GeoNames 2646088,3
+Stornoway (GB),Stornoway,-6.38649,58.20925,GeoNames 2636790,3
+Kirkwall (GB),Kirkwall,-2.95873,58.98479,GeoNames 2645198,3
+Lerwick (GB),Lerwick,-1.14427,60.15339,GeoNames 2644605,3
+Douglas (IM),Douglas,-4.48333,54.15,GeoNames 3042237,3
+Dublin (IE),Dublin,-6.24889,53.33306,GeoNames 2964574,3
+Drogheda (IE),Drogheda,-6.34778,53.71889,GeoNames 2964661,3
+Galway (IE),Galway,-9.05095,53.27245,GeoNames 2964180,3
+Athlone (IE),Athlone,-7.93722,53.42278,GeoNames 3313472,3
+Kilkenny (IE),Kilkenny,-7.25222,52.65417,GeoNames 2963398,3
+Cork (IE),Cork,-8.47061,51.89797,GeoNames 2965140,3
+Waterford (IE),Waterford,-7.11194,52.25833,GeoNames 2960992,3
+Limerick (IE),Limerick,-8.62306,52.66472,GeoNames 2962943,3
+Carrickfergus (GB),Carrickfergus,-5.8058,54.7158,GeoNames 2653680,3
+Dungannon (GB),Dungannon,-6.76723,54.50344,GeoNames 2650729,3
+Paris (FR),Paris,2.3488,48.85341,GeoNames 2988507,3
+Rouen (FR),Rouen,1.09932,49.44313,GeoNames 2982652,3
+Calais (FR),Calais,1.85635,50.95194,GeoNames 3029162,3
+Boulogne-sur-Mer (FR),Boulogne-sur-Mer,1.61373,50.72485,GeoNames 3031133,3
+Rennes (FR),Rennes,-1.67431,48.11109,GeoNames 2983990,3
+Nantes (FR),Nantes,-1.55336,47.21725,GeoNames 2990969,3
+Angers (FR),Angers,-0.55202,47.47156,GeoNames 3037656,3
+Poitiers (FR),Poitiers,0.34348,46.58261,GeoNames 2986495,3
+Bordeaux (FR),Bordeaux,-0.58046,44.84124,GeoNames 3031582,3
+Bayonne (FR),Bayonne,-1.473,43.49316,GeoNames 3034475,3
+La Reole (FR),La Réole,-0.03857,44.58239,GeoNames 3006979,3
+Saintes (FR),Saintes,-0.63489,45.74742,GeoNames 2980340,3
+Toulouse (FR),Toulouse,1.44367,43.60426,GeoNames 2972315,3
+Foix (FR),Foix,1.60705,42.96535,GeoNames 3018174,3
+Pau (FR),Pau,-0.35583,43.31117,GeoNames 2988358,3
+Montpellier (FR),Montpellier,3.87635,43.61093,GeoNames 2992166,3
+Lyon (FR),Lyon,4.84789,45.74906,GeoNames 2996944,3
+Avignon (FR),Avignon,4.80892,43.94834,GeoNames 3035681,3
+Carpentras (FR),Carpentras,5.04813,44.05507,GeoNames 3028542,3
+Orange (FR),Orange,4.81025,44.13806,GeoNames 2989460,3
+Dijon (FR),Dijon,5.01391,47.31344,GeoNames 3021372,3
+Besancon (FR),Besançon,6.01815,47.24878,GeoNames 3033123,3
+Nevers (FR),Nevers,3.159,46.98956,GeoNames 2990474,3
+Clermont-Ferrand (FR),Clermont-Ferrand,3.08682,45.77969,GeoNames 3024635,3
+Perpignan (FR),Perpignan,2.89541,42.69764,GeoNames 2987914,3
+Bruges (BE),Brugge,3.22424,51.20892,GeoNames 2800931,3
+Ghent (BE),Gent,3.71667,51.05,GeoNames 2797656,3
+Ypres (BE),Ieper,2.88569,50.85114,GeoNames 2795100,3
+Kortrijk (BE),Kortrijk,3.26487,50.82803,GeoNames 2794055,3
+Brussels (BE),Brussels,4.34878,50.85045,GeoNames 2800866,3
+Antwerp (BE),Antwerp,4.40026,51.22047,GeoNames 2803138,3
+Liege (BE),Liège,5.56749,50.63373,GeoNames 2792413,3
+Namur (BE),Namur,4.86746,50.4669,GeoNames 2790471,3
+Mons (BE),Mons,3.95229,50.45413,GeoNames 2790869,3
+Lille (FR),Lille,3.05512,50.63391,GeoNames 2998324,3
+Amsterdam (NL),Amsterdam,4.88969,52.37403,GeoNames 2759794,3
+Dordrecht (NL),Dordrecht,4.67361,51.81,GeoNames 2756669,3
+Utrecht (NL),Utrecht,5.12222,52.09083,GeoNames 2745912,3
+Middelburg (NL),Middelburg,3.61389,51.5,GeoNames 2750896,3
+Luxembourg (LU),Luxembourg,6.13268,49.60982,GeoNames 2960316,3
+Burgos (ES),Burgos,-3.70184,42.34106,GeoNames 3127461,3
+Valladolid (ES),Valladolid,-4.72353,41.65541,GeoNames 3106672,3
+Toledo (ES),Toledo,-4.02263,39.8581,GeoNames 2510409,3
+Madrid (ES),Madrid,-3.70256,40.4165,GeoNames 3117735,3
+Seville (ES),Sevilla,-5.97317,37.38283,GeoNames 2510911,3
+Cordoba (ES),Córdoba,-4.77275,37.89155,GeoNames 2519240,3
+Jaen (ES),Jaén,-3.79028,37.76922,GeoNames 2516395,3
+Granada (ES),Granada,-3.60667,37.18817,GeoNames 2517117,3
+Malaga (ES),Málaga,-4.42034,36.72016,GeoNames 2514256,3
+Almeria (ES),Almería,-2.45974,36.83814,GeoNames 2521886,3
+Tarifa (ES),Tarifa,-5.60695,36.01393,GeoNames 2510599,3
+Algeciras (ES),Algeciras,-5.45051,36.13326,GeoNames 2522013,3
+Cadiz (ES),Cadiz,-6.2891,36.52672,GeoNames 2520600,3
+Murcia (ES),Murcia,-1.13004,37.98704,GeoNames 2513416,3
+Alicante (ES),Alicante,-0.48149,38.34517,GeoNames 2521978,3
+Valencia (ES),Valencia,-0.37966,39.47391,GeoNames 2509954,3
+Zaragoza (ES),Zaragoza,-0.87734,41.65606,GeoNames 3104324,3
+Barcelona (ES),Barcelona,2.15899,41.38879,GeoNames 3128760,3
+Palma (ES),Palma,2.65024,39.56939,GeoNames 2512989,3
+Pamplona (ES),Pamplona,-1.64323,42.81687,GeoNames 3114472,3
+La Seu d'Urgell (ES),La Seu d'Urgell,1.46144,42.35877,GeoNames 3109143,3
+Badajoz (ES),Badajoz,-6.97061,38.87789,GeoNames 2521420,3
+Olivenza (ES),Olivenza,-7.10046,38.68269,GeoNames 9883562,3
+Arrecife (ES),Arrecife,-13.54769,28.96302,GeoNames 2521570,3
+Puerto del Rosario (ES),Puerto del Rosario,-13.86272,28.50038,GeoNames 2512186,3
+Las Palmas de Gran Canaria (ES),Las Palmas de Gran Canaria,-15.41573,28.10178,GeoNames 2515270,3
+Santa Cruz de Tenerife (ES),Santa Cruz de Tenerife,-16.25462,28.46824,GeoNames 2511174,3
+Ceuta (ES),Ceuta,-5.32042,35.88919,GeoNames 6362987,3
+Melilla (ES),Melilla,-2.93833,35.29369,GeoNames 2513947,3
+Gibraltar (GI),Gibraltar,-5.35257,36.14474,GeoNames 2411585,3
+Lisbon (PT),Lisbon,-9.1498,38.72509,GeoNames 2267057,3
+Coimbra (PT),Coimbra,-8.41996,40.20686,GeoNames 2740637,3
+Porto (PT),Porto,-8.61097,41.1485,GeoNames 2735943,3
+Evora (PT),Évora,-7.90405,38.56587,GeoNames 2268406,3
+Elvas (PT),Elvas,-7.16282,38.8815,GeoNames 2268615,3
+Faro (PT),Faro,-7.92716,37.01869,GeoNames 2268339,3
+Funchal (PT),Funchal,-16.92547,32.66568,GeoNames 2267827,3
+Ponta Delgada (PT),Ponta Delgada,-25.66874,37.73952,GeoNames 6941014,3
+Tangier (MA),Tangier,-5.79975,35.76727,GeoNames 2530335,3
+Praia (CV),Praia,-23.51254,14.93152,GeoNames 3374333,3
+Sao Tome (ST),São Tomé,6.7299,0.33756,GeoNames 2410763,3
+Rome (IT),Rome,12.51133,41.89193,GeoNames 3169070,4
+Anagni (IT),Anagni,13.15542,41.7435,GeoNames 3183098,4
+Perugia (IT),Perugia,12.38878,43.1122,GeoNames 3171180,4
+Assisi (IT),Assisi,12.62109,43.06671,GeoNames 3182722,4
+Spoleto (IT),Spoleto,12.73899,42.74071,GeoNames 3166236,4
+Urbino (IT),Urbino,12.63633,43.72621,GeoNames 3165035,4
+Ravenna (IT),Ravenna,12.20121,44.41344,GeoNames 3169561,4
+Bologna (IT),Bologna,11.33875,44.49381,GeoNames 3181928,4
+Ferrara (IT),Ferrara,11.62057,44.83804,GeoNames 3177090,4
+Florence (IT),Florence,11.24626,43.77925,GeoNames 3176959,4
+Pisa (IT),Pisa,10.4036,43.70853,GeoNames 3170647,4
+Siena (IT),Siena,11.33064,43.31822,GeoNames 3166548,4
+Lucca (IT),Lucca,10.50447,43.84369,GeoNames 3174530,4
+Arezzo (IT),Arezzo,11.88068,43.46276,GeoNames 3182884,4
+Milan (IT),Milan,9.18951,45.46427,GeoNames 3173435,4
+Pavia (IT),Pavia,9.15917,45.19205,GeoNames 3171366,4
+Como (IT),Como,9.0832,45.80819,GeoNames 3178229,4
+Novara (IT),Novara,8.62118,45.44694,GeoNames 3172189,4
+Cremona (IT),Cremona,10.02129,45.13325,GeoNames 3177838,4
+Brescia (IT),Brescia,10.21472,45.53558,GeoNames 3181554,4
+Bergamo (IT),Bergamo,9.66721,45.69601,GeoNames 3182164,4
+Verona (IT),Verona,10.9938,45.43854,GeoNames 3164527,4
+Vicenza (IT),Vicenza,11.5475,45.54672,GeoNames 3164419,4
+Padua (IT),Padua,11.88586,45.40797,GeoNames 3171728,4
+Venice (IT),Venice,12.33265,45.43713,GeoNames 3164603,4
+Mantua (IT),Mantua,10.79784,45.16031,GeoNames 3174051,4
+Genoa (IT),Genoa,8.94439,44.40478,GeoNames 3176219,4
+Savona (IT),Savona,8.47715,44.30905,GeoNames 3167022,4
+La Spezia (IT),La Spezia,9.82375,44.103,GeoNames 3175081,4
+Turin (IT),Turin,7.68682,45.07049,GeoNames 3165524,4
+Naples (IT),Naples,14.26811,40.85216,GeoNames 3172394,4
+Bari (IT),Bari,16.86982,41.12066,GeoNames 3182351,4
+Taranto (IT),Taranto,17.24707,40.46438,GeoNames 3165926,4
+Reggio Calabria (IT),Reggio Calabria,15.66129,38.11047,GeoNames 2523630,4
+Messina (IT),Messina,15.55256,38.19394,GeoNames 2524170,4
+Catania (IT),Catania,15.07041,37.49223,GeoNames 2525068,4
+Palermo (IT),Palermo,13.3636,38.1166,GeoNames 2523920,4
+Trapani (IT),Trapani,12.53617,38.0176,GeoNames 2522876,4
+Cagliari (IT),Cagliari,9.11917,39.23054,GeoNames 2525473,4
+Oristano (IT),Oristano,8.59257,39.9036,GeoNames 2523964,4
+Sassari (IT),Sassari,8.55552,40.72586,GeoNames 3167096,4
+Alghero (IT),Alghero,8.31953,40.55969,GeoNames 3183284,4
+Gorizia (IT),Gorizia,13.62167,45.94088,GeoNames 3175986,4
+Nice (FR),Nice,7.26608,43.70313,GeoNames 2990440,4
+Chambery (FR),Chambéry,5.92079,45.56628,GeoNames 3027422,4
+Bonifacio (FR),Bonifacio,9.15667,41.38723,GeoNames 3031801,4
+Ajaccio (FR),Ajaccio,8.73812,41.91886,GeoNames 3038334,4
+Mdina (MT),Imdina,14.40312,35.88636,GeoNames 2562746,4
+Victoria (MT),Victoria,14.24118,36.04473,GeoNames 2562619,4
+Frankfurt am Main (DE),Frankfurt am Main,8.68417,50.11552,GeoNames 2925533,4
+Aachen (DE),Aachen,6.08342,50.77664,GeoNames 3247449,4
+Mainz (DE),Mainz,8.28008,49.98185,GeoNames 2874225,4
+Trier (DE),Trier,6.63935,49.75565,GeoNames 2821164,4
+Cologne (DE),Köln,6.95,50.93333,GeoNames 2886242,4
+Heidelberg (DE),Heidelberg,8.69079,49.40768,GeoNames 2907911,4
+Munich (DE),Munich,11.57549,48.13743,GeoNames 2867714,4
+Landshut (DE),Landshut,12.16179,48.52961,GeoNames 2881485,4
+Regensburg (DE),Regensburg,12.10161,49.01513,GeoNames 2849483,4
+Dresden (DE),Dresden,13.73832,51.05089,GeoNames 2935022,4
+Wittenberg (DE),Wittenberg,12.64973,51.8661,GeoNames 7303020,4
+Berlin (DE),Berlin,13.41053,52.52437,GeoNames 2950159,4
+Nuremberg (DE),Nuremberg,11.07752,49.45421,GeoNames 2861650,4
+Hamburg (DE),Hamburg,9.99302,53.55073,GeoNames 2911298,4
+Lubeck (DE),Lübeck,10.68729,53.86893,GeoNames 2875601,4
+Bremen (DE),Bremen,8.80717,53.07582,GeoNames 2944388,4
+Strasbourg (FR),Strasbourg,7.74553,48.58392,GeoNames 2973783,4
+Bern (CH),Bern,7.44744,46.94809,GeoNames 2661552,4
+Zurich (CH),Zürich,8.55,47.36667,GeoNames 2657896,4
+Basel (CH),Basel,7.57327,47.55839,GeoNames 2661604,4
+Schwyz (CH),Schwyz,8.65414,47.02076,GeoNames 2658665,4
+Altdorf (CH),Altdorf,8.64441,46.88042,GeoNames 2661780,4
+Vienna (AT),Vienna,16.37208,48.20849,GeoNames 2761369,4
+Graz (AT),Graz,15.44197,47.06733,GeoNames 2778067,4
+Innsbruck (AT),Innsbruck,11.39454,47.26266,GeoNames 2775220,4
+Ljubljana (SI),Ljubljana,14.50513,46.05108,GeoNames 3196359,4
+Prague (CZ),Prague,14.42076,50.08804,GeoNames 3067696,5
+Brno (CZ),Brno,16.60796,49.19522,GeoNames 3078610,5
+Wroclaw (PL),Wrocław,17.03006,51.10286,GeoNames 3081368,5
+Krakow (PL),Kraków,19.93658,50.06143,GeoNames 3094802,5
+Gniezno (PL),Gniezno,17.58259,52.53481,GeoNames 3099112,5
+Poznan (PL),Poznań,16.92993,52.40692,GeoNames 3088171,5
+Warsaw (PL),Warsaw,21.01178,52.22977,GeoNames 756135,5
+Plock (PL),Płock,19.70638,52.54682,GeoNames 3088825,5
+Gdansk (PL),Gdańsk,18.64912,54.35227,GeoNames 3099434,5
+Malbork (PL),Malbork,19.0266,54.03591,GeoNames 3092472,5
+Budapest (HU),Budapest,19.04045,47.49835,GeoNames 3054643,5
+Esztergom (HU),Esztergom,18.74148,47.7928,GeoNames 3053163,5
+Bratislava (SK),Bratislava,17.10674,48.14816,GeoNames 3060972,5
+Zagreb (HR),Zagreb,15.97798,45.81444,GeoNames 3186886,5
+Cluj-Napoca (RO),Cluj-Napoca,23.6,46.76667,GeoNames 681290,5
+Curtea de Arges (RO),Curtea de Argeş,24.67409,45.13422,GeoNames 679907,5
+Drobeta-Turnu Severin (RO),Drobeta-Turnu Severin,22.65288,44.62693,GeoNames 678817,5
+Suceava (RO),Suceava,26.25,47.63333,GeoNames 665850,5
+Kiliya (UA),Kiliya,29.26396,45.44445,GeoNames 705883,5
+Bilhorod-Dnistrovskyi (UA),Bilhorod-Dnistrovskyi,30.34827,46.19484,GeoNames 712160,5
+Copenhagen (DK),Copenhagen,12.56553,55.67594,GeoNames 2618425,5
+Roskilde (DK),Roskilde,12.08035,55.64152,GeoNames 2614481,5
+Stockholm (SE),Stockholm,18.06871,59.32938,GeoNames 2673730,5
+Kalmar (SE),Kalmar,16.36163,56.66157,GeoNames 2702261,5
+Visby (SE),Visby,18.29602,57.64089,GeoNames 2662689,5
+Oslo (NO),Oslo,10.74609,59.91273,GeoNames 3143244,5
+Bergen (NO),Bergen,5.32415,60.39299,GeoNames 3161732,5
+Reykjavik (IS),Reykjavík,-21.89541,64.13548,GeoNames 3413829,5
+Turku (FI),Turku,22.26869,60.45148,GeoNames 633679,5
+Helsinki (FI),Helsinki,24.93545,60.16952,GeoNames 658225,5
+Kuressaare (EE),Kuressaare,22.49217,58.25382,GeoNames 590939,5
+Tallinn (EE),Tallinn,24.75353,59.43696,GeoNames 588409,5
+Tartu (EE),Tartu,26.72509,58.38062,GeoNames 588335,5
+Narva (EE),Narva,28.19028,59.37722,GeoNames 590031,5
+Heide (DE),Heide,9.09742,54.19562,GeoNames 2908032,5
+Vilnius (LT),Vilnius,25.2798,54.68916,GeoNames 593116,5
+Kaunas (LT),Kaunas,23.90909,54.90156,GeoNames 598316,5
+Trakai (LT),Trakai,24.93433,54.63783,GeoNames 593871,5
+Riga (LV),Riga,24.10589,56.946,GeoNames 456172,5
+Kaliningrad (RU),Kaliningrad,20.51102,54.70639,GeoNames 554234,5
+Pskov (RU),Pskov,28.33181,57.81922,GeoNames 504341,5
+Veliky Novgorod (RU),Velikiy Novgorod,31.27104,58.52131,GeoNames 519336,5
+Moscow (RU),Moscow,37.61781,55.75204,GeoNames 524901,5
+Vladimir (RU),Vladimir,40.39976,56.13854,GeoNames 473247,5
+Tver (RU),Tver,35.90057,56.85836,GeoNames 480060,5
+Ryazan (RU),Ryazan’,39.70415,54.62696,GeoNames 500096,5
+Kolomna (RU),Kolomna,38.78399,55.07108,GeoNames 546230,5
+Mozhaisk (RU),Mozhaysk,36.02722,55.50194,GeoNames 524712,5
+Nizhny Novgorod (RU),Nizhniy Novgorod,44.00205,56.32867,GeoNames 520555,5
+Bryansk (RU),Bryansk,34.32143,53.27096,GeoNames 571476,5
+Smolensk (RU),Smolensk,32.05088,54.77826,GeoNames 491687,5
+Bolgar (RU),Bolgar,49.03083,54.97417,GeoNames 570990,5
+Kazan (RU),Kazan,49.12214,55.78874,GeoNames 551487,5
+Astrakhan (RU),Astrakhan,48.04076,46.34968,GeoNames 580497,5
+Tobolsk (RU),Tobolsk,68.25457,58.19807,GeoNames 1489530,5
+Saint Petersburg (RU),Saint Petersburg,30.31413,59.93863,GeoNames 498817,5
+Minsk (BY),Minsk,27.56653,53.90019,GeoNames 625144,5
+Pinsk (BY),Pinsk,26.06726,52.12153,GeoNames 623549,5
+Turov (BY),Turaŭ,27.735,52.0683,GeoNames 620676,5
+Kyiv (UA),Kyiv,30.5238,50.45466,GeoNames 703448,5
+Halych (UA),Halych,24.72748,49.12374,GeoNames 709034,5
+Volodymyr (UA),Volodymyr-Volynskyi,24.32119,50.85033,GeoNames 689378,5
+Staryi Krym (UA),Staryi Krym,35.09174,45.02887,GeoNames 692714,5
+Simferopol (UA),Simferopol,34.11079,44.95719,GeoNames 693805,5
+Tbilisi (GE),Tbilisi,44.83412,41.69143,GeoNames 611717,6
+Kutaisi (GE),Kutaisi,42.69459,42.26791,GeoNames 613607,6
+Telavi (GE),Telavi,45.47002,41.91957,GeoNames 611694,6
+Akhaltsikhe (GE),Akhaltsikhe,42.98604,41.63952,GeoNames 615860,6
+Sukhumi (GE),Sokhumi,40.9893,43.00697,GeoNames 611847,6
+Zugdidi (GE),Zugdidi,41.86796,42.5084,GeoNames 610824,6
+Derbent (RU),Derbent,48.28759,42.06622,GeoNames 566532,6
+Baku (AZ),Baku,49.89201,40.37767,GeoNames 587084,6
+Shamakhi (AZ),Shamakhi,48.64137,40.63141,GeoNames 585156,6
+Yerevan (AM),Yerevan,44.5126,40.17765,GeoNames 616052,6
+Tabriz (IR),Tabriz,46.2919,38.08,GeoNames 113646,6
+Maragheh (IR),Marāgheh,46.23909,37.39206,GeoNames 124877,6
+Soltaniyeh (IR),Solţānīyeh,48.79471,36.43318,GeoNames 117799,6
+Hamadan (IR),Hamadān,48.51456,34.79922,GeoNames 132144,6
+Isfahan (IR),Isfahan,51.67462,32.65246,GeoNames 418863,6
+Shiraz (IR),Shiraz,52.53113,29.61031,GeoNames 115019,6
+Yazd (IR),Yazd,54.3675,31.89722,GeoNames 111822,6
+Kerman (IR),Kerman,57.07879,30.28321,GeoNames 128234,6
+Herat (AF),Herāt,62.19967,34.34817,GeoNames 1140026,6
+Balkh (AF),Balkh,66.8972,36.75635,GeoNames 1147290,6
+Kabul (AF),Kabul,69.17233,34.52813,GeoNames 1138958,6
+Ghazni (AF),Ghazni,68.42096,33.55391,GeoNames 1141269,6
+Kandahar (AF),Kandahār,65.71013,31.61332,GeoNames 1138336,6
+Samarkand (UZ),Samarkand,66.96445,39.65456,GeoNames 1216265,6
+Bukhara (UZ),Bukhara,64.43069,39.77026,GeoNames 1217662,6
+Urgench (UZ),Urganch,60.63143,41.55177,GeoNames 1512473,6
+Khiva (UZ),Xiva,60.36408,41.38555,GeoNames 1513604,6
+Tashkent (UZ),Tashkent,69.21627,41.26465,GeoNames 1512569,6
+Andijan (UZ),Andijon,72.35067,40.78338,GeoNames 1514588,6
+Kashgar (CN),Kashgar,75.98675,39.46718,GeoNames 1280849,6
+Hotan (CN),Gujangbagh,79.93433,37.10927,GeoNames 1281019,6
+Turpan (CN),Turpan,89.17886,42.94769,GeoNames 1529114,6
+Hami (CN),Hami,93.50601,42.83393,GeoNames 1529484,6
+Kharkhorin (MN),Kharkhorin,102.81349,47.19245,GeoNames 7648891,6
+Multan (PK),Multan,71.47824,30.19679,GeoNames 1169825,6
+Lahore (PK),Lahore,74.35071,31.558,GeoNames 1172451,6
+Dipalpur (PK),Dipalpur,73.65306,30.66984,GeoNames 1179760,6
+Thatta (PK),Thatta,67.92353,24.74745,GeoNames 1163582,6
+Delhi (IN),Delhi,77.23149,28.65195,GeoNames 1273294,6
+Agra (IN),Agra,78.01667,27.18333,GeoNames 1279259,6
+Srinagar (IN),Srinagar,74.80555,34.08565,GeoNames 1255634,6
+Kannauj (IN),Kannauj,79.9188,27.05524,GeoNames 1268011,6
+Jaunpur (IN),Jaunpur,82.68689,25.75356,GeoNames 1269135,6
+Patan (IN),Pātan,72.12963,23.8507,GeoNames 1260173,6
+Ahmedabad (IN),Ahmedabad,72.58727,23.02579,GeoNames 1279233,6
+Surat (IN),Surat,72.83023,21.19594,GeoNames 1255364,6
+Khambhat (IN),Khambhāt,72.61916,22.31744,GeoNames 1267090,6
+Diu (IN),Diu,70.98224,20.71405,GeoNames 1272502,6
+Jaisalmer (IN),Jaisalmer,70.90387,26.91763,GeoNames 1269507,6
+Dhar (IN),Dhār,75.29774,22.59373,GeoNames 1272892,6
+Mandu (IN),Māndu,75.4013,22.34125,GeoNames 1263833,6
+Puri (IN),Puri,85.82494,19.79825,GeoNames 1259184,6
+Cuttack (IN),Cuttack,85.87927,20.46497,GeoNames 1273780,6
+Daulatabad (IN),Daulatābād,75.22148,19.93611,GeoNames 1273383,6
+Warangal (IN),Warangal,79.58333,18.0,GeoNames 1252948,6
+Gulbarga (IN),Kalaburagi,76.83757,17.33583,GeoNames 1270752,6
+Bidar (IN),Bidar,77.51524,17.90802,GeoNames 1275738,6
+Akola (IN),Akola,76.9981,20.70957,GeoNames 1279105,6
+Hyderabad (IN),Hyderabad,78.45636,17.38405,GeoNames 1269843,6
+Panaji (IN),Panjim,73.82624,15.49574,GeoNames 1260607,6
+Hampi (IN),Hampi,76.4603,15.3352,GeoNames 1270448,6
+Raichur (IN),Rāichūr,77.35567,16.20546,GeoNames 1259012,6
+Madurai (IN),Madurai,78.11953,9.919,GeoNames 1264521,6
+Thanjavur (IN),Thanjavur,79.13909,10.78523,GeoNames 1254649,6
+Kanchipuram (IN),Kanchipuram,79.70006,12.83515,GeoNames 1268159,6
+Mumbai (IN),Mumbai,72.88261,19.07283,GeoNames 1275339,6
+Chennai (IN),Chennai,80.27847,13.08784,GeoNames 1264527,6
+Kolkata (IN),Kolkata,88.36304,22.56263,GeoNames 1275004,6
+Kozhikode (IN),Kozhikode,75.7804,11.24802,GeoNames 1265873,6
+Kochi (IN),Kochi,76.26022,9.93988,GeoNames 1273874,6
+Kannur (IN),Kannur,75.35763,11.86752,GeoNames 1274987,6
+Kollam (IN),Kollam,76.58469,8.88113,GeoNames 1259091,6
+Kathmandu (NP),Kathmandu,85.3206,27.70169,GeoNames 1283240,6
+Patan (NP),Pātan,85.31417,27.67658,GeoNames 1282931,6
+Sonargaon (BD),Sonārgaon,90.61667,23.65,GeoNames 1187530,6
+Dhaka (BD),Dhaka,90.40744,23.7104,GeoNames 1185241,6
+Chittagong (BD),Chattogram,91.83168,22.3384,GeoNames 1205733,6
+Kurunegala (LK),Kurunegala,80.3683,7.4839,GeoNames 1237980,6
+Polonnaruwa (LK),Polonnaruwa,81.00274,7.93965,GeoNames 1229901,6
+Jaffna (LK),Jaffna,80.00742,9.66845,GeoNames 1242833,6
+Sri Jayewardenepura Kotte (LK),Sri Jayewardenepura Kotte,79.90708,6.88297,GeoNames 1238992,6
+Gampola (LK),Gampola,80.5696,7.1643,GeoNames 1246000,6
+Kandy (LK),Kandy,80.6336,7.2906,GeoNames 1241622,6
+Colombo (LK),Colombo,79.84868,6.93548,GeoNames 1248991,6
+Trincomalee (LK),Trincomalee,81.2289,8.5778,GeoNames 1226260,6
+Galle (LK),Galle,80.2103,6.0461,GeoNames 1246294,6
+Male (MV),Male,73.50916,4.17521,GeoNames 1282027,6
+Beijing (CN),Beijing,116.39723,39.9075,GeoNames 1816670,7
+Nanjing (CN),Nanjing,118.77778,32.06167,GeoNames 1799962,7
+Hangzhou (CN),Hangzhou,120.16142,30.29365,GeoNames 1808926,7
+Quanzhou (CN),Quanzhou,118.58583,24.91389,GeoNames 1797353,7
+Guangzhou (CN),Guangzhou,113.25,23.11667,GeoNames 1809858,7
+Xi'an (CN),Xi’an,108.92861,34.25833,GeoNames 1790630,7
+Chengdu (CN),Chengdu,104.06667,30.66667,GeoNames 1815286,7
+Dali (CN),Dali,100.21229,25.58474,GeoNames 1814093,7
+Kunming (CN),Kunming,102.71833,25.03889,GeoNames 1804651,7
+Lhasa (CN),Lhasa,91.1,29.65,GeoNames 1280737,7
+Sakya (CN),Sajia,88.05,28.91667,GeoNames 1280107,7
+Shenyang (CN),Shenyang,123.43278,41.79222,GeoNames 2034937,7
+Magong (TW),Magong,119.58627,23.5654,GeoNames 1672228,7
+Tainan (TW),Tainan,120.20507,22.99259,GeoNames 1668355,7
+Ulaanbaatar (MN),Ulan Bator,106.88324,47.90771,GeoNames 2028462,7
+Kaesong (KP),Kaesŏng,126.55444,37.97083,GeoNames 1876373,7
+Pyongyang (KP),Pyongyang,125.75432,39.03385,GeoNames 1871859,7
+Seoul (KR),Seoul,126.9784,37.566,GeoNames 1835848,7
+Busan (KR),Busan,129.03004,35.10168,GeoNames 1838524,7
+Jeju (KR),Jeju City,126.52194,33.50972,GeoNames 1846266,7
+Kyoto (JP),Kyoto,135.75385,35.02107,GeoNames 1857910,7
+Kamakura (JP),Kamakura,139.54698,35.31085,GeoNames 1860672,7
+Nara (JP),Nara-shi,135.80485,34.68505,GeoNames 1855612,7
+Sakai (JP),Sakai,135.46653,34.58216,GeoNames 1853195,7
+Fukuoka (JP),Fukuoka,130.41667,33.6,GeoNames 1863967,7
+Dazaifu (JP),Dazaifu,130.52389,33.51278,GeoNames 7422816,7
+Hakodate (JP),Hakodate,140.73667,41.77583,GeoNames 2130188,7
+Nakijin (JP),Nakijin,127.97167,26.67583,GeoNames 1855713,7
+Urasoe (JP),Urasoe,127.73012,26.25902,GeoNames 6822152,7
+Naha (JP),Naha,127.67851,26.213,GeoNames 1856035,7
+Tokyo (JP),Tokyo,139.69171,35.6895,GeoNames 1850147,7
+Osaka (JP),Osaka,135.50107,34.69379,GeoNames 1853909,7
+Hanoi (VN),Hanoi,105.84117,21.0245,GeoNames 1581130,7
+Nam Dinh (VN),Nam Định,106.17729,20.43389,GeoNames 1573517,7
+Hue (VN),Huế,107.59546,16.4619,GeoNames 1580240,7
+Phan Rang-Thap Cham (VN),Phan Rang-Tháp Chàm,108.98858,11.56432,GeoNames 1571067,7
+Siem Reap (KH),Siem Reap,103.86056,13.36179,GeoNames 1822214,7
+Phnom Penh (KH),Phnom Penh,104.91601,11.56245,GeoNames 1821306,7
+Sukhothai (TH),Sukhothai,99.823,17.00778,GeoNames 1150533,7
+Chiang Mai (TH),Chiang Mai,98.98468,18.79038,GeoNames 1153671,7
+Ayutthaya (TH),Phra Nakhon Si Ayutthaya,100.57739,14.35167,GeoNames 1607532,7
+Lop Buri (TH),Lop Buri,100.65397,14.79808,GeoNames 1609032,7
+Lamphun (TH),Lamphun,99.00745,18.58054,GeoNames 1152468,7
+Chiang Rai (TH),Chiang Rai,99.8325,19.90858,GeoNames 1153669,7
+Phayao (TH),Phayao,99.87883,19.19203,GeoNames 1151426,7
+Luang Prabang (LA),Luang Prabang,102.1525,19.8933,GeoNames 1655559,7
+Vientiane (LA),Vientiane,102.6,17.96667,GeoNames 1651944,7
+Kyaukse (MM),Kyaukse,96.13508,21.6056,GeoNames 1316703,7
+Sagaing (MM),Sagaing,95.97965,21.8787,GeoNames 1298482,7
+Pyay (MM),Pyay,95.21562,18.81996,GeoNames 1299154,7
+Bago (MM),Bago,96.48135,17.33521,GeoNames 1300466,7
+Taungoo (MM),Taungoo,96.43408,18.94291,GeoNames 1290596,7
+Mrauk U (MM),Mrauk U,93.19062,20.59,GeoNames 1307658,7
+Singapore (SG),Singapore,103.85007,1.28967,GeoNames 1880252,7
+Palembang (ID),Palembang,104.7458,-2.91673,GeoNames 1633070,7
+Jambi (ID),Jambi City,103.61667,-1.6,GeoNames 1642858,7
+Muarabungo (ID),Muara Bungo,102.1149,-1.49018,GeoNames 1634904,7
+Kediri (ID),Kediri,112.01667,-7.81667,GeoNames 1640660,7
+Bogor (ID),Bogor,106.78917,-6.59444,GeoNames 1648473,7
+Jakarta (ID),Jakarta,106.84513,-6.21462,GeoNames 1642911,7
+Denpasar (ID),Denpasar,115.21667,-8.65,GeoNames 1645528,7
+Makassar (ID),Makassar,119.43194,-5.14861,GeoNames 1622786,7
+Ternate (ID),Ternate,127.38424,0.79065,GeoNames 1624041,7
+Alor Setar (MY),Alor Setar,100.36014,6.12104,GeoNames 1736309,7
+Muar (MY),Muar,102.5689,2.0442,GeoNames 1732869,7
+Johor Bahru (MY),Johor Bahru,103.7578,1.4655,GeoNames 1732752,7
+Malacca (MY),Malacca,102.2405,2.196,GeoNames 1734759,7
+Pattani (TH),Pattani,101.25009,6.86814,GeoNames 1607978,7
+Bandar Seri Begawan (BN),Bandar Seri Begawan,114.94006,4.89035,GeoNames 1820906,7
+Jolo (PH),Jolo,121.00222,6.05222,GeoNames 1710141,7
+Cebu City (PH),Cebu City,123.89071,10.31672,GeoNames 1717512,7
+Manila (PH),Manila,120.9822,14.6042,GeoNames 1701668,7
+Fez (MA),Fes,-5.00028,34.03313,GeoNames 2548885,8
+Marrakech (MA),Marrakesh,-7.99994,31.63416,GeoNames 2542997,8
+Tlemcen (DZ),Tlemcen,-1.315,34.87833,GeoNames 2475687,8
+Bejaia (DZ),Béjaïa,5.08433,36.75587,GeoNames 2505329,8
+Constantine (DZ),Constantine,6.61472,36.365,GeoNames 2501152,8
+Tunis (TN),Tunis,10.16579,36.81897,GeoNames 2464470,8
+Tripoli (LY),Tripoli,13.18733,32.88743,GeoNames 2210247,8
+Podor (SN),Podor,-14.96073,16.64892,GeoNames 6650652,8
+Gao (ML),Gao,-0.04472,16.27167,GeoNames 2457163,8
+Timbuktu (ML),Timbuktu,-3.00742,16.77348,GeoNames 2449067,8
+Djenne (ML),Djenné,-4.55332,13.90608,GeoNames 2458589,8
+Kangaba (ML),Kangaba,-8.41667,11.93333,GeoNames 2455735,8
+Kano (NG),Kano,8.51672,12.00012,GeoNames 2335204,8
+Maiduguri (NG),Maiduguri,13.15712,11.84692,GeoNames 2331447,8
+Benin City (NG),Benin City,5.62575,6.33815,GeoNames 2347283,8
+Mao (TD),Mao,15.31189,14.12286,GeoNames 2428394,8
+Elmina (GH),Elmina,-1.35093,5.0847,GeoNames 2301190,8
+Mbanza Kongo (AO),Mbanza Kongo,14.23833,-6.26667,GeoNames 2239520,8
+Luanda (AO),Luanda,13.23432,-8.83682,GeoNames 2240449,8
+Mozambique (MZ),Mozambique,40.73447,-15.03466,GeoNames 1037390,8
+Zanzibar (TZ),Zanzibar,39.19793,-6.16394,GeoNames 148730,8
+Mombasa (KE),Mombasa,39.66359,-4.05466,GeoNames 186301,8
+Malindi (KE),Malindi,40.11692,-3.21799,GeoNames 187968,8
+Cape Town (ZA),Cape Town,18.42322,-33.92584,GeoNames 3369157,8
+Lalibela (ET),Lalibela,39.04756,12.03219,GeoNames 332288,8
+Aksum (ET),Aksum,38.72337,14.12109,GeoNames 344420,8
+Gondar (ET),Gonder,37.46667,12.6,GeoNames 336014,8
+Harar (ET),Harar,42.11815,9.31387,GeoNames 335035,8
+Zeila (SO),Saylac,43.4731,11.3539,GeoNames 52078,8
+Dongola (SD),Dongola,30.47689,19.18163,GeoNames 363417,8
+Sennar (SD),Sennar,33.56718,13.56907,GeoNames 367644,8
+Azcapotzalco (MX),Azcapotzalco,-99.18594,19.48698,GeoNames 3532497,8
+Texcoco (MX),Texcoco de Mora,-98.8815,19.51362,GeoNames 3515715,8
+Tlaxcala (MX),Tlaxcala,-98.23846,19.31777,GeoNames 3815415,8
+Cholula (MX),Cholula,-98.30352,19.06406,GeoNames 3530757,8
+Tzintzuntzan (MX),Tzintzuntzan,-101.57764,19.62828,GeoNames 3980828,8
+Oaxaca (MX),Oaxaca,-96.72544,17.06025,GeoNames 3522507,8
+Tapachula (MX),Tapachula de Córdova y Ordóñez,-92.26452,14.91074,GeoNames 3516266,8
+Mexico City (MX),Mexico City,-99.12766,19.42847,GeoNames 3530597,8
+Flores (GT),Flores,-89.89941,16.92258,GeoNames 3595725,8
+Santa Cruz del Quiche (GT),Santa Cruz del Quiché,-91.14876,15.02995,GeoNames 3589404,8
+Cusco (PE),Cusco,-71.96701,-13.53188,GeoNames 3941584,8
+Cajamarca (PE),Cajamarca,-78.50027,-7.16378,GeoNames 3699088,8
+Lima (PE),Lima,-77.02824,-12.04318,GeoNames 3936456,8
+Andahuaylas (PE),Andahuaylas,-73.38722,-13.65556,GeoNames 3947740,8
+Quito (EC),Quito,-78.52495,-0.22985,GeoNames 3652462,8
+Potosi (BO),Potosí,-65.75306,-19.58361,GeoNames 3907584,8
+Copacabana (BO),Copacabana,-69.07919,-16.1699,GeoNames 3919189,8
+Santiago (CL),Santiago,-70.64827,-33.45694,GeoNames 3871336,8
+Talca (CL),Talca,-71.64974,-35.4232,GeoNames 3870294,8
+Temuco (CL),Temuco,-72.59738,-38.73628,GeoNames 3870011,8
+Santo Domingo (DO),Santo Domingo,-69.89232,18.47186,GeoNames 3492908,8
+La Vega (DO),La Vega,-70.53101,19.22031,GeoNames 3509382,8
+Havana (CU),Havana,-82.38304,23.13302,GeoNames 3553478,8
+Kingston (JM),Kingston,-76.79358,17.99702,GeoNames 3489854,8
+San Juan (PR),San Juan,-66.10572,18.46633,GeoNames 4568127,8
+Nassau (BS),Nassau,-77.34306,25.05823,GeoNames 3571824,8
+Castries (LC),Castries,-61.00614,13.9957,GeoNames 3576812,8
+Porto Seguro (BR),Porto Seguro,-39.06472,-16.44972,GeoNames 3452640,8
+Salvador (BR),Salvador,-38.49096,-12.97563,GeoNames 3450554,8
+Recife (BR),Recife,-34.88111,-8.05389,GeoNames 3390760,8
+Rio de Janeiro (BR),Rio de Janeiro,-43.18223,-22.90642,GeoNames 3451190,8
+Sao Vicente (BR),São Vicente,-46.39194,-23.96306,GeoNames 3448136,8
+Manaus (BR),Manaus,-60.025,-3.10194,GeoNames 3663517,8
+Soure (BR),Soure,-48.52333,-0.71667,GeoNames 3387204,8
+Buenos Aires (AR),Buenos Aires,-58.37723,-34.61315,GeoNames 3435910,8
+Montevideo (UY),Montevideo,-56.18816,-34.90328,GeoNames 3441575,8
+Boston (US),Boston,-71.05977,42.35843,GeoNames 4930956,8
+New York City (US),New York City,-74.00597,40.71427,GeoNames 5128581,8
+St. Augustine (US),Saint Augustine,-81.31452,29.89469,GeoNames 4170894,8
+Honolulu (US),Honolulu,-157.85833,21.30694,GeoNames 5856195,8
+Syracuse (US),Syracuse,-76.14742,43.04812,GeoNames 5140405,8
+Philadelphia (US),Philadelphia,-75.16362,39.95238,GeoNames 4560349,8
+Quebec (CA),Québec,-71.21454,46.81228,GeoNames 6325494,8
+Montreal (CA),Montréal,-73.58781,45.50884,GeoNames 6077243,8
+St. John's (CA),St. John's,-52.70931,47.56494,GeoNames 6324733,8
+Sydney (CA),Sydney,-60.1831,46.1351,GeoNames 6354908,8
+Nuuk (GL),Nuuk,-51.72157,64.18347,GeoNames 3421319,8
+Qaqortoq (GL),Qaqortoq,-46.03561,60.71839,GeoNames 3420846,8
+Nuku'alofa (TO),Nuku‘alofa,-175.20114,-21.13683,GeoNames 4032402,8
+Apia (WS),Apia,-171.76666,-13.83333,GeoNames 4035413,8
+Hanga Roa (CL),Hanga Roa,-109.42438,-27.15253,GeoNames 4030754,8
+Sydney (AU),Sydney,151.20732,-33.86785,GeoNames 2147714,8
+Bijapur,Vijayapura,75.71537,16.82442,GeoNames 1275701,6
+Malacca test,future site,102.2511,2.1889,audit brief,7
+Jerusalem,Jerusalem,35.22556,31.77889,Jerusalem geo 1,site
+Qalhat,Qalhat,59.367,22.7,Qalhat geo 1,site
+Galata,Karaköy,28.975,41.02278,Galata geo 1,site
+Monemvasia,Monemvasia,23.05556,36.68778,Monemvasia geo 1,site
+Pereslavl-Zalessky,Pereslavl-Zalessky,38.85,56.733,Pereslavl-Zalessky geo 1,site
+Champaner,Champaner,73.5371,22.4859,Champaner geo 1,site
+Anegundi,Anegundi,76.4919,15.3527,Anegundi geo 1,site
+Srirangam,Srirangam,78.68,10.87,Srirangam geo 1,site
+Yapahuwa,Yapahuwa,80.310746,7.816784,Yapahuwa geo 1,site
+Dambadeniya,Dambadeniya,80.15,7.367,Dambadeniya geo 1,site
+"Izuhara, Nagasaki","Tsushima, Nagasaki",129.283,34.2,"Izuhara,_Nagasaki geo 1",site
+Bagan,Bagan,94.86,21.1725,Bagan geo 1,site
+"Tagaung, Mandalay",Tagaung,96.03333,23.5,"Tagaung,_Mandalay geo 1",site
+Mottama,Mottama,97.60222,16.53,Mottama geo 1,site
+Trowulan,Trowulan,112.3909833,-7.5418889,Trowulan geo 1,site
+Banten (town),Banten (town),106.1609316,-6.0424495,Banten_(town) geo 1,site
+Tidore,Tidore,127.4,0.683,Tidore geo 1,site
+"Tondo, Manila","Tondo, Manila",120.967,14.617,"Tondo,_Manila geo 1",site
+Kilwa Kisiwani,Kilwa Kisiwani,39.5128,-8.96,Kilwa_Kisiwani geo 1,site
+Pachacamac,Pachacamac,-76.90028,-12.25667,Pachacamac geo 1,site
+Karacahisar Castle,Karacahisar Castle,30.4474,39.7328,Karacahisar_Castle geo 1,site
+Ephesus,Ephesus,27.34194,37.94111,Ephesus geo 1,site
+Miletus,Miletus,27.27833,37.53028,Miletus geo 1,site
+Corycus,Corycus,34.15417,36.46528,Corycus geo 1,site
+Glarentza,Glarentza,21.137137,37.940005,Glarentza geo 1,site
+Caerlaverock Castle,Caerlaverock Castle,-3.5239534,54.9756408,Caerlaverock_Castle geo 1,site
+Roxburgh Castle,Roxburgh Castle,-2.45667,55.59639,Roxburgh_Castle geo 1,site
+Stirling Castle,Stirling Castle,-3.94778,56.12389,Stirling_Castle geo 1,site
+Curzola,Korčula,16.9,42.95,Curzola geo 1,site
+Gozo,Gozo,14.25,36.05,Gozo geo 1,site
+Vyšehrad,Vyšehrad,14.41944,50.06417,Vyšehrad geo 1,site
+Prague Castle,Prague Castle,14.4,50.09,Prague_Castle geo 1,site
+Nyenschantz,Nyenschantz,30.4069444544,59.9441666767,Nyenschantz geo 1,site
+Sarai (city),Sarai (city),47.4345446,47.1814,Sarai_(city) geo 1,site
+Sarai (city) alternative,Sarai (city),45.3434944,48.6827442,Sarai_(city) geo 2,site
+Selitrennoye,Selitrennoye,47.45,47.167,Selitrennoye geo 1,site
+Kunya-Urgench,Konye-Urgench,59.152018,42.32565,Kunya-Urgench geo 1,site
+"Almaliq, Xinjiang","Almaliq, Xinjiang",80.53306,44.24,"Almaliq,_Xinjiang geo 1",site
+Altai Mountains,Altai Mountains,89.0,49.0,Altai_Mountains geo 1,site
+Siri Fort,Siri Fort,77.2235,28.5524,Siri_Fort geo 1,site
+Gauḍa (city),Gauḍa (city),88.13333,24.86667,Gauḍa_(city) geo 1,site
+"Pandua, Malda","Pandua, Malda",88.153,25.14,"Pandua,_Malda geo 1",site
+Somnath temple,Somnath Temple,70.401389,20.888028,Somnath_temple geo 1,site
+Ranthambore Fort,Ranthambore Fort,76.455,26.02028,Ranthambore_Fort geo 1,site
+Chittor Fort,Chittor Fort,74.647,24.8863,Chittor_Fort geo 1,site
+Halebidu,Halebidu,75.9914,13.2157,Halebidu geo 1,site
+Golconda,Golconda,78.40111,17.38306,Golconda geo 1,site
+Warangal Fort,Warangal Fort,79.61444,17.95583,Warangal_Fort geo 1,site
+Devagiri Fort,Daulatabad Fort,75.213164,19.942724,Devagiri_Fort geo 1,site
+Anuradhapura,Anuradhapura,80.41083,8.335,Anuradhapura geo 1,site
+Shangdu,Shangdu,116.18516,42.35802,Shangdu geo 1,site
+Sakya Monastery,Sakya Monastery,88.01806,28.905,Sakya_Monastery geo 1,site
+Iki Island,Iki Island,129.717,33.783,Iki_Island geo 1,site
+Edo Castle,Edo Castle,139.754389,35.688324,Edo_Castle geo 1,site
+Osaka Castle,Osaka Castle,135.52583,34.68722,Osaka_Castle geo 1,site
+Nakijin Castle,Nakijin Castle,127.93028,26.69083,Nakijin_Castle geo 1,site
+Urasoe Castle,Urasoe Castle,127.7316361,26.2475389,Urasoe_Castle geo 1,site
+Shuri Castle,Shuri Castle,127.71944,26.21694,Shuri_Castle geo 1,site
+Itoman,Itoman,127.66583,26.12361,Itoman geo 1,site
+Citadel of the Hồ Dynasty,Citadel of the Hồ Dynasty,105.60472,20.07806,Citadel_of_the_Hồ_Dynasty geo 1,site
+Vijaya (Champa),Vijaya (Champa),109.07507,13.92869,Vijaya_(Champa) geo 1,site
+Angkor Wat,Angkor Wat,103.86667,13.4125,Angkor_Wat geo 1,site
+Myinsaing,Myinsaing,96.2,21.6,Myinsaing geo 1,site
+Inwa,Inwa,95.985,21.85778,Inwa geo 1,site
+Launggyet,Launggyet,93.242625,20.5448111,Launggyet geo 1,site
+Lhokseumawe,Lhokseumawe,97.14028,5.18806,Lhokseumawe geo 1,site
+A Famosa,A Famosa,102.2503056,2.1916167,A_Famosa geo 1,site
+Malacca City,Malacca City,102.24861,2.19444,Malacca_City geo 1,site
+Bukit Cina,Bukit Cina,102.2577,2.2,Bukit_Cina geo 1,site
+Sunda Kelapa,Sunda Kelapa,106.80861,-6.123871,Sunda_Kelapa geo 1,site
+Ternate,Ternate,127.38194,0.78,Ternate geo 1,site
+Tondo (historical polity),Tondo (historical polity),120.9661,14.6189,Tondo_(historical_polity) geo 1,site
+Gao,Gao,-0.05,16.267,Gao geo 1,site
+Koumbi Saleh,Koumbi Saleh,-7.96861,15.76556,Koumbi_Saleh geo 1,site
+Old Oyo,Old Oyo,4.3075,8.97472,Old_Oyo geo 1,site
+Benin City,Benin City,5.62222,6.33333,Benin_City geo 1,site
+M'banza-Kongo,M'banza-Kongo,14.24806,-6.26778,M'banza-Kongo geo 1,site
+Mapungubwe Hill,Mapungubwe National Park,29.2,-22.25,Mapungubwe_Hill geo 1,site
+Great Zimbabwe,Great Zimbabwe,30.933,-20.267,Great_Zimbabwe geo 1,site
+Sofala,Sofala,34.717,-20.15,Sofala geo 1,site
+Island of Mozambique,Island of Mozambique,40.73278,-15.03667,Island_of_Mozambique geo 1,site
+Old Dongola,Old Dongola,30.74389,18.22306,Old_Dongola geo 1,site
+Qasr Ibrim,Qasr Ibrim,31.99278,22.64972,Qasr_Ibrim geo 1,site
+Soba (city),Soba (city),32.68083,15.52389,Soba_(city) geo 1,site
+Chapultepec,Chapultepec,-99.19778,19.41306,Chapultepec geo 1,site
+Tenayuca,Tenayuca,-99.168472,19.532167,Tenayuca geo 1,site
+Coatlinchan,Coatlinchan,-98.867,19.45,Coatlinchan geo 1,site
+Mayapan,Mayapan,-89.46056,20.62944,Mayapan geo 1,site
+Chichen Itza,Chichen Itza,-88.56861,20.68306,Chichen_Itza geo 1,site
+Nojpetén,Nojpetén,-89.89167,16.92972,Nojpetén geo 1,site
+Qʼumarkaj,Qʼumarkaj,-91.1719889,15.023528,Qʼumarkaj geo 1,site
+Templo Mayor,Templo Mayor,-99.13278,19.4333,Templo_Mayor geo 1,site
+Tlatelolco (archaeological site),Tlatelolco (archaeological site),-99.1375,19.451083,Tlatelolco_(archaeological_site) geo 1,site
+Lake Texcoco,Lake Texcoco,-99.13333,19.41944,Lake_Texcoco geo 1,site
+Chan Chan,Chan Chan,-79.07444,-8.10583,Chan_Chan geo 1,site
+La Isabela,La Isabela,-71.0804167,19.8873333,La_Isabela geo 1,site
+Monte Pascoal,Monte Pascoal,-39.407814,-16.895965,Monte_Pascoal geo 1,site
+Onondaga Nation,Onondaga Nation,-76.15583,42.94194,Onondaga_Nation geo 1,site
+Stadacona,Stadacona,-71.24344,46.82444,Stadacona geo 1,site
+Cahokia,Cahokia,-90.06444,38.65389,Cahokia geo 1,site
+Moundville Archaeological Site,Moundville Archaeological Site,-87.63107,33.00467,Moundville_Archaeological_Site geo 1,site
+Mesa Verde National Park,Mesa Verde National Park,-108.4887,37.1838,Mesa_Verde_National_Park geo 1,site
+Chaco Culture National Historical Park,Chaco Culture National Historical Park,-107.96,36.06,Chaco_Culture_National_Historical_Park geo 1,site
+"Jamestown, Virginia",Jamestown,-76.7775,37.20917,"Jamestown,_Virginia geo 1",site
+L'Anse aux Meadows,L'Anse aux Meadows,-55.53333,51.59639,L'Anse_aux_Meadows geo 1,site
+Hvalsey Church,Hvalsey Church,-45.781656,60.828664,Hvalsey_Church geo 1,site
+"Garðar, Greenland","Garðar, Greenland",-45.4229,60.9871,"Garðar,_Greenland geo 1",site
+Sandnæs,Sandnæs,-50.17556,64.24361,Sandnæs geo 1,site
+Wairau Bar,Wairau Bar,174.05028,-41.49833,Wairau_Bar geo 1,site
+Sydney Cove,Sydney Cove,151.21167,-33.85861,Sydney_Cove geo 1,site
+Heian-kyō,Heian-kyō,135.7400694,35.0179611,Heian-kyō geo 1,site
+Kaesong,Kaesong,126.5528,37.9717,Kaesong geo 1,site
+Söğüt,Söğüt,30.18139,40.01861,Söğüt geo 1,site
+Thăng Long,Hanoi,105.85,21.0,Thăng_Long geo 1,site
+Old City of Jerusalem,Old City of Jerusalem,35.23417,31.77667,Old_City_of_Jerusalem geo 1,site
+Citadel of Damascus,Citadel of Damascus,36.301944,33.511667,Citadel_of_Damascus geo 1,site
+"Acre, Israel","Acre, Israel",35.08167,32.92778,"Acre,_Israel geo 1",site
+Château Pèlerin,Château Pèlerin,34.93389,32.70528,Château_Pèlerin geo 1,site
+Marqab,Margat,35.949167,35.151111,Marqab geo 1,site
+Tartus,Tartus,35.883,34.883,Tartus geo 1,site
+Penghu,Penghu,119.5775,23.5675,Penghu geo 1,site
+Isle of Man,Isle of Man,-4.525,54.235,Isle_of_Man geo 1,site
+Berwick-upon-Tweed,Berwick-upon-Tweed,-2.0025,55.76917,Berwick-upon-Tweed geo 1,site
+City of London,City of London,-0.09306,51.51556,City_of_London geo 1,site
+Malacca seat,pol:malacca,102.2511,2.1889,history.bin wh-565,seat
+Constantinople seat,pol:byzantium,28.976,41.0122,history.bin wh-436,seat
+Delhi seat,pol:delhi_sultanate,77.2167,28.6667,history.bin wh-548,seat
+Tbilisi seat,pol:georgia,44.7925,41.7225,history.bin wh-454,seat
+Kamakura seat,pol:kamakura,139.5519,35.3188,history.bin wh-545,seat
+Yasodharapura seat,pol:khmer,103.8667,13.4125,history.bin wh-556,seat
+Trowulan seat,pol:majapahit,112.3667,-7.55,history.bin wh-555,seat
+Old Dongola seat,pol:makuria,30.7439,18.2231,history.bin wh-585,seat
+Kangaba seat,pol:mali,-8.4167,11.9333,history.bin wh-568,seat
+Cairo seat,pol:mamluk_egypt,31.2358,30.0444,history.bin wh-485,seat
+Veliky Novgorod seat,pol:novgorod,31.2758,58.521,history.bin ru-076,seat
+Khanbaliq seat,pol:yuan,116.4,39.9333,history.bin wh-535,seat
+Malacca locator,wh-565,102.2486,2.1944,wh-565,card
+Tlacopan,"Tacuba, Mexico City",-99.1857278,19.4559111,"Tacuba,_Mexico_City geo 1",site
+Culhuacan district proxy,Culhuacán metro station,-99.10899,19.337001,Culhuacán_metro_station geo 1,site
+Buda,Buda Castle,19.03972,47.49611,Buda_Castle geo 1,site
+Namayan district proxy,"Santa Ana, Manila",121.012,14.58,"Santa_Ana,_Manila geo 1",site
+Banten Lama,Old Banten,106.16083,-6.0425,Old_Banten geo 1,site
+Malacca inland control,Melaka Sentral,102.25,2.22167,Melaka_Sentral geo 1,site
+Malacca hinterland,Ayer Keroh,102.283,2.267,Ayer_Keroh geo 1,site
+al-Mansura,Mansourah Mosque,-1.3387,34.8708,Mansourah_Mosque geo 1,site
+Angkor Thom,Bayon,103.85861,13.44111,Bayon geo 1,site
+Dharmasraya area only,Dharmasraya Regency,101.367,-1.05,Dharmasraya_Regency geo 1,site
+Hochelaga area only,Mount Royal,-73.58889,45.50639,Mount_Royal geo 1,site
+Sakarya mouth,Sakarya River,30.6489,41.1264,Sakarya_River geo 1,site
+Samtskhe region,Samtskhe,43.267,41.583,Samtskhe geo 1,site
+Kakheti region,Kakheti,45.717,41.75,Kakheti geo 1,site
+Mingrelia region,Mingrelia,41.67778,42.575,Mingrelia geo 1,site
+Abkhazia region,Abkhazia,41.0,43.0,Abkhazia geo 1,site
+Herjolfsnes,Herjolfsnes,-44.7,59.98333,Herjolfsnes geo 1,site
+Chilia opposite bank,Chilia Veche,29.283,45.417,Chilia_Veche geo 1,site
+Amsterdam mark,city:1159151519,4.915,52.352,ATLAS_GAZETTEER,in-app
+Vyborg mark,pl:q14657,28.7497,60.7106,ATLAS_PLACES,in-app
+Ostashkov mark,pl:q176761,33.1,57.15,ATLAS_PLACES,in-app
+wh-436 locator,Byzantine Empire,28.976,41.0122,wh-436,card
+wh-485 locator,Mamluk Sultanate,31.2358,30.0444,wh-485,card
+us-026 locator,Ancestral Puebloan migrations,-108.4887,37.1838,us-026,card
+wh-504 locator,Norman Conquest,0.4858,50.915,wh-504,card
+wh-535 locator,Yuan dynasty,116.4074,39.9042,wh-535,card
+wh-537 locator,Mongol invasions of Japan,130.3833,33.6,wh-537,card
+wh-538 locator,Muromachi period,135.7681,35.0116,wh-538,card
+wh-545 locator,Kamakura shogunate,139.55,35.3192,wh-545,card
+wh-548 locator,Delhi Sultanate,77.209,28.6139,wh-548,card
+wh-555 locator,Majapahit,112.391,-7.5419,wh-555,card
+wh-556 locator,Khmer Empire,103.8667,13.4125,wh-556,card
+wh-559 locator,Đại Việt,105.85,21,wh-559,card
+wh-565 locator,Malacca Sultanate,102.2486,2.1944,wh-565,card
+wh-568 locator,Mali Empire,-0.05,16.2667,wh-568,card
+wh-570 locator,Mansa Musa,31.2358,30.0444,wh-570,card
+wh-585 locator,Makuria,30.7439,18.2231,wh-585,card
+wh-594 locator,Mongol Empire,102.8478,47.2103,wh-594,card
+wh-622 locator,Italian city-states,12,43,wh-622,card
+ru-076 locator,Novgorod Republic,31.2667,58.55,ru-076,card
+cnh-494 locator,Mongol invasion of Java,112.0047,-7.8111,cnh-494,card
+ru-111 locator,Swedish–Novgorodian Wars,31.0347,59.945,ru-111,card
+ru-128 locator,Daniel of Moscow,40.4058,56.1286,ru-128,card
+ru-134 locator,Mikhail of Tver,35.9242,56.8625,ru-134,card
+ru-165 locator,Principality of Tver,35.9242,56.8625,ru-165,card
+in-266 locator,Madurai,78.1198,9.9252,in-266,card
+in-293 locator,Jatavarman Sundara Pandyan I,78.1198,9.9252,in-293,card
+in-243 locator,Seuna dynasty,75.2132,19.9427,in-243,card
+in-244 locator,Kakatiya dynasty,79.5748,18.0037,in-244,card
+in-247 locator,Hoysala Empire,75.9914,13.2157,in-247,card
+in-315 locator,Khalji conquest of Gujarat,72.125,23.85,in-315,card
+2212.0,Alodia,33.68984326,16.71115494,point on part,part
+4257.0,Viking settlements,-8.34440232,51.88164711,point on part,part
+4257.1,Viking settlements,-7.39958071,52.25049019,point on part,part
+4257.2,Viking settlements,-6.48771834,52.48551178,point on part,part
+4257.3,Viking settlements,-8.41719055,52.68716049,point on part,part
+4257.4,Viking settlements,-7.40945577,57.17850685,point on part,part
+4257.5,Viking settlements,-7.37739404,57.55801582,point on part,part
+4257.6,Viking settlements,-6.80611577,58.07702446,point on part,part
+4257.7,Viking settlements,-6.86752057,61.54796791,point on part,part
+4257.8,Viking settlements,-48.56905846,61.58349419,point on part,part
+4257.9,Viking settlements,-6.98216442,62.15286255,point on part,part
+4257.10,Viking settlements,-50.42527197,63.11956787,point on part,part
+4257.11,Viking settlements,-50.7990675,64.49374771,point on part,part
+4257.12,Viking settlements,-6.28744379,52.75444984,point on part,part
+4257.13,Viking settlements,-6.4821299,53.25964165,point on part,part
+4257.14,Viking settlements,-4.5861577,54.24001503,point on part,part
+4257.15,Viking settlements,-5.46927549,55.60065651,point on part,part
+4257.16,Viking settlements,-6.20832562,55.90823174,point on part,part
+4257.17,Viking settlements,-5.12827708,56.01086235,point on part,part
+4257.18,Viking settlements,-5.97370213,56.45635986,point on part,part
+4257.19,Viking settlements,-6.44743719,57.45443916,point on part,part
+4257.20,Viking settlements,5.36693135,62.01024246,point on part,part
+4257.21,Viking settlements,17.7806735,68.4605484,point on part,part
+4257.22,Viking settlements,18.02408002,68.53623199,point on part,part
+4257.23,Viking settlements,17.64512777,68.61198044,point on part,part
+4600.0,Giudicato of Arborea,8.81164941,39.96703148,point on part,part
+4619.0,Empire of Kanem,15.86811558,11.95385933,point on part,part
+5119.0,Shunten Dynasty,127.89028469,26.45082951,point on part,part
+5182.0,Kingdom of Cyprus,33.35233761,35.19400787,point on part,part
+5194.0,Kamakura Shogunate,130.52633419,30.34002876,point on part,part
+5194.1,Kamakura Shogunate,130.96875787,30.59710598,point on part,part
+5194.2,Kamakura Shogunate,130.21155755,32.46093369,point on part,part
+5194.3,Kamakura Shogunate,128.73629708,32.68590927,point on part,part
+5194.4,Kamakura Shogunate,129.75476837,33.77885246,point on part,part
+5194.5,Kamakura Shogunate,129.25193024,34.22901917,point on part,part
+5194.6,Kamakura Shogunate,129.35332108,34.48630142,point on part,part
+5194.7,Kamakura Shogunate,133.28318975,36.28839111,point on part,part
+5194.8,Kamakura Shogunate,138.41842151,36.32059669,point on part,part
+5194.9,Kamakura Shogunate,138.36853445,38.02878952,point on part,part
+5211.0,Kathmandu,85.41981125,27.76880264,point on part,part
+5218.0,Texcoco,-98.8635273,19.05765343,point on part,part
+5245.0,Chimu Empire,-79.40889311,-7.65385628,point on part,part
+5245.1,Chimu Empire,-79.24514771,-7.46099353,point on part,part
+5265.0,Namayan,121.18514228,14.6539402,point on part,part
+5265.1,Namayan,121.32173538,14.782516,point on part,part
+5359.0,Duchy of the Archipelago,25.4517231,37.06151009,point on part,part
+5359.1,Duchy of the Archipelago,24.31646542,37.60950279,point on part,part
+5359.2,Duchy of the Archipelago,24.78576644,37.93201447,point on part,part
+5454.0,Chámpa,108.42264186,13.78605556,point on part,part
+5563.0,Rasulid Dynasty,47.56815945,16.06827497,point on part,part
+5645.0,Mali Empire,-10.00630474,10.47524691,point on part,part
+5645.1,Mali Empire,-6.2895478,12.14672184,point on part,part
+5645.2,Mali Empire,-10.47801726,13.75391197,point on part,part
+5654.0,Khmer Empire,103.98774338,10.34667158,point on part,part
+5654.1,Khmer Empire,104.81834226,13.94677496,point on part,part
+5658.0,County of Artois,2.23127439,50.6121769,point on part,part
+5664.0,Lavo Kingdom,100.96060803,13.81819963,point on part,part
+5722.0,Duchy of Aquitaine,1.63280351,45.33316803,point on part,part
+5724.0,Kingdom of Portugal,-8.28694131,39.57893753,point on part,part
+5757.0,County of Holland,4.62062445,52.35115051,point on part,part
+5760.0,Mahdids,56.96334275,23.75059032,point on part,part
+5770.0,Pandya Empire,77.88342159,10.89453214,point on part,part
+5777.0,County of Savoy,6.87393194,45.62776566,point on part,part
+5791.0,Later Mayan City-States,-89.07597957,19.50766182,point on part,part
+5796.0,Bahrani Dynasty,49.67970806,26.8687315,point on part,part
+5796.1,Bahrani Dynasty,50.55745979,26.09721756,point on part,part
+5797.0,Kakatiya Dynasty,79.01096972,16.82495497,point on part,part
+5804.0,Yadava Dynasty,75.02002859,18.13243008,point on part,part
+5808.0,Republic of Pisa,9.5451699,40.09645081,point on part,part
+5808.1,Republic of Pisa,9.05631146,42.30122757,point on part,part
+5808.2,Republic of Pisa,10.31484342,42.78882217,point on part,part
+5808.3,Republic of Pisa,10.5477686,43.4072094,point on part,part
+5822.0,County of Touraine,1.83791501,46.05372047,point on part,part
+5826.0,Duchy of Styria,13.41414137,46.08651161,point on part,part
+5827.0,Margraviate of Brandenburg,12.91165806,53.09109116,point on part,part
+5829.0,Thessaly,22.28001856,39.64360237,point on part,part
+5830.0,Teutonic Order,21.09357625,54.40955734,point on part,part
+5830.1,Teutonic Order,23.93990345,56.69671249,point on part,part
+5830.2,Teutonic Order,21.72925377,56.69671249,point on part,part
+5830.3,Teutonic Order,25.51675234,58.11166382,point on part,part
+5830.4,Teutonic Order,22.42285986,58.28506851,point on part,part
+5830.5,Teutonic Order,23.61492809,58.63247681,point on part,part
+5830.6,Teutonic Order,22.75888049,58.91100311,point on part,part
+5834.0,Samudera Pasai Sultanate,96.55790329,5.13937736,point on part,part
+5836.0,County of Flanders,3.33945555,47.26897812,point on part,part
+5836.1,County of Flanders,3.15060029,50.74547386,point on part,part
+5841.0,Dauphiné,5.80613513,45.13688087,point on part,part
+5849.0,County of Auvergne,3.23979524,45.33315849,point on part,part
+5849.1,County of Auvergne,1.6543528,50.74547386,point on part,part
+5850.0,Old Kingdom of Norway,-3.18957122,59.05040932,point on part,part
+5850.1,Old Kingdom of Norway,-2.70242607,59.2598114,point on part,part
+5850.2,Old Kingdom of Norway,-1.37798158,60.45208359,point on part,part
+5850.3,Old Kingdom of Norway,-6.86752057,61.54796791,point on part,part
+5850.4,Old Kingdom of Norway,-48.56905846,61.58349419,point on part,part
+5850.5,Old Kingdom of Norway,-6.98216442,62.15286255,point on part,part
+5850.6,Old Kingdom of Norway,-50.42527197,63.11956787,point on part,part
+5850.7,Old Kingdom of Norway,12.3789479,63.80460167,point on part,part
+5850.8,Old Kingdom of Norway,-50.7990675,64.49374771,point on part,part
+5850.9,Old Kingdom of Norway,-18.91234808,64.96761322,point on part,part
+5850.10,Old Kingdom of Norway,16.37573862,67.63196182,point on part,part
+5850.11,Old Kingdom of Norway,16.68294334,67.7820816,point on part,part
+5850.12,Old Kingdom of Norway,12.98906715,68.00770187,point on part,part
+5850.13,Old Kingdom of Norway,13.81951571,68.30941772,point on part,part
+5860.0,Principality of Orange,4.9277237,44.22219849,point on part,part
+5863.0,Comtat Venaissin,5.09866234,44.09170532,point on part,part
+5865.0,House of Ascania,12.7438121,51.01229668,point on part,part
+5866.0,Capetian House of Anjou,4.84122109,44.09169579,point on part,part
+5866.1,Capetian House of Anjou,6.30170528,44.15694237,point on part,part
+5866.2,Capetian House of Anjou,0.03000084,47.59823799,point on part,part
+5872.0,County of Périgord,0.64166618,44.94070435,point on part,part
+5876.0,Republic of Florence,11.33240729,43.70043564,point on part,part
+5883.0,Duchy of Głogów,16.53200629,51.51343155,point on part,part
+5884.0,Duchy of Masovia,20.90567151,52.48555565,point on part,part
+5887.0,Kingdom of Majorca,1.39183767,38.90033531,point on part,part
+5887.1,Kingdom of Majorca,2.96512722,39.70827484,point on part,part
+5887.2,Kingdom of Majorca,2.60678174,42.69126511,point on part,part
+5894.0,County of Ampuria,2.9822295,42.26869965,point on part,part
+5895.0,Duchy of Athens,23.35721758,38.35146713,point on part,part
+5896.0,County of Urgell,1.63057522,42.52868462,point on part,part
+5899.0,Duchy of Jawor,15.85567956,51.21263504,point on part,part
+5901.0,Duchy of Legnica,15.94848293,51.41311073,point on part,part
+5914.0,County of Armagnac,0.32139641,43.83083916,point on part,part
+5917.0,Hoysala Kingdom,76.40882359,13.41398507,point on part,part
+5919.0,Kampili Kingdom,77.1173787,14.85518622,point on part,part
+5920.0,Pskov Republic,28.47554966,58.07699203,point on part,part
+5924.0,Almohad Caliphate,-6.49443178,31.88247108,point on part,part
+5924.1,Almohad Caliphate,4.60045052,36.38500023,point on part,part
+5925.0,Kingdom of Denmark,13.01789232,54.44347382,point on part,part
+5925.1,Kingdom of Denmark,14.85693372,55.15734863,point on part,part
+5925.2,Kingdom of Denmark,10.51796412,55.87404823,point on part,part
+5925.3,Kingdom of Denmark,9.17140763,56.04509926,point on part,part
+5925.4,Kingdom of Denmark,14.24100996,56.25060654,point on part,part
+5925.5,Kingdom of Denmark,24.78722597,59.18997955,point on part,part
+5926.0,(Kingdom of Denmark),13.01789232,54.44347382,point on part,part
+5926.1,(Kingdom of Denmark),14.85693372,55.15734863,point on part,part
+5926.2,(Kingdom of Denmark),10.51796412,55.87404823,point on part,part
+5926.3,(Kingdom of Denmark),9.17140763,56.04509926,point on part,part
+5926.4,(Kingdom of Denmark),14.24100996,56.25060654,point on part,part
+5926.5,(Kingdom of Denmark),24.78722597,59.18997955,point on part,part
+5928.0,Banate of Bosnia,18.45306731,44.1569519,point on part,part
+5935.0,Republic of Genoa,26.02159469,38.31920624,point on part,part
+5935.1,Republic of Genoa,8.77263095,40.61441422,point on part,part
+5935.2,Republic of Genoa,9.05631146,42.30122757,point on part,part
+5935.3,Republic of Genoa,7.27051342,43.76561356,point on part,part
+5935.4,Republic of Genoa,7.72075368,43.96124268,point on part,part
+5935.5,Republic of Genoa,9.92969561,44.02645874,point on part,part
+5935.6,Republic of Genoa,9.45287447,44.38538933,point on part,part
+5938.0,Republic of Venice,17.83523748,42.91893196,point on part,part
+5938.1,Republic of Venice,16.20194572,43.57008171,point on part,part
+5938.2,Republic of Venice,15.30213737,44.15694237,point on part,part
+5938.3,Republic of Venice,15.10704708,44.41802979,point on part,part
+5938.4,Republic of Venice,15.0278213,44.48332787,point on part,part
+5938.5,Republic of Venice,14.38597574,44.7446537,point on part,part
+5938.6,Republic of Venice,14.60794093,45.13688087,point on part,part
+5938.7,Republic of Venice,13.77003173,45.2022953,point on part,part
+5938.8,Republic of Venice,12.3267194,45.59501648,point on part,part
+5938.9,Republic of Venice,24.68081126,35.29053497,point on part,part
+5938.10,Republic of Venice,27.0733191,36.86817551,point on part,part
+5938.11,Republic of Venice,21.82597752,36.96483612,point on part,part
+5938.12,Republic of Venice,25.13613987,37.60950661,point on part,part
+5938.13,Republic of Venice,20.77327125,37.80299759,point on part,part
+5938.14,Republic of Venice,20.55760944,38.22237968,point on part,part
+5938.15,Republic of Venice,23.89757723,38.51285172,point on part,part
+5938.16,Republic of Venice,23.5261116,38.77114677,point on part,part
+5938.17,Republic of Venice,23.19427351,38.96492767,point on part,part
+5938.18,Republic of Venice,18.34223795,42.59370232,point on part,part
+5940.0,Ethiopian Empire,36.6880331,11.43955946,point on part,part
+5940.1,Ethiopian Empire,38.47469872,13.01460409,point on part,part
+5940.2,Ethiopian Empire,38.17824364,15.74683475,point on part,part
+5941.0,Ifat Sultanate,42.79361014,10.31452799,point on part,part
+5943.0,County of Nevers,3.33945555,47.26897812,point on part,part
+5943.1,County of Nevers,4.45822994,49.74752998,point on part,part
+5944.0,Zayyanid dynasty,2.57083809,34.45413971,point on part,part
+5944.1,Zayyanid dynasty,1.54167524,35.19400787,point on part,part
+5947.0,Early Balinese Kingdoms,115.06470689,-8.42530727,point on part,part
+5954.0,Papal States,11.53465891,42.33368301,point on part,part
+5954.1,Papal States,12.91356371,43.04908752,point on part,part
+5959.0,Kingdom of Arles,4.6670132,46.94010544,point on part,part
+5961.0,Kingdom of Naples,15.93693686,40.45249748,point on part,part
+5968.0,Patriarchate of Aquileia,13.13694209,46.18488693,point on part,part
+5969.0,Cuzco,-72.52457286,-13.47187901,point on part,part
+5970.0,Holy Roman Empire Minor States,11.46430094,42.88640213,point on part,part
+5970.1,Holy Roman Empire Minor States,7.90448041,49.34945297,point on part,part
+5970.2,Holy Roman Empire Minor States,3.89239083,50.21272278,point on part,part
+5970.3,Holy Roman Empire Minor States,12.07061174,51.21261597,point on part,part
+5970.4,Holy Roman Empire Minor States,13.62852808,48.68732262,point on part,part
+5970.5,Holy Roman Empire Minor States,12.68827817,50.84550476,point on part,part
+5971.0,Puebloans - Aztec Regional System,-108.67653377,37.07800426,point on part,part
+5972.0,(Allegiance of Golden Horde to Yuan Dynasty),33.96333045,45.36588478,point on part,part
+5972.1,(Allegiance of Golden Horde to Yuan Dynasty),29.62144518,45.39860535,point on part,part
+5972.2,(Allegiance of Golden Horde to Yuan Dynasty),53.13333511,45.98815536,point on part,part
+5972.3,(Allegiance of Golden Horde to Yuan Dynasty),110.18972884,40.93837738,point on part,part
+5972.4,(Allegiance of Golden Horde to Yuan Dynasty),51.13183975,56.07932281,point on part,part
+5972.5,(Allegiance of Golden Horde to Yuan Dynasty),109.63269813,18.96122265,point on part,part
+5972.6,(Allegiance of Golden Horde to Yuan Dynasty),122.13839212,30.05080891,point on part,part
+5972.7,(Allegiance of Golden Horde to Yuan Dynasty),126.56843921,33.3930645,point on part,part
+5973.0,Novgorod Republic,32.87184806,60.80460358,point on part,part
+5974.0,Duchy of Brittany,-2.81981925,47.92781448,point on part,part
+5975.0,Despotate of Epirus,21.35592927,39.15877151,point on part,part
+5975.1,Despotate of Epirus,20.11097097,39.61126709,point on part,part
+5976.0,(Duchies of Poland),18.5376651,52.18335342,point on part,part
+5977.0,Malaya,104.355091,1.02496985,point on part,part
+5977.1,Malaya,103.91783937,1.08925742,point on part,part
+5977.2,Malaya,101.97566673,4.33578157,point on part,part
+5978.0,Nizhny Novgorod,42.5316863,56.69671249,point on part,part
+5979.0,Duchy of Bavaria,10.8437184,48.78652763,point on part,part
+5979.1,Duchy of Bavaria,7.70842584,49.51523209,point on part,part
+5980.0,Duchy of Silesia,17.27689981,50.87884712,point on part,part
+5980.1,Duchy of Silesia,15.4455635,51.91513824,point on part,part
+5981.0,Kingdom of Bohemia,14.05676818,48.55507278,point on part,part
+5981.1,Kingdom of Bohemia,15.52473424,49.78071976,point on part,part
+5981.2,Kingdom of Bohemia,20.34469306,50.11296844,point on part,part
+5982.0,Duchy of Bytom,18.71790075,50.27925301,point on part,part
+5983.0,Byzantine Empire,27.94010051,36.1595974,point on part,part
+5983.1,Byzantine Empire,22.48355876,37.19042778,point on part,part
+5983.2,Byzantine Empire,24.31646542,37.60950279,point on part,part
+5983.3,Byzantine Empire,26.17924899,37.64175034,point on part,part
+5983.4,Byzantine Empire,24.5157071,38.90032768,point on part,part
+5983.5,Byzantine Empire,26.26284704,39.15876389,point on part,part
+5983.6,Byzantine Empire,28.23000147,39.8699894,point on part,part
+5983.7,Byzantine Empire,25.23752594,39.93468475,point on part,part
+5983.8,Byzantine Empire,25.87186544,40.22589874,point on part,part
+5983.9,Byzantine Empire,24.65723057,40.71158791,point on part,part
+5984.0,Kingdom of Sweden,18.46653651,57.45440865,point on part,part
+5984.1,Kingdom of Sweden,14.7928369,58.80648994,point on part,part
+5984.2,Kingdom of Sweden,19.92859617,60.31127548,point on part,part
+5984.3,Kingdom of Sweden,27.96952273,61.22886848,point on part,part
+5985.0,Principality of Smolensk,33.52261583,54.88507271,point on part,part
+5986.0,Eastern Ganga Kingdom,84.22070375,20.24315663,point on part,part
+5987.0,Grand Duchy of Lithuania,24.1736529,54.4435482,point on part,part
+5988.0,Emirate of Granada,-3.71677434,37.02929688,point on part,part
+5988.1,Emirate of Granada,-1.738592,37.28711319,point on part,part
+5989.0,Yuan Dynasty,109.63269813,18.96122265,point on part,part
+5989.1,Yuan Dynasty,122.13839212,30.05080891,point on part,part
+5989.2,Yuan Dynasty,126.56843921,33.3930645,point on part,part
+5989.3,Yuan Dynasty,110.18972884,40.93837738,point on part,part
+5990.0,Kingdom of England,0.41833007,43.08163452,point on part,part
+5990.1,Kingdom of England,-1.81051585,43.3746376,point on part,part
+5990.2,Kingdom of England,-0.65883831,44.38540459,point on part,part
+5990.3,Kingdom of England,-2.27374236,52.99004173,point on part,part
+5990.4,Kingdom of England,-7.03300304,53.36082649,point on part,part
+5991.0,Kingdom of France,-1.71162489,42.59371185,point on part,part
+5991.1,Kingdom of France,0.05113926,43.17927742,point on part,part
+5991.2,Kingdom of France,2.82800512,43.96123314,point on part,part
+5991.3,Kingdom of France,5.4460705,47.76296425,point on part,part
+5992.0,Khalji Dynasty,74.2039522,27.92952347,point on part,part
+5993.0,Principality of Achaea,22.99537697,36.25619316,point on part,part
+5993.1,Principality of Achaea,22.24879603,37.70624352,point on part,part
+5994.0,Grand Principality of Moscow,37.45824511,55.70312881,point on part,part
+5995.0,Crown of Castile,-4.02617798,39.90234184,point on part,part
+5996.0,Kingdom of Scotland,-4.5861577,54.24001503,point on part,part
+5996.1,Kingdom of Scotland,-4.26817433,56.69671249,point on part,part
+5996.2,Kingdom of Scotland,-7.40945577,57.17850685,point on part,part
+5996.3,Kingdom of Scotland,-7.37739404,57.55801582,point on part,part
+5996.4,Kingdom of Scotland,-6.80611577,58.07702446,point on part,part
+5997.0,Kingdom of Hungary,20.77669429,46.2833004,point on part,part
+5998.0,Principality of Pinsk,26.55571945,52.28401375,point on part,part
+5999.0,Sukhothai Kingdom,99.13696883,14.87894773,point on part,part
+6000.0,Majapahit,111.41747279,-7.62171245,point on part,part
+6000.1,Majapahit,107.80639818,-2.92871547,point on part,part
+6000.2,Majapahit,101.66090202,-2.57513356,point on part,part
+6000.3,Majapahit,105.93298422,-2.28583944,point on part,part
+6000.4,Majapahit,102.92089271,-1.67510718,point on part,part
+6000.5,Majapahit,104.79502392,-0.32506841,point on part,part
+6000.6,Majapahit,103.28938103,0.79996341,point on part,part
+6001.0,Principality of Vladimir-Suzdal,39.97307178,58.35451889,point on part,part
+6002.0,Ceylon,80.68581934,7.77516985,point on part,part
+6003.0,Makuria,32.34997422,21.05053616,point on part,part
+6004.0,Duchy of Opole,18.12128051,50.37908936,point on part,part
+6005.0,Shan States,98.47852901,23.07556438,point on part,part
+6006.0,Ilkhanate,54.9241483,33.55380058,point on part,part
+6007.0,Duchy of Racibórz,18.95084662,49.81391907,point on part,part
+6008.0,Empire of Trebizond,37.00672869,41.03560066,point on part,part
+6008.1,Empire of Trebizond,33.83341828,44.61395264,point on part,part
+6009.0,(Kingdom of England),0.41833007,43.08163452,point on part,part
+6009.1,(Kingdom of England),-1.81051585,43.3746376,point on part,part
+6009.2,(Kingdom of England),-0.65883831,44.38540459,point on part,part
+6009.3,(Kingdom of England),-2.27374236,52.99004173,point on part,part
+6009.4,(Kingdom of England),-7.03300304,53.36082649,point on part,part
+6010.0,House of Habsburg,8.27706094,47.23606873,point on part,part
+6010.1,House of Habsburg,14.76693138,47.40065193,point on part,part
+6010.2,House of Habsburg,7.8769839,47.532341,point on part,part
+6010.3,House of Habsburg,7.21074178,47.76300812,point on part,part
+6011.0,(Delhi Sultanate),74.2039522,27.92952347,point on part,part
+6012.0,Hafsid Dynasty,9.93892347,33.65024948,point on part,part
+6013.0,County of Brabant,5.86273723,50.77889252,point on part,part
+6013.1,County of Brabant,4.70666944,51.0457077,point on part,part
+6014.0,House of Wittelsbach,12.32404186,48.38987541,point on part,part
+6015.0,Hanthawaddy Kingdom,95.60683425,16.67901039,point on part,part
+6016.0,Swiss Confederation,8.43489676,47.00583649,point on part,part
+6017.0,Kingdom of Serbia,19.80926241,43.08163452,point on part,part
+6018.0,Armenian Kingdom of Cilicia,35.03284098,36.96483612,point on part,part
+6019.0,Phayao Kingdom,100.30860446,19.25051498,point on part,part
+6020.0,(Allegiance of Ilkhanate to Yuan Dynasty),109.63269813,18.96122265,point on part,part
+6020.1,(Allegiance of Ilkhanate to Yuan Dynasty),122.13839212,30.05080891,point on part,part
+6020.2,(Allegiance of Ilkhanate to Yuan Dynasty),126.56843921,33.3930645,point on part,part
+6020.3,(Allegiance of Ilkhanate to Yuan Dynasty),54.9241483,33.55380058,point on part,part
+6020.4,(Allegiance of Ilkhanate to Yuan Dynasty),110.18972884,40.93837738,point on part,part
+6021.0,County of Blôis,1.49646626,47.69713974,point on part,part
+6022.0,Myinsaing Kingdom,95.98656729,21.33982468,point on part,part
+6023.0,Second Bulgarian Empire,27.12959446,43.76561356,point on part,part
+6024.0,Sunda Kingdom,107.67832375,-6.94669247,point on part,part
+6025.0,Chandela Kingdom,81.05827902,24.59002171,point on part,part
+6026.0,Lan Na Kingdom,99.18827374,19.66837978,point on part,part
+6027.0,Ngô Dynasty,105.62078091,20.05409813,point on part,part
+6028.0,Duchies of Poland,18.41913775,52.75444984,point on part,part
+6029.0,Principality of Beloozero,38.04664292,60.2058506,point on part,part
+6030.0,Duchy of Greater Poland,16.84376849,52.21691704,point on part,part
+6031.0,(Kingdom of France),1.70811969,46.57876587,point on part,part
+6032.0,Kingdom of Syrmia,20.63344726,44.22219849,point on part,part
+6033.0,Principality of Minsk,28.69633755,55.15734863,point on part,part
+6034.0,(Holy Roman Empire),4.9277237,44.22219849,point on part,part
+6034.1,(Holy Roman Empire),10.89139228,48.62119675,point on part,part
+6034.2,(Holy Roman Empire),3.89239083,50.21272278,point on part,part
+6034.3,(Holy Roman Empire),20.34469306,50.11296844,point on part,part
+6034.4,(Holy Roman Empire),21.09357625,54.40955734,point on part,part
+6034.5,(Holy Roman Empire),23.93990345,56.69671249,point on part,part
+6034.6,(Holy Roman Empire),21.72925377,56.69671249,point on part,part
+6034.7,(Holy Roman Empire),25.51675234,58.11166382,point on part,part
+6034.8,(Holy Roman Empire),22.42285986,58.28506851,point on part,part
+6034.9,(Holy Roman Empire),23.61492809,58.63247681,point on part,part
+6034.10,(Holy Roman Empire),22.75888049,58.91100311,point on part,part
+6035.0,Duchy of Sandomierz,21.54096286,50.91220856,point on part,part
+6036.0,County of Foix,1.09901128,43.11418724,point on part,part
+6036.1,County of Foix,-0.44429523,43.17927742,point on part,part
+6037.0,Kashmir,76.23089028,33.77885628,point on part,part
+6038.0,Sultanate of Kedah,100.65802355,6.00726032,point on part,part
+6038.1,Sultanate of Kedah,99.80482578,6.45727348,point on part,part
+6039.0,Chagatai Khanate,76.63143259,39.77295303,point on part,part
+6040.0,House of Luxembourg,5.74554907,50.07977104,point on part,part
+6041.0,Crown of Aragon,14.45397041,35.90203476,point on part,part
+6041.1,Crown of Aragon,14.1476562,37.54501534,point on part,part
+6041.2,Crown of Aragon,1.39183767,38.90033531,point on part,part
+6041.3,Crown of Aragon,2.96512722,39.70827484,point on part,part
+6041.4,Crown of Aragon,4.01591596,39.99938774,point on part,part
+6041.5,Crown of Aragon,-0.48735589,40.64679909,point on part,part
+6042.0,Golden Horde,33.96333045,45.36588478,point on part,part
+6042.1,Golden Horde,29.62144518,45.39860535,point on part,part
+6042.2,Golden Horde,53.13333511,45.98815536,point on part,part
+6042.3,Golden Horde,55.09198093,47.66410637,point on part,part
+6042.4,Golden Horde,51.13183975,56.07932281,point on part,part
+6043.0,Galicia-Volhynia,24.30267477,50.51228714,point on part,part
+6044.0,County of Anjou,0.03359323,47.63119888,point on part,part
+6044.1,County of Anjou,3.30068728,49.05128288,point on part,part
+6045.0,Principality of Turov,28.98298616,52.38473511,point on part,part
+6046.0,(Allegiance of Chagatai Khanate to Yuan Dynasty),109.63269813,18.96122265,point on part,part
+6046.1,(Allegiance of Chagatai Khanate to Yuan Dynasty),122.13839212,30.05080891,point on part,part
+6046.2,(Allegiance of Chagatai Khanate to Yuan Dynasty),126.56843921,33.3930645,point on part,part
+6046.3,(Allegiance of Chagatai Khanate to Yuan Dynasty),94.94966428,40.90596962,point on part,part
+6047.0,Mamluk Sultanate,31.03349149,27.15804386,point on part,part
+6048.0,House of Anjou-Sicily,19.83808916,39.67593575,point on part,part
+6048.1,House of Anjou-Sicily,19.55795903,40.45249748,point on part,part
+6048.2,House of Anjou-Sicily,19.44819069,40.64679909,point on part,part
+6048.3,House of Anjou-Sicily,19.32242331,40.71158028,point on part,part
+6049.0,(Kingdom of Bohemia),14.05676818,48.55507278,point on part,part
+6049.1,(Kingdom of Bohemia),15.52473424,49.78071976,point on part,part
+6049.2,(Kingdom of Bohemia),20.34469306,50.11296844,point on part,part
+6050.0,Tver,37.06093948,57.38541222,point on part,part
+4257.7 x 5850.3,intersection,-6.86752057,61.54796791,point on overlap,overlap
+4257.8 x 5850.4,intersection,-48.56905846,61.58349419,point on overlap,overlap
+4257.9 x 5850.5,intersection,-6.98216442,62.15286255,point on overlap,overlap
+4257.10 x 5850.6,intersection,-50.42527197,63.11956787,point on overlap,overlap
+4257.11 x 5850.8,intersection,-50.7990675,64.49374771,point on overlap,overlap
+4257.20 x 5850.7,intersection,5.36693135,62.01024246,point on overlap,overlap
+4257.23 x 5850.7,intersection,17.59530586,68.61198044,point on overlap,overlap
+4257.0 x 5990.4,intersection,-8.34613512,51.91217973,point on overlap,overlap
+4257.1 x 5990.4,intersection,-7.40979396,52.26634885,point on overlap,overlap
+4257.2 x 5990.4,intersection,-6.52564337,52.44065853,point on overlap,overlap
+4257.3 x 5990.4,intersection,-8.43422453,52.65726846,point on overlap,overlap
+4257.12 x 5990.4,intersection,-6.28744379,52.75444984,point on overlap,overlap
+4257.13 x 5990.4,intersection,-6.48213518,53.25964165,point on overlap,overlap
+4257.4 x 5996.2,intersection,-7.40945577,57.17850685,point on overlap,overlap
+4257.5 x 5996.3,intersection,-7.37739404,57.55801582,point on overlap,overlap
+4257.6 x 5996.4,intersection,-6.80611577,58.07702446,point on overlap,overlap
+4257.14 x 5996.0,intersection,-4.5861577,54.24001503,point on overlap,overlap
+4257.15 x 5996.1,intersection,-5.46927549,55.60065651,point on overlap,overlap
+4257.16 x 5996.1,intersection,-6.22578467,55.89968227,point on overlap,overlap
+4257.17 x 5996.1,intersection,-5.12827708,56.01086235,point on overlap,overlap
+4257.18 x 5996.1,intersection,-5.97370213,56.45635986,point on overlap,overlap
+4257.19 x 5996.1,intersection,-6.44570781,57.42617902,point on overlap,overlap
+5359.1 x 5983.2,intersection,24.31646542,37.60950279,point on overlap,overlap
+5658.0 x 5836.1,intersection,2.90851092,50.54557419,point on overlap,overlap
+5797.0 x 5917.0,intersection,76.25942038,14.69971182,point on overlap,overlap
+5797.0 x 5919.0,intersection,76.8986244,14.92476096,point on overlap,overlap
+5808.1 x 5935.2,intersection,9.05631146,42.30122757,point on overlap,overlap
+5830.3 x 5920.0,intersection,27.34076939,57.59255219,point on overlap,overlap
+5836.0 x 5943.0,intersection,3.33945555,47.26897812,point on overlap,overlap
+5836.1 x 5970.2,intersection,4.14732299,50.14622879,point on overlap,overlap
+5836.1 x 5991.3,intersection,4.15333662,50.01324081,point on overlap,overlap
+5860.0 x 5863.0,intersection,5.01601699,44.20043692,point on overlap,overlap
+5863.0 x 5866.1,intersection,4.87230349,43.76561356,point on overlap,overlap
+5863.0 x 5991.2,intersection,5.19522832,44.38538933,point on overlap,overlap
+5866.2 x 5974.0,intersection,-1.04183209,48.05981636,point on overlap,overlap
+5866.1 x 5991.2,intersection,5.42276629,44.22219849,point on overlap,overlap
+5866.2 x 5991.3,intersection,-0.74919481,48.36344299,point on overlap,overlap
+5866.2 x 6021.0,intersection,1.22333446,47.83172183,point on overlap,overlap
+5866.2 x 6044.0,intersection,0.03000084,47.59823799,point on overlap,overlap
+5887.2 x 5894.0,intersection,2.88679813,42.39867401,point on overlap,overlap
+5887.0 x 6041.2,intersection,1.39183767,38.90033531,point on overlap,overlap
+5887.1 x 6041.3,intersection,2.96512722,39.70827484,point on overlap,overlap
+5894.0 x 6041.5,intersection,3.07785354,42.00885201,point on overlap,overlap
+5895.0 x 5938.15,intersection,23.73242122,38.4563607,point on overlap,overlap
+5895.0 x 5975.0,intersection,22.51578378,38.48057365,point on overlap,overlap
+5895.0 x 5993.1,intersection,23.04170442,37.9621952,point on overlap,overlap
+5901.0 x 5970.1,intersection,15.63097964,51.41310124,point on overlap,overlap
+5920.0 x 5925.5,intersection,28.03239473,59.32966505,point on overlap,overlap
+5925.5 x 5973.0,intersection,28.01056808,59.46950531,point on overlap,overlap
+5938.7 x 5970.1,intersection,13.77073244,45.46406364,point on overlap,overlap
+5938.4 x 5997.0,intersection,15.0587365,44.50508586,point on overlap,overlap
+5938.6 x 5997.0,intersection,14.67253065,45.14778203,point on overlap,overlap
+5938.18 x 6017.0,intersection,18.37272799,42.60451002,point on overlap,overlap
+5947.0 x 6000.0,intersection,114.32889459,-8.20030069,point on overlap,overlap
+5970.1 x 5979.0,intersection,11.14869253,47.57938428,point on overlap,overlap
+5970.1 x 5979.1,intersection,7.70842584,49.51523209,point on overlap,overlap
+5970.1 x 6010.0,intersection,8.27706094,47.23606873,point on overlap,overlap
+5970.1 x 6010.2,intersection,7.8769839,47.532341,point on overlap,overlap
+5970.1 x 6013.0,intersection,5.86273723,50.77889252,point on overlap,overlap
+5970.1 x 6016.0,intersection,8.43489676,47.00583649,point on overlap,overlap
+5970.1 x 6040.0,intersection,5.74554907,50.07977104,point on overlap,overlap
+5975.0 x 5993.1,intersection,21.95637046,38.39987485,point on overlap,overlap
+5981.1 x 6004.0,intersection,17.86454358,50.02431525,point on overlap,overlap
+5981.2 x 6007.0,intersection,19.21337421,49.88034248,point on overlap,overlap
+5983.6 x 6048.1,intersection,19.62226842,40.45249748,point on overlap,overlap
+5983.6 x 6048.2,intersection,19.47534035,40.66297608,point on overlap,overlap
+5983.6 x 6048.3,intersection,19.38163718,40.72629358,point on overlap,overlap
+5999.0 x 6038.0,intersection,100.48499896,7.11086549,point on overlap,overlap
+6001.0 x 6050.0,intersection,36.06613423,56.74825817,point on overlap,overlap
+6012.0 x 6047.0,intersection,18.83024562,30.1472168,point on overlap,overlap
+4257 minus 5850,Viking settlements,-6.80611577,58.07702446,point on directed residual,residual
+5850 minus 4257,Old Kingdom of Norway,12.3789479,63.80460167,point on directed residual,residual
+4257 minus 5990,Viking settlements,-50.7990675,64.49374771,point on directed residual,residual
+5990 minus 4257,Kingdom of England,-2.27374236,52.99004173,point on directed residual,residual
+4257 minus 5996,Viking settlements,-50.7990675,64.49374771,point on directed residual,residual
+5996 minus 4257,Kingdom of Scotland,-4.26817433,56.69671249,point on directed residual,residual
+5359 minus 5983,Duchy of the Archipelago,24.78576644,37.93201447,point on directed residual,residual
+5983 minus 5359,Byzantine Empire,28.23000147,39.8699894,point on directed residual,residual
+5658 minus 5836,County of Artois,2.23126652,50.6121769,point on directed residual,residual
+5836 minus 5658,County of Flanders,3.15060029,50.74547386,point on directed residual,residual
+5797 minus 5917,Kakatiya Dynasty,79.01096972,16.82495497,point on directed residual,residual
+5917 minus 5797,Hoysala Kingdom,76.40882359,13.41398507,point on directed residual,residual
+5797 minus 5919,Kakatiya Dynasty,79.01096972,16.82495497,point on directed residual,residual
+5919 minus 5797,Kampili Kingdom,77.0157828,14.738218,point on directed residual,residual
+5808 minus 5935,Republic of Pisa,9.5451699,40.09645081,point on directed residual,residual
+5935 minus 5808,Republic of Genoa,8.77263095,40.61441422,point on directed residual,residual
+5830 minus 5920,Teutonic Order,21.09357625,54.40955734,point on directed residual,residual
+5920 minus 5830,Pskov Republic,28.47554966,58.07699203,point on directed residual,residual
+5836 minus 5943,County of Flanders,3.15060029,50.74547386,point on directed residual,residual
+5943 minus 5836,County of Nevers,4.45822994,49.74752998,point on directed residual,residual
+5836 minus 5970,County of Flanders,3.15060029,50.74547386,point on directed residual,residual
+5970 minus 5836,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+5836 minus 5991,County of Flanders,3.15060029,50.74547386,point on directed residual,residual
+5991 minus 5836,Kingdom of France,5.4460705,47.76296425,point on directed residual,residual
+5860 minus 5863,Principality of Orange,4.92127833,44.19391455,point on directed residual,residual
+5863 minus 5860,Comtat Venaissin,5.09786385,44.08518295,point on directed residual,residual
+5863 minus 5866,Comtat Venaissin,5.09866234,44.09170532,point on directed residual,residual
+5866 minus 5863,Capetian House of Anjou,6.30170528,44.15694237,point on directed residual,residual
+5863 minus 5991,Comtat Venaissin,5.09866234,44.09170532,point on directed residual,residual
+5991 minus 5863,Kingdom of France,5.4460705,47.76296425,point on directed residual,residual
+5866 minus 5974,Capetian House of Anjou,6.30170528,44.15694237,point on directed residual,residual
+5974 minus 5866,Duchy of Brittany,-2.82499327,47.92781448,point on directed residual,residual
+5866 minus 5991,Capetian House of Anjou,6.30170528,44.15694237,point on directed residual,residual
+5991 minus 5866,Kingdom of France,5.4460705,47.76296425,point on directed residual,residual
+5866 minus 6021,Capetian House of Anjou,6.30170528,44.15694237,point on directed residual,residual
+6021 minus 5866,County of Blôis,1.51772839,47.6105622,point on directed residual,residual
+5866 minus 6044,Capetian House of Anjou,6.30170528,44.15694237,point on directed residual,residual
+6044 minus 5866,County of Anjou,3.30068728,49.05128288,point on directed residual,residual
+5887 minus 5894,Kingdom of Majorca,2.60678174,42.69126511,point on directed residual,residual
+5894 minus 5887,County of Ampuria,2.98222951,42.26869947,point on directed residual,residual
+5887 minus 6041,Kingdom of Majorca,2.60678174,42.69126511,point on directed residual,residual
+6041 minus 5887,Crown of Aragon,-0.48735589,40.64679909,point on directed residual,residual
+5894 minus 6041,County of Ampuria,2.98223132,42.26869947,point on directed residual,residual
+6041 minus 5894,Crown of Aragon,-0.48735589,40.64679909,point on directed residual,residual
+5895 minus 5938,Duchy of Athens,23.35721758,38.35146713,point on directed residual,residual
+5938 minus 5895,Republic of Venice,24.68081126,35.29053497,point on directed residual,residual
+5895 minus 5975,Duchy of Athens,23.35721758,38.35146713,point on directed residual,residual
+5975 minus 5895,Despotate of Epirus,21.35592927,39.15877151,point on directed residual,residual
+5895 minus 5993,Duchy of Athens,23.35721758,38.35146713,point on directed residual,residual
+5993 minus 5895,Principality of Achaea,22.24879603,37.70624352,point on directed residual,residual
+5901 minus 5970,Duchy of Legnica,15.96966708,51.41310124,point on directed residual,residual
+5970 minus 5901,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+5920 minus 5925,Pskov Republic,28.47554966,58.07699203,point on directed residual,residual
+5925 minus 5920,Kingdom of Denmark,9.17140763,56.04509926,point on directed residual,residual
+5925 minus 5973,Kingdom of Denmark,9.17140763,56.04509926,point on directed residual,residual
+5973 minus 5925,Novgorod Republic,32.87184806,60.80460358,point on directed residual,residual
+5938 minus 5970,Republic of Venice,24.68081126,35.29053497,point on directed residual,residual
+5970 minus 5938,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+5938 minus 5997,Republic of Venice,24.68081126,35.29053497,point on directed residual,residual
+5997 minus 5938,Kingdom of Hungary,20.77669429,46.2833004,point on directed residual,residual
+5938 minus 6017,Republic of Venice,24.68081126,35.29053497,point on directed residual,residual
+6017 minus 5938,Kingdom of Serbia,19.80926241,43.08163452,point on directed residual,residual
+5947 minus 6000,Early Balinese Kingdoms,115.06470689,-8.42530727,point on directed residual,residual
+6000 minus 5947,Majapahit,102.92089271,-1.67510718,point on directed residual,residual
+5970 minus 5979,Holy Roman Empire Minor States,6.06737725,49.28314972,point on directed residual,residual
+5979 minus 5970,Duchy of Bavaria,10.8437184,48.78652763,point on directed residual,residual
+5970 minus 6010,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+6010 minus 5970,House of Habsburg,14.76693138,47.40065193,point on directed residual,residual
+5970 minus 6013,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+6013 minus 5970,County of Brabant,4.70666944,51.0457077,point on directed residual,residual
+5970 minus 6016,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+5970 minus 6040,Holy Roman Empire Minor States,7.90448041,49.34945297,point on directed residual,residual
+5975 minus 5993,Despotate of Epirus,21.35592927,39.15877151,point on directed residual,residual
+5993 minus 5975,Principality of Achaea,22.24879603,37.70624352,point on directed residual,residual
+5981 minus 6004,Kingdom of Bohemia,15.52473424,49.78071976,point on directed residual,residual
+6004 minus 5981,Duchy of Opole,18.12128051,50.37908936,point on directed residual,residual
+5981 minus 6007,Kingdom of Bohemia,15.52473424,49.78071976,point on directed residual,residual
+6007 minus 5981,Duchy of Racibórz,18.95299879,49.80282679,point on directed residual,residual
+5983 minus 6048,Byzantine Empire,28.23000147,39.8699894,point on directed residual,residual
+6048 minus 5983,House of Anjou-Sicily,19.54013105,40.43738789,point on directed residual,residual
+5999 minus 6038,Sukhothai Kingdom,99.13696883,14.87894773,point on directed residual,residual
+6038 minus 5999,Sultanate of Kedah,100.65802355,6.00726032,point on directed residual,residual
+6001 minus 6050,Principality of Vladimir-Suzdal,39.97307178,58.35451889,point on directed residual,residual
+6050 minus 6001,Tver,37.06093948,57.38541222,point on directed residual,residual
+6012 minus 6047,Hafsid Dynasty,9.93892347,33.65024948,point on directed residual,residual
+6047 minus 6012,Mamluk Sultanate,31.03349149,27.15804386,point on directed residual,residual
+Terek–Kuma lowland,Nogai_Steppe,45.5,44.5,Nogai_Steppe geo 1,site
+Terek control,Kizlyar,46.71389,43.85472,Kizlyar geo 1,site
+lower Danube,Sulina,29.65278,45.15944,Sulina geo 1,site
+Volga,Saratov,46.035,51.53,Saratov geo 1,site
+Karakorum precinct control,Erdene_Zuu_Monastery,102.84333,47.20167,Erdene_Zuu_Monastery geo 1,site
+Ssangseong area proxy,Hamheung,127.533,39.917,Hamheung geo 1,site
+Hakata,"Hakata-ku,_Fukuoka",130.41472,33.59139,"Hakata-ku,_Fukuoka geo 1",site
+southern Okinawa,Tamagusuku_Castle,127.780806,26.144,Tamagusuku_Castle geo 1,site
+Katsuren,Katsuren_Castle,127.87861,26.33,Katsuren_Castle geo 1,site
+Homs centre,Homs,36.70944,34.73083,Homs geo 1,site
+Shaqhab plain,Marj_al-Saffar,36.25472,33.28389,Marj_al-Saffar geo 1,site
+Ndongo area control,"Dondo,_Angola",14.42278,-9.69417,"Dondo,_Angola geo 1",site
+Ndongo inland control,Pungo_Andongo,15.58389,-9.6625,Pungo_Andongo geo 1,site
+Jenne-Jeno,Djenné-Djenno,-4.54028,13.89056,Djenné-Djenno geo 1,site
+Soconusco region,Soconusco,-92.7263917,15.3155944,Soconusco geo 1,site
+Maule mouth,Maule_River,-72.40833,-35.31667,Maule_River geo 1,site
+Titicaca water,Lake_Titicaca,-69.325,-15.825,Lake_Titicaca geo 1,site
+Río de la Plata water,Río_de_la_Plata,-55.7,-35.1,Río_de_la_Plata geo 1,site
+Teotihuacan,Teotihuacan,-98.84389,19.6925,Teotihuacan geo 1,site
+future Tenochtitlan,Tenochtitlan,-99.133,19.433,Tenochtitlan geo 1,site
+future Tlatelolco,Tlatelolco_(altepetl),-99.1375,19.4511,Tlatelolco_(altepetl) geo 1,site
+southern Hokkaido,"Matsumae,_Hokkaido",140.117,41.433,"Matsumae,_Hokkaido geo 1",site
+Hvar,Hvar,16.75,43.15,Hvar geo 1,site
+Curzola naval locator,Battle_of_Curzola,16.973333,42.8675,Battle_of_Curzola geo 1,site
+Constantinople registry pl:q16869,"Constantinople,Istanbul,Byzantium",28.976,41.0122,places pl:q16869,registry
+"Jamestown, Saint Helena registry pl:q30970",Jamestown,-5.7179,-15.9251,places pl:q30970,registry
+Kamakura registry pl:q200267,Kamakura,139.5472,35.3192,places pl:q200267,registry
+Kozhikode registry pl:q28729,"Calicut,Kozhikode",75.7803,11.2478,places pl:q28729,registry
+Tenochtitlan registry pl:q13695,"Tenochtitlan,Mexico City",-99.1314,19.435,places pl:q13695,registry
+Jamestown registry pl:q323813,Jamestown,-76.7775,37.2092,places pl:q323813,registry
+Ostashkov registry pl:q176761,Ostashkov,33.1,57.15,places pl:q176761,registry
+Vyborg registry pl:q14657,Vyborg,28.7497,60.7106,places pl:q14657,registry
+Emesa registry pl:q2548027,Homs,36.7145,34.7232,places pl:q2548027,registry
+New Amsterdam registry pl:q223308,"New Amsterdam,New York,New York City",-74.0124,40.7037,places pl:q223308,registry
+Shangdu registry pl:q471765,"Shangdu,Xanadu",116.1852,42.358,places pl:q471765,registry
+Shuri Castle registry pl:q907052,"Shuri,Shuri Castle",127.7195,26.217,places pl:q907052,registry
+Beijing registry city:1159151595,"Dadu,Khanbaliq,Beijing,Beiping",116.386,39.931,gazetteer city:1159151595,registry
+Cairo registry city:1159151603,Cairo,31.248,30.052,gazetteer city:1159151603,registry
+Cape Town registry city:1159151583,Cape Town,18.433,-33.918,gazetteer city:1159151583,registry
+Jakarta registry city:1159151599,"Batavia,Jakarta",106.827,-6.172,gazetteer city:1159151599,registry
+London registry city:1159151577,London,-0.119,51.502,gazetteer city:1159151577,registry
+Mexico City registry city:1159151587,"Tenochtitlan,Mexico City",-99.133,19.444,gazetteer city:1159151587,registry
+Moscow registry city:1159151585,"Moscow,Moskva",37.614,55.754,gazetteer city:1159151585,registry
+Paris registry city:1159151613,Paris,2.331,48.869,gazetteer city:1159151613,registry
+Rome registry city:1159151593,"Rome,Roma",12.481,41.898,gazetteer city:1159151593,registry
+Tokyo registry city:1159151609,"Tokyo,Edo",139.749,35.687,gazetteer city:1159151609,registry
+Amsterdam registry city:1159151519,Amsterdam,4.915,52.352,gazetteer city:1159151519,registry
+Baghdad registry city:1159151547,Baghdad,44.392,33.341,gazetteer city:1159151547,registry
+Buenos Aires registry city:1159151559,Buenos Aires,-58.399,-34.601,gazetteer city:1159151559,registry
+Manila registry city:1159151525,Manila,120.98,14.606,gazetteer city:1159151525,registry
+New Delhi registry city:1159151541,"Delhi,New Delhi",77.2,28.6,gazetteer city:1159151541,registry
+Seoul registry city:1159151523,"Hanyang,Seoul",126.998,37.568,gazetteer city:1159151523,registry
+Budapest registry city:1159151257,"Buda,Budapest",19.081,47.502,gazetteer city:1159151257,registry
+Damascus registry city:1159151269,Damascus,36.298,33.502,gazetteer city:1159151269,registry
+Dublin registry city:1159151309,Dublin,-6.251,53.335,gazetteer city:1159151309,registry
+Hanoi registry city:1159151251,"Thăng Long,Hanoi",105.848,21.035,gazetteer city:1159151251,registry
+Lisbon registry city:1159151273,"Lisbon,Lisboa",-9.147,38.725,gazetteer city:1159151273,registry
+Prague registry city:1159151359,"Prague,Praha",14.464,50.085,gazetteer city:1159151359,registry
+Istanbul registry city:1159151579,"Constantinople,Istanbul,Byzantium",29.008,41.107,gazetteer city:1159151579,registry
+Kolkata registry city:1159151617,"Calcutta,Kolkata",88.323,22.497,gazetteer city:1159151617,registry
+Mumbai registry city:1159151611,"Bombay,Mumbai",72.855,19.019,gazetteer city:1159151611,registry
+New York City registry city:1159151575,"New Amsterdam,New York,New York City",-73.982,40.752,gazetteer city:1159151575,registry
+Rio de Janeiro registry city:1159151619,Rio de Janeiro,-43.227,-22.923,gazetteer city:1159151619,registry
+Sydney registry city:1159151623,Sydney,151.183,-33.918,gazetteer city:1159151623,registry
+Chennai registry city:1159151431,"Madras,Chennai",80.278,13.092,gazetteer city:1159151431,registry
+Delhi registry city:1159151405,"Delhi,New Delhi",77.228,28.672,gazetteer city:1159151405,registry
+Milan registry city:1159151315,"Milan,Milano",9.203,45.472,gazetteer city:1159151315,registry
+Naples registry city:1159151313,"Naples,Napoli",14.243,40.842,gazetteer city:1159151313,registry
+Philadelphia registry city:1159151243,Philadelphia,-75.172,40.002,gazetteer city:1159151243,registry
+Saint Petersburg registry city:1159151291,"St Petersburg,Saint Petersburg,Leningrad",30.314,59.941,gazetteer city:1159151291,registry
+Salvador registry city:1159151453,Salvador,-38.482,-12.968,gazetteer city:1159151453,registry
+Madurai registry city:1159150987,Madurai,78.118,9.922,gazetteer city:1159150987,registry
+Bursa registry city:1159149373,Bursa,29.068,40.202,gazetteer city:1159149373,registry
+Florence registry city:1159149751,"Florence,Firenze",11.25,43.78,gazetteer city:1159149751,registry
+Kyoto registry city:1159149967,"Kyoto,Heian-kyo",135.748,35.032,gazetteer city:1159149967,registry
+Tabriz registry city:1159150135,Tabriz,46.299,38.088,gazetteer city:1159150135,registry
+Homs registry city:1159147871,Homs,36.718,34.732,gazetteer city:1159147871,registry
+Cuzco registry city:1159150611,"Cusco,Cuzco",-71.972,-13.525,gazetteer city:1159150611,registry
+Palermo registry city:1159150805,Palermo,13.348,38.127,gazetteer city:1159150805,registry
+Quebec City registry city:1159151065,"Québec,Quebec City",-71.246,46.84,gazetteer city:1159151065,registry
+Samarkand registry city:1159150569,"Samarkand,Samarqand",66.945,39.67,gazetteer city:1159150569,registry
+Bordeaux registry city:1159150035,Bordeaux,-0.597,44.852,gazetteer city:1159150035,registry
+Chiang Mai registry city:1159149407,Chiang Mai,98.98,18.8,gazetteer city:1159149407,registry
+Gao registry city:1159150043,Gao,-0.05,16.267,gazetteer city:1159150043,registry
+Kraków registry city:1159149709,Kraków,19.958,50.062,gazetteer city:1159149709,registry
+Venice registry city:1159150277,"Venice,Venezia|Venice",12.335,45.439,gazetteer city:1159150277,registry
+Edinburgh registry city:1159146365,Edinburgh,-3.219,55.948,gazetteer city:1159146365,registry
+Melaka City registry city:1159148319,"Malacca,Melaka",102.246,2.206,gazetteer city:1159148319,registry
+Bruges registry city:1159144553,"Bruges,Brugge",3.23,51.22,gazetteer city:1159144553,registry
+Granada registry city:1159136105,Granada,-85.95,11.934,gazetteer city:1159136105,registry
+Phra Nakhon Si Ayutthaya registry city:1159134449,Ayutthaya,100.568,14.359,gazetteer city:1159134449,registry
+Kaesong registry city:1159129631,Kaesong,126.564,37.964,gazetteer city:1159129631,registry
+Menorca island,Menorca,4.083,39.967,Menorca geo 1,site
+Chios inland,Chios,26.065,38.3775,Chios geo 1,site
+Hotan inland,Hotan,79.917,37.117,Hotan geo 1,site
+Karakorum ruins,Karakorum,102.84778,47.21028,Karakorum geo 1,site
+Tarifa coast,Tarifa,-5.606,36.014,Tarifa geo 1,site
+Cahokia site,Cahokia,-90.06444,38.65389,Cahokia geo 1,site
+Mao island control,Maó,4.26583,39.88853,GeoNames 2514301,site
+Ibiza island control,Ibiza,1.43296,38.90883,GeoNames 2516479,site
+Perpignan mainland control,Perpignan,2.89541,42.69764,GeoNames 2987914,site
+Symi island control,Sými,27.83619,36.61547,GeoNames 253858,site
+Trapani island control,Trapani,12.53617,38.0176,GeoNames 2522876,site
+Cagliari island control,Cagliari,9.11917,39.23054,GeoNames 2525473,site
+Victoria island control,Victoria,14.24118,36.04473,GeoNames 2562619,site

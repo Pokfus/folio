@@ -1,4 +1,6 @@
-# Atlas: the fine relief level — implementation plan (written 2026-12-05, not started)
+# Atlas: the fine relief level — implementation plan (written 2026-12-05)
+
+**2026-12-29 update.** All 26,475 DEM inputs have been processed. The renderer uses 4,873 fine hillshades (385.65 MiB in total). The other 144 cells on the detail grid were uniformly flat. Step 7d of `atlas-v2-build.md` covers the production build and verification. The plan below records the original estimates.
 
 A third hillshade level below the 15″ detail tiles (`relief-detail/`), from **Copernicus DEM GLO-90 resampled to 7.5″**
 (about 230 m a texel, 1.5× magnified at the 0.15 km/px cap). The owner asked for the plan after the one-region trial; the

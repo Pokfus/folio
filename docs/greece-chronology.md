@@ -955,8 +955,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Memphis: Founded | c. 3100 BCE, by tradition, under King Menes | Herodotus, Histories 2.99, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-719`) |
 | Memphis: Persian rule | 526/525 – 404 BCE, and again from 343 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
 | Memphis: Alexander | Late 332 BCE, and again in early 331 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
-| founding of Alexandria: Planned | Winter 332/331 BCE, by Arrian’s order of events | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
-| founding of Alexandria: Founded | 7 April 331 BCE, or 20/21 January, disputed | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
+| Bucephalus: Death | 326 BCE, near the River Hydaspes | Arrian, The Anabasis of Alexander 5.19, and Encyclopaedia Britannica, 11th ed., vol. 4, 713 (`gr-720`) |
 | oracle of Ammon: Temple built | 570 – 526 BCE, under King Amasis | Klaus Peter Kuhlmann, “The ‘Oasis Bypath’ or the Issue of Desert Trade in Pharaonic… (`gr-721`) |
 | oracle of Ammon: Famous visit | early 331 BCE, by Alexander the Great | Diodorus Siculus, Library of History 17.49–51, trans. C. Bradford Welles, Loeb… (`gr-721`) |
 | Battle of Gaugamela: Date | 1 October 331 BCE | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-722`) |
@@ -2290,7 +2289,7 @@ gr-716: 380; 336; 333; 331; 330
 gr-717: 332
 gr-718: 332
 gr-719: 3100; 526; 525; 404; 343; 332; 331
-gr-720: 332; 331
+gr-720: 326
 gr-721: 570; 526; 331
 gr-722: 331
 gr-723: 331
