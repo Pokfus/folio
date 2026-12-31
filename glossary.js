@@ -49965,7 +49965,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Moscow_Kremlin_Wall": ["building","architecture","history","russia"],
 "Battle_of_the_Vozha_River": ["battle","warfare","history","russia","muscovy","golden horde"],
 "Battle_of_Kulikovo": ["battle","warfare","history","russia","muscovy","golden horde"],
-"Siege_of_Moscow_(1382)": ["event","warfare","history","russia","muscovy","golden horde"],
+"Siege_of_Moscow_(1382)": ["battle","warfare","history","russia","muscovy","golden horde"],
 "Sergius_of_Radonezh": ["person","religion","history","russia","muscovy","monasticism"],
 "Trinity_Lavra_of_St._Sergius": ["building","religion","history","russia","muscovy","monasticism"],
 "Northern_Thebaid": ["place","religion","history","russia","monasticism"],
