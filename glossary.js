@@ -25071,13 +25071,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cabinet_of_the_United_States": "first meeting 1791",
 "Northern_and_Southern_States_period": "698 – 926 CE",
 "Onjo_of_Baekje": "d. 28 CE",
-"Ivan_VI_of_Russia": "1740–1764",
-"Elizabeth_of_Russia": "1709–1762",
-"Moscow_State_University": "founded 1755",
-"War_of_the_Polish_Succession": "1733–1735",
-"Imperial_Academy_of_Arts": "founded 1757",
-"Francesco_Bartolomeo_Rastrelli": "1700–1771",
-"Seven_Years'_War": "1756–1763",
+"Ivan_VI_of_Russia": "12 August 1740 – 5 July 1764",
+"Elizabeth_of_Russia": "18 December 1709 – 25 December 1761",
+"Moscow_State_University": "founded 12 January 1755",
+"War_of_the_Polish_Succession": "1733 – 1738",
+"Imperial_Academy_of_Arts": "6 November 1757 – 12 April 1918",
+"Francesco_Bartolomeo_Rastrelli": "1700 – 1771",
+"Seven_Years'_War": "29 August 1756 – 15 February 1763",
 "Battle_of_Kunersdorf": "1759",
 "1760_raid_on_Berlin": "1760",
 "Free_African_Society": "founded 1787",
@@ -28602,7 +28602,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Petrine_industry": "early 18th century",
 "Cost_of_the_Petrine_reforms": "1700–1725",
 "Ural_ironworks": "from about 1700",
-"Petrine_cultural_reforms": "1699 – 1725"
+"Petrine_cultural_reforms": "1699 – 1725",
+"Konditsii": "January – February 1730",
+"Bironovshchina": "1730 – 1740",
+"Russo-Turkish_War_(1735–1739)": "1 October 1735 – 7 September 1739",
+"Coup_of_1741": "24–25 November 1741",
+"Mikhail_Lomonosov": "8 November 1711 – 4 April 1765",
+"Winter_Palace": "built 1754 – 1762",
+"Russian_Baroque": "late 17th century – 1760s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42135,7 +42142,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Supreme_Privy_Council": ["Supreme Privy Council"],
 "Civil_script": ["civil type","civil alphabet","Grazhdanka"],
 "Russian_Academy_of_Sciences": ["Academy of Sciences of the USSR","Saint Petersburg Academy of Sciences","Imperial Academy of Sciences"],
-"Kunstkamera": ["Peter the Great Museum of Anthropology and Ethnography"]
+"Kunstkamera": ["Peter the Great Museum of Anthropology and Ethnography"],
+"Imperial_Academy_of_Arts": ["Academy of Arts in Saint Petersburg"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52187,7 +52195,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Anna_of_Russia": ["ruler","politics","history","russia"],
 "Konditsii": ["text","politics","history","russia","autocracy"],
 "Bironovshchina": ["era","politics","history","russia","historiography"],
-"Ivan_VI_of_Russia": ["ruler","politics","history","russia","romanovs"],
+"Ivan_VI_of_Russia": ["ruler","history","russia","romanovs"],
 "Elizabeth_of_Russia": ["ruler","politics","history","russia","romanovs"],
 "Coup_of_1741": ["event","politics","history","russia","romanovs"],
 "Capital_punishment_in_Russia": ["practice","law","history","russia","punishment"],
@@ -52214,11 +52222,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Battle_of_Friedland": ["battle","warfare","history","france","europe"],
 "Treaties_of_Tilsit": ["event","diplomacy","history","france","europe"],
 "Continental_System": ["event","economics","history","france","europe"],
-"Imperial_Academy_of_Arts": ["institution","art","architecture","russia","saint petersburg"],
-"Francesco_Bartolomeo_Rastrelli": ["person","architecture","art","russia","saint petersburg"],
-"Winter_Palace": ["building","architecture","history","russia","saint petersburg"],
+"Imperial_Academy_of_Arts": ["institution","art","history","russia"],
+"Francesco_Bartolomeo_Rastrelli": ["person","architecture","art","russia"],
+"Winter_Palace": ["building","architecture","russia","saint petersburg"],
 "Russian_Baroque": ["concept","architecture","art","russia"],
-"Seven_Years'_War": ["war","warfare","history","europe","prussia"],
+"Seven_Years'_War": ["war","warfare","history","europe"],
 "Battle_of_Kunersdorf": ["battle","warfare","history","russia","prussia"],
 "1760_raid_on_Berlin": ["event","warfare","history","prussia","russia"],
 "Peter_III_of_Russia": ["ruler","politics","history","russia"],
