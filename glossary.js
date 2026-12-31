@@ -18816,7 +18816,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ptolemaic_coinage": "332–30 BCE (Ptolemaic period)",
 "Pillars_of_Ashoka": "3rd century BCE",
 "Order_of_the_Red_Banner_of_Labour": "From 1920",
-"Nanhai_One": "Late 12th century",
+"Nanhai_One": "Probably sank in or shortly after 1183",
 "Shabaka_Stone": "c. 716–702 BCE",
 "Shabaka": "c. 716–702 BCE",
 "Twenty-third_Dynasty_of_Egypt": "c. 818–715 BCE",
@@ -27820,7 +27820,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mohur": "In use by the 16th century",
 "Mokkan": "Examples from the 7th and 8th centuries CE",
 "Mummy_board": "Examples from c. 1000–945 BCE",
-"Mummy_mask": "Separate masks by c. 2055 BCE"
+"Mummy_mask": "Separate masks by c. 2055 BCE",
+"Mustard_gas": "First used in war on 12 July 1917"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

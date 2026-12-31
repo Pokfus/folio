@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2500 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2501 · ongoing.** 18,805 terms, 650 complete, 401 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Mustard gas, Mōko Shūrai Ekotoba and Nanhai One. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Natron, Navicert and Nazi gold. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1474,3 +1474,9 @@ Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 scr
 The five groups from Mars through Mummy mask cite 80 open glossary references across 20 terms. All 42 data rows on the 18 paired cards have both explicit and inferred support. The corresponding 45 derivative answers retain their own source markers. On unchanged main 96fed4e64 there are 2,409 inferred gaps against a ceiling of 1,553. This branch has 2,375 inferred gaps and 1,868 after explicit citations. The units, Psychology flag and missing portrait game tile failures also occurred on unchanged main 9315da7f9. The units check finds four unrecognised brackets here and seven there.
 
 Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 screened only. Objects have 529 complete, 289 in research and 208 screened only. Restored 366 approvals with 531 reassessments left, including 126 blocked. Next in object-012 (7 complete, 32 in research and 1 screened only) are Mustard gas, Mōko Shūrai Ekotoba and Nanhai One.
+
+**31 December 2026 · 1.2501 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Mustard gas through Naos.** Reopened object-012 in register order. For mustard gas, dated the first use in war to 12 July 1917. Sargent’s painting of 1919 depicts casualties of August 1918. The note on the Mōko Shūrai Ekotoba uses an era name adopted in the eighth month for a day in the second. Kept about 1293 for the scrolls. Testa’s full paper distinguishes the probable mid-18th-century additions from the 1797 restoration and 1890 gift. Nanhai One probably sank in or shortly after 1183. Its recovery on 21 December 2007 is a separate event. The naos at Edfu predates the present temple by over a century.
+
+Sixteen open glossary references. Tested all four popups and the Japanese card in both themes at both widths. The original card under #1315 hides the answers to follow-up questions. Verified all four rows by inference, explicit citations and the rendered answers. Only these four entries and jp-245 changed in the register check.
+
+Of 18,805 entries, 650 are complete, 401 in research, 194 blocked and 17,560 screened only. Objects have 533 complete, 285 in research and 208 screened only. Restored 370 approvals with 527 reassessments left, including 126 blocked. Next in object-012 (11 complete, 28 in research and 1 screened only) are Natron, Navicert and Nazi gold.
