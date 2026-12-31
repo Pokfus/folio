@@ -19151,7 +19151,12 @@ window.GLOSSARY = {
 "Military_reforms_of_Ivan_IV": "",
 "Annexation_of_the_Khanate_of_Kazan": "",
 "Abolition_of_the_oprichnina": "",
-"Founding_of_the_Moscow_Patriarchate": ""
+"Founding_of_the_Moscow_Patriarchate": "",
+"Polish_occupation_of_Moscow": "",
+"First_Militia": "",
+"Minin_and_Pozharsky": "",
+"Liberation_of_Moscow_in_1612": "",
+"Election_of_Michael_Romanov": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23544,8 +23549,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tsarevich_Ivan_Ivanovich_of_Russia": "1554–1581",
 "Andrey_Kurbsky": "c. 1528–1583",
 "Seven_Boyars": "1610–1612",
-"Patriarch_Hermogenes_of_Moscow": "c. 1530–1612",
-"Zemsky_Sobor": "1549–1653",
+"Patriarch_Hermogenes_of_Moscow": "c. 1530 – 17 February 1612",
+"Zemsky_Sobor": "1549 or 1566 to 1653",
 "Richard_Chancellor": "died 10 November 1556",
 "Muscovy_Company": "chartered 26 February 1555",
 "Yermak_Timofeyevich": "died 1585 or 1584",
@@ -24927,9 +24932,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "MI9": "1939–1945",
 "Abwehr": "founded 1920",
 "Eddie_Slovik": "1920–1945",
-"Władysław_IV_Vasa": "1595–1648",
+"Władysław_IV_Vasa": "1595 – 20 May 1648",
 "Kuzma_Minin": "d. 1616",
-"Truce_of_Deulino": "1618",
+"Truce_of_Deulino": "1 December 1618",
 "Imperial_Russian_Navy": "1696–1917",
 "Ivan_Mazepa": "1639–1709",
 "Cabinet_of_the_United_States": "first meeting 1791",
@@ -28330,7 +28335,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Annexation_of_the_Khanate_of_Kazan": "1551–1557",
 "Abolition_of_the_oprichnina": "1572",
 "Khanate_of_Sibir": "until the late 16th century",
-"Founding_of_the_Moscow_Patriarchate": "26 January 1589"
+"Founding_of_the_Moscow_Patriarchate": "26 January 1589",
+"Polish_occupation_of_Moscow": "1610–1612",
+"First_Militia": "1611",
+"Minin_and_Pozharsky": "1611–1612",
+"Liberation_of_Moscow_in_1612": "22 August – 27 October 1612",
+"Election_of_Michael_Romanov": "21 February 1613",
+"Pustosh": "16th–17th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34071,8 +34082,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tsarevich_Ivan_Ivanovich_of_Russia": ["Tsarevich Ivan Ivanovich"],
 "Andrey_Kurbsky": ["Andrey Kurbsky","Andrey Kurbskii"],
 "Seven_Boyars": ["Semiboyarshchina"],
-"Władysław_IV_Vasa": ["Władysław Vasa"],
-"Patriarch_Hermogenes_of_Moscow": ["Patriarch Hermogenes","Patriarch Germogen"],
+"Władysław_IV_Vasa": ["Władysław IV","Wladyslaw IV","Prince Władysław"],
+"Patriarch_Hermogenes_of_Moscow": ["Patriarch Germogen","Patriarch Hermogenes","Hermogenes of Moscow"],
 "Prokopy_Petrovich_Lyapunov": ["Prokopy Lyapunov"],
 "Muscovy_Company": ["Russia Company","Moscovy Company"],
 "Yermak_Timofeyevich": ["Yermak","Ermak","Ermak Timofeevich"],
@@ -41739,7 +41750,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Military_reforms_of_Ivan_IV": ["Ivan IV's military reforms"],
 "Annexation_of_the_Khanate_of_Kazan": ["Annexation of Kazan"],
 "Abolition_of_the_oprichnina": ["end of the oprichnina"],
-"Founding_of_the_Moscow_Patriarchate": ["establishment of the Moscow Patriarchate"]
+"Founding_of_the_Moscow_Patriarchate": ["establishment of the Moscow Patriarchate"],
+"Polish_occupation_of_Moscow": ["Polish garrison in Moscow"],
+"First_Militia": ["First Volunteer Army","First People’s Militia"],
+"Minin_and_Pozharsky": ["Pozharsky and Minin"],
+"Liberation_of_Moscow_in_1612": ["Battle of Moscow (1612)"],
+"Zemsky_Sobor": ["Assembly of the Land","Zemskii Sobor"],
+"Election_of_Michael_Romanov": ["Zemsky Sobor of 1613"],
+"Truce_of_Deulino": ["Truce of Dywilino","Treaty of Deulino"],
+"Pustosh": ["pustoshi"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51204,14 +51223,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tsarevich_Ivan_Ivanovich_of_Russia": ["person","history","politics","russia","muscovy"],
 "Andrey_Kurbsky": ["person","politics","literature","history","russia"],
 "Seven_Boyars": ["institution","politics","history","russia","muscovy"],
-"Władysław_IV_Vasa": ["ruler","history","politics","poland","russia"],
-"Patriarch_Hermogenes_of_Moscow": ["person","religion","history","russia","muscovy"],
+"Władysław_IV_Vasa": ["ruler","person","poland","russia"],
+"Patriarch_Hermogenes_of_Moscow": ["person","religion","russia"],
 "Prokopy_Petrovich_Lyapunov": ["person","history","politics","warfare","russia"],
 "Kuzma_Minin": ["person","history","politics","warfare","russia"],
 "Dmitry_Pozharsky": ["person","warfare","history","politics","russia"],
 "Zemsky_Sobor": ["institution","politics","history","russia","muscovy"],
 "Ipatiev_Monastery": ["building","religion","history","russia"],
-"Truce_of_Deulino": ["event","politics","history","russia","poland"],
+"Truce_of_Deulino": ["event","politics","history","diplomacy","russia","poland"],
 "Pustosh": ["concept","history","economy","russia","muscovy"],
 "Richard_Chancellor": ["person","exploration","trade","england","russia"],
 "Muscovy_Company": ["institution","trade","england","russia"],
@@ -61268,7 +61287,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Military_reforms_of_Ivan_IV": ["event","warfare","russia"],
 "Annexation_of_the_Khanate_of_Kazan": ["event","politics","russia","tatars"],
 "Abolition_of_the_oprichnina": ["event","politics","history","russia","muscovy"],
-"Founding_of_the_Moscow_Patriarchate": ["event","religion","russia"]
+"Founding_of_the_Moscow_Patriarchate": ["event","religion","russia"],
+"Polish_occupation_of_Moscow": ["event","occupation","russia"],
+"First_Militia": ["event","army","russia"],
+"Minin_and_Pozharsky": ["person","military-leader","russia"],
+"Liberation_of_Moscow_in_1612": ["battle","warfare","history","russia","poland"],
+"Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
