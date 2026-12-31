@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2513 · ongoing.** 18,982 terms, 672 complete, 379 in research, 194 blocked, 17,737 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2514 · ongoing.** 18,982 terms, 675 complete, 376 in research, 194 blocked, 17,737 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-701`–`astro-800` each have one unambiguous glossary match. They add 98 terms and revise the descriptions and sources for *Big Bang* and *Cosmic microwave background*. All 100 remain at screening. The card and glossary links for *Quintessence* open the physics article.
 
@@ -140,7 +140,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Overseer shabti, Papyrus roll and Pedestals of Biahmu. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Pensive Bodhisattva, Peroxisome and Persian dress. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1544,3 +1544,7 @@ Of 18,884 entries, 672 are complete, 379 in research, 194 blocked and 17,639 scr
 **31 December 2026 · 1.2513 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Astronomy and Historical States.** Integrated main `8f6f083fa` (#1318 and #1320). Matched all 16,082 existing and 105 incoming cards and Wikipedia decisions to their parents, all 18,982 glossary entries and all 1,245 reviews. Of the 100 incoming Astronomy terms, 98 are new and two revised. The five further changes before regeneration were new card matches for screened states. The rebuilt Atlas index covers 4,305 cards. Wikipedia links cover 13,920 of 16,187. Checked all 100 Astronomy popups at both widths (14 dates and 400 markers each), 400 rows and 403 derivative questions. All 26,372 History and Science date questions passed, including study and mobile checks. The unchanged main comparison for inferred gaps was 2,446 against 2,410 here. With explicit citations the counts were 1,903 and 1,866 respectively.
 
 The 497 batches contain 672 complete entries, 379 in research, 194 blocked and 17,737 screened only. Independent drift is zero. The queue stays at Overseer shabti in object-012.
+
+**31 December 2026 · 1.2514 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Overseer shabti, Papyrus roll and Pedestals of Biahmu.** Revised the Egyptian chronology and date pins alongside eg-776 and eg-926. The shabti range now follows UCL’s evidence for the distinctive type. The blank papyrus predates the administrative records. The Biahmu heading carries two possible reign ranges and the account distinguishes Herodotus from Petrie. Removed a plantation link from the Egyptian figure. Checked 12 open glossary references and all eight paired rows with explicit and inferred citations at both widths.
+
+Of 18,982 entries, 675 are complete, 376 in research, 194 blocked and 17,737 screened only. Objects have 558 complete, 260 in research and 208 screened only. Restored 395 approvals with 502 reassessments left, including 126 blocked. Next in object-012 (36 complete, 3 in research and 1 screened only) are Pensive Bodhisattva, Peroxisome and Persian dress.

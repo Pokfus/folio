@@ -395,6 +395,12 @@ For `eg-950` the conventional Fourth Dynasty range dates evidence for dedicated 
 
 The Karnak heading on `eg-395` uses the reign of Thutmose IV on `eg-273`, about 1400–1390 BCE. The south inscription in Breasted §833 gives 35 years in the workshop and no regnal year for the erection. The [City of Rome](https://www.turismoroma.it/en/places/lateran-obelisk) and [the Roman inventory of obelisks](https://www.romeartlover.it/Obelisks.html) support 357 CE for the Circus Maximus. Digital Karnak gives 356. The latter source's 33.1 metres for the Karnak monument and the city's 32.18 metres for the shaft in Rome belong to different settings. The pieces were found in 1587. The city dates the inauguration of the restored monument to 3 August 1588.
 
+### Burial figures and papyrus rolls
+
+For `eg-776`, [UCL](https://www.ucl.ac.uk/museums-static/digitalegypt/burialcustoms/shabtis.html) dates the characteristic overseer with a whip to the early Third Intermediate Period, about 1069–850 BCE. Earlier clothing alone is inconclusive. The [Met](https://www.metmuseum.org/art/collection/search/591818) dates Henettawy’s example to about 990–970 BCE.
+
+For `eg-926`, [Kamrin](https://www.metmuseum.org/essays/papyrus-in-ancient-egypt) places the tomb with Hemaka’s blank roll around 2900 BCE and the written records from Wadi el-Jarf around 2500 BCE. Brooklyn’s rounded 3000 BCE dates the format generally. Neither find supplies the date of invention.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -974,7 +980,7 @@ eg-771: 3000; 2890; 1944; 1069; 664
 eg-772: 1956; 1911
 eg-774: 2686; 2160; 1069
 eg-775: 1550; 1295; 1336; 1327
-eg-776: 1186; 656
+eg-776: 1069; 850; 990; 970
 eg-777: 2350; 1850
 eg-778: 3660; 3640
 eg-779: 1950; 1750
@@ -1115,7 +1121,7 @@ eg-922: 1550; 1069; 1225
 eg-923: 1800; 1750; 1100
 eg-924: 2686; 2613
 eg-925: 1985; 1773
-eg-926: 3000
+eg-926: 2900; 2500
 eg-927: 200 CE
 eg-930: 1700; 1895; 1896
 eg-931: 3000; 2686

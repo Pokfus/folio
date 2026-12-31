@@ -25101,36 +25101,56 @@
     ]
   },
   "Overseer_shabti": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c5c0f7a70bc56d6dd387",
-    "cardDigest": "ab538650f06bf38f512b",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "5236b90dbd2ef14cae99",
+    "cardDigest": "28e43dde6748c8d6dbee",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Milde and Teeter inaccessible. Read Bryan’s compartment and count discussion and checked the faience overseer against Met 25.3.20.17 and eg-776. Ockinga confirms overseers in groups. Avoided inferring a whip from this worn figure. No dedicated article.",
+    "notes": "UCL and Wegner describe a whip-bearing overseer in the early Third Intermediate Period, about 1069–850 BCE, directing ten workers. Ordinary clothing is insufficient to identify earlier figures. Checked Bryan’s group counts, Ockinga’s TT 148 evidence for Tjanefer and the Met’s CC0 photograph of Henettawy’s 11.9 cm faience figure, 25.3.20.17, c. 990–970 BCE. No claim that a whip survives here. Updated eg-776, its table and chronology. Suppressed the US plantation sense of Overseer. The generic Ushabti article is wider than this role. A distributed class of burial goods needs no single map.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c5c0f7a70bc56d6dd387",
+        "cardDigest": "ab538650f06bf38f512b",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Milde and Teeter inaccessible. Read Bryan’s compartment and count discussion and checked the faience overseer against Met 25.3.20.17 and eg-776. Ockinga confirms overseers in groups. Avoided inferring a whip from this worn figure. No dedicated article.",
+        "issues": []
+      }
+    ]
   },
   "Oxygen": {
     "reviewedOn": "2026-12-29",
@@ -25185,10 +25205,10 @@
     ]
   },
   "Papyrus_roll": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c0f0c4d6303b4a78ed79",
-    "cardDigest": "ee84c9109eb68160bb82",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "57dd0ccce61c28b89515",
+    "cardDigest": "3f52eebc2d5fc622bfd8",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25197,24 +25217,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Hertel on fibre direction with Parkinson on storage and eg-926. Maltomini unavailable. The Cleveland roll of Hori shows joined sheets. Retained the suppression of the general Scroll destination.",
+    "notes": "Kamrin dates Hemaka’s blank roll to c. 2900 BCE and the written administrative records from Wadi el-Jarf to c. 2500 BCE. The heading dates surviving evidence. Checked joins, overlap, fibre direction, reuse, storage and the conventional 20 sheets against Brooklyn, Hertel and Parkinson. Rechecked eg-926, its quotation on joined sheets and its chronology. The faience model from KV 43 differs from the illustrated Cleveland papyrus 1921.1032 for the priest Hori. Verified the full CC0 image and its 21st Dynasty dating. Kept the manual exclusion of general Scroll from the popup and the broader card destination. No place layer for a book format.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c0f0c4d6303b4a78ed79",
+        "cardDigest": "ee84c9109eb68160bb82",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Hertel on fibre direction with Parkinson on storage and eg-926. Maltomini unavailable. The Cleveland roll of Hori shows joined sheets. Retained the suppression of the general Scroll destination.",
+        "issues": []
+      }
+    ]
   },
   "Pashupati_seal": {
     "reviewedOn": "2026-12-26",
@@ -25242,10 +25282,10 @@
     "issues": []
   },
   "Pedestals_of_Biahmu": {
-    "reviewedOn": "2026-12-26",
-    "digest": "add58d3a4bd0ebf0d538",
+    "reviewedOn": "2026-12-31",
+    "digest": "fd751bfd45d9c5951197",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25254,24 +25294,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Petrie’s opening account and plates distinguish fragments and reconstruction from Herodotus’ pyramids. Kept the colossi aliases but led with the actual bases. The photograph shows surviving masonry. The sculpture supports are the subject, distinct from Biahmu and the wider Faiyum.",
+    "notes": "Read Petrie’s opening account of the road, masonry and western fragments alongside Herodotus 2.149 on the submerged pyramids. Kept the reconstruction attributed. The king’s reign provides context, with the Shaw chronology c. 1831–1786 and Britannica’s c. 1818–1770 BCE both represented. Checked aliases and the dedicated article. The bases are sculpture supports, separate from the Faiyum place, with no paired card. Verified Einsamer Schütze’s 13 September 2006 photograph and the CC BY-SA 3.0 option.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "add58d3a4bd0ebf0d538",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Petrie’s opening account and plates distinguish fragments and reconstruction from Herodotus’ pyramids. Kept the colossi aliases but led with the actual bases. The photograph shows surviving masonry. The sculpture supports are the subject, distinct from Biahmu and the wider Faiyum.",
+        "issues": []
+      }
+    ]
   },
   "Pensive_Bodhisattva": {
     "reviewedOn": "2026-12-26",
