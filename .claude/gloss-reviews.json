@@ -26403,10 +26403,10 @@
     "issues": []
   },
   "Pschent": {
-    "reviewedOn": "2026-12-26",
-    "digest": "177ea4c075d35f28a593",
-    "cardDigest": "122fbe74d7ee62a10f0a",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "df348c7589d4e36e147d",
+    "cardDigest": "830903180a0156669133",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26415,25 +26415,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Egypt Exploration Society with the Met’s Harpokrates. The glossary DOI failed. Catalogue 91 describes Den’s wig and title without establishing a double crown on that particular label. Avoided conflating the two kinds of evidence on eg-075.",
+    "notes": "Read the study of Den including the alternative accession models, the catalogue entry for E6146 and the account of the Narmer Palette. The early date is the catalogue chronology for Den’s reign. E6146 describes a wig and a title and does not establish a double crown on that particular label. Distinguished Narmer’s separate crowns and the decree dated 18 Mekhir in 196 BCE from the ceremonies in Memphis. Verified the Met’s CC0 figure 10.130.1317 as Harpokrates, with a separate 664–30 BCE range. Reviewed the article, double crown aliases and links. No one place represents the crown.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "177ea4c075d35f28a593",
+        "cardDigest": "122fbe74d7ee62a10f0a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Egypt Exploration Society with the Met’s Harpokrates. The glossary DOI failed. Catalogue 91 describes Den’s wig and title without establishing a double crown on that particular label. Avoided conflating the two kinds of evidence on eg-075.",
+        "issues": []
+      }
+    ]
   },
   "Ptolemaic_coinage": {
     "reviewedOn": "2026-12-26",
@@ -26486,10 +26505,10 @@
     "issues": []
   },
   "Punt_reliefs": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf8cc1df1deffd5daa4c",
-    "cardDigest": "be530922af24e856223a",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "73c0d83eb772ea0c3922",
+    "cardDigest": "c41ff1bb48d6f6792086",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26498,30 +26517,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Breasted sections 263–65 against Roth and Roehrig’s distinct chapters in the same catalogue. Matched eg-913’s commission period. Used a detail of the expedition itself. No invented location for Punt or substitute window for the temple.",
+    "notes": "Read Roth, Keller and Roehrig separately, the Egyptian ministry description and the translated texts including sections 252, 265, 272 and 291–92. The period is the reign as pharaoh. The audience by which the mission was back belongs to year 9 in the count shared with Thutmose III. The date of carving is less precise. Kept Punt’s location open and used Kapiec on the disputed identification of the resin. Checked 31 trees and five vessels in the departure scene. Verified the temple locator and photograph by Σταύρος under CC BY 2.0, now shared with eg-913. Reviewed aliases, links and absence of a dedicated article. No conjectural destination pin.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "distinct works"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf8cc1df1deffd5daa4c",
+        "cardDigest": "be530922af24e856223a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Breasted sections 263–65 against Roth and Roehrig’s distinct chapters in the same catalogue. Matched eg-913’s commission period. Used a detail of the expedition itself. No invented location for Punt or substitute window for the temple.",
+        "issues": []
+      }
+    ]
   },
   "Pyramidion": {
-    "reviewedOn": "2026-12-26",
-    "digest": "8c9ef9201a368f7daa3d",
+    "reviewedOn": "2026-12-31",
+    "digest": "7d67fcc5a4ba327f22d0",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26530,24 +26569,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Breasted on the solar sanctuary with Engelbach’s plate of hammer dressing. The Cairo photograph shows Amenemhat III’s pyramid cap, distinct from the unfinished obelisk. No quarry pin for an architectural part.",
+    "notes": "Compared the Red Pyramid limestone cap in Jánosi with the account of Snefru’s reign and used that Fourth Dynasty example as a bound on use. Read the museum record for the different Twelfth Dynasty example, including the two eyes, winged disc and text for Ra. Contrasted the monolithic obelisk and its possible electrum coating with separate capstones. Checked the term benbenet, plural, article and related links. The free use permission comes from photographer Jon Bodsworth. No single site applies to the architectural feature.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8c9ef9201a368f7daa3d",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Breasted on the solar sanctuary with Engelbach’s plate of hammer dressing. The Cairo photograph shows Amenemhat III’s pyramid cap, distinct from the unfinished obelisk. No quarry pin for an architectural part.",
+        "issues": []
+      }
+    ]
   },
   "Predynastic_figurines": {
     "reviewedOn": "2026-12-31",

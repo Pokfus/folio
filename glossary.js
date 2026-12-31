@@ -19131,7 +19131,7 @@ window.GLOSSARY = {
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Restoration_Stela": "c. 1336–1327 BCE",
-"Punt_reliefs": "c. 1473–1458 BCE",
+"Punt_reliefs": "Hatshepsut’s reign, c. 1473–1458 BCE",
 "Punch-marked_coins": "c. 600–200 BCE",
 "Ptolemaic_coinage": "332–30 BCE (Ptolemaic period)",
 "Pillars_of_Ashoka": "3rd century BCE",
@@ -28251,7 +28251,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Excavations_at_Ur": "Joint expedition 1922 – 1934",
 "Pilum": "Examples from c. 225–200 BCE",
 "Plastered_human_skulls": "Levantine examples, Pre-Pottery Neolithic B",
-"Predynastic_figurines": "Egypt, 5th–4th millennia BCE"
+"Predynastic_figurines": "Egypt, 5th–4th millennia BCE",
+"Pschent": "By Den’s reign, c. 2950 BCE",
+"Pyramidion": "By the 4th Dynasty, 26th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
