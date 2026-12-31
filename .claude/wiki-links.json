@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T20:30Z",
+ "generated": "2026-12-31T21:59Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12113,
-  "redirect-broader": 1159,
-  "redirect-variant": 652,
+  "ok": 12110,
+  "redirect-broader": 1157,
+  "redirect-variant": 647,
   "section-redirect": 325,
-  "none": 1861,
+  "none": 1873,
   "disambig-resolved": 118,
-  "disambiguation": 120,
+  "disambiguation": 118,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -82213,7 +82213,7 @@
    "status": "ok"
   },
   "jp-281": {
-   "answer": "gekokujo",
+   "answer": "gekokujō",
    "title": "Gekokujō",
    "url": "https://en.wikipedia.org/wiki/Gekokuj%C5%8D",
    "via": "glossary",
@@ -82242,24 +82242,23 @@
    "manual": true
   },
   "jp-285": {
-   "answer": "Go-Kashiwabara",
+   "answer": "Emperor Go-Kashiwabara",
    "title": "Emperor Go-Kashiwabara",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Kashiwabara",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Kashiwabara"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-286": {
-   "answer": "doboshu",
+   "answer": "dōbōshū",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Taikomochi",
-    "Hon'ami Kōetsu",
     "Nōami",
     "Maeda Toshiie",
+    "Hon'ami Kōetsu",
     "Shingei"
    ]
   },
@@ -82272,12 +82271,11 @@
   },
   "jp-288": {
    "answer": "Gozan",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Gozan",
-   "suggestions": []
+   "title": "Five Mountain System",
+   "url": "https://en.wikipedia.org/wiki/Five_Mountain_System",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-289": {
    "answer": "Noh",
@@ -82365,7 +82363,7 @@
    "status": "ok"
   },
   "jp-211": {
-   "answer": "Hojo Masako",
+   "answer": "Hōjō Masako",
    "title": "Hōjō Masako",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Masako",
    "via": "glossary",
@@ -82393,7 +82391,7 @@
    "status": "ok"
   },
   "jp-215": {
-   "answer": "shitaji chubun",
+   "answer": "shitaji chūbun",
    "title": null,
    "url": null,
    "via": null,
@@ -82404,16 +82402,17 @@
    ]
   },
   "jp-216": {
-   "answer": "soryo",
+   "answer": "sōryō",
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "Soryo",
+   "status": "none",
    "suggestions": [
     "Fuyumi Soryo",
+    "Soryo",
+    "Tomoko Soryo",
     "Sōryō, Hiroshima",
-    "Soryo, Republic of Karelia"
+    "List of cities in Japan"
    ]
   },
   "jp-217": {
@@ -82456,14 +82455,14 @@
    "from": "Great Buddha of Kamakura"
   },
   "jp-232": {
-   "answer": "Shin Kokin Wakashu",
+   "answer": "Shin Kokin Wakashū",
    "title": "Shin Kokin Wakashū",
    "url": "https://en.wikipedia.org/wiki/Shin_Kokin_Wakash%C5%AB",
    "via": "glossary",
    "status": "ok"
   },
   "jp-233": {
-   "answer": "Hojoki",
+   "answer": "Hōjōki",
    "title": "Hōjōki",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8Dki",
    "via": "glossary",
@@ -82477,7 +82476,7 @@
    "status": "ok"
   },
   "jp-235": {
-   "answer": "Genko War",
+   "answer": "Genkō War",
    "title": "Genkō War",
    "url": "https://en.wikipedia.org/wiki/Genk%C5%8D_War",
    "via": "glossary",
@@ -82491,7 +82490,7 @@
    "status": "ok"
   },
   "jp-237": {
-   "answer": "Hojo Tokimune",
+   "answer": "Hōjō Tokimune",
    "title": "Hōjō Tokimune",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Tokimune",
    "via": "glossary",
@@ -82512,7 +82511,7 @@
    "status": "ok"
   },
   "jp-240": {
-   "answer": "Genko Borui",
+   "answer": "Genkō Bōrui",
    "title": "Genkō Bōrui",
    "url": "https://en.wikipedia.org/wiki/Genk%C5%8D_B%C5%8Drui",
    "via": "glossary",
@@ -82526,12 +82525,11 @@
    "status": "ok"
   },
   "jp-252": {
-   "answer": "Go-Daigo",
+   "answer": "Emperor Go-Daigo",
    "title": "Emperor Go-Daigo",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Daigo",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Daigo"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-253": {
    "answer": "Ashikaga Takauji",
@@ -82541,7 +82539,7 @@
    "status": "ok"
   },
   "jp-254": {
-   "answer": "Nanboku-cho period",
+   "answer": "Nanboku-chō period",
    "title": "Nanboku-chō period",
    "url": "https://en.wikipedia.org/wiki/Nanboku-ch%C5%8D_period",
    "via": "glossary",
@@ -82590,12 +82588,11 @@
    "status": "ok"
   },
   "jp-261": {
-   "answer": "Go-Kameyama",
+   "answer": "Emperor Go-Kameyama",
    "title": "Emperor Go-Kameyama",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Kameyama",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Kameyama"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-262": {
    "answer": "Kinkaku-ji",
@@ -82634,7 +82631,7 @@
    "status": "ok"
   },
   "jp-267": {
-   "answer": "shugo daimyo",
+   "answer": "shugo daimyō",
    "title": null,
    "url": null,
    "via": null,
@@ -82643,30 +82640,22 @@
    "target": "Daimyo#Shugo-daimyō"
   },
   "jp-268": {
-   "answer": "Kanto kubo",
+   "answer": "Kantō kubō",
    "title": "Kantō kubō",
    "url": "https://en.wikipedia.org/wiki/Kant%C5%8D_kub%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-269": {
-   "answer": "wako",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Wako",
-   "suggestions": [
-    "Amos Wako",
-    "Haruo Wakō",
-    "Naoki Wako",
-    "WAKO (AM)",
-    "Wako (retailer)",
-    "Wako Matsumoto"
-   ]
+   "answer": "wakō",
+   "title": "Wokou",
+   "url": "https://en.wikipedia.org/wiki/Wokou",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-270": {
-   "answer": "Oei Invasion",
+   "answer": "Ōei Invasion",
    "title": "Ōei Invasion",
    "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion",
    "via": "glossary",
@@ -82708,21 +82697,21 @@
    "status": "ok"
   },
   "jp-226": {
-   "answer": "Dogen",
+   "answer": "Dōgen",
    "title": "Dōgen",
    "url": "https://en.wikipedia.org/wiki/D%C5%8Dgen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-227": {
-   "answer": "Soto",
+   "answer": "Sōtō",
    "title": "Sōtō",
    "url": "https://en.wikipedia.org/wiki/S%C5%8Dt%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-228": {
-   "answer": "Kencho-ji",
+   "answer": "Kenchō-ji",
    "title": "Kenchō-ji",
    "url": "https://en.wikipedia.org/wiki/Kench%C5%8D-ji",
    "via": "glossary",
@@ -82757,7 +82746,7 @@
    ]
   },
   "jp-242": {
-   "answer": "Battle of Koan",
+   "answer": "Battle of Kōan",
    "title": "Battle of Kōan",
    "url": "https://en.wikipedia.org/wiki/Battle_of_K%C5%8Dan",
    "via": "glossary",
@@ -82780,7 +82769,7 @@
    "status": "ok"
   },
   "jp-245": {
-   "answer": "Moko Shurai Ekotoba",
+   "answer": "Mōko Shūrai Ekotoba",
    "title": "Mōko Shūrai Ekotoba",
    "url": "https://en.wikipedia.org/wiki/M%C5%8Dko_Sh%C5%ABrai_Ekotoba",
    "via": "glossary",
@@ -82802,7 +82791,7 @@
    "status": "ok"
   },
   "jp-248": {
-   "answer": "Hachiman Gudokun",
+   "answer": "Hachiman Gudōkun",
    "title": null,
    "url": null,
    "via": null,
@@ -82811,12 +82800,12 @@
     "Mongol invasions of Japan",
     "Empress Jingū",
     "Azumi-no-isora",
-    "Ushi-oni",
-    "History of Shinto"
+    "History of Shinto",
+    "Ushi-oni"
    ]
   },
   "jp-249": {
-   "answer": "Takashima Kozaki Site",
+   "answer": "Takashima Kōzaki Site",
    "title": "Takashima Kōzaki Site",
    "url": "https://en.wikipedia.org/wiki/Takashima_K%C5%8Dzaki_Site",
    "via": "glossary",
@@ -82847,7 +82836,7 @@
    ]
   },
   "jp-272": {
-   "answer": "Ikko-ikki",
+   "answer": "Ikkō-ikki",
    "title": "Ikkō-ikki",
    "url": "https://en.wikipedia.org/wiki/Ikk%C5%8D-ikki",
    "via": "glossary",
@@ -82861,7 +82850,7 @@
    "status": "ok"
   },
   "jp-274": {
-   "answer": "Hine-no-sho",
+   "answer": "Hine-no-shō",
    "title": "Hine-no-shō",
    "url": "https://en.wikipedia.org/wiki/Hine-no-sh%C5%8D",
    "via": "glossary",
@@ -82882,16 +82871,16 @@
    "status": "ok"
   },
   "jp-277": {
-   "answer": "Eiraku Tsuho",
+   "answer": "Eiraku Tsūhō",
    "title": null,
    "url": null,
    "via": null,
    "status": "section-redirect",
-   "from": "Eiraku Tsuho",
+   "from": "Eiraku Tsūhō",
    "target": "Yongle Tongbao#In Japan"
   },
   "jp-278": {
-   "answer": "Onin War",
+   "answer": "Ōnin War",
    "title": "Ōnin War",
    "url": "https://en.wikipedia.org/wiki/%C5%8Cnin_War",
    "via": "glossary",
@@ -82905,26 +82894,25 @@
    "status": "ok"
   },
   "jp-280": {
-   "answer": "Meio incident",
+   "answer": "Meiō incident",
    "title": "Meiō incident",
    "url": "https://en.wikipedia.org/wiki/Mei%C5%8D_incident",
    "via": "glossary",
    "status": "ok"
   },
   "jp-291": {
-   "answer": "kyogen",
+   "answer": "kyōgen",
    "title": "Kyōgen",
    "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dgen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-292": {
-   "answer": "chanoyu",
+   "answer": "Japanese tea ceremony",
    "title": "Japanese tea ceremony",
    "url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Chanoyu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-293": {
    "answer": "wabi-cha",
@@ -82948,37 +82936,36 @@
    "status": "ok"
   },
   "jp-296": {
-   "answer": "karesansui",
+   "answer": "Japanese rock garden",
    "title": "Japanese dry garden",
    "url": "https://en.wikipedia.org/wiki/Japanese_dry_garden",
-   "via": "answer",
+   "via": "glossary",
    "status": "redirect-broader",
-   "from": "Karesansui"
+   "from": "Japanese rock garden"
   },
   "jp-297": {
-   "answer": "Ryoan-ji",
+   "answer": "Ryōan-ji",
    "title": "Ryōan-ji",
    "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji",
    "via": "glossary",
    "status": "ok"
   },
   "jp-298": {
-   "answer": "suibokuga",
+   "answer": "ink wash painting",
    "title": "Ink wash painting",
    "url": "https://en.wikipedia.org/wiki/Ink_wash_painting",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Suibokuga"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-299": {
-   "answer": "Sesshu Toyo",
+   "answer": "Sesshū Tōyō",
    "title": "Sesshū Tōyō",
    "url": "https://en.wikipedia.org/wiki/Sessh%C5%AB_T%C5%8Dy%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-300": {
-   "answer": "Kano school",
+   "answer": "Kanō school",
    "title": "Kanō school",
    "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
    "via": "glossary",
