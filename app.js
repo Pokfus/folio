@@ -356,18 +356,44 @@
     "construction convention copy council coup court crisis death debate declaration decree defeat defence " +
     "discovery dynasty edict election embassy empire example expedition fall famine find fire fleet founding " +
     "government group independence invasion journey king law league line loss march massacre meeting ministry " +
-    "mission monument mosque movement museum occupation opening order pact palace palaces peak pilgrimage plan " +
+    "mission monument mosque movement museum occupation opening order pact palace palaces party peak pilgrimage plan " +
     "poem prize publication raid rebellion record referendum reform reign release report restoration return " +
     "revolt revolution rising road ruling school settlement siege speech state statue strike summit surrender " +
     "survey system temple text tomb town treaty trial university uprising victory vote voyage wall war win " +
     "withdrawal work"
   ).split(" "));
 
+  // The highs and lows on these cards belong to the index. The crash
+  // itself took place in October, between the two closing prices.
+  const WALL_STREET_CARDS = new Set(["ww2-033", "wh-907", "us-793"]);
+  const DOW_EXTREMES = {
+    Peak: "high", "Dow peak": "high",
+    Bottom: "low", "Dow low": "low", "Lowest point": "low",
+  };
+
   // These rows need a connection that can't be inferred from a label
   // alone, or a more specific clue to distinguish two dates on one card.
   function historyDateClue(id, row, term, blank, plain) {
     const { label, before, hint } = row;
     const prefix = before.trim().toLowerCase();
+    if (WALL_STREET_CARDS.has(id)) {
+      if (DOW_EXTREMES[label] === "high") return "The Dow Jones Industrial Average closed at a record 381.17 points on " + blank + ", several weeks before the " + term + " in October.";
+      if (DOW_EXTREMES[label] === "low") return "On " + blank + ", nearly three years after the " + term + ", the Dow Jones Industrial Average closed at 41.22 points, 89% below its peak.";
+      if (label === "Black Monday" || label === "Black Tuesday") {
+        const loss = label === "Black Monday" ? "13%" : "12%";
+        return "During the " + term + ", the Dow Jones Industrial Average fell nearly " + loss + " on " + blank + ", the day known as " + label + ".";
+      }
+      if (label === "Black Thursday") return id === "us-793"
+        ? "On " + blank + ", the day known as Black Thursday, a record 12.9 million shares changed hands on the New York Stock Exchange during the " + term + "."
+        : "During the " + term + ", investors lost $9 billion in a single day on " + blank + ", which became known as Black Thursday.";
+      if (label === "Worst days") return "On " + blank + ", the two worst trading days of the " + term + ", the Dow Jones Industrial Average fell 12.8% and 11.7%, respectively.";
+    }
+    if (id === "us-789") {
+      if (label === "Share price peak") return prefix
+        ? "By September 1929, near the end of the " + term + ", the Dow Jones Industrial Average had risen to about six times its August " + blank + " level."
+        : "The Dow Jones Industrial Average peaked on " + blank + " near the end of the " + term + ", having risen about sixfold since 1921.";
+      if (label === "Crash") return "On " + blank + ", near the end of the " + term + ", the Dow Jones Industrial Average fell nearly 13% on the first day and nearly 12% on the second.";
+    }
     if (id === "rm-335") {
       if (label === "Jerusalem taken") return "In the course of " + term + ", Roman forces took Jerusalem in " + blank + " after a three-month siege of the Temple, whose treasure Pompey left untouched according to Josephus.";
       if (label === "Syria annexed") return "The annexation of Syria in " + blank + " as part of " + term + " deposed Antiochus XIII after rival Seleucid princes proved unable to keep order.";
@@ -569,6 +595,15 @@
       if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
       if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
     }
+    // The party was founded and renamed. The card's term is the ideology.
+    if (id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in Munich on " + blank + ", several months before Adolf Hitler joined it.";
+      if (label === "Hitler joins") return "In " + blank + ", Adolf Hitler joined the German Workers’ Party, a small antisemitic group in Munich that gave rise to " + term + ".";
+      if (label === "Renamed") return "At a meeting of 2,000 people on " + blank + ", the German Workers’ Party, from which " + term + " grew, adopted the name National Socialist German Workers’ Party.";
+      if (label === "Programme") return "The Nazi Party’s 25-point programme, published in " + blank + ", reflected the antisemitism of " + term + " in its demand that Jews be denied German citizenship.";
+    }
+    if (id === "ww2-046" && label === "Party banned") return "The ban on the Nazi Party during the years " + blank + " followed the failure of the " + term + ", Hitler’s attempt to seize power in Bavaria.";
+    if (id === "us-375" && label === "Party formed") return "Opponents of the Freemasons formed the " + term + " in " + blank + " after a convention in the town of LeRoy in New York State.";
     if (id === "ww2-028") {
       if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
       if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
@@ -1710,6 +1745,14 @@
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
     const answer = factText(row.answer);
+    if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
+      const event = DOW_EXTREMES[label] === "high" ? "Closing high before the " : "Closing low after the ";
+      return "Dow Jones Industrial Average<br>" + event + term + " · " + before + blank + after;
+    }
+    if (source.id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
+      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+    }
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
