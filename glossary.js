@@ -25163,7 +25163,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Kōan": "9 June – 22 August 1281",
 "Mōko_Shūrai_Ekotoba": "c. 1293–1300",
 "Ikoku_keigo_banyaku": "from 1271",
-"Takezaki_Suenaga": "1246–?",
+"Takezaki_Suenaga": "1246–c. 1324",
 "Yishan_Yining": "1247–1317",
 "Ikkō-ikki": "c. 1466–1580",
 "Yamashiro_ikki": "1485–1493",
@@ -28381,7 +28381,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hōjōki": "1212",
 "Battle_of_Bun'ei": "November 1274",
 "Dazaifu_(government)": "from the 7th century CE",
-"Genkō_Bōrui": "from 1276"
+"Genkō_Bōrui": "from 1276",
+"Takashima_Kōzaki_Site": "1281"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36172,7 +36173,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mōko_Shūrai_Ekotoba": ["Moko Shurai Ekotoba","Mōko shūrai ekotoba","Moko shurai ekotoba"],
 "Ikoku_keigo_banyaku": ["ikoku keigo banyaku","ikoku keigo ban’yaku"],
 "Hachiman_Gudōkun": ["Hachiman Gudokun","Hachiman gudōkun","Hachiman gudokun","Hachiman gudōki"],
-"Takashima_Kōzaki_Site": ["Takashima Kozaki Site","鷹島神崎遺跡"],
+"Takashima_Kōzaki_Site": ["Takashima Kozaki Site"],
 "Yishan_Yining": ["Issan Ichinei"],
 "Ikki": ["ikki"],
 "Ikkō-ikki": ["Ikko-ikki","Ikkō ikki","Ikko ikki"],
