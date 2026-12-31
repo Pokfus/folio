@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T03:32Z",
+ "generated": "2026-12-31T03:34Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12076,
-  "redirect-broader": 1161,
-  "redirect-variant": 656,
-  "section-redirect": 322,
-  "none": 1826,
+  "ok": 12125,
+  "redirect-broader": 1168,
+  "redirect-variant": 659,
+  "section-redirect": 327,
+  "none": 1861,
   "disambig-resolved": 119,
-  "disambiguation": 123,
+  "disambiguation": 124,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -129182,6 +129182,951 @@
    "url": "https://en.wikipedia.org/wiki/Name_of_France",
    "via": "glossary",
    "status": "ok"
+  },
+  "me-001": {
+   "answer": "Mesopotamia",
+   "title": "Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Mesopotamia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-002": {
+   "answer": "land between rivers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia (disambiguation)",
+    "Mesopotamia, Argentina",
+    "Mesopotamia",
+    "Upper Mesopotamia",
+    "Mesopotamia Station"
+   ]
+  },
+  "me-003": {
+   "answer": "Upper Mesopotamia",
+   "title": "Upper Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Upper_Mesopotamia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-004": {
+   "answer": "Sumerians",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sumerians"
+  },
+  "me-005": {
+   "answer": "Aramaic",
+   "title": "Aramaic",
+   "url": "https://en.wikipedia.org/wiki/Aramaic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-006": {
+   "answer": "Sumerian language",
+   "title": "Sumerian language",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_language",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-007": {
+   "answer": "Akkadian",
+   "title": "Akkadian language",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-008": {
+   "answer": "Mesopotamian history",
+   "title": "History of Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Mesopotamia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mesopotamian history"
+  },
+  "me-009": {
+   "answer": "periodisation",
+   "title": "Periodization",
+   "url": "https://en.wikipedia.org/wiki/Periodization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Periodisation"
+  },
+  "me-010": {
+   "answer": "Babylonia",
+   "title": "Babylonia",
+   "url": "https://en.wikipedia.org/wiki/Babylonia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-011": {
+   "answer": "Cuneiform",
+   "title": "Cuneiform",
+   "url": "https://en.wikipedia.org/wiki/Cuneiform",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-012": {
+   "answer": "proto-cuneiform",
+   "title": "Proto-cuneiform",
+   "url": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-013": {
+   "answer": "cradle of civilisation",
+   "title": "Cradle of civilization",
+   "url": "https://en.wikipedia.org/wiki/Cradle_of_civilization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Cradle of civilisation"
+  },
+  "me-014": {
+   "answer": "Fertile Crescent",
+   "title": "Fertile Crescent",
+   "url": "https://en.wikipedia.org/wiki/Fertile_Crescent",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-015": {
+   "answer": "Elam",
+   "title": "Elam",
+   "url": "https://en.wikipedia.org/wiki/Elam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-016": {
+   "answer": "fall of Babylon",
+   "title": "Fall of Babylon",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Babylon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-017": {
+   "answer": "Iraq",
+   "title": "Iraq",
+   "url": "https://en.wikipedia.org/wiki/Iraq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-018": {
+   "answer": "civic identity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eanna",
+    "Assyrian continuity",
+    "Kurdish nationalism",
+    "History of Iraq",
+    "Magic (supernatural)"
+   ]
+  },
+  "me-019": {
+   "answer": "relative dating",
+   "title": "Relative dating",
+   "url": "https://en.wikipedia.org/wiki/Relative_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-020": {
+   "answer": "historical source",
+   "title": "Historical source",
+   "url": "https://en.wikipedia.org/wiki/Historical_source",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-021": {
+   "answer": "Tigris",
+   "title": "Tigris",
+   "url": "https://en.wikipedia.org/wiki/Tigris",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-022": {
+   "answer": "Euphrates",
+   "title": "Euphrates",
+   "url": "https://en.wikipedia.org/wiki/Euphrates",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-023": {
+   "answer": "spring floods",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Agriculture in Mesopotamia",
+    "Flood myth",
+    "Mesopotamia",
+    "Mesopotamia, Argentina",
+    "Sumer"
+   ]
+  },
+  "me-024": {
+   "answer": "alluvial plain",
+   "title": "Alluvial plain",
+   "url": "https://en.wikipedia.org/wiki/Alluvial_plain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-025": {
+   "answer": "dry farming",
+   "title": "Dryland farming",
+   "url": "https://en.wikipedia.org/wiki/Dryland_farming",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dry farming"
+  },
+  "me-026": {
+   "answer": "Mesopotamian Marshes",
+   "title": "Mesopotamian Marshes",
+   "url": "https://en.wikipedia.org/wiki/Mesopotamian_Marshes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-027": {
+   "answer": "seasonal rainfall",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-028": {
+   "answer": "4.2-kiloyear event",
+   "title": "4.2-kiloyear event",
+   "url": "https://en.wikipedia.org/wiki/4.2-kiloyear_event",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-029": {
+   "answer": "irrigation",
+   "title": "Irrigation",
+   "url": "https://en.wikipedia.org/wiki/Irrigation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-030": {
+   "answer": "canal network",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Agriculture in Mesopotamia",
+    "Geography of Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "Architecture of Mesopotamia",
+    "Mesopotamian campaign"
+   ]
+  },
+  "me-031": {
+   "answer": "salinisation",
+   "title": "Soil salinity",
+   "url": "https://en.wikipedia.org/wiki/Soil_salinity",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-032": {
+   "answer": "salinity hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Sumer",
+    "Prehistory of Mesopotamia",
+    "Fertile Crescent",
+    "Salt evaporation pond"
+   ]
+  },
+  "me-033": {
+   "answer": "Mesopotamian agriculture",
+   "title": "Agriculture in Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Agriculture_in_Mesopotamia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-034": {
+   "answer": "barley",
+   "title": "Barley",
+   "url": "https://en.wikipedia.org/wiki/Barley",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-035": {
+   "answer": "date palm",
+   "title": "Date palm",
+   "url": "https://en.wikipedia.org/wiki/Date_palm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-036": {
+   "answer": "wool production",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Wool production",
+   "target": "Wool#Processing"
+  },
+  "me-037": {
+   "answer": "resource scarcity",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-038": {
+   "answer": "diorite",
+   "title": "Diorite",
+   "url": "https://en.wikipedia.org/wiki/Diorite",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-039": {
+   "answer": "Mesopotamian trade",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Egypt–Mesopotamia relations",
+    "Mesopotamia",
+    "History of Mesopotamia",
+    "Ancient Mesopotamian religion",
+    "Indo-Mesopotamia relations"
+   ]
+  },
+  "me-040": {
+   "answer": "Dilmun",
+   "title": "Dilmun",
+   "url": "https://en.wikipedia.org/wiki/Dilmun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-041": {
+   "answer": "Zagros Mountains",
+   "title": "Zagros Mountains",
+   "url": "https://en.wikipedia.org/wiki/Zagros_Mountains",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-042": {
+   "answer": "Syrian steppe",
+   "title": "Syrian desert",
+   "url": "https://en.wikipedia.org/wiki/Syrian_desert",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Syrian steppe"
+  },
+  "me-043": {
+   "answer": "Anatolia",
+   "title": "Anatolia",
+   "url": "https://en.wikipedia.org/wiki/Anatolia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-044": {
+   "answer": "bitumen",
+   "title": "Bitumen",
+   "url": "https://en.wikipedia.org/wiki/Bitumen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-045": {
+   "answer": "mudbrick",
+   "title": "Mudbrick",
+   "url": "https://en.wikipedia.org/wiki/Mudbrick",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-046": {
+   "answer": "clay tablet",
+   "title": "Clay tablet",
+   "url": "https://en.wikipedia.org/wiki/Clay_tablet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-047": {
+   "answer": "reed stylus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stylus",
+    "Mesopotamia",
+    "Music of Mesopotamia",
+    "Uruk period",
+    "Reed pen"
+   ]
+  },
+  "me-048": {
+   "answer": "tablet preservation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clay tablet",
+    "YBC 7289",
+    "Music of Mesopotamia",
+    "Istanbul 2461",
+    "Code of Ur-Nammu"
+   ]
+  },
+  "me-049": {
+   "answer": "cuneiform corpus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cuneiform",
+    "Early Dynastic Period (Mesopotamia)",
+    "Sumer",
+    "Old Persian cuneiform",
+    "Proto-cuneiform"
+   ]
+  },
+  "me-050": {
+   "answer": "unpublished tablets",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Babylon",
+    "Ur",
+    "Proto-Elamite script",
+    "Mitanni",
+    "Eridu"
+   ]
+  },
+  "me-051": {
+   "answer": "economic texts",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Agriculture in Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "History of institutions in Mesopotamia",
+    "Upper Mesopotamia"
+   ]
+  },
+  "me-052": {
+   "answer": "administrative tablets",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "Jemdet Nasr period",
+    "Proto-cuneiform",
+    "Early Dynastic Period (Mesopotamia)",
+    "Akkadian Empire"
+   ]
+  },
+  "me-053": {
+   "answer": "cuneiform letters",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lugal",
+    "Cuneiform",
+    "Decipherment of cuneiform",
+    "Early Dynastic Period (Mesopotamia)",
+    "Ea-nāṣir"
+   ]
+  },
+  "me-054": {
+   "answer": "legal documents",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-055": {
+   "answer": "royal inscriptions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shu-Enlil",
+    "Gutian rule in Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "Sargon of Akkad",
+    "Mesopotamia"
+   ]
+  },
+  "me-056": {
+   "answer": "foundation inscription",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gutian rule in Mesopotamia",
+    "Art of Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "Mudbrick stamp",
+    "Indo-Mesopotamia relations"
+   ]
+  },
+  "me-057": {
+   "answer": "Babylonian Chronicles",
+   "title": "Babylonian Chronicles",
+   "url": "https://en.wikipedia.org/wiki/Babylonian_Chronicles",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-058": {
+   "answer": "Sumerian King List",
+   "title": "Sumerian King List",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_King_List",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-059": {
+   "answer": "Weld-Blundell Prism",
+   "title": "Weld-Blundell Prism",
+   "url": "https://en.wikipedia.org/wiki/Weld-Blundell_Prism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-060": {
+   "answer": "literary manuscripts",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gutian rule in Mesopotamia",
+    "Scribe",
+    "Sumerian King List",
+    "Hadith Bayad wa Riyad",
+    "Enheduanna"
+   ]
+  },
+  "me-061": {
+   "answer": "tablet archive",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Complaint tablet to Ea-nāṣir",
+    "Clay tablet",
+    "Uruk period",
+    "Ea-nāṣir",
+    "Kushim (Uruk period)"
+   ]
+  },
+  "me-062": {
+   "answer": "Library of Ashurbanipal",
+   "title": "Library of Ashurbanipal",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-063": {
+   "answer": "archaeological provenance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Artifact (archaeology)",
+    "Tell (archaeology)",
+    "Gutian rule in Mesopotamia",
+    "Prehistory of Mesopotamia",
+    "Archaeology"
+   ]
+  },
+  "me-064": {
+   "answer": "survival bias",
+   "title": "Survivorship bias",
+   "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Survival bias"
+  },
+  "me-065": {
+   "answer": "archival silence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Muslim conquest of Persia",
+    "Ur",
+    "Ross Robinson",
+    "Hurrians",
+    "Nile (band)"
+   ]
+  },
+  "me-066": {
+   "answer": "date formula",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ancient Mesopotamian religion",
+    "Cubic equation",
+    "Tell Muhammad",
+    "Isin-Larsa period",
+    "Anubanini"
+   ]
+  },
+  "me-067": {
+   "answer": "eponym dating",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eponym dating system",
+    "Kingdom of Upper Mesopotamia",
+    "Mari Eponym Chronicle",
+    "Chronology of the ancient Near East",
+    "Sumerian King List"
+   ]
+  },
+  "me-068": {
+   "answer": "Mesopotamian chronology",
+   "title": "Chronology of the ancient Near East",
+   "url": "https://en.wikipedia.org/wiki/Chronology_of_the_ancient_Near_East",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mesopotamian chronology"
+  },
+  "me-069": {
+   "answer": "Middle Chronology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Middle chronology",
+   "target": "Chronology of the ancient Near East#Variant Middle Bronze Age chronologies"
+  },
+  "me-070": {
+   "answer": "absolute dating",
+   "title": "Absolute dating",
+   "url": "https://en.wikipedia.org/wiki/Absolute_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-071": {
+   "answer": "decipherment of cuneiform",
+   "title": "Decipherment of cuneiform",
+   "url": "https://en.wikipedia.org/wiki/Decipherment_of_cuneiform",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-072": {
+   "answer": "Behistun Inscription",
+   "title": "Behistun inscription",
+   "url": "https://en.wikipedia.org/wiki/Behistun_inscription",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Behistun Inscription"
+  },
+  "me-073": {
+   "answer": "Old Persian",
+   "title": "Old Persian",
+   "url": "https://en.wikipedia.org/wiki/Old_Persian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-074": {
+   "answer": "polyvalence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Polyvalence",
+   "suggestions": [
+    "Polyvalence (music)"
+   ]
+  },
+  "me-075": {
+   "answer": "bilingual word lists",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lexical lists",
+    "Mesopotamia",
+    "Sumer",
+    "Ebla tablets",
+    "Proto-cuneiform"
+   ]
+  },
+  "me-076": {
+   "answer": "language isolate",
+   "title": "Language isolate",
+   "url": "https://en.wikipedia.org/wiki/Language_isolate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-077": {
+   "answer": "Assyriology",
+   "title": "Assyriology",
+   "url": "https://en.wikipedia.org/wiki/Assyriology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-078": {
+   "answer": "Assyriologist",
+   "title": "Assyriology",
+   "url": "https://en.wikipedia.org/wiki/Assyriology",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Assyriologist"
+  },
+  "me-079": {
+   "answer": "Chicago Assyrian Dictionary",
+   "title": "Chicago Assyrian Dictionary",
+   "url": "https://en.wikipedia.org/wiki/Chicago_Assyrian_Dictionary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-080": {
+   "answer": "transliteration",
+   "title": "Transliteration",
+   "url": "https://en.wikipedia.org/wiki/Transliteration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-081": {
+   "answer": "critical edition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Critical edition",
+   "target": "Textual criticism#Critical edition"
+  },
+  "me-082": {
+   "answer": "digital imaging",
+   "title": "Digital imaging",
+   "url": "https://en.wikipedia.org/wiki/Digital_imaging",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-083": {
+   "answer": "Cuneiform Digital Library Initiative",
+   "title": "Cuneiform Digital Library Initiative",
+   "url": "https://en.wikipedia.org/wiki/Cuneiform_Digital_Library_Initiative",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-084": {
+   "answer": "tablet join",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gutian rule in Mesopotamia",
+    "Uruk period",
+    "Agriculture in Mesopotamia",
+    "History of Mesopotamia",
+    "Shamhat"
+   ]
+  },
+  "me-085": {
+   "answer": "collation",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-086": {
+   "answer": "translation",
+   "title": "Translation",
+   "url": "https://en.wikipedia.org/wiki/Translation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-087": {
+   "answer": "lexical ambiguity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Lexical ambiguity",
+   "target": "Ambiguity#Lexical ambiguity"
+  },
+  "me-088": {
+   "answer": "specialisation in Assyriology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Early Dynastic Period (Mesopotamia)",
+    "Irving Finkel",
+    "Julian Reade",
+    "List of Assyriologists",
+    "Michael Roaf"
+   ]
+  },
+  "me-089": {
+   "answer": "machine translation",
+   "title": "Machine translation",
+   "url": "https://en.wikipedia.org/wiki/Machine_translation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-090": {
+   "answer": "Hymn to Babylon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Babylon",
+    "Hammurabi",
+    "Mesopotamia",
+    "Babylonia",
+    "Marduk"
+   ]
+  },
+  "me-091": {
+   "answer": "Mesopotamian archaeology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Egypt–Mesopotamia relations",
+    "Early Dynastic Period (Mesopotamia)",
+    "History of Mesopotamia",
+    "Mesopotamia",
+    "Agriculture in Mesopotamia"
+   ]
+  },
+  "me-092": {
+   "answer": "excavations at Nimrud",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nimrud",
+    "Babylon",
+    "Nimrud ivories",
+    "Ashurnasirpal II",
+    "Max Mallowan"
+   ]
+  },
+  "me-093": {
+   "answer": "Kuyunjik",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-094": {
+   "answer": "division of finds",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Prehistory of Mesopotamia",
+    "Cavalry Division (India)",
+    "Architecture of Mesopotamia",
+    "Murder in Mesopotamia"
+   ]
+  },
+  "me-095": {
+   "answer": "German excavations at Babylon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Babylon",
+    "Ishtar Gate",
+    "List of kings of Babylon",
+    "Early Dynastic Period (Mesopotamia)",
+    "Art of Mesopotamia"
+   ]
+  },
+  "me-096": {
+   "answer": "excavations at Ur",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ur",
+    "Ziggurat of Ur",
+    "Lyres of Ur",
+    "Early Dynastic Period (Mesopotamia)",
+    "Royal Cemetery at Ur"
+   ]
+  },
+  "me-097": {
+   "answer": "stratigraphy",
+   "title": "Stratigraphy",
+   "url": "https://en.wikipedia.org/wiki/Stratigraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-098": {
+   "answer": "tell",
+   "title": "Tell (archaeology)",
+   "url": "https://en.wikipedia.org/wiki/Tell_(archaeology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-099": {
+   "answer": "occupation layers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Occupation layers",
+   "target": "Glossary of archaeology#occupation earth"
+  },
+  "me-100": {
+   "answer": "archaeological survey",
+   "title": "Survey (archaeology)",
+   "url": "https://en.wikipedia.org/wiki/Survey_(archaeology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gin-020": {
    "answer": "Jammu and Kashmir",

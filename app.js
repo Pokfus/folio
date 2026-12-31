@@ -386,6 +386,108 @@
   function historyDateClue(id, row, term, blank, plain) {
     const { label, before, hint } = row;
     const prefix = before.trim().toLowerCase();
+    if (id.startsWith("me-")) {
+      if (id === "me-001" && label === "Urban Uruk") return `By ${blank}, Uruk in southern ${term} had grown into a city with monumental buildings whose mud walls carried mosaics of coloured clay cones.`;
+      if (id === "me-002" && label === "Alexander") return `Arrian’s account of the campaign that brought Alexander to Babylon in ${blank} illustrates the narrower sense of ‘${term}’ in Greek historical writing.`;
+      if (id === "me-003" && label === "Trade network") return `During ${blank} merchants crossed ${term} with caravans carrying tin and textiles from the city of Ashur on the Tigris towards markets in Anatolia.`;
+      if (id === "me-004" && label === "Urban Uruk") return `By ${blank} Uruk, a city closely associated with the ${term}, had large public buildings and a growing demand for written records of goods.`;
+      if (id === "me-005" && label === "Persian Babylon") return `When Cyrus took Babylon in ${blank}, the Persian kings inherited an administrative world in which ${term} already connected communities speaking different local languages.`;
+      if (id === "me-006" && label === "Spoken decline") return `By ${blank} the ${term} was losing ground to Akkadian in everyday speech, though the precise timing of the change probably varied from town to town.`;
+      if (id === "me-007" && label === "Hammurabi") return `On the Middle Chronology, the Babylonian king Hammurabi ruled during ${blank} and used ${term} to set out examples of royal justice on a stone monument.`;
+      if (id === "me-008" && label === "Alexander enters") return `Alexander’s entry into Babylon in ${blank} marks a familiar dividing line in ${term} because it brought the city under a Macedonian king.`;
+      if (id === "me-009" && label === "Babylon I ends") return `In the conventional ${term} of Babylonia, the Hittite raid of ${blank} on the Middle Chronology marks the end of Babylon’s first dynasty.`;
+      if (id === "me-010" && label === "Persian conquest") return `In ${blank} Cyrus of Persia conquered ${term}, bringing the independent kingdom founded by Nabopolassar to an end while preserving Babylon as a major city.`;
+      if (id === "me-011" && label === "Phonetic signs") return `From ${blank} the regular use of signs for their sound in ${term} made it possible to represent much more of the language people spoke.`;
+      if (id === "me-012" && label === "Uruk accounts") return `During the period ${blank}, scribes using ${term} at Uruk recorded distributions of goods and compiled lists that helped organise a growing stock of signs.`;
+      if (id === "me-013" && label === "Urban Uruk") return `Uruk helped earn southern Mesopotamia the description ‘${term}’ because by ${blank} it had monumental buildings decorated with elaborate patterns of coloured clay cones.`;
+      if (id === "me-014" && label === "Early herding") return `At Ganj Dareh on the eastern side of the ${term}, evidence of goat herding dates to ${blank} in the foothills of the Zagros.`;
+      if (id === "me-015" && label === "Susa tablets") return `At Susa in the lowlands of ${term}, clay accounts dating to ${blank} show how quickly new forms of record keeping appeared beyond southern Mesopotamia.`;
+      if (id === "me-016" && label === "Conquest") return `The ${term} in ${blank} brought the great southern capital into a Persian empire that stretched far beyond the lands once ruled from the city.`;
+      if (id === "me-017" && label === "Ahwar listed") return `In ${blank} the southern marshes of ${term} joined the World Heritage List alongside the remains of the ancient settlements of Ur, Uruk and Eridu.`;
+      if (id === "me-018" && label === "Ur III kingdom") return `The cities ruled by the Third Dynasty of Ur during ${blank} kept much of their ${term} through local temples and distinct provincial administrations.`;
+      if (id === "me-019" && label === "Babylon I ends") return `The step beyond ${term} that puts the end of Babylon’s first dynasty in ${blank} depends on adopting the Middle Chronology for Mesopotamia.`;
+      if (id === "me-020" && label === "Nippur find") return `A tablet excavated at Nippur in ${blank} makes a particularly useful ${term} because its arrangement in rows and columns shows how a clerk organised information.`;
+      if (id === "me-021" && label === "Nineveh falls") return `In ${blank} the allies who captured Nineveh brought down the great Assyrian capital on the ${term} after laying siege to it for several months.`;
+      if (id === "me-022" && label === "Babylon taken") return `When Cyrus of Persia took Babylon in ${blank}, he gained a capital whose districts lay on both banks of the ${term} in southern Mesopotamia.`;
+      if (id === "me-023" && label === "Basin records") return `Records for ${blank} show large variations in annual flow across the basin where the ${term} bring much of the water available for irrigation.`;
+      if (id === "me-024" && label === "Urban Uruk") return `By ${blank} the southern ${term} supported the large city of Uruk, whose builders used the clay beneath their feet to make monumental buildings.`;
+      if (id === "me-025" && label === "Nineveh falls") return `The fall of Nineveh in ${blank} followed decades of drought that may have reduced the harvests from ${term} in the surrounding Assyrian heartland.`;
+      if (id === "me-026" && label === "Reflooding began") return `In ${blank} residents began breaking through the banks of drainage works in southern Iraq, allowing water to return to large parts of the ${term}.`;
+      if (id === "me-027" && label === "Nineveh falls") return `In the decades before Nineveh fell in ${blank}, a decline in ${term} may have put particular strain on cereal growers in the Assyrian heartland.`;
+      if (id === "me-028" && label === "Approximate age") return `Mineral deposits dating to ${blank} in an Iranian cave contain layers of dust that record the ${term} in western Asia.`;
+      if (id === "me-029" && label === "Eridu samples") return `Material from the waterways around Eridu spans ${blank} and offers evidence for the long history of ${term} in southern Iraq.`;
+      if (id === "me-030" && label === "Sennacherib") return `During his reign in ${blank}, the Assyrian king Sennacherib extended a ${term} to bring water from the hills to his capital at Nineveh.`;
+      if (id === "me-031" && label === "Sumerian records") return `Sumerian records from ${blank} have been used to investigate whether ${term} influenced the choice between growing wheat and barley on the southern plain.`;
+      if (id === "me-032" && label === "Records studied") return `The ${term} draws on records from ${blank} that appear to show a change in the balance between wheat and barley in Sumerian agriculture.`;
+      if (id === "me-033" && label === "Ur herds") return `Animal teeth from Early Dynastic Ur dating to ${blank} give a rare glimpse of the grazing grounds that supported livestock in ${term}.`;
+      if (id === "me-034" && label === "Ration texts") return `The ${term} ration texts of Mesopotamia dating to ${blank} record what institutions allotted to workers and provide evidence for one important part of their diet.`;
+      if (id === "me-035" && label === "Ur accounts") return `Under the Third Dynasty of Ur during ${blank}, accountants included the fruit of the ${term} among goods whose values they could compare using standard rates.`;
+      if (id === "me-036" && label === "Ur herds") return `Teeth from animals buried at Ur during ${blank} help reconstruct the grazing practices that supported ${term} in the surrounding region of southern Iraq.`;
+      if (id === "me-037" && label === "Gulf exchanges") return `During ${blank} merchants helped southern cities overcome ${term} by moving copper and hard stone across the Persian Gulf from the mountains of Oman.`;
+      if (id === "me-038" && label === "Gudea") return `The sculpture of Gudea, who ruled Lagash during ${blank}, illustrates the use of imported ${term} for images of rulers in southern Mesopotamia.`;
+      if (id === "me-039" && label === "Assyrian routes") return `During ${blank} the Assyrian branch of ${term} left thousands of records at Kanesh, where merchants dealt in textiles and tin in return for precious metals.`;
+      if (id === "me-040" && label === "Settlement") return `At Qal’at al-Bahrain, the ancient harbour associated with ${term}, evidence for the sequence of human occupation extends back to ${blank} on the island.`;
+      if (id === "me-041" && label === "Goat herding") return `At Ganj Dareh in the ${term}, evidence from a village dated to ${blank} places goat herding among the early farming practices of western Iran.`;
+      if (id === "me-042" && label === "Caravan trade") return `During ${blank} the northern margins of the ${term} lay beside caravan routes connecting merchants on the Tigris with the towns and markets of Anatolia.`;
+      if (id === "me-043" && label === "Assyrian trade") return `During ${blank} Assyrian traders in ${term} kept records of their purchases and shipments on clay tablets in the lower town at Kanesh.`;
+      if (id === "me-044" && label === "Ziggurat of Ur") return `At Ur in ${blank}, builders used ${term} between fired bricks on the outside of the great stepped tower dedicated to the moon god.`;
+      if (id === "me-045" && label === "Monumental Uruk") return `At Uruk by ${blank}, builders decorated monumental walls of ${term} with thousands of small clay cones whose coloured ends formed patterns across the surface.`;
+      if (id === "me-046" && label === "Uruk records") return `At Uruk during ${blank} a ${term} could carry numerical impressions alongside pictures of goods, giving a clerk a lasting record of a distribution.`;
+      if (id === "me-047" && label === "Wedge example") return `A comparison of early pictures with signs from ${blank} shows how the ${term} had turned curved outlines into combinations of straight wedges.`;
+      if (id === "me-048" && label === "Nineveh sacked") return `The sack of Nineveh in ${blank} illustrates one remarkable feature of ${term}, since thousands of fragments survived the destruction of the royal buildings.`;
+      if (id === "me-049" && label === "Ur III estimate") return `In ${blank} an estimate for the Ur III portion of the ${term} alone reached some 120,000 documents even before adding an uncertain number in the Iraq Museum.`;
+      if (id === "me-050" && label === "Ur III survey") return `A survey published in ${blank} counted about 15,000 ${term} among the records of the Third Dynasty of Ur and separated them from roughly 16,500 known only through catalogues.`;
+      if (id === "me-051" && label === "Barley records") return `Among the surviving ${term} are barley ration lists dating to ${blank} that document the distribution of food to people working for large institutions.`;
+      if (id === "me-052" && label === "Ur III records") return `Under the Third Dynasty of Ur during ${blank}, officials kept ${term} in labelled containers so they could retrieve the records needed to draw up larger accounts.`;
+      if (id === "me-053" && label === "Kanesh trade") return `At Kanesh in Anatolia, ${term} from the trading network active during ${blank} connect the households of Assyrian merchants with their partners back in Ashur.`;
+      if (id === "me-054" && label === "Kanesh archives") return `At Kanesh in Anatolia, ${term} from the Assyrian trading network of ${blank} show how merchants managed obligations over the course of long journeys.`;
+      if (id === "me-055" && label === "Sennacherib") return `Among the ${term} of Sennacherib, who ruled during ${blank}, are detailed accounts of his efforts to transform Nineveh into a fitting capital for Assyria.`;
+      if (id === "me-056" && label === "Ur excavations") return `Excavations at Ur during ${blank} showed how the search for a ${term} could lead ancient builders deep into the brickwork of an existing monument.`;
+      if (id === "me-057" && label === "Nineveh falls") return `One of the ${term} records the siege and capture of Nineveh in ${blank} by the armies of Babylonia and their allies from Media.`;
+      if (id === "me-058" && label === "Oxford prism") return `A clay prism dating to ${blank} preserves a particularly extensive version of the ${term} that brings the succession down to the rulers of Isin.`;
+      if (id === "me-059" && label === "Copy") return `The ${term} dates to ${blank} and probably came from Larsa in southern Iraq, although the exact setting in which it was found is uncertain.`;
+      if (id === "me-060" && label === "Gilgamesh copy") return `Among the surviving ${term} of the <i>Epic of Gilgamesh</i> is a late copy dated to ${blank}, many centuries after the hero appeared in Sumerian poems.`;
+      if (id === "me-061" && label === "Ur excavations") return `Excavations at Ur during ${blank} showed how widely the contents of a ${term} could become dispersed after the documents left their original setting.`;
+      if (id === "me-062" && label === "Nineveh sacked") return `When Nineveh fell in ${blank}, the buildings housing the ${term} were destroyed and thousands of broken pieces of the collection survived among the ruins.`;
+      if (id === "me-063" && label === "Nippur dig") return `The excavation that began at Nippur in ${blank} illustrates the importance of field records for establishing the ${term} of tablets now kept outside Iraq.`;
+      if (id === "me-064" && label === "Ur III survey") return `A survey of Ur III records in ${blank} illustrates ${term} through the extraordinary concentration of surviving accounts in a handful of southern administrative centres.`;
+      if (id === "me-065" && label === "Ration lists") return `Mesopotamian barley lists from ${blank} illustrate an ${term} because they record the amount issued to a worker while leaving its use largely unknown.`;
+      if (id === "me-066" && label === "Ur III system") return `Under the Third Dynasty of Ur during ${blank}, a common ${term} naming a royal achievement helped officials in different cities identify the same accounting period.`;
+      if (id === "me-067" && label === "Assyrian trade") return `In the Assyrian trading network of ${blank}, ${term} helped merchants at Kanesh place their business dealings within a sequence also known in their homeland.`;
+      if (id === "me-068" && label === "Hammurabi begins") return `The Middle Chronology used here for early ${term} places the beginning of Hammurabi’s reign at Babylon in ${blank}, a conventional point of reference for comparing rulers.`;
+      if (id === "me-069" && label === "Babylon I ends") return `The ${term} places the end of Babylon’s first dynasty in ${blank}, between the earlier date of the long scheme and the later date of the short scheme.`;
+      if (id === "me-070" && label === "Nineveh falls") return `The placement of the capture of Nineveh in ${blank} is an example of ${term} based on a chronicle arranged by the years of a Babylonian king.`;
+      if (id === "me-071" && label === "Akkadian test") return `On ${blank} a commission comparing four translations of an Assyrian inscription found broad agreement, providing a public test of the ${term} used for Akkadian.`;
+      if (id === "me-072" && label === "Main account") return `The main narrative of the ${term} took shape in ${blank}, after Darius had suppressed a series of revolts against his rule across the Persian empire.`;
+      if (id === "me-073" && label === "Names recognised") return `In ${blank} a comparison of the names and titles of kings at Persepolis gave readers of ${term} a way to identify several signs by their sounds.`;
+      if (id === "me-074" && label === "Akkadian test") return `On ${blank} the agreement of independent translations of an Assyrian inscription showed that readers could handle the ${term} of its signs with considerable success.`;
+      if (id === "me-075" && label === "Oxford pilot") return `The Oxford project begun with a pilot in ${blank} drew on the recovery of Sumerian through ${term} to make its literature accessible in translation.`;
+      if (id === "me-076" && label === "Spoken decline") return `By ${blank} Sumerian, a ${term} once spoken across much of southern Mesopotamia, was giving way to Akkadian as a language of everyday conversation.`;
+      if (id === "me-077" && label === "Translation test") return `A public test of the methods of ${term} took place on ${blank} when a commission compared independent translations of an inscription of Tiglath-Pileser I.`;
+      if (id === "me-078" && label === "Toronto edition") return `An edition of tablets in Toronto published on ${blank} illustrates how an ${term} can reconstruct a journey to Girsu from an account of provisions.`;
+      if (id === "me-079" && label === "Project launched") return `Work on the ${term} began in ${blank} with the aim of documenting the vocabulary of Akkadian over the whole span of its recorded history.`;
+      if (id === "me-080" && label === "Computer study") return `A study published on ${blank} tested how well a computer could choose sign readings and identify word boundaries in the ${term} of Akkadian texts.`;
+      if (id === "me-081" && label === "Gilgamesh study") return `A ${term} of the Babylonian epic of Gilgamesh published in ${blank} brought the surviving cuneiform manuscripts together in two volumes for comparison.`;
+      if (id === "me-082" && label === "Cylinder study") return `A study published on ${blank} demonstrated the use of ${term} to present a continuous view of a cylinder bearing laws associated with Ur-Namma.`;
+      if (id === "me-083" && label === "Early grant") return `Grants for the period ${blank} supported work by the ${term} on the digitisation of early collections of cuneiform tablets in several museums.`;
+      if (id === "me-084" && label === "Hymn edition") return `An edition published on ${blank} describes a ${term} between two pieces of a hymn to Babylon recovered from the library at Sippar.`;
+      if (id === "me-085" && label === "King list study") return `A study of the Sumerian King List published in ${blank} used ${term} with photographs to correct a drawing of the Weld-Blundell Prism.`;
+      if (id === "me-086" && label === "Public test") return `A commission that met on ${blank} tested the reliability of ${term} from Akkadian by comparing independent English versions of an Assyrian royal inscription.`;
+      if (id === "me-087" && label === "Prism copy") return `A copy of the Sumerian King List from ${blank} preserves the account of the rulers of Uruk that illustrates ${term} in descriptions of Gilgamesh.`;
+      if (id === "me-088" && label === "Archive survey") return `A survey published in ${blank} illustrates the scale of ${term} through an estimate of 120,000 documents from the period of the Third Dynasty of Ur alone.`;
+      if (id === "me-089" && label === "Akkadian study") return `A study published on ${blank} tested ${term} from Akkadian into English using both sequences of cuneiform signs and texts in Roman letters.`;
+      if (id === "me-090" && label === "Edition online") return `An edition of the ${term} published online on ${blank} brought together evidence from 20 manuscripts, including copies from the library at Sippar.`;
+      if (id === "me-091" && label === "Nippur dig") return `An American expedition began work at Nippur in ${blank}, extending the reach of ${term} into a major religious centre on the southern plain.`;
+      if (id === "me-092" && label === "Layard began") return `Austen Henry Layard began his ${term} in ${blank} under the impression that the ruins he had chosen to investigate belonged to Nineveh.`;
+      if (id === "me-093" && label === "Layard’s dig") return `Austen Henry Layard began work at ${term} in ${blank} and uncovered a royal palace at the site of the Assyrian capital.`;
+      if (id === "me-094" && label === "Iraqi law") return `An Iraqi antiquities law of ${blank} allowed a ${term} between the government and excavators during the years of the joint expedition to Ur.`;
+      if (id === "me-095" && label === "Work began") return `The ${term} began on ${blank} and continued for some 18 years as the expedition followed the lines of the ancient defences and monumental buildings.`;
+      if (id === "me-096" && label === "Joint expedition") return `The joint ${term} ran from ${blank} and supplied the museums with objects from the royal cemetery and deposits buried beneath religious buildings.`;
+      if (id === "me-097" && label === "Nineveh shaft") return `A shaft dug at Nineveh in ${blank} revealed the ${term} of the mound of Kuyunjik from its summit down to the soil beneath the earliest settlement.`;
+      if (id === "me-098" && label === "Ur fieldwork") return `A team returned to the ${term} at Ur in ${blank} to investigate an area of houses that had already been partly explored by an earlier expedition.`;
+      if (id === "me-099" && label === "Bahrain sequence") return `At the ancient capital of Dilmun on Bahrain the sequence of ${term} begins in ${blank} and continues into the sixteenth century CE.`;
+      if (id === "me-100" && label === "Lagash study") return `A study published on ${blank} combined an ${term} of the surface at Lagash with images from drones and investigations of structures buried beneath the ground.`;
+    }
     if (WALL_STREET_CARDS.has(id)) {
       if (DOW_EXTREMES[label] === "high") return "The Dow Jones Industrial Average closed at a record 381.17 points on " + blank + ", several weeks before the " + term + " in October.";
       if (DOW_EXTREMES[label] === "low") return "On " + blank + ", nearly three years after the " + term + ", the Dow Jones Industrial Average closed at 41.22 points, 89% below its peak.";
@@ -3556,6 +3658,59 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    // Language and archaeology use such words as “root”, “stem” and “impressed” in different senses.
+    "me-003": ["Battle_of_Gaugamela"],
+    "me-004": ["Attention"],
+    "me-006": ["Root"],
+    "me-008": ["Leaf"],
+    "me-010": ["Historiē"],
+    "me-012": ["Impressment"],
+    "me-013": ["Attention", "Historiē"],
+    "me-014": ["Historiē"],
+    "me-017": ["Impressment"],
+    "me-018": ["Attachment_in_children", "Heart"],
+    "me-020": ["Human_eye"],
+    "me-021": ["Arabs"],
+    "me-022": ["Arabs", "Leaf"],
+    "me-045": ["Earth_and_water", "Mold"],
+    "me-046": ["Leaf"],
+    "me-050": ["Attention", "Expert", "Vigilance_(psychology)"],
+    "me-053": ["Historiē"],
+    "me-056": ["Memory"],
+    "me-057": ["Leaf"],
+    "me-061": ["Attention"],
+    "me-073": ["Historiē"],
+    "me-074": ["Plant_stem"],
+    "me-076": ["Root"],
+    "me-078": ["Ancient_Rome", "Leaf"],
+    "me-082": ["Leaf"],
+    "me-087": ["Leaf"],
+    "me-088": ["Attention"],
+    "me-089": ["Ancient_Rome"],
+    "me-090": ["Attention"],
+    "me-091": ["Attention"],
+    "me-093": ["Attention"],
+    "me-095": ["Auspices"],
+    "me-097": ["Attention"],
+    "me-098": ["Attention"],
+    "me-099": ["Firm_(economics)"],
+    "Assyriologist": ["Ancient_Rome"],
+    "Civic_identity": ["Attachment_in_children", "Heart"],
+    "Clay_tablet": ["Leaf"],
+    "Cradle_of_civilization": ["Attention", "Historiē"],
+    "Euphrates": ["Arabs", "Leaf"],
+    "Foundation_inscription": ["Memory"],
+    "German_excavations_at_Babylon": ["Auspices"],
+    "History_of_Mesopotamia": ["Leaf"],
+    "Lexical_ambiguity": ["Leaf"],
+    "Machine_translation": ["Ancient_Rome"],
+    "Mudbrick": ["Mold"],
+    "Occupation_layers": ["Firm_(economics)"],
+    "Proto-cuneiform": ["Impressment"],
+    "Specialisation_in_Assyriology": ["Attention"],
+    "Sumerian_language": ["Root"],
+    "Tigris": ["Arabs"],
+    "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
@@ -7943,6 +8098,7 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
+    bio: { Translation: "Translation_(biology)" },
     // These names refer to Solar System bodies in Astronomy.
     astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
@@ -7971,6 +8127,9 @@
      backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
      `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
   const GLOSS_SURFACE_ONLY_IN = {
+    // The bare verb is common. Keep the archaeological term searchable without linking verbs.
+    tell: { roots: [], tags: [] },
+    tells: { roots: [], tags: [] },
     /* 2026-12-19, on request (the Greece full audit, §3): four surfaces that linked in the wrong sense across the Greece collection. "elder(s)" is a
        starets only in Russia (Sparta's council of elders, a chorus of elders, an elder brother were opening an Orthodox monk); "spoke" is almost always
        the verb, so it never links bare ("spokes" and "spoked wheel" still do); "liberator(s)" is Garrison's newspaper only in the United States (Zeus
@@ -8083,7 +8242,9 @@
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
     // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
-    const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
+    const hostTags = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey];
+    const astronomy = hostTags && hostTags.includes("astronomy");
+    const proteinSynthesis = hostTags && hostTags.includes("biology") && /\b(?:genes?|RNA|mRNA|codons?|ribosomes?)\b/i.test(rootEl.textContent);
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
@@ -8104,6 +8265,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (proteinSynthesis && key === "Translation") key = GLOSS_REDIRECT_IN.bio.Translation;
         if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
@@ -53560,6 +53722,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "Continental Celtic": ["Gaulish"],
       "Insular Celtic": ["Irish", "Welsh", "Breton"]
     } },
+    { subjects: ["Sumerian language"], root: "Language isolate", branches: {
+      Sumerian: "No family relationship with another known language has been established."
+    }},
+    { subjects: ["Akkadian"], root: "Afroasiatic › Semitic › East Semitic", branches: {
+      Akkadian: ["Assyrian", "Babylonian"]
+    }},
     { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
       "Latino-Faliscan": {
         Latin: {
@@ -53631,7 +53799,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "Braj Bhasha": null, "Kannauji": null },
       "Other Indo-Aryan languages": ["Marathi", "Punjabi", "Bengali"]
     }},
-    { subjects: ["Persian language in the Indian subcontinent"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
+    { subjects: ["Persian language in the Indian subcontinent", "Old Persian"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
       Persian: { "Historical stages": ["Old Persian", "Middle Persian", "New Persian"],
         "Modern varieties": ["Iranian Persian", "Dari", "Tajik"] },
       "Other Iranian languages": ["Kurdish", "Pashto"]
@@ -53790,6 +53958,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
     Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
   });
+  languageGlosses("Language_isolate", ["Language isolate"]);
+  languageGlosses("Sumerian_language", ["Sumerian"]);
+  languageGlosses("Akkadian_language", ["Akkadian"], {
+    "East Semitic": "Branch of the Semitic language family that includes Akkadian.",
+    Assyrian: "The northern dialect of Akkadian, used in the cities of Assyria.",
+    Babylonian: "The southern dialect of Akkadian, used in the cities of Babylonia."
+  });
   languageGlosses("Aramaic", ["Aramaic"], {
     "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
     "Western Neo-Aramaic": "Modern representative of Western Aramaic, traditionally spoken in villages north-east of Damascus.",
@@ -53926,7 +54101,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const subject = (c.answerText || "").trim();
     const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
     if (!tree || isCommunityCard(c.id)) return "";
-    const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
+    const focus = (subject === "Old Persian" ? subject : tree.focus || subject.replace(/ language$/, "")).toLowerCase();
     function name(s) {
       const term = LANGUAGE_GLOSSES.get(s);
       const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
