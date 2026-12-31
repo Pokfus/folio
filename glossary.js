@@ -20526,7 +20526,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "First_Bulgarian_Empire": "681 – 1018 CE",
 "Battle_of_Manzikert": "26 August 1071 CE",
 "Sack_of_Constantinople": "12 – 13 April 1204 CE",
-"Fall_of_Constantinople": "29 May 1453 CE",
+"Fall_of_Constantinople": "29 May 1453",
 "Christianisation_of_Armenia": "early 4th century CE",
 "Kingdom_of_Georgia": "1008 – 1490 CE",
 "Ethiopian_Orthodox_Tewahedo_Church": "4th century CE – present",
@@ -28211,7 +28211,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Breakup_of_the_Golden_Horde": "1395–1502",
 "Move_of_the_metropolitan_see_to_Moscow": "1299 – 1354",
 "White-stone_Kremlin": "1367–1368",
-"Monastic_colonisation": "14th–16th centuries"
+"Monastic_colonisation": "14th–16th centuries",
+"Theophanes_the_Greek": "c. 1330s – c. 1410"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33293,7 +33294,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vasily_II_of_Moscow": ["Vasily II","Vasily the Dark","Vasily the Blind"],
 "Dmitry_Shemyaka": ["Shemyaka","Dmitry Yurievich Shemyaka"],
 "Council_of_Florence": ["Council of Ferrara–Florence","Council of Ferrara-Florence"],
-"Isidore_of_Kiev": ["Isidore of Kyiv","Metropolitan Isidore"],
+"Isidore_of_Kiev": ["Isidore of Kyiv","Isidore of Kiev","Metropolitan Isidore"],
 "Theophanes_the_Greek": ["Feofan Grek"],
 "Andrei_Rublev": ["Andrey Rublev","Andrei Rublyov"],
 "Trinity_(Andrei_Rublev)": ["Rublev's Trinity"],
@@ -45053,7 +45054,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "First_Bulgarian_Empire": ["state","history","europe","politics","warfare"],
 "Battle_of_Manzikert": ["battle","history","warfare","europe","politics"],
 "Sack_of_Constantinople": ["event","history","warfare","europe","religion"],
-"Fall_of_Constantinople": ["event","history","warfare","europe","politics"],
+"Fall_of_Constantinople": ["battle","event","history","warfare","europe","politics"],
 "Christianisation_of_Armenia": ["event","history","religion","asia","politics"],
 "Kingdom_of_Georgia": ["state","history","europe","asia","religion"],
 "Ethiopian_Orthodox_Tewahedo_Church": ["institution","history","religion","africa","politics"],

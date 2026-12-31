@@ -58819,11 +58819,12 @@
    "status": "ok"
   },
   "ru-152": {
-   "answer": "Isidore of Kiev",
+   "answer": "Isidore of Kyiv",
    "title": "Isidore of Kiev",
    "url": "https://en.wikipedia.org/wiki/Isidore_of_Kiev",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-153": {
    "answer": "autocephaly",
