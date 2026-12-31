@@ -19150,7 +19150,8 @@ window.GLOSSARY = {
 "Shōsōin_treasures": "",
 "Military_reforms_of_Ivan_IV": "",
 "Annexation_of_the_Khanate_of_Kazan": "",
-"Abolition_of_the_oprichnina": ""
+"Abolition_of_the_oprichnina": "",
+"Founding_of_the_Moscow_Patriarchate": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23550,20 +23551,20 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yermak_Timofeyevich": "died 1585 or 1584",
 "Illustrated_Chronicle_of_Ivan_the_Terrible": "c. 1568–1576, or a few years later",
 "Time_of_Troubles": "1598–1613",
-"Feodor_I_of_Russia": "1584–1598",
-"Boris_Godunov": "died 1605",
+"Feodor_I_of_Russia": "1557–1598",
+"Boris_Godunov": "c. 1551–1605",
 "Patriarch_Job_of_Moscow": "died 1607",
-"Dmitry_of_Uglich": "died 1591",
-"Yuri's_Day": "1497–1590s",
+"Dmitry_of_Uglich": "1582 – 15 May 1591",
+"Yuri's_Day": "26 November; the right to move, 1497–1580s",
 "Russian_famine_of_1601–1603": "1601–1603",
 "False_Dmitry_I": "reigned 1605–1606",
-"Polish–Russian_War_(1609–1618)": "1605–1618",
+"Polish–Russian_War_(1609–1618)": "1609–1618",
 "Vasili_IV_of_Russia": "reigned 1606–1610",
 "Bolotnikov_rebellion": "1606–1607",
-"False_Dmitry_II": "died 1610",
-"Tushino_Camp": "1608–1610",
-"Ingrian_War": "1610–1617",
-"Battle_of_Klushino": "1610",
+"False_Dmitry_II": "Active 1607–1610",
+"Tushino_Camp": "June 1608 – March 1610",
+"Ingrian_War": "1610 – 27 February 1617",
+"Battle_of_Klushino": "24 June 1610 (4 July New Style)",
 "Zaporozhian_Sich": "c. 1550–1775",
 "Stepan_Razin": "died 1671",
 "Ivan_Moskvitin": "1639–1641",
@@ -28328,7 +28329,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Military_reforms_of_Ivan_IV": "1550–1556",
 "Annexation_of_the_Khanate_of_Kazan": "1551–1557",
 "Abolition_of_the_oprichnina": "1572",
-"Khanate_of_Sibir": "until the late 16th century"
+"Khanate_of_Sibir": "until the late 16th century",
+"Founding_of_the_Moscow_Patriarchate": "26 January 1589"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34076,21 +34078,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Yermak_Timofeyevich": ["Yermak","Ermak","Ermak Timofeevich"],
 "Khanate_of_Sibir": ["Sibir Khanate","Siberian Khanate"],
 "Illustrated_Chronicle_of_Ivan_the_Terrible": ["Litsevoy letopisny svod","Illustrated Chronicle","Illuminated Chronicle"],
-"Time_of_Troubles": ["Smuta","Smutnoe vremya","Troubles"],
-"Feodor_I_of_Russia": ["Fyodor I","Feodor Ivanovich","Fyodor Ivanovich"],
-"Boris_Godunov": ["Godunov","Boris Fyodorovich Godunov"],
+"Time_of_Troubles": ["Smuta"],
+"Feodor_I_of_Russia": ["Fyodor I of Russia","Feodor Ivanovich"],
+"Boris_Godunov": ["Tsar Boris"],
 "Patriarch_Job_of_Moscow": ["Job of Moscow","Patriarch Job"],
-"Dmitry_of_Uglich": ["Tsarevich Dmitry","Dmitry Ivanovich","Dmitri of Uglich"],
-"Yuri's_Day": ["St George's Day","St. George's Day","Yuri's Day","Saint George's Day"],
+"Dmitry_of_Uglich": ["Tsarevich Dmitry"],
+"Yuri's_Day": ["Yuri's Day","Yuryev den"],
 "Russian_famine_of_1601–1603": ["famine of 1601–1603","Great Famine of 1601–1603"],
-"False_Dmitry_I": ["Pseudo-Demetrius I","Grigory Otrepev"],
-"Polish–Russian_War_(1609–1618)": ["Polish–Muscovite War","Polish-Muscovite War","Polish–Muscovite War (1605–18)","Dymitriads"],
+"False_Dmitry_I": ["Pseudo-Demetrius I"],
+"Polish–Russian_War_(1609–1618)": ["Polish–Muscovite War","Polish-Muscovite War","Polish–Muscovite War (1609–1618)"],
 "Vasili_IV_of_Russia": ["Vasily Shuisky","Vasili Shuisky","Vasily IV"],
-"Bolotnikov_rebellion": ["Bolotnikov uprising","Bolotnikov's rebellion"],
-"False_Dmitry_II": ["Thief of Tushino","Tushino Thief"],
-"Tushino_Camp": ["Tushino camp","camp at Tushino"],
-"Ingrian_War": ["Swedish intervention in Russia"],
-"Battle_of_Klushino": ["Klushino"],
+"Bolotnikov_rebellion": ["Bolotnikov Rebellion","Bolotnikov uprising","Bolotnikov revolt"],
+"False_Dmitry_II": ["False Dmitri II","Second False Dmitry","Thief of Tushino"],
+"Tushino_Camp": ["Tushino camp"],
+"Ingrian_War": ["Russo-Swedish War of 1610–1617"],
+"Battle_of_Klushino": ["Battle of Kłuszyn"],
 "Zaporozhian_Sich": ["Zaporizhian Sich","Sich"],
 "Stepan_Razin": ["Stenka Razin","Stepan Timofeyevich Razin"],
 "Ivan_Moskvitin": ["Ivan Yuryevich Moskvitin"],
@@ -41736,7 +41738,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sabha": ["mahasabha"],
 "Military_reforms_of_Ivan_IV": ["Ivan IV's military reforms"],
 "Annexation_of_the_Khanate_of_Kazan": ["Annexation of Kazan"],
-"Abolition_of_the_oprichnina": ["end of the oprichnina"]
+"Abolition_of_the_oprichnina": ["end of the oprichnina"],
+"Founding_of_the_Moscow_Patriarchate": ["establishment of the Moscow Patriarchate"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51215,21 +51218,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yermak_Timofeyevich": ["person","cossacks","warfare","russia","siberia"],
 "Khanate_of_Sibir": ["state","siberia","tatars","russia"],
 "Illustrated_Chronicle_of_Ivan_the_Terrible": ["text","chronicle","art","russia"],
-"Time_of_Troubles": ["era","history","politics","russia"],
-"Feodor_I_of_Russia": ["ruler","history","politics","russia"],
-"Boris_Godunov": ["ruler","history","politics","russia"],
+"Time_of_Troubles": ["era","russia","politics"],
+"Feodor_I_of_Russia": ["ruler","russia","person"],
+"Boris_Godunov": ["ruler","russia","person"],
 "Patriarch_Job_of_Moscow": ["person","religion","history","russia"],
-"Dmitry_of_Uglich": ["person","history","politics","russia"],
+"Dmitry_of_Uglich": ["person","russia","royalty"],
 "Yuri's_Day": ["institution","history","law","russia","muscovy"],
 "Russian_famine_of_1601–1603": ["event","history","famine","russia","muscovy"],
 "False_Dmitry_I": ["ruler","history","russia","muscovy","time of troubles"],
 "Polish–Russian_War_(1609–1618)": ["war","history","warfare","russia","poland"],
 "Vasili_IV_of_Russia": ["ruler","history","russia","muscovy","time of troubles"],
-"Bolotnikov_rebellion": ["event","history","rebellion","russia","time of troubles"],
-"False_Dmitry_II": ["person","history","russia","muscovy","time of troubles"],
-"Tushino_Camp": ["place","history","russia","muscovy","time of troubles"],
-"Ingrian_War": ["war","history","warfare","russia","sweden"],
-"Battle_of_Klushino": ["battle","history","warfare","russia","poland"],
+"Bolotnikov_rebellion": ["event","rebellion","history","russia"],
+"False_Dmitry_II": ["person","history","politics","russia"],
+"Tushino_Camp": ["place","history","politics","russia"],
+"Ingrian_War": ["war","history","russia","sweden"],
+"Battle_of_Klushino": ["battle","warfare","history","russia","poland"],
 "Zaporozhian_Sich": ["place","history","warfare","cossacks","ukraine"],
 "Stepan_Razin": ["person","history","rebellion","cossacks","russia"],
 "Ivan_Moskvitin": ["person","history","exploration","siberia","russia"],
@@ -61264,7 +61267,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shōsōin_treasures": ["object","history","japan","art","buddhism"],
 "Military_reforms_of_Ivan_IV": ["event","warfare","russia"],
 "Annexation_of_the_Khanate_of_Kazan": ["event","politics","russia","tatars"],
-"Abolition_of_the_oprichnina": ["event","politics","history","russia","muscovy"]
+"Abolition_of_the_oprichnina": ["event","politics","history","russia","muscovy"],
+"Founding_of_the_Moscow_Patriarchate": ["event","religion","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
