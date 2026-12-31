@@ -25631,7 +25631,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kalidasa": "c. 400 CE",
 "Aryabhata": "born 476 CE",
 "Varāhamihira": "6th century CE",
-"Alchon_Huns": "c. 385–560 CE",
+"Alchon_Huns": "c. 384 – 550 CE",
 "Skandagupta": "r. c. 455–467 CE",
 "John_Rawls": "1921–2002",
 "Thomas_Hobbes": "1588–1679",
@@ -28219,7 +28219,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gupta_coinage": "4th – 6th century CE",
 "Nalanda_mahavihara": "5th–13th century CE",
 "Puranas": "4th century BCE – c. 1000 CE",
-"Shakuntala_(play)": "c. 400 CE"
+"Shakuntala_(play)": "c. 400 CE",
+"Maukharis_of_Kannauj": "c. 550 – 605 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
