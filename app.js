@@ -3133,6 +3133,7 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "bio-071": ["Spinal_column"], // The backbone here is the sugar and phosphate chain in DNA.
     "New_Orleans_(steamboat)": ["Lydia", "Madrid"], // Lydia Roosevelt and the New Madrid earthquakes.
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.

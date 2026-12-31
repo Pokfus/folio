@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2506 · ongoing.** 18,805 terms, 659 complete, 392 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2507 · ongoing.** 18,805 terms, 662 complete, 389 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Nile boat, Nucleic acid and Nucleotide. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Olympus Mons, Onion dome and Oolite. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1500,3 +1500,9 @@ Of 18,805 entries, 656 are complete, 395 in research, 194 blocked and 17,560 scr
 **31 December 2026 · 1.2506 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · New York Kouros, Nickel and Nicotinamide adenine dinucleotide.** Gave the two catalogue estimates for the statue separately. The difference between measurements to the hairline and to the crown accounts for the two reported heights. The attribution to an Attic grave remains tentative. Distinguished Cronstedt’s first isolation of nickel in 1751 from the 1754 announcement and name. The illustrated Dutch coins differ from the US five-cent alloy. The molecular diagram shows oxidised NAD+, while bio-166 follows reduced NADH. Eleven open glossary references across the three entries.
 
 Of 18,805 entries, 659 are complete, 392 in research, 194 blocked and 17,560 screened only. Objects have 542 complete, 276 in research and 208 screened only. Restored 379 approvals with 518 reassessments left, including 126 blocked. Next in object-012 (20 complete, 19 in research and 1 screened only) are Nile boat, Nucleic acid and Nucleotide.
+
+**31 December 2026 · 1.2507 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Nile boat, Nucleic acid and Nucleotide.** The Naqada II image dates a depiction of sailing, not the invention of Nile boats. The Cleveland model differs from the Met model from Meketre’s tomb. The wreck matches Herodotus on the planks but differs in its reinforcing frames. Retained the quoted Godley translation and compared Macaulay. The two molecular entries distinguish the strand from its units, show how RNA can fold and identify the ring in cyclic AMP. Removed the link from the DNA backbone to the spinal column in bio-071. Sixteen open glossary references. Also replaced a repetitive automatic history on the New York Kouros with a table naming both catalogues and dating the museum acquisition to 1932. Preserved the earlier review trail and the manual Wikipedia decision for Nile boat.
+
+Of 18,805 entries, 662 are complete, 389 in research, 194 blocked and 17,560 screened only. Objects have 545 complete, 273 in research and 208 screened only. Restored 382 approvals with 515 reassessments left, including 126 blocked. Next in object-012 (23 complete, 16 in research and 1 screened only) are Olympus Mons, Onion dome and Oolite.
+
+**Validation through Nucleotide.** The 36 restorations since `97c0655b0` have 151 open glossary references, 36 illustrations, 19 heading dates and 29 paired cards. Both citation checks cover all 70 date and detail rows on those cards. Verified the 73 resulting answers at desktop and phone widths, including their markers. The question suite passed 69,185 derivative questions, including 26,359 History and Science date questions, and its study and mobile checks. Version 1.2507 has 2,373 inferred uncited rows and 1,866 with explicit citations counted. Unchanged main at `44c86d023` has 2,409 and 1,903 respectively. The inference ceiling remains 1,553. PR run 52883761701 on `dc8793b8f` and main run 52880008109 both failed the date and difficulty checks. The local baseline also reproduces the Zakros unit, unrecognised brackets (four here and seven on main), the 33 Psychology flags and the absent Who is this tile. The manual Wikipedia decisions are intact, with 13,771 linked cards of 15,982. Keep Comet tail screened only and finish prior reviews before animal-001.

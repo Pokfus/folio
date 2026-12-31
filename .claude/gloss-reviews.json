@@ -24146,7 +24146,7 @@
   "New_York_Kouros": {
     "reviewedOn": "2026-12-31",
     "digest": "d0c40a21df086cea1365",
-    "cardDigest": "6ce728739266cac381b1",
+    "cardDigest": "88839e5930c2e7ababb8",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -24165,7 +24165,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Met’s c. 590–580 BCE with the Perseus catalogue’s c. 610–600 BCE. Ridgway’s note 4 gives the museum remeasurement to the crown, 1.946 metres, and explains the older 1.843 to the hairline. Checked paint, material and the qualified Attic provenance. Matched the stance and hair in the museum’s CC0 photograph of 32.11.1. No findspot pin.",
+    "notes": "Compared the Met’s c. 590–580 BCE with the Perseus catalogue’s c. 610–600 BCE. Ridgway’s note 4 gives the museum remeasurement to the crown, 1.946 metres, and explains the older 1.843 to the hairline. Checked paint, material and the qualified Attic provenance. Matched the stance and hair in the museum’s CC0 photograph of 32.11.1. No findspot pin. The generated history repeated the carving estimates. Replaced it with a cited table distinguishing those dates from the 1932 acquisition through the Fletcher Fund, checked against both catalogues.",
     "issues": [],
     "history": [
       {
@@ -24191,6 +24191,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Read Met 32.11.1 and the older Perseus description separately. Kept their combined range on art-084 and the term. Used the museum photograph. Attica is a reported provenance and the forgery review was inaccessible.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-31",
+        "digest": "d0c40a21df086cea1365",
+        "cardDigest": "6ce728739266cac381b1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Compared the Met’s c. 590–580 BCE with the Perseus catalogue’s c. 610–600 BCE. Ridgway’s note 4 gives the museum remeasurement to the crown, 1.946 metres, and explains the older 1.843 to the hairline. Checked paint, material and the qualified Attic provenance. Matched the stance and hair in the museum’s CC0 photograph of 32.11.1. No findspot pin.",
         "issues": []
       }
     ]
@@ -24300,10 +24325,10 @@
     ]
   },
   "Nile_boat": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3458852d0c2fa91046c1",
-    "cardDigest": "f0afb756dfa1819999ff",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "f12067450fd4abc24956",
+    "cardDigest": "4fcc775c83ecfbb8d626",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -24312,24 +24337,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Histories 2.96 with Leonard on the baris. Vinson did not load. Kept eg-856’s Cleveland tomb model as an example of a boat, distinct from Ship 17. No article for the whole class or river window.",
+    "notes": "Read Herodotus 2.96 in the Godley translation in Folio and Macaulay’s translation. Compared Leonard on the staggered acacia planks and rudder with Solly on Ship 17’s reinforcing frames. Checked Mark on the painted sailboat, Darnell on cataracts and the two museum records independently. A date for that pot, a model or the baris would misdate the whole class. Matched the steering oar, mast and figures in Cleveland’s CC0 photograph of 1914.604. Preserved the manual no-article decision. No fixed site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3458852d0c2fa91046c1",
+        "cardDigest": "f0afb756dfa1819999ff",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Histories 2.96 with Leonard on the baris. Vinson did not load. Kept eg-856’s Cleveland tomb model as an example of a boat, distinct from Ship 17. No article for the whole class or river window.",
+        "issues": []
+      }
+    ]
   },
   "Northern_Black_Polished_Ware": {
     "reviewedOn": "2026-12-26",
@@ -24382,10 +24427,10 @@
     "issues": []
   },
   "Nucleic_acid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f7fcd84d064b075409ef",
-    "cardDigest": "2ee63c959fd8870f39c1",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "cd0a085c8b2731a4d314",
+    "cardDigest": "7b5adcf58fb4390bb38b",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -24394,24 +24439,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The Cooper link returned a check page. Compared OpenStax and NHGRI with bio-070 and the nucleotide entry. Corrected the diagram credit and avoided making a single strand universal for RNA.",
+    "notes": "Compared the NIH references with the textbooks on genetic information, sugar and phosphate links, the double helix, folded RNA and the roles of the three RNAs in translation. Checked the English image and credited Sponk and the individual contributors to the drawings. The single strand is an example of RNA. Kept the article, plural alias and separate Nucleotide entry. No intrinsic date or location.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f7fcd84d064b075409ef",
+        "cardDigest": "2ee63c959fd8870f39c1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Cooper link returned a check page. Compared OpenStax and NHGRI with bio-070 and the nucleotide entry. Corrected the diagram credit and avoided making a single strand universal for RNA.",
+        "issues": []
+      }
+    ]
   },
   "Nucleoid": {
     "reviewedOn": "2026-12-26",
@@ -24464,36 +24529,56 @@
     "issues": []
   },
   "Nucleotide": {
-    "reviewedOn": "2026-12-26",
-    "digest": "cb2af085dda264c7e63d",
-    "cardDigest": "5f58dd40fcd95730c3be",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "150c33a49bf11a872139",
+    "cardDigest": "0afcea0b1c13f474ebdd",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Replaced the inaccessible chapter and specialist paper with the textbook and genomic glossary. Checked bio-071 against Nucleic acid. Identified Smokefoot and explained why the phosphate in cyclic AMP forms a ring.",
+    "notes": "Checked the nucleoside distinction, ring structures, the missing oxygen in deoxyribose and the roles of ATP and cyclic AMP against OpenStax, the genomic glossary, Britannica and ChEBI 17489. Confirmed the single phosphate links positions 3′ and 5′ in Smokefoot’s public domain formula and identified the negative charge. Compared both paired biology cards and suppressed the spinal column link on the DNA backbone in bio-071. No heading or card date, no fixed site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "cb2af085dda264c7e63d",
+        "cardDigest": "5f58dd40fcd95730c3be",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Replaced the inaccessible chapter and specialist paper with the textbook and genomic glossary. Checked bio-071 against Nucleic acid. Identified Smokefoot and explained why the phosphate in cyclic AMP forms a ring.",
+        "issues": []
+      }
+    ]
   },
   "Olympus_Mons": {
     "reviewedOn": "2026-12-26",
