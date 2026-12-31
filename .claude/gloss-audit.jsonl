@@ -15812,7 +15812,7 @@
 ["Slave_rebellion","event","event-003","817e910974391c5921bf",101,3,5,"I---A",["wh-733"],["checkURL","checkDate"]]
 ["Slave_rebellion_and_resistance_in_the_United_States","event","event-032","9b719d7fc5ae2d108eb2",107,3,4,"----A",["us-494"],["checkDate"]]
 ["Slave_schedule","text","text-020","457b633dedc2baa86315",96,3,3,"---DA",["us-469"],["short","noWiki","checkWiki"]]
-["Slave_trade_in_Kievan_Rus'","institution","institution-031","2227c41204d2d396c67d",110,3,3,"---DA",["ru-068"],["checkWiki"]]
+["Slave_trade_in_Kievan_Rus'","institution","institution-031","c5bba833519763278b9c",110,3,3,"---DA",["ru-068"],["noWiki"]]
 ["Slave_trade_in_the_United_States","practice","practice-012","7fff9babcff0e5898bda",101,3,4,"---DA",["us-453"],[]]
 ["Slavery","institution","institution-025","6e34207c72adbd46e785",107,3,4,"----A",["gr-511","eg-831"],["cardKind"]]
 ["Slavery_during_the_American_Civil_War","era","era-008","fba1dc34829a0c9140fc",105,3,5,"---DA",["us-601"],["cardDate"]]
