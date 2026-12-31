@@ -186,6 +186,14 @@ const probe = `
         if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
       }
       const rows = id => derivativeRows(CARD_BY_ID[id]);
+      // A fact and its date can produce two prompts from the same source row.
+      for (let n = 701; n <= 800; n++) {
+        const id = "astro-" + n;
+        const covered = new Set(rows(id).map(r => r.citeIndex));
+        for (let i = 0; i < 4; i++) {
+          if (!covered.has(i)) throw Error(id + " missing a derivative for data row " + (i + 1));
+        }
+      }
       for (const id of ["ww2-033", "wh-907", "us-793"]) {
         for (const [level, clue] of [["381.17", "high before"], ["41.22", "low after"]]) {
           const row = rows(id).find(r => r.kind === "detail" && r.answer.includes(level));
@@ -363,6 +371,9 @@ const probe = `
       assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
       assert.equal(questionsFor("astro-475").length, 1, "CP 1919 is a pulsar designation");
       assert.match(questionsFor("astro-475")[0], /PSR B1919\+21.*_____.*pulses/);
+      const radiation = questionsFor("astro-797");
+      assert.match(radiation[0], /Josef Stefan.*_____.*experimental measurements/);
+      assert.match(radiation[1], /Ludwig Boltzmann.*_____.*thermodynamics/);
     }
     assert.match(questionsFor("wh-353")[3], /who died on _____/);
     assert.match(questionsFor("jp-001")[0], /at least _____,/);

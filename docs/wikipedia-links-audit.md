@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11920 | the title is the article |
-| `redirect-variant` | 648 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11976 | the title is the article |
+| `redirect-variant` | 650 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 117 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 1153 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 316 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 321 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
-| `none` | 1771 | nothing matched; no link |
+| `none` | 1808 | nothing matched; no link |
 
-**13864 of 16087 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13922 of 16187 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1485,7 +1485,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (316)
+## Section redirects — no dedicated page (321)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1549,6 +1549,11 @@ Wikipedia treats these as part of another article. No link.
 - `astro-689` **Hubble tension** — `Hubble tension` only redirects into `Hubble's law#Hubble tension`
 - `astro-697` **spatial curvature** — `Spatial curvature` only redirects into `Friedmann–Lemaître–Robertson–Walker metric#Curvature`
 - `astro-698` **flat universe** — `Flat universe` only redirects into `Shape of the universe#Flat universe`
+- `astro-708` **radiation era** — `Radiation era` only redirects into `Scale factor (cosmology)#Radiation-dominated era`
+- `astro-709` **Planck epoch** — `Planck epoch` only redirects into `Chronology of the universe#Planck epoch`
+- `astro-765` **stelliferous era** — `Stelliferous era` only redirects into `Future of an expanding universe#The Stelliferous Era`
+- `astro-773` **monopole problem** — `Monopole problem` only redirects into `Cosmic inflation#Magnetic-monopole problem`
+- `astro-786` **S8 tension** — `S8 tension` only redirects into `Lambda-CDM model#S8 tension`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1806,7 +1811,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1771)
+## No article found (1808)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1976,6 +1981,43 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-680` **future of galaxies** — search suggests `Galaxy`, `Galaxy filament`, `Astronomy`, `Antennae Galaxies`, `Milky Way`
 - `astro-687` **Hubble constant**
 - `astro-695` **lookback time**
+- `astro-701` **cosmological parameters** — search suggests `Lambda-CDM model`, `Age of the universe`, `Observable universe`, `Physical cosmology`, `Cosmological constant problem`
+- `astro-704` **supernova standardisation** — search suggests `Cassiopeia (constellation)`, `Large Magellanic Cloud`, `Coma Berenices`, `Brian Schmidt`, `Antares`
+- `astro-705` **distance ladder calibration** — search suggests `Pleiades`, `Cosmic distance ladder`, `Parallax in astronomy`, `Astronomy`, `Length measurement`
+- `astro-711` **inflationary stretching** — search suggests `Cosmic inflation`, `Chronology of the universe`, `Big Bang`, `Cosmic microwave background`, `Fred Hoyle`
+- `astro-712` **primordial power spectrum** — search suggests `Cosmic microwave background`, `Matter power spectrum`, `Primordial fluctuations`, `Primordial black hole`, `Lambda-CDM model`
+- `astro-717` **primordial abundances** — search suggests `Big Bang nucleosynthesis`, `Primordial black hole`, `Abundance of the chemical elements`, `Cosmological lithium problem`, `Void (astronomy)`
+- `astro-719` **surface of last scattering**
+- `astro-721` **relic radiation prediction** — search suggests `Cosmic microwave background`, `Cosmic neutrino background`, `Gravitational wave`, `Redshift`, `Supermassive black hole`
+- `astro-722` **Far Infrared Absolute Spectrophotometer** — search suggests `Spectrophotometry`, `Cosmic Background Explorer`, `Photometry (astronomy)`, `Optical spectrometer`, `List of astronomy acronyms`
+- `astro-723` **microwave background anisotropy** — search suggests `Cosmic background radiation`, `Cosmic microwave background`, `Wilkinson Microwave Anisotropy Probe`, `Discovery of cosmic microwave background radiation`, `Cosmic Background Explorer`
+- `astro-724` **acoustic peaks** — search suggests `Cosmic microwave background`, `Daniel Eisenstein`, `Baryon acoustic oscillations`, `Sound`, `Amplitude`
+- `astro-725` **microwave background satellites** — search suggests `Submillimeter Wave Astronomy Satellite`, `Discovery of cosmic microwave background radiation`, `Cosmic background radiation`, `Cosmic Background Explorer`, `Cosmic microwave background`
+- `astro-726` **microwave background polarisation** — search suggests `Cosmic microwave background`, `List of astronomy acronyms`, `Polarization (waves)`, `List of cosmic microwave background experiments`, `Astrophysical maser`
+- `astro-727` **cosmic dark ages** — search suggests `Cosmic ray astronomy`, `Age of the universe`, `Dark energy`, `Chronology of the universe`, `Cosmic microwave background`
+- `astro-728` **cosmic dawn** — search suggests `Niels Bohr Institute`, `Cosmic dust`, `List of unsolved problems in astronomy`, `X-ray astronomy`, `Astronomer`
+- `astro-729` **21 cm cosmology** — search suggests `Hydrogen line`, `Astronomy`, `Cosmic microwave background`, `Physical cosmology`, `History of astronomy`
+- `astro-732` **flat rotation curve** — search suggests `Galaxy rotation curve`, `Modern flat Earth beliefs`, `Phase curve (astronomy)`, `Glossary of astronomy`, `Flat Earth`
+- `astro-733` **cluster mass discrepancy** — search suggests `List of unsolved problems in astronomy`, `Milky Way`, `Bullet Cluster`, `Sigma Orionis`, `Sun`
+- `astro-735` **third acoustic peak** — search suggests `Cosmic microwave background`, `CoRoT`, `Dark Energy Spectroscopic Instrument`, `Nancy Grace Roman Space Telescope`, `Dark matter`
+- `astro-736` **dark matter fraction** — search suggests `Dark matter`, `Dark energy`, `Lambda-CDM model`, `Void (astronomy)`, `Cold dark matter`
+- `astro-738` **dark matter halo assembly** — search suggests `Dark matter`, `Vera Rubin`, `Milky Way`, `Glossary of astronomy`, `List of astronomy acronyms`
+- `astro-746` **collider searches for dark matter** — search suggests `Dark matter`, `Indirect detection of dark matter`, `Physics`, `CERN Axion Solar Telescope`, `Big Bang`
+- `astro-748` **mass–gas separation** — search suggests `Glossary of astronomy`, `Star`, `Outline of astrophysics`, `WISPIT 2`, `X-ray astronomy`
+- `astro-749` **non-baryonic dark matter** — search suggests `Dark matter`, `Baryonic dark matter`, `Cold dark matter`, `Dark matter halo`, `Dark energy`
+- `astro-750` **electromagnetic invisibility of dark matter** — search suggests `Dark matter`, `Electromagnetic radiation`, `Milky Way`, `Physics`, `Gravity`
+- `astro-753` **supernova Hubble diagram** — search suggests `Hertzsprung–Russell diagram`, `Type Ia supernova`, `Outline of astronomy`, `Hubble's law`, `Supernova`
+- `astro-758` **dark energy constraints** — search suggests `Dark matter`, `Dark energy`, `Dark Energy Survey`, `Dark fluid`, `Baryon acoustic oscillations`
+- `astro-759` **geometrical degeneracy** — search suggests `Void (astronomy)`, `Stellar evolution`, `Black hole`, `Cosmic distance ladder`, `Chirp mass`
+- `astro-760` **cosmic energy budget** — search suggests `Nancy Grace Roman Space Telescope`, `Cosmic Vision`, `Compton Gamma Ray Observatory`, `Spherical Earth`, `European Space Agency Science Programme`
+- `astro-766` **galactic evaporation** — search suggests `List of unsolved problems in astronomy`, `Astronomical radio source`, `Open cluster`, `Supermassive black hole`, `Stellar kinematics`
+- `astro-768` **cosmological event horizon** — search suggests `Cosmological horizon`, `Event horizon`, `Glossary of astronomy`, `Observable universe`, `Cosmic inflation`
+- `astro-769` **cosmic isolation** — search suggests `Cosmic Background Explorer`, `Archaeoastronomy`, `George Darwin Lectureship`, `Frank Drake`, `Star formation`
+- `astro-770` **future evolution of dark energy** — search suggests `Dark energy`, `Void (astronomy)`, `Astronomy`, `Dark matter`, `Chronology of the universe`
+- `astro-784` **microwave background anomalies** — search suggests `Cosmic microwave background`, `Void (astronomy)`, `CMB cold spot`, `Wilkinson Microwave Anisotropy Probe`, `Chronology of the universe`
+- `astro-787` **growth rate of structure** — search suggests `Void (astronomy)`, `Meter-size barrier`, `Outline of astrophysics`, `Sun`, `List of unsolved problems in astronomy`
+- `astro-789` **historical inference in cosmology** — search suggests `Inhomogeneous cosmology`, `Universe`, `Copernican principle`, `Dark matter`, `Kalam cosmological argument`
+- `astro-790` **multi-probe cosmology** — search suggests `Outline of astronomy`, `Wilkinson Microwave Anisotropy Probe`, `Lambda-CDM model`, `Astronomy`, `Physical cosmology`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
