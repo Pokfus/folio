@@ -3961,7 +3961,8 @@
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
-    Pensive_Bodhisattva: ["Somatosensory_system"],
+    Pensive_Bodhisattva: ["Somatosensory_system", "Leaf"], // “Leaves” is a verb here.
+    Peroxisome: ["Hydrogen"], // Only the compound hydrogen peroxide here.
     Mask_of_Tutankhamun: ["White_movement"],
     Mask_of_Sargon: ["Akkadian_language"],
     "art-052": ["Akkadian_language"], // The king.

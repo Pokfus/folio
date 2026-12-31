@@ -974,7 +974,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Bessus: Reigned | 330 – 329 BCE, as Artaxerxes V | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
 | Bessus: Captured | 329 BCE, given up by his own allies | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
 | Bessus: Death | 329 or 328 BCE, executed | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
-| Persian dress: Alexander | Wore parts of it from 330 BCE | Herodotus, Histories 7.61, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-729`) |
+| Persian dress: Alexander | Began wearing parts of it in 330 BCE, early autumn in the chronology of Plutarch’s edition | Plutarch, [Alexander 45 and note 1](https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Alex.%2045), trans. Perrin. Compare Diodorus 17.77.5 and Olbrycht on the diadem (`gr-729`). |
 | proskynesis: Alexander’s try | 327 BCE, now doubted by some | Herodotus, Histories 1.134 and 7.136, trans. A. D. Godley, Loeb Classical Library… (`gr-730`) |
 | Philotas: Death | Autumn 330 BCE, by javelins or by stoning | Joan Hill, “Ancient and Modern Treatment of Alexander the Great” (Master’s thesis,… (`gr-731`) |
 | murder of Parmenion: Date | Autumn 330 BCE | Arrian, The Anabasis of Alexander 3.26 and 6.27, trans. E. J. Chinnock (London:… (`gr-732`) |

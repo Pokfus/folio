@@ -28158,7 +28158,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Charles_the_Fat": "839 – 13 January 888 CE",
 "Count_of_Flanders": "Baldwin I from 862 CE",
 "Louis_V": "967 – May 987 CE",
-"Name_of_France": "Western kingdom from 843 CE"
+"Name_of_France": "Western kingdom from 843 CE",
+"Pensive_Bodhisattva": "Korean examples c. 550–650 CE",
+"Persian_dress": "Achaemenid period, 550–330 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

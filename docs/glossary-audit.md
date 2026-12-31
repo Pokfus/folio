@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2515 · ongoing.** 19,052 terms, 675 complete, 376 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2516 · ongoing.** 19,052 terms, 678 complete, 373 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
 
@@ -146,7 +146,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Pensive Bodhisattva, Peroxisome and Persian dress. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-013 at Peter the Great Interrogating the Tsarevich Alexei Petrovich at Peterhof, Phospholipid and Phytosterol. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1558,3 +1558,7 @@ Of 18,982 entries, 675 are complete, 376 in research, 194 blocked and 17,737 scr
 **31 December 2026 · 1.2515 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · France.** Integrated main `fccc19deb` (#1322) with 70 new and 30 existing terms. Matched 16,187 existing and 100 incoming cards, Wikipedia decisions and 19,052 glossary entries to their parents. All 1,245 reviews retained. The France histories append the full old records for Lascaux (complete), Chauvet Cave (blocked) and Le Moustier (research). Both parent and merged trees needed the portrait index refreshed for fr-030, taking the pool to 515. There are 14,001 linked cards.
 
 Checked 100 affected popups with 91 dates and 684 markers per width, 400 rendered rows and 466 derivative questions. France uses inference alongside explicit citations. Compared answer markers to the reader’s resolved rows and each explicit override. All 26,596 History and Science date questions passed with study and phone checks. Inferred gaps on unchanged main and here were 2,446 and 2,408 against 1,553, or 1,903 and 1,864 with explicit citations. The 39 false undatable flags remain. Zero independent drift in 498 batches, with 675 complete, 376 in research, 194 blocked and 17,807 screened only. Next is Pensive Bodhisattva.
+
+**31 December 2026 · 1.2516 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-012 reassessments finished.** All 39 previously reviewed entries in object-012 have regained approval. Comet tail stays screened. Qualified the Korean interval for the Pensive Bodhisattva and added the museum image to ko-203. Kept the organelle undated on Peroxisome, explained catalase and updated bio-125. Distinguished the Achaemenid period from Alexander’s adoption of court dress in 330 BCE. Checked 15 open glossary references and five paired rows by both citation paths, with six derivative questions at each width.
+
+Of 19,052 entries, 678 are complete, 373 in research, 194 blocked and 17,807 screened only. Objects have 561 complete, 257 in research and 208 screened only. Restored 398 approvals with 499 reassessments left, including 126 blocked. Next in object-013 (10 complete, 29 in research and 1 screened only) are Peter the Great Interrogating the Tsarevich Alexei Petrovich at Peterhof, Phospholipid and Phytosterol.
