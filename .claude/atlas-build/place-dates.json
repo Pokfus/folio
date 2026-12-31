@@ -112,7 +112,7 @@
   "Q26237": {"name":"Hawara","id":"pl:q26237","pleiades":[-330,"736918"],"guard":["eg-196",-1831]},
   "Q29888": {"name":"Aswan","id":"city:1159149859","pleiades":[-6000,"786123"],"use":"pleiades","from":-6000},
   "Q31487": {"name":"Kraków","id":"city:1159149709","P1249":966,"guard":["ww2-152",172]},
-  "Q34600": {"name":"Kyoto","id":"city:1159149967","card":[794,"jp-112","Founding"]},
+  "Q34600": {"name":"Kyoto","id":"city:1159149967","card":[794,"jp-112","Founded"]},
   "Q35484": {"name":"Medina","id":"city:1159149443","pleiades":[-1200,"814688"]},
   "Q36036": {"name":"Lviv","id":"city:1159149323","P1249":1256},
   "Q38283": {"name":"Yokohama","id":"city:1159147167","P1249":1442,"use":"P1249","from":1442},
