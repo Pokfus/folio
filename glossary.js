@@ -25632,9 +25632,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Skandagupta": "r. c. 455–467 CE",
 "John_Rawls": "1921–2002",
 "Thomas_Hobbes": "1588–1679",
-"Shore_Temple": "c. 700–720",
-"Pancha_Rathas": "c. 630–668",
-"Pallava–Chalukya_wars": "c. 620–753",
+"Shore_Temple": "c. 700 – 728 CE",
+"Pancha_Rathas": "c. 630 – 668 CE",
+"Pallava–Chalukya_wars": "c. 618 – 753 CE",
 "Tamil_bhakti": "c. 600–850",
 "Alvars": "c. 500–850",
 "Nayanars": "c. 550–850",
@@ -28267,7 +28267,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Basava": "12th century CE",
 "Lingayatism": "c. 12th century CE – present",
 "Motupalli": "13th – 14th century CE",
-"Shravanabelagola": "c. 600 CE – present"
+"Shravanabelagola": "c. 600 CE – present",
+"Kanchipuram": "Pallava capital c. 4th – late 9th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37146,7 +37147,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Velites": ["velites"],
 "Vertebra": ["vertebrae"],
 "Vertebral_lamina": ["laminae","vertebral laminae"],
-"Shore_Temple": ["Shore temple"],
+"Shore_Temple": ["Shore Temple","Shore temple"],
 "Kanchipuram": ["Kanchi","Conjeeveram","Kancheepuram"],
 "Pancha_Rathas": ["Five Rathas","Pandava Rathas","Pancha Pandava Rathas"],
 "Pallava–Chalukya_wars": ["Pallava-Chalukya wars","Chalukya–Pallava wars","Chalukya-Pallava wars"],
@@ -55407,7 +55408,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Vertebral_lamina": ["concept","anatomy","science","biology","dinosaurs"],
 "Shore_Temple": ["building","architecture","religion","pallavas","india"],
 "Kanchipuram": ["city","history","religion","tamil nadu","india"],
-"Pancha_Rathas": ["building","architecture","art","pallavas","india"],
+"Pancha_Rathas": ["building","architecture","religion","pallavas","india"],
 "Pallava–Chalukya_wars": ["war","warfare","history","pallavas","chalukyas","india"],
 "Pandya_dynasty": ["dynasty","history","politics","pandyas","india"],
 "Madurai": ["city","history","religion","tamil nadu","india"],
