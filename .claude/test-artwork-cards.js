@@ -117,9 +117,7 @@ const server = http.createServer((req, res) => {
     const lab = (r) => String((r || [])[0] || "").trim();
     ok(c.id + ": …carries an artist row the format can read",
        facts.some((r) => ARTIST_RX.test(lab(r))), facts.map(lab));
-    /* SHOWN, NOT ASKED: the row is still required, because it is what states on the answer side where
-       the work is now. `cardFactsHTML` prints it; only `ART_FIELDS` stopped asking for it. */
-    ok(c.id + ": …and a location row for the answer side to state", facts.some((r) => PLACE_RX.test(lab(r))), facts.map(lab));
+    ok(c.id + ": …and a location for a derivative question", facts.some((r) => PLACE_RX.test(lab(r))), facts.map(lab));
     ok(c.id + ": …and no Date row, the date line being the date", !facts.some((r) => /^date$/i.test(lab(r))));
     ok(c.id + ": …and a date line with a labelled row",
        /<span class="dt-k">[^<]+<\/span><span class="dt-v">[^<]+<\/span>/.test(String(c.answerDate || "")));
@@ -142,7 +140,7 @@ const server = http.createServer((req, res) => {
   const fieldKeys = (appSrc.match(/const ART_FIELDS = \[([\s\S]*?)\];/) || [, ""])[1].match(/k: "(\w+)"/g) || [];
   ok("ART_FIELDS asks three things and not four",
      fieldKeys.join(",") === 'k: "title",k: "artist",k: "date"', fieldKeys);
-  ok("…and `location` is still derived, for the grid's sake", /location: pick\(ART_PLACE_LABELS\)/.test(slice("cardArtAnswers")));
+  ok("…and `location` is still derived, for derivative questions", /location: pick\(ART_PLACE_LABELS\)/.test(slice("cardArtAnswers")));
   ok("…each marked by its own kind of comparison", /function artMatch\(kind, typed, answer\)/.test(src) && /kind === "date"/.test(slice("artMatch")));
   ok("…and the reveal replaces the fields rather than disabling them", /input\.replaceWith\(out\)/.test(slice("gradeArtFields")));
   /* THE FRONT IS BARE, AS A STRING. cardArtHTML must emit the src and the alt and nothing else — the
@@ -280,16 +278,10 @@ const server = http.createServer((req, res) => {
     return { revealed: fig.classList.contains("revealed"), cap: (fig.querySelector(".art-cap") || {}).textContent || "",
              role: fig.getAttribute("role"), src: fig.getAttribute("data-img-src") || "",
              sameSrc: [...document.querySelectorAll(".study-card img")].filter((i) => i.getAttribute("src") === fig.querySelector("img").getAttribute("src")).length,
-             facts: [...document.querySelectorAll(".study-card .card-facts .cf-tile")].map((t) =>
-               ({ k: (t.querySelector(".cf-k") || {}).textContent || "", v: (t.querySelector(".cf-v") || {}).textContent || "" })),
+             data: !!document.querySelector(".study-card .card-facts, .study-card .answer .dt"),
              slot: document.querySelectorAll(".study-card .card-imgslot").length };
   });
-  /* THE OTHER HALF OF THE REQUEST: "ensure it's mentioned on the answer side". It is not asked for any
-     more, so the ONE thing that now carries it to the reader is the figures grid — and a grid that
-     stopped drawing it would look exactly like a card that never had a location. */
-  const place = (card.facts || []).find((r) => PLACE_RX.test(String(r[0] || "").trim())) || [];
-  ok("the answer side still states where the work is now",
-     back.facts.some((t) => PLACE_RX.test(t.k) && t.v === String(place[1] || "~")), back.facts);
+  ok("the artwork answer has no separate data section", !back.data);
   ok("the picture is credited once the answer is out", back.revealed && back.cap.indexOf(String(card.image.credit).slice(0, 12)) >= 0, back.cap.slice(0, 80));
   ok("…and can now be enlarged", back.role === "button" && back.src === card.image.src);
   /* buildBack draws the background picture slot for every other surface; the study page drops that copy

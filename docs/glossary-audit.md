@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2498 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2499 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1466,3 +1466,5 @@ Of 18,805 entries, 642 are complete, 409 in research, 194 blocked and 17,560 scr
 Four definitions cite 19 open references. Verified both paired cards and the eight data rows in the reader and by inference. Across the five groups from Mars through Mummy mask, 20 definitions and 18 cards have been reassessed. Inferred gaps stand at 2,375 and reader gaps at 1,868.
 
 Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 screened only. Objects have 529 complete, 289 in research and 208 screened only. Restored 366 approvals with 531 reassessments left, including 126 blocked. Next in object-012 (7 complete, 32 in research and 1 screened only) are Mustard gas, Mōko Shūrai Ekotoba and Nanhai One.
+
+**31 December 2026 · 1.2499 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Derivative questions.** Integrated #1315 at `96fed4e64`. Keep authoring the full date and detail rows and their explicit citations. The new reader asks about their contents individually. Check the citation numbers on the corresponding derivative answers as well as running the inference audit. The 39 reviewed entries of object-011 are complete. Comet nucleus remains screened only. Resume object-012 at Mustard gas, followed by Mōko Shūrai Ekotoba and Nanhai One.

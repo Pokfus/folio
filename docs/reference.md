@@ -5557,14 +5557,16 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   and needs nothing written down per card. Note also that `buildGlossIndex` **skips any surface under three
   characters**, so the paired glossary term `pH` can never auto-link on its bare name and carries the alias
   `pH scale` to be reachable at all — ask that of any two-letter answer term.
-- **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
-  numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
-  flag, Chinese name; `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
-  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the data section's panel behind a hairline. The data section
-  NEVER names the kind or counts the sources (2026-12-14, on request): a card with no date line is NOT a ledger — no
-  panel, its term takes the box and `.ans-kind` still stands top right. Nor is a card with a figures grid (`cardFactsHTML`,
-  map and artwork cards — the grid already owns the right; no `.ans-kind` there). Below 640px the panel stacks under the term. The literal
-  `'<div class="av-row">' + dateLineCitedHTML(c)` must stay in `buildBack` (`test-date-cites.js` greps it).
+- **Derivative questions and the answer box** (2026-12-31). `buildBack` shows the answer, its
+  name or flag where applicable, and the original notes, background and sources. The data rows
+  (`answerDate`) and figure boxes (`facts`) stay in the catalogue for editing and practice.
+  `derivativeRows` gives each populated value a question, including continuation lines and details
+  such as the place alongside a date. History and Science keep their original date IDs first.
+  Flag cards use the design description and flag events only. Language decks have no derivatives.
+  After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
+  Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
+  profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after
+  changes to fields, prompts, inheritance, the queue or the reveal.
 - **Source footnotes** — the `SOURCE FOOTNOTES` block in app.js, just above `buildBack`. Four surfaces say
   things about the past — a card's background, a glossary description, an artefact's plate and an Atlas place
   panel — and each names the scholarship behind them: a **`sources` list of Chicago note-form citations**
@@ -5954,15 +5956,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   ownership/location in the answer box"*). A **built-in format like the map card and for the map card's
   own reason** — a community card type is templates plus scoped CSS and cannot run code, and this needs a
   picture promoted to the front, its metadata withheld, and typed answers graded separately.
-  · **WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED** (Sep 2026, on request: *"remove the 'where is it
-    now' from the question but ensure it's mentioned on the answer side"*). It was the fourth field and
-    is now none of them: `location` is still derived by `cardArtAnswers`, still REQUIRED of every card by
-    `add-card.js`, and still printed on the answer side by `cardFactsHTML` — which reads `facts`
-    directly, so the row the reader sees is the row the label table is matching. **What changed is one
-    entry in `ART_FIELDS` and nothing else**, so asking for it again is one line back. Both halves fail
-    silently and in opposite directions — a fourth input returning is a question the format no longer
-    asks, and a grid that stops drawing the row is a fact the reader simply never gets — so
-    `test-artwork-cards.js` asserts both.
+  · **Location** is a derivative question. The artwork prompt has three inputs for title, artist and date.
+    `cardArtAnswers` still reads the required location from `facts`. See `test-artwork-cards.js`.
   · **THE FRONT DRAWS NO PROSE AT ALL.** `question` is stored `""` and `questions` is `[]`;
     `cardFrontHTML` returns the picture and the fields and never `q`; `add-card.js` REFUSES an
     artwork card that stores anything else, and `check-questions.js` skips the format outright. A
@@ -9777,13 +9772,10 @@ Background already linked is linked again in its row (wh-004's hominins); `test-
 
 ### Date line citations (2026-12-03)
 
-On request ("ensure the dating sections on all cards have source citation"), every row of a card's date line closes
-with footnote markers into the card's own source list. **The markers are derived at render time and never stored in
-`answerDate`**: `dateLineCites` (the `DATE LINE CITATIONS` block above `buildBack` in app.js) reads the background,
-whose sentences already carry their markers, and `dateLineCitedHTML` puts them inside each row's `.dt-v` on the card
-back only, where `wireFootnotes` numbers them like any other marker. Stored markers would print as bare numbers on
-every other surface that shows the date line (Timeline, the place panel, the editor, exports) and would break the
-parsers of the field (`dateLineRows`, `cardYears`). Three tiers, strictest first: the background sentence sharing the
+A derivative answer can link to the sources for its data row. `dateLineCites` reads the background,
+`dateLineRowCites` applies any editor overrides, and `derivativeCitesHTML` emits the markers for the
+tested row only. `wireFootnotes` numbers them. Keep these markers out of `answerDate` so its
+parsers, including `dateLineRows` and `cardYears`, can still read the field. Three tiers, strictest first: the background sentence sharing the
 most of the row's years (a tie goes to the one naming more of the row's words); a source whose TITLE or address
 states every year of the row (a constitution, a charter — never a publication year); and, for a row with no figure
 at all (Result, Location), the sentence naming the row's own words. **A row none of them reaches stays uncited** —
