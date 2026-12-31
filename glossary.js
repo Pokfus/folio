@@ -25612,7 +25612,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Minor_Rock_Edicts": "c. 257 BCE",
 "Major_Rock_Edicts": "c. 257–256 BCE",
 "Mahavira": "c. 599–527 BCE",
-"Hindush": "c. 518–330 BCE",
+"Hindush": "from c. 518 BCE",
 "Kanishka": "c. 127–150 CE",
 "Gautamiputra_Satakarni": "c. 106–130 CE",
 "Chandragupta_I": "reigned c. 319 – 335 CE",
@@ -28195,7 +28195,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Excavations_at_Ur": "Joint expedition 1922 – 1934",
 "Dissolution_of_the_Soviet_Union": "1990–1991",
 "European_Union": "1 November 1993",
-"COVID-19_pandemic": "2019–2023"
+"COVID-19_pandemic": "2019–2023",
+"Ajivika": "c. 600 BCE – after 1300 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
