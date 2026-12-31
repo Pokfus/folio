@@ -2462,9 +2462,13 @@
     "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"],
     "wh-873": ["Apis_(deity)"], "wh-876": ["Tide"], "wh-879": ["Via_Sacra"], "wh-886": ["Georgetown,_Guyana"],
     "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"],
-    "wh-906": ["Montu"], "wh-908": ["Hyakushō_ikki"], "wh-911": ["Mixed_government"], "wh-914": ["Marriage_bar"], "wh-916": ["Eastern_Front_(World_War_I)", "Historiē", "Marco_Polo"],
-    "wh-920": ["Historiē"], "wh-922": ["Historiē", "Tide"], "wh-924": ["Montu"], "wh-925": ["Roman_censor"], "wh-927": ["Jingwei", "Marco_Polo"],
-    "wh-933": ["Tide", "Armour"], "wh-935": ["Tin"],
+    "wh-906": ["Montu", "Root"], "wh-908": ["Hyakushō_ikki"], "wh-911": ["Mixed_government"], "wh-914": ["Marriage_bar"], "wh-916": ["Eastern_Front_(World_War_I)", "Historiē", "Marco_Polo"],
+    "wh-920": ["Historiē"], "wh-922": ["Historiē", "Tide"], "wh-924": ["Montu", "Saving"], "wh-925": ["Roman_censor", "Plant"], "wh-927": ["Jingwei", "Marco_Polo"],
+    "wh-933": ["Tide", "Armour"], "wh-935": ["Tin", "Plant"],
+    "wh-938": ["Eastern_Front_(World_War_I)"], "wh-939": ["Leaf"], "wh-940": ["Roman_censor"], "wh-943": ["State_of_Palestine"], "wh-945": ["Hanseatic_League"],
+    "wh-946": ["The_Holocaust", "Root"], "wh-947": ["Dog", "Fruit"], "wh-951": ["Root"], "wh-952": ["Roman_censor"], "wh-953": ["Fruit"],
+    "wh-954": ["Republic_of_China_(1912–1949)"], "wh-957": ["Leaf"],
+    "wh-902": ["Plant"], "wh-909": ["Plant"], "wh-918": ["Firm_(economics)"], "wh-923": ["Leaf"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
