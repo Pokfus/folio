@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2517 · ongoing.** 19,052 terms, 681 complete, 370 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2518 · ongoing.** 19,125 terms, 681 complete, 370 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
+
+Nine Ancient Mesopotamia cards share an illustration with the glossary. After Commons search limits and a second check of selected subjects, the remaining cards still need a verified image. The illustrated cards are `me-003`, `me-005`, `me-035`, `me-044`, `me-046`, `me-055` and `me-091`–`me-093`.
 
 France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
 
@@ -1566,3 +1570,7 @@ Of 19,052 entries, 678 are complete, 373 in research, 194 blocked and 17,807 scr
 **31 December 2026 · 1.2517 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Ge’s painting, Phospholipid and Phytosterol.** The gallery dates the painting to 1871 and confirms the sale before the first Wanderers exhibition. Alexei returned on 31 January 1718 Old Style, or 11 February Gregorian. Kept both molecular classes undated, explained differences between the two sides of a membrane and distinguished plant sterols from stanols. Checked ten open glossary references, the illustrations and both readers, including the 1871 row and its derivative question.
 
 Of 19,052 entries, 681 are complete, 370 in research, 194 blocked and 17,807 screened only. Objects have 564 complete, 254 in research and 208 screened only. Restored 401 approvals with 496 reassessments left, including 126 blocked. Next in object-013 (13 complete, 26 in research and 1 screened only) are Pillars of Ashoka, Pilum and Pink triangle.
+
+**31 December 2026 · 1.2518 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Ancient Mesopotamia.** Integrated main `ab6a4f163` (#1323). Checked all 16,287 existing and 100 incoming cards and Wikipedia decisions against their parents, all 19,125 entries and 1,245 reviews. Added the previous complete Anatolia and Fertile Crescent records to history alongside main’s new card matches. Preserved both sets of contextual exclusions in the reader. There are 14,060 linked cards and 515 portraits.
+
+Checked all 100 affected popups with 22 dates and 442 markers per width, 400 rows and 400 questions. All 26,696 History and Science date questions passed, including mobile and study. Main’s updated test counts the reader’s resolved citations and checks the stored indexes. Unchanged main has 1,903 gaps and the merged branch 1,863 against the same 1,553 ceiling. Independently counted 2,539 and 2,500 respectively by inference alone. The 93 new inference gaps are covered by explicit references. The 39 false undatable flags remain. Zero drift in 500 batches, with 681 complete, 370 in research, 194 blocked and 17,880 screened only. Next is Pillars of Ashoka.
