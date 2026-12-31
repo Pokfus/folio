@@ -19149,7 +19149,9 @@ window.GLOSSARY = {
 "Great_Buddha_of_Nara": "",
 "Shōsōin_treasures": "",
 "Ennin": "",
-"Engishiki": ""
+"Engishiki": "",
+"Chihalgani": "",
+"Transfer_of_the_capital_to_Daulatabad": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25734,14 +25736,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Razia_Sultan": "1236 – 1240 CE",
 "Balban": "1266 – 1287 CE",
 "Khalji_dynasty": "1290–1320",
-"Alauddin_Khalji": "c. 1266–1316",
-"Market_reforms_of_Alauddin_Khalji": "c. 1303–1316",
+"Alauddin_Khalji": "reigned 1296 – 1316",
+"Market_reforms_of_Alauddin_Khalji": "until 1316",
 "Revenue_reforms_of_Alauddin_Khalji": "c. 1300–1316",
 "Alauddin_Khalji's_conquest_of_Gujarat": "1299",
 "Siege_of_Chittorgarh_(1303)": "1303",
-"Malik_Kafur's_invasion_of_the_Pandya_kingdom": "1310–1311",
-"Tughlaq_dynasty": "1320–1413",
-"Muhammad_bin_Tughluq": "c. 1290–1351",
+"Malik_Kafur's_invasion_of_the_Pandya_kingdom": "1311",
+"Tughlaq_dynasty": "1320 – 1412",
+"Muhammad_bin_Tughluq": "reigned 1324 or 1325 – 1351",
 "Firuz_Shah_Tughlaq": "c. 1309–1388",
 "Amir_Khusrau": "1253–1325",
 "Nizamuddin_Auliya": "1238–1325",
@@ -28363,7 +28365,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Madhvacharya": "1238 – 1317, or 1199 – 1278",
 "Sri_Vaishnavism": "From the 10th century CE",
 "Srirangam": "Oldest inscriptions late 9th century CE",
-"Pandyan_Civil_War_(1308-1323)": "c. 1310 – c. 1319"
+"Pandyan_Civil_War_(1308-1323)": "c. 1310 – c. 1319",
+"Chihalgani": "13th century CE",
+"Mongol_invasions_of_India": "1241 – 1329 CE",
+"Transfer_of_the_capital_to_Daulatabad": "1327 – c. 1336"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41775,7 +41780,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kana": ["kana","Japanese syllabaries"],
 "Izumi_Shikibu": ["Lady Izumi"],
 "Murasaki_Shikibu": ["Lady Murasaki"],
-"Sabha": ["mahasabha"]
+"Sabha": ["mahasabha"],
+"Chihalgani": ["Chahalgani","Turkan-i Chihalgani","Turkan-e-Chahalgani"],
+"Transfer_of_the_capital_to_Daulatabad": ["Transfer of the capital to Daulatabad"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61302,7 +61309,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Great_Buddha_of_Nara": ["object","history","japan","buddhism","art","sculpture"],
 "Shōsōin_treasures": ["object","history","japan","art","buddhism"],
 "Ennin": ["person","history","japan","heian","buddhism"],
-"Engishiki": ["text","history","japan","heian","law"]
+"Engishiki": ["text","history","japan","heian","law"],
+"Chihalgani": ["institution","slavery","delhi sultanate","india"],
+"Transfer_of_the_capital_to_Daulatabad": ["event","history","delhi sultanate","politics"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -95,6 +95,7 @@ function timelineDifference(c, other) {
 const UNSUPPORTED_DAYS = {
   "cnh-805": { birth: "23 April 1521" },  // Dec 2026: the Dictionary of Ming Biography prints only 1521 (and corrects the death date)
   "cnh-887": { birth: "16 February 538 CE", death: "3 August 597 CE" },  // Dec 2026: only wikis print the days; his biography puts the death in the 11th lunar month
+  "in-309": { death: "13 January 1287" },  // Dec 2026: only wikis print the day; Jackson, The Delhi Sultanate, p. 53 gives 685 AH / 1287
   "jp-065": { birth: "7 February 574 CE" },  // Dec 2026: only wikis print a day, and they disagree on it; the opened sources give 574 at most
   "jp-089": { birth: "22 September 701 CE" }  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
 };
