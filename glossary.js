@@ -25643,10 +25643,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Vijayalaya_Chola": "Reigned c. 850 – 871 CE",
 "Rajaraja_I": "Reigned 985 – c. 1014 CE",
 "Brihadisvara_Temple": "c. 1003 – 1010 CE",
-"Rajendra_I": "971–1044",
-"Chola_Expedition_of_the_Ganges": "c. 1020–1022",
-"Chola_invasion_of_Srivijaya": "c. 1025",
-"Chola_bronzes": "9th–13th centuries CE",
+"Rajendra_I": "Reigned 1014 – 1044 CE",
+"Chola_Expedition_of_the_Ganges": "c. 1022 – 1023 CE",
+"Chola_invasion_of_Srivijaya": "c. 1025 CE",
+"Chola_bronzes": "c. 850 – 1279 CE",
 "Vakataka_dynasty": "c. 250 – 500 CE",
 "Chalukya_dynasty": "543 – c. 757 CE",
 "Pulakeshin_II": "Reigned c. 610 – 642 CE",
@@ -28269,7 +28269,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Motupalli": "13th – 14th century CE",
 "Shravanabelagola": "c. 600 CE – present",
 "Kanchipuram": "Pallava capital c. 4th – late 9th century CE",
-"Pandya_dynasty": "Recorded from the 3rd century BCE to the 17th century CE"
+"Pandya_dynasty": "Recorded from the 3rd century BCE to the 17th century CE",
+"Gangaikonda_Cholapuram": "Founded c. 1020 – 1025 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37163,10 +37164,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rajaraja_I": ["Rajaraja Chola","Rajaraja Chola I","Raja Raja Chola","Arumolivarman"],
 "Brihadisvara_Temple": ["Brihadeeswarar Temple","Brihadeeswara Temple","Rajarajesvara temple","Big Temple","Tanjore temple"],
 "Rajendra_I": ["Rajendra Chola","Rajendra Chola I","Gangaikonda Chola","Rajendra Gangaikonda"],
-"Chola_Expedition_of_the_Ganges": ["Chola expedition to the Ganges","Rajendra Chola's Gangetic campaign","Chola expedition to North India"],
-"Chola_invasion_of_Srivijaya": ["Chola raid on Srivijaya","Chola expedition to Srivijaya","Rajendra Chola's Srivijaya campaign"],
+"Chola_Expedition_of_the_Ganges": ["Chola expedition to the Ganges","Rajendra Chola’s Gangetic campaign","Chola expedition to North India"],
+"Chola_invasion_of_Srivijaya": ["Chola raid on Srivijaya","Chola expedition to Srivijaya","Rajendra Chola’s Srivijaya campaign"],
 "Gangaikonda_Cholapuram": ["Gangaikondacholapuram","Gangaikondapuram","Gangaikondasolapuram"],
-"Chola_bronzes": ["Chola bronze","Chola bronze sculpture"],
+"Chola_bronzes": ["Chola bronze","Chola bronze sculpture","Chola metal images"],
 "Dakshinapatha": ["Dakshinapatha","Dakhinabades","Dachinabades"],
 "Vakataka_dynasty": ["Vakataka dynasty","Vakatakas","Vakataka"],
 "Chalukya_dynasty": ["Chalukya dynasty","Chalukyas","Badami Chalukyas","Chalukyas of Badami"],
