@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T22:02Z",
+ "generated": "2027-01-01T00:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12158,
-  "redirect-broader": 1164,
-  "redirect-variant": 651,
+  "ok": 12164,
+  "redirect-broader": 1162,
+  "redirect-variant": 647,
   "section-redirect": 328,
-  "none": 1909,
+  "none": 1912,
   "disambig-resolved": 118,
-  "disambiguation": 118,
+  "disambiguation": 117,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -97412,11 +97412,12 @@
    "status": "ok"
   },
   "jp-317": {
-   "answer": "jokamachi",
+   "answer": "castle town",
    "title": "Jōkamachi",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Dkamachi",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-318": {
    "answer": "gun'yaku",

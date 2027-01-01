@@ -21859,9 +21859,9 @@
   },
   "Red_seal_ships": {
     "reviewedOn": "2026-12-26",
-    "digest": "3754d8181ea27422ada3",
-    "cardDigest": "782f0c132152c2cf0dc9",
-    "status": "complete",
+    "digest": "f38bda929767fe6eec52",
+    "cardDigest": "ce747c634bf1a860a963",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21880,7 +21880,16 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Boxer’s scan gave no usable passage and Oka failed. Compared Murdoch’s nine permits with Shimada and the Tourism Agency on jp-342’s traders. Removed the unlabelled citation. The image is a scale model, not an original hull.",
-    "issues": []
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
+    "reassessment": {
+      "opened": "2027-01-01",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Resin": {
     "reviewedOn": "2026-12-26",
@@ -25275,8 +25284,8 @@
   },
   "Tōsei_gusoku": {
     "reviewedOn": "2026-12-26",
-    "digest": "d64ce7731535f9462386",
-    "cardDigest": "c10f1d846c35936fea73",
+    "digest": "0663c44f0d7a574d5efa",
+    "cardDigest": "811ba22ce47b083fd0cc",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -25296,13 +25305,14 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked the Tokugawa catalogue and Adams against jp-335. Labelled the later museum suit by century and avoided claiming complete protection against gunfire. The exact article is still absent.",
-    "issues": [],
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -26825,8 +26835,8 @@
   },
   "Yari": {
     "reviewedOn": "2026-12-26",
-    "digest": "2e3164ecb8d22a91432e",
-    "cardDigest": "6c7287f6291c53dd5a2d",
+    "digest": "066a3988ae4f346d2f7a",
+    "cardDigest": "75249e675e019375c150",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -26846,13 +26856,14 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Read the Japanese distinction between tang and socket alongside the translated Minamata muster and jp-319. Replaced an unavailable collection page and selected a photograph showing blade variants.",
-    "issues": [],
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -49264,7 +49275,7 @@
   "Tanegashima": {
     "reviewedOn": "2026-12-27",
     "digest": "b09a96d86d147de2ba37",
-    "cardDigest": "4963c4149e466d63c53a",
+    "cardDigest": "a1098168465fb471934f",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -49285,8 +49296,16 @@
     "related": "ok",
     "notes": "Checked Morisaki for both distances, Iizuka for thin sections, activation analysis and distinct clay sources and JAXA for the launch site. Verified NASA frame and island position. The JTA Gun Manufacturing Around Japan account separates the island and the weapons copied there in the 1540s. Verified both articles and redirected jp-348 to Tanegashima (gun). Checked NASA Johnson Space Center, ISS048-E-67417, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
     "issues": [
-      "Resolve the case-insensitive alias collision with Tanegashima_(gun) across linked decks. Check the Shimabara 1584 label and its source when reviewing the weapon card."
-    ]
+      "Resolve the case-insensitive alias collision with Tanegashima_(gun) across linked decks. Check the Shimabara 1584 label and its source when reviewing the weapon card.",
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
+    "reassessment": {
+      "opened": "2027-01-01",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Tell_el-Farkha": {
     "reviewedOn": "2026-12-27",

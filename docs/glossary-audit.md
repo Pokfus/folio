@@ -1009,3 +1009,7 @@ The combined audit of the fourth hundred India cards rewrote or added the 100 en
 ### Japan `jp-201`–`jp-300` · 31 December 2026
 
 The combined audit of the third hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Mōko Shūrai Ekotoba, Takashima Kōzaki Site and Yongle Tongbao now have the works and dates they lacked, and stay open until their popups are seen again. Wokou, Tōdai-ji and Great Buddha of Nara were corrected with them. The other stale reviews of Japanese entries were already on main.
+
+### Japan `jp-301`–`jp-400` · 1 January 2027
+
+The combined audit of the fourth hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Red seal ships had been signed off earlier and is reopened as `research` until its popup is seen again. Yari, Tanegashima and Tōsei gusoku were already open, and now have the works they lacked. Yi Sun-sin is shared with a Korea card and was rewritten with both in mind. The alias "Ise" was taken off Ise Grand Shrine, because it also names a province, a city and a family. The other stale reviews were already on main.
