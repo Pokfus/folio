@@ -9628,8 +9628,6 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
   background:var(--gt-accent); background-image:none; color:#fff; clip-path:none; filter:none; animation:none;
   font-family:var(--mono); font-size:calc(10px * var(--fs)); font-weight:600; letter-spacing:.1em; text-transform:uppercase; line-height:1;
 }
-.games-sec .game-tile.done .gt-check::after{content:"Played";}
-.games-sec .game-tile.won .gt-seal::after{content:"Perfect";}
 body.night .games-sec .game-tile.done .gt-check, body.night .games-sec .game-tile.won .gt-seal{color:var(--paper);}
 .games-sec .game-tile .gt-check svg, .games-sec .game-tile .gt-seal-face svg{width:12px; height:12px; display:block;}
 .games-sec .game-tile .gt-seal-face{color:inherit; filter:none;}
@@ -9654,7 +9652,6 @@ body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
   position:absolute; width:1px; height:1px; min-width:0; padding:0; border:0; overflow:hidden;
   clip-path:inset(50%); background:none; box-shadow:none;
 }
-.games-sec .game-tile.done .gt-check::after, .games-sec .game-tile.won .gt-seal::after{content:none;}
 .games-sec .game-tile.done .gt-face::after, .games-sec .game-tile.won .gt-face::after{
   display:block; content:""; position:absolute; z-index:0; pointer-events:none;
   left:auto; bottom:auto; right:18px; top:50%; transform:translateY(-50%); width:auto; height:152%; aspect-ratio:1;
@@ -12130,7 +12127,6 @@ body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{
 body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{
   flex-direction:column; align-items:flex-start; flex-wrap:nowrap; gap:4px;
 }
-body[data-theme="spark"] .games-sec .gt-result,
 body[data-theme="spark"] .active-deck .tile-award::after{
   color:var(--award-ink); font:900 max(10px,calc(10px * var(--fs)))/1.1 var(--sans);
   letter-spacing:.09em; text-transform:uppercase;

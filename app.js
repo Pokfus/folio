@@ -37692,7 +37692,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <div class="gt-body">
           ${o.eyebrow ? `<span class="gt-eyebrow">${o.eyebrow}</span>` : ""}
           <span class="gt-title">${o.title}</span>
-          ${o.done ? `<span class="gt-result" aria-hidden="true">${o.won ? "Perfect" : "Played"}</span>` : ""}
           ${o.sub ? `<span class="gt-sub">${o.sub}</span>` : ""}
         </div>
         </span>
