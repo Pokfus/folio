@@ -2956,7 +2956,7 @@
     "in-415": ["Heart"], "in-416": ["Leaf", "Turkey"], "in-418": ["Chōnin"], "in-420": ["Firm_(economics)", "Sayyid_dynasty", "Rama", "Historiē"],
     "in-421": ["Sleep", "Amber"], "in-425": ["Uzbekistan", "Language"], "in-426": ["Intelligence", "Obshchina"], "in-427": ["Obshchina"],
     "in-429": ["Cell_(biology)"], "in-432": ["Thought"], "in-435": ["Muhammad", "Obshchina", "Historiē", "Thought", "Taste"], "in-436": ["Language"],
-    "in-437": ["Historiē"], "in-438": ["Muhammad", "Rama"], "in-439": ["Francis_Xavier"], "in-440": ["Thought"],
+    "in-437": ["Historiē", "Prithviraj_Chauhan"], "in-438": ["Muhammad", "Rama"], "in-439": ["Francis_Xavier"], "in-440": ["Thought"],
     "in-441": ["Prenomen_(Ancient_Egypt)", "Expert"], "in-443": ["Historiē", "Great_power"], "in-444": ["Persuasion", "Murshid_Quli_Khan"],
     "in-445": ["Turkey"], "in-449": ["Thought"], "in-453": ["Taste"], "in-454": ["Muhammad", "Dara_(Gaya)"],
     "in-456": ["Obshchina", "Thought", "Dara_(Gaya)"], "in-457": ["Dara_(Gaya)"], "in-459": ["Dara_(Gaya)"], "in-462": ["Great_power"],
