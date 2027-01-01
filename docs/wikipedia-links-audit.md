@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12158 | the title is the article |
-| `redirect-variant` | 651 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12161 | the title is the article |
+| `redirect-variant` | 648 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1161 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 328 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
-| `none` | 1909 | nothing matched; no link |
+| `section-redirect` | 329 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
+| `none` | 1914 | nothing matched; no link |
 
-**14112 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14109 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1164)
+## Redirected to a differently named article — check each (1161)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -546,9 +546,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
 - `jp-231` **Great Buddha of Kamakura** → [Kōtoku-in](https://en.wikipedia.org/wiki/K%C5%8Dtoku-in) (from `Great Buddha of Kamakura`)
 - `jp-250` **Issan Ichinei** → [Yishan Yining](https://en.wikipedia.org/wiki/Yishan_Yining) (from `Issan Ichinei`)
-- `jp-292` **chanoyu** → [Japanese tea ceremony](https://en.wikipedia.org/wiki/Japanese_tea_ceremony) (from `Chanoyu`)
-- `jp-296` **karesansui** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Karesansui`)
-- `jp-298` **suibokuga** → [Ink wash painting](https://en.wikipedia.org/wiki/Ink_wash_painting) (from `Suibokuga`)
+- `jp-296` **Japanese rock garden** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Japanese rock garden`)
 - `jp-305` **Ise Grand Shrine** → [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine) (from `Ise Grand Shrine`)
 - `jp-341` **Iwami Ginzan** → [Iwami Ginzan Silver Mine](https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine) (from `Iwami Ginzan`)
 - `jp-364` **Twenty-Six Martyrs of Japan** → [26 Martyrs of Japan](https://en.wikipedia.org/wiki/26_Martyrs_of_Japan) (from `Twenty-Six Martyrs of Japan`)
@@ -967,13 +965,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ru-262` **Raskol** → [Schism of the Russian Church](https://en.wikipedia.org/wiki/Schism_of_the_Russian_Church) (from `Raskol`)
 - `ru-272` **Stepan Razin** → [Stenka Razin](https://en.wikipedia.org/wiki/Stenka_Razin) (from `Stepan Razin`)
 - `ru-294` **Pruth River Campaign** → [Russo-Turkish War (1710–1713)](https://en.wikipedia.org/wiki/Russo-Turkish_War_(1710%E2%80%931713)) (from `Pruth River Campaign`)
-- `ru-311` **Tsarevich Alexei** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei`)
+- `ru-311` **Tsarevich Alexei Petrovich** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei Petrovich`)
 - `ru-353` **annexation of the Crimean Khanate** → [1783 Russian annexation of Crimea](https://en.wikipedia.org/wiki/1783_Russian_annexation_of_Crimea) (from `Annexation of the Crimean Khanate`)
 - `ru-354` **New Russia** → [Novorossiya](https://en.wikipedia.org/wiki/Novorossiya) (from `New Russia`)
 - `ru-368` **Charter to the Nobility** → [Charter to the Gentry](https://en.wikipedia.org/wiki/Charter_to_the_Gentry) (from `Charter to the Nobility`)
 - `ru-372` **Russian America** → [Russian colonization of North America](https://en.wikipedia.org/wiki/Russian_colonization_of_North_America) (from `Russian America`)
 - `ru-376` **Freemasonry in Russia** → [History of Freemasonry in Russia](https://en.wikipedia.org/wiki/History_of_Freemasonry_in_Russia) (from `Freemasonry in Russia`)
-- `ru-380` **Mikhailovsky Castle** → [Saint Michael's Castle](https://en.wikipedia.org/wiki/Saint_Michael's_Castle) (from `Mikhailovsky Castle`)
 - `ru-414` **Alexey Arakcheyev** → [Aleksey Arakcheyev](https://en.wikipedia.org/wiki/Aleksey_Arakcheyev) (from `Alexey Arakcheyev`)
 - `ru-422` **Official Nationality** → [Orthodoxy, Autocracy, and Nationality](https://en.wikipedia.org/wiki/Orthodoxy,_Autocracy,_and_Nationality) (from `Official Nationality`)
 - `ru-442` **Great Reforms** → [Government reforms of Alexander II of Russia](https://en.wikipedia.org/wiki/Government_reforms_of_Alexander_II_of_Russia) (from `Great Reforms`)
@@ -1353,7 +1350,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (120)
+## Disambiguation pages that could not be settled (117)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1432,10 +1429,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
-- `jp-216` **soryo** — `Soryo` is a disambiguation page; its links: `Fuyumi Soryo`, `Sōryō, Hiroshima`, `Soryo, Republic of Karelia`
-- `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
-- `jp-288` **Gozan** — `Gozan` is a disambiguation page
 - `jp-413` **han** — `Han` is a disambiguation page; its links: `Hán`, `Hän`, `BYD Han`, `Chen Han`, `Han, Eskişehir`, `Han, Iran`
 - `jp-574` **Imperial Diet** — `Imperial Diet` is a disambiguation page; its links: `Imperial Diet (Austria)`, `Imperial Diet (Holy Roman Empire)`
 - `ko-018` **Jeju** — `Jeju` is a disambiguation page; its links: `Jeju Island`, `Jeju people`, `Jeju City`, `Jeju Province`, `Jeju dog`, `Jeju language`
@@ -1494,7 +1488,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (328)
+## Section redirects — no dedicated page (329)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1672,8 +1666,8 @@ Wikipedia treats these as part of another article. No link.
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
 - `jp-218` **Kamakura Buddhism** — `Kamakura Buddhism` only redirects into `Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism`
 - `jp-243` **shinkoku** — `Shinkoku` only redirects into `History of Shinto#Shinto-Buddhist doctrine and Shinkoku thought`
-- `jp-267` **shugo daimyo** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
-- `jp-277` **Eiraku Tsuho** — `Eiraku Tsuho` only redirects into `Yongle Tongbao#In Japan`
+- `jp-267` **shugo daimyō** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
+- `jp-277` **Eiraku Tsūhō** — `Eiraku Tsūhō` only redirects into `Yongle Tongbao#In Japan`
 - `jp-455` **mabiki** — `Mabiki` only redirects into `Infanticide#Japan`
 - `jp-517` **Kansei Reforms** — `Kansei Reforms` only redirects into `Emperor Kōkaku#Kansei Reforms`
 - `jp-582` **Gakusei** — `Gakusei` only redirects into `History of education in Japan#Meiji period`
@@ -1789,6 +1783,7 @@ Wikipedia treats these as part of another article. No link.
 - `ru-158` **Boyar Duma** — `Boyar Duma` only redirects into `Duma#Boyar duma`
 - `ru-212` **oprichnik** — `Oprichnik` only redirects into `Oprichnina#Organization`
 - `ru-308` **civil script** — `Civil script` only redirects into `Reforms of Russian orthography#18th-century changes`
+- `ru-380` **assassination of Paul I** — `Assassination of Paul I` only redirects into `Paul I of Russia#Assassination`
 - `ru-514` **Potemkin mutiny** — `Potemkin mutiny` only redirects into `Russian battleship Potemkin#Mutiny`
 - `ru-588` **military specialists** — `Military specialist` only redirects into `Military history of the Soviet Union#Tsarist and revolutionary background`
 - `ru-647` **assassination of Sergei Kirov** — `Assassination of Sergei Kirov` only redirects into `Sergei Kirov#Assassination`
@@ -1827,7 +1822,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1909)
+## No article found (1914)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2727,12 +2722,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-179` **bushidan** — search suggests `Orient (manga)`, `Hōjō Tokimasa`, `Revenge of the Soga Brothers`, `Taira no Yoshifumi`, `Kikuchi clan`
 - `jp-182` **hokumen no bushi** — search suggests `Saitō Dōsan`, `Cloistered rule`, `Minamoto clan`, `Minamoto no Yoshiie`, `Kyushin-ryū`
 - `jp-184` **Johei-Tengyo Rebellion** — search suggests `Tengyō`, `Jōhei`, `Tengyō no Ran`, `Emperor Suzaku`, `Taira no Masakado`
-- `jp-215` **shitaji chubun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
+- `jp-215` **shitaji chūbun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
+- `jp-216` **sōryō** — search suggests `Fuyumi Soryo`, `Soryo`, `Tomoko Soryo`, `Sōryō, Hiroshima`, `List of cities in Japan`
 - `jp-217` **ichigobun**
 - `jp-241` **Southern Route Army** — search suggests `Eighth Route Army`, `Route Army`, `New Fourth Army`, `Eighteenth Army (Japan)`, `New Fourth Army Incident`
 - `jp-246` **ikoku keigo banyaku**
-- `jp-248` **Hachiman Gudokun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `Ushi-oni`, `History of Shinto`
-- `jp-286` **doboshu** — search suggests `Taikomochi`, `Hon'ami Kōetsu`, `Nōami`, `Maeda Toshiie`, `Shingei`
+- `jp-248` **Hachiman Gudōkun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `History of Shinto`, `Ushi-oni`
+- `jp-286` **dōbōshū** — search suggests `Taikomochi`, `Nōami`, `Maeda Toshiie`, `Hon'ami Kōetsu`, `Shingei`
 - `jp-312` **sengoku daimyo** — search suggests `Sengoku period`, `Daimyo`, `List of daimyo from the Sengoku period`, `Takeda Shingen`, `Jidaigeki`
 - `jp-313` **kenka ryoseibai** — search suggests `Law of Japan`, `Furuichi clan`
 - `jp-314` **bunkokuho** — search suggests `Law of Japan`
@@ -3598,14 +3594,16 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-280` **Peter's seizure of power**
 - `ru-289` **founding of Saint Petersburg**
 - `ru-290` **building of Saint Petersburg**
-- `ru-301` **Spiritual Regulation** — search suggests `Central Spiritual Board of Buddhists of the USSR`, `Russian Empire`, `United Russia`, `Catherine the Great`, `French invasion of Russia`
+- `ru-301` **abolition of the Moscow Patriarchate** — search suggests `2018 Moscow–Constantinople schism`, `Joining of the Archdiocese of Russian Orthodox Churches in Western Europe to the Moscow Patriarchate`, `Metropolis of Kiev (Patriarchate of Moscow)`, `Moscow Synodal Choir`, `Ukrainian Autocephalous Orthodox Church`
 - `ru-302` **soul tax** — search suggests `The Russian Tax Debate of 1870–1871`, `Dead Souls`, `Poll tax`, `Matryoshka doll`, `Russian Empire`
 - `ru-303` **recruit levy** — search suggests `Levy`, `Iraq Levies`, `Clifford J. Levy`, `Russian Empire`, `Tsarist Russia`
-- `ru-304` **Decree on Single Inheritance** — search suggests `Pomeshchik`, `Inheritance tax`, `Majorat`, `Tsarist Russia`, `Votchina`
-- `ru-305` **possessional peasants** — search suggests `Serfdom in Russia`, `Tambov Rebellion`, `Russian Empire`, `State peasant`, `Economy of Tsarist Russia`
-- `ru-307` **Petrine assemblies** — search suggests `Tsarist Russia`, `Russian Empire`, `Peter the Great`, `Primacy of Peter`, `Saint Petersburg`
+- `ru-304` **Petrine nobility** — search suggests `Tsarist Russia`, `Russian Empire`, `Feodor III of Russia`, `Peter II of Russia`, `Primacy of Peter`
+- `ru-305` **Petrine industry** — search suggests `Tsarist Russia`, `Economy of Tsarist Russia`, `Peter the Great`, `Saint Petersburg`, `Women in Russia`
+- `ru-306` **Ural ironworks** — search suggests `Ural (region)`, `Yekaterinburg`, `Ironworks`, `Izhevsk`, `Sverdlovsk Oblast`
+- `ru-307` **Petrine cultural reforms** — search suggests `Reforms of Russian orthography`, `Tsarist Russia`, `Russian Empire`, `Government reform of Peter the Great`, `Economy of Tsarist Russia`
 - `ru-312` **law of succession of 1722** — search suggests `Peter Petrovich, Tsarevich of Russia`, `1722`, `List of heirs to the Russian throne`, `Emperor of Russia`, `Peter the Great: His Law on the Imperial Succession`
-- `ru-314` **household census of 1710** — search suggests `Slavery in Russia`, `Abatsky District`, `Corrales, New Mexico`, `Pushkin, Saint Petersburg`, `Staraya Russa`
+- `ru-314` **cost of the Petrine reforms** — search suggests `Economy of Tsarist Russia`, `Russian Empire`, `History of Russia`, `Military history of Tsarist Russia`, `Jesuits`
+- `ru-315` **image of Peter the Great** — search suggests `Peter the Great`, `The Moor of Peter the Great`, `Summer Palace of Peter the Great`, `Flag of Russia`, `Russian nobility`
 - `ru-316` **era of palace revolutions** — search suggests `History of Russia (1721–1796)`, `Winter Palace`, `Russian Revolution`, `Great Gatchina Palace`, `Outline of the Russian Revolution`
 - `ru-322` **Bironovshchina** — search suggests `History of Russia (1721–1796)`, `Ernst Johann von Biron`
 - `ru-327` **coup of 1741** — search suggests `Ivan VI of Russia`, `1741 in Russia`, `Catherine Antonovna of Brunswick`, `Russo-Swedish War (1741–1743)`, `1741`
@@ -3615,8 +3613,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-342` **coronation of Catherine II** — search suggests `Catherine the Great`, `Coronation of the Russian monarch`, `Peter II of Russia`, `Imperial Crown of Russia`, `Coronation of Bokassa I and Catherine`
 - `ru-344` **Legislative Commission** — search suggests `2026 Russian legislative election`, `Russian legislative elections`, `1912 Russian legislative election`, `Nakaz`, `1990 Russian Supreme Soviet election`
 - `ru-346` **secularisation of church lands** — search suggests `Peter III of Russia`, `Catherine the Great`, `Metropolis of Moscow and all Rus'`, `Secularization`, `Palmarian Catholic Church`
+- `ru-356` **founding of Sevastopol and Odesa** — search suggests `Odesa`, `Russian rescue ship Kommuna`, `2014 Russian annexation of Crimea`, `2014 pro-Russian unrest in Ukraine`, `Russia–NATO relations`
 - `ru-367` **provincial reform of 1775** — search suggests `Governorate (Russia)`, `1775`, `Catherine the Great`, `Yemelyan Pugachev`, `Baltic Governorates`
 - `ru-369` **Charter to the Towns** — search suggests `Russia`, `Magadan`, `Federal subjects of Russia`, `Russo-Ukrainian war`, `Anadyr (town)`
+- `ru-394` **annexation of Bessarabia** — search suggests `Bessarabia Governorate`, `Bessarabian question`, `Russian invasion`, `Bessarabia`, `Union of Bessarabia with Romania`
 - `ru-412` **Semyonovsky Regiment mutiny** — search suggests `Semyonovsky Life Guards Regiment`, `Preobrazhensky Life Guards Regiment`, `Russian Naval Infantry`, `Russian Imperial Guard`, `Russian Revolution of 1905`
 - `ru-424` **cast-iron statute** — search suggests `Russia`, `Brass knuckles`, `History of metallurgy in the Urals`, `Royal Mail`, `Russia under Vladimir Putin`
 - `ru-445` **redemption payments** — search suggests `Emancipation reform of 1861`, `Economy of Tsarist Russia`, `Russian Empire`, `Bond (finance)`, `Redemptioner`

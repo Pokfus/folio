@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":{"terms":1823,"points":1587,"countries":236,"windows":2935,"faces":462,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"812e20a54869a40b","counts":{"terms":1823,"points":1587,"countries":236,"windows":2934,"faces":462,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1967,7 +1967,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":
 "Aquileia":[13.367,45.767,"town",0,0,0],
 "Ara_Pacis":[12.481,41.898,"coord",0,0,0],
 "Arabia_Petraea":[36.481,32.518,"coord",0,0,0],
-"Arabian_Desert":[42.368,18.267,"coord",0,0,0],
+"Arabian_Desert":[47,22.5,"coord",0,0,0],
 "Arabian_Peninsula":[47.492,20.097,"region",0,0,0],
 "Aral_Sea":[60,45,"coord",0,0,0],
 "Aravalli_Range":[73.156,25.789,"range",0,0,0],
@@ -2176,7 +2176,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":
 "British_Raj":[78.568,24.381,"polity","pol:british_india",1905,1.83,60.982,5.944,101.18,37.062],
 "British_Virgin_Islands":[-64.64,18.43,"country","adm0:vgb",0,40,-64.71,18.33,-64.27,18.75],
 "Brittany":[-2.014,48.006,"region",0,0,0],
-"Bronze_Horseman":[30.314,59.941,"coord",0,0,0],
 "Brooks_Range":[-155.824,68.874,"range",0,0,0],
 "Brundisium":[17.95,40.62,"site",0,0,0],
 "Brunei":[114.55,4.45,"country","adm0:brn",0,40,114,4.02,115.36,5.05],
@@ -2522,7 +2521,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":
 "Eswatini":[31.47,-26.53,"country","adm0:swz",0,40,30.79,-27.32,32.12,-25.74],
 "Ethiopia":[39.09,8.03,"country","adm0:eth",0,4.63,32.99,3.4,47.98,14.88],
 "Etna":[14.993,37.751,"mountain",0,0,0],
-"Etruscan_civilisation":[11.171,44.091,"polity","pol:etruscans",-530,15.92,8.582,41.392,12.452,45.695],
+"Etruscan_civilisation":[11.17,44.091,"polity","pol:etruscans",-530,15.92,8.582,41.392,12.452,45.695],
 "Euboea":[24,38.5,"island",0,0,0],
 "Euphrates":[40.257,39.728,"coord",0,0,0],
 "Eurasian_Steppe":[70.5,48.7,"region",0,0,0],
@@ -3119,7 +3118,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":
 "Kungur_Ice_Cave":[57.006,57.441,"coord",0,0,0],
 "Kunlun_Mountains":[86.163,36.549,"range",0,0,0],
 "Kunming":[102.678,25.072,"city",0,0,0],
-"Kunstkamera":[30.314,59.941,"coord",0,0,0],
+"Kunstkamera":[30.304,59.942,"coord",0,0,0],
 "Kurashiki":[133.772,34.585,"coord",0,0,0],
 "Kure":[132.566,34.249,"coord",0,0,0],
 "Kurgan,_Kurgan_Oblast":[65.345,55.46,"town",0,0,0],
@@ -4026,7 +4025,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":
 "Saint_Kitts_and_Nevis":[-62.76,17.34,"country","adm0:kna",0,40,-62.85,17.1,-62.55,17.42],
 "Saint_Lucia":[-60.98,13.89,"country","adm0:lca",0,40,-61.08,13.71,-60.89,14.11],
 "Saint_Martin":[-63.05,18.08,"country","adm0:maf",0,40,-63.15,18.03,-63.02,18.12],
-"Saint_Michael's_Castle":[30.314,59.941,"coord",0,0,0],
+"Saint_Michael's_Castle":[30.338,59.94,"coord",0,0,0],
 "Saint_Peter_Port":[-2.552,49.46,"city",0,0,0],
 "Saint_Petersburg":[30.314,59.941,"city",0,0,0],
 "Saint_Pierre_and_Miquelon":[-56.33,47.04,"country","adm0:spm",0,40,-56.4,46.76,-56.15,47.14],

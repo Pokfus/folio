@@ -221,6 +221,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### Russia 301–400 · 1.2480
+
+The combined audit of `ru-301`–`ru-400` rewrote 99 paired entries to three to five sentences and 100–120 words, each with at least three works; `ru-377` uses *French Revolution*, which is unchanged. Twelve slugs are new, 11 of them for cards whose answer changed, and *Recruit levy*, whose name was an alias of *Conscription in the Russian Empire*; the entries of the old answers stay. *Bronze Horseman* loses a popup map that marked the centre of the city. The register was regenerated after its list of changes had been inspected: only entries paired with these cards or with their old answers. *Shōsōin medicines*, retired earlier, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-301-400.md`.
+
 ### Russia 201–300 · 1.2475
 
 The combined audit of `ru-201`–`ru-300` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. Fifteen slugs are new, 14 of them for cards whose answer changed; the entries of the old answers stay. The register was regenerated after its list of changes had been inspected: entries paired with these cards, those of India 201–300, whose card digests had moved on `main`, and a few whose alias or card had changed. *Shōsōin medicines*, retired on `main`, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-201-300.md`.

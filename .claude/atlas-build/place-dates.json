@@ -88,7 +88,6 @@
   "Q6343": {"name":"Carthage","id":"pl:q6343","pleiades":[-750,"314921"]},
   "Q6829": {"name":"Speyer","id":"pl:q6829","pleiades":[-30,"109224"]},
   "Q7342": {"name":"Oświęcim","id":"pl:q7342","P1249":1117},
-  "Q7525": {"name":"Sevastopol","id":"city:1159150561","card":[1783,"ru-356","Founding"]},
   "Q8678": {"name":"Rio de Janeiro","id":"city:1159151619","P1249":1502},
   "Q8684": {"name":"Seoul","id":"city:1159151523","card":[-18,"ko-010","Founding"],"P1249":-400},
   "Q9427": {"name":"Timbuktu","id":"pl:q9427","card":[1100,"wh-571","Founded",1],"use":"card","from":1100,"tradition":true},

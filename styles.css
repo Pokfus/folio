@@ -12159,12 +12159,12 @@ body[data-theme="spark"] .banners .tile-award .award-symbol{
 .banners .tile-award.gt-check::before{
   background:radial-gradient(closest-side,var(--award-light) 0 45%,transparent 46% 58%,var(--award-light) 59% 69%,transparent 70%);
 }
-.banners .active-deck .tile-award::after{
-  content:"Done today"; order:-1; white-space:nowrap;
+/* a deck done for today is its check alone (2027-01-01, on request); only a deck learned for good says so */
+.banners .active-deck.dk-won .tile-award::after{
+  content:"Learned"; order:-1; white-space:nowrap;
 }
-.banners .active-deck.dk-won .tile-award::after{content:"Learned";}
 @media (max-width:640px){
-  .banners .active-deck .tile-award::after{display:none;}
+  .banners .active-deck.dk-won .tile-award::after{display:none;}
   body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:32px; padding:5px 9px;}
   body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:6px;}
   body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{gap:2px;}

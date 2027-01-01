@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T22:02Z",
+ "generated": "2026-12-31T23:57Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12158,
-  "redirect-broader": 1164,
-  "redirect-variant": 651,
-  "section-redirect": 328,
-  "none": 1909,
+  "ok": 12161,
+  "redirect-broader": 1161,
+  "redirect-variant": 648,
+  "section-redirect": 329,
+  "none": 1914,
   "disambig-resolved": 118,
-  "disambiguation": 118,
+  "disambiguation": 117,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -66599,9 +66599,9 @@
    ]
   },
   "ru-347": {
-   "answer": "Denis Diderot",
-   "title": "Denis Diderot",
-   "url": "https://en.wikipedia.org/wiki/Denis_Diderot",
+   "answer": "philosophes",
+   "title": "Philosophes",
+   "url": "https://en.wikipedia.org/wiki/Philosophes",
    "via": "glossary",
    "status": "ok"
   },
@@ -66628,17 +66628,17 @@
    "from": "Russo-Turkish War of 1768–1774"
   },
   "ru-301": {
-   "answer": "Spiritual Regulation",
+   "answer": "abolition of the Moscow Patriarchate",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Central Spiritual Board of Buddhists of the USSR",
-    "Russian Empire",
-    "United Russia",
-    "Catherine the Great",
-    "French invasion of Russia"
+    "2018 Moscow–Constantinople schism",
+    "Joining of the Archdiocese of Russian Orthodox Churches in Western Europe to the Moscow Patriarchate",
+    "Metropolis of Kiev (Patriarchate of Moscow)",
+    "Moscow Synodal Choir",
+    "Ukrainian Autocephalous Orthodox Church"
    ]
   },
   "ru-302": {
@@ -66670,52 +66670,59 @@
    ]
   },
   "ru-304": {
-   "answer": "Decree on Single Inheritance",
+   "answer": "Petrine nobility",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Pomeshchik",
-    "Inheritance tax",
-    "Majorat",
     "Tsarist Russia",
-    "Votchina"
+    "Russian Empire",
+    "Feodor III of Russia",
+    "Peter II of Russia",
+    "Primacy of Peter"
    ]
   },
   "ru-305": {
-   "answer": "possessional peasants",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Serfdom in Russia",
-    "Tambov Rebellion",
-    "Russian Empire",
-    "State peasant",
-    "Economy of Tsarist Russia"
-   ]
-  },
-  "ru-306": {
-   "answer": "Nikita Demidov",
-   "title": "Nikita Demidov",
-   "url": "https://en.wikipedia.org/wiki/Nikita_Demidov",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-307": {
-   "answer": "Petrine assemblies",
+   "answer": "Petrine industry",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Tsarist Russia",
-    "Russian Empire",
+    "Economy of Tsarist Russia",
     "Peter the Great",
-    "Primacy of Peter",
-    "Saint Petersburg"
+    "Saint Petersburg",
+    "Women in Russia"
+   ]
+  },
+  "ru-306": {
+   "answer": "Ural ironworks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ural (region)",
+    "Yekaterinburg",
+    "Ironworks",
+    "Izhevsk",
+    "Sverdlovsk Oblast"
+   ]
+  },
+  "ru-307": {
+   "answer": "Petrine cultural reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reforms of Russian orthography",
+    "Tsarist Russia",
+    "Russian Empire",
+    "Government reform of Peter the Great",
+    "Economy of Tsarist Russia"
    ]
   },
   "ru-308": {
@@ -66742,12 +66749,12 @@
    "status": "ok"
   },
   "ru-311": {
-   "answer": "Tsarevich Alexei",
+   "answer": "Tsarevich Alexei Petrovich",
    "title": "Alexei Petrovich, Tsarevich of Russia",
    "url": "https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia",
    "via": "answer",
    "status": "redirect-broader",
-   "from": "Tsarevich Alexei"
+   "from": "Tsarevich Alexei Petrovich"
   },
   "ru-312": {
    "answer": "law of succession of 1722",
@@ -66772,25 +66779,32 @@
    "from": "Russo-Persian War of 1722–1723"
   },
   "ru-314": {
-   "answer": "household census of 1710",
+   "answer": "cost of the Petrine reforms",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Slavery in Russia",
-    "Abatsky District",
-    "Corrales, New Mexico",
-    "Pushkin, Saint Petersburg",
-    "Staraya Russa"
+    "Economy of Tsarist Russia",
+    "Russian Empire",
+    "History of Russia",
+    "Military history of Tsarist Russia",
+    "Jesuits"
    ]
   },
   "ru-315": {
-   "answer": "Bronze Horseman",
-   "title": "Bronze Horseman",
-   "url": "https://en.wikipedia.org/wiki/Bronze_Horseman",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "image of Peter the Great",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peter the Great",
+    "The Moor of Peter the Great",
+    "Summer Palace of Peter the Great",
+    "Flag of Russia",
+    "Russian nobility"
+   ]
   },
   "ru-316": {
    "answer": "era of palace revolutions",
@@ -66837,7 +66851,7 @@
    "status": "ok"
   },
   "ru-321": {
-   "answer": "konditsii",
+   "answer": "Conditions of 1730",
    "title": "Conditions (Russia)",
    "url": "https://en.wikipedia.org/wiki/Conditions_(Russia)",
    "via": "manual",
@@ -66973,9 +66987,9 @@
    "from": "Freemasonry in Russia"
   },
   "ru-377": {
-   "answer": "Second Partition of Poland",
-   "title": "Second Partition of Poland",
-   "url": "https://en.wikipedia.org/wiki/Second_Partition_of_Poland",
+   "answer": "French Revolution",
+   "title": "French Revolution",
+   "url": "https://en.wikipedia.org/wiki/French_Revolution",
    "via": "glossary",
    "status": "ok"
   },
@@ -66995,12 +67009,13 @@
    "status": "ok"
   },
   "ru-380": {
-   "answer": "Mikhailovsky Castle",
-   "title": "Saint Michael's Castle",
-   "url": "https://en.wikipedia.org/wiki/Saint_Michael's_Castle",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Mikhailovsky Castle"
+   "answer": "assassination of Paul I",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assassination of Paul I",
+   "target": "Paul I of Russia#Assassination"
   },
   "ru-381": {
    "answer": "Alexander I",
@@ -67200,11 +67215,18 @@
    "status": "ok"
   },
   "ru-356": {
-   "answer": "Sevastopol",
-   "title": "Sevastopol",
-   "url": "https://en.wikipedia.org/wiki/Sevastopol",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "founding of Sevastopol and Odesa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Odesa",
+    "Russian rescue ship Kommuna",
+    "2014 Russian annexation of Crimea",
+    "2014 pro-Russian unrest in Ukraine",
+    "Russia–NATO relations"
+   ]
   },
   "ru-357": {
    "answer": "Russo-Turkish War of 1787–1792",
@@ -67344,11 +67366,18 @@
    "from": "Russo-Turkish War of 1806–1812"
   },
   "ru-394": {
-   "answer": "Bessarabia Governorate",
-   "title": "Bessarabia Governorate",
-   "url": "https://en.wikipedia.org/wiki/Bessarabia_Governorate",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of Bessarabia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bessarabia Governorate",
+    "Bessarabian question",
+    "Russian invasion",
+    "Bessarabia",
+    "Union of Bessarabia with Romania"
+   ]
   },
   "ru-395": {
    "answer": "Russo-Persian War of 1804–1813",
