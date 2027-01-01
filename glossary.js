@@ -28633,7 +28633,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maratha_Confederacy": "18th century–1818",
 "Nizam_of_Hyderabad": "1724–1948",
 "Nawab_of_Bengal": "1717–1880",
-"Murshid_Quli_Khan": "died 1727"
+"Murshid_Quli_Khan": "died 1727",
+"Awadh": "1722–1856",
+"Rohilla": "18th century",
+"Hyder_Ali": "c. 1721–1782",
+"Tipu_Sultan": "1750–1799",
+"Sikh_Empire": "1799–1849"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -56375,13 +56380,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Murshid_Quli_Khan": ["ruler","history","politics","bengal","india"],
 "Awadh": ["state","history","politics","india"],
 "Rohilla": ["people","history","warfare","india"],
-"Hyder_Ali": ["person","history","warfare","india"],
-"Sikh_Empire": ["empire","history","politics","india"],
+"Hyder_Ali": ["ruler","history","warfare","india"],
+"Sikh_Empire": ["empire","history","politics","sikhs","india"],
 "Ranjit_Singh": ["person","ruler","history","sikhs","india"],
 "Jai_Singh_II": ["person","ruler","history","astronomy","rajputs","india"],
 "Mughal_successor_states": ["concept","history","politics","mughals","india"],
 "Balaji_Baji_Rao": ["person","ruler","history","marathas","india"],
-"Tipu_Sultan": ["person","history","warfare","india"],
+"Tipu_Sultan": ["ruler","history","warfare","india"],
 "Ado_(monk)": ["person","religion","korea","goguryeo","silla","buddhism"],
 "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["object","art","religion","korea","goguryeo","buddhism"],
 "Pensive_Bodhisattva": ["object","art","religion","korea","buddhism"],
