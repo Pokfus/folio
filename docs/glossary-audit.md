@@ -1009,3 +1009,7 @@ The combined audit of the fourth hundred India cards rewrote or added the 100 en
 ### Japan `jp-201`–`jp-300` · 31 December 2026
 
 The combined audit of the third hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Mōko Shūrai Ekotoba, Takashima Kōzaki Site and Yongle Tongbao now have the works and dates they lacked, and stay open until their popups are seen again. Wokou, Tōdai-ji and Great Buddha of Nara were corrected with them. The other stale reviews of Japanese entries were already on main.
+
+### India `in-401`–`in-500` · 1 January 2027
+
+The combined audit of the fifth hundred India cards rewrote or added the 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. None had been signed off before, so no review was reopened. Jaipur (founded in 1727) and Khyber Pass were corrected with them. The 25 stale reviews the check lists (mostly Japanese entries, with Hampi and Jupiter) were already on main.
