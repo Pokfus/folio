@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"65e6e5ecead79b92","counts":{"terms":1822,"points":1586,"countries":236,"windows":2933,"faces":462,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e3ca0d6b5181dcc","counts":{"terms":1823,"points":1587,"countries":236,"windows":2935,"faces":462,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1322,6 +1322,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"65e6e5ecead79b92","counts":
 "Raleigh":"city:1159150513",
 "Ranchi":"city:1159150153",
 "Rashid":"pl:q243699",
+"Red_Fort":"pl:q45957",
 "Red_River_of_the_South":"river:1159119701",
 "Reed_Flute_Cave":"pl:q7306648",
 "Reims":"city:1159142043",
@@ -2815,6 +2816,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"65e6e5ecead79b92","counts":
 "Hudson_River":[-74.028,40.697,"coord",0,0,0],
 "Hukou_Waterfalls":[110.444,36.147,"region",0,0,0],
 "Hulun_Lake":[117.436,48.973,"coord",0,0,0],
+"Humayun's_Tomb":[77.251,28.593,"coord",0,0,0],
 "Hunan":[111.712,27.667,"admin1","adm1:chn:cn-hn",0,12.56,108.788,24.643,114.234,30.098],
 "Hungary":[19.45,47.09,"country","adm0:hun",0,14.84,16.09,45.74,22.88,48.57],
 "Huns":[24.722,47.984,"people","pol:huns",451,1.95,1.514,43.513,54.56,53.732],
@@ -3947,6 +3949,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"65e6e5ecead79b92","counts":
 "Rashidun_Caliphate":[48.14,25.961,"polity","pol:rashidun",647,1.3,8.768,12.618,68.493,43.147],
 "Ravenna":[12.202,44.416,"coord",0,0,0],
 "Reconstruction_Era_National_Historical_Park":[-80.683,32.433,"coord",0,0,0],
+"Red_Fort":[77.24,28.656,"site",0,0,0],
 "Red_Pyramid":[31.206,29.808,"coord",0,0,0],
 "Red_River_of_the_North":[-96.811,50.396,"coord",0,0,0],
 "Red_River_of_the_South":[-93.824,33.602,"river",0,0,0],
