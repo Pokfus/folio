@@ -2971,6 +2971,21 @@
     "in-379": ["Taste", "Muhammad"], "in-380": ["Taste", "Ra", "Language"], "in-382": ["Bahadur_Shah_Zafar"], "in-383": ["Mandan"],
     "in-385": ["Firm_(economics)", "Durga"], "in-387": ["Krishna"], "in-391": ["Chōnin"], "in-392": ["Firm_(economics)"], "in-395": ["Chōnin"],
     "in-396": ["Albuquerque"], "in-398": ["German_World_War_II_fortresses"], "in-399": ["Ancient_Egypt", "Historiē"],
+    "in-401": ["Chōnin"], "in-402": ["Uzbekistan"], "in-405": ["Language"], "in-406": ["Obshchina"], "in-408": ["Historiē"], "in-409": ["Heart"],
+    "in-410": ["Sarai_(city)"], "in-411": ["Waka_(poetry)"], "in-412": ["Leaf"], "in-413": ["Cell_(biology)", "Muhammad"], "in-414": ["Chōnin"],
+    "in-415": ["Heart"], "in-416": ["Leaf", "Turkey"], "in-418": ["Chōnin"], "in-420": ["Firm_(economics)", "Sayyid_dynasty", "Rama", "Historiē"],
+    "in-421": ["Sleep", "Amber"], "in-425": ["Uzbekistan", "Language"], "in-426": ["Intelligence", "Obshchina"], "in-427": ["Obshchina"],
+    "in-429": ["Cell_(biology)"], "in-432": ["Thought"], "in-435": ["Muhammad", "Obshchina", "Historiē", "Thought", "Taste"], "in-436": ["Language"],
+    "in-437": ["Historiē", "Prithviraj_Chauhan"], "in-438": ["Muhammad", "Rama"], "in-439": ["Francis_Xavier"], "in-440": ["Thought"],
+    "in-441": ["Prenomen_(Ancient_Egypt)", "Expert"], "in-443": ["Historiē", "Great_power"], "in-444": ["Persuasion", "Murshid_Quli_Khan"],
+    "in-445": ["Turkey"], "in-449": ["Thought"], "in-453": ["Taste"], "in-454": ["Muhammad", "Dara_(Gaya)"],
+    "in-456": ["Obshchina", "Thought", "Dara_(Gaya)"], "in-457": ["Dara_(Gaya)"], "in-459": ["Dara_(Gaya)"], "in-462": ["Great_power"],
+    "in-463": ["Thought", "Tree", "Vedic_Sanskrit"], "in-464": ["Convoy"], "in-466": ["Ageing"], "in-469": ["Bahadur_Shah_Zafar"],
+    "in-473": ["Japanese_silk"], "in-474": ["Bahadur_Shah_Zafar"], "in-475": ["Firm_(economics)"], "in-476": ["Muhammad", "Bahadur_Shah_Zafar"],
+    "in-477": ["Thought", "Bahadur_Shah_Zafar"], "in-478": ["Muhammad", "Sayyid_dynasty", "Bahadur_Shah_Zafar"], "in-479": ["Muhammad"],
+    "in-480": ["Muhammad"], "in-481": ["Beat_Generation"], "in-482": ["Leaf"], "in-485": ["Love"], "in-489": ["Obshchina"], "in-491": ["Jang_(food)"],
+    "in-492": ["Muhammad", "Root"], "in-497": ["Bahadur_Shah_Zafar"], "in-498": ["Chōnin", "Historiē"], "in-499": ["Anger", "Rumi"],
+    "in-500": ["Timur"]
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {

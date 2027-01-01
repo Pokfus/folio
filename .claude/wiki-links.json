@@ -93346,11 +93346,11 @@
   },
   "in-471": {
    "answer": "Umara",
-   "title": "Emir",
-   "url": "https://en.wikipedia.org/wiki/Emir",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Umara"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "in-472": {
    "answer": "Jagirdari crisis",
@@ -93563,11 +93563,11 @@
   },
   "in-498": {
    "answer": "Successor states",
-   "title": "Successor state",
-   "url": "https://en.wikipedia.org/wiki/Successor_state",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Successor states"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "in-499": {
    "answer": "Lucknow",
