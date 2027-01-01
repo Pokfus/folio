@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":{"terms":1823,"points":1587,"countries":236,"windows":2940,"faces":462,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0925e496bee50b3a","counts":{"terms":1823,"points":1587,"countries":236,"windows":2945,"faces":462,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1840,6 +1840,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":
 "Abu_Dhabi":[54.367,24.467,"capital",0,0,0],
 "Abu_Gorab":[31.194,29.904,"site",0,0,0],
 "Abu_Rawash":[31.075,30.032,"site",0,0,0],
+"Abu_Salabikh":[45.083,32.267,"coord",0,0,0],
 "Abu_Simbel":[31.626,22.337,"coord",0,0,0],
 "Abuja":[7.531,9.085,"capital",0,0,0],
 "Abusir":[31.204,29.896,"site",0,0,0],
@@ -3071,6 +3072,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":
 "Kirillo-Belozersky_Monastery":[38.383,59.85,"coord",0,0,0],
 "Kirov,_Kirov_Oblast":[50.111,58.193,"admin1","adm1:rus:ru-kir",0,13.74,46.3,56.073,53.922,61.059],
 "Kirov_Oblast":[50.111,58.193,"admin1","adm1:rus:ru-kir",0,13.74,46.3,56.073,53.922,61.059],
+"Kish_(Sumer)":[44.605,32.54,"coord",0,0,0],
 "Kiso_Mountains":[137.804,35.789,"coord",0,0,0],
 "Kiso_River":[136.745,35.035,"coord",0,0,0],
 "Kitakami_River":[141.46,38.577,"coord",0,0,0],
@@ -3158,6 +3160,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":
 "La_Pérouse_Strait":[142.027,45.722,"coord",0,0,0],
 "Laconia":[22.583,37,"region",0,0,0],
 "Laetoli":[35.352,-2.996,"site",0,0,0],
+"Lagash":[46.407,31.411,"coord",0,0,0],
 "Lake_Ashi":[139.004,35.21,"coord",0,0,0],
 "Lake_Baikal":[108,53.5,"coord",0,0,0],
 "Lake_Biwa":[136.08,35.255,"coord",0,0,0],
@@ -4373,6 +4376,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":
 "Tell_es-Sakan":[34.405,31.476,"site",0,0,0],
 "Tell_es-Sultan":[35.445,31.872,"site",0,0,0],
 "Temple_C_(Selinus)":[12.825,37.583,"site",0,0,0],
+"Temple_Oval_at_Khafajah":[44.556,33.355,"coord",0,0,0],
 "Temple_of_Agriculture":[116.386,39.931,"coord",0,0,0],
 "Temple_of_Amada":[32.263,22.731,"coord",0,0,0],
 "Temple_of_Amenhotep_IV":[32.658,25.718,"coord",0,0,0],
@@ -4624,6 +4628,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c2a642f126d7b4c4","counts":
 "Wake_Island":[166.636,19.303,"island",0,0,0],
 "Wales":[-3.743,52.012,"admin1","adm1:gbr:wls",0,0],
 "Wallis_and_Futuna":[-178.14,-14.29,"country","adm0:wlf",0,34.24,-178.19,-14.32,-176.13,-13.21],
+"Walls_of_Uruk":[45.637,31.324,"coord",0,0,0],
 "Wallsend":[-1.531,54.991,"town",0,0,0],
 "Warangal":[79.58,18.01,"city",0,0,0],
 "Warsaw":[20.998,52.252,"capital",0,0,0],
