@@ -19352,7 +19352,17 @@ window.GLOSSARY = {
 "Ur-Nanshe": "",
 "Royal_justice": "",
 "Shepherd_king": "",
-"Royal_household": ""
+"Royal_household": "",
+"E-gal": "",
+"Palace_economy": "",
+"City_assembly": "",
+"Primitive_democracy": "",
+"City_elders": "",
+"Customary_law": "",
+"Royal_edict": "",
+"Ama-gi": "",
+"Misharum": "",
+"Kengir_League": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28801,7 +28811,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ensi_(Sumerian)": "c. 2900 – 2004 BCE",
 "Enmebaragesi": "Perhaps c. 2600 BCE",
 "Antediluvian_kings": "Listed on a prism of c. 1800 BCE",
-"Ur-Nanshe": "Ruled c. 2500–2450 BCE"
+"Ur-Nanshe": "Ruled c. 2500–2450 BCE",
+"E-gal": "Attested from c. 2900 – 2700 BCE",
+"Primitive_democracy": "Proposed in 1943",
+"City_elders": "Attested c. 2400 – 500 BCE",
+"Ama-gi": "Attested from c. 2400 BCE",
+"Misharum": "c. 1900 – 1600 BCE",
+"Kengir_League": "c. 2600 – 2500 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42443,7 +42459,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ur-Nanshe": ["Ur-Nanše","Ur-Nina","Urnanshe"],
 "Royal_justice": ["king's justice","king as judge","royal judge"],
 "Shepherd_king": ["shepherd kings","king as shepherd","good shepherd (kingship)","shepherd of the people"],
-"Royal_household": ["royal households","king's household","household of the king"]
+"Royal_household": ["royal households","king's household","household of the king"],
+"E-gal": ["egal","é-gal","e2-gal","ekallu"],
+"Palace_economy": ["palace economies","palatial economy","redistribution economy"],
+"City_assembly": ["city assemblies","assembly of the city","puhrum"],
+"Primitive_democracy": ["primitive democracies"],
+"City_elders": ["elders of the city","town elders"],
+"Customary_law": ["customary laws","unwritten law"],
+"Royal_edict": ["royal edicts","royal decree","royal decrees"],
+"Ama-gi": ["amargi","ama-ar-gi","ama-gi4","ama-argi"],
+"Misharum": ["mīšarum","mēšarum","misharum edict","misharum act","misharum edicts"],
+"Kengir_League": ["Kiengi League","Ki-en-gi League","Hexapolis of Shuruppak"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -62173,7 +62199,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ur-Nanshe": ["person","ruler","mesopotamia","sumer"],
 "Royal_justice": ["concept","law","politics","government"],
 "Shepherd_king": ["concept","politics","government","religion"],
-"Royal_household": ["concept","politics","government","society"]
+"Royal_household": ["concept","politics","government","society"],
+"E-gal": ["institution","architecture","politics","sumer"],
+"Palace_economy": ["concept","economy","politics"],
+"City_assembly": ["institution","politics","law","society"],
+"Primitive_democracy": ["concept","politics","society","history"],
+"City_elders": ["office","politics","law","society"],
+"Customary_law": ["concept","law","society"],
+"Royal_edict": ["concept","law","politics"],
+"Ama-gi": ["concept","law","economy","history","sumer"],
+"Misharum": ["practice","law","economy","history","mesopotamia"],
+"Kengir_League": ["institution","history","politics","sumer","mesopotamia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

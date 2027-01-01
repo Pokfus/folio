@@ -1054,6 +1054,16 @@
     "me-278": ["Claims about @ open the laws of Ur-Nammu, who was king of Ur in {Ur-Nammu’s laws}, and they promise that the widow and the orphan will be safe from the rich and powerful."],
     "me-279": ["Praise for the @ was sung at Larsa under Rim-Sin, king in {Larsa example}, whom a hymn describes as chosen to guide the people of Sumer and Akkad like a flock."],
     "me-280": ["Scribes at Girsu in {Girsu records} kept detailed accounts of workers and rations for the part of the @ that was managed by the wife of the ruler."],
+    "me-281": ["Tablets from Ur that were written during {Early mention} already contain the word @, although it is not certain what kind of building or office their writers meant by it."],
+    "me-282": ["Under the kings of Ur, who ruled during {Clear example}, a @ took in grain, timber and animals from the provinces and sent other goods back to them in return."],
+    "me-283": ["Sent from the royal court at Isin in {Famous trial}, a murder case came before the @ of Nippur, where a potter and a bird catcher were among those who spoke."],
+    "me-284": ["The theory of @ was put forward in {Proposed} to explain how the first Mesopotamian cities were governed, and it pictured an assembly of free men that elected temporary leaders."],
+    "me-285": ["Tablets dated to {Best recorded} often show the @ working beside a mayor or judges, whereas earlier Sumerian texts give their title but do not explain their duties."],
+    "me-286": ["Writing did not end @ when the first known collection of laws was made in {Written laws}, because judges and families in the region still relied mostly on long practice."],
+    "me-287": ["Entemena of Lagash announced a @ in {First known}, the oldest that is known, and it cancelled barley debts and let people doing forced labour return to their own cities."],
+    "me-288": ["Entemena of Lagash proclaimed @ in {Early example}, cancelling barley loans that carried interest and boasting that he had returned the child to the mother and the mother to the child."],
+    "me-289": ["Ammi-saduqa of Babylon proclaimed a @ in {Famous edict}, in the first year of his reign, and three damaged tablets preserve parts of this cancellation of debts."],
+    "me-290": ["Soldiers from six Sumerian cities were counted and fed at Shuruppak during {Active}, and the tablets recording them are the chief evidence for the @ and its shared defence."],
   };
 
   const WW2_PEOPLE = {

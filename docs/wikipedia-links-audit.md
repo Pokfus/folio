@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12185 | the title is the article |
+| `ok` | 12205 | the title is the article |
 | `redirect-variant` | 646 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1168 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1170 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 331 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 118 | only a disambiguation page; no link could be chosen |
-| `none` | 1927 | nothing matched; no link |
+| `section-redirect` | 332 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 1936 | nothing matched; no link |
 
-**14138 of 16533 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14160 of 16567 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1168)
+## Redirected to a differently named article — check each (1170)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -739,6 +739,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `me-237` **Early Dynastic III** → [Early Dynastic Period (Mesopotamia)](https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)) (from `Early Dynastic III`)
 - `me-242` **Royal Cemetery of Ur** → [Royal Cemetery at Ur](https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur) (from `Royal Cemetery of Ur`)
 - `me-243` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
+- `me-269` **royal titles** → [Imperial, royal and noble ranks](https://en.wikipedia.org/wiki/Imperial,_royal_and_noble_ranks) (from `Royal titles`)
+- `me-275` **sacred marriage** → [Hieros gamos](https://en.wikipedia.org/wiki/Hieros_gamos) (from `Sacred marriage`)
 - `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -1357,7 +1359,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (118)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1448,6 +1450,8 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-965` **minyo** — `Minyo` is a disambiguation page; its links: `Min'yō`
 - `me-074` **polyvalence** — `Polyvalence` is a disambiguation page; its links: `Polyvalence (music)`
 - `me-209` **independent invention** — `Independent invention` is a disambiguation page
+- `me-257` **kunga** — `Kunga` is a disambiguation page; its links: `Kunga (equid)`, `Kunga Group`, `Kunga cake`, `Lagos Kunga`
+- `me-267` **sanga** — `Sanga` is a disambiguation page; its links: `Sanga District`, `Nasiksthan Sanga`, `Rana Sanga`, `Sanga, Angola`, `Sanga, Bhiwani`, `Sanga, Gabon`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1497,7 +1501,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (331)
+## Section redirects — no dedicated page (332)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1704,6 +1708,7 @@ Wikipedia treats these as part of another article. No link.
 - `me-189` **water management** — `Water management` only redirects into `Water resources#Water resource management`
 - `me-214` **emesal** — `Emesal` only redirects into `Sumerian language#Dialects`
 - `me-240` **First Dynasty of Uruk** — `First Dynasty of Uruk` only redirects into `Uruk#First dynasty of Uruk`
+- `me-265` **Battle of Uruk** — `Battle of Uruk` only redirects into `Sargon of Akkad#Nippur inscription`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
 - `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
@@ -1833,7 +1838,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1927)
+## No article found (1936)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3295,6 +3300,15 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-225` **Sumerian kingship** — search suggests `Sumerian King List`, `Sumer`, `List of Mesopotamian dynasties`, `Gutian rule in Mesopotamia`, `Third Dynasty of Ur`
 - `me-228` **Sumerian sculpture** — search suggests `Sumer`, `Sumerian problem`, `Mesopotamia`, `Tell Asmar Hoard`, `Third Dynasty of Ur`
 - `me-229` **votive statue** — search suggests `Early Dynastic Period (Mesopotamia)`, `Art of Mesopotamia`, `Mesopotamia`, `Akkadian Empire`, `Gudea`
+- `me-253` **Reforms of Urukagina** — search suggests `Urukagina`, `Early Dynastic Period (Mesopotamia)`, `Sumer`, `Code of Hammurabi`, `Ningirsu`
+- `me-255` **Sumerian warfare** — search suggests `Warfare in Sumer`, `Sumer`, `List of Mesopotamian dynasties`, `History of Sumer`, `Gutian rule in Mesopotamia`
+- `me-256` **socketed axe** — search suggests `Dilmun`, `Chagar Bazar`, `Bani Surmah`, `Luristan bronze`, `Ancient history`
+- `me-258` **Walls of Uruk** — search suggests `Uruk period`, `Uruk`, `Early Dynastic Period (Mesopotamia)`, `Architecture of Mesopotamia`, `Sumer`
+- `me-259` **Temple Oval** — search suggests `Architecture of Mesopotamia`, `Ziggurat`, `Khafajah`, `Prehistory of Mesopotamia`, `Nippur`
+- `me-262` **Sumerian economy** — search suggests `Economy of Sumer`, `Sumer`, `List of Mesopotamian dynasties`, `Art of Mesopotamia`, `Mesopotamia`
+- `me-272` **antediluvian kings** — search suggests `Sumerian King List`, `Noah`, `Dumuzid`, `Epic of Gilgamesh`, `Alulim`
+- `me-276` **royal ideology** — search suggests `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`, `Akkadian royal titulary`, `Akkadian Empire`, `Uruk period`
+- `me-279` **shepherd king** — search suggests `Mesopotamia`, `Shepherd`, `Psalm 23`, `Sumerian King List`, `Dumuzid`
 - `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
 - `pal-013` **actualism**
 - `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`

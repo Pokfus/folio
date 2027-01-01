@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01T04:02Z",
+ "generated": "2027-01-01T04:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12185,
-  "redirect-broader": 1168,
+  "ok": 12205,
+  "redirect-broader": 1170,
   "redirect-variant": 646,
-  "section-redirect": 331,
-  "none": 1927,
+  "section-redirect": 332,
+  "none": 1936,
   "disambig-resolved": 118,
-  "disambiguation": 118,
+  "disambiguation": 120,
   "list-page": 12,
   "undefined": 2,
   "search-match": 16,
@@ -131292,6 +131292,327 @@
    "answer": "Royal Game of Ur",
    "title": "Royal Game of Ur",
    "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-247": {
+   "answer": "Lagash",
+   "title": "Lagash",
+   "url": "https://en.wikipedia.org/wiki/Lagash",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-248": {
+   "answer": "Stele of the Vultures",
+   "title": "Stele of the Vultures",
+   "url": "https://en.wikipedia.org/wiki/Stele_of_the_Vultures",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-249": {
+   "answer": "Umma–Lagash war",
+   "title": "Umma–Lagash war",
+   "url": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-250": {
+   "answer": "Eannatum",
+   "title": "Eannatum",
+   "url": "https://en.wikipedia.org/wiki/Eannatum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-251": {
+   "answer": "Entemena",
+   "title": "Entemena",
+   "url": "https://en.wikipedia.org/wiki/Entemena",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-252": {
+   "answer": "Urukagina",
+   "title": "Urukagina",
+   "url": "https://en.wikipedia.org/wiki/Urukagina",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-253": {
+   "answer": "Reforms of Urukagina",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Urukagina",
+    "Early Dynastic Period (Mesopotamia)",
+    "Sumer",
+    "Code of Hammurabi",
+    "Ningirsu"
+   ]
+  },
+  "me-254": {
+   "answer": "Lugalzagesi",
+   "title": "Lugal-zage-si",
+   "url": "https://en.wikipedia.org/wiki/Lugal-zage-si",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-255": {
+   "answer": "Sumerian warfare",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Warfare in Sumer",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "History of Sumer",
+    "Gutian rule in Mesopotamia"
+   ]
+  },
+  "me-256": {
+   "answer": "socketed axe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dilmun",
+    "Chagar Bazar",
+    "Bani Surmah",
+    "Luristan bronze",
+    "Ancient history"
+   ]
+  },
+  "me-257": {
+   "answer": "kunga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Kunga",
+   "suggestions": [
+    "Kunga (equid)",
+    "Kunga Group",
+    "Kunga cake",
+    "Lagos Kunga"
+   ]
+  },
+  "me-258": {
+   "answer": "Walls of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "Uruk",
+    "Early Dynastic Period (Mesopotamia)",
+    "Architecture of Mesopotamia",
+    "Sumer"
+   ]
+  },
+  "me-259": {
+   "answer": "Temple Oval",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Ziggurat",
+    "Khafajah",
+    "Prehistory of Mesopotamia",
+    "Nippur"
+   ]
+  },
+  "me-260": {
+   "answer": "Tell Asmar Hoard",
+   "title": "Tell Asmar Hoard",
+   "url": "https://en.wikipedia.org/wiki/Tell_Asmar_Hoard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-261": {
+   "answer": "lost-wax casting",
+   "title": "Lost-wax casting",
+   "url": "https://en.wikipedia.org/wiki/Lost-wax_casting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-262": {
+   "answer": "Sumerian economy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of Sumer",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "Art of Mesopotamia",
+    "Mesopotamia"
+   ]
+  },
+  "me-263": {
+   "answer": "Instructions of Shuruppak",
+   "title": "Instructions of Shuruppak",
+   "url": "https://en.wikipedia.org/wiki/Instructions_of_Shuruppak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-264": {
+   "answer": "Abu Salabikh",
+   "title": "Abu Salabikh",
+   "url": "https://en.wikipedia.org/wiki/Abu_Salabikh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-265": {
+   "answer": "Battle of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Battle of Uruk",
+   "target": "Sargon of Akkad#Nippur inscription"
+  },
+  "me-266": {
+   "answer": "city-state",
+   "title": "City-state",
+   "url": "https://en.wikipedia.org/wiki/City-state",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-267": {
+   "answer": "sanga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Sanga",
+   "suggestions": [
+    "Sanga District",
+    "Nasiksthan Sanga",
+    "Rana Sanga",
+    "Sanga, Angola",
+    "Sanga, Bhiwani",
+    "Sanga, Gabon"
+   ]
+  },
+  "me-268": {
+   "answer": "lugal",
+   "title": "Lugal",
+   "url": "https://en.wikipedia.org/wiki/Lugal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-269": {
+   "answer": "royal titles",
+   "title": "Imperial, royal and noble ranks",
+   "url": "https://en.wikipedia.org/wiki/Imperial,_royal_and_noble_ranks",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Royal titles"
+  },
+  "me-270": {
+   "answer": "ensi",
+   "title": "Ensi (Sumerian)",
+   "url": "https://en.wikipedia.org/wiki/Ensi_(Sumerian)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-271": {
+   "answer": "Enmebaragesi",
+   "title": "Enmebaragesi",
+   "url": "https://en.wikipedia.org/wiki/Enmebaragesi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-272": {
+   "answer": "antediluvian kings",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Noah",
+    "Dumuzid",
+    "Epic of Gilgamesh",
+    "Alulim"
+   ]
+  },
+  "me-273": {
+   "answer": "theocracy",
+   "title": "Theocracy",
+   "url": "https://en.wikipedia.org/wiki/Theocracy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-274": {
+   "answer": "political legitimacy",
+   "title": "Political legitimacy",
+   "url": "https://en.wikipedia.org/wiki/Political_legitimacy",
+   "via": "answer",
+   "status": "ok"
+  },
+  "me-275": {
+   "answer": "sacred marriage",
+   "title": "Hieros gamos",
+   "url": "https://en.wikipedia.org/wiki/Hieros_gamos",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sacred marriage"
+  },
+  "me-276": {
+   "answer": "royal ideology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Indo-Mesopotamia relations",
+    "Early Dynastic Period (Mesopotamia)",
+    "Akkadian royal titulary",
+    "Akkadian Empire",
+    "Uruk period"
+   ]
+  },
+  "me-277": {
+   "answer": "Ur-Nanshe",
+   "title": "Ur-Nanshe",
+   "url": "https://en.wikipedia.org/wiki/Ur-Nanshe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-278": {
+   "answer": "royal justice",
+   "title": "Royal justice",
+   "url": "https://en.wikipedia.org/wiki/Royal_justice",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-279": {
+   "answer": "shepherd king",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Shepherd",
+    "Psalm 23",
+    "Sumerian King List",
+    "Dumuzid"
+   ]
+  },
+  "me-280": {
+   "answer": "royal household",
+   "title": "Royal household",
+   "url": "https://en.wikipedia.org/wiki/Royal_household",
    "via": "glossary",
    "status": "ok"
   }
