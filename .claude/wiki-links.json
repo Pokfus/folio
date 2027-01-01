@@ -97645,10 +97645,11 @@
   },
   "jp-387": {
    "answer": "Kiyosu conference",
-   "title": "The Kiyosu Conference",
-   "url": "https://en.wikipedia.org/wiki/The_Kiyosu_Conference",
-   "via": "search",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-388": {
    "answer": "Kyushu campaign",
@@ -97914,11 +97915,11 @@
   },
   "jp-350": {
    "answer": "Kunitomo",
-   "title": "Kunitomo Ikkansai",
-   "url": "https://en.wikipedia.org/wiki/Kunitomo_Ikkansai",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Kunitomo"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-361": {
    "answer": "Luís Fróis",
