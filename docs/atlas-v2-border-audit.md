@@ -353,6 +353,8 @@ ring fixes carrying `years` (a ring fix may now do so; the build refuses a step 
 | `roman-kingdom-early` | 750–601 BCE | the *ager Romanus antiquus*: the belt five to six Roman miles out, after Colonna 1991, read off Fulminante's fig. 1 | 187.8 km² | 188.2 km² (Fulminante p. 9) |
 | `roman-kingdom-late` | 600–481 BCE | sea to Alban Hills: Rio Galeria, Aniene to Collatia, west of Gabii and Tusculum, round the Alban lake, the Solfarata stream, the coast | 864.6 km² | 822 km² in 510 BCE (Beloch, in Oakley 1993 p. 12) |
 
+**Built** (`history.bin`, the faces): 188 km² in 750–601 BCE and 872 km² in 600–481 BCE, so `hs-016` asks for 600 BCE.
+
 Fig. 1 is not isotropic: 22.2 px/km across and 18.3 px/km down at 330 dpi, fixed on Gabii, Lavinium and Ardea. Streams are
 OpenStreetMap's (Overpass, 2027-01-01), simplified to 120 m (the Aniene to 300 m in the later ring).
 
