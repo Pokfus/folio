@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12164 | the title is the article |
-| `redirect-variant` | 647 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12160 | the title is the article |
+| `redirect-variant` | 646 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1162 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1160 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 328 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 329 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1912 | nothing matched; no link |
+| `none` | 1918 | nothing matched; no link |
 
-**14112 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14105 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1162)
+## Redirected to a differently named article — check each (1160)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -465,7 +465,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-431` **Abu'l-Fazl** → [Abul Fazl](https://en.wikipedia.org/wiki/Abul_Fazl) (from `Abu'l-Fazl`)
 - `in-444` **Jahangirnama** → [Tuzk-e-Jahangiri](https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri) (from `Jahangirnama`)
 - `in-466` **Maratha War of Independence** → [Deccan wars](https://en.wikipedia.org/wiki/Deccan_wars) (from `Maratha War of Independence`)
-- `in-471` **Umara** → [Emir](https://en.wikipedia.org/wiki/Emir) (from `Umara`)
 - `in-473` **Mughal economy** → [Economy of the Mughal Empire](https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire) (from `Mughal economy`)
 - `in-485` **Baji Rao I** → [Bajirao I](https://en.wikipedia.org/wiki/Bajirao_I) (from `Baji Rao I`)
 - `in-486` **Maratha Confederacy** → [Maratha Empire](https://en.wikipedia.org/wiki/Maratha_Empire) (from `Maratha Confederacy`)
@@ -965,13 +964,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ru-262` **Raskol** → [Schism of the Russian Church](https://en.wikipedia.org/wiki/Schism_of_the_Russian_Church) (from `Raskol`)
 - `ru-272` **Stepan Razin** → [Stenka Razin](https://en.wikipedia.org/wiki/Stenka_Razin) (from `Stepan Razin`)
 - `ru-294` **Pruth River Campaign** → [Russo-Turkish War (1710–1713)](https://en.wikipedia.org/wiki/Russo-Turkish_War_(1710%E2%80%931713)) (from `Pruth River Campaign`)
-- `ru-311` **Tsarevich Alexei** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei`)
+- `ru-311` **Tsarevich Alexei Petrovich** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei Petrovich`)
 - `ru-353` **annexation of the Crimean Khanate** → [1783 Russian annexation of Crimea](https://en.wikipedia.org/wiki/1783_Russian_annexation_of_Crimea) (from `Annexation of the Crimean Khanate`)
 - `ru-354` **New Russia** → [Novorossiya](https://en.wikipedia.org/wiki/Novorossiya) (from `New Russia`)
 - `ru-368` **Charter to the Nobility** → [Charter to the Gentry](https://en.wikipedia.org/wiki/Charter_to_the_Gentry) (from `Charter to the Nobility`)
 - `ru-372` **Russian America** → [Russian colonization of North America](https://en.wikipedia.org/wiki/Russian_colonization_of_North_America) (from `Russian America`)
 - `ru-376` **Freemasonry in Russia** → [History of Freemasonry in Russia](https://en.wikipedia.org/wiki/History_of_Freemasonry_in_Russia) (from `Freemasonry in Russia`)
-- `ru-380` **Mikhailovsky Castle** → [Saint Michael's Castle](https://en.wikipedia.org/wiki/Saint_Michael's_Castle) (from `Mikhailovsky Castle`)
 - `ru-414` **Alexey Arakcheyev** → [Aleksey Arakcheyev](https://en.wikipedia.org/wiki/Aleksey_Arakcheyev) (from `Alexey Arakcheyev`)
 - `ru-422` **Official Nationality** → [Orthodoxy, Autocracy, and Nationality](https://en.wikipedia.org/wiki/Orthodoxy,_Autocracy,_and_Nationality) (from `Official Nationality`)
 - `ru-442` **Great Reforms** → [Government reforms of Alexander II of Russia](https://en.wikipedia.org/wiki/Government_reforms_of_Alexander_II_of_Russia) (from `Great Reforms`)
@@ -1489,7 +1487,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (328)
+## Section redirects — no dedicated page (329)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1784,6 +1782,7 @@ Wikipedia treats these as part of another article. No link.
 - `ru-158` **Boyar Duma** — `Boyar Duma` only redirects into `Duma#Boyar duma`
 - `ru-212` **oprichnik** — `Oprichnik` only redirects into `Oprichnina#Organization`
 - `ru-308` **civil script** — `Civil script` only redirects into `Reforms of Russian orthography#18th-century changes`
+- `ru-380` **assassination of Paul I** — `Assassination of Paul I` only redirects into `Paul I of Russia#Assassination`
 - `ru-514` **Potemkin mutiny** — `Potemkin mutiny` only redirects into `Russian battleship Potemkin#Mutiny`
 - `ru-588` **military specialists** — `Military specialist` only redirects into `Military history of the Soviet Union#Tsarist and revolutionary background`
 - `ru-647` **assassination of Sergei Kirov** — `Assassination of Sergei Kirov` only redirects into `Sergei Kirov#Assassination`
@@ -1822,7 +1821,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1912)
+## No article found (1918)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2671,9 +2670,11 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-463` **Coronation of Shivaji** — search suggests `Shivaji`, `Raja Shivaji (film)`, `Bhonsle (clan)`, `Gaga Bhatt`, `Bhonsle dynasty`
 - `in-468` **Execution of Guru Tegh Bahadur** — search suggests `Guru Tegh Bahadur`, `Guru Gobind Singh`, `Anandpur Sahib`, `Banda Singh Bahadur`, `Mata Gujri`
 - `in-470` **Satnami revolt** — search suggests `Satnampanth`, `Guru Balakdas`, `Sadh`, `Aurangzeb`, `Akhara`
+- `in-471` **Umara**
 - `in-474` **Death of Aurangzeb** — search suggests `Aurangzeb`, `Deccan wars`, `Execution of Sambhaji`, `Bahadur Shah I`, `Guru Tegh Bahadur`
 - `in-476` **Later Mughals** — search suggests `Mughal Empire`, `Mughal–Portuguese conflicts`, `Nader Shah's invasion of India`, `Mughal dynasty`, `List of battles involving the Mughal Empire`
 - `in-480` **Nader Shah's sack of Delhi** — search suggests `Nader Shah's invasion of India`, `Ahmad Shah Durrani`, `Muhammad Shah`, `Campaigns of Nader Shah`, `Nader Shah's Central Asian campaign`
+- `in-498` **Successor states**
 - `in-514` **Dual government** — search suggests `Government of India`, `Government of India Act 1919`, `Pitt's India Act`, `Overseas Citizenship of India`, `Tibetan dual system of government`
 - `in-573` **Indian Army in the First World War** — search suggests `Indian Army during World War I`, `Indian Army during World War II`, `India in World War II`, `Indian War of Independence`, `Indian Army`
 - `in-574` **Indian Army in the Second World War** — search suggests `India in World War II`, `Indian Army during World War I`, `Indian Army during World War II`, `British Indian Army`, `Indian Army`
@@ -3596,14 +3597,16 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-280` **Peter's seizure of power**
 - `ru-289` **founding of Saint Petersburg**
 - `ru-290` **building of Saint Petersburg**
-- `ru-301` **Spiritual Regulation** — search suggests `Central Spiritual Board of Buddhists of the USSR`, `Russian Empire`, `United Russia`, `Catherine the Great`, `French invasion of Russia`
+- `ru-301` **abolition of the Moscow Patriarchate** — search suggests `2018 Moscow–Constantinople schism`, `Joining of the Archdiocese of Russian Orthodox Churches in Western Europe to the Moscow Patriarchate`, `Metropolis of Kiev (Patriarchate of Moscow)`, `Moscow Synodal Choir`, `Ukrainian Autocephalous Orthodox Church`
 - `ru-302` **soul tax** — search suggests `The Russian Tax Debate of 1870–1871`, `Dead Souls`, `Poll tax`, `Matryoshka doll`, `Russian Empire`
 - `ru-303` **recruit levy** — search suggests `Levy`, `Iraq Levies`, `Clifford J. Levy`, `Russian Empire`, `Tsarist Russia`
-- `ru-304` **Decree on Single Inheritance** — search suggests `Pomeshchik`, `Inheritance tax`, `Majorat`, `Tsarist Russia`, `Votchina`
-- `ru-305` **possessional peasants** — search suggests `Serfdom in Russia`, `Tambov Rebellion`, `Russian Empire`, `State peasant`, `Economy of Tsarist Russia`
-- `ru-307` **Petrine assemblies** — search suggests `Tsarist Russia`, `Russian Empire`, `Peter the Great`, `Primacy of Peter`, `Saint Petersburg`
+- `ru-304` **Petrine nobility** — search suggests `Tsarist Russia`, `Russian Empire`, `Feodor III of Russia`, `Peter II of Russia`, `Primacy of Peter`
+- `ru-305` **Petrine industry** — search suggests `Tsarist Russia`, `Economy of Tsarist Russia`, `Peter the Great`, `Saint Petersburg`, `Women in Russia`
+- `ru-306` **Ural ironworks** — search suggests `Ural (region)`, `Yekaterinburg`, `Ironworks`, `Izhevsk`, `Sverdlovsk Oblast`
+- `ru-307` **Petrine cultural reforms** — search suggests `Reforms of Russian orthography`, `Tsarist Russia`, `Russian Empire`, `Government reform of Peter the Great`, `Economy of Tsarist Russia`
 - `ru-312` **law of succession of 1722** — search suggests `Peter Petrovich, Tsarevich of Russia`, `1722`, `List of heirs to the Russian throne`, `Emperor of Russia`, `Peter the Great: His Law on the Imperial Succession`
-- `ru-314` **household census of 1710** — search suggests `Slavery in Russia`, `Abatsky District`, `Corrales, New Mexico`, `Pushkin, Saint Petersburg`, `Staraya Russa`
+- `ru-314` **cost of the Petrine reforms** — search suggests `Economy of Tsarist Russia`, `Russian Empire`, `History of Russia`, `Military history of Tsarist Russia`, `Jesuits`
+- `ru-315` **image of Peter the Great** — search suggests `Peter the Great`, `The Moor of Peter the Great`, `Summer Palace of Peter the Great`, `Flag of Russia`, `Russian nobility`
 - `ru-316` **era of palace revolutions** — search suggests `History of Russia (1721–1796)`, `Winter Palace`, `Russian Revolution`, `Great Gatchina Palace`, `Outline of the Russian Revolution`
 - `ru-322` **Bironovshchina** — search suggests `History of Russia (1721–1796)`, `Ernst Johann von Biron`
 - `ru-327` **coup of 1741** — search suggests `Ivan VI of Russia`, `1741 in Russia`, `Catherine Antonovna of Brunswick`, `Russo-Swedish War (1741–1743)`, `1741`
@@ -3613,8 +3616,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-342` **coronation of Catherine II** — search suggests `Catherine the Great`, `Coronation of the Russian monarch`, `Peter II of Russia`, `Imperial Crown of Russia`, `Coronation of Bokassa I and Catherine`
 - `ru-344` **Legislative Commission** — search suggests `2026 Russian legislative election`, `Russian legislative elections`, `1912 Russian legislative election`, `Nakaz`, `1990 Russian Supreme Soviet election`
 - `ru-346` **secularisation of church lands** — search suggests `Peter III of Russia`, `Catherine the Great`, `Metropolis of Moscow and all Rus'`, `Secularization`, `Palmarian Catholic Church`
+- `ru-356` **founding of Sevastopol and Odesa** — search suggests `Odesa`, `Russian rescue ship Kommuna`, `2014 Russian annexation of Crimea`, `2014 pro-Russian unrest in Ukraine`, `Russia–NATO relations`
 - `ru-367` **provincial reform of 1775** — search suggests `Governorate (Russia)`, `1775`, `Catherine the Great`, `Yemelyan Pugachev`, `Baltic Governorates`
 - `ru-369` **Charter to the Towns** — search suggests `Russia`, `Magadan`, `Federal subjects of Russia`, `Russo-Ukrainian war`, `Anadyr (town)`
+- `ru-394` **annexation of Bessarabia** — search suggests `Bessarabia Governorate`, `Bessarabian question`, `Russian invasion`, `Bessarabia`, `Union of Bessarabia with Romania`
 - `ru-412` **Semyonovsky Regiment mutiny** — search suggests `Semyonovsky Life Guards Regiment`, `Preobrazhensky Life Guards Regiment`, `Russian Naval Infantry`, `Russian Imperial Guard`, `Russian Revolution of 1905`
 - `ru-424` **cast-iron statute** — search suggests `Russia`, `Brass knuckles`, `History of metallurgy in the Urals`, `Royal Mail`, `Russia under Vladimir Putin`
 - `ru-445` **redemption payments** — search suggests `Emancipation reform of 1861`, `Economy of Tsarist Russia`, `Russian Empire`, `Bond (finance)`, `Redemptioner`

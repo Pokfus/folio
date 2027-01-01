@@ -97,6 +97,7 @@ const UNSUPPORTED_DAYS = {
   "cnh-887": { birth: "16 February 538 CE", death: "3 August 597 CE" },  // Dec 2026: only wikis print the days; his biography puts the death in the 11th lunar month
   "in-309": { death: "13 January 1287" },  // Dec 2026: only wikis print the day; Jackson, The Delhi Sultanate, p. 53 gives 685 AH / 1287
   "in-378": { death: "14 May 1626" },  // Dec 2026: sources give both 11 and 14 May 1626; the History and Culture of the Indian People 7, p. 443 has May
+  "in-449": { birth: "27 April 1593" },  // Dec 2026: only wikis and unsourced lists print the day; the official Taj Mahal site gives April 1593
   "jp-065": { birth: "7 February 574 CE" },  // Dec 2026: only wikis print a day, and they disagree on it; the opened sources give 574 at most
   "jp-202": { birth: "9 May 1147" },  // Dec 2026: only lists print the day; the opened sources give 1147
   "jp-225": { birth: "27 May 1141" },  // Dec 2026: only wikis print the day; the opened sources give 1141

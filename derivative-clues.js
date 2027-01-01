@@ -2075,7 +2075,7 @@
       if (label === "Berlin wired") return "Barbed wire divided Berlin on " + blank + ", turning the border between the two parts of the city into a physical barrier along the " + term + ".";
       if (label === "Hungary opened") return "Hungary opened a gap in the " + term + " on " + blank + " by taking down the barbed wire that had helped to divide Europe into two blocs.";
     }
-    if (id === "ru-391" && label === "End") return "The " + term + " ended on " + blank + " by the Gregorian calendar, when Russia and Sweden signed the peace at Fredrikshamn, now the Finnish town of Hamina.";
+    if (id === "ru-391" && label === "End") return "The " + term + " ended on " + blank + " by the Julian calendar, when Russia and Sweden signed the peace at Fredrikshamn, now the Finnish town of Hamina.";
     if (id === "ru-731") {
       if (label === "Prices freed") return "As part of the " + term + ", the Russian government lifted price controls on " + blank + " for about 90% of final goods and services.";
       if (label === "Gaidar in office") return "Yegor Gaidar served in the Russian government during " + blank + ", the period in which he launched the " + term + " to dismantle Soviet economic controls.";
@@ -2144,7 +2144,6 @@
       const opponent = hint.startsWith("date 1") ? "Saturninus" : hint.startsWith("date 2") ? "Catiline" : "Julius Caesar";
       return "The Roman Senate invoked the " + term + " against " + opponent + " in " + blank + ", using its strongest emergency measure against someone it regarded as an enemy at home.";
     }
-    if (id === "ru-373" && label === "New charters") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two new charters granted to the " + term + " came in " + blank + " and renewed its privileges in Russia’s Alaskan colonies.";
     if (id === "ru-742" && label === "Ukraine cut-offs") return hint?.startsWith("date 1")
       ? "A dispute over gas prices between " + term + " and Ukraine in " + blank + " reduced supplies to Central and Western Europe and raised doubts over Russia’s reliability."
       : "In " + blank + " a dispute between " + term + " and Ukraine stopped gas deliveries to 18 European countries, leaving many people in the Balkans without heating.";
@@ -2222,7 +2221,6 @@
       if (label === "Roman rule") return "When the Roman general Pompey took control of Syria in " + blank + ", the Greek city of " + term + " became the capital of the new province.";
     }
     if (id === "ru-340" && label === "Coup") return "On " + blank + " by the Julian calendar, the guards of Saint Petersburg staged the " + term + " that replaced Emperor Peter III with his wife Catherine II.";
-    if (id === "ru-340" && label === "Gregorian") return "On " + blank + " by the Gregorian calendar, guards in Saint Petersburg overthrew Peter III in the " + term + " that brought Catherine II to the throne.";
     if (id === "jp-956" && label === "Inoue lectures") return "In lectures published during " + blank + ", the Buddhist philosopher Inoue Enryō examined more than 400 mysteries and helped popularise the word " + term + " in Japan.";
     if (id === "jp-358" && label === "Counted") return "In " + blank + ", Alessandro Valignano estimated that the " + term + " numbered 150,000 in Japan, roughly a quarter of all the Christians in Asia.";
     if (id === "jp-358" && label === "At the ban") return "When the Tokugawa government banned Christianity in " + blank + ", Japan had nearly 300,000 " + term + ", many of whom continued to practise their faith in secret.";

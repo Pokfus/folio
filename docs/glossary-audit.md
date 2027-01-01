@@ -221,6 +221,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### Russia 301–400 · 1.2480
+
+The combined audit of `ru-301`–`ru-400` rewrote 99 paired entries to three to five sentences and 100–120 words, each with at least three works; `ru-377` uses *French Revolution*, which is unchanged. Twelve slugs are new, 11 of them for cards whose answer changed, and *Recruit levy*, whose name was an alias of *Conscription in the Russian Empire*; the entries of the old answers stay. *Bronze Horseman* loses a popup map that marked the centre of the city. The register was regenerated after its list of changes had been inspected: only entries paired with these cards or with their old answers. *Shōsōin medicines*, retired earlier, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-301-400.md`.
+
 ### Russia 201–300 · 1.2475
 
 The combined audit of `ru-201`–`ru-300` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. Fifteen slugs are new, 14 of them for cards whose answer changed; the entries of the old answers stay. The register was regenerated after its list of changes had been inspected: entries paired with these cards, those of India 201–300, whose card digests had moved on `main`, and a few whose alias or card had changed. *Shōsōin medicines*, retired on `main`, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-201-300.md`.
@@ -1009,6 +1013,10 @@ The combined audit of the fourth hundred India cards rewrote or added the 100 en
 ### Japan `jp-201`–`jp-300` · 31 December 2026
 
 The combined audit of the third hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Mōko Shūrai Ekotoba, Takashima Kōzaki Site and Yongle Tongbao now have the works and dates they lacked, and stay open until their popups are seen again. Wokou, Tōdai-ji and Great Buddha of Nara were corrected with them. The other stale reviews of Japanese entries were already on main.
+
+### India `in-401`–`in-500` · 1 January 2027
+
+The combined audit of the fifth hundred India cards rewrote or added the 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. None had been signed off before, so no review was reopened. Jaipur (founded in 1727) and Khyber Pass were corrected with them. The 25 stale reviews the check lists (mostly Japanese entries, with Hampi and Jupiter) were already on main.
 
 ### Japan `jp-301`–`jp-400` · 1 January 2027
 

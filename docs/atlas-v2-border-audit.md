@@ -248,6 +248,8 @@ polity, and adds the card's own place.
 
 ## 7. The correction of 2026-10-18: the Roman Kingdom's polygon, adapted
 
+> **Superseded 2027-01-01 by §7.2**: the notched ring below is no longer drawn. The mechanism (`from`, `check`, `over`) stands.
+
 **The decision.** The owner took option (a) of §4 in a narrow form: Cliopatria's row is corrected in the build, for the Roman Kingdom
 ONLY, by a dated, documented geometry fix that the build verifies on every run — and the upstream issue is written (below) rather than
 the row left as it was. Nothing else of §4 is touched: the other 48 *source* entries stand in `seats-known.json` as before, and no seat
@@ -338,6 +340,29 @@ any of the 48 other *source* entries of §2, which wait for the owner as §4 say
 > **What I did meanwhile.** Folio (folio.study), which draws Cliopatria's borders, opens the east edge around Rome by a 5.8 × 6.0 km notch
 > (+4 % of area) and treats that overlap as the Kingdom's, labelled as Folio's adaptation of your CC BY 4.0 data on its credits page. I will
 > drop the adaptation when a corrected row ships.
+
+### 7.2 The outline redrawn (2027-01-01): two sourced stages in place of the notched block
+
+**Why.** The owner, on card `hs-016`: the Kingdom's borders "look very unnatural and can't possibly be accurate". They were right. §7 kept
+Cliopatria's pentagon and cut a rectangle round Rome; the block is mostly Veii's land north of the Tiber. The §7 fix is **replaced** by two
+ring fixes carrying `years` (a ring fix may now do so; the build refuses a step that straddles them). `polity-spec.json` splits the
+700–501 BCE row at 600 with `exceptYears` + `rowsAt`.
+
+| fix | years | what it draws | ring | published figure |
+|---|---|---|---|---|
+| `roman-kingdom-early` | 750–601 BCE | the *ager Romanus antiquus*: the belt five to six Roman miles out, after Colonna 1991, read off Fulminante's fig. 1 | 187.8 km² | 188.2 km² (Fulminante p. 9) |
+| `roman-kingdom-late` | 600–481 BCE | sea to Alban Hills: Rio Galeria, Aniene to Collatia, west of Gabii and Tusculum, round the Alban lake, the Solfarata stream, the coast | 864.6 km² | 822 km² in 510 BCE (Beloch, in Oakley 1993 p. 12) |
+
+**Built** (`history.bin`, the faces): 188 km² in 750–601 BCE and 872 km² in 600–481 BCE, so `hs-016` asks for 600 BCE.
+
+Fig. 1 is not isotropic: 22.2 px/km across and 18.3 px/km down at 330 dpi, fixed on Gabii, Lavinium and Ardea. Streams are
+OpenStreetMap's (Overpass, 2027-01-01), simplified to 120 m (the Aniene to 300 m in the later ring).
+
+**What is sourced and what is not.** The early line is a published reconstruction, but its date is disputed: Alföldi and Scheid put the belt
+in the 5th century BCE. The later line is an **estimate**: its area is Beloch's within about 5 %, and the places inside or on it are Livy's conquests
+(1.29, 1.33, 1.38), but the course between them is Folio's inference along streams and high ground. The step at 600 BCE stands for
+conquests tradition spreads over several reigns. The Republic's rows of 480–338 BCE (`rome`) are still Cliopatria's block and are NOT
+corrected here.
 
 ## 8. The corrections of 2026-12-06: two areas added to Rome from a second open source
 
