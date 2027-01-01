@@ -515,7 +515,7 @@ window.ATLAS_CARD_NEIGHBOURS = {"format":1,"layers":{"us-states":{"Alabama":["Fl
 "Neo-Assyrian Empire":["Elam","Kingdom of Kush"],
 "Urartu":["Neo-Assyrian Empire"],
 "Chu":["Han (state)","Lu","Qi","Qin"],
-"Etruria":["Roman Kingdom"],
+"Etruria":[],
 "Jin":["Chu","Later Zhou","Qi","Qin","Song","Yan"],
 "Lu":["Qi","Song"],
 "Qi":["Chu","Han (state)","Lu","Wei","Yan","Zhao"],

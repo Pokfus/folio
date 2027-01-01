@@ -19,6 +19,9 @@
      · `reg:<NE id>` (islands groups, ranges, deserts, plains…): Natural Earth's region polygon of that id; `sea:<NE id>`: its marine polygon;
      · a places.js row: Natural Earth's region or marine polygon with the row's Wikidata id; else OpenStreetMap's polygon whose `wikidata` tag is the
        row's item, found through Nominatim (`--fetch` asks and caches the answers in area-outlines-osm.json; the build reads only the cache).
+     · ECO below (2027-01-01): a desert no source above outlines, as the union of RESOLVE's ecoregions of that desert.
+   A geography question's locator (`ask`) whose card names no area place is joined to the registry BY NAME (2027-01-01: World Geography's and Russia's
+   deserts, plains, islands and lakes were dots, and Find it scored a desert within 150 km of its dot).
    A place none of these answers keeps the window's old drawing; the build lists them.
 
    Rings are simplified (Douglas–Peucker, a hundredth of the ring's own size, never under 0.002° or over 0.05°) and rounded to 0.001°. Nothing is
@@ -39,6 +42,11 @@ const AREA = new Set(["sea", "ocean", "strait", "gulf", "lake", "island", "islan
 const WATER = new Set(["sea", "ocean", "strait", "gulf", "lake"]);
 const ISLAND_SNAP_KM = 6;
 const BUDGET = 600000;
+const ASK_KINDS = new Set(["lake", "island", "island-group", "region"]), ASK_KM = 500;   // the kinds an unplaced question is joined to by name, and how far the row's label point may lie from the card's (Cuba's is 402 km, a homonym's is not near)
+/* card → the RESOLVE 2017 ecoregions whose union is its outline. The Arabian Desert: the ecoregions RESOLVE itself names a desert on the peninsula — 809 Arabian desert, 810 Arabian sand desert, 811 Arabian-Persian Gulf
+   coastal plain desert, 831 North Arabian desert, 840 South Arabian plains and plateau desert. The Red Sea coast, the western highlands and the fog coast are ecoregions of their own and stay out. */
+const ECO = { "gw-915": { id: "eco:arabian-desert", ids: [809, 810, 811, 831, 840] } };
+const ECO_MIN_KM2 = 3000;   // an islet, an oasis hole or a detached patch smaller than this is left out of the union
 
 /* ---------- geometry ---------- */
 function dp(pts, eps) {
@@ -104,9 +112,17 @@ function wanted(reg) {
   new Function("window", fs.readFileSync(path.join(DATA, "glossary-places.js"), "utf8"))(g.window);
   const GP = g.window.ATLAS_GLOSSARY_PLACES, gloss = {}, cards = {}, ids = new Set();
   for (const [slug, w] of Object.entries(GP.windows)) { if (w[3] || !AREA.has(w[2])) continue; const id = GP.ids[slug]; const row = id && reg.rows.get(id); if (row && AREA.has(row.kind)) { gloss[slug] = id; ids.add(id); } }
+  const byName = new Map(); for (const q of reg.rows.values()) if (ASK_KINDS.has(q.kind) && q.at) for (const n of [q.name].concat(q.aliases || [])) { const k = R.fold(n || ""); if (!k) continue; if (!byName.has(k)) byName.set(k, []); byName.get(k).push(q); }
+  const askRow = (L) => {   // the nearest row of the locator's name; the gazetteer calls a lake by its bare name too ("Baikal")
+    const k = R.fold(L.name || ""), lake = /^lake /i.test(L.name || "");
+    const l = (byName.get(k) || []).concat(lake ? (byName.get(R.fold(L.name.replace(/^lake /i, ""))) || []).filter((q) => q.kind === "lake") : []);
+    return l.map((q) => ({ q, d: nearKm(L.at, [q.at, q.at]) })).filter((x) => x.d <= ASK_KM).sort((a, b) => a.d - b.d).map((x) => x.q)[0] || null;
+  };
   for (const c of loadCards().cards) {
     if (!c.locator) continue;
-    const rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean); if (!rows.length) continue;
+    if (ECO[c.id]) { cards[c.id] = ECO[c.id].id; continue; }
+    const rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean); if (!rows.some((q) => AREA.has(q.kind)) && c.locator.ask && !c.locator.kind && c.locator.at) { const hit = askRow(c.locator); if (hit) { cards[c.id] = hit.id; ids.add(hit.id); continue; } }
+    if (!rows.length) continue;
     const f = R.fold(c.locator.name || ""), named = rows.find((q) => R.fold(q.name || "") === f || (q.aliases || []).some((a) => R.fold(a) === f)), pick = named || rows[0];
     if (AREA.has(pick.kind) && pick.kind !== "river") { cards[c.id] = pick.id; ids.add(pick.id); }
   }
@@ -182,6 +198,18 @@ function build() {
     const out = finish(rings); if (!out.length) { missing.push(id + " " + row.name + " (no ring survives)"); continue; }
     places[id] = [kind === "lake" ? "k" : WATER.has(kind) ? "w" : "l", out]; from[id] = how;   // a lake is "k": the windows paint it unmasked (a lake is not in the sea mask)
   }
+  const ecoRows = Object.values(ECO); if (ecoRows.length) {
+    const PC = require("polygon-clipping"), file = path.join(ensureSource("resolve-ecoregions-2017").dir, "Ecoregions2017"), t = readDbf(file + ".dbf", "utf8").rows, got = new Map(); let i = 0;
+    for (const rec of readShp(file + ".shp")) { const id = Number(t[i++].ECO_ID); if (ecoRows.some((e) => e.ids.includes(id))) got.set(id, rec.parts.map((xy) => { const g = []; for (let k = 0; k < xy.length; k += 2) g.push([xy[k], xy[k + 1]]); return g; })); }
+    const km2 = (g) => { const c = Math.cos(g[0][1] * Math.PI / 180); let a = 0; for (let j = 0, m = g.length - 1; j < g.length; m = j++) a += g[m][0] * g[j][1] - g[j][0] * g[m][1]; return Math.abs(a) / 2 * c * 111.195 * 111.195; };
+    for (const e of ecoRows) {
+      const miss = e.ids.filter((q) => !got.has(q)); if (miss.length) throw new Error(e.id + ": no ecoregion " + miss.join(", "));
+      // one ecoregion's rings are its even-odd region; the ecoregions share their borders, so the union has no inner line
+      const multi = e.ids.map((q) => PC.xor(...got.get(q).filter((g) => km2(g) >= 50).map((g) => [[g]])));
+      const rings = PC.union(...multi).sort((a, b) => km2(b[0]) - km2(a[0]))[0].filter((g) => km2(g) >= ECO_MIN_KM2);   // the largest polygon and its holes: a detached piece (Sinai and the Negev) is another desert
+      places[e.id] = ["l", finish(rings)]; from[e.id] = "resolve-ecoregions"; console.log(e.id + ": " + rings.length + " rings, " + Math.round(rings.reduce((n, g) => n + km2(g), 0)) + " km² (holes counted)");
+    }
+  }
   return { W, places, from, missing, toFetch, osm };
 }
 
@@ -200,7 +228,7 @@ if (fetchOsm && res.toFetch.length) {
 }
 const keep = (o) => { const out = {}; for (const [k, v] of Object.entries(o)) if (res.places[v]) out[k] = v; return out; };
 const payload = { format: 1, places: res.places, cards: keep(res.W.cards), gloss: keep(res.W.gloss) };
-const sources = headerSources(["ne-10m-regions-polys", "ne-10m-marine-polys", "osm-land-polygons", "hydrolakes"]).concat(Object.values(res.from).some((h) => h.startsWith("osm")) ? [{ id: "osm-nominatim-areas", name: "OpenStreetMap — the polygons of the regions, islands and waters whose wikidata tag is the item of a place Folio's windows show, found through Nominatim (area-outlines-osm.json)", version: "as cached in .claude/atlas-build/area-outlines-osm.json", url: "https://nominatim.openstreetmap.org/", licence: "ODbL-1.0", licenceUrl: "https://www.openstreetmap.org/copyright", attribution: "© OpenStreetMap contributors, Open Database License (ODbL) 1.0.", retrieved: "2026-12-04", sha256: null }] : []);
+const sources = headerSources(["ne-10m-regions-polys", "ne-10m-marine-polys", "osm-land-polygons", "hydrolakes", "resolve-ecoregions-2017"]).concat(Object.values(res.from).some((h) => h.startsWith("osm")) ? [{ id: "osm-nominatim-areas", name: "OpenStreetMap — the polygons of the regions, islands and waters whose wikidata tag is the item of a place Folio's windows show, found through Nominatim (area-outlines-osm.json)", version: "as cached in .claude/atlas-build/area-outlines-osm.json", url: "https://nominatim.openstreetmap.org/", licence: "ODbL-1.0", licenceUrl: "https://www.openstreetmap.org/copyright", attribution: "© OpenStreetMap contributors, Open Database License (ODbL) 1.0.", retrieved: "2026-12-04", sha256: null }] : []);
 const body = "/* sources: " + JSON.stringify(sources) + " */\n" +
   "/* atlas/data/area-outlines.js — GENERATED by .claude/atlas-build/build-area-outlines.js (docs/atlas-v2-card-windows.md \"Areas shaded, never a dot\"). Do not edit.\n" +
   "   `places`: registry id → [\"l\" land | \"w\" sea | \"k\" lake, rings as flat [lon, lat, lon, lat…] arrays]; `cards`: card id → the registry id of its own place; `gloss`: glossary slug → registry id.\n" +
