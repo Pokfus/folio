@@ -51883,7 +51883,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            draws and names its river, and one whose term does not, does not — visibly, on the card. */
         const al = (window.GLOSSARY_ALIASES || {})[t.replace(/\s+/g, "_")] || (window.GLOSSARY_ALIASES || {})[t];
         if (Array.isArray(al)) al.forEach((a) => { const v = String(a || "").trim(); if (v) termName.set(v.toLowerCase(), t); });
-        locRiverNames(c).forEach((v) => termName.set(v, t));
+        // a BATTLE fought along a river (in-049, ww2-342) is not the river's name: the line carries the locator's own name
+        const rivT = (c.tags || []).includes("battle") && c.locator && c.locator.name ? c.locator.name : t;
+        locRiverNames(c).forEach((v) => termName.set(v, rivT));
       }
       const l = cardLocator(c);
       /* A REGION AND A RANGE ARE LEFT OFF EVERY OTHER CARD'S MAP (Aug 2026, on request: "Regions and
