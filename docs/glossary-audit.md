@@ -1017,3 +1017,7 @@ The combined audit of the third hundred Japan cards rewrote the 100 entries that
 ### India `in-401`–`in-500` · 1 January 2027
 
 The combined audit of the fifth hundred India cards rewrote or added the 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. None had been signed off before, so no review was reopened. Jaipur (founded in 1727) and Khyber Pass were corrected with them. The 25 stale reviews the check lists (mostly Japanese entries, with Hampi and Jupiter) were already on main.
+
+### Japan `jp-301`–`jp-400` · 1 January 2027
+
+The combined audit of the fourth hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Red seal ships had been signed off earlier and is reopened as `research` until its popup is seen again. Yari, Tanegashima and Tōsei gusoku were already open, and now have the works they lacked. Yi Sun-sin is shared with a Korea card and was rewritten with both in mind. The alias "Ise" was taken off Ise Grand Shrine, because it also names a province, a city and a family. The other stale reviews were already on main.

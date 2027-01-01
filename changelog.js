@@ -35,12 +35,12 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2482", released: "2027-01-01T01:46Z" };
+window.FOLIO_VERSION = { v: "1.2483", released: "2027-01-01T02:01Z" };
 
 window.CHANGELOG = [
   {
     d: "2027-01-01",
-    t: "Russia and Mughal India rechecked, early Rome’s borders and Find it",
+    t: "Japan, Russia and Mughal India rechecked, and early Rome’s borders",
     items: [
       "The <b>Roman Kingdom</b>’s borders are redrawn as an estimate: a belt round the city at first, and from 600 BCE the land from the sea to the Alban Hills.",
       "<b>Find it</b> now accepts a tap anywhere inside a desert, plain, large lake or large island, not only near its middle.",
@@ -51,7 +51,8 @@ window.CHANGELOG = [
       "The 99 glossary entries that go with those <b>Russia</b> cards are rewritten with more sources.",
       "100 <b>India</b> cards on the Mughals and the states that followed them are rewritten for beginners and rechecked against their sources.",
       "99 <b>India</b> cards gain a picture, and 16 gain a place on the map.",
-      "99 glossary entries on Mughal and 18th-century India are rewritten or added."
+      "99 glossary entries on Mughal and 18th-century India are rewritten or added.",
+      "Rewrote and rechecked 100 more <b>Japan</b> cards, on the age of civil war, its unifiers and the first Europeans, adding tables, pictures and maps."
     ]
   },
   {

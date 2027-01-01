@@ -2865,7 +2865,7 @@
     "ru-393": ["Operation_Bagration", "Vizier_(Ancient_Egypt)"], "ru-394": ["Council"], "ru-399": ["Operation_Bagration", "Thought"],
     "ru-400": ["Operation_Bagration"],
   };
-  /* …and Japan's jp-001 to jp-300 (2026-12-31, docs/full-audits/jp-001-100.md, jp-101-200.md and jp-201-300.md): surnames and cities that share a name with a province, a prince or a
+  /* …and Japan's jp-001 to jp-400 (2026-12-31, docs/full-audits/jp-001-100.md to jp-301-400.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
   const GLOSS_OFF_CARD_JP = {
     "jp-003": ["Irish_elk"], "jp-006": ["Taste"], "jp-008": ["Wood"], "jp-011": ["Wood"], "jp-014": ["Thought"], "jp-016": ["Thought"],
@@ -2914,6 +2914,19 @@
     "jp-287": ["Sense", "Taste", "Expert"], "jp-289": ["Tell_(archaeology)", "Joint", "Root"], "jp-290": ["Japanese_tea_ceremony", "Flower"],
     "jp-291": ["Thought", "Language"], "jp-293": ["Tell_(archaeology)"], "jp-294": ["Thought", "Sound", "Taste", "Heart", "Sabi_(Korea)", "Pain"],
     "jp-295": ["Root"], "jp-296": ["Natsume_Sōseki", "Human_eye"], "jp-298": ["Heart"], "jp-299": ["Thought"], "jp-300": ["Leaf"],
+    "jp-301": ["Sound", "Love"], "jp-302": ["Sangmin", "Thought"], "jp-303": ["Gautama_Buddha", "Thought"],
+    "jp-304": ["Gautama_Buddha", "Root", "Leaf"], "jp-305": ["Heart", "Pilgrims_(Plymouth_Colony)"],
+    "jp-306": ["Firm_(economics)", "Pilgrims_(Plymouth_Colony)", "Thought"], "jp-307": ["Sangmin"], "jp-308": ["Sound", "Akashi,_Hyōgo"],
+    "jp-313": ["Sense"], "jp-320": ["Suzuki_Harunobu", "Noda,_Chiba"], "jp-321": ["Starets"], "jp-323": ["Tell_(archaeology)", "Thought"],
+    "jp-324": ["Tell_(archaeology)"], "jp-328": ["Historiē", "Starets"], "jp-329": ["Heart", "Historiē"], "jp-332": ["Equites"],
+    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
+    "jp-349": ["Equites", "Thought"], "jp-350": ["Sound", "Thought"], "jp-351": ["Gautama_Buddha", "Classical_Japanese"],
+    "jp-354": ["Suzuki_Harunobu", "Classical_Japanese"], "jp-355": ["Tell_(archaeology)", "Classical_Japanese"],
+    "jp-356": ["Suzuki_Harunobu", "Metacom"], "jp-358": ["Starets"], "jp-360": ["Thought"], "jp-361": ["Spoke"], "jp-363": ["Indirect_rule"],
+    "jp-364": ["Truth"], "jp-365": ["Kusunoki_Masashige"], "jp-366": ["Classical_Japanese"], "jp-368": ["Classical_Japanese"],
+    "jp-369": ["Gautama_Buddha"], "jp-370": ["Heart"], "jp-371": ["Leaf"], "jp-373": ["Iwakura_Tomomi"], "jp-377": ["Tell_(archaeology)"],
+    "jp-386": ["Historiē"], "jp-387": ["Fujiwara_no_Nobutaka", "Historiē", "Spoke"], "jp-388": ["Classical_Japanese"], "jp-391": ["Gautama_Buddha"],
+    "jp-394": ["Memory"], "jp-395": ["Thought", "Leaf", "Tree"], "jp-397": ["Memory"], "jp-399": ["Greek_altar"], "jp-400": ["Thought"]
   };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
      languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,

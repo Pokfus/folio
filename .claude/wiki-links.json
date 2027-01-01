@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T23:57Z",
+ "generated": "2027-01-01T02:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12161,
-  "redirect-broader": 1161,
-  "redirect-variant": 648,
+  "ok": 12160,
+  "redirect-broader": 1160,
+  "redirect-variant": 646,
   "section-redirect": 329,
-  "none": 1914,
+  "none": 1918,
   "disambig-resolved": 118,
   "disambiguation": 117,
   "list-page": 11,
@@ -97441,11 +97441,12 @@
    "status": "ok"
   },
   "jp-317": {
-   "answer": "jokamachi",
+   "answer": "castle town",
    "title": "Jōkamachi",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Dkamachi",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-318": {
    "answer": "gun'yaku",
@@ -97674,10 +97675,11 @@
   },
   "jp-387": {
    "answer": "Kiyosu conference",
-   "title": "The Kiyosu Conference",
-   "url": "https://en.wikipedia.org/wiki/The_Kiyosu_Conference",
-   "via": "search",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-388": {
    "answer": "Kyushu campaign",
@@ -97943,11 +97945,11 @@
   },
   "jp-350": {
    "answer": "Kunitomo",
-   "title": "Kunitomo Ikkansai",
-   "url": "https://en.wikipedia.org/wiki/Kunitomo_Ikkansai",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Kunitomo"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-361": {
    "answer": "Luís Fróis",

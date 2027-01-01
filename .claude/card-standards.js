@@ -104,6 +104,9 @@ const UNSUPPORTED_DAYS = {
   "jp-252": { birth: "26 November 1288" },  // Dec 2026: the day (Shōō 1/11/2) is printed only by lists and wikis; the opened sources give 1288
   "jp-253": { birth: "18 August 1305" },  // Dec 2026: likewise (Kagen 3/7/27); the opened sources give 1305
   "jp-285": { birth: "19 November 1464" },  // Dec 2026: likewise (Kanshō 5/10/20); the opened sources give 1464
+  "jp-330": { birth: "10 March 1522" },  // Dec 2026: likewise (Daiei 2/2/13); the opened sources give 1522
+  "jp-343": { death: "1 April 1599" },  // Dec 2026: a wrong conversion of Keichō 4/i3/6 that skipped the leap month; the opened sources give 1599
+  "jp-355": { birth: "31 January 1530" },  // Dec 2026: only wikis print the day; the opened sources give 1530
   "jp-089": { birth: "22 September 701 CE" },  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
   "ru-260": { birth: "7 May 1605" },  // Dec 2026: only wikis print the 7th, church lives give 24 May or 3 June; the opened biography says May 1605
   "ru-265": { "timeline from": "1668-06-22" },  // Dec 2026: no opened source prints the day, and they differ (autumn 1668; troops on the island only in July 1669)
