@@ -28638,7 +28638,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rohilla": "18th century",
 "Hyder_Ali": "c. 1721–1782",
 "Tipu_Sultan": "1750–1799",
-"Sikh_Empire": "1799–1849"
+"Sikh_Empire": "1799–1849",
+"Ranjit_Singh": "1780–1839",
+"Jai_Singh_II": "1688–1743",
+"Mughal_successor_states": "c. 1717–1948",
+"Balaji_Baji_Rao": "c. 1720–1761"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37875,7 +37879,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sikh_Empire": ["Sikh Raj","Sarkar Khalsa","Sarkar-i-Khalsa","Kingdom of Lahore","Lahore State"],
 "Ranjit_Singh": ["Maharaja Ranjit Singh","Runjeet Singh","Runjeet Sing","Sher-e-Punjab","Lion of the Punjab","Lion of Lahore"],
 "Jai_Singh_II": ["Sawai Jai Singh","Sawai Jai Singh II","Jai Singh Sawai","Jay Singh II","Sawai Jay Singh","Jai Singh of Amber"],
-"Mughal_successor_states": ["successor states","Mughal successor state","successor state","succession states","Successor states"],
+"Mughal_successor_states": ["Successor states","Mughal successor state"],
 "Balaji_Baji_Rao": ["Nana Saheb Peshwa","Nanasaheb Peshwa","Balaji Rao","Balajirao","Peshwa Balaji Rao","Ballajee Bajee Rao"],
 "Tipu_Sultan": ["Tippoo Sultan","Tippu Sultan","Tipu","Tiger of Mysore"],
 "Ado_(monk)": ["Ado"],
@@ -54275,7 +54279,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ra-Horakhty": ["deity","religion","egypt","mythology","history"],
 "Semerkhet": ["ruler","person","history","egypt","early dynastic"],
 "Uttar_Pradesh": ["place","geography","india","state"],
-"Lucknow": ["place","city","geography","india"],
+"Lucknow": ["place","city","history","india"],
 "Mumbai": ["place","city","geography","india"],
 "Maharashtra": ["place","geography","india","state"],
 "Patna": ["place","city","geography","india"],
@@ -56383,9 +56387,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hyder_Ali": ["ruler","history","warfare","india"],
 "Sikh_Empire": ["empire","history","politics","sikhs","india"],
 "Ranjit_Singh": ["person","ruler","history","sikhs","india"],
-"Jai_Singh_II": ["person","ruler","history","astronomy","rajputs","india"],
+"Jai_Singh_II": ["person","ruler","history","astronomy","india"],
 "Mughal_successor_states": ["concept","history","politics","mughals","india"],
-"Balaji_Baji_Rao": ["person","ruler","history","marathas","india"],
+"Balaji_Baji_Rao": ["person","history","politics","india"],
 "Tipu_Sultan": ["ruler","history","warfare","india"],
 "Ado_(monk)": ["person","religion","korea","goguryeo","silla","buddhism"],
 "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["object","art","religion","korea","goguryeo","buddhism"],
