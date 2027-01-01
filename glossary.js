@@ -19318,7 +19318,14 @@ window.GLOSSARY = {
 "Shinar": "",
 "Early_Dynastic_Period_(Mesopotamia)": "",
 "Early_Dynastic_III": "",
-"First_Dynasty_of_Uruk": ""
+"First_Dynasty_of_Uruk": "",
+"First_Dynasty_of_Ur": "",
+"Puabi": "",
+"Royal_Game_of_Ur": "",
+"Lagash": "",
+"Stele_of_the_Vultures": "",
+"Umma–Lagash_war": "",
+"Eannatum": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23994,7 +24001,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Khorsabad_Lamassu": "c. 713 – 706 BCE",
 "Harp_Player_of_Keros": "c. 2800–2200 BCE",
 "Tell_Asmar_Worshipper": "c. 2900–2600 BCE",
-"Standard_of_Ur": "c. 2600–2400 BCE",
+"Standard_of_Ur": "c. 2600 – 2400 BCE",
 "Ram_in_a_Thicket": "c. 2600–2400 BCE",
 "Bull_Headed_Lyre_of_Ur": "Early Dynastic IIIA, c. 2550 – 2400 BCE",
 "Menkaure_and_His_Queen": "c. 2490–2472 BCE",
@@ -28740,7 +28747,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sumerian_literature": "c. 2500 – 1700 BCE",
 "Early_Dynastic_Period_(Mesopotamia)": "c. 2900 – 2350 BCE",
 "Early_Dynastic_III": "c. 2600 – 2350 BCE",
-"First_Dynasty_of_Uruk": "Traditionally c. 2800 – 2700 BCE"
+"First_Dynasty_of_Uruk": "Traditionally c. 2800 – 2700 BCE",
+"First_Dynasty_of_Ur": "c. 2400 BCE",
+"Puabi": "buried c. 2600 – 2450 BCE",
+"Royal_Game_of_Ur": "from c. 2600 – 2450 BCE",
+"Lagash": "at its height c. 2600 – 2350 BCE",
+"Stele_of_the_Vultures": "c. 2450 BCE",
+"Umma–Lagash_war": "c. 2500 – 2350 BCE",
+"Eannatum": "ruled c. 2450 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42347,7 +42361,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shinar": ["Land of Shinar","Senaar"],
 "Early_Dynastic_Period_(Mesopotamia)": ["Early Dynastic period","Early Dynastic Mesopotamia","Early Dynastic Sumer"],
 "Early_Dynastic_III": ["ED III","Early Dynastic IIIa","Early Dynastic IIIb"],
-"First_Dynasty_of_Uruk": ["First Dynasty of Erech","Uruk I dynasty"]
+"First_Dynasty_of_Uruk": ["First Dynasty of Erech","Uruk I dynasty"],
+"First_Dynasty_of_Ur": ["Ur I dynasty","First Dynasty at Ur"],
+"Puabi": ["Queen Puabi","Pu-abi","Pu-abum","Shubad","Shub-ad"],
+"Standard_of_Ur": ["Royal Standard of Ur","War and Peace panels"],
+"Royal_Game_of_Ur": ["Game of Twenty Squares","Game of 20 Squares","Game of Ur"],
+"Lagash": ["Tell al-Hiba","Lagaš","Lagash state","First Dynasty of Lagash"],
+"Stele_of_the_Vultures": ["Stela of the Vultures","Vulture Stele","Stele of Eannatum","Stèle des vautours"],
+"Umma–Lagash_war": ["Umma-Lagash war","Lagash–Umma war","Lagash-Umma war","Umma–Lagash border conflict","Lagash–Umma border conflict"],
+"Eannatum": ["Eanatum","E-anatum","Eannatum of Lagash"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -62043,7 +62065,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shinar": ["place","mesopotamia","babylonia","bible"],
 "Early_Dynastic_Period_(Mesopotamia)": ["era","mesopotamia","sumer","bronze age"],
 "Early_Dynastic_III": ["era","mesopotamia","sumer","bronze age"],
-"First_Dynasty_of_Uruk": ["dynasty","mesopotamia","sumer","legend"]
+"First_Dynasty_of_Uruk": ["dynasty","mesopotamia","sumer","legend"],
+"First_Dynasty_of_Ur": ["dynasty","mesopotamia","sumer","history"],
+"Puabi": ["person","ruler","mesopotamia","sumer","burial"],
+"Royal_Game_of_Ur": ["object","game","mesopotamia","sumer","daily life"],
+"Lagash": ["place","city","mesopotamia","sumer","city-state"],
+"Stele_of_the_Vultures": ["object","monument","art","mesopotamia","sumer","warfare"],
+"Umma–Lagash_war": ["event","war","mesopotamia","sumer","warfare"],
+"Eannatum": ["person","ruler","mesopotamia","sumer","warfare"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

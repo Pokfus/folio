@@ -1,15 +1,15 @@
 {
- "generated": "2027-01-01T02:02Z",
+ "generated": "2027-01-01T04:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12160,
-  "redirect-broader": 1160,
+  "ok": 12185,
+  "redirect-broader": 1168,
   "redirect-variant": 646,
-  "section-redirect": 329,
-  "none": 1918,
+  "section-redirect": 331,
+  "none": 1927,
   "disambig-resolved": 118,
-  "disambiguation": 117,
-  "list-page": 11,
+  "disambiguation": 118,
+  "list-page": 12,
   "undefined": 2,
   "search-match": 16,
   "no-article": 9,
@@ -130897,6 +130897,401 @@
    "answer": "population density",
    "title": "Population density",
    "url": "https://en.wikipedia.org/wiki/Population_density",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-201": {
+   "answer": "granary",
+   "title": "Granary",
+   "url": "https://en.wikipedia.org/wiki/Granary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-202": {
+   "answer": "infectious disease",
+   "title": "Infection",
+   "url": "https://en.wikipedia.org/wiki/Infection",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Infectious disease"
+  },
+  "me-203": {
+   "answer": "central place theory",
+   "title": "Central place theory",
+   "url": "https://en.wikipedia.org/wiki/Central_place_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-204": {
+   "answer": "peer polity interaction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Arameans",
+    "History of writing",
+    "History of money",
+    "History of Pakistan",
+    "Philistia"
+   ]
+  },
+  "me-205": {
+   "answer": "bureaucracy",
+   "title": "Bureaucracy",
+   "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-206": {
+   "answer": "primary state",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "4th millennium BC",
+    "Israel",
+    "Music of Mesopotamia"
+   ]
+  },
+  "me-207": {
+   "answer": "Egypt–Mesopotamia relations",
+   "title": "Egypt–Mesopotamia relations",
+   "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-208": {
+   "answer": "Indus Valley Civilisation",
+   "title": "Indus Valley Civilisation",
+   "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-209": {
+   "answer": "independent invention",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Independent invention",
+   "suggestions": []
+  },
+  "me-210": {
+   "answer": "sociocultural evolution",
+   "title": "Sociocultural evolution",
+   "url": "https://en.wikipedia.org/wiki/Sociocultural_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-211": {
+   "answer": "Sumer",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-212": {
+   "answer": "Sumerian origins",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Sumer",
+    "Sumerian problem",
+    "Sumerian cuisine",
+    "History of Sumer"
+   ]
+  },
+  "me-213": {
+   "answer": "Sumerian problem",
+   "title": "Sumerian problem",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-214": {
+   "answer": "emesal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Emesal",
+   "target": "Sumerian language#Dialects"
+  },
+  "me-215": {
+   "answer": "agglutination",
+   "title": "Agglutination",
+   "url": "https://en.wikipedia.org/wiki/Agglutination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-216": {
+   "answer": "Sprachbund",
+   "title": "Sprachbund",
+   "url": "https://en.wikipedia.org/wiki/Sprachbund",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-217": {
+   "answer": "bilingualism",
+   "title": "Multilingualism",
+   "url": "https://en.wikipedia.org/wiki/Multilingualism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bilingualism"
+  },
+  "me-218": {
+   "answer": "language death",
+   "title": "Language death",
+   "url": "https://en.wikipedia.org/wiki/Language_death",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-219": {
+   "answer": "classical language",
+   "title": "Classical language",
+   "url": "https://en.wikipedia.org/wiki/Classical_language",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-220": {
+   "answer": "Sumerian identity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumer",
+    "Gutian rule in Mesopotamia",
+    "History of Sumer",
+    "Third Dynasty of Ur",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-221": {
+   "answer": "Kengir",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "me-222": {
+   "answer": "black-headed people",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Indo-Mesopotamia relations",
+    "History of Mesopotamia",
+    "Sumer",
+    "Music of Mesopotamia"
+   ]
+  },
+  "me-223": {
+   "answer": "ethnicity",
+   "title": "Ethnicity",
+   "url": "https://en.wikipedia.org/wiki/Ethnicity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-224": {
+   "answer": "Anunnaki",
+   "title": "Anunnaki",
+   "url": "https://en.wikipedia.org/wiki/Anunnaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-225": {
+   "answer": "Sumerian kingship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "Gutian rule in Mesopotamia",
+    "Third Dynasty of Ur"
+   ]
+  },
+  "me-226": {
+   "answer": "city quarters",
+   "title": "Quarter (urban subdivision)",
+   "url": "https://en.wikipedia.org/wiki/Quarter_(urban_subdivision)",
+   "via": "variant",
+   "status": "redirect-broader",
+   "from": "City quarter"
+  },
+  "me-227": {
+   "answer": "Sumerian art",
+   "title": "Art of Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Art_of_Mesopotamia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sumerian art"
+  },
+  "me-228": {
+   "answer": "Sumerian sculpture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumer",
+    "Sumerian problem",
+    "Mesopotamia",
+    "Tell Asmar Hoard",
+    "Third Dynasty of Ur"
+   ]
+  },
+  "me-229": {
+   "answer": "votive statue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Early Dynastic Period (Mesopotamia)",
+    "Art of Mesopotamia",
+    "Mesopotamia",
+    "Akkadian Empire",
+    "Gudea"
+   ]
+  },
+  "me-230": {
+   "answer": "Sumerian music",
+   "title": "Music of Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sumerian music"
+  },
+  "me-231": {
+   "answer": "kaunakes",
+   "title": "Kaunakes",
+   "url": "https://en.wikipedia.org/wiki/Kaunakes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-232": {
+   "answer": "household archaeology",
+   "title": "Household archaeology",
+   "url": "https://en.wikipedia.org/wiki/Household_archaeology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-233": {
+   "answer": "Sumerogram",
+   "title": "Sumerogram",
+   "url": "https://en.wikipedia.org/wiki/Sumerogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-234": {
+   "answer": "Sumerian literature",
+   "title": "Sumerian literature",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-235": {
+   "answer": "Shinar",
+   "title": "Shinar",
+   "url": "https://en.wikipedia.org/wiki/Shinar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-236": {
+   "answer": "Early Dynastic period",
+   "title": "Early Dynastic Period (Mesopotamia)",
+   "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-237": {
+   "answer": "Early Dynastic III",
+   "title": "Early Dynastic Period (Mesopotamia)",
+   "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Early Dynastic III"
+  },
+  "me-238": {
+   "answer": "Sumerian city-state",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "Sumerian city-state",
+   "target": "List of cities of the ancient Near East"
+  },
+  "me-239": {
+   "answer": "Kish",
+   "title": "Kish (Sumer)",
+   "url": "https://en.wikipedia.org/wiki/Kish_(Sumer)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-240": {
+   "answer": "First Dynasty of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "First Dynasty of Uruk",
+   "target": "Uruk#First dynasty of Uruk"
+  },
+  "me-241": {
+   "answer": "First Dynasty of Ur",
+   "title": "First Dynasty of Ur",
+   "url": "https://en.wikipedia.org/wiki/First_Dynasty_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-242": {
+   "answer": "Royal Cemetery of Ur",
+   "title": "Royal Cemetery at Ur",
+   "url": "https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Royal Cemetery of Ur"
+  },
+  "me-243": {
+   "answer": "retainer sacrifice",
+   "title": "Human sacrifice",
+   "url": "https://en.wikipedia.org/wiki/Human_sacrifice",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Retainer sacrifice"
+  },
+  "me-244": {
+   "answer": "Puabi",
+   "title": "Puabi",
+   "url": "https://en.wikipedia.org/wiki/Puabi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-245": {
+   "answer": "Standard of Ur",
+   "title": "Standard of Ur",
+   "url": "https://en.wikipedia.org/wiki/Standard_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-246": {
+   "answer": "Royal Game of Ur",
+   "title": "Royal Game of Ur",
+   "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur",
    "via": "glossary",
    "status": "ok"
   }

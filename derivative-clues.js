@@ -1014,6 +1014,16 @@
     "me-238": ["Rivals such as Ur, Umma and Lagash shared southern Mesopotamia during {Heyday}, when the @ was the normal form of government, before Sargon of Akkad conquered them all."],
     "me-239": ["With a vast new northern quarter and a large brick palace, @ covered about 230 hectares during {At its largest}, a size that few cities of Mesopotamia could match."],
     "me-240": ["If real kings stand behind the legends of Gilgamesh and Enmerkar, historians would place their @ in {Supposed era}, though no inscription of Gilgamesh himself has ever been found."],
+    "me-241": ["A king of the @ rebuilt a small temple of the goddess Ninhursag at Tell al-Ubaid around {Temple restored}, giving its front a row of copper bulls and inlaid friezes."],
+    "me-242": ["Rulers and their attendants were laid in the first great tombs of the @ during {Royal tombs}, long before the last of its roughly two thousand ordinary graves was dug."],
+    "me-243": ["Six of the royal tombs cut at Ur during {At Ur} held more than 20 extra bodies each, which makes this cemetery the clearest case of @ in all Mesopotamia."],
+    "me-244": ["Dressed in gold leaves and a cloak of thousands of beads, @ was laid in a vaulted chamber at Ur during {Buried}, when rulers of the city took attendants with them to the grave."],
+    "me-245": ["Shell figures on a ground of blue stone make @, put together in {Made}, among the earliest surviving pictures of a Sumerian army with chariots and prisoners."],
+    "me-246": ["Mourners laid inlaid boards for @ in rich tombs during {Boards at Ur}, and people went on playing the same race for more than two thousand years afterwards."],
+    "me-247": ["During {Greatest extent} the city of @ spread over more ground than almost any other in Sumer, with crowded quarters standing apart from one another among the watercourses of the marshy south."],
+    "me-248": ["Masons at Girsu carved @ around {Carved}, covering both faces of a tall slab with a battle, a god with his net and a long text about the quarrel with Umma."],
+    "me-249": ["Scribes of one side recorded the @, a quarrel that dragged on through {Fought}, as the just defence of fields and canals belonging to the god Ningirsu."],
+    "me-250": ["With spearmen massed behind him, @ of Lagash overcame his neighbours in {Ruled}, and he had his triumph over Umma carved in stone for the temple of the god Ningirsu."],
   };
 
   const WW2_PEOPLE = {
