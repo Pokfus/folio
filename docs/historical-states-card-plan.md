@@ -196,7 +196,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 | `hs-013` | Lu | 750 BCE | 42k km² |
 | `hs-014` | Kingdom of Israel | 1000 BCE | 20k km² |
 | `hs-015` | Kingdom of Judah | 800 BCE | 4,409 km² |
-| `hs-016` | Roman Kingdom | 750 BCE | 1,027 km² |
+| `hs-016` | Roman Kingdom | 600 BCE | 872 km² |
 
 ## The classical world, 500 – 1 BCE — `geo-states-classical`
 

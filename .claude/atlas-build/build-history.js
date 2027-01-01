@@ -549,7 +549,9 @@ function prepareRow(s, r) {
       }
       r.over = [...new Set(over)]; r.adds = adds.map((fx) => fx.id);
     }
-    const fx = GEOM_FIXES.find((x) => !x.add && !x.parts && x.series === s.key && x.name === r.name);
+    // a ring fix may carry `years` (2027-01-01, the Roman Kingdom's two outlines): the drawn step must lie inside them; split a longer row with exceptYears + rowsAt
+    const fx = GEOM_FIXES.find((x) => !x.add && !x.parts && x.series === s.key && x.name === r.name && (!x.years || (r.from <= x.years[1] && r.to >= x.years[0])));
+    if (fx && fx.years && (r.from < fx.years[0] || r.to > fx.years[1])) throw new Error(`geometry-fixes.json: ${fx.id}: the step ${r.from}..${r.to} straddles the fix's years`);
     if (fx) {
       if (polys.length !== 1 || polys[0].length !== 1) throw new Error(`geometry-fixes.json: ${fx.series}: the row ${r.from}..${r.to} is not one ring (stale fix)`);
       const src = polys[0][0].slice(); if (src.length > 1 && src[0][0] === src[src.length - 1][0] && src[0][1] === src[src.length - 1][1]) src.pop();
