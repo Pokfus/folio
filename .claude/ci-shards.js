@@ -40,7 +40,7 @@ const MEASURED = {   // seconds
   "test-card-example": 9, "test-card-graphs": 12, "test-card-locator": 70, "test-card-overview": 9, "test-card-page-extras": 55, "test-card-quote": 12,
   "test-card-timeline": 49, "test-card-types": 72, "test-cards": 34, "test-char-network": 29, "test-community": 20, "test-csp": 36,
   "test-daily-quote-gloss": 3, "test-deck-authoring": 22, "test-deck-glossary": 40, "test-deck-lazy": 43, "test-deck-trust": 8, "test-deck-update": 54,
-  "test-deck-ux": 24, "test-draw-cards": 16, "test-era": 12, "test-family-explorer": 38, "test-feedback": 16, "test-findit-pick": 314,
+  "test-deck-ux": 24, "test-draw-cards": 16, "test-era": 12, "test-family-explorer": 38, "test-feedback": 16, "test-findit-areas": 25, "test-findit-pick": 314,
   "test-flag-cards": 16, "test-gloss-atlas-window": 68, "test-gloss-image": 51, "test-glossary-page": 10, "test-greece-card-extras": 516, "test-howfar": 19,
   "test-i18n-lang": 13, "test-land-changes": 357, "test-lang-decks": 47, "test-layout": 327, "test-learning": 222, "test-library": 140,
   "test-library-room": 50, "test-library-sort": 24, "test-listen": 24, "test-map-cards": 19, "test-media-source": 54, "test-minigames": 115,

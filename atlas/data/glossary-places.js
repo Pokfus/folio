@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"58f19fc67136cce3","counts":{"terms":1822,"points":1586,"countries":236,"windows":2933,"faces":462,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6862f65678c992af","counts":{"terms":1822,"points":1586,"countries":236,"windows":2933,"faces":462,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1966,7 +1966,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"58f19fc67136cce3","counts":
 "Aquileia":[13.367,45.767,"town",0,0,0],
 "Ara_Pacis":[12.481,41.898,"coord",0,0,0],
 "Arabia_Petraea":[36.481,32.518,"coord",0,0,0],
-"Arabian_Desert":[42.368,18.267,"coord",0,0,0],
+"Arabian_Desert":[47,22.5,"coord",0,0,0],
 "Arabian_Peninsula":[47.492,20.097,"region",0,0,0],
 "Aral_Sea":[60,45,"coord",0,0,0],
 "Aravalli_Range":[73.156,25.789,"range",0,0,0],
