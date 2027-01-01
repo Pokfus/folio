@@ -30265,7 +30265,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Armistice_of_11_November_1918": ["Armistice of Compiègne"],
 "Paris_Peace_Conference_(1919–1920)": ["Paris Peace Conference"],
 "Article_231_of_the_Treaty_of_Versailles": ["Article 231","war guilt clause","War Guilt Clause"],
-"Successor_state": ["successor states"],
 "League_of_Nations_mandate": ["mandate system"],
 "Stab-in-the-back_myth": ["Dolchstoßlegende","stab-in-the-back legend"],
 "German_revolution_of_1918–1919": ["German Revolution","November Revolution"],
