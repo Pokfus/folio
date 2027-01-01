@@ -204,7 +204,7 @@ const probe = `
           !jupiter[3].includes("two goddesses")) throw Error(jupiter);
       if (!detailsFor("gjp-037").some(q => q.includes("Toyama domain established")) ||
           !detailsFor("ps-619").some(q => q.includes("without counting?"))) throw Error("Ambiguous domain");
-      for (let n = 1; n <= 200; n++) {
+      for (let n = 1; n <= 300; n++) {
         // Two dated rows on one card can also ask for the rest of the row, so later cards may have a fifth.
         const id = "me-" + String(n).padStart(3, "0");
         const questions = rows(id);

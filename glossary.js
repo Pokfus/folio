@@ -19362,7 +19362,13 @@ window.GLOSSARY = {
 "Royal_edict": "",
 "Ama-gi": "",
 "Misharum": "",
-"Kengir_League": ""
+"Kengir_League": "",
+"Ebla–Abarsal_treaty": "",
+"King_of_Kish": "",
+"King_of_Sumer_and_Akkad": "",
+"Tummal_Inscription": "",
+"Political_fragmentation": "",
+"Inanna_and_Enki": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28798,7 +28804,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lugal-zage-si": "Ruled c. 2350 BCE",
 "Sumerian_warfare": "c. 2900 – 2350 BCE",
 "Socketed_axe": "From the 4th millennium BCE",
-"Kunga": "c. 2600 – 2200 BCE",
+"Kunga": "c. 2600 – 2000 BCE",
 "Walls_of_Uruk": "Probably built c. 2900 – 2700 BCE",
 "Temple_Oval_at_Khafajah": "First built c. 2700 – 2600 BCE",
 "Tell_Asmar_Hoard": "c. 2900 – 2600 BCE",
@@ -28817,7 +28823,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "City_elders": "Attested c. 2400 – 500 BCE",
 "Ama-gi": "Attested from c. 2400 BCE",
 "Misharum": "c. 1900 – 1600 BCE",
-"Kengir_League": "c. 2600 – 2500 BCE"
+"Kengir_League": "c. 2600 – 2500 BCE",
+"Ebla–Abarsal_treaty": "c. 2350 BCE",
+"King_of_Kish": "c. 2600 – 2200 BCE",
+"King_of_Sumer_and_Akkad": "c. 2112 – 539 BCE",
+"Tummal_Inscription": "c. 1900 – 1600 BCE",
+"Inanna_and_Enki": "Old Babylonian copies, c. 2000 – 1595 BCE",
+"Nippur": "c. 3500 BCE – 800 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42469,7 +42481,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Royal_edict": ["royal edicts","royal decree","royal decrees"],
 "Ama-gi": ["amargi","ama-ar-gi","ama-gi4","ama-argi"],
 "Misharum": ["mīšarum","mēšarum","misharum edict","misharum act","misharum edicts"],
-"Kengir_League": ["Kiengi League","Ki-en-gi League","Hexapolis of Shuruppak"]
+"Kengir_League": ["Kiengi League","Ki-en-gi League","Hexapolis of Shuruppak"],
+"Ebla–Abarsal_treaty": ["Ebla-Abarsal treaty","Treaty between Ebla and Abarsal","Abarsal treaty","Abarsal Treaty"],
+"King_of_Kish": ["king of Kish","Kings of Kish","kings of Kish","kingship of Kish"],
+"King_of_Sumer_and_Akkad": ["king of Sumer and Akkad","Kings of Sumer and Akkad","kings of Sumer and Akkad"],
+"Tummal_Inscription": ["Tummal inscription","History of the Tummal","Tummal Chronicle","Tummal chronicle"],
+"Political_fragmentation": ["politically fragmented","fragmentation of political power"],
+"Inanna_and_Enki": ["Inana and Enki"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47392,7 +47410,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Animal_sacrifice": ["practice","religion","history","greece"],
 "Hecatomb": ["practice","religion","history","greece"],
 "Greek_priesthood": ["title","religion","history","greece"],
-"Temenos": ["concept","religion","history","greece"],
+"Temenos": ["concept","religion","history","greece","archaeology"],
 "Oracle": ["practice","religion","history","greece","egypt"],
 "Delphic_oracle": ["institution","religion","history","greece"],
 "Pythia": ["title","religion","history","greece"],
@@ -62209,7 +62227,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Royal_edict": ["concept","law","politics"],
 "Ama-gi": ["concept","law","economy","history","sumer"],
 "Misharum": ["practice","law","economy","history","mesopotamia"],
-"Kengir_League": ["institution","history","politics","sumer","mesopotamia"]
+"Kengir_League": ["institution","history","politics","sumer","mesopotamia"],
+"Ebla–Abarsal_treaty": ["text","diplomacy","law","history","syria"],
+"King_of_Kish": ["title","ruler","politics","history","mesopotamia"],
+"King_of_Sumer_and_Akkad": ["title","ruler","politics","history","mesopotamia"],
+"Tummal_Inscription": ["text","literature","religion","history","mesopotamia"],
+"Political_fragmentation": ["concept","politics","state","history"],
+"Inanna_and_Enki": ["text","myth","literature","religion","mesopotamia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

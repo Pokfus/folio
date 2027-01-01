@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01T04:15Z",
+ "generated": "2027-01-01T04:26Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12205,
+  "ok": 12214,
   "redirect-broader": 1170,
   "redirect-variant": 646,
-  "section-redirect": 332,
-  "none": 1936,
+  "section-redirect": 334,
+  "none": 1946,
   "disambig-resolved": 118,
-  "disambiguation": 120,
+  "disambiguation": 119,
   "list-page": 12,
   "undefined": 2,
   "search-match": 16,
@@ -131388,17 +131388,11 @@
   },
   "me-257": {
    "answer": "kunga",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kunga",
-   "suggestions": [
-    "Kunga (equid)",
-    "Kunga Group",
-    "Kunga cake",
-    "Lagos Kunga"
-   ]
+   "title": "Kunga (equid)",
+   "url": "https://en.wikipedia.org/wiki/Kunga_(equid)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "me-258": {
    "answer": "Walls of Uruk",
@@ -131511,11 +131505,11 @@
   },
   "me-269": {
    "answer": "royal titles",
-   "title": "Imperial, royal and noble ranks",
-   "url": "https://en.wikipedia.org/wiki/Imperial,_royal_and_noble_ranks",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Royal titles"
+   "title": "Akkadian royal titulary",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_royal_titulary",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "me-270": {
    "answer": "ensi",
@@ -131590,10 +131584,11 @@
   },
   "me-278": {
    "answer": "royal justice",
-   "title": "Royal justice",
-   "url": "https://en.wikipedia.org/wiki/Royal_justice",
-   "via": "glossary",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "me-279": {
    "answer": "shepherd king",
@@ -131613,6 +131608,196 @@
    "answer": "royal household",
    "title": "Royal household",
    "url": "https://en.wikipedia.org/wiki/Royal_household",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-281": {
+   "answer": "e-gal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dur-Kurigalzu",
+    "Mesopotamian campaign",
+    "Architecture of Mesopotamia",
+    "History of Sumer",
+    "Gugalanna"
+   ]
+  },
+  "me-282": {
+   "answer": "palace economy",
+   "title": "Palace economy",
+   "url": "https://en.wikipedia.org/wiki/Palace_economy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-283": {
+   "answer": "city assembly",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prehistory of Mesopotamia",
+    "Arab conquest of Mesopotamia",
+    "Uruk period",
+    "Ancient Mesopotamian religion",
+    "City"
+   ]
+  },
+  "me-284": {
+   "answer": "primitive democracy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-285": {
+   "answer": "city elders",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "Geography of Mesopotamia",
+    "Prehistory of Mesopotamia",
+    "Arab conquest of Mesopotamia"
+   ]
+  },
+  "me-286": {
+   "answer": "customary law",
+   "title": "Customary law",
+   "url": "https://en.wikipedia.org/wiki/Customary_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-287": {
+   "answer": "royal edict",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-288": {
+   "answer": "amargi",
+   "title": "Ama-gi",
+   "url": "https://en.wikipedia.org/wiki/Ama-gi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Amargi"
+  },
+  "me-289": {
+   "answer": "misharum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-290": {
+   "answer": "Kengir League",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ancient City Seals",
+    "Kesh (Sumer)",
+    "Konar Sandal",
+    "List of conflicts in Asia"
+   ]
+  },
+  "me-291": {
+   "answer": "Ebla–Abarsal treaty",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Treaty between Ebla and Abarsal",
+    "Abarsal",
+    "Early Dynastic Period (Mesopotamia)",
+    "Ebla",
+    "Code of Hammurabi"
+   ]
+  },
+  "me-292": {
+   "answer": "King of Kish",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Kish tablet",
+    "Early Dynastic Period (Mesopotamia)",
+    "Kish (Sumer)",
+    "Sargon of Akkad"
+   ]
+  },
+  "me-293": {
+   "answer": "King of Sumer and Akkad",
+   "title": "King of Sumer and Akkad",
+   "url": "https://en.wikipedia.org/wiki/King_of_Sumer_and_Akkad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-294": {
+   "answer": "Tummal Inscription",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Tummal Inscription",
+   "target": "Tummal#Tummal Inscription"
+  },
+  "me-295": {
+   "answer": "political fragmentation",
+   "title": "Political fragmentation",
+   "url": "https://en.wikipedia.org/wiki/Political_fragmentation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-296": {
+   "answer": "Inanna and Enki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Inanna and Enki",
+   "target": "Enki#Enki and Inanna"
+  },
+  "me-297": {
+   "answer": "Warka",
+   "title": "Uruk",
+   "url": "https://en.wikipedia.org/wiki/Uruk",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-298": {
+   "answer": "Ur",
+   "title": "Ur",
+   "url": "https://en.wikipedia.org/wiki/Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-299": {
+   "answer": "temenos",
+   "title": "Temenos",
+   "url": "https://en.wikipedia.org/wiki/Temenos",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-300": {
+   "answer": "Nippur",
+   "title": "Nippur",
+   "url": "https://en.wikipedia.org/wiki/Nippur",
    "via": "glossary",
    "status": "ok"
   }
