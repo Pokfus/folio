@@ -2963,7 +2963,9 @@
     "in-463": ["Thought", "Tree", "Vedic_Sanskrit"], "in-464": ["Convoy"], "in-466": ["Ageing"], "in-469": ["Bahadur_Shah_Zafar"],
     "in-473": ["Japanese_silk"], "in-474": ["Bahadur_Shah_Zafar"], "in-475": ["Firm_(economics)"], "in-476": ["Muhammad", "Bahadur_Shah_Zafar"],
     "in-477": ["Thought", "Bahadur_Shah_Zafar"], "in-478": ["Muhammad", "Sayyid_dynasty", "Bahadur_Shah_Zafar"], "in-479": ["Muhammad"],
-    "in-480": ["Muhammad"], "in-481": ["Beat_Generation"], "in-482": ["Leaf"], "in-485": ["Love"], "in-489": ["Obshchina"]
+    "in-480": ["Muhammad"], "in-481": ["Beat_Generation"], "in-482": ["Leaf"], "in-485": ["Love"], "in-489": ["Obshchina"], "in-491": ["Jang_(food)"],
+    "in-492": ["Muhammad", "Root"], "in-497": ["Bahadur_Shah_Zafar"], "in-498": ["Chōnin", "Historiē"], "in-499": ["Anger", "Rumi"],
+    "in-500": ["Timur"]
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
