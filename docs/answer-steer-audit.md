@@ -315,9 +315,9 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 | ru-660 | The Soviet annexation of the Baltic states | State continuity of the Baltic states | Soviet occupation of the Baltic states (ww2-161) | steer reasons were in `notes`, not kept |
 | ru-679 | Lend-Lease to the Soviet Union | ALSIB | Lend-Lease (ww2-204, us-827) | same |
 | ru-682 | The Warsaw Uprising and the Red Army | Battle of Radzymin | Warsaw Uprising (ww2-351) | same |
-| ru-347 | Catherine and the philosophes | Denis Diderot | Voltaire (wh-749) | a group line |
+| ru-347 | Catherine and the philosophes | Denis Diderot | Voltaire (wh-749) | a group line; **settled 2026-12-31**: the card now answers *philosophes* |
 | ru-424 | Censorship under Nicholas I | cast-iron statute | censorship (rm-117) | the statute is a real term |
-| ru-399 | Battle of Smolensk, 1812 | 1812 Battle of Smolensk | Battle of Smolensk (ww2-272) | a qualifier only |
+| ru-399 | Battle of Smolensk, 1812 | 1812 Battle of Smolensk | Battle of Smolensk (ww2-272) | a qualifier only; kept 2026-12-31, because `ru-663` answers *Battle of Smolensk* |
 | ru-042 | The seizure of Kyiv | Askold and Dir | Kyiv (glossary, gw-541) | an event line |
 | ru-062 | Hilarion of Kyiv | Sermon on Law and Grace | Hilarion | glossary-only cause; **settled Dec 2026**: the card now answers *Hilarion of Kyiv* |
 | gr-524 | The Corcyra affair | Epidamnus | Corcyra (glossary only) | |

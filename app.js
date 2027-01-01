@@ -2844,6 +2844,26 @@
     "ru-294": ["Vizier_(Ancient_Egypt)", "Water"], "ru-295": ["Republic_of_Karelia"], "ru-296": ["Republic_of_Karelia"],
     "ru-297": ["Sangmin", "Lieutenant_general_(United_States)", "Procurator_(ancient_Rome)"], "ru-298": ["Alexander_Pushkin", "Leo_Tolstoy"],
     "ru-299": ["Council", "Procurator_(ancient_Rome)", "State_Council_of_Joseon"], "ru-300": ["Council"],
+    /* ru-301 to ru-400 (2027-01-01, docs/full-audits/ru-301-400.md) */
+    "ru-301": ["Council"], "ru-302": ["Chōnin", "Thought"], "ru-304": ["Common_name", "Disgust", "Sabyeong", "Sangmin"], "ru-306": ["Plant"],
+    "ru-307": ["Chōnin", "Thought"], "ru-310": ["Academy"], "ru-311": ["Thought"], "ru-312": ["Historiē"],
+    "ru-313": ["Mahmud_of_Ghazni", "Treaty_of_Saint_Petersburg_(1875)"], "ru-315": ["Firm_(economics)", "Thought"],
+    "ru-317": ["Academy", "Collegium_(ancient_Rome)"], "ru-320": ["Academy"], "ru-322": ["Fyodor_Ushakov"],
+    "ru-323": ["Augustus", "Free_City_of_Danzig"], "ru-325": ["Cell_(biology)"], "ru-328": ["Root"],
+    "ru-329": ["Academy", "Alexander_Nevsky", "Christianity"], "ru-330": ["Academy", "Sangmin"], "ru-332": ["Selo"], "ru-336": ["Frankfurt"],
+    "ru-337": ["Halle_(Saale)", "Historiē", "Leaf"], "ru-341": ["Roman_censor"], "ru-342": ["Thought"], "ru-344": ["Chōnin", "Leaf"],
+    "ru-346": ["Cell_(biology)"], "ru-347": ["Joint"], "ru-349": ["Dnieper"], "ru-350": ["Confederation"], "ru-351": ["Selo"],
+    "ru-352": ["Firm_(economics)"], "ru-357": ["Vizier_(Ancient_Egypt)"], "ru-359": ["Corcyra", "Ionians", "Joint", "Sangmin"],
+    "ru-360": ["Commonwealth_of_Nations", "Free_City_of_Danzig"], "ru-361": ["Commonwealth_of_Nations", "Joint", "Council"],
+    "ru-362": ["Chōnin", "Commonwealth_of_Nations", "Siege_of_Warsaw_(1939)", "Tide"], "ru-363": ["Commonwealth_of_Nations", "Roman_legion"],
+    "ru-366": ["Council"], "ru-367": ["Chōnin"], "ru-369": ["Chōnin", "Council"], "ru-371": ["Heraclius", "Firm_(economics)"],
+    "ru-372": ["Thought", "Water"], "ru-374": ["Roman_censor", "Spasskaya_Tower"], "ru-376": ["Firm_(economics)", "Muses", "Thought"],
+    "ru-377": ["Thought", "Roman_censor"], "ru-380": ["Starets", "Thought"], "ru-381": ["Roman_censor", "State_Council_of_Joseon"],
+    "ru-383": ["Digest_(Roman_law)", "State_Council_of_Joseon", "State_Duma_(Russian_Empire)"],
+    "ru-384": ["Procurator_(ancient_Rome)", "War_of_1812"], "ru-385": ["Operation_Bagration"], "ru-387": ["Operation_Bagration"],
+    "ru-388": ["Operation_Bagration"], "ru-389": ["Ionians", "Tyranny"], "ru-391": ["Operation_Bagration"], "ru-392": ["Council"],
+    "ru-393": ["Operation_Bagration", "Vizier_(Ancient_Egypt)"], "ru-394": ["Council"], "ru-399": ["Operation_Bagration", "Thought"],
+    "ru-400": ["Operation_Bagration"],
   };
   /* …and Japan's jp-001 to jp-300 (2026-12-31, docs/full-audits/jp-001-100.md, jp-101-200.md and jp-201-300.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
