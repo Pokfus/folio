@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12313 | the title is the article |
-| `redirect-variant` | 654 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12347 | the title is the article |
+| `redirect-variant` | 655 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1173 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1177 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 334 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 335 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
 | `none` | 1946 | nothing matched; no link |
 
-**14283 of 16701 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14322 of 16741 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1173)
+## Redirected to a differently named article — check each (1177)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -327,6 +327,10 @@ The answer redirects to an article with another name. Most are the same subject 
 - `gin-534` **Sri Vijaya Puram** → [Port Blair](https://en.wikipedia.org/wiki/Port_Blair) (from `Sri Vijaya Puram`)
 - `gin-715` **Chhatrapati Sambhajinagar** → [Aurangabad](https://en.wikipedia.org/wiki/Aurangabad) (from `Chhatrapati Sambhajinagar`)
 - `gin-828` **Gandak** → [Gandaki River](https://en.wikipedia.org/wiki/Gandaki_River) (from `Gandak`)
+- `gin-921` **Valley of Flowers** → [Valley of Flowers National Park](https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park) (from `Valley of Flowers`)
+- `gin-929` **Lonar crater** → [Lonar Lake](https://en.wikipedia.org/wiki/Lonar_Lake) (from `Lonar crater`)
+- `gin-936` **Kudremukh** → [Kudremukha](https://en.wikipedia.org/wiki/Kudremukha) (from `Kudremukh`)
+- `gin-939` **Spiti Valley** → [Spiti](https://en.wikipedia.org/wiki/Spiti) (from `Spiti Valley`)
 - `gjp-910` **Mount Okuhotaka** → [Mount Hotaka](https://en.wikipedia.org/wiki/Mount_Hotaka) (from `undefined`)
 - `gr-001` **Aegean Bronze Age** → [Aegean civilization](https://en.wikipedia.org/wiki/Aegean_civilization) (from `Aegean Bronze Age`)
 - `gr-002` **Cycladic civilisation** → [Cycladic culture](https://en.wikipedia.org/wiki/Cycladic_culture) (from `Cycladic civilisation`)
@@ -1507,7 +1511,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (334)
+## Section redirects — no dedicated page (335)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1646,6 +1650,7 @@ Wikipedia treats these as part of another article. No link.
 - `eg-935` **sunk relief** — `Sunk relief` only redirects into `Relief#Sunk relief`
 - `eg-936` **Meidum Geese** — `Meidum Geese` only redirects into `Nefermaat#Tomb`
 - `fr-009` **Neolithic France** — `Neolithic France` only redirects into `Prehistory of France#The Neolithic`
+- `gin-920` **Malwa Plateau** — `Malwa Plateau` only redirects into `Malwa#Geography`
 - `gr-016` **Neopalatial period** — `Neopalatial period` only redirects into `Minoan chronology#Neopalatial period`
 - `gr-075` **decipherment of Linear B** — `Decipherment of Linear B` only redirects into `Linear B#Discovery and decipherment`
 - `gr-092` **Vapheio cups** — `Vapheio cups` only redirects into `Vaphio#The gold cups`

@@ -23,11 +23,9 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written by 2 January 2027 — 150 cards.** The first four decks are complete with 36 state and
-union territory cards, 34 capital cards, 40 other great cities and 40 rivers, lakes and seas. The
-next planned card is **`gin-901` Himalayas** in Mountains, deserts and caves.
-
-    node .claude/next-cards.js gin- 5
+**Complete on 2 January 2027 — 190 cards.** All five decks are complete. There are 36 cards for
+states and union territories, 34 for capitals and 40 each for Other great cities, Rivers, lakes and seas,
+and Mountains, deserts and caves.
 
 ---
 
@@ -243,6 +241,20 @@ which overwrites in silence. *Bengal*, *Kashmir* and *Hyderabad* (the city again
 the same care.
 
 ## As written
+
+**2 January 2027 — `gin-901`–`gin-940`.** Mountains, deserts and caves has 15 range traces and
+25 point questions. The Himalayas share the trace used in the world and China decks. The other
+lines join named summits and passes on the ridges they represent. Where a range continues beyond
+the part shown, the line identifies a section of the range. The card notes record the waypoints.
+
+The range coordinates come from the [India and Myanmar gazetteers](https://download.geonames.org/export/dump/)
+of [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)),
+except for the shared Himalayas line and the Khasi Hills. The latter uses Symper Peak, Shillong Peak,
+Rableng Hill and Mawryngkneng from the [Meghalaya extract](https://download.openstreetmap.fr/extracts/asia/india/)
+of [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the Open Database Licence.
+The point locations use Wikipedia and Wikidata, including [Krem Liat Prah](https://www.wikidata.org/wiki/Q6436676).
+The survey figure on that card is for the passages connected by the 2008 expedition. A question mark
+in a facts grid means the sources give no reliable single figure or designation for that feature.
 
 **2 January 2027 — `gin-801`–`gin-840`.** Rivers, lakes and seas has 40 map questions. The
 Brahmaputra trace follows the Yarlung and Dihang into the main channel. The Kaveri includes the

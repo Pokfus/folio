@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-02T01:40Z",
+ "generated": "2027-01-02T02:34Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12313,
-  "redirect-broader": 1173,
-  "redirect-variant": 654,
-  "section-redirect": 334,
+  "ok": 12347,
+  "redirect-broader": 1177,
+  "redirect-variant": 655,
+  "section-redirect": 335,
   "none": 1946,
   "disambig-resolved": 122,
   "disambiguation": 119,
@@ -132616,6 +132616,293 @@
    "answer": "Jog Falls",
    "title": "Jog Falls",
    "url": "https://en.wikipedia.org/wiki/Jog_Falls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-901": {
+   "answer": "Himalayas",
+   "title": "Himalayas",
+   "url": "https://en.wikipedia.org/wiki/Himalayas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-902": {
+   "answer": "Thar Desert",
+   "title": "Thar Desert",
+   "url": "https://en.wikipedia.org/wiki/Thar_Desert",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-903": {
+   "answer": "Western Ghats",
+   "title": "Western Ghats",
+   "url": "https://en.wikipedia.org/wiki/Western_Ghats",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-904": {
+   "answer": "Deccan Plateau",
+   "title": "Deccan Plateau",
+   "url": "https://en.wikipedia.org/wiki/Deccan_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-905": {
+   "answer": "Kangchenjunga",
+   "title": "Kangchenjunga",
+   "url": "https://en.wikipedia.org/wiki/Kangchenjunga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-906": {
+   "answer": "Eastern Ghats",
+   "title": "Eastern Ghats",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Ghats",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-907": {
+   "answer": "Indo-Gangetic Plain",
+   "title": "Indo-Gangetic Plain",
+   "url": "https://en.wikipedia.org/wiki/Indo-Gangetic_Plain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-908": {
+   "answer": "Nilgiri Mountains",
+   "title": "Nilgiri Mountains",
+   "url": "https://en.wikipedia.org/wiki/Nilgiri_Mountains",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-909": {
+   "answer": "Aravalli Range",
+   "title": "Aravalli Range",
+   "url": "https://en.wikipedia.org/wiki/Aravalli_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-910": {
+   "answer": "Nanda Devi",
+   "title": "Nanda Devi",
+   "url": "https://en.wikipedia.org/wiki/Nanda_Devi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-911": {
+   "answer": "Vindhya Range",
+   "title": "Vindhya Range",
+   "url": "https://en.wikipedia.org/wiki/Vindhya_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-912": {
+   "answer": "Satpura Range",
+   "title": "Satpura Range",
+   "url": "https://en.wikipedia.org/wiki/Satpura_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-913": {
+   "answer": "Rann of Kutch",
+   "title": "Rann of Kutch",
+   "url": "https://en.wikipedia.org/wiki/Rann_of_Kutch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-914": {
+   "answer": "Chota Nagpur Plateau",
+   "title": "Chota Nagpur Plateau",
+   "url": "https://en.wikipedia.org/wiki/Chota_Nagpur_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-915": {
+   "answer": "Shillong Plateau",
+   "title": "Shillong Plateau",
+   "url": "https://en.wikipedia.org/wiki/Shillong_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-916": {
+   "answer": "Anamudi",
+   "title": "Anamudi",
+   "url": "https://en.wikipedia.org/wiki/Anamudi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-917": {
+   "answer": "Sivalik Hills",
+   "title": "Sivalik Hills",
+   "url": "https://en.wikipedia.org/wiki/Sivalik_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-918": {
+   "answer": "Pir Panjal Range",
+   "title": "Pir Panjal Range",
+   "url": "https://en.wikipedia.org/wiki/Pir_Panjal_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-919": {
+   "answer": "Zanskar Range",
+   "title": "Zanskar Range",
+   "url": "https://en.wikipedia.org/wiki/Zanskar_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-920": {
+   "answer": "Malwa Plateau",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Malwa Plateau",
+   "target": "Malwa#Geography"
+  },
+  "gin-921": {
+   "answer": "Valley of Flowers",
+   "title": "Valley of Flowers National Park",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Valley of Flowers"
+  },
+  "gin-922": {
+   "answer": "Barren Island",
+   "title": "Barren Island (Andaman Islands)",
+   "url": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-924": {
+   "answer": "Ladakh Range",
+   "title": "Ladakh Range",
+   "url": "https://en.wikipedia.org/wiki/Ladakh_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-923": {
+   "answer": "Kamet",
+   "title": "Kamet",
+   "url": "https://en.wikipedia.org/wiki/Kamet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-925": {
+   "answer": "Dhauladhar",
+   "title": "Dhauladhar",
+   "url": "https://en.wikipedia.org/wiki/Dhauladhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-926": {
+   "answer": "Cardamom Hills",
+   "title": "Cardamom Hills",
+   "url": "https://en.wikipedia.org/wiki/Cardamom_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-927": {
+   "answer": "Doddabetta",
+   "title": "Doddabetta",
+   "url": "https://en.wikipedia.org/wiki/Doddabetta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-928": {
+   "answer": "Guru Shikhar",
+   "title": "Guru Shikhar",
+   "url": "https://en.wikipedia.org/wiki/Guru_Shikhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-929": {
+   "answer": "Lonar crater",
+   "title": "Lonar Lake",
+   "url": "https://en.wikipedia.org/wiki/Lonar_Lake",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Lonar crater"
+  },
+  "gin-930": {
+   "answer": "Belum Caves",
+   "title": "Belum Caves",
+   "url": "https://en.wikipedia.org/wiki/Belum_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-931": {
+   "answer": "Borra Caves",
+   "title": "Borra Caves",
+   "url": "https://en.wikipedia.org/wiki/Borra_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-932": {
+   "answer": "Bhimbetka rock shelters",
+   "title": "Bhimbetka rock shelters",
+   "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-933": {
+   "answer": "Krem Liat Prah",
+   "title": "Krem Liat Prah",
+   "url": "https://en.wikipedia.org/wiki/Krem_Liat_Prah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-934": {
+   "answer": "Patkai",
+   "title": "Patkai",
+   "url": "https://en.wikipedia.org/wiki/Patkai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-936": {
+   "answer": "Kudremukh",
+   "title": "Kudremukha",
+   "url": "https://en.wikipedia.org/wiki/Kudremukha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kudremukh"
+  },
+  "gin-935": {
+   "answer": "Saramati",
+   "title": "Saramati",
+   "url": "https://en.wikipedia.org/wiki/Saramati",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gin-938": {
+   "answer": "Narcondam",
+   "title": "Narcondam Island",
+   "url": "https://en.wikipedia.org/wiki/Narcondam_Island",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Narcondam"
+  },
+  "gin-939": {
+   "answer": "Spiti Valley",
+   "title": "Spiti",
+   "url": "https://en.wikipedia.org/wiki/Spiti",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Spiti Valley"
+  },
+  "gin-940": {
+   "answer": "Khasi Hills",
+   "title": "Khasi Hills",
+   "url": "https://en.wikipedia.org/wiki/Khasi_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-937": {
+   "answer": "Saddle Peak",
+   "title": "Saddle Peak (Andaman Islands)",
+   "url": "https://en.wikipedia.org/wiki/Saddle_Peak_(Andaman_Islands)",
    "via": "glossary",
    "status": "ok"
   }

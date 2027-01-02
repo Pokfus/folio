@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2491 · ongoing.** 19,468 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,224 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2493 · ongoing.** 19,502 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,258 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+India geography cards `gin-901`–`gin-940` add 34 entries to screening. The Himalayas, Thar Desert, Deccan Plateau, Indo-Gangetic Plain, Aravalli Range and Bhimbetka rock shelters reuse existing entries.
 
 India geography cards `gin-801`–`gin-840` add 32 entries to screening. The Ganges, Brahmaputra, Indus, Yamuna, Bay of Bengal, Arabian Sea, Hooghly River and Beas reuse existing entries. The Beas appears under its ancient name, *Hyphasis*. The Krishna and Son rivers have dedicated entries at `Krishna_River` and `Sone_River`.
 
