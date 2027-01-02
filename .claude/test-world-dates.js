@@ -9,7 +9,7 @@ const historyOnly = process.argv.includes("--history");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateLineRowCites, derivativeRows, factQuestion, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateWritten, ensureClues, dateLineRowCites, derivativeRows, factQuestion, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
     holdReleased: () => Date.now() > _holdUntil,
     applyProgress, progressBlob, emptyProgress, buildBack, studyChoices, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday, ensureCardExtra, ensureData,
@@ -106,6 +106,7 @@ const probe = `
     // The home screen and scheduler do not need the authored question text.
     assert.equal(await page.evaluate(() => !!window.FolioDerivativeClues), false);
     assert.equal(await page.evaluate(() => datesTest.ensureData("derivativeClues")), true);
+    assert.equal(await page.evaluate(async () => (await Promise.all(window.DATE_CLUES_INDEX.files.map(p => datesTest.ensureClues(p + "-001")))).every(Boolean)), true);
     // Every populated field is represented, even on a card without dates.
     const coverage = await page.evaluate(() => {
       const { S, CARDS, CARD_BY_ID, derivativeRows, derivativeSource, factQuestion,
@@ -282,7 +283,7 @@ const probe = `
         S.cards[id] = learned;
         box.innerHTML = buildBack(card);
         if (box.querySelector(".dt, .av-row, .card-facts, .ans-side")) throw Error("Data on " + id);
-        for (const row of rows(id)) {
+        for (const row of rows(id).filter(r => r.kind || datesTest.dateWritten(card, r))) {
           const c = cardById(row.id);
           if (!c || c.answer !== factText(row.answer)) throw Error("Not unlocked " + row.id);
           const choices = studyChoices(c, leaf, 42);
@@ -300,11 +301,7 @@ const probe = `
     assert.deepEqual(coverage.subjects, ["Geography", "History", "Philosophy", "Science", "The Arts"]);
     console.log("Verified derivative coverage and choices", coverage);
     const audit = await page.evaluate(async historyOnly => {
-      const { CARDS, worldDateRows, worldDateQuestion, worldDateKey, ensureCardExtra } = datesTest;
-      // Exercise the uncached path even if the collection has already warmed.
-      const cold = { ...datesTest.CARD_BY_ID["ru-391"], abstract: "" };
-      const prompt = worldDateQuestion(cold, worldDateRows(cold)[0]);
-      if (!/Finnish War/.test(prompt) || !/Kymmene/.test(prompt) || /1808|date-detail| [–—-] /.test(prompt)) throw Error(prompt);
+      const { CARDS, worldDateRows, worldDateQuestion, worldDateKey, ensureCardExtra, dateWritten } = datesTest;
       for (const [id, clues] of [["ru-576", ["Russian calendar", "Western calendar"]],
                                  ["rm-926", ["Julius Caesar", "Augustus", "Constantine"]]]) {
         const card = { ...datesTest.CARD_BY_ID[id], abstract: "" };
@@ -318,6 +315,7 @@ const probe = `
       const boilerplate = /chronological account|in chronological order|a chronology of|year-by-year account|day-by-day account|arranged by date|on the timeline for|would (?:be headed|carry the title)|which date (?:completes|belongs)/i;
       // A caption is not a predicate, and a relative clause cannot stand alone.
       const fragment = /^(?:Which|Whose|Who|Whom)\b|\b(?:was|were) as (?:an? |pharaohs?\b|painter\b|potter\b)/;
+      let hidden = 0;
       const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
       if (!historyOnly) {
@@ -342,6 +340,8 @@ const probe = `
         if (rows.length > 4) faults.push(card.id);
         const prompts = new Set();
         for (const row of rows) {
+          // Only a question written by hand is ever asked (docs/date-questions.md).
+          if (!dateWritten(card, row)) { questions.push([row.id, ""]); hidden++; continue; }
           const q = worldDateQuestion(card, row);
           if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
               datesTest.derivativeSource(row.id) !== card.id ||
@@ -368,7 +368,7 @@ const probe = `
       }
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
-      return { empty, faults, count: ids.size, counts, questions };
+      return { empty, faults, hidden, count: ids.size, counts, questions };
     }, historyOnly);
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
@@ -446,7 +446,6 @@ const probe = `
     assert.match(questionsFor("gr-484")[0], /sigma.*Coinage Decree.*_____/);
     assert.match(questionsFor("gr-484")[1], /Aristophanes.*_____.*Birds/);
     assert.match(questionsFor("gr-654")[2], /ran a pottery workshop.*during _____/);
-    assert.match(questionsFor("rm-629")[0], /^The general Flavius Aetius, who became patrician in _____, held Gaul/);
     assert.match(questionsFor("gr-780")[2], /^When .* in _____, .*Antioch became the capital/);
     if (!historyOnly) {
       const psychology = questionsFor("ps-001");
@@ -457,24 +456,25 @@ const probe = `
       assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
       assert.equal(questionsFor("astro-475").length, 1, "CP 1919 is a pulsar designation");
       assert.match(questionsFor("astro-475")[0], /PSR B1919\+21.*_____.*pulses/);
-      const radiation = questionsFor("astro-797");
-      assert.match(radiation[0], /Josef Stefan.*_____.*experimental measurements/);
-      assert.match(radiation[1], /Ludwig Boltzmann.*_____.*thermodynamics/);
     }
     assert.match(questionsFor("wh-353")[3], /who died on _____/);
-    assert.match(questionsFor("jp-001")[0], /at least _____,/);
     assert.match(questionsFor("us-001")[1], /census of _____/);
     assert.match(questionsFor("wh-879")[3], /retook Fort Douaumont on _____/);
     assert.deepEqual(audit.faults, []);
     assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
+    // The eager index must know every stored question, or it is hidden in silence: date-questions.js index.
+    assert.deepEqual(await page.evaluate(() => Object.entries(window.FOLIO_DATE_CLUES).flatMap(([id, own]) => {
+      const card = datesTest.CARD_BY_ID[id];
+      return card && datesTest.worldDateRows(card).filter(r => datesTest.dateWritten(card, r)).length >= Object.keys(own).length ? [] : [id];
+    })), []);
     const issues = [];
-    const lengths = audit.questions.map(([id, q]) => {
+    const lengths = audit.questions.filter(([, q]) => q).map(([id, q]) => {
       // The exclamation mark belongs to the proper name of the Wow! signal.
       checkQuestion(q.replace(/Wow! signal/g, "Wow signal"), id, issues);
       return words(q);
     });
     assert.deepEqual(issues, []);
-    console.log("Verified", audit.count, historyOnly ? "History date questions," : "History and Science date questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.", audit.counts);
+    console.log("Verified", audit.count, historyOnly ? "History date questions," : "History and Science date questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.", audit.hidden, "not written and not asked.", audit.counts);
 
     // Exercise live scheduling and collection-local choices outside World History too.
     await page.evaluate(() => {
@@ -483,13 +483,14 @@ const probe = `
       const examples = {
         "eg-001": "c. 3000 BCE", "gr-001": "c. 3100 – 1050 BCE", "rm-343": "July 100 BCE",
         "ww2-001": "7 July 1937", "us-001": "1924", "ru-734": "21 September 1993",
-        "cnh-171": "c. 475 (or 453) – 221 BCE", "jp-001": "38,000 years ago",
+        "cnh-171": "c. 475 (or 453) – 221 BCE", "jp-001": "3 May 1947",
         "ko-849": "2007", "in-001": "c. 50 million years ago", "ps-182": "1962",
         "bio-196": "c. 2.46 – 2.43 billion years ago", "astro-099": "c. 3.9 billion years ago", "pal-636": "c. 233 million years ago", "ec-045": "1953"
       };
       for (const [id, answer] of Object.entries(examples)) {
-        const rows = worldDateRows(CARD_BY_ID[id]);
+        const rows = worldDateRows(CARD_BY_ID[id]).slice();
         if (rows[0]?.answer !== answer) throw Error(id + " missing " + answer);
+        rows.splice(0, rows.length, ...worldDateRows(CARD_BY_ID[id]).filter(r => datesTest.dateWritten(CARD_BY_ID[id], r)));
         const leaf = cardLeaves(id)[0].id;
         S.deckOpts[leaf] = { dataQuestions: true };
         const visible = () => entryCardIds(leaf).filter(x => x.startsWith(id + "-date-"));
@@ -522,6 +523,23 @@ const probe = `
         if (worldDateRows(CARD_BY_ID[id]).length) throw Error(id + " turned measurements into dates");
       }
     });
+
+    // A date question nobody has written is left out of every queue, and its schedule is kept for when it is.
+    assert.deepEqual(await page.evaluate(() => {
+      const { S, worldDateRows, CARD_BY_ID, cardById, entryCardIds } = datesTest, index = window.DATE_CLUES_INDEX;
+      const row = worldDateRows(CARD_BY_ID["gr-008"])[0].id, leaf = datesTest.cardLeaves("gr-008")[0].id, all = index.gr;
+      S.deckOpts[leaf] = { dataQuestions: true };
+      S.cards["gr-008"] = { crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+      S.cards[row] = { crit: ["2025-01-04"] };
+      const asked = () => [!!cardById(row), entryCardIds(leaf).includes(row), S.cards[row].crit.length];
+      const before = asked();
+      index.gr = all.slice(0, 8) + "0" + all.slice(9);
+      const without = asked();
+      index.gr = all;
+      const after = asked();
+      delete S.cards["gr-008"]; delete S.cards[row]; delete S.deckOpts[leaf];
+      return [before, without, after];
+    }), [[true, true, 1], [false, false, 1], [true, true, 1]]);
 
     const dates = await page.evaluate(() => {
       const { S, worldDateRows, CARD_BY_ID, NODE_BY_ID, route } = datesTest;
@@ -715,7 +733,7 @@ const probe = `
         S.cards[rows[index].id] = { ...learned, due: Date.now() - 86400000 };
         route("study", { scope: { type: "deck", id: leaf } });
       }, { id, mode, index });
-      await question.locator(".date-term").waitFor();
+      await question.locator(".date-term").waitFor().catch(async e => { throw Error(id + " " + mode + " was not asked: " + await page.locator("#view, main").first().innerText() + "\n" + e.message); });
       if (id === "rm-904") {
         assert.equal(await question.locator(".fact-term").textContent(), "Jupiter");
         assert.match(await question.textContent(), index ? /Which Greek god/ : /Which four aspects of nature/);

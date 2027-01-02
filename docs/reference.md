@@ -5574,6 +5574,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   label. Two rows that would ask the same thing are told apart by naming the earlier answer. Every
   derivative therefore needs the file before it is drawn, in study and in an offline save. Scheduling and progress
   use the original rows in `app.js` and work before the text loads.
+  **Every date question is written by hand, and an unwritten one is not asked** (2027-01-02, on request, after a
+  reader sent "Plato, born in Athenian; the year is disputed in ____"). The old generator stitched the row's label
+  into the card's question, and a label is not grammar. The text is in `date-clues/<prefix>.js`, loaded with the
+  collection (`ensureClues`). The eager `date-clues/index.js` holds a bit per row, which `dateWritten` reads in
+  `unlockedDerivatives`, the one gate of reviews, forecasts and counts. `derivativeRows` stays whole and a hidden
+  row keeps its schedule. Both files are written by `.claude/date-questions.js` only; its `audit` runs in CI, and
+  `test-world-dates.js` fails when the index lags the text. The rules are in `docs/date-questions.md`.
   After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
   Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
   profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after

@@ -367,6 +367,10 @@ jobs:
       - name: check-questions
         if: ${{ !cancelled() }}
         run: node .claude/check-questions.js
+      # the rules of the card questions, over every date question written by hand (2027-01-02, docs/date-questions.md)
+      - name: date-questions
+        if: ${{ !cancelled() }}
+        run: node .claude/date-questions.js audit
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js

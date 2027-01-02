@@ -389,8 +389,37 @@
       if (part === "_") return blank;
       if (part === "@") return mark(title);
       if (part.startsWith("[")) return mark(part.slice(1, -1));
-      return esc(part);
+      return escItalic(part);
     }).join("");
+  }
+
+  // Titles and foreign words keep their italics, as on the cards. No other tag passes.
+  const escItalic = text => esc(text).replace(/&lt;(\/?)i&gt;/g, "<$1i>");
+
+  // Every date question is written by hand (2027-01-02, on request). The text is in
+  // date-clues/<prefix>.js, loaded with the collection. This eager index has one hex
+  // digit per card number, a bit per date row, so scheduling can leave out a question
+  // that nobody has written yet. Its schedule stays saved and resumes with the text.
+  function dateWritten(source, row) {
+    const [, prefix, n] = source.id.match(/^(.+)-(\d+)$/) || [];
+    const bits = parseInt(window.DATE_CLUES_INDEX?.[prefix]?.[+n] || "0", 16);
+    return !!(bits >> worldDateRows(source).indexOf(row) & 1);
+  }
+  function dateCluesBundle(id) {
+    const prefix = cardExtraPrefix(id), name = "dateClues:" + prefix;
+    if (!DATE_CLUE_FILES().includes(prefix)) return null;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["date-clues/" + prefix + ".js"] };
+    return name;
+  }
+  const DATE_CLUE_FILES = () => window.DATE_CLUES_INDEX?.files || [];
+  // The clues every collection shares, and this card's own collection's date questions.
+  function ensureClues(id) {
+    const own = dateCluesBundle(id);
+    return Promise.all([ensureData("derivativeClues"), own ? ensureData(own) : true]).then(r => r.every(Boolean));
+  }
+  function cluesReady(id) {
+    const own = dateCluesBundle(id);
+    return dataReady("derivativeClues") && (!own || dataReady(own));
   }
 
   function reviewKey(rows, row) {
@@ -402,8 +431,12 @@
     return row.label + (n > 1 ? "#" + n : "");
   }
 
+  const ownDateClue = (source, row) => window.FOLIO_DATE_CLUES?.[source.id]?.[reviewKey(worldDateRows(source), row)];
+
   function reviewedDate(source, row, title, blank, mark) {
     const id = source.id;
+    const own = ownDateClue(source, row);
+    if (own) return reviewedText(own, title, mark, blank);
     if (!window.FolioDerivativeClues) return "";
     const { REVIEWED_DATES, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
     const person = WW2_PEOPLE[id];
@@ -833,7 +866,8 @@
     };
 
     const reviewed = reviewedDate(source, row, title, blank, dateTerm);
-    if (reviewed && fits(reviewed)) return reviewed;
+    // The endings that betray a cut-off extract are good ones in a sentence written by hand.
+    if (reviewed && (ownDateClue(source, row) ? !givesAway(reviewed) && worldDateFits(reviewed) : fits(reviewed))) return reviewed;
     const dowEvent = WALL_STREET_CARDS.has(source.id) ? DOW_EXTREMES[row.label] || "crash" : "";
     const clue = window.FolioDerivativeClues?.historyDateClue(source.id, row, term, blank, plain, dowEvent);
     if (clue && fits(clue)) return clue;
@@ -1218,7 +1252,7 @@
       .replace(/\b([A-Z]|No|Sec|dept|pres|trad|trans|d)\.(?= |$)/g, "$1");
     // The usual name of this plot gives away the day and month.
     const name = source.id === "ww2-363" ? "plot against Hitler" : expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
-    const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
+    const dateTerm = text => '<span class="date-term">' + escItalic(text) + '</span>';
     const blank = '<span class="blank">_____</span>';
     const plain = s => esc(expand(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
       .replace(/\bU\.S\./g, "US").replace(/\bS\. (?=America|Levant)/g, "South ")
@@ -1468,7 +1502,8 @@
   // Previously learned questions remain in the review alongside the first unfinished one.
   function unlockedDerivatives(id) {
     if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
-    const rows = derivativeRows(CARD_BY_ID[id]);
+    const source = CARD_BY_ID[id];
+    const rows = derivativeRows(source).filter(r => r.kind || dateWritten(source, r));
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
   }
@@ -41072,6 +41107,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
     if (ids.some(id => derivativeRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
+      for (const p of new Set(ids.map(cardExtraPrefix))) if (DATE_CLUE_FILES().includes(p)) extras.push(offlineUrl("date-clues/" + p + ".js"));
     }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
@@ -47976,10 +48012,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const parent = derivativeSource(id);
       if (parent !== id) {
         const needsClues = true;   // every derivative question is worded by derivative-clues.js
-        if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
+        if (!cardExtraLoaded(id) || (needsClues && !cluesReady(id))) {
           root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
           // Do not show a guessed sentence if the authored clues failed to load.
-          Promise.all([ensureCardExtra(id), needsClues ? ensureData("derivativeClues") : true]).then(([, ok]) => {
+          Promise.all([ensureCardExtra(id), needsClues ? ensureClues(id) : true]).then(([, ok]) => {
             if (!root.isConnected || current?.name !== "study" || queue[0] !== id) return;
             if (ok) return renderCard();
             root.innerHTML = '<div class="data-loading dl-fail" role="alert">This question could not load.' +

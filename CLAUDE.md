@@ -100,7 +100,7 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 ## File map (the essentials)
 
 - `index.html` — shell. **Eager scripts, in order:** `data.js → changelog.js → mission.js → glossary.js →
-  artefacts.js → lang-decks.js → app.js` (read the real list from `index.html`; the four game pools
+  artefacts.js → lang-decks.js → date-clues/index.js → app.js` (read the real list from `index.html`; the four game pools
   `truefalse.js`, `quotes.js`, `crossword.js`, `whatyear.js` are lazy bundles — a reader goes through
   `gamePoolPending` / `ensureData`, 📖 `docs/eager-path.md`). Sizes: `node .claude/check-sizes.js`
   — never quote a size.
@@ -174,6 +174,8 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 - Run `node .claude/test-card-standards.js` before shipping. Resolve differences in the same change wherever the evidence allows.
 
 - **The date line is called the "data section"** wherever a reader or the owner sees it (2026-12-19, on request, "to avoid confusion"; it was the "number section" from 2026-12-10); code, fields and helpers keep `answerDate` / `set-date-line.js`. **It lists the FOUR key tidbits a beginner would memorise with the answer** (2026-12-19, on request: a person's birth, death, reign or title and chief achievement; a god's aspect, temple, parents; a battle's date, numbers, outcome; a building's dates and size), a row may state a fact with no number, **its dated rows run in chronological order**, and **the question may use its non-date facts**; its facts may come from any credible source, not Wikipedia only (2026-12-19, on request); World History `wh-001`–`1000`, Ancient Rome `rm-001`–`1000` and Ancient Egypt `eg-001`–`1000` done, the rest still to audit (📖 `docs/date-lines.md` — READ BEFORE AUDITING A DATA SECTION, its section "The four tidbits").
+- **Date questions are written by hand** (2027-01-02, on request), under the card questions' own rules. The text is in `date-clues/<prefix>.js` (lazy); the eager
+  `date-clues/index.js` says which exist, and **an unwritten one is never asked** (`dateWritten`). A new or re-dated card needs its questions written: `node .claude/date-questions.js`. 📖 `docs/date-questions.md` — READ BEFORE WRITING A DATE QUESTION OR CHANGING A DATED ROW'S LABEL.
 - **Family trees** (2026-12-12): ONE shared graph per family in `families.js` (lazy bundle `families`); a card carries only the LIGHT pointer `family: "<family>:<person>"` (Jupiter `roman-gods:jupiter`, Mars `roman-gods:mars` — the same graph), never a tree of its own. Drawn by `cardFamilyHTML` / `famMount` as the explorer (one generation up and down around the focus, lines between relatives, a click re-centres). A new tree goes INTO the family that already holds any of its people; `check-families.js` (CI), `test-family-explorer.js`. 📖 `docs/family-trees.md` — READ BEFORE ADDING ONE.
 - **Date-line citations** are derived at render time (`dateLineCites`); the admin editor's panel stores a per-row override in the light field `dateCites` (`dateLineRowCites`); `test-date-cites.js`.
 - **Footnotes**: markers are written EMPTY (`<sup class="fn" data-fn="N"></sup>`); `wireFootnotes`
