@@ -2,18 +2,23 @@
  "_about": "Dated corrections to the GEOMETRY of a Cliopatria row (Atlas v2, docs/atlas-v2-border-audit.md §7). build-history.js replaces one row's polygon with `ring` at the point it reads the row (`prepareRow`), for every Cliopatria row of `series` named `name`, and only when the source's ring is still `from` (a changed source makes the fix stale and stops the build, as a stale polity-qids.json fix does). The build verifies `check` on the corrected ring before it is used — the point lies at least `minInsideM` inside and the area is within `maxAreaChange` of the source's — and fails otherwise. `over` names the series whose overlapping Cliopatria row yields to this one where the two overlap (an overlap sliver would otherwise go to the neighbour with the longest shared edge, SLIVER_KM2). A corrected ring's vertices are not snapped onto a neighbour's line (D2): the correction is the authority where the two meet, and `over` decides the overlap; the coast and present-day-border snaps (D1, D3) apply as to any ring. Each fix is Folio's adaptation of CC BY 4.0 data: it is named as such in history.bin's header (`sources[].adaptations`), on the Sources and credits page and in the audit doc. A fix is the smallest edit that meets its check; it is never a claim about where the border ran, and a seat is never moved to fit a border. SINCE 2026-12-06 (the year audit of 100 CE, docs/atlas-v2-border-audit.md §8) a fix may instead carry `add`: a ring ADDED (a polygon union, where the row is read) to every Cliopatria row of `series` named `name` whose years lie inside `years` — a row that straddles `years` stops the build. An `add` ring is never authored: derive-awmc-fixes.js derives it from the open sources named in `derive.sources` (pinned in sources.json) clipped to `derive.box`, and writes it with `rows` (the sha256 of each source row's geometry: a changed row stops the build, as `from` does for a ring fix) and `pins` (the sha256 of each source: a re-pinned source stops the build until the script is run again). Its `check`: the point at least `minInsideM` inside the corrected row, and the row grown by at least `minAddKm2` and at most `maxAddKm2`. `over` works as for a ring fix; an `add` fix does not exempt the row from the D2 snap (the row is the source's everywhere else).",
  "fixes": [
   {
+   "id": "roman-kingdom-early",
    "series": "roman_kingdom",
    "name": "Roman Kingdom",
-   "date": "2026-10-18",
-   "what": "Roman Kingdom, 750–481 BCE: the five-vertex polygon's east edge is opened around Rome by a notch of 5.8 × 6.0 km (34.9 km², +4.1 %), so the city lies 3.0 km inside instead of 2.8 km outside; and where the corrected polygon overlaps Cliopatria's Etruscan row (750–551 BCE) the overlap is the Kingdom's.",
-   "why": "Cliopatria v0.2.0 draws the Roman Kingdom as one 859 km² pentagon for all of 750–481 BCE whose east edge runs along 12.45° E; Rome (Wikidata Q220, P625: 12.4828, 41.8931 — the capital the registry carries for cards rm-046, wh-339 and wh-340) lies 2.77 km east of that edge, outside the Kingdom named after it, and inside Cliopatria's own Etruscans polygon of 750–551 BCE. The source has no other polygon for the Kingdom. The fix moves the one edge, around the one city, by the least that leaves the seat 3 km inside (the seats rule asks 2 km).",
-   "evidence": [
-    "Cliopatria v0.2.0 (the pinned source), rows Name=\"Roman Kingdom\" (Wikidata Q201038) 750–701, 700–501 and 500–481 BCE: the same polygon (12.1305, 41.9114) (12.4482, 41.7816) (12.4517, 42.1063) (11.9725, 42.1063) (12.1311, 41.9764), 859 km²",
-    "Wikidata Q220 (Rome), P625 coordinate 12.4828 E 41.8931 N, and P36 of Q201038 (Roman Kingdom): capital Rome — the registry's capital statement (.claude/atlas-build/frozen/state-capitals.json, cards rm-046, wh-339, wh-340)",
-    "Cliopatria v0.2.0, row Name=\"Etruscans\" 750–651 BCE (and 650–601, 600–551): its 34-vertex ring contains Rome 6.3 km inside its own edge and shares the Kingdom's north-east corner (12.4517, 42.1063)",
-    "docs/atlas-v2-border-audit.md §1 (the measurements) and §7 (this correction, with the text of the upstream issue)"
+   "years": [
+    -750,
+    -601
    ],
-   "licence": "Cliopatria is CC BY 4.0, which permits adaptation with attribution; the adaptation is named in history.bin's sources header and on the Sources and credits page.",
+   "date": "2027-01-01",
+   "what": "Roman Kingdom, 750–601 BCE: Cliopatria's pentagon is replaced by the ager Romanus antiquus, the belt five to six Roman miles round the city, as reconstructed by G. Colonna and mapped by F. Fulminante (188 km²); the Tiber and Aniene stretches follow OpenStreetMap.",
+   "why": "Cliopatria v0.2.0 draws the Roman Kingdom as one 859 km² pentagon for all of 750–481 BCE, most of it Veii's land north of the Tiber, with Rome 2.77 km outside. The fix of 2026-10-18 added a rectangular notch round the city and kept the block. The owner reported the outline as unnatural (2027-01-01); it is replaced.",
+   "evidence": [
+    "Cliopatria v0.2.0 (the pinned source), rows Name=\"Roman Kingdom\" (Wikidata Q201038) 750–701, 700–501 and 500–481 BCE: the same five-vertex polygon, 859 km²",
+    "Francesca Fulminante, “Ager Romanus antiquus: Defining the most ancient territory of Rome with a GIS-based approach”, Archeologia e Calcolatori / ACN 62, pp. 7–14, fig. 1 and p. 9 (18,822 ha), after G. Colonna 1991: https://www.archcalc.cnr.it/acn/ACN62/ACN62_testo.pdf — read off fig. 1 (ring 187.8 km² against her 188.2)",
+    "Strabo 5.3.2: boundary rites at Festi, between the fifth and sixth milestones. The dating to the early monarchy is disputed (Fulminante p. 9: Alföldi and Scheid put the belt in the 5th century BCE)",
+    "docs/atlas-v2-border-audit.md §7.2"
+   ],
+   "licence": "Cliopatria is CC BY 4.0, which permits adaptation with attribution; the river lines are OpenStreetMap's (ODbL 1.0, already a source of history.bin). The adaptation is named in history.bin's sources header and on the Sources and credits page.",
    "from": [
     [
      12.1305,
@@ -38,46 +43,659 @@
    ],
    "ring": [
     [
-     12.130502700805664,
-     41.911441802978516
+     12.4138,
+     41.8385
     ],
     [
-     12.448186874389648,
-     41.781593322753906
+     12.4018,
+     41.8543
     ],
     [
-     12.44909,
-     41.866
+     12.3926,
+     41.868
     ],
     [
-     12.519,
-     41.866
+     12.3855,
+     41.8813
     ],
     [
-     12.519,
-     41.92
+     12.3866,
+     41.8931
     ],
     [
-     12.44967,
-     41.92
+     12.4018,
+     41.9093
     ],
     [
-     12.451669692993164,
-     42.10627746582031
+     12.4154,
+     41.9231
     ],
     [
-     11.972548484802246,
-     42.10627746582031
+     12.4181,
+     41.9378
     ],
     [
-     12.131085395812988,
-     41.97637939453125
+     12.4247,
+     41.9477
+    ],
+    [
+     12.4344,
+     41.9536
+    ],
+    [
+     12.448,
+     41.9575
+    ],
+    [
+     12.4589,
+     41.9595
+    ],
+    [
+     12.4725,
+     41.9575
+    ],
+    [
+     12.4901,
+     41.9544
+    ],
+    [
+     12.5025,
+     41.9466
+    ],
+    [
+     12.4995,
+     41.9425
+    ],
+    [
+     12.5063,
+     41.9387
+    ],
+    [
+     12.5126,
+     41.9428
+    ],
+    [
+     12.5257,
+     41.9341
+    ],
+    [
+     12.5271,
+     41.9376
+    ],
+    [
+     12.5305,
+     41.9367
+    ],
+    [
+     12.5332,
+     41.9349
+    ],
+    [
+     12.5293,
+     41.9311
+    ],
+    [
+     12.5295,
+     41.9273
+    ],
+    [
+     12.5344,
+     41.9288
+    ],
+    [
+     12.5418,
+     41.9268
+    ],
+    [
+     12.5434,
+     41.9296
+    ],
+    [
+     12.5395,
+     41.9321
+    ],
+    [
+     12.5443,
+     41.9336
+    ],
+    [
+     12.547,
+     41.9296
+    ],
+    [
+     12.5546,
+     41.9285
+    ],
+    [
+     12.5589,
+     41.9241
+    ],
+    [
+     12.5632,
+     41.9253
+    ],
+    [
+     12.569,
+     41.9225
+    ],
+    [
+     12.5676,
+     41.9205
+    ],
+    [
+     12.5699,
+     41.9185
+    ],
+    [
+     12.5748,
+     41.9227
+    ],
+    [
+     12.5793,
+     41.9233
+    ],
+    [
+     12.5816,
+     41.9301
+    ],
+    [
+     12.5821,
+     41.9283
+    ],
+    [
+     12.5892,
+     41.9291
+    ],
+    [
+     12.5905,
+     41.9273
+    ],
+    [
+     12.6008,
+     41.926
+    ],
+    [
+     12.6015,
+     41.923
+    ],
+    [
+     12.5964,
+     41.9147
+    ],
+    [
+     12.5839,
+     41.9034
+    ],
+    [
+     12.5687,
+     41.8887
+    ],
+    [
+     12.5648,
+     41.8715
+    ],
+    [
+     12.5578,
+     41.8582
+    ],
+    [
+     12.5469,
+     41.8518
+    ],
+    [
+     12.5458,
+     41.8371
+    ],
+    [
+     12.5409,
+     41.8282
+    ],
+    [
+     12.5268,
+     41.8223
+    ],
+    [
+     12.5132,
+     41.8135
+    ],
+    [
+     12.4915,
+     41.81
+    ],
+    [
+     12.4719,
+     41.8066
+    ],
+    [
+     12.4562,
+     41.8125
+    ],
+    [
+     12.4494,
+     41.8312
+    ],
+    [
+     12.4379,
+     41.826
+    ],
+    [
+     12.4335,
+     41.8274
+    ],
+    [
+     12.4277,
+     41.8332
+    ],
+    [
+     12.4216,
+     41.8305
     ]
    ],
    "over": [
     "etruscans"
    ],
-   "overWhy": "Cliopatria's Etruscans row of 750–551 BCE overlaps the Kingdom's east wedge and, after the notch, Rome's surroundings; the build gives an overlap under SLIVER_KM2 to the claimant with the longest shared edge, which handed Rome to the Etruscans. Where the Kingdom's corrected polygon and the Etruscan row overlap, the land is the Kingdom's: it is land Cliopatria itself draws as the Kingdom's (plus the notch), and the Etruscan row is the one whose overlap the correction exists to undo.",
+   "overWhy": "Cliopatria's Etruscans rows of 750–551 BCE cover Rome and Latium; where the Kingdom's corrected polygon and the Etruscan row overlap, the land is the Kingdom's.",
+   "check": {
+    "point": [
+     12.4828,
+     41.8931
+    ],
+    "name": "Rome",
+    "minInsideM": 2000,
+    "maxAreaChange": 0.8
+   }
+  },
+  {
+   "id": "roman-kingdom-late",
+   "series": "roman_kingdom",
+   "name": "Roman Kingdom",
+   "years": [
+    -600,
+    -481
+   ],
+   "date": "2027-01-01",
+   "what": "Roman Kingdom, 600–481 BCE: Cliopatria's pentagon is replaced by an approximate outline from the sea to the Alban Hills, following the Rio Galeria, the Aniene, the Alban lake's rim and the Solfarata stream, sized to Beloch's estimate of 822 km² for about 510 BCE. An estimate: no ancient border line survives.",
+   "why": "Cliopatria v0.2.0 draws the Roman Kingdom as one 859 km² pentagon for all of 750–481 BCE, most of it Veii's land north of the Tiber, with Rome 2.77 km outside. The fix of 2026-10-18 added a rectangular notch round the city and kept the block. The owner reported the outline as unnatural (2027-01-01); it is replaced.",
+   "evidence": [
+    "Cliopatria v0.2.0 (the pinned source), rows Name=\"Roman Kingdom\" (Wikidata Q201038) 750–701, 700–501 and 500–481 BCE: the same five-vertex polygon, 859 km²",
+    "Stephen Oakley, “The Roman conquest of Italy”, in Rich and Shipley (eds), War and Society in the Roman World (1993), p. 12, after Beloch: the ager Romanus was 822 km² in 510 BCE (ring 865 km²)",
+    "Livy 1.33 (the Maesian Forest taken from Veii, dominion extended to the sea, Ostia and the salt works founded; Politorium, Tellenae and Ficana taken), 1.29 (Alba Longa destroyed), 1.38 (Collatia taken): land inside or on the line; Veii, Fidenae, Gabii, Tusculum and Lavinium outside it",
+    "The line between those places is Folio's inference along streams and high ground; the step at 600 BCE stands for conquests tradition spreads over the reigns from Tullus Hostilius to Tarquinius Priscus",
+    "docs/atlas-v2-border-audit.md §7.2"
+   ],
+   "licence": "Cliopatria is CC BY 4.0, which permits adaptation with attribution; the river lines are OpenStreetMap's (ODbL 1.0, already a source of history.bin). The adaptation is named in history.bin's sources header and on the Sources and credits page.",
+   "from": [
+    [
+     12.1305,
+     41.9114
+    ],
+    [
+     12.4482,
+     41.7816
+    ],
+    [
+     12.4517,
+     42.1063
+    ],
+    [
+     11.9725,
+     42.1063
+    ],
+    [
+     12.1311,
+     41.9764
+    ]
+   ],
+   "ring": [
+    [
+     12.2185,
+     41.843
+    ],
+    [
+     12.235,
+     41.858
+    ],
+    [
+     12.262,
+     41.868
+    ],
+    [
+     12.292,
+     41.866
+    ],
+    [
+     12.3268,
+     41.859
+    ],
+    [
+     12.3291,
+     41.8602
+    ],
+    [
+     12.3315,
+     41.8724
+    ],
+    [
+     12.3346,
+     41.8746
+    ],
+    [
+     12.3389,
+     41.8899
+    ],
+    [
+     12.3464,
+     41.8958
+    ],
+    [
+     12.3484,
+     41.9013
+    ],
+    [
+     12.3529,
+     41.9041
+    ],
+    [
+     12.3558,
+     41.9093
+    ],
+    [
+     12.3548,
+     41.925
+    ],
+    [
+     12.368,
+     41.936
+    ],
+    [
+     12.392,
+     41.944
+    ],
+    [
+     12.415,
+     41.944
+    ],
+    [
+     12.4344,
+     41.9536
+    ],
+    [
+     12.448,
+     41.9575
+    ],
+    [
+     12.4589,
+     41.9595
+    ],
+    [
+     12.4725,
+     41.9575
+    ],
+    [
+     12.4901,
+     41.9544
+    ],
+    [
+     12.5025,
+     41.9466
+    ],
+    [
+     12.4995,
+     41.9425
+    ],
+    [
+     12.5063,
+     41.9387
+    ],
+    [
+     12.5126,
+     41.9428
+    ],
+    [
+     12.5257,
+     41.9341
+    ],
+    [
+     12.5305,
+     41.9367
+    ],
+    [
+     12.5295,
+     41.9273
+    ],
+    [
+     12.5418,
+     41.9268
+    ],
+    [
+     12.5395,
+     41.9321
+    ],
+    [
+     12.5443,
+     41.9336
+    ],
+    [
+     12.569,
+     41.9225
+    ],
+    [
+     12.5699,
+     41.9185
+    ],
+    [
+     12.5793,
+     41.9233
+    ],
+    [
+     12.5816,
+     41.9301
+    ],
+    [
+     12.6017,
+     41.9229
+    ],
+    [
+     12.6154,
+     41.9262
+    ],
+    [
+     12.6207,
+     41.9183
+    ],
+    [
+     12.624,
+     41.9227
+    ],
+    [
+     12.6561,
+     41.9198
+    ],
+    [
+     12.6654,
+     41.9227
+    ],
+    [
+     12.6609,
+     41.929
+    ],
+    [
+     12.6695,
+     41.9265
+    ],
+    [
+     12.6754,
+     41.933
+    ],
+    [
+     12.6825,
+     41.9306
+    ],
+    [
+     12.6869,
+     41.9359
+    ],
+    [
+     12.6916,
+     41.934
+    ],
+    [
+     12.694,
+     41.917
+    ],
+    [
+     12.688,
+     41.9
+    ],
+    [
+     12.679,
+     41.884
+    ],
+    [
+     12.676,
+     41.866
+    ],
+    [
+     12.664,
+     41.849
+    ],
+    [
+     12.657,
+     41.831
+    ],
+    [
+     12.659,
+     41.811
+    ],
+    [
+     12.668,
+     41.795
+    ],
+    [
+     12.679,
+     41.781
+    ],
+    [
+     12.688,
+     41.768
+    ],
+    [
+     12.683,
+     41.751
+    ],
+    [
+     12.672,
+     41.735
+    ],
+    [
+     12.655,
+     41.726
+    ],
+    [
+     12.632,
+     41.722
+    ],
+    [
+     12.606,
+     41.724
+    ],
+    [
+     12.584,
+     41.718
+    ],
+    [
+     12.5621,
+     41.7125
+    ],
+    [
+     12.5508,
+     41.7118
+    ],
+    [
+     12.5385,
+     41.7042
+    ],
+    [
+     12.5305,
+     41.704
+    ],
+    [
+     12.5191,
+     41.7068
+    ],
+    [
+     12.5058,
+     41.7125
+    ],
+    [
+     12.4984,
+     41.711
+    ],
+    [
+     12.481,
+     41.708
+    ],
+    [
+     12.462,
+     41.7
+    ],
+    [
+     12.441,
+     41.696
+    ],
+    [
+     12.421,
+     41.687
+    ],
+    [
+     12.403,
+     41.676
+    ],
+    [
+     12.39,
+     41.666
+    ],
+    [
+     12.362,
+     41.682
+    ],
+    [
+     12.335,
+     41.7
+    ],
+    [
+     12.305,
+     41.718
+    ],
+    [
+     12.285,
+     41.729
+    ],
+    [
+     12.262,
+     41.739
+    ],
+    [
+     12.235,
+     41.745
+    ],
+    [
+     12.225,
+     41.766
+    ],
+    [
+     12.216,
+     41.789
+    ],
+    [
+     12.21,
+     41.812
+    ]
+   ],
+   "over": [
+    "etruscans"
+   ],
+   "overWhy": "Cliopatria's Etruscans rows of 750–551 BCE cover Rome and Latium; where the Kingdom's corrected polygon and the Etruscan row overlap, the land is the Kingdom's.",
    "check": {
     "point": [
      12.4828,
@@ -25467,6 +26085,261 @@
    "years": [
     1099,
     1101
+   ]
+  },
+  {
+   "id": "timeline-united_states-1947",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 1947–1966. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    33,
+    38,
+    39,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "rows": {
+    "1947..1966": "c246ea8f1a86bd12e847340d12b0173b45e201ca3ac103035db67d0c067689ae"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1947,
+    1966
+   ]
+  },
+  {
+   "id": "timeline-united_states-1967",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 1967–2005. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    43,
+    49
+   ],
+   "rows": {
+    "1967..2005": "70061060dce5aa69610b8744e14816c8812fe771382bba50be96ad2853e407a5"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1967,
+    2005
+   ]
+  },
+  {
+   "id": "timeline-united_states-2006",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 2006–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    31
+   ],
+   "rows": {
+    "2006..2023": "3ffcde1744d5bf04ffa42f13d9e487da0a2400b921e54998df01b1f1359b1072"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    2006,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-uk_modern-1969",
+   "series": "uk_modern",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-31",
+   "what": "United Kingdom, 1969–2021. Omit the separate Gulf protectorates, Oman and Berlin occupation sector from the UK state outline.",
+   "evidence": [
+    "Cliopatria v0.2.0, Kingdom of Great Britain 1969–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rows": {
+    "1969..2023": "389988f856e738b1bf7303357f38ec0c5ad6dc100e5871508f24f2a65580435e"
+   },
+   "over": [],
+   "check": {
+    "name": "London",
+    "point": [
+     -0.125,
+     51.51
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1969,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-france_fifth_republic-1961",
+   "series": "france_fifth_republic",
+   "name": "French Fifth Republic",
+   "date": "2026-12-31",
+   "what": "France, 1963–2021. Omit Algeria, the Berlin and Rhine occupation areas, Djibouti and outlying Comoros components from the French state outline.",
+   "evidence": [
+    "Cliopatria v0.2.0, French Fifth Republic 1961–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    1,
+    4,
+    8,
+    9,
+    15,
+    16,
+    18
+   ],
+   "rows": {
+    "1961..2023": "c91d34ca6f55952e05ffb8d894654f7954d91e61d52134f59de851e1b3efaf57"
+   },
+   "over": [],
+   "check": {
+    "name": "Paris",
+    "point": [
+     2.35,
+     48.85
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1963,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-portugal_republic-1976",
+   "series": "portugal_republic",
+   "name": "Portugal",
+   "date": "2026-12-31",
+   "what": "Portugal from 2000. Omit Macau after the 1999 handover.",
+   "evidence": [
+    "Cliopatria v0.2.0, Portugal 1976–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    0
+   ],
+   "rows": {
+    "1976..2023": "4d919305d0a46162dc05e0b1f8a31088d0d9b0116591604aaf01ce5b23c04a90"
+   },
+   "over": [],
+   "check": {
+    "name": "Lisbon",
+    "point": [
+     -9.14,
+     38.72
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    2000,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-australia-1946",
+   "series": "australia",
+   "name": "Commonwealth of Australia",
+   "date": "2026-12-31",
+   "what": "Australia from 1975. Omit the islands of Papua New Guinea and the component at the northern tip of New Zealand.",
+   "evidence": [
+    "Cliopatria v0.2.0, Commonwealth of Australia 1946–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rows": {
+    "1946..2023": "7f35a3266da14a67f6f58f00ca7943602e467804935bb7f3094f0f72cff7e58c"
+   },
+   "over": [],
+   "check": {
+    "name": "Canberra",
+    "point": [
+     149.13,
+     -35.28
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1975,
+    2021
    ]
   }
  ]

@@ -962,6 +962,8 @@ form.
   decipherment of a script, a flood myth — which is not a group a solver can see. In `THREAD_BROAD` with
   the other sixteen. Sweeping 730 days without it: still 0 blank days, 728 distinct puzzles, and 42
   categories reachable rather than the handful `event` was crowding out.
+· **`institution` IS TOO BROAD TOO** (2027-01-02, on request: "Remove the 'institutions' category … it's too broad"). In
+  `THREAD_BROAD`; the tag stays on the terms, and a subject row may still name it as a kind.
 · **A DAILY POOL IS SEEDED AND ITS ANSWER MUST BE REACHABLE** — the crossword's letters must fit its own
   squares, What year?'s answer must sit on a tick of its own rail, and Common Thread's four groups must be
   provably disjoint. Each generator retries rather than giving up, and a starved pool is the failure mode

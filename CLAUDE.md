@@ -100,7 +100,7 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 ## File map (the essentials)
 
 - `index.html` — shell. **Eager scripts, in order:** `data.js → changelog.js → mission.js → glossary.js →
-  artefacts.js → lang-decks.js → app.js` (read the real list from `index.html`; the four game pools
+  artefacts.js → lang-decks.js → date-clues/index.js → fact-clues/index.js → app.js` (read the real list from `index.html`; the four game pools
   `truefalse.js`, `quotes.js`, `crossword.js`, `whatyear.js` are lazy bundles — a reader goes through
   `gamePoolPending` / `ensureData`, 📖 `docs/eager-path.md`). Sizes: `node .claude/check-sizes.js`
   — never quote a size.
@@ -174,6 +174,11 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 - Run `node .claude/test-card-standards.js` before shipping. Resolve differences in the same change wherever the evidence allows.
 
 - **The date line is called the "data section"** wherever a reader or the owner sees it (2026-12-19, on request, "to avoid confusion"; it was the "number section" from 2026-12-10); code, fields and helpers keep `answerDate` / `set-date-line.js`. **It lists the FOUR key tidbits a beginner would memorise with the answer** (2026-12-19, on request: a person's birth, death, reign or title and chief achievement; a god's aspect, temple, parents; a battle's date, numbers, outcome; a building's dates and size), a row may state a fact with no number, **its dated rows run in chronological order**, and **the question may use its non-date facts**; its facts may come from any credible source, not Wikipedia only (2026-12-19, on request); World History `wh-001`–`1000`, Ancient Rome `rm-001`–`1000` and Ancient Egypt `eg-001`–`1000` done, the rest still to audit (📖 `docs/date-lines.md` — READ BEFORE AUDITING A DATA SECTION, its section "The four tidbits").
+- **Date questions are written by hand** (2027-01-02, on request), under the card questions' own rules. The text is in `date-clues/<prefix>.js` (lazy); the eager
+  `date-clues/index.js` says which exist, and **an unwritten one is never asked** (`dateWritten`). A new or re-dated card needs its questions written: `node .claude/date-questions.js`. 📖 `docs/date-questions.md` — READ BEFORE WRITING A DATE QUESTION OR CHANGING A DATED ROW'S LABEL.
+- **Fact questions are written by hand too** (2027-01-02, on request): every other value in a data section has its own sentence in `fact-clues/<prefix>.js`, an unwritten one is
+  never asked (`factWritten`, eager `fact-clues/index.js`), and the boxes of geography and artwork cards have one wording a label (`FIGURE_QUESTIONS`). A new or changed card needs them written:
+  `node .claude/fact-questions.js`. 📖 `docs/fact-questions.md` — READ BEFORE WRITING A FACT QUESTION OR CHANGING A DATA SECTION'S ROWS.
 - **Family trees** (2026-12-12): ONE shared graph per family in `families.js` (lazy bundle `families`); a card carries only the LIGHT pointer `family: "<family>:<person>"` (Jupiter `roman-gods:jupiter`, Mars `roman-gods:mars` — the same graph), never a tree of its own. Drawn by `cardFamilyHTML` / `famMount` as the explorer (one generation up and down around the focus, lines between relatives, a click re-centres). A new tree goes INTO the family that already holds any of its people; `check-families.js` (CI), `test-family-explorer.js`. 📖 `docs/family-trees.md` — READ BEFORE ADDING ONE.
 - **Date-line citations** are derived at render time (`dateLineCites`); the admin editor's panel stores a per-row override in the light field `dateCites` (`dateLineRowCites`); `test-date-cites.js`.
 - **Footnotes**: markers are written EMPTY (`<sup class="fn" data-fn="N"></sup>`); `wireFootnotes`
@@ -257,7 +262,7 @@ have not this session.
 
 | collection or deck | id | prefix | plan | decks / leaves | state |
 |---|---|---|---|---|---|
-| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete |
+| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete; all 1000 through the combined audit with a second reading, Dec 2026 (records: `docs/full-audits/wh-001-100.md` … `wh-901-1000.md`) |
 
 📖 `docs/wh-refinement-audit.md` — READ BEFORE TOUCHING ANY `wh-` CARD (the Oct 2026 refinement: Greece's rules plus deep time, batches, ledger; `node .claude/wh-audit.js`). 📖 `docs/wh-chronology.md` — READ BEFORE WRITING A DATE ON A `wh-` CARD.
 
@@ -282,6 +287,9 @@ have not this session.
 
 | The Second World War | `ww2` | `ww2-` | `docs/ww2-card-plan.md` | 8 / 30 | live |
 | The First World War | `ww1` | `ww1-` | `docs/ww1-card-plan.md` | 9 / 37 | empty |
+| Great Britain | `greatbritain` | `gb-` | `docs/great-britain-card-plan.md` | 9 / 40 | empty |
+| The Middle Ages | `middleages` | `ma-` | `docs/middle-ages-card-plan.md` | 9 / 40 | empty |
+| The Netherlands | `netherlands` | `nl-` | `docs/netherlands-card-plan.md` | 9 / 40 | empty |
 | Architecture | `arch` | `arch-` | `docs/architecture-card-plan.md` | 9 / 39 | empty |
 | Middle-earth | `middleearth` | `mid-` | `docs/middleearth-card-plan.md` | 9 / 40 | empty |
 | Westeros | `westeros` | `wes-` | `docs/westeros-card-plan.md` | 9 / 41 | empty |
@@ -289,14 +297,14 @@ have not this session.
 | The Viking Age | `vikingage` | `vk-` | `docs/vikingage-card-plan.md` | 9 / 39 | empty |
 | Japan | `japan` | `jp-` | `docs/japan-card-plan.md` | 9 / 34 | complete: 1000 plan lines, 1000 cards |
 | Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | complete: 1000 plan lines, 1000 cards |
-| Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
-| Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |
+| Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 200 cards, contiguous — next is `phi-201` |
+| Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | complete: 1000 plan lines, 1000 cards |
 | Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: 200 cards including 100 reused Dinosaurs cards (see plan appendix), next is `pal-141` |
-| Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | live: `astro-001`–`800` written, next is `astro-801` |
+| Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | complete: 1000 plan lines, 1000 cards |
 | Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`200` written, next is `ec-201` |
 | Korea | `korea` | `ko-` | `docs/korea-card-plan.md` | 9 / 43 | live |
 | France | `france` | `fr-` | `docs/france-card-plan.md` | 9 / 43 | live: `fr-001`–`100` written, next is `fr-101` |
-| Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | empty |
+| Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | live, `me-001`–`me-300` written, next is `me-301` |
 | Visual Art | `art` | `art-` | `docs/art-card-plan.md` | 9 / 39 | 30 cards, contiguous — next is `art-031`; not a history collection (artwork-card format) |
 | Geography | `geo-us` | `geo-` | `docs/geography-card-plan.md` | 5 / 5 | complete: map decks, plus water (`geo-801`–`840`) and mountains (`geo-901`–`940`), map questions on a locator (`locator.ask`, `cardLocatorFront`) |
 | World Geography | `geo-world` | `gw-` | `docs/world-geography-card-plan.md` | 5 / 5 | complete but 3 deferred: map decks, plus water (`gw-801`–`850`), mountains (`gw-901`–`950`) and the largest islands (`gw-301`–`330`, 2026-11-19), map questions on a locator |
@@ -304,7 +312,7 @@ have not this session.
 | Draw the flags | `flags` | `fd-` | `docs/flags-draw-card-plan.md` | 2 / 2 | complete (4 deferred) |
 | China (Geography) | `geo-china` | `gc-` | `docs/china-geography-card-plan.md` | 4 / 4 | complete: map decks, plus water (`gc-801`–`840`) and mountains (`gc-901`–`940`), map questions on a locator (`locator.ask`) |
 | Russia (Geography) | `geo-russia` | `gru-` | `docs/russia-geography-card-plan.md` | 4 / 4 | map decks complete (`gru-502` deferred); water complete (`gru-801`–`840`), mountains 33 of 40 (`gru-901`–`940`; seven ranges deferred, no honest spine), map questions on a locator (`locator.ask`) |
-| India (Geography) | `geo-india` | `gin-` | `docs/india-geography-card-plan.md` | 5 / 5 | live: 34 cards — states `gin-001`–`018` and capitals `gin-501`–`508`, `511`–`518` on the `india-states` map layer (`gin-509`, `510` deferred, plan "As written"); next is `gin-019`; the cities and physical decks (`gin-701` on, locator map questions) are not begun |
+| India (Geography) | `geo-india` | `gin-` | `docs/india-geography-card-plan.md` | 5 / 5 | complete with 190 map cards — 36 states and union territories, 34 capitals, 40 other great cities, 40 rivers, lakes and seas, and 40 mountains, deserts and caves. |
 | Japan (Geography) | `geo-japan` | `gjp-` | `docs/japan-geography-card-plan.md` | 5 / 5 | complete: 274 cards — the 47 prefectures `gjp-001`–`047` and the 47 capitals `gjp-501`–`547` on the `japan-prefectures` map layer, the 100 most populous other cities `gjp-701`–`800`, the 40 waters `gjp-801`–`840` and the 40 mountains, volcanoes and plains `gjp-901`–`940` (2026-12-19) as locator map questions |
 | Europe (Geography) | `geo-europe` | `geu-` | `docs/europe-geography-card-plan.md` | 5 / 5 | planned (2026-12-19), no cards: 55 countries and 53 capitals as twins of World Geography's `gw-` cards (UN M49 regions; the twin check must exist before the first), 100 cities (UN WUP 2025), 50 water and 50 mountains locators; the three locator decks can start now |
 | Asia (Geography) | `geo-asia` | `gas-` | `docs/asia-geography-card-plan.md` | 5 / 5 | planned (2026-12-19), no cards: 52 countries and 51 capitals as twins of World Geography's `gw-` cards (UN M49 regions; the twin check must exist before the first), 100 cities (UN WUP 2025), 50 water and 50 mountains locators; the three locator decks can start now |

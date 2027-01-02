@@ -236,9 +236,10 @@ const PRESENT = new Date().getUTCFullYear();
     for (const [id, first, last] of [
       ["england", 1100, 1105], ["normandy", 1100, 1105], ["county_of_edessa", 1099, 1103],
       ["valencia", 1099, 1101], ["leon_castile", 1099, 1101], ["liao_dynasty", 1094, 1110],
-      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1094, 1109]
+      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1072, 1214]
     ]) {
-      check(id + " covers its 1100 interval and respects both gaps", active(first, id) && active(last, id) && !active(first - 1, id) && !active(last + 1, id));
+      const continuous = Array.from({ length: last - first + 1 }, (_, i) => first + i).every((y) => active(y, id));
+      check(id + " covers its 1100 interval and respects both gaps", continuous && !active(first - 1, id) && !active(last + 1, id));
     }
     const julianDay = (month, day, gregorian, year = 1100) => {
       const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = year + 4800 - a;
@@ -313,27 +314,30 @@ const PRESENT = new Date().getUTCFullYear();
     await view(page, 1000, [-5.57032, 42.60003], 1.15);
     check("León is absent in Personal", await A(page, (c, id) => !c.alive().some((v) => v.entity === id) && !c.study.tappable(id), leon));
 
-    // The 900 audit uses only complete years of the 878–910 donor.
+    // The timeline expansion includes the 900 audit's entire 879–909 interval in its last step.
     const asturias = "pol:kingdom_of_asturias", ast = H.entities.find((e) => e.id === asturias);
-    check("Asturias has one neutral step, its own name and item, no seat and no cards",
+    const astSteps = H.steps.filter(([e]) => H.entities[e].id === asturias).map(([, a, b]) => [a, b]);
+    check("Asturias retains all seven steps from 724 through 909",
+      JSON.stringify(astSteps) === JSON.stringify([[724, 731], [732, 749], [750, 754], [755, 824], [825, 869], [870, 877], [878, 909]]),
+      JSON.stringify(astSteps));
+    check("Asturias is neutral, with its own name and item, no seat and no cards",
       ast && ast.unlinked && !ast.cards.length && ast.qid === "Q231392" && ast.name === "Kingdom of Asturias" &&
-      !H.cities.some((v) => v.entity === asturias) &&
-      JSON.stringify(H.steps.filter(([e]) => H.entities[e].id === asturias).map(([, a, b]) => [a, b])) === "[[879,909]]");
-    check("León stays absent throughout the Asturias step and its two flanks",
-      !H.steps.some(([e, a, b]) => H.entities[e].id === leon && a <= 910 && b >= 878));
-    check("the two 899 expiries survive the century boundary",
+      !H.cities.some((v) => v.entity === asturias));
+    check("León stays absent throughout the Asturias series and its two flanks",
+      !H.steps.some(([e, a, b]) => H.entities[e].id === leon && a <= 910 && b >= 723));
+    check("Dál Riata and Powys disappear after 899",
       ["dal_riata", "powys"].every((id) => active(899, id) && !active(900, id) && !active(901, id)));
     const j900 = (m, d) => julianDay(m, d, false, 900), g900 = (m, d) => julianDay(m, d, true, 900);
     check("900 has a Julian leap day and ends on 26 December Julian",
       j900(1, 1) === g900(1, 5) && j900(2, 29) === g900(3, 5) && j900(3, 1) === g900(3, 6) &&
       j900(12, 26) === g900(12, 31) && j900(12, 27) === julianDay(1, 1, true, 901));
     await A(page, (c) => c.study.setMode("map"));
-    for (const year of [878, 879, 909, 910, 899, 900, 901]) {
+    const era = await page.evaluate(() => window.FolioEra());
+    for (const year of [723, 724, 877, 878, 879, 899, 900, 901, 909, 910]) {
       await view(page, year, [-5.84476, 43.36029], 1.26);
-      const here = await A(page, (c) => c.probeAt(c.view.cx, c.view.cy));
-      check("Oviedo ground in " + year, here.land && (here.state || null) ===
-        (year >= 879 && year <= 909 ? asturias : null), JSON.stringify(here));
-      const era = await page.evaluate(() => window.FolioEra());
+      const here = await A(page, (c) => { const [w, h] = c.frame(); return c.probeAt(w / 2, h / 2); });
+      const owner = year === 723 ? "pol:visigoths" : year === 910 ? null : asturias;
+      check("Oviedo ground in " + year, here.land && (here.state || null) === owner, JSON.stringify(here));
       const shown = await input.inputValue();
       check("the rail dates " + year + " in the reader's era", shown === (era === "ad" ? "AD " + year : year + " CE"), shown);
     }

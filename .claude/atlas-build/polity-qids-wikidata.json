@@ -11444,6 +11444,2141 @@
    "state": true,
    "people": true
   },
+  "Q36": {
+   "label": "Poland",
+   "desc": "country in Central Europe",
+   "enwiki": "Poland",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1918-11-11"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q37": {
+   "label": "Lithuania",
+   "desc": "country in northeastern Europe",
+   "enwiki": "Lithuania",
+   "classes": [
+    "country",
+    "country bordering the Baltic Sea",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1990-03-11"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q38": {
+   "label": "Italy",
+   "desc": "country in southern Europe",
+   "enwiki": "Italy",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1946-06-18"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q43": {
+   "label": "Turkey",
+   "desc": "country in West Asia and Southeast Europe",
+   "enwiki": "Turkey",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "regional power",
+    "secular state",
+    "social state",
+    "sovereign state",
+    "successor state",
+    "transcontinental country"
+   ],
+   "start": [
+    "1923-10-29"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q79": {
+   "label": "Egypt",
+   "desc": "country in Northeast Africa and Southwest Asia",
+   "enwiki": "Egypt",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state",
+    "transcontinental country"
+   ],
+   "start": [
+    "1922-02-28"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q114": {
+   "label": "Kenya",
+   "desc": "country in Eastern Africa",
+   "enwiki": "Kenya",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1963-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q115": {
+   "label": "Ethiopia",
+   "desc": "country in the Horn of Africa",
+   "enwiki": "Ethiopia",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1995-08-21"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q117": {
+   "label": "Ghana",
+   "desc": "country in West Africa",
+   "enwiki": "Ghana",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1957-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q159": {
+   "label": "Russia",
+   "desc": "country in Eastern Europe and Northern Asia, the largest in the world by area",
+   "enwiki": "Russia",
+   "classes": [
+    "country",
+    "secular state",
+    "sovereign state",
+    "successor state",
+    "transcontinental country"
+   ],
+   "start": [
+    "1263-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q183": {
+   "label": "Germany",
+   "desc": "country in Central Europe",
+   "enwiki": "Germany",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1949-05-23"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q184": {
+   "label": "Belarus",
+   "desc": "country in Eastern Europe",
+   "enwiki": "Belarus",
+   "classes": [
+    "country",
+    "landlocked country",
+    "social state",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1991-08-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q189": {
+   "label": "Iceland",
+   "desc": "Nordic island country in the North Atlantic Ocean",
+   "enwiki": "Iceland",
+   "classes": [
+    "country",
+    "country sometimes considered transcontinental",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1944-06-17"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q213": {
+   "label": "Czech Republic",
+   "desc": "country in Central Europe",
+   "enwiki": "Czech Republic",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state",
+    "successor state"
+   ],
+   "start": [
+    "1993-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q215": {
+   "label": "Slovenia",
+   "desc": "country in Central Europe",
+   "enwiki": "Slovenia",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state",
+    "unitary parliamentary republic"
+   ],
+   "start": [
+    "1991-06-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q217": {
+   "label": "Moldova",
+   "desc": "country in Eastern Europe, between Romania and Ukraine",
+   "enwiki": "Moldova",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1991-08-27"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q224": {
+   "label": "Croatia",
+   "desc": "country in Central Europe",
+   "enwiki": "Croatia",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1991-06-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q225": {
+   "label": "Bosnia and Herzegovina",
+   "desc": "country in Southeast Europe",
+   "enwiki": "Bosnia and Herzegovina",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1992-03-06"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q227": {
+   "label": "Azerbaijan",
+   "desc": "country in the Caucasus in Eastern Europe and Western Asia",
+   "enwiki": "Azerbaijan",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q232": {
+   "label": "Kazakhstan",
+   "desc": "sovereign state in Eastern Europe and Central Asia",
+   "enwiki": "Kazakhstan",
+   "classes": [
+    "country",
+    "country sometimes considered transcontinental",
+    "landlocked country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1991-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q233": {
+   "label": "Malta",
+   "desc": "country in Southern Europe situated on an archipelago in the Mediterranean Sea",
+   "enwiki": "Malta",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1964-09-21"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q252": {
+   "label": "Indonesia",
+   "desc": "island country in Southeast Asia and Oceania",
+   "enwiki": "Indonesia",
+   "classes": [
+    "archipelagic state",
+    "constitutional republic",
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1945-08-17"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q262": {
+   "label": "Algeria",
+   "desc": "country in North Africa",
+   "enwiki": "Algeria",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1962-07-03"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q265": {
+   "label": "Uzbekistan",
+   "desc": "sovereign state in Central Asia",
+   "enwiki": "Uzbekistan",
+   "classes": [
+    "country",
+    "doubly landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-09-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q334": {
+   "label": "Singapore",
+   "desc": "sovereign island country and city-state in maritime Southeast Asia",
+   "enwiki": "Singapore",
+   "classes": [
+    "big city",
+    "border city",
+    "city-state",
+    "country",
+    "global city",
+    "island country",
+    "national capital",
+    "port city",
+    "sovereign state"
+   ],
+   "start": [
+    "1965-08-09"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q399": {
+   "label": "Armenia",
+   "desc": "sovereign state in the South Caucasus region of Eurasia",
+   "enwiki": "Armenia",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-09-23"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q423": {
+   "label": "North Korea",
+   "desc": "sovereign state in East Asia",
+   "enwiki": "North Korea",
+   "classes": [
+    "country",
+    "hermit kingdom",
+    "pariah state",
+    "people's republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1948-09-09"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q657": {
+   "label": "Chad",
+   "desc": "sovereign state in central Africa",
+   "enwiki": "Chad",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-08-11"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q668": {
+   "label": "India",
+   "desc": "country in South Asia",
+   "enwiki": "India",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1947-08-15"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q691": {
+   "label": "Papua New Guinea",
+   "desc": "country in Oceania",
+   "enwiki": "Papua New Guinea",
+   "classes": [
+    "Commonwealth realm",
+    "archipelagic state",
+    "constitutional monarchy",
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1975-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q711": {
+   "label": "Mongolia",
+   "desc": "country in East Asia",
+   "enwiki": "Mongolia",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1992-02-12"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q730": {
+   "label": "Suriname",
+   "desc": "country in South America",
+   "enwiki": "Suriname",
+   "classes": [
+    "country",
+    "national geopolitical entity",
+    "sovereign state"
+   ],
+   "start": [
+    "1975-11-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q734": {
+   "label": "Guyana",
+   "desc": "country in South America",
+   "enwiki": "Guyana",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1966-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q766": {
+   "label": "Jamaica",
+   "desc": "island state in the Caribbean Sea",
+   "enwiki": "Jamaica",
+   "classes": [
+    "Commonwealth realm",
+    "archipelagic state",
+    "country",
+    "island country",
+    "sovereign state",
+    "territorial evolution of the British Empire"
+   ],
+   "start": [
+    "1962-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q794": {
+   "label": "Iran",
+   "desc": "country in Western Asia",
+   "enwiki": "Iran",
+   "classes": [
+    "country",
+    "sovereign state",
+    "successor state"
+   ],
+   "start": [
+    "1979-04-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q796": {
+   "label": "Iraq",
+   "desc": "sovereign state in Western Asia",
+   "enwiki": "Iraq",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1932-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q801": {
+   "label": "Israel",
+   "desc": "country in West Asia",
+   "enwiki": "Israel",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "region",
+    "sovereign state",
+    "state with limited recognition"
+   ],
+   "start": [
+    "1948-05-14"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q810": {
+   "label": "Jordan",
+   "desc": "country in West Asia",
+   "enwiki": "Jordan",
+   "classes": [
+    "constitutional monarchy",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1946-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q813": {
+   "label": "Kyrgyzstan",
+   "desc": "sovereign state in Central Asia",
+   "enwiki": "Kyrgyzstan",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q833": {
+   "label": "Malaysia",
+   "desc": "country in Southeast Asia",
+   "enwiki": "Malaysia",
+   "classes": [
+    "country",
+    "country sometimes considered transcontinental",
+    "sovereign state"
+   ],
+   "start": [
+    "1963-09-16"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q836": {
+   "label": "Myanmar",
+   "desc": "country in Southeast Asia",
+   "enwiki": "Myanmar",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1948-01-04"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q843": {
+   "label": "Pakistan",
+   "desc": "sovereign state in South Asia",
+   "enwiki": "Pakistan",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1947-08-14"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q851": {
+   "label": "Saudi Arabia",
+   "desc": "country in West Asia",
+   "enwiki": "Saudi Arabia",
+   "classes": [
+    "country",
+    "kingdom",
+    "sovereign state"
+   ],
+   "start": [
+    "1727-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q854": {
+   "label": "Sri Lanka",
+   "desc": "island country in South Asia",
+   "enwiki": "Sri Lanka",
+   "classes": [
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1972-05-22"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q863": {
+   "label": "Tajikistan",
+   "desc": "sovereign state in Central Asia",
+   "enwiki": "Tajikistan",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1991-09-09"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q869": {
+   "label": "Thailand",
+   "desc": "country in Southeast Asia",
+   "enwiki": "Thailand",
+   "classes": [
+    "constitutional monarchy",
+    "country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1238-01-01",
+    "1768-12-28"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q874": {
+   "label": "Turkmenistan",
+   "desc": "country in Central Asia",
+   "enwiki": "Turkmenistan",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1991-10-27"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q878": {
+   "label": "United Arab Emirates",
+   "desc": "country in Western Asia",
+   "enwiki": "United Arab Emirates",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1971-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q881": {
+   "label": "Vietnam",
+   "desc": "country in Southeast Asia",
+   "enwiki": "Vietnam",
+   "classes": [
+    "communist state",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1976-07-02"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q902": {
+   "label": "Bangladesh",
+   "desc": "country in South Asia",
+   "enwiki": "Bangladesh",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1971-03-26"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q916": {
+   "label": "Angola",
+   "desc": "country on the west coast of Southern Africa",
+   "enwiki": "Angola",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1992-08-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q924": {
+   "label": "Tanzania",
+   "desc": "country in East Africa",
+   "enwiki": "Tanzania",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1964-04-26"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q928": {
+   "label": "Philippines",
+   "desc": "archipelagic country in Southeast Asia",
+   "enwiki": "Philippines",
+   "classes": [
+    "archipelagic state",
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1946-07-04"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q929": {
+   "label": "Central African Republic",
+   "desc": "country in Central Africa",
+   "enwiki": "Central African Republic",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q945": {
+   "label": "Togo",
+   "desc": "country in West Africa",
+   "enwiki": "Togo",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-04-27"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q948": {
+   "label": "Tunisia",
+   "desc": "country in North Africa",
+   "enwiki": "Tunisia",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1956-03-20"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q953": {
+   "label": "Zambia",
+   "desc": "country at the crossroads of Central and Southern Africa",
+   "enwiki": "Zambia",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1964-10-24"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q954": {
+   "label": "Zimbabwe",
+   "desc": "sovereign state in southern Africa",
+   "enwiki": "Zimbabwe",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1980-04-18"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q958": {
+   "label": "South Sudan",
+   "desc": "country in East Africa",
+   "enwiki": "South Sudan",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "2011-07-09"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q962": {
+   "label": "Benin",
+   "desc": "sovereign state in West Africa",
+   "enwiki": "Benin",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-08-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q963": {
+   "label": "Botswana",
+   "desc": "sovereign state in Southern Africa",
+   "enwiki": "Botswana",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1966-09-30"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q965": {
+   "label": "Burkina Faso",
+   "desc": "sovereign state in Africa",
+   "enwiki": "Burkina Faso",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q967": {
+   "label": "Burundi",
+   "desc": "sovereign state in Africa",
+   "enwiki": "Burundi",
+   "classes": [
+    "country",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1962-07-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q974": {
+   "label": "Democratic Republic of the Congo",
+   "desc": "country in Central Africa",
+   "enwiki": "Democratic Republic of the Congo",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-06-30"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q983": {
+   "label": "Equatorial Guinea",
+   "desc": "sovereign state in Central Africa",
+   "enwiki": "Equatorial Guinea",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1968-10-12"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q986": {
+   "label": "Eritrea",
+   "desc": "country in the Horn of Africa",
+   "enwiki": "Eritrea",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1993-05-24"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1000": {
+   "label": "Gabon",
+   "desc": "country on the Atlantic coast of Central Africa",
+   "enwiki": "Gabon",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1008": {
+   "label": "Ivory Coast",
+   "desc": "sovereign state in West Africa",
+   "enwiki": "Ivory Coast",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1009": {
+   "label": "Cameroon",
+   "desc": "sovereign state in West-Central Africa",
+   "enwiki": "Cameroon",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1013": {
+   "label": "Lesotho",
+   "desc": "sovereign state in southern Africa",
+   "enwiki": "Lesotho",
+   "classes": [
+    "country",
+    "enclave",
+    "kingdom",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1966-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1019": {
+   "label": "Madagascar",
+   "desc": "island sovereign state off the coast of Southeast Africa, in the Indian Ocean",
+   "enwiki": "Madagascar",
+   "classes": [
+    "country",
+    "island country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1020": {
+   "label": "Malawi",
+   "desc": "sovereign state in Africa",
+   "enwiki": "Malawi",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1964-07-06"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1025": {
+   "label": "Mauritania",
+   "desc": "sovereign state in West Africa and North Africa",
+   "enwiki": "Mauritania",
+   "classes": [
+    "Islamic Republic",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-11-28"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1029": {
+   "label": "Mozambique",
+   "desc": "country in Southeastern Africa; the current form of Mozambique since 1975",
+   "enwiki": "Mozambique",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1975-06-25"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1030": {
+   "label": "Namibia",
+   "desc": "country in Southern Africa",
+   "enwiki": "Namibia",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1990-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1032": {
+   "label": "Niger",
+   "desc": "sovereign state in western Africa",
+   "enwiki": "Niger",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1033": {
+   "label": "Nigeria",
+   "desc": "sovereign state in West Africa",
+   "enwiki": "Nigeria",
+   "classes": [
+    "country",
+    "federal republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1963-10-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1036": {
+   "label": "Uganda",
+   "desc": "country in East Africa",
+   "enwiki": "Uganda",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1962-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1037": {
+   "label": "Rwanda",
+   "desc": "country in East Africa",
+   "enwiki": "Rwanda",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1962-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1041": {
+   "label": "Senegal",
+   "desc": "country on the coast of West Africa",
+   "enwiki": "Senegal",
+   "classes": [
+    "Rechtsstaat",
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1044": {
+   "label": "Sierra Leone",
+   "desc": "sovereign state in West Africa",
+   "enwiki": "Sierra Leone",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1971-04-19"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1045": {
+   "label": "Somalia",
+   "desc": "sovereign state in Africa",
+   "enwiki": "Somalia",
+   "classes": [
+    "country",
+    "federal republic",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1049": {
+   "label": "Sudan",
+   "desc": "country in Northeast Africa",
+   "enwiki": "Sudan",
+   "classes": [
+    "country",
+    "republic",
+    "rump state",
+    "sovereign state"
+   ],
+   "start": [
+    "1956-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q5324": {
+   "label": "Gurjara-Pratihara",
+   "desc": "dynasty that ruled northern India from 6th to 11th century",
+   "enwiki": "Pratihara dynasty",
+   "classes": [
+    "historical country",
+    "historical period",
+    "noble family"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1036-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5406": {
+   "label": "Hittites",
+   "desc": "Anatolian ethnic group who built kingdoms at Kussara & Hattusa (c. 2000-700 BCE)",
+   "enwiki": "Hittites",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [
+    "-1700-01-01"
+   ],
+   "end": [
+    "-1200-01-01"
+   ],
+   "state": false,
+   "people": true
+  },
+  "Q16957": {
+   "label": "East Germany",
+   "desc": "1949–1990 country in central Europe, unified into modern Germany",
+   "enwiki": "East Germany",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1949-10-07"
+   ],
+   "end": [
+    "1989-01-01",
+    "1990-10-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28322": {
+   "label": "Balhae",
+   "desc": "ancient kingdom in Asia (698–926)",
+   "enwiki": "Parhae",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0698-01-01"
+   ],
+   "end": [
+    "0926-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q31454": {
+   "label": "Kingdom of Libya",
+   "desc": "kingdom in Northern Africa",
+   "enwiki": "Kingdom of Libya",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1951-12-24"
+   ],
+   "end": [
+    "1969-09-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q31747": {
+   "label": "Irish Free State",
+   "desc": "state on the island of Ireland between December 1922 and December 1937",
+   "enwiki": "Irish Free State",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1922-12-06"
+   ],
+   "end": [
+    "1937-12-29"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q32579": {
+   "label": "Phrygia",
+   "desc": "ancient kingdom in Asia Minor",
+   "enwiki": "Phrygia",
+   "classes": [
+    "area",
+    "historical region",
+    "kingdom"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q41137": {
+   "label": "Assyrian Empire",
+   "desc": "major Mesopotamian East Semitic kingdom",
+   "enwiki": "Assyria",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-2024-01-01"
+   ],
+   "end": [
+    "-0608-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q41642": {
+   "label": "Phoenicia",
+   "desc": "ancient Semitic maritime civilization",
+   "enwiki": "Phoenicia",
+   "classes": [
+    "historical country",
+    "style"
+   ],
+   "start": [
+    "-2499-01-01"
+   ],
+   "end": [
+    "-0063-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q45310": {
+   "label": "Saffarid dynasty",
+   "desc": "Iranian dynasty ruling Sistan, Khorasan and Central Iran (861–1003)",
+   "enwiki": "Saffarid dynasty",
+   "classes": [
+    "Saffarid State",
+    "dynasty"
+   ],
+   "start": [
+    "0861-01-01"
+   ],
+   "end": [
+    "1003-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q46370": {
+   "label": "West Francia",
+   "desc": "former kingdom (843–987)",
+   "enwiki": "West Francia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0843-01-01"
+   ],
+   "end": [
+    "0987-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q47690": {
+   "label": "Babylonia",
+   "desc": "ancient Amorite-Akkadian state in Mesopotamia",
+   "enwiki": "Babylonia",
+   "classes": [
+    "ancient civilization",
+    "historical country"
+   ],
+   "start": [
+    "-1900-01-01"
+   ],
+   "end": [
+    "-0538-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q62623": {
+   "label": "Kalmar Union",
+   "desc": "former country. personal union of the three kingdoms of Denmark, Sweden and Norway (1397–1523)",
+   "enwiki": "Kalmar Union",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1397-01-01"
+   ],
+   "end": [
+    "1523-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q71084": {
+   "label": "First French Empire",
+   "desc": "empire of Napoleon I of France, from 1804 to 1815",
+   "enwiki": "First French Empire",
+   "classes": [
+    "empire",
+    "historical country",
+    "regime"
+   ],
+   "start": [
+    "1804-05-18"
+   ],
+   "end": [
+    "1815-07-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q71092": {
+   "label": "Second French Empire",
+   "desc": "government of France under Napoleon III, from 1852 to 1870",
+   "enwiki": "Second French Empire",
+   "classes": [
+    "historical country",
+    "regime"
+   ],
+   "start": [
+    "1852-01-01",
+    "1852-12-02"
+   ],
+   "end": [
+    "1870-01-01",
+    "1870-09-04"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q79861": {
+   "label": "Michoacán",
+   "desc": "state of Mexico",
+   "enwiki": "Michoacán",
+   "classes": [
+    "state of Mexico"
+   ],
+   "start": [
+    "1823-12-12"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q107299": {
+   "label": "Kingdom of Northumbria",
+   "desc": "kingdom of the Angles (653–954)",
+   "enwiki": "Northumbria",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0653-01-01"
+   ],
+   "end": [
+    "0954-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q121932": {
+   "label": "People's Republic of Bulgaria",
+   "desc": "socialist republic ruled by the Bulgarian Communist Party (1946–1990)",
+   "enwiki": "People's Republic of Bulgaria",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1946-09-15"
+   ],
+   "end": [
+    "1990-11-15"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q124943": {
+   "label": "Kingdom of Egypt",
+   "desc": "20th century North African kingdom",
+   "enwiki": "Kingdom of Egypt",
+   "classes": [
+    "client state",
+    "historical country",
+    "transcontinental country"
+   ],
+   "start": [
+    "1922-02-28"
+   ],
+   "end": [
+    "1953-06-18"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q127861": {
+   "label": "Khedivate of Egypt",
+   "desc": "1867-1914 monarchy in Northeastern Africa",
+   "enwiki": "Khedivate of Egypt",
+   "classes": [
+    "historical country",
+    "transcontinental country",
+    "tributary state"
+   ],
+   "start": [
+    "1867-06-08"
+   ],
+   "end": [
+    "1914-12-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q131964": {
+   "label": "Austrian Empire",
+   "desc": "Central European multinational empire from 1804 to 1867",
+   "enwiki": "Austrian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1804-08-11"
+   ],
+   "end": [
+    "1867-06-08"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q149805": {
+   "label": "Kingdom of Iraq",
+   "desc": "independent Iraqi monarchy (1932–1958)",
+   "enwiki": "Kingdom of Iraq",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1921-01-01"
+   ],
+   "end": [
+    "1958-07-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q152115": {
+   "label": "Duchy of Warsaw",
+   "desc": "Napoleonic client state (1807–1815)",
+   "enwiki": "Duchy of Warsaw",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1807-01-01"
+   ],
+   "end": [
+    "1815-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q153080": {
+   "label": "East Francia",
+   "desc": "country in Western Europe from 843 to 962; predecessor to the Kingdom of Germany",
+   "enwiki": "East Francia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0843-01-01"
+   ],
+   "end": [
+    "0962-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q154195": {
+   "label": "Kingdom of Bavaria",
+   "desc": "kingdom in Central Europe between 1806 and 1918, from January 1871 part of the German Empire",
+   "enwiki": "Kingdom of Bavaria",
+   "classes": [
+    "historical country",
+    "realm",
+    "state in the Confederation of the Rhine",
+    "state of the German Confederation 1815–1848 & 1850–1866"
+   ],
+   "start": [
+    "1806-01-01"
+   ],
+   "end": [
+    "1918-11-09"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q170588": {
+   "label": "Republic of Texas",
+   "desc": "sovereign nation (not recognized by Mexico) in North America that existed from March 2, 1836, to February 19, 1846",
+   "enwiki": "Republic of Texas",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1836-03-02"
+   ],
+   "end": [
+    "1846-02-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q171740": {
+   "label": "Caliphate of Córdoba",
+   "desc": "state in Islamic Iberia (929–1031)",
+   "enwiki": "Caliphate of Córdoba",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0929-01-01"
+   ],
+   "end": [
+    "1031-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q172640": {
+   "label": "North Vietnam",
+   "desc": "former country in Southeast Asia that existed from 1945 to 1976",
+   "enwiki": "North Vietnam",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1945-09-02"
+   ],
+   "end": [
+    "1976-07-02"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q177819": {
+   "label": "Old Kingdom of Egypt",
+   "desc": "period of Ancient Egypt in the 3rd millennium BC",
+   "enwiki": "Old Kingdom of Egypt",
+   "classes": [
+    "era",
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "-2706-01-01"
+   ],
+   "end": [
+    "-2215-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q178897": {
+   "label": "Latin Empire",
+   "desc": "feudal Crusader state founded by the leaders of the Fourth Crusade on lands captured from the Byzantine Empire",
+   "enwiki": "Latin Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1204-01-01"
+   ],
+   "end": [
+    "1261-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q180393": {
+   "label": "Kingdom of the Two Sicilies",
+   "desc": "state formed from the kingdoms of Sicily and Naples (1815–1861)",
+   "enwiki": "Kingdom of the Two Sicilies",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1738-01-01"
+   ],
+   "end": [
+    "1861-02-21"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q180568": {
+   "label": "Egyptian Empire",
+   "desc": "period from 1570 to 1069 BC in Egypt",
+   "enwiki": "New Kingdom of Egypt",
+   "classes": [
+    "historical period"
+   ],
+   "start": [
+    "-1549-01-01"
+   ],
+   "end": [
+    "-1069-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q181254": {
+   "label": "Empire of Nicaea",
+   "desc": "successor state of the Byzantine Empire when the crusaders conquered Constantinople at Fourth Crusade of 1204",
+   "enwiki": "Empire of Nicaea",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1204-01-01"
+   ],
+   "end": [
+    "1261-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q186537": {
+   "label": "Khanate of Qazan",
+   "desc": "Tatar khanate on the Middle Volga (1438–1552)",
+   "enwiki": "Khanate of Kazan",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1438-01-01"
+   ],
+   "end": [
+    "1552-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q187684": {
+   "label": "Despotate of Epirus",
+   "desc": "Byzantine successor state in Epirus (1205–1479)",
+   "enwiki": "Despotate of Epirus",
+   "classes": [
+    "historical country",
+    "vassal state"
+   ],
+   "start": [
+    "1205-01-01"
+   ],
+   "end": [
+    "1479-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q187830": {
+   "label": "history of Austria",
+   "desc": "aspect of history",
+   "enwiki": "History of Austria",
+   "classes": [
+    "history of a country or state"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q187979": {
+   "label": "Early Dynastic Period of Egypt",
+   "desc": "period of ancient Egyptian history",
+   "enwiki": "Early Dynastic Period of Egypt",
+   "classes": [
+    "historical period"
+   ],
+   "start": [
+    "-3099-01-01"
+   ],
+   "end": [
+    "-2685-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q189545": {
+   "label": "Zengid dynasty",
+   "desc": "Oghuz Turk dynasty 1127-1250, founded by Imad ad-Din Zengi",
+   "enwiki": "Zengid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1127-01-01"
+   ],
+   "end": [
+    "1250-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q190513": {
+   "label": "Siberian Khanate",
+   "desc": "Turkic Khanate located in southwestern Siberia with a Turco-Mongol ruling class",
+   "enwiki": "Khanate of Sibir",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1598-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q191324": {
+   "label": "Middle Kingdom of Egypt",
+   "desc": "period in the history of ancient Egypt between about 2000 BC and 1700 BC",
+   "enwiki": "Middle Kingdom of Egypt",
+   "classes": [
+    "era",
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "-2039-01-01"
+   ],
+   "end": [
+    "-1781-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q193152": {
+   "label": "Great Moravia",
+   "desc": "9th-century Slavic state",
+   "enwiki": "Great Moravia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0833-01-01"
+   ],
+   "end": [
+    "0907-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q199821": {
+   "label": "Gran Colombia",
+   "desc": "republic in South and Central America from 1819 to 1831",
+   "enwiki": "Gran Colombia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1819-01-01"
+   ],
+   "end": [
+    "1831-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q199841": {
+   "label": "South Yemen",
+   "desc": "1967–1990 state in Western Asia",
+   "enwiki": "South Yemen",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1967-11-30"
+   ],
+   "end": [
+    "1990-05-22"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q200686": {
+   "label": "French Fifth Republic",
+   "desc": "current system of government of France (1958–present)",
+   "enwiki": "French Fifth Republic",
+   "classes": [
+    "republic regime in France"
+   ],
+   "start": [
+    "1958-10-04"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q205718": {
+   "label": "Zirid Dynasty",
+   "desc": "Sanhaja Berber dynasty 972-1148",
+   "enwiki": "Zirid dynasty",
+   "classes": [
+    "dynasty",
+    "family",
+    "historical country"
+   ],
+   "start": [
+    "0972-01-01"
+   ],
+   "end": [
+    "1148-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q207600": {
+   "label": "Aghlabids",
+   "desc": "dynasty",
+   "enwiki": "Aghlabid dynasty",
+   "classes": [
+    "Emirate",
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "0909-03-26"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q207991": {
+   "label": "Pahlavi dynasty",
+   "desc": "Iranian royal dynasty (1925–1979)",
+   "enwiki": "Pahlavi dynasty",
+   "classes": [
+    "Iranian monarchy",
+    "dynasty"
+   ],
+   "start": [
+    "1925-12-12"
+   ],
+   "end": [
+    "1979-04-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q217230": {
+   "label": "Empire of Brazil",
+   "desc": "empire in South America between 1822 and 1889",
+   "enwiki": "Empire of Brazil",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1822-10-12"
+   ],
+   "end": [
+    "1889-11-15"
+   ],
+   "state": true,
+   "people": true
+  },
   "Q231392": {
    "label": "Kingdom of Asturias",
    "desc": "former kingdom on the Iberian Peninsula",
@@ -11457,6 +13592,1949 @@
    ],
    "end": [
     "0924-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q260437": {
+   "label": "Atropatene",
+   "desc": "ancient Iranian kingdom (c. 323 BC – 226 AD)",
+   "enwiki": "Atropatene",
+   "classes": [
+    "historical country",
+    "historical region"
+   ],
+   "start": [
+    "-0322-01-01"
+   ],
+   "end": [
+    "0226-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q269109": {
+   "label": "Principality of Ryazan",
+   "desc": "Russian principality",
+   "enwiki": "Principality of Ryazan",
+   "classes": [
+    "historical country",
+    "principality",
+    "realm"
+   ],
+   "start": [
+    "1097-01-01"
+   ],
+   "end": [
+    "1521-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q276841": {
+   "label": "Taifa of Badajoz",
+   "desc": "medieval emirate in Portugal and Spain",
+   "enwiki": "Taifa of Badajoz",
+   "classes": [
+    "historical country",
+    "taifa"
+   ],
+   "start": [
+    "1009-01-01"
+   ],
+   "end": [
+    "1151-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q276951": {
+   "label": "Taifa of Seville",
+   "desc": "1023-1091 The emirates of Al-Andalus",
+   "enwiki": "Taifa of Seville",
+   "classes": [
+    "historical country",
+    "taifa"
+   ],
+   "start": [
+    "1023-01-01"
+   ],
+   "end": [
+    "1091-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q309272": {
+   "label": "Mauretania",
+   "desc": "Ancient region in North Africa",
+   "enwiki": "Mauretania",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0300-01-01"
+   ],
+   "end": [
+    "0698-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q324470": {
+   "label": "Qara Qoyunlu",
+   "desc": "Persianate Muslim Turkoman monarchy (1374–1468)",
+   "enwiki": "Qara Qoyunlu",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1375-01-01"
+   ],
+   "end": [
+    "1468-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q350186": {
+   "label": "Christopher II of Denmark",
+   "desc": "King of Denmark",
+   "enwiki": "Christopher II of Denmark",
+   "classes": [
+    "human"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q356524": {
+   "label": "Kalinga",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Kalinga",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q373650": {
+   "label": "Sur Empire",
+   "desc": "empire of Pashtun origin who ruled a large territory in Northern part of South Asia between 1540 and 1556",
+   "enwiki": "Sur Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1540-01-01"
+   ],
+   "end": [
+    "1556-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q431575": {
+   "label": "Idrisid dynasty",
+   "desc": "Arab Muslim dynasty that ruled parts of present-day Morocco and parts of western Algeria",
+   "enwiki": "Idrisid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0788-01-01"
+   ],
+   "end": [
+    "0974-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q467864": {
+   "label": "People's Socialist Republic of Albania",
+   "desc": "Marxist-Leninist government of Albania (1946–1992)",
+   "enwiki": "People's Socialist Republic of Albania",
+   "classes": [
+    "historical country",
+    "people's republic"
+   ],
+   "start": [
+    "1946-01-11"
+   ],
+   "end": [
+    "1992-03-22"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q484195": {
+   "label": "Timurid Empire",
+   "desc": "Central Asian Persianate Turco-Mongol empire (1370–1507)",
+   "enwiki": "Timurid Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1370-01-01"
+   ],
+   "end": [
+    "1507-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q486181": {
+   "label": "Samanid dynasty",
+   "desc": "Iranian dynasty ruling Khorasan and Transoxiana (819–999)",
+   "enwiki": "Samanid dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0819-01-01"
+   ],
+   "end": [
+    "0999-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q494354": {
+   "label": "Karakhanid Khanate",
+   "desc": "Turkic dynasty",
+   "enwiki": "Kara-Khanid Khanate",
+   "classes": [
+    "family",
+    "historical country",
+    "khanate",
+    "nomadic confederacy"
+   ],
+   "start": [
+    "0840-01-01"
+   ],
+   "end": [
+    "1212-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q526507": {
+   "label": "Later Shu",
+   "desc": "former kingdom (934–965) in modern-day Sichuan, China",
+   "enwiki": "Later Shu",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0934-01-01"
+   ],
+   "end": [
+    "0965-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q550374": {
+   "label": "South African Republic",
+   "desc": "independent Boer-ruled country in Southern Africa between 1856–1902",
+   "enwiki": "South African Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1852-01-17"
+   ],
+   "end": [
+    "1902-05-31"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q571453": {
+   "label": "Former Shu",
+   "desc": "former kingdom (907–925) in modern-day Sichuan, China",
+   "enwiki": "Former Shu",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0907-01-01"
+   ],
+   "end": [
+    "0925-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q583038": {
+   "label": "Ostrogothic Kingdom",
+   "desc": "kingdom established by the Ostrogoths in Italy and neighbouring areas (493–553 CE)",
+   "enwiki": "Ostrogothic Kingdom",
+   "classes": [
+    "Gothic kingdom",
+    "historical country",
+    "vassal state"
+   ],
+   "start": [
+    "0493-01-01"
+   ],
+   "end": [
+    "0553-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q588672": {
+   "label": "Hammadid dynasty",
+   "desc": "Sanhaja Berber dynasty",
+   "enwiki": "Hammadid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1014-01-01"
+   ],
+   "end": [
+    "1152-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q627449": {
+   "label": "Hotak dynasty",
+   "desc": "Afghan monarchy of the Ghilji Pashtuns (1709–1738)",
+   "enwiki": "Hotak dynasty",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1709-01-01"
+   ],
+   "end": [
+    "1738-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q651377": {
+   "label": "Shunga Empire",
+   "desc": "Indian empire (184 BCE-75 BCE)",
+   "enwiki": "Shunga Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0184-01-01"
+   ],
+   "end": [
+    "-0074-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q662410": {
+   "label": "Twenty-sixth Dynasty of Egypt",
+   "desc": "Egyptian dynasty of the Late Period (664-525 BCE)",
+   "enwiki": "Twenty-sixth Dynasty of Egypt",
+   "classes": [
+    "Egyptian dynasty"
+   ],
+   "start": [
+    "-0663-01-01"
+   ],
+   "end": [
+    "-0524-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q676811": {
+   "label": "Taifa of Valencia",
+   "desc": "1010-1094",
+   "enwiki": "Taifa of Valencia",
+   "classes": [
+    "historical country",
+    "taifa"
+   ],
+   "start": [
+    "1010-01-01"
+   ],
+   "end": [
+    "1094-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q713750": {
+   "label": "West Germany",
+   "desc": "Federal Republic of Germany in the period between its formation on 23 May 1949 and German reunification on 3 October 1990",
+   "enwiki": "West Germany",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1949-05-23"
+   ],
+   "end": [
+    "1990-10-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q726798": {
+   "label": "Tulunids",
+   "desc": "Independent Egyptian Emirate",
+   "enwiki": "Tulunids",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0868-01-01"
+   ],
+   "end": [
+    "0905-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q727710": {
+   "label": "Tabal",
+   "desc": "former country",
+   "enwiki": "Tabal (state)",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-1000-01-01"
+   ],
+   "end": [
+    "-0800-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q748595": {
+   "label": "Qataban",
+   "desc": "ancient kingdom in South Arabia",
+   "enwiki": "Qataban",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "-0800-01-01"
+   ],
+   "end": [
+    "0150-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q756617": {
+   "label": "Kingdom of Denmark",
+   "desc": "transcontinental sovereign state and constitutional monarchy",
+   "enwiki": "Danish Realm",
+   "classes": [
+    "colonial power",
+    "constitutional monarchy",
+    "country",
+    "kingdom",
+    "realm",
+    "sovereign state",
+    "transcontinental country",
+    "unitary state"
+   ],
+   "start": [
+    "0965-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q770281": {
+   "label": "Neo-Hittite states",
+   "desc": "successor states of the Hittite empire in the ancient Near East",
+   "enwiki": "Neo-Hittite states",
+   "classes": [
+    "archaeological culture",
+    "historical country"
+   ],
+   "start": [
+    "-1200-01-01"
+   ],
+   "end": [
+    "-0700-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q784974": {
+   "label": "Kanva dynasty",
+   "desc": "dynasty",
+   "enwiki": "Kanva dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "-0069-01-01"
+   ],
+   "end": [
+    "-0024-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q818666": {
+   "label": "Berar Sultanate",
+   "desc": "Deccan sultanate",
+   "enwiki": "Berar Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1574-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q856691": {
+   "label": "Rashtrakuta dynasty",
+   "desc": "early medieval period Indian dynasty (r. mid-6th to 10th century)",
+   "enwiki": "Rashtrakuta Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0753-01-01"
+   ],
+   "end": [
+    "0982-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q858841": {
+   "label": "Kingdom of Croatia",
+   "desc": "(925–1102) a medieval kingdom comprising most of what is today Croatia as well as, periodically, parts of Bosnia and Herzegovina",
+   "enwiki": "Kingdom of Croatia (925–1102)",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "0925-01-01"
+   ],
+   "end": [
+    "1102-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q866716": {
+   "label": "Jalayirid Sultanate",
+   "desc": "Shia Muslim Turco-Mongol Sultanate",
+   "enwiki": "Jalayirid Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1335-01-01"
+   ],
+   "end": [
+    "1432-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q870055": {
+   "label": "Kingdom of Laos",
+   "desc": "former country",
+   "enwiki": "Kingdom of Laos",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1947-01-01"
+   ],
+   "end": [
+    "1975-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q870517": {
+   "label": "Odrysian kingdom",
+   "desc": "union of Thracian tribes and kingdoms (5th century BC to 1st century AD)",
+   "enwiki": "Odrysian kingdom",
+   "classes": [
+    "confederation",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "-0459-01-01"
+   ],
+   "end": [
+    "0046-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q943392": {
+   "label": "Former Liang",
+   "desc": "Chinese dynastic state from 301 to 376",
+   "enwiki": "Former Liang",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0320-01-01"
+   ],
+   "end": [
+    "0376-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q949268": {
+   "label": "Nanda Empire",
+   "desc": "Indian empire from 4th century BCE",
+   "enwiki": "Nanda Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0344-01-01"
+   ],
+   "end": [
+    "-0320-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q957429": {
+   "label": "Later Han Dynasty",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Later Han",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q970799": {
+   "label": "Wattasid dynasty",
+   "desc": "ruling dynasty of Morocco (1472–1554)",
+   "enwiki": "Wattasid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1472-01-01"
+   ],
+   "end": [
+    "1554-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1045322": {
+   "label": "Kingdom of Nanzhao",
+   "desc": "ancient kingdom situated in southeast Asian (including current day Yunnanm Guizhou, Sichuan provinces of China, Tibet, Vietnam, Cambodia) (738–902)",
+   "enwiki": "Nanzhao",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0738-01-01"
+   ],
+   "end": [
+    "0902-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1048918": {
+   "label": "Kingdom of the Suebi",
+   "desc": "Germanic kingdom in what is today Galicia, Spain, that was established by the Suebi about 410, and existed until 585",
+   "enwiki": "Kingdom of the Suebi",
+   "classes": [
+    "barbarian kingdom",
+    "historical country"
+   ],
+   "start": [
+    "0409-01-01"
+   ],
+   "end": [
+    "0585-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1115291": {
+   "label": "Thonburi Kingdom",
+   "desc": "former country",
+   "enwiki": "Thonburi Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1768-01-01"
+   ],
+   "end": [
+    "1782-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1138904": {
+   "label": "Kingdom of Afghanistan",
+   "desc": "kingdom in Central Asia between 1926–1973",
+   "enwiki": "Kingdom of Afghanistan",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1926-06-09"
+   ],
+   "end": [
+    "1973-07-17"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1139807": {
+   "label": "County of Portugal",
+   "desc": "county in Southwestern Europe between 868–1139, predecessor of the Kingdom of Portugal",
+   "enwiki": "County of Portugal",
+   "classes": [
+    "county",
+    "historical country"
+   ],
+   "start": [
+    "0868-01-01"
+   ],
+   "end": [
+    "1139-08-01",
+    "1143-10-12"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1143126": {
+   "label": "Later Tang",
+   "desc": "empire and dynasty of China during the 10th-century Five Dynasties & Ten Kingdoms period",
+   "enwiki": "Later Tang",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "0923-01-01"
+   ],
+   "end": [
+    "0936-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1143164": {
+   "label": "Western Wei",
+   "desc": "dynasty in Northwest China during the Northern and Southern Dynasties period",
+   "enwiki": "Western Wei",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "0535-01-01"
+   ],
+   "end": [
+    "0557-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1183338": {
+   "label": "Median dynasty",
+   "desc": "ancient royal dynasty",
+   "enwiki": "Median dynasty",
+   "classes": [
+    "Wikimedia list article"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1192347": {
+   "label": "Chu",
+   "desc": "one of the 10 Kingdoms of 10th-century China, centered in present-day Hubei and Hunan",
+   "enwiki": "Ma Chu",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0907-01-01"
+   ],
+   "end": [
+    "0951-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1193822": {
+   "label": "Wuyue",
+   "desc": "one of the Ten Kingdoms of 10th-century China, based in Hangzhou",
+   "enwiki": "Wuyue",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0907-01-01"
+   ],
+   "end": [
+    "0978-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1198071": {
+   "label": "Southern Han",
+   "desc": "one of the Ten Kingdoms of 10th-century China, centered on Guangdong Province",
+   "enwiki": "Southern Han",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0917-01-01"
+   ],
+   "end": [
+    "0971-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1198163": {
+   "label": "Southern Ming dynasty",
+   "desc": "dynasty and rump states of the Ming in southern China after 1644",
+   "enwiki": "Southern Ming",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "1644-01-01"
+   ],
+   "end": [
+    "1661-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1240096": {
+   "label": "Hyderabad State",
+   "desc": "princely state in British India",
+   "enwiki": "Hyderabad State",
+   "classes": [
+    "former administrative territorial entity",
+    "historical country"
+   ],
+   "start": [
+    "1724-01-01"
+   ],
+   "end": [
+    "1948-09-17"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1255614": {
+   "label": "Indo-Parthian kingdom",
+   "desc": "historic kingdom (AD 19-226)",
+   "enwiki": "Indo-Parthian kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0018-01-01"
+   ],
+   "end": [
+    "0226-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1326742": {
+   "label": "Southern Tang",
+   "desc": "one of the Ten Kingdoms of medieval China, ruling territory around Nanjing during the period 937–976",
+   "enwiki": "Southern Tang",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0937-01-01"
+   ],
+   "end": [
+    "0976-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1329439": {
+   "label": "Southern Yan",
+   "desc": "Xianbei-led Chinese dynastic state (398–410)",
+   "enwiki": "Southern Yan",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0398-01-01"
+   ],
+   "end": [
+    "0410-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1332305": {
+   "label": "Lavo Kingdom",
+   "desc": "kingdom in central Thailand (until 1388)",
+   "enwiki": "Lavo Kingdom",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "0700-01-01"
+   ],
+   "end": [
+    "1388-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1337854": {
+   "label": "Emirate of Córdoba",
+   "desc": "independent emirate in the Iberian Peninsula (756–929)",
+   "enwiki": "Umayyad state of Córdoba",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0756-01-01"
+   ],
+   "end": [
+    "0929-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1406298": {
+   "label": "Serbian Empire",
+   "desc": "1346–1371 empire in the Balkan Peninsula",
+   "enwiki": "Serbian Empire",
+   "classes": [
+    "empire",
+    "historical country"
+   ],
+   "start": [
+    "1346-04-24"
+   ],
+   "end": [
+    "1371-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1479952": {
+   "label": "Kadamba dynasty",
+   "desc": "4th–6th century Indian dynasty",
+   "enwiki": "Kadamba dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0345-01-01"
+   ],
+   "end": [
+    "0525-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1483495": {
+   "label": "Principality of Smolensk",
+   "desc": "Russian principality",
+   "enwiki": "Principality of Smolensk",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1010-01-01"
+   ],
+   "end": [
+    "1508-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1501306": {
+   "label": "Vakataka empire",
+   "desc": "early 1st-millennium Indian dynasty",
+   "enwiki": "Vakataka dynasty",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0250-01-01"
+   ],
+   "end": [
+    "0500-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1534482": {
+   "label": "Later Yan",
+   "desc": "dynastic state in Northeast China (384-409 CE)",
+   "enwiki": "Later Yan",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0384-01-01"
+   ],
+   "end": [
+    "0409-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1539360": {
+   "label": "Northern Liang",
+   "desc": "Chinese Sixteen Kingdoms state (397–439)",
+   "enwiki": "Northern Liang",
+   "classes": [
+    "historical Chinese state",
+    "vassal state"
+   ],
+   "start": [
+    "0397-01-01"
+   ],
+   "end": [
+    "0439-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1668970": {
+   "label": "Western Qin",
+   "desc": "Sixteen Kingdoms dynastic Chinese state (385–400; 409–431)",
+   "enwiki": "Western Qin",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0385-01-01"
+   ],
+   "end": [
+    "0431-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1730130": {
+   "label": "Later Qin",
+   "desc": "historical Chinese state (384-417)",
+   "enwiki": "Later Qin",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0384-01-01"
+   ],
+   "end": [
+    "0417-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2006864": {
+   "label": "Northern Yan",
+   "desc": "state from the Sixteen Kingdoms era of China",
+   "enwiki": "Northern Yan",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0407-01-01"
+   ],
+   "end": [
+    "0436-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2060657": {
+   "label": "Singhasari Kingdom",
+   "desc": "Javanese kingdom (1222–1292)",
+   "enwiki": "Singhasari",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1222-01-01"
+   ],
+   "end": [
+    "1292-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2162698": {
+   "label": "Duchy of Bohemia",
+   "desc": "historical country",
+   "enwiki": "Duchy of Bohemia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0870-01-01"
+   ],
+   "end": [
+    "1198-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2314869": {
+   "label": "Later Liang",
+   "desc": "state of the Sixteen Kingdoms in China (386–403)",
+   "enwiki": "Later Liang (Sixteen Kingdoms)",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0386-01-01"
+   ],
+   "end": [
+    "0403-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2314907": {
+   "label": "Later Zhao",
+   "desc": "northern Chinese dynasty of the Sixteen Kingdoms (319–351)",
+   "enwiki": "Later Zhao",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0319-01-01"
+   ],
+   "end": [
+    "0351-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2365048": {
+   "label": "Adal Sultanate",
+   "desc": "1415–1577 Muslim sultanate in the Horn of Africa",
+   "enwiki": "Adal Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1415-01-01"
+   ],
+   "end": [
+    "1577-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2431480": {
+   "label": "Tibetan Empire",
+   "desc": "former empire (618–842) centered on the Tibetan Plateau",
+   "enwiki": "Tibetan Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0618-01-01"
+   ],
+   "end": [
+    "0842-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2622868": {
+   "label": "Bagratid Armenia",
+   "desc": "Armenian state ruled by the Bagratuni dynasty (885–1045)",
+   "enwiki": "Bagratid Armenia",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0884-01-01"
+   ],
+   "end": [
+    "1045-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2662372": {
+   "label": "Principality of Minsk",
+   "desc": "former principality",
+   "enwiki": "Principality of Minsk",
+   "classes": [
+    "apanage",
+    "historical region",
+    "principality",
+    "realm"
+   ],
+   "start": [
+    "1101-01-01"
+   ],
+   "end": [
+    "1413-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2816439": {
+   "label": "Dabuyid dynasty",
+   "desc": "a dynasty of Sassanid princes ruling the north of Iran (642–760)",
+   "enwiki": "Dabuyid dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0642-01-01"
+   ],
+   "end": [
+    "0760-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q2899771": {
+   "label": "Principality of Hungary",
+   "desc": "predecessor of the Kingdom of Hungary",
+   "enwiki": "Principality of Hungary",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0895-01-01"
+   ],
+   "end": [
+    "1000-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2980623": {
+   "label": "Kingdom of Bosnia",
+   "desc": "1377–1463 Bosnian medieval state, evolved from the Banate of Bosnia",
+   "enwiki": "Kingdom of Bosnia",
+   "classes": [
+    "feudal state",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1377-11-03"
+   ],
+   "end": [
+    "1463-05-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3125368": {
+   "label": "Mahdist Sudan",
+   "desc": "1880s state in Africa",
+   "enwiki": "Mahdist State",
+   "classes": [
+    "aspect of history",
+    "historical country",
+    "self-proclaimed state"
+   ],
+   "start": [
+    "1885-01-01"
+   ],
+   "end": [
+    "1899-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3446213": {
+   "label": "Pinya Kingdom",
+   "desc": "kingdom in Central Myanmar (Burma) – 1313 to 1365",
+   "enwiki": "Pinya kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1310-01-01"
+   ],
+   "end": [
+    "1364-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3446223": {
+   "label": "Sagaing Kingdom",
+   "desc": "shortlived southeast asian kingdom ruled by a junior branch of the Myinsaing dynasty from 1315 to 1364/65",
+   "enwiki": "Sagaing kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1315-01-01"
+   ],
+   "end": [
+    "1364-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3762571": {
+   "label": "Kingdom of Bithynia",
+   "desc": "Hellenistic kingdom that existed from the 4th century BC to 74 BC",
+   "enwiki": "Kingdom of Bithynia",
+   "classes": [
+    "Hellenistic kingdom"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q4765854": {
+   "label": "Shan States",
+   "desc": "historic (1885-1948) name for Minor Kingdoms (analogous to Princely state of British India) ruled by Saopha (similar to Thai royal title Chao Fa Prince/Princess) in areas of today's Burma, China, Laos and Northern Thailand from c.1215 to c.1959",
+   "enwiki": "Shan States",
+   "classes": [
+    "historical country",
+    "petty kingdom"
+   ],
+   "start": [
+    "1215-01-01"
+   ],
+   "end": [
+    "1563-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q6500954": {
+   "label": "Zaire",
+   "desc": "one-party military dictatorship in Central Africa (1965–1997) under Mobutu Sese Seko; renamed Republic of Zaire in 1971 as part of Mobutu's Authenticité policy; formerly Belgian Congo, now Democratic Republic of the Congo",
+   "enwiki": "Zaire",
+   "classes": [
+    "aspect of history",
+    "historical country"
+   ],
+   "start": [
+    "1971-10-27"
+   ],
+   "end": [
+    "1997-05-16"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7185566": {
+   "label": "Philistia",
+   "desc": "geo-political region in ancient times occupied by the Philistines",
+   "enwiki": "Philistia",
+   "classes": [
+    "historical country",
+    "territory"
+   ],
+   "start": [
+    "-1174-01-01"
+   ],
+   "end": [
+    "-0603-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7440601": {
+   "label": "First Sealand dynasty",
+   "desc": "dynasty of southern Mesopotamia",
+   "enwiki": "First Sealand dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "-1731-01-01"
+   ],
+   "end": [
+    "-1459-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q10416611": {
+   "label": "Vandal Kingdom",
+   "desc": "Germanic Kingdom (435-534)",
+   "enwiki": "Vandal Kingdom",
+   "classes": [
+    "barbarian kingdom",
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "0435-01-01"
+   ],
+   "end": [
+    "0534-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q12844800": {
+   "label": "Ghaznavids",
+   "desc": "a Medieval Muslim Turkic dynasty ruling at eastern Iran and northern India (977–1196)",
+   "enwiki": "Ghaznavids",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0962-01-01"
+   ],
+   "end": [
+    "1186-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q13474305": {
+   "label": "Francoist Spain",
+   "desc": "1939–1975 dictature period of Spain",
+   "enwiki": "Francoist Spain",
+   "classes": [
+    "historical country",
+    "periodization"
+   ],
+   "start": [
+    "1939-04-01"
+   ],
+   "end": [
+    "1975-11-20"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q13534654": {
+   "label": "Taifa of Toledo",
+   "desc": "Islamic polity",
+   "enwiki": "Taifa of Toledo",
+   "classes": [
+    "historical country",
+    "taifa"
+   ],
+   "start": [
+    "1010-01-01"
+   ],
+   "end": [
+    "1085-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q17765809": {
+   "label": "Third Hellenic Republic",
+   "desc": "period in modern Greek history",
+   "enwiki": "Third Hellenic Republic",
+   "classes": [
+    "government",
+    "regime",
+    "republic"
+   ],
+   "start": [
+    "1974-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q29654286": {
+   "label": "Kingdom of Cappadocia",
+   "desc": "Iranian kingdom in Asia Minor (331 BC-17 AD)",
+   "enwiki": "Kingdom of Cappadocia",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "-0320-01-01"
+   ],
+   "end": [
+    "0017-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q63149558": {
+   "label": "Afsharid Iran",
+   "desc": "Iran ruled by Afsharid dynasty (1736—1796)",
+   "enwiki": "Afsharid Iran",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1736-03-21"
+   ],
+   "end": [
+    "1796-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q97629053": {
+   "label": "Zand dynasty",
+   "desc": "Iranian royal dynasty (1751–1794)",
+   "enwiki": "Zand dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q107994370": {
+   "label": "Southern Wu",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Southern Wu",
+   "classes": [
+    "Wikimedia disambiguation page"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q17": {
+   "label": "Japan",
+   "desc": "island country in East Asia",
+   "enwiki": "Japan",
+   "classes": [
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1947-05-03"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q41": {
+   "label": "Greece",
+   "desc": "country in Southeast Europe",
+   "enwiki": "Greece",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1821-04-06"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q142": {
+   "label": "France",
+   "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",
+   "enwiki": "France",
+   "classes": [
+    "country",
+    "republic",
+    "sovereign state"
+   ],
+   "start": [
+    "1792-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q212": {
+   "label": "Ukraine",
+   "desc": "country in Eastern Europe",
+   "enwiki": "Ukraine",
+   "classes": [
+    "Rechtsstaat",
+    "country",
+    "republic",
+    "social state",
+    "sovereign state",
+    "territory",
+    "unitary state"
+   ],
+   "start": [
+    "1991-08-24"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q214": {
+   "label": "Slovakia",
+   "desc": "country in Central Europe",
+   "enwiki": "Slovakia",
+   "classes": [
+    "country",
+    "landlocked country",
+    "republic",
+    "sovereign state",
+    "successor state"
+   ],
+   "start": [
+    "1993-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q218": {
+   "label": "Romania",
+   "desc": "country in Southeast Europe",
+   "enwiki": "Romania",
+   "classes": [
+    "country",
+    "nation state",
+    "sovereign state"
+   ],
+   "start": [
+    "1330-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q219": {
+   "label": "Bulgaria",
+   "desc": "country in southeast Europe",
+   "enwiki": "Bulgaria",
+   "classes": [
+    "country",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1878-07-13"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q805": {
+   "label": "Yemen",
+   "desc": "country in West Asia",
+   "enwiki": "Yemen",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1990-05-22"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q822": {
+   "label": "Lebanon",
+   "desc": "country in West Asia",
+   "enwiki": "Lebanon",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1943-11-22"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q884": {
+   "label": "South Korea",
+   "desc": "country in East Asia",
+   "enwiki": "South Korea",
+   "classes": [
+    "constitutional republic",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1948-08-15"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q971": {
+   "label": "Republic of the Congo",
+   "desc": "country in Central Africa, capital Brazzaville",
+   "enwiki": "Republic of the Congo",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1960-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1006": {
+   "label": "Guinea",
+   "desc": "sovereign state in West Africa",
+   "enwiki": "Guinea",
+   "classes": [
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "1958-10-02"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q180573": {
+   "label": "South Vietnam",
+   "desc": "former state in Southeast Asia",
+   "enwiki": "South Vietnam",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1955-10-26"
+   ],
+   "end": [
+    "1975-04-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q249578": {
+   "label": "Ghaznavid Empire",
+   "desc": "former country",
+   "enwiki": "Ghaznavid Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0962-01-01"
+   ],
+   "end": [
+    "1187-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q273874": {
+   "label": "Buyid dynasty",
+   "desc": "Iranian dynasty ruling of central and western Iran (934–1062)",
+   "enwiki": "Buyid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0934-01-01"
+   ],
+   "end": [
+    "1062-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1069829": {
+   "label": "Later Han dynasty",
+   "desc": "fourth of the Five Dynasties of China",
+   "enwiki": "Later Han (Five Dynasties)",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "0947-01-01"
+   ],
+   "end": [
+    "0951-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1150706": {
+   "label": "Kalinga",
+   "desc": "Indian historical region",
+   "enwiki": "Kalinga (region)",
+   "classes": [
+    "historical country",
+    "historical region"
+   ],
+   "start": [
+    "-0300-01-01"
+   ],
+   "end": [
+    "-0260-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1323195": {
+   "label": "Yang Wu",
+   "desc": "one of the Ten Kingdoms in 10th-century eastern and central China",
+   "enwiki": "Yang Wu",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "0902-01-01"
+   ],
+   "end": [
+    "0937-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4496560": {
+   "label": "Hatti",
+   "desc": "Empire of the Hittites",
+   "enwiki": "Hittite Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-1649-01-01"
+   ],
+   "end": [
+    "-1177-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q12150341": {
+   "label": "Samanid Empire",
+   "desc": "former state in Central Asia",
+   "enwiki": "Samanid Empire",
+   "classes": [
+    "Abbasid Caliphate",
+    "historical country"
+   ],
+   "start": [
+    "0819-01-01"
+   ],
+   "end": [
+    "0999-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q107258515": {
+   "label": "Pahlavi Iran",
+   "desc": "former sovereign state (1925–1979)",
+   "enwiki": "Pahlavi Iran",
+   "classes": [
+    "country",
+    "historical country"
+   ],
+   "start": [
+    "1925-12-15"
+   ],
+   "end": [
+    "1979-03-31"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q145": {
+   "label": "United Kingdom",
+   "desc": "island country in north-west Europe",
+   "enwiki": "United Kingdom",
+   "classes": [
+    "colonial power",
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1921-12-06"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q921": {
+   "label": "Brunei",
+   "desc": "sovereign country and sultanate on the island of Borneo in south-east Asia, member of the Commonwealth of Nations",
+   "enwiki": "Brunei",
+   "classes": [
+    "country",
+    "country sometimes considered transcontinental",
+    "sovereign state",
+    "sultanate"
+   ],
+   "start": [
+    "1368-01-01",
+    "1888-09-17",
+    "1984-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q2605410": {
+   "label": "Tarascan State",
+   "desc": "state in present-day central Mexico (c. 1300-1530)",
+   "enwiki": "Purépecha Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1300-01-01"
+   ],
+   "end": [
+    "1530-01-01"
    ],
    "state": true,
    "people": true

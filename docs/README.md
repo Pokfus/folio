@@ -38,6 +38,8 @@ before changing the thing it names.
 | `community-decks.md` | The nine phases of community decks, every guard, and the faults that shipped silently. |
 | `daily-study.md` | The pooled review, per-deck limits, the three orders, the reader's own groups and the deck rows. |
 | `date-lines.md` | The card date line — the three parsing faults that yield a wrong sort year, and the whole-deck conversion. |
+| `date-questions.md` | Writing a date question by hand: the rules, good and bad examples, the tool. An unwritten one is hidden. |
+| `fact-questions.md` | Writing a fact question by hand (everything in a data section that is not a date): the rules, the shorter answer, the row not asked, the tool. |
 | `eager-path.md` | The eager load path and the splits taken off it — the artefact pool, the cards, the glossary, then the glossary's definitions and the card question pool — and the loader trap the card split left behind. |
 | `scheduler.md` | The day boundary, the SM-2 port, FSRS and its optimiser, load balancing, burying. |
 | `minigames.md` | The nine daily games, their pools, and the faults a one-day test cannot see. |
@@ -133,6 +135,9 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `egypt-card-plan.md` | Ancient Egypt (`egypt`) | `eg-` |
 | `ww2-card-plan.md` | The Second World War (`ww2`) | `ww2-` |
 | `ww1-card-plan.md` | The First World War (`ww1`) | `ww1-` |
+| `great-britain-card-plan.md` | Great Britain (`greatbritain`) | `gb-` |
+| `middle-ages-card-plan.md` | The Middle Ages (`middleages`) | `ma-` |
+| `netherlands-card-plan.md` | The Netherlands (`netherlands`) | `nl-` |
 | `architecture-card-plan.md` | Architecture (`arch`) | `arch-` |
 | `middleearth-card-plan.md` | Middle-earth (`middleearth`) — the first whose subject is fiction | `mid-` |
 | `westeros-card-plan.md` | Westeros (`westeros`) — the second whose subject is fiction | `wes-` |
@@ -140,7 +145,7 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `vikingage-card-plan.md` | The Viking Age (`vikingage`) | `vk-` |
 | `japan-card-plan.md` | Japan (`japan`) | `jp-` |
 | `psychology-card-plan.md` | Psychology (`psych`) — the first that is not history | `ps-` |
-| `philosophy-card-plan.md` | Philosophy (`phil`) | `ph-` |
+| `philosophy-card-plan.md` | Philosophy (`phil`) | `phi-` |
 | `biology-card-plan.md` | Biology (`bio`) | `bio-` |
 | `dinosaurs-card-plan.md` | Dinosaurs (`dino`) — **DORMANT** since 2026-11-12, its cards renumbered into Palaeontology | `dino-` |
 | `palaeontology-card-plan.md` | Palaeontology (`paleo`) — replaced Dinosaurs; its appendix is the `dino-` → `pal-` table | `pal-` |
@@ -153,7 +158,7 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `geography-card-plan.md` | Geography (`geo-us`) — **not** a 1000-card plan | `geo-` |
 | `world-geography-card-plan.md` | World Geography (`geo-world`) — 571 cards: countries and capitals by population, plus the water, mountains and largest-islands decks | `gw-` |
 | `china-geography-card-plan.md` | China (`geo-china`) — 58 cards, sorted by population | `gc-` |
-| `india-geography-card-plan.md` | India (`geo-india`) — 190 planned: states and union territories, capitals (both waiting for India's admin-1 in the Atlas), other great cities, water, mountains | `gin-` |
+| `india-geography-card-plan.md` | India (`geo-india`) — 190 cards complete across all five decks of states and union territories, capitals, other great cities, water and mountains | `gin-` |
 | `japan-geography-card-plan.md` | Japan (`geo-japan`) — 274 planned (2026-12-10; 1 card, Tokyo): the 47 prefectures and 47 capitals on the `japan-prefectures` layer of the lazy admin-1 file, 100 other cities, water, mountains | `gjp-` |
 | `europe-geography-card-plan.md` | Europe (`geo-europe`) — 308 planned (2026-12-19, no cards): 55 countries and 53 capitals, twins of World Geography's (UN M49 regions), 100 non-capital cities by UN WUP 2025, 50 water, 50 mountains | `geu-` |
 | `asia-geography-card-plan.md` | Asia (`geo-asia`) — 303 planned (2026-12-19, no cards): 52 countries and 51 capitals, twins of World Geography's (UN M49 regions), 100 non-capital cities by UN WUP 2025, 50 water, 50 mountains | `gas-` |

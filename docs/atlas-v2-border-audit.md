@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**725 seats** (129 capital statements, 596 card-place years) over the card-linked polities; **130 (polity, seat, step) rows fail**, which is **54 entries over 46 polities** once steps are merged into year intervals.
+**725 seats** (129 capital statements, 596 card-place years) over the card-linked polities; **135 (polity, seat, step) rows fail**, which is **54 entries over 46 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 53 | 126 |
+| source | 53 | 131 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -91,29 +91,29 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | ahmadnagar | Aurangabad (card, in-378) | 1600 CE | 3.8 | 3.9 | source | the raw row leaves it 3.9 km outside; the point lies in mughal |
 | aztec | Tenochtitlan (capital, wh-605) | 1429 CE–1439 CE | 6.4 | 6.4 | source | the raw row leaves it 6.4 km outside |
 | baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom, silla_kingdom |
-| byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
+| byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; the point lies in latin_empire; **the build adds 7.1 km** |
 | champa | Nanjing (card, cnh-506) | 1380 CE, 1390 CE, 1393 CE | 2040.8 | 2033.3 | source | the raw row leaves it 2033.3 km outside; the point lies in ming; **the build adds 7.5 km** |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
-| fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
+| fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside; the point lies in zengid_dynasty |
 | georgia | Kutaisi (capital, wh-454) | 1085 CE–1098 CE | 27.2 | 27.1 | source | the raw row leaves it 27.1 km outside; the point lies in seljuk |
-| georgia | Tbilisi (capital, wh-454) | 1122 CE–1125 CE, 1236 CE–1240 CE, 1395 CE–1414 CE | 4.0–58.4 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in seljuk, mongol |
+| georgia | Tbilisi (capital, wh-454) | 1122 CE–1125 CE, 1236 CE–1240 CE, 1395 CE–1414 CE | 4.0–58.4 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in seljuk, mongol, timurid_empire |
 | golden_horde | Golden Horde (card, wh-598) | 1341 CE | 5.1 | 5.1 | source | the raw row leaves it 5.1 km outside; the point lies in genoa |
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
 | japan_transition | Battle of Sekigahara (card, jp-406) | 1600 CE | 40.3 | 40.3 | source | the raw row leaves it 40.3 km outside; the point lies in japan_west |
 | joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
-| kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
+| kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside; the point lies in sokoto |
 | liao_dynasty | Kaesong (card, ko-339) | 1097 CE, 1101 CE | 158.5 | 158.3 | source | the raw row leaves it 158.3 km outside; the point lies in goryeo |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
 | moghulistan | Saray-Jük (card, ru-124) | 1399 CE | 1476.1 | 1476.1 | source | the raw row leaves it 1476.1 km outside; the point lies in golden_horde |
-| mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
-| mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
+| mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside; the point lies in sur_empire |
+| mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside; the point lies in afsharid_iran |
 | nepal_1800 | Beijing (card, wh-718) | 1796 CE, 1799 CE | 2757.6 | 2757.6 | source | the raw row leaves it 2757.6 km outside; the point lies in qing |
 | northern_wei | Pingcheng (capital, cnh-330) | 402 CE–533 CE | 48.7 | 48.7 | source | the raw row leaves it 48.7 km outside |
-| ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in uk_1920 |
+| ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 26.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in united_kingdom, uk_1920, uk_modern |
 | ottoman | Didymoteicho (capital, wh-687) | 1361 CE–1363 CE | 67.6–107.4 | 67.6 | source | the raw row leaves it 111.5 km outside; the point lies in byzantium |
 | ottoman | Edirne (capital, wh-687) | 1365 CE–1374 CE | 98.8 | 98.8 | source | the raw row leaves it 98.8 km outside; the point lies in byzantium |
 | oyo_empire | Abomey (card, wh-737) | 1724 CE, 1727 CE | 91.0 | 90.9 | source | the raw row leaves it 90.9 km outside |
@@ -125,14 +125,14 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | qing | Beijing (capital, wh-716) | 1644 CE | 99.5 | 99.5 | source | the raw row leaves it 99.5 km outside; the point lies in ming |
 | qing | Mukden (capital, wh-716) | 1625 CE, 1900 CE–1904 CE | 39.0–155.5 | 39.1 | source | the raw row leaves it 39.1 km outside; the point lies in ming, russia_1900 |
 | rome | Milan (capital, wh-358) | 402 CE | 18.1 | 17.9 | source | the raw row leaves it 17.9 km outside |
-| rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside |
+| rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside; the point lies in vandal_kingdom |
 | rus | Kyiv (capital, ru-036) | 1236 CE–1240 CE | 711.8 | 711.1 | source | the raw row leaves it 711.1 km outside |
-| safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside |
+| safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside; the point lies in afsharid_iran |
 | sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
 | sena_dynasty | Odantapuri (card, in-811) | 1200 CE | 148.4 | 148.4 | source | the raw row leaves it 148.4 km outside |
 | song_state | Song (card, cnh-157) | 639 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
-| spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
+| spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside; the point lies in first_french_empire |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
 | visigoths | Visigothic Kingdom (card, rm-626) | 589 CE, 711 CE | 63.5–63.8 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in franks |
@@ -248,6 +248,8 @@ polity, and adds the card's own place.
 
 ## 7. The correction of 2026-10-18: the Roman Kingdom's polygon, adapted
 
+> **Superseded 2027-01-01 by §7.2**: the notched ring below is no longer drawn. The mechanism (`from`, `check`, `over`) stands.
+
 **The decision.** The owner took option (a) of §4 in a narrow form: Cliopatria's row is corrected in the build, for the Roman Kingdom
 ONLY, by a dated, documented geometry fix that the build verifies on every run — and the upstream issue is written (below) rather than
 the row left as it was. Nothing else of §4 is touched: the other 48 *source* entries stand in `seats-known.json` as before, and no seat
@@ -338,6 +340,29 @@ any of the 48 other *source* entries of §2, which wait for the owner as §4 say
 > **What I did meanwhile.** Folio (folio.study), which draws Cliopatria's borders, opens the east edge around Rome by a 5.8 × 6.0 km notch
 > (+4 % of area) and treats that overlap as the Kingdom's, labelled as Folio's adaptation of your CC BY 4.0 data on its credits page. I will
 > drop the adaptation when a corrected row ships.
+
+### 7.2 The outline redrawn (2027-01-01): two sourced stages in place of the notched block
+
+**Why.** The owner, on card `hs-016`: the Kingdom's borders "look very unnatural and can't possibly be accurate". They were right. §7 kept
+Cliopatria's pentagon and cut a rectangle round Rome; the block is mostly Veii's land north of the Tiber. The §7 fix is **replaced** by two
+ring fixes carrying `years` (a ring fix may now do so; the build refuses a step that straddles them). `polity-spec.json` splits the
+700–501 BCE row at 600 with `exceptYears` + `rowsAt`.
+
+| fix | years | what it draws | ring | published figure |
+|---|---|---|---|---|
+| `roman-kingdom-early` | 750–601 BCE | the *ager Romanus antiquus*: the belt five to six Roman miles out, after Colonna 1991, read off Fulminante's fig. 1 | 187.8 km² | 188.2 km² (Fulminante p. 9) |
+| `roman-kingdom-late` | 600–481 BCE | sea to Alban Hills: Rio Galeria, Aniene to Collatia, west of Gabii and Tusculum, round the Alban lake, the Solfarata stream, the coast | 864.6 km² | 822 km² in 510 BCE (Beloch, in Oakley 1993 p. 12) |
+
+**Built** (`history.bin`, the faces): 188 km² in 750–601 BCE and 872 km² in 600–481 BCE, so `hs-016` asks for 600 BCE.
+
+Fig. 1 is not isotropic: 22.2 px/km across and 18.3 px/km down at 330 dpi, fixed on Gabii, Lavinium and Ardea. Streams are
+OpenStreetMap's (Overpass, 2027-01-01), simplified to 120 m (the Aniene to 300 m in the later ring).
+
+**What is sourced and what is not.** The early line is a published reconstruction, but its date is disputed: Alföldi and Scheid put the belt
+in the 5th century BCE. The later line is an **estimate**: its area is Beloch's within about 5 %, and the places inside or on it are Livy's conquests
+(1.29, 1.33, 1.38), but the course between them is Folio's inference along streams and high ground. The step at 600 BCE stands for
+conquests tradition spreads over several reigns. The Republic's rows of 480–338 BCE (`rome`) are still Cliopatria's block and are NOT
+corrected here.
 
 ## 8. The corrections of 2026-12-06: two areas added to Rome from a second open source
 
@@ -807,11 +832,17 @@ Keep the separate eastern component (11,946.49 km²) of §8.70 for Jimena follow
 
 Use the whole source component on the existing neutral series. This is a dated selection in `unlinked-series.json`, with no clipping rule in `geometry-fixes.json`. The point at (−5.57032, 42.60003) lies inside. The extent represents a composite realm across the 999 succession. Portuguese county autonomy, raids at Astorga and Compostela and uncertain recovery dates limit what the fill can show. The two endpoints follow the source row. Keep the 1199–1201 return separate and leave §8.70 on its own series. See [decision 6](atlas-year-audits/1000/decisions.md#6-france-low-countries-burgundies-and-iberia) and the [coast comparison](atlas-year-audits/1000/donor-area-leon.csv).
 
-### 8.73 Kingdom of Asturias (3342.0, 879–909)
+### 8.73 Coverage between year audits (2026-12-31)
 
-The [900 CE audit](atlas-year-audits/900.md) adds one neutral selection in northwestern Iberia. Use the complete Cliopatria component sampled at 879, omitting the two transition years of its 878–910 range. Ordinary coastal fitting gives four parts. The [measured donor differences](atlas-year-audits/900/donor-years.csv) include territory beyond the source line and omissions along it. Do not read the fitted line as a surveyed frontier. Oviedo (−5.84476, 43.36029) belongs to Asturias during the selected interval. The Atlas still leaves Pamplona and Córdoba blank in 900.
+The `timeline-` rules in `geometry-fixes.json` identify whole components to omit by zero-based index. Each rule pins the input geometry by SHA-256 and checks that the retained component contains its named capital. The original source includes separate occupation or overseas components beyond the dates for which they can be used here. Examples include the US row extending into southern Vietnam through 2005 and the French row including Algeria through 2023. The rules also cover the UK, Australia and Portugal. A state missing from the source can still leave a blank.
 
-The declaration in `unlinked-series.json` carries Q231392 with no seat or card. The Kingdom of León retains its separate Q175276 and its first step in 990. The normal builder handles the complete component without a clipping rule or a change to `geometry-fixes.json`.
+The US, Canada, Angola, Zaire and the Democratic Republic of the Congo use `keepSourceBorder`. Projecting those vertices onto modern borders broke long shared lines, leaving Washington in the Canadian face and Luanda in the Congolese face. The builder still aligns the historical neighbours with each other and the coast. It checks the spherical distance of the rounded coast point before a snap. A candidate in northern Canada measured 15,002.65 m after projection and exceeded the 15 km limit.
+
+The earlier Monaco selection has no separate face in 1853–69, 1871–72 and 1915–19 once the French rows are present. Its 1848–1935 source polygon ends at 7.2334° E, west of the capital at 7.407° E in the gazetteer. No replacement boundary was inferred. The checker records narrow gaps and retraced edges with their complete lines and time limits. The postwar Denmark series reuses the known Greenland coastal hairpin.
+
+### 8.74 Kingdom of Asturias at 900 CE
+
+The [900 audit](atlas-year-audits/900.md) checked the whole Cliopatria 3342.0 component in northwestern Iberia. The approved local build covered 879–909. The timeline expansion already gives the same [four fitted rings](atlas-year-audits/900/installed/main-asturias.csv) for 878–909, preceded by six steps starting in 724. Keep the existing series and its Q231392 item. At Oviedo the selection changes from the Visigoths in 723 to Asturias in 724 and ends after 909. The neutral Kingdom of León first appears in 990. This comparison adds no geometry rule or exception.
 
 ## 9. Islands with no owner (2026-12-06)
 

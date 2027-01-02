@@ -423,8 +423,8 @@
   },
   "Choga_Mami": {
     "reviewedOn": "2026-12-25",
-    "digest": "1f25b7928619393fa429",
-    "cardDigest": null,
+    "digest": "8ed67f80d1918e08e6ce",
+    "cardDigest": "bd1fa9642d16adfb2163",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -443,7 +443,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Oates, Oriental Institute Report 1967/68, pp. 4–5, on elevated channels, cross-cut gullies and possible spoil banks. The proposed canal remains an interpretation. British Museum 2015,6026.9 dates the sherd, not the whole mound. Compared wh-167 and Irrigation. No identified site view on Commons or Wikidata and no cleared museum plate. Samarra and Tell es-Sawwan objects would misidentify the site. Existing name works in context. Site pin and dot pl:q3820171 at 45.45° E, 33.883° N, zoom 4, near Mandali.",
+    "notes": "Oates, Oriental Institute Report 1967/68, pp. 4–5, on elevated channels, cross-cut gullies and possible spoil banks. The proposed canal remains an interpretation. British Museum 2015,6026.9 dates the sherd, not the whole mound. Compared wh-167 and Irrigation. No identified site view on Commons or Wikidata and no cleared museum plate. Samarra and Tell es-Sawwan objects would misidentify the site. Existing name works in context. Site pin and dot pl:q3820171 at 45.45° E, 33.883° N, zoom 4, near Mandali. Pairing checked 31 December 2026. The canals of about 6000 BCE and the Gangir river on me-121 agree with this entry.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
@@ -8449,9 +8449,9 @@
   },
   "Allahabad_Pillar": {
     "reviewedOn": "2026-12-28",
-    "digest": "14541a07ae67ef97bcb7",
-    "cardDigest": "a8ec48350dc0753deb26",
-    "status": "complete",
+    "digest": "f6bd747c45c8477381de",
+    "cardDigest": "72f923ae2f64eaf82b13",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -8470,7 +8470,9 @@
     "cards": "improved",
     "related": "ok",
     "notes": "The monument and the undated Gupta poem on in-179 have different scopes. Retained the object and text classifications, the two aliases and the dedicated monument article. Avoided a false link from a poem of praise to payments of tribute. Hultzsch gives 35 feet for the shaft and 42 feet 7 inches overall. Compared his conversion to c. 238 BCE with the regnal interval in Dhammika and checked Prayagraj and the competing Gupta dates against Fleet and Smith. Distinguished Jahangir in 1605 and Edward Smith in 1838. Credited the crop and checked the BY-SA 4.0 parent photograph by Aj.abhishek1998. Kept the paired city locator. Q4730345 inherits a Wikipedia point with roughly one kilometre precision, insufficient for an independent column pin. No separate article for the poem. Checked the popup, sources, links and illustration on desktop and phone. The caption on in-179 now identifies the fort in Prayagraj and the former name Allahabad. The marker is still for the city.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -11399,9 +11401,9 @@
     ]
   },
   "Birch_bark_manuscript": {
-    "reviewedOn": "2026-12-28",
+    "reviewedOn": "2026-12-31",
     "digest": "3876ad0b7946bbc48196",
-    "cardDigest": "2090a60ffe335cf17994",
+    "cardDigest": "12136bf2e93c80d529e8",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -11420,7 +11422,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Zaliznyak dates the Rus’ corpus to the 11th–15th centuries. Loar shows why that span needs a regional label. Checked no. 292 and its possible earlier date, Vovin on wills and Sokolov on the 26 July 1951 discovery. Verified English letter translations and linked the narrator of the Gandhara text without linking his predecessors to him. Replaced the ambiguous photo credit with Wellcome’s CC BY 4.0 Kashmir manuscript and DaeX’s released photograph of part of no. 155 on ru-065, matching the lettering and broken edge to the catalogue drawing. Checked six aliases, article and Novgorod locator. No single Atlas site for the medium. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Zaliznyak dates the Rus’ corpus to the 11th–15th centuries. Loar shows why that span needs a regional label. Checked no. 292 and its possible earlier date, Vovin on wills and Sokolov on the 26 July 1951 discovery. Verified English letter translations and linked the narrator of the Gandhara text without linking his predecessors to him. Replaced the ambiguous photo credit with Wellcome’s CC BY 4.0 Kashmir manuscript and DaeX’s released photograph of part of no. 155 on ru-065, matching the lettering and broken edge to the catalogue drawing. Checked six aliases, article and Novgorod locator. No single Atlas site for the medium. Checked the popup, sources, links and illustration on desktop and phone. Rechecked against the rewritten ru-065. Dates and finds agree.",
     "issues": [],
     "history": [
       {
@@ -11447,6 +11449,12 @@
         "related": "ok",
         "notes": "Checked ru-065 against the Russian catalogue transcription, language and stratigraphy for Novgorod 292 and Vovin on wills and their changing formulas. Corrected the catalogue credit for the public domain image and verified its strip and lettering. Tested the Novgorod and Cyrillic links, notes and viewer at both widths. Regional example, no pin for a writing medium. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "3876ad0b7946bbc48196",
+        "cardDigest": "2090a60ffe335cf17994",
+        "status": "complete"
       }
     ]
   },
@@ -12140,9 +12148,9 @@
   },
   "Chola_bronzes": {
     "reviewedOn": "2026-12-29",
-    "digest": "571378bcef22b6ef08f9",
-    "cardDigest": "7bc48468abc93463b9e8",
-    "status": "complete",
+    "digest": "de5d046cb7df99d2a218",
+    "cardDigest": "1f1b5a4f89dec305db97",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -12161,7 +12169,9 @@
     "cards": "improved",
     "related": "ok",
     "notes": "Matched the period on in-280 to the Cleveland catalogues, separating it from the date of the Tanjore gift before the 29th year of Rajaraja I. Checked Hultzsch inscription 39 and Sastri pp. 729–30 on solid and hollow images. Removed the outdated Pallava denial after reading Britannica. Verified the Met dancer and Cleveland 1961.94 and 1980.26, including the lotus, posture, John L. Severance Fund and the museum’s independent open image permission. Added the verified Hanuman to in-280. Retained art and religion tags, singular aliases, the broader card article and no dedicated popup tile. No single site represents these portable works. Checked the popup, sources, links and illustration on desktop and phone.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-201 to in-300 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -12188,7 +12198,14 @@
         "notes": "Compared in-280 with Cleveland 1961.94 and 1980.26. Used two catalogued groups in place of unsupported generalisations from a catalogue-only scan. The public domain Hanuman has a bowed head and lotus base. Chola art and architecture is the wider destination. Processional figures do not locate the temple.",
         "issues": []
       }
-    ]
+    ],
+    "reassessment": {
+      "opened": "2026-12-31",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Cholesterol": {
     "reviewedOn": "2026-12-26",
@@ -13346,8 +13363,8 @@
   },
   "Didarganj_Yakshi": {
     "reviewedOn": "2026-12-26",
-    "digest": "39e68cb9bb7cd4ffa348",
-    "cardDigest": "67860ead9902af42ab4a",
+    "digest": "72241bdf6460ee2d12e4",
+    "cardDigest": "7ccf615634ec420c59f2",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -13367,7 +13384,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Spooner describes the riverbank find and polish. Coomaraswamy plate 17 allows a later date. Checked the Bihar Museum listing and in-146. Keep the date open for this movable sculpture. Setu’s CC BY-SA 4.0 photograph shows the whisk.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -13607,10 +13626,10 @@
     "issues": []
   },
   "Double-headed_eagle": {
-    "reviewedOn": "2026-12-26",
-    "digest": "04fceec3b9911ba40df0",
-    "cardDigest": "5c5553f37542a2a03927",
-    "status": "complete",
+    "reviewedOn": "2026-12-31",
+    "digest": "2b7ec35cc568feba57d9",
+    "cardDigest": "228872abed92af9bfb2e",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -13628,8 +13647,15 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The CyberLeninka pages refused access. Checked Fox-Davies fig. 455, Barron on imperial seals and Kluchevsky p. 21 on Muscovite documents. Left the Byzantine derivation open and avoided narrowing the date to ru-170’s year. Simon’s CC BY-SA 3.0 relief is a replica. An emblem across regions.",
-    "issues": []
+    "notes": "The CyberLeninka pages refused access. Checked Fox-Davies fig. 455, Barron on imperial seals and Kluchevsky p. 21 on Muscovite documents. Left the Byzantine derivation open and avoided narrowing the date to ru-170’s year. Simon’s CC BY-SA 3.0 relief is a replica. An emblem across regions. Rewritten with ru-170 on 31 Dec 2026 and read again against its sources; the popup has not been looked at since.",
+    "issues": [],
+    "reassessment": {
+      "opened": "2026-12-31",
+      "previousStatus": "complete",
+      "needs": [
+        "popup after the rewrite"
+      ]
+    }
   },
   "Dream_Stele": {
     "reviewedOn": "2026-12-26",
@@ -15640,7 +15666,7 @@
   "Gommateshwara_statue": {
     "reviewedOn": "2026-12-26",
     "digest": "cfb8cb7ed23ba7c3ac0b",
-    "cardDigest": "2035e4f9c2286a2f736b",
+    "cardDigest": "79803245e47373208b50",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -15660,7 +15686,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Gazetteer pp. 96–97 gives 57 feet. Rice discusses the inscription and 983, Karnataka Tourism gives 981 and 58 feet. Use the approximate period shared with in-823. The hill is the location. Removed links from Rice to the grain and Ganga to the river. The object of the entry is the sculpted figure. Kuldeep S’s CC BY-SA 4.0 photograph shows the vines.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the paired card in-823 now dates the statue c. 981 – 983 CE. The entry itself is unchanged."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -15848,10 +15876,10 @@
     }
   },
   "Grivna": {
-    "reviewedOn": "2026-12-26",
-    "digest": "38f1ec657e65a3be5ae4",
-    "cardDigest": "b7e49e887f12464caa87",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "64495be4bfdc2b2d70eb",
+    "cardDigest": "b6a1cdc44faf6c1faec4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -15869,15 +15897,8 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit.",
+    "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit. Rechecked with the audit of ru-069. Added Shtalenkow 2019 as the third work, for the weights of the Kyiv and Novgorod bars.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -15910,6 +15931,12 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "38f1ec657e65a3be5ae4",
+        "cardDigest": "b7e49e887f12464caa87",
+        "status": "research"
       }
     ]
   },
@@ -15979,8 +16006,8 @@
   },
   "Gupta_coinage": {
     "reviewedOn": "2026-12-26",
-    "digest": "73b900d76674032a87d1",
-    "cardDigest": "b799312ed8f8097407fd",
+    "digest": "010705a184971131b469",
+    "cardDigest": "fe5f9113622439e5d8a6",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -16000,7 +16027,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked Allan’s standard and archer types and increasing weights against Basak’s land grants and in-184. The Guimet photograph shows two obverses. Verified the Commons warning and public domain release. Avoided the image on in-180. Coins have no single place.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -16852,8 +16881,8 @@
   },
   "Indo-Greek_coinage": {
     "reviewedOn": "2026-12-26",
-    "digest": "beef54b849f34d7a57d4",
-    "cardDigest": "c37d91e6727b1ff3c52a",
+    "digest": "4f1664ae71a218fe76a6",
+    "cardDigest": "3286b33cbfdef3e36b2f",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -16873,7 +16902,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Gardner’s bilingual types and Smith’s account fit in-158. Verified the port and rulers in Periplus 47. Removed the unsupported end year and unavailable review links. Disambiguated the king from the playwright. Snible’s public domain Menander photograph shows both inscriptions. Currency across kingdoms.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -17037,8 +17068,8 @@
   },
   "Iron_pillar_of_Delhi": {
     "reviewedOn": "2026-12-26",
-    "digest": "af0b3039bc7952f938aa",
-    "cardDigest": "a5b5b058a82066fe2133",
+    "digest": "7c449e17721b98faf69c",
+    "cardDigest": "2bef566ed8c07edf139f",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -17058,7 +17089,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Fleet no. 32, plate XXI A and translation via the Archive stream after a download error. No lineage or date on the iron pillar. Balasubramaniam gives the identification and the phosphate mechanism. Compared in-185. Wilson’s public domain view shows the railing. The column is distinct from the complex.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -17135,30 +17168,55 @@
     }
   },
   "James_Webb_Space_Telescope": {
-    "reviewedOn": "2026-12-27",
-    "digest": "328dd7160e9093a749e2",
-    "cardDigest": null,
+    "reviewedOn": "2027-01-02",
+    "digest": "18c5b9e72efb57b4a930",
+    "cardDigest": "ab34bcc750d2ede1d479",
     "status": "complete",
-    "action": "improved",
-    "description": "improved",
-    "facts": "improved",
-    "citations": "improved",
+    "action": "unchanged",
+    "description": "ok",
+    "facts": "ok",
+    "citations": "ok",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "unchanged",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "improved",
+    "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "na",
+    "cards": "ok",
     "related": "ok",
-    "notes": "NASA gives both dates in the mission overview. Gardner et al. describe launch, thermal shielding and the halo orbit. ESA independently gives 25 December, the diameter and the L2 trajectory. NASA’s specifications support the segments and coating. Verified the public-domain NASA model, deployed mirror and shield. No terrestrial window. Checked the heading, citations and reader on desktop and phone.",
+    "notes": "Compared astro-888 with the existing heading and definition. NASA gives the launch on 25 December 2021 and arrival at L2 on 24 January 2022. Gardner et al. confirm the 18 gold-coated beryllium segments and five sunshield layers. ESA also gives the launch, orbit and shield. The object tag identifies the telescope and the technology tag groups its card with other instruments. Checked both dates, the NASA model, the eight citation markers and the new card pairing in the reader, including phone and desktop layouts.",
     "issues": [],
     "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "328dd7160e9093a749e2",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "NASA gives both dates in the mission overview. Gardner et al. describe launch, thermal shielding and the halo orbit. ESA independently gives 25 December, the diameter and the L2 trajectory. NASA’s specifications support the segments and coating. Verified the public-domain NASA model, deployed mirror and shield. No terrestrial window. Checked the heading, citations and reader on desktop and phone.",
+        "issues": []
+      },
       {
         "reviewedOn": "2026-12-26",
         "digest": "bf264542297e56ef3a22",
@@ -18379,8 +18437,8 @@
   },
   "Lion_Capital_of_Ashoka": {
     "reviewedOn": "2026-12-26",
-    "digest": "e487167a54952f88b092",
-    "cardDigest": "95de8a7daab5dab79165",
+    "digest": "e43758a772e93d17edb2",
+    "cardDigest": "525b40a08c5cae7ca0d3",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -18400,7 +18458,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Sahni describes the four reliefs and the running horse. Hultzsch treats the pillar inscription separately. Checked in-133 and Ashoka Chakra. Chrisi1964’s detail shows the capital, not a basis for a Sarnath window.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -19707,8 +19767,8 @@
   },
   "Mōko_Shūrai_Ekotoba": {
     "reviewedOn": "2026-12-26",
-    "digest": "3ac0e68a1aff01927f5f",
-    "cardDigest": "85d56144e7b0b39e9ac4",
+    "digest": "f394af61c0ba5e000862",
+    "cardDigest": "6eef788da67140da7707",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19733,7 +19793,7 @@
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work"
+        "popup check"
       ]
     }
   },
@@ -21009,8 +21069,8 @@
   },
   "Pillars_of_Ashoka": {
     "reviewedOn": "2026-12-26",
-    "digest": "598c04f8c2839774b3df",
-    "cardDigest": "cc8274e79ea8af6d5a8b",
+    "digest": "9013fba843c842984b8d",
+    "cardDigest": "3a27daea4a51bd064ca6",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -21030,7 +21090,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Compared Smith’s account of the moved columns with Dhammika’s Lumbini text and in-132. Dated the series, distinct from its relocations. The Vaishali capital has a single lion. No representative pin for widely separated objects.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -21822,9 +21884,9 @@
   },
   "Red_seal_ships": {
     "reviewedOn": "2026-12-26",
-    "digest": "3754d8181ea27422ada3",
-    "cardDigest": "782f0c132152c2cf0dc9",
-    "status": "complete",
+    "digest": "f38bda929767fe6eec52",
+    "cardDigest": "ce747c634bf1a860a963",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21843,7 +21905,16 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Boxer’s scan gave no usable passage and Oka failed. Compared Murdoch’s nine permits with Shimada and the Tourism Agency on jp-342’s traders. Removed the unlabelled citation. The image is a scale model, not an original hull.",
-    "issues": []
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
+    "reassessment": {
+      "opened": "2027-01-01",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Resin": {
     "reviewedOn": "2026-12-26",
@@ -25238,8 +25309,8 @@
   },
   "Tōsei_gusoku": {
     "reviewedOn": "2026-12-26",
-    "digest": "d64ce7731535f9462386",
-    "cardDigest": "c10f1d846c35936fea73",
+    "digest": "0663c44f0d7a574d5efa",
+    "cardDigest": "811ba22ce47b083fd0cc",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -25259,13 +25330,14 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked the Tokugawa catalogue and Adams against jp-335. Labelled the later museum suit by century and avoided claiming complete protection against gunfire. The exact article is still absent.",
-    "issues": [],
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -26000,10 +26072,10 @@
     ]
   },
   "Animal_style": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7357ba6454901b1253aa",
-    "cardDigest": "06755c87884853eab5f1",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "d3dee72146a2453a6df7",
+    "cardDigest": "f621b1ee308bf1371682",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26021,15 +26093,16 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Reviewed this unflagged entry against both Tunnug studies and ru-006. Extended the date to include the earliest excavated material. The illustrated Kuban stag comes from a different mound. Excluded domestic cats from the wild animal motif.",
+    "notes": "Reviewed this unflagged entry against both Tunnug studies and ru-006. Extended the date to include the earliest excavated material. The illustrated Kuban stag comes from a different mound. Excluded domestic cats from the wild animal motif. Rechecked with the audit of ru-006. Added Ivantchik’s Iranica article as the third work, for the three groups of animals.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7357ba6454901b1253aa",
+        "cardDigest": "06755c87884853eab5f1",
+        "status": "research"
+      }
+    ]
   },
   "Antoninianus": {
     "reviewedOn": "2026-12-26",
@@ -26787,8 +26860,8 @@
   },
   "Yari": {
     "reviewedOn": "2026-12-26",
-    "digest": "2e3164ecb8d22a91432e",
-    "cardDigest": "6c7287f6291c53dd5a2d",
+    "digest": "066a3988ae4f346d2f7a",
+    "cardDigest": "75249e675e019375c150",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -26808,13 +26881,14 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Read the Japanese distinction between tang and socket alongside the translated Minamata muster and jp-319. Replaced an unavailable collection page and selected a photograph showing blade variants.",
-    "issues": [],
+    "issues": [
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -26877,8 +26951,8 @@
   },
   "Yongle_Tongbao": {
     "reviewedOn": "2026-12-26",
-    "digest": "d62d691b06984912891d",
-    "cardDigest": "7e73cfe381cd2492649e",
+    "digest": "7551c159c6ca4c8964b0",
+    "cardDigest": "ab0b2e5f1376133720b8",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -26903,8 +26977,7 @@
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -27793,8 +27866,8 @@
   },
   "Cylinder_seal": {
     "reviewedOn": "2026-12-26",
-    "digest": "1a01a8e876f257594328",
-    "cardDigest": "ad56922134e78d8975dc",
+    "digest": "ce623e66d51d5fc30868",
+    "cardDigest": "c04194130d9f7fa7967a",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -27813,7 +27886,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Matthews gives the regional start and closures. Gorelick and Gwinnett describe contracts, the bore and the survival of stamps. Compared wh-176 and the Egyptian adoption on eg-078. Nippur’s modern impression shows the offering scene.",
+    "notes": "Matthews gives the regional start and closures. Gorelick and Gwinnett describe contracts, the bore and the survival of stamps. Compared wh-176 and the Egyptian adoption on eg-078. Nippur’s modern impression shows the offering scene. Pairing checked 31 December 2026. The span on me-172 agrees with this heading; the card also reports one earlier estimate of 3700 BCE.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
@@ -28798,7 +28871,7 @@
   "Jupiter_(planet)": {
     "reviewedOn": "2026-12-26",
     "digest": "823feac89a597b04e5f7",
-    "cardDigest": "b009ce3a810e34c32d43",
+    "cardDigest": "82506c507c6ba1d3cd0a",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -28817,7 +28890,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble.",
+    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble. After the 31 December merge, checked the added references on the Greek counterpart row of rm-904. They still identify Zeus, and astro-143 is unchanged.",
     "issues": []
   },
   "Kamares_ware": {
@@ -29812,8 +29885,8 @@
   },
   "Obsidian": {
     "reviewedOn": "2026-12-26",
-    "digest": "a7fb7a3bf317300b60dd",
-    "cardDigest": "c517784ee56d0e0d3ffa",
+    "digest": "5cef1c32419a1830782e",
+    "cardDigest": "5adc96add9d141322e36",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -29832,7 +29905,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Yellowstone’s quarry account with Hopewell’s sourcing and distance. Selected the Hoshikuso glass in jp-015 over a distant dome and distinguished the Japanese illustration from the American examples.",
+    "notes": "Compared Yellowstone’s quarry account with Hopewell’s sourcing and distance. Selected the Hoshikuso glass in jp-015 over a distant dome and distinguished the Japanese illustration from the American examples. Pairing checked 31 December 2026. The Anatolian sources and dates on me-126 are regional examples, so the material keeps its undated heading.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
@@ -31554,8 +31627,8 @@
     }
   },
   "Trinity_(Andrei_Rublev)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2fa601235d144e9e2379",
+    "reviewedOn": "2026-12-31",
+    "digest": "b070ceb6c7dc7c0649a7",
     "cardDigest": null,
     "status": "research",
     "action": "improved",
@@ -31575,14 +31648,13 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Smirnova’s proposed dating and the photographed icon against the Genesis episode. Distinguished the work from the doctrine. Replaced catalogue-only and refused pages and moved authorship into the image credit. Confirmed exact article on retry.",
+    "notes": "Checked Smirnova’s proposed dating and the photographed icon against the Genesis episode. Distinguished the work from the doctrine. Replaced catalogue-only and refused pages and moved authorship into the image credit. Confirmed exact article on retry. Rewritten with ru-157 on 31 Dec 2026, with a date and three or more works; the popup has not been looked at since.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup after the rewrite"
       ]
     }
   },
@@ -43242,9 +43314,9 @@
   "Anatolia": {
     "reviewedOn": "2026-12-26",
     "status": "complete",
-    "notes": "Britannica supplies the alternative name and boundaries. Feldman and colleagues give the central Anatolian estimate of 80–90% continuity. Carter and colleagues distinguish the small amount of East Göllü Dağ glass at Keros from the dominant island supply. Replaced the inaccessible USGS page. The regional focus at 33.832 E, 39.336 N is inland between the three seas. Kept the article and Asia Minor alias. Identified Shepherd’s 1923 public domain map in the credit and supplied descriptive alt text. The caption dates its Roman subject separately from prehistory. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
-    "digest": "5b0bff0072bd10fc8b93",
-    "cardDigest": null,
+    "notes": "Britannica supplies the alternative name and boundaries. Feldman and colleagues give the central Anatolian estimate of 80–90% continuity. Carter and colleagues distinguish the small amount of East Göllü Dağ glass at Keros from the dominant island supply. Replaced the inaccessible USGS page. The regional focus at 33.832 E, 39.336 N is inland between the three seas. Kept the article and Asia Minor alias. Identified Shepherd’s 1923 public domain map in the credit and supplied descriptive alt text. The caption dates its Roman subject separately from prehistory. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre. Pairing checked 31 December 2026. The headwaters and trading settlement at Kanesh on me-043 fit the peninsula described here. The dates belong to Assyrian trade, so the region keeps its undated heading.",
+    "digest": "3d30aef616b642f5ae14",
+    "cardDigest": "fa91068d7547c526eb16",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -43260,7 +43332,7 @@
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "na",
+    "cards": "ok",
     "related": "ok"
   },
   "Archaic_temple": {
@@ -43470,12 +43542,12 @@
   "Bhimbetka_rock_shelters": {
     "reviewedOn": "2026-12-26",
     "status": "blocked",
-    "notes": "UNESCO lists five groups. Misra explains superposition. Dubey-Pathak figs. 7 and 15 distinguish the white bird in IIIC-29 and red dancers. Compared Bernard Gagnon’s CC BY-SA 3.0 view of shelter 8, distinct from Zoo Rock. The ASI route only loaded a shell. Q331603 (77°36′50″ E, 22°56′20″ N) falls in the larger core on WHC 103330 and agrees at site scale with the two card foci. The buffer table contains an inconsistent east latitude. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+    "notes": "UNESCO lists five groups. Misra explains superposition. Dubey-Pathak figs. 7 and 15 distinguish the white bird in IIIC-29 and red dancers. Compared Bernard Gagnon’s CC BY-SA 3.0 view of shelter 8, distinct from Zoo Rock. The ASI route only loaded a shell. Q331603 (77°36′50″ E, 22°56′20″ N) falls in the larger core on WHC 103330 and agrees at site scale with the two card foci. The buffer table contains an inconsistent east latitude. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre. On 2 January 2027 the new geography card gin-932 was checked against the entry, wh-110 and in-003. The map card distinguishes evidence of occupation from the uncertain age of the first paintings. The existing dating question remains open.",
     "issues": [
       "Resolve the first paintings range shared across wh-110 and in-003. The Raisen page gives over 30,000 years while UNESCO uses a tentative Mesolithic start. Keep occupation and painting dates distinct."
     ],
-    "digest": "26ee114a7a21f6d62977",
-    "cardDigest": "b2d2d92e98a33409bec5",
+    "digest": "56ed448b532aeaf4cdbd",
+    "cardDigest": "aa70e92a7ee5a6c7360e",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -44693,9 +44765,9 @@
   "Fertile_Crescent": {
     "reviewedOn": "2026-12-27",
     "status": "complete",
-    "notes": "Unflagged. Read the 1914 Outlines pp. 56–57 and 1916 Ancient Times pp. 100–101. These are related texts. Larson et al. on cultivation before domestication, Civáň et al. on emmer and Lazaridis et al. on distinct Levantine and Zagros ancestry supply independent evidence. Checked cereal domestication, Levant, Zagros and wh-115. The region label at 40 E, 36 N lies inside the northern arc on the card. The undated regional frame avoids assigning the whole area to one state. Commons identifies the National Library of Israel scan as the 1486 Reger reproduction after Ptolemy, public domain. The image covers the western arm. Updated the caption and credit on both surfaces. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. Checked the undated view, relief and recentring, plus desktop zoom.",
-    "digest": "8d783af91c97a51c566d",
-    "cardDigest": "2c86e9efefbc00f45512",
+    "notes": "Unflagged. Read the 1914 Outlines pp. 56–57 and 1916 Ancient Times pp. 100–101. These are related texts. Larson et al. on cultivation before domestication, Civáň et al. on emmer and Lazaridis et al. on distinct Levantine and Zagros ancestry supply independent evidence. Checked cereal domestication, Levant, Zagros and wh-115. The region label at 40 E, 36 N lies inside the northern arc on the card. The undated regional frame avoids assigning the whole area to one state. Commons identifies the National Library of Israel scan as the 1486 Reger reproduction after Ptolemy, public domain. The image covers the western arm. Updated the caption and credit on both surfaces. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. Checked the undated view, relief and recentring, plus desktop zoom. Pairing checked 31 December 2026. The arc described on me-014 agrees with the existing definition. Its date refers to herding at Ganj Dareh, separate from the history of the regional name.",
+    "digest": "f44b801aad1f8c41cf53",
+    "cardDigest": "98ffe352c3fb6b850183",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -44963,9 +45035,9 @@
     }
   },
   "Gnyozdovo": {
-    "reviewedOn": "2026-12-27",
+    "reviewedOn": "2026-12-31",
     "digest": "46a1edffd4aed9187331",
-    "cardDigest": "abb22e8794f3d5f89207",
+    "cardDigest": "7460bfcc9274699b5294",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -44984,7 +45056,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Novikov 2020 pp. 82–83 fig. 1 and the 2021 survey atlas (ISBN 978-5-6044142-8-6, figs. 3, 55–56, 58, pp. 100–101) locate the right-bank survey. Read the metre ticks on fig. 58, choosing an interior point of the eastern field at E427600 N6070950 in UTM 36N. Transforming to WGS84 gives 31.874305 E, 54.780525 N. Checked the track, tree line and railway against Esri imagery at z16. This represents surveyed ground, with no claim to a specific mound. Corrected ru-033 and used the same citedWindows point. Checked both markers at both sizes. Both Wikipedia links now open Gnezdovo. Murasheva et al. pp. 70, 80–82 date early settlement by wiggle matching, separately from the principal cemetery phase. Shchavelev p. 48 treats farmsteads as possible. Checked Kirillova and Spasskaya figs. 7–9, Dobrova on bead assemblages and the retained Лапоть CC0 museum sword and spearhead. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls.",
+    "notes": "Novikov 2020 pp. 82–83 fig. 1 and the 2021 survey atlas (ISBN 978-5-6044142-8-6, figs. 3, 55–56, 58, pp. 100–101) locate the right-bank survey. Read the metre ticks on fig. 58, choosing an interior point of the eastern field at E427600 N6070950 in UTM 36N. Transforming to WGS84 gives 31.874305 E, 54.780525 N. Checked the track, tree line and railway against Esri imagery at z16. This represents surveyed ground, with no claim to a specific mound. Corrected ru-033 and used the same citedWindows point. Checked both markers at both sizes. Both Wikipedia links now open Gnezdovo. Murasheva et al. pp. 70, 80–82 date early settlement by wiggle matching, separately from the principal cemetery phase. Shchavelev p. 48 treats farmsteads as possible. Checked Kirillova and Spasskaya figs. 7–9, Dobrova on bead assemblages and the retained Лапоть CC0 museum sword and spearhead. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls. Rechecked against the rewritten ru-033, which now also gives Murasheva’s 8th century radiocarbon dates.",
     "issues": [],
     "history": [
       {
@@ -45013,6 +45085,12 @@
         "issues": [
           "Reconcile ru-033’s right bank, definite ninth-century farmstead and 31.8389, 54.7861 with the two-bank survey. Shchavelev p. 48 treats the farmstead as a possibility. Register the central settlement on fig. 1 before restoring a point."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "46a1edffd4aed9187331",
+        "cardDigest": "abb22e8794f3d5f89207",
+        "status": "complete"
       }
     ]
   },
@@ -45156,8 +45234,8 @@
   },
   "Göbekli_Tepe": {
     "reviewedOn": "2026-12-27",
-    "digest": "acc990f6ad4019e2f83b",
-    "cardDigest": "5bccaf99a02dd56bb6da",
+    "digest": "e134d6ca09289aa097cb",
+    "cardDigest": "50ab643362ec644d92e9",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -45176,7 +45254,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read Knitter et al. on the limestone setting and occupation into the early Middle Pre-Pottery Neolithic B around 8000 BCE. The new date labels UNESCO’s 9600–8200 BCE building interval specifically. The wider use span on wh-123 can stand. DAI reports domestic activities and possible permanent residence alongside ritual. Checked the unaccented alias and Vulture Stone. Inspected Teomancimit’s CC BY-SA 3.0 excavation view and described the visible walkways and walls. The rounded point converts to UTM 37 N 493169 E, 4119614 N inside the yellow property on the 2017 nomination topography map (https://whc.unesco.org/document/168770). Esri 16/25457/39853 shows the adjacent excavation canopies. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
+    "notes": "Read Knitter et al. on the limestone setting and occupation into the early Middle Pre-Pottery Neolithic B around 8000 BCE. The new date labels UNESCO’s 9600–8200 BCE building interval specifically. The wider use span on wh-123 can stand. DAI reports domestic activities and possible permanent residence alongside ritual. Checked the unaccented alias and Vulture Stone. Inspected Teomancimit’s CC BY-SA 3.0 excavation view and described the visible walkways and walls. The rounded point converts to UTM 37 N 493169 E, 4119614 N inside the yellow property on the 2017 nomination topography map (https://whc.unesco.org/document/168770). Esri 16/25457/39853 shows the adjacent excavation canopies. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom. Pairing checked 31 December 2026. The heading dates the monumental buildings (c. 9600–8200 BCE), while me-115 dates use of the site to about 8000 BCE.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
@@ -46135,8 +46213,8 @@
   },
   "Kumhrar": {
     "reviewedOn": "2026-12-27",
-    "digest": "a8341f5c7079c68b8b2b",
-    "cardDigest": "7dadd9c75a8fb39ea0bd",
+    "digest": "e954f1096cc2884a0b2b",
+    "cardDigest": "2807b63cf0d7ed33fdd0",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -46156,7 +46234,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked Spooner’s ASI report and the rows of monolithic columns against Singh’s account of the modern reconstruction and the 2004–05 protective covering. Distinguished the initial five traced rows from the 80-pillar reconstruction. Retained the Maurya association on in-144 without asserting that this was a palace or Buddhist council hall. The variant Kumrahar matches the card. Esri 17/55889/96550 places the point in the park. Inspected Mowglee’s CC BY-SA 4.0 photograph of Arogya Vihar from in-144 and explicitly distinguished its brick rooms from the pillared hall. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-101 to in-200 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
@@ -48643,9 +48723,9 @@
     }
   },
   "Sarkel": {
-    "reviewedOn": "2026-12-27",
-    "digest": "59afca36b1cca33fc99a",
-    "cardDigest": "6b5b4781807e0fe847fa",
+    "reviewedOn": "2026-12-31",
+    "digest": "96a7b6abc5544a070b1a",
+    "cardDigest": null,
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -48662,11 +48742,19 @@
     "date": "improved",
     "tags": "ok",
     "aliases": "improved",
-    "cards": "blocked",
+    "cards": "na",
     "related": "ok",
-    "notes": "Read Bekker ch. 42 including the sixty days from the Danube and Leger’s Biélaviéja under 965. Howard-Johnston suggests 832 for a request. Shapira qualifies the chronicle and records inundation. Checked the article. Removed the underwater fallback. Rejected Sarkbric.jpg, a CC0 claim on a scan attributed to a 1971 book, and Sarkel.jpg, a 1930s aerial photograph sourced to a 1956 publication. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Confirmed the map stays hidden.",
+    "notes": "Read Bekker ch. 42 including the sixty days from the Danube and Leger’s Biélaviéja under 965. Howard-Johnston suggests 832 for a request. Shapira qualifies the chronicle and records inundation. Checked the article. Removed the underwater fallback. Rejected Sarkbric.jpg, a CC0 claim on a scan attributed to a 1971 book, and Sarkel.jpg, a 1930s aerial photograph sourced to a 1956 publication. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Confirmed the map stays hidden. ru-049 now asks about the fall of Khazaria and is no longer paired with this entry.",
     "issues": [
       "Locate ru-049 on a pre-reservoir plan and qualify the chronicle identification and embassy date. Establish first publication and photographer for the aerial image before relying on the Russian and US public domain claims."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "59afca36b1cca33fc99a",
+        "cardDigest": "6b5b4781807e0fe847fa",
+        "status": "blocked"
+      }
     ]
   },
   "Sarmizegetusa_Regia": {
@@ -48977,9 +49065,9 @@
     ]
   },
   "Staraya_Ladoga": {
-    "reviewedOn": "2026-12-27",
-    "digest": "a514f1b799fc28f38d82",
-    "cardDigest": "e17242b14096a770d28b",
+    "reviewedOn": "2026-12-31",
+    "digest": "88ebcef22753dfb80500",
+    "cardDigest": "b4545be01562fec73a5e",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -48998,8 +49086,16 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked Musin and Stanisławski on river travel and fig. 11’s long houses. After 880, the 920s and 930s and later structures in the 940s support ru-032. Read Shchavelev on Bandadrápa, Aldeigja and Aldeigjuborg and Leger’s invitation passage, preserving the restriction to one account. Checked the settlement article and lower Volkhov marker. The Library of Congress colour composite prok.00894 shows the later fortress, not the trading houses. Checked Sergei Prokudin-Gorsky, colour composite by Blaise Agüera y Arcas for the Library of Congress, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
-    "issues": []
+    "notes": "Checked Musin and Stanisławski on river travel and fig. 11’s long houses. After 880, the 920s and 930s and later structures in the 940s support ru-032. Read Shchavelev on Bandadrápa, Aldeigja and Aldeigjuborg and Leger’s invitation passage, preserving the restriction to one account. Checked the settlement article and lower Volkhov marker. The Library of Congress colour composite prok.00894 shows the later fortress, not the trading houses. Checked Sergei Prokudin-Gorsky, colour composite by Blaise Agüera y Arcas for the Library of Congress, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view. Rechecked with the audit of ru-032. Added Kirpichnikov 2004, whose tree rings put settlement by 753 CE, and changed the date from a 9th century start that the card contradicted.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "a514f1b799fc28f38d82",
+        "cardDigest": "e17242b14096a770d28b",
+        "status": "complete"
+      }
+    ]
   },
   "Sulawesi": {
     "reviewedOn": "2026-12-27",
@@ -49144,8 +49240,8 @@
   },
   "Takashima_Kōzaki_Site": {
     "reviewedOn": "2026-12-27",
-    "digest": "f45945fa4ee7001c50fd",
-    "cardDigest": "41e7a76597896a99ec47",
+    "digest": "94632e845c12b0959d5d",
+    "cardDigest": "237008607fb10b2b9af2",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -49172,7 +49268,7 @@
       "opened": "2026-12-27",
       "previousStatus": "blocked",
       "needs": [
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -49204,7 +49300,7 @@
   "Tanegashima": {
     "reviewedOn": "2026-12-27",
     "digest": "b09a96d86d147de2ba37",
-    "cardDigest": "4963c4149e466d63c53a",
+    "cardDigest": "a1098168465fb471934f",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -49225,8 +49321,16 @@
     "related": "ok",
     "notes": "Checked Morisaki for both distances, Iizuka for thin sections, activation analysis and distinct clay sources and JAXA for the launch site. Verified NASA frame and island position. The JTA Gun Manufacturing Around Japan account separates the island and the weapons copied there in the 1540s. Verified both articles and redirected jp-348 to Tanegashima (gun). Checked NASA Johnson Space Center, ISS048-E-67417, public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
     "issues": [
-      "Resolve the case-insensitive alias collision with Tanegashima_(gun) across linked decks. Check the Shimabara 1584 label and its source when reviewing the weapon card."
-    ]
+      "Resolve the case-insensitive alias collision with Tanegashima_(gun) across linked decks. Check the Shimabara 1584 label and its source when reviewing the weapon card.",
+      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+    ],
+    "reassessment": {
+      "opened": "2027-01-01",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Tell_el-Farkha": {
     "reviewedOn": "2026-12-27",

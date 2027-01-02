@@ -367,6 +367,13 @@ jobs:
       - name: check-questions
         if: ${{ !cancelled() }}
         run: node .claude/check-questions.js
+      # the rules of the card questions, over every date question written by hand (2027-01-02, docs/date-questions.md)
+      - name: date-questions
+        if: ${{ !cancelled() }}
+        run: node .claude/date-questions.js audit
+      - name: fact-questions (the same rules over the questions about everything but the dates)
+        if: ${{ !cancelled() }}
+        run: node .claude/fact-questions.js audit
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js
@@ -635,6 +642,11 @@ jobs:
       # commit -- a data file put on the eager list, a translation table re-added. Raise it
       # DELIBERATELY, in the commit that spends it, and say in the message what was bought.
       #
+      # 5600 -> 5700 (31 Dec 2026). Main at fccc19deb measured 5621 KB.
+      # The first 100 Mesopotamia cards bring it to 5645 KB. The card data adds
+      # 15 KB, date clues and glossary rules 7 KB, and glossary metadata 2 KB.
+      # The same seven files load at startup. Backgrounds and sources stay lazy.
+      #
       # RAISES SO FAR, so the next session can see what the path is actually spent on rather
       # than re-deriving it. 3400 -> 5200 -> 3400 (Oct 2026). The step was simply RED for nine
       # days: PR #352 (gr-801–810) took the path from 3,333 KB to 3,494 KB on 24 September and
@@ -680,7 +692,7 @@ jobs:
       - name: eager path size
         if: ${{ !cancelled() }}
         env:
-          EAGER_GZ_MAX_KB: "5600"
+          EAGER_GZ_MAX_KB: "5700"
         run: |
           node .claude/check-sizes.js | tee /tmp/sizes.txt
           gz=$(node .claude/check-sizes.js --json | node -e '

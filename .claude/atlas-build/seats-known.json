@@ -250,6 +250,18 @@
     "why": "the raw row leaves it 312.5 km outside"
    }
   ],
+  "pol:late_pallava|Kanchipuram|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      300,
+      300
+     ]
+    ],
+    "why": "the raw row leaves it 75.8 km outside"
+   }
+  ],
   "pol:liao_dynasty|Kaesong|card": [
    {
     "cause": "source",
@@ -305,18 +317,6 @@
      ]
     ],
     "why": "the raw row leaves it 348.7 km outside"
-   }
-  ],
-  "pol:moghulistan|Saray-Jük|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1399,
-      1399
-     ]
-    ],
-    "why": "the raw row leaves it 1476.1 km outside"
    }
   ],
   "pol:mughal|Agra|capital": [
@@ -683,8 +683,20 @@
     "cause": "source",
     "years": [
      [
-      1200,
-      1200
+      1157,
+      1157
+     ],
+     [
+      1176,
+      1176
+     ],
+     [
+      1212,
+      1212
+     ],
+     [
+      1238,
+      1238
      ]
     ],
     "why": "the raw row leaves it 10.3 km outside"

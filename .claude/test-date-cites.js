@@ -27,8 +27,8 @@ const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
 const a = src.indexOf("const DATE_CITE_STOP = ");
 const e = src.indexOf("/* ---------- END DATE LINE CITATIONS ---------- */");
 if (a < 0 || e < 0) { console.error("could not find the DATE LINE CITATIONS block in app.js"); process.exit(1); }
-const { dateLineCites, derivativeCitesHTML } = new Function("cardSources",
-  src.slice(a, e) + "\nreturn { dateLineCites, derivativeCitesHTML };")((c) => (c && c.sources) || []);
+const { dateLineCites, dateLineRowCites, derivativeCitesHTML } = new Function("cardSources",
+  src.slice(a, e) + "\nreturn { dateLineCites, dateLineRowCites, derivativeCitesHTML };")((c) => (c && c.sources) || []);
 
 let pass = 0, fail = 0;
 function ok(cond, what, detail) {
@@ -49,7 +49,10 @@ let rows = 0, bad = 0;
 const how = {}, uncited = [];
 dated.forEach((c) => {
   const n = (c.sources || []).length;
-  dateLineCites(c.answerDate, c.abstract, c.sources).forEach((r) => {
+  // Count the citations the reader sees, including an editor’s explicit
+  // dateCites. Check the stored indexes too, before the renderer filters them.
+  if (c.dateCites?.some(row => row?.some(x => !Number.isInteger(x) || x < 1 || x > n))) bad++;
+  dateLineRowCites(c, c.answerDate).forEach((r) => {
     rows++;
     how[r.how || "uncited"] = (how[r.how || "uncited"] || 0) + 1;
     if (r.nums.some((x) => !(x >= 1 && x <= n))) bad++;

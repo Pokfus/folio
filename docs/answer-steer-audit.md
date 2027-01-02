@@ -20,7 +20,7 @@ rewrite — new questions and background on the new term, `add-card.js --replace
 | id | plan line | current answer | famous term | caused by |
 |---|---|---|---|---|
 | ru-119 | What the Mongol conquest did to Rus' | tamga | yam | eg-133 (Egypt's Nubian Yam) — **rewritten 2026-11-26** |
-| ru-289 | The founding of Saint Petersburg | Peter and Paul Fortress | Saint Petersburg | gru-004 — ⚠ ru-782 now answers it — **skipped 2026-11-26** (twin) |
+| ru-289 | The founding of Saint Petersburg | Peter and Paul Fortress | Saint Petersburg | gru-004 — ⚠ ru-782 answers *Saint Petersburg* — skipped 2026-11-26 (twin), **rewritten 2026-12-31** as *founding of Saint Petersburg* |
 | ru-345 | Enlightened absolutism in Russia | Free Economic Society | enlightened absolutism | wh-752 — **rewritten 2026-11-26** |
 | ru-409 | Russia at the Congress of Vienna | Polish–Saxon crisis | Congress of Vienna | wh-766 — **rewritten 2026-11-26** |
 | ru-433 | Russia and the revolutions of 1848 | Convention of Balta Liman | Revolutions of 1848 | wh-773 — **rewritten 2026-11-26** |
@@ -39,7 +39,8 @@ rewrite — new questions and background on the new term, `add-card.js --replace
 **Done 2026-11-26**: fifteen of the sixteen rows were rewritten to the famous term, written from the Russian or Soviet
 side (`add-card.js --replace`; the old answer stays a sentence of twelve of the backgrounds). **`ru-289` was skipped**: its
 famous term, *Saint Petersburg*, is already `ru-782`'s answer, and the founding is not a different thing that shares
-the name, so it keeps the Peter and Paul Fortress. `ru-663` answers *Battle of Smolensk* beside `ru-399`'s *1812 Battle
+the name, so it kept the Peter and Paul Fortress until 2026-12-31, when the audit of `ru-201`–`300` gave it the plan line's own
+words, *founding of Saint Petersburg*: an event of 1703, and not a twin of the city. `ru-663` answers *Battle of Smolensk* beside `ru-399`'s *1812 Battle
 of Smolensk* (different battles, different answers). Four glossary terms were new: `Yam_(route)`, `Red_Guards_(Russia)`
 and `White_Terror_(Russia)` (the bare names belong to Egypt's Yam, China's Red Guards and Taiwan's White Terror, so
 none takes the bare alias), and `First_five-year_plan_(Soviet_Union)` (`First_five-year_plan` is a disambiguation
@@ -314,11 +315,11 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 | ru-660 | The Soviet annexation of the Baltic states | State continuity of the Baltic states | Soviet occupation of the Baltic states (ww2-161) | steer reasons were in `notes`, not kept |
 | ru-679 | Lend-Lease to the Soviet Union | ALSIB | Lend-Lease (ww2-204, us-827) | same |
 | ru-682 | The Warsaw Uprising and the Red Army | Battle of Radzymin | Warsaw Uprising (ww2-351) | same |
-| ru-347 | Catherine and the philosophes | Denis Diderot | Voltaire (wh-749) | a group line |
+| ru-347 | Catherine and the philosophes | Denis Diderot | Voltaire (wh-749) | a group line; **settled 2026-12-31**: the card now answers *philosophes* |
 | ru-424 | Censorship under Nicholas I | cast-iron statute | censorship (rm-117) | the statute is a real term |
-| ru-399 | Battle of Smolensk, 1812 | 1812 Battle of Smolensk | Battle of Smolensk (ww2-272) | a qualifier only |
+| ru-399 | Battle of Smolensk, 1812 | 1812 Battle of Smolensk | Battle of Smolensk (ww2-272) | a qualifier only; kept 2026-12-31, because `ru-663` answers *Battle of Smolensk* |
 | ru-042 | The seizure of Kyiv | Askold and Dir | Kyiv (glossary, gw-541) | an event line |
-| ru-062 | Hilarion of Kyiv | Sermon on Law and Grace | Hilarion | glossary-only cause |
+| ru-062 | Hilarion of Kyiv | Sermon on Law and Grace | Hilarion | glossary-only cause; **settled Dec 2026**: the card now answers *Hilarion of Kyiv* |
 | gr-524 | The Corcyra affair | Epidamnus | Corcyra (glossary only) | |
 | gr-570 | The fleet at Samos | Athenian fleet at Samos | Samos (glossary only) | near-equivalent |
 | rm-454 | The death of Nero | Hostis | death of Nero / Nero | ⚠ twins rm-439 if that becomes *Nero* |

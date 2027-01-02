@@ -846,6 +846,10 @@
       for (const k of Object.keys(levels)) delete levels[k];
       for (const k of Object.keys(water)) delete water[k];
       tiles.clear(); waterTiles.clear(); relief.clear(); detail.clear(); fine.clear(); landChanges.clear();
+      /* the past's meshes and its style and arc tables died with the context too (2027-01-02): kept, they were bound and refilled as objects of the dead
+         context, and a past year drew no border at all — Find it's area round on a phone whose browser had dropped the context */
+      for (const S of [hist, adm1]) { S.meshes.clear(); S.styleTex = S.arcTex = null; }
+      hist.sTex = hist.aTex = null; adm1.refTex = null;
       stats.gpuBytes = 0; stats.gpuTextureBytes = 0;
       setup(); stats.restores++;
       if (onRestore) onRestore();

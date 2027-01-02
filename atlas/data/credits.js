@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-31T03:34:40.153Z",
+ "generated": "2027-01-01T23:05:16.660Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 698,
  "sources": [
@@ -193,12 +193,6 @@ window.ATLAS_CREDITS = {
      "sha256": "d01ae3a20d358cc5d54f69d9d725d390767d9c8759ac89ad6f90c58d106f3370",
      "shareAlike": false,
      "adaptations": [
-      {
-       "series": "roman_kingdom",
-       "date": "2026-10-18",
-       "what": "Roman Kingdom, 750–481 BCE: the five-vertex polygon's east edge is opened around Rome by a notch of 5.8 × 6.0 km (34.9 km², +4.1 %), so the city lies 3.0 km inside instead of 2.8 km outside; and where the corrected polygon overlaps Cliopatria's Etruscan row (750–551 BCE) the overlap is the Kingdom's.",
-       "doc": "docs/atlas-v2-border-audit.md §7"
-      },
       {
        "series": "rome",
        "date": "2026-12-06",
@@ -708,6 +702,48 @@ window.ATLAS_CREDITS = {
        "date": "2026-12-29",
        "what": "Keep only Cliopatria 4727.0 for the lordship of Rodrigo Díaz and Jimena before the evacuation.",
        "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "australia",
+       "date": "2026-12-31",
+       "what": "Australia from 1975. Omit the islands of Papua New Guinea and the component at the northern tip of New Zealand.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "france_fifth_republic",
+       "date": "2026-12-31",
+       "what": "France, 1963–2021. Omit Algeria, the Berlin and Rhine occupation areas, Djibouti and outlying Comoros components from the French state outline.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portugal_republic",
+       "date": "2026-12-31",
+       "what": "Portugal from 2000. Omit Macau after the 1999 handover.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "uk_modern",
+       "date": "2026-12-31",
+       "what": "United Kingdom, 1969–2021. Omit the separate Gulf protectorates, Oman and Berlin occupation sector from the UK state outline.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "united_states",
+       "date": "2026-12-31",
+       "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "roman_kingdom",
+       "date": "2027-01-01",
+       "what": "Roman Kingdom, 750–601 BCE: Cliopatria's pentagon is replaced by the ager Romanus antiquus, the belt five to six Roman miles round the city, as reconstructed by G. Colonna and mapped by F. Fulminante (188 km²); the Tiber and Aniene stretches follow OpenStreetMap.",
+       "doc": "docs/atlas-v2-border-audit.md §7"
+      },
+      {
+       "series": "roman_kingdom",
+       "date": "2027-01-01",
+       "what": "Roman Kingdom, 600–481 BCE: Cliopatria's pentagon is replaced by an approximate outline from the sea to the Alban Hills, following the Rio Galeria, the Aniene, the Alban lake's rim and the Solfarata stream, sized to Beloch's estimate of 822 km² for about 510 BCE. An estimate: no ancient border line survives.",
+       "doc": "docs/atlas-v2-border-audit.md §7"
       }
      ],
      "files": [
@@ -1488,6 +1524,10 @@ window.ATLAS_CREDITS = {
      "sha256": "be36d6209e443038d02e309f0447c6e7f2a62f5fe60c605ffe90d064952f2a60",
      "shareAlike": false,
      "files": [
+      {
+       "path": "atlas/data/area-outlines.js",
+       "count": 1
+      },
       {
        "path": "atlas/data/biomes/",
        "count": 1

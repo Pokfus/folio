@@ -52,6 +52,10 @@ const SHELL = [
   "./quotes.js",
   "./crossword.js",
   "./whatyear.js",
+  // Keep the first date or World War II review available offline.
+  "./derivative-clues.js",
+  "./date-clues/index.js",
+  "./fact-clues/index.js",
   "./changelog.js",
   "./mission.js",
   "./manifest.json",

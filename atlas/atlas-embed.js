@@ -274,7 +274,7 @@
     else if (o.rims) for (const g of groups) if (g.hl.line) drawRim(h, g, ctx, spec, dpr, o.rims, rot);
     const pr = project(rot, v.radius, v.cx, v.cy);
     h.last = { rot, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
-    const settled = E.landSettled() && ctl.tilesSettled() && ctl.waterSettled() && (!wantAdm1 || E.admin1Settled()) && (spec.year == null || (E.historyOK() && h.year === spec.year && (!spec.war || (h.frontDate == null ? null : h.frontDate) === (spec.front && spec.frontDate != null ? spec.frontDate : null))));
+    const settled = !R.lost && E.landSettled() && ctl.tilesSettled() && ctl.waterSettled() && (!wantAdm1 || E.admin1Settled()) && (spec.year == null || (E.historyOK() && h.year === spec.year && (!spec.war || (h.frontDate == null ? null : h.frontDate) === (spec.front && spec.frontDate != null ? spec.frontDate : null))));
     const bordersPending = !h.canvas2d && ((wantAdm1 && !E.admin1Settled()) || (spec.year != null && !(E.historyOK() && h.year === spec.year)));   // the borders this frame wants are still on their way (the history, its year, India's states): a window shows its loading bar
     const projectV = (X, Y, Z) => [v.cx + v.radius * (rot[0] * X + rot[1] * Y + rot[2] * Z), v.cy - v.radius * (rot[3] * X + rot[4] * Y + rot[5] * Z), rot[6] * X + rot[7] * Y + rot[8] * Z];   // a point on the sphere (a unit vector) → the window's CSS px and its depth
     return { settled, bordersPending, landMask: (water) => landMask(h, spec, water), project: pr, projectV, radius: v.radius, cx: v.cx, cy: v.cy, kmpp: v.kmpp, level: v.level };
