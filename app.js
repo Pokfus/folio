@@ -2827,6 +2827,7 @@
   /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
      Egypt card may open it for an Egyptian official's title. */
   const GLOSS_OFF_CARD_EG = {
+    "eg-044": ["Abusir", "Early_Dynastic_Period_(Mesopotamia)"], // Abusir el-Meleq and the Egyptian period.
     "eg-841": ["Hatshepsut"],   // Nebamun’s wife shares the pharaoh’s name
     "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
     "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
@@ -3111,6 +3112,8 @@
     "Tigris": ["Arabs"],
     "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-149": ["Equator"], // Saturn’s equator.
+    "astro-163": ["Burakumin"], // Eta here names a ring of Uranus.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-131": ["Vikings"], // The two Viking landers.
     "astro-210": ["Star"], // A shooting star is the light of a meteor.
