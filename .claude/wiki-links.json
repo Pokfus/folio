@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T04:16Z",
+ "generated": "2027-01-02T01:35Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12163,
-  "redirect-broader": 1169,
-  "redirect-variant": 659,
+  "ok": 12190,
+  "redirect-broader": 1170,
+  "redirect-variant": 667,
   "section-redirect": 327,
   "none": 1861,
-  "disambig-resolved": 119,
+  "disambig-resolved": 123,
   "disambiguation": 124,
   "list-page": 11,
   "undefined": 2,
@@ -130646,6 +130646,303 @@
    "answer": "Jamshedpur",
    "title": "Jamshedpur",
    "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-801": {
+   "answer": "Ganges",
+   "title": "Ganges",
+   "url": "https://en.wikipedia.org/wiki/Ganges",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-802": {
+   "answer": "Brahmaputra",
+   "title": "Brahmaputra River",
+   "url": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Brahmaputra"
+  },
+  "gin-803": {
+   "answer": "Indus",
+   "title": "Indus River",
+   "url": "https://en.wikipedia.org/wiki/Indus_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Indus"
+  },
+  "gin-804": {
+   "answer": "Yamuna",
+   "title": "Yamuna",
+   "url": "https://en.wikipedia.org/wiki/Yamuna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-805": {
+   "answer": "Bay of Bengal",
+   "title": "Bay of Bengal",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Bengal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-806": {
+   "answer": "Arabian Sea",
+   "title": "Arabian Sea",
+   "url": "https://en.wikipedia.org/wiki/Arabian_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-807": {
+   "answer": "Godavari",
+   "title": "Godavari River",
+   "url": "https://en.wikipedia.org/wiki/Godavari_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Godavari"
+  },
+  "gin-808": {
+   "answer": "Narmada",
+   "title": "Narmada River",
+   "url": "https://en.wikipedia.org/wiki/Narmada_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Narmada"
+  },
+  "gin-809": {
+   "answer": "Krishna River",
+   "title": "Krishna River",
+   "url": "https://en.wikipedia.org/wiki/Krishna_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-810": {
+   "answer": "Kaveri",
+   "title": "Kaveri",
+   "url": "https://en.wikipedia.org/wiki/Kaveri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-811": {
+   "answer": "Sundarbans",
+   "title": "Sundarbans",
+   "url": "https://en.wikipedia.org/wiki/Sundarbans",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-812": {
+   "answer": "Sutlej",
+   "title": "Sutlej",
+   "url": "https://en.wikipedia.org/wiki/Sutlej",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-813": {
+   "answer": "Mahanadi",
+   "title": "Mahanadi",
+   "url": "https://en.wikipedia.org/wiki/Mahanadi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-814": {
+   "answer": "Chambal",
+   "title": "Chambal River",
+   "url": "https://en.wikipedia.org/wiki/Chambal_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Chambal"
+  },
+  "gin-815": {
+   "answer": "Tapti",
+   "title": "Tapti River",
+   "url": "https://en.wikipedia.org/wiki/Tapti_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-816": {
+   "answer": "Dal Lake",
+   "title": "Dal Lake",
+   "url": "https://en.wikipedia.org/wiki/Dal_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-818": {
+   "answer": "Hooghly River",
+   "title": "Hooghly River",
+   "url": "https://en.wikipedia.org/wiki/Hooghly_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-819": {
+   "answer": "Palk Strait",
+   "title": "Palk Strait",
+   "url": "https://en.wikipedia.org/wiki/Palk_Strait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-822": {
+   "answer": "Chenab",
+   "title": "Chenab River",
+   "url": "https://en.wikipedia.org/wiki/Chenab_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Chenab"
+  },
+  "gin-823": {
+   "answer": "Beas",
+   "title": "Beas River",
+   "url": "https://en.wikipedia.org/wiki/Beas_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Beas"
+  },
+  "gin-824": {
+   "answer": "Ravi",
+   "title": "Ravi River",
+   "url": "https://en.wikipedia.org/wiki/Ravi_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Ravi"
+  },
+  "gin-825": {
+   "answer": "Kosi",
+   "title": "Kosi River",
+   "url": "https://en.wikipedia.org/wiki/Kosi_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Kosi"
+  },
+  "gin-817": {
+   "answer": "Chilika Lake",
+   "title": "Chilika Lake",
+   "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-820": {
+   "answer": "Gulf of Mannar",
+   "title": "Gulf of Mannar",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Mannar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-821": {
+   "answer": "Jhelum",
+   "title": "Jhelum River",
+   "url": "https://en.wikipedia.org/wiki/Jhelum_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-826": {
+   "answer": "Son River",
+   "title": "Sone River",
+   "url": "https://en.wikipedia.org/wiki/Sone_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-827": {
+   "answer": "Ghaghara",
+   "title": "Ghaghara",
+   "url": "https://en.wikipedia.org/wiki/Ghaghara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-828": {
+   "answer": "Gandak",
+   "title": "Gandaki River",
+   "url": "https://en.wikipedia.org/wiki/Gandaki_River",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gandak"
+  },
+  "gin-829": {
+   "answer": "Teesta",
+   "title": "Teesta River",
+   "url": "https://en.wikipedia.org/wiki/Teesta_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Teesta"
+  },
+  "gin-830": {
+   "answer": "Tungabhadra",
+   "title": "Tungabhadra River",
+   "url": "https://en.wikipedia.org/wiki/Tungabhadra_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tungabhadra"
+  },
+  "gin-831": {
+   "answer": "Loktak Lake",
+   "title": "Loktak Lake",
+   "url": "https://en.wikipedia.org/wiki/Loktak_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-832": {
+   "answer": "Vembanad",
+   "title": "Vembanad",
+   "url": "https://en.wikipedia.org/wiki/Vembanad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-833": {
+   "answer": "Gulf of Khambhat",
+   "title": "Gulf of Khambhāt",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Khambh%C4%81t",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Gulf of Khambhat"
+  },
+  "gin-834": {
+   "answer": "Gulf of Kutch",
+   "title": "Gulf of Kutch",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Kutch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-835": {
+   "answer": "Andaman Sea",
+   "title": "Andaman Sea",
+   "url": "https://en.wikipedia.org/wiki/Andaman_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-836": {
+   "answer": "Wular Lake",
+   "title": "Wular Lake",
+   "url": "https://en.wikipedia.org/wiki/Wular_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-837": {
+   "answer": "Pulicat Lake",
+   "title": "Pulicat Lake",
+   "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-838": {
+   "answer": "Sambhar Salt Lake",
+   "title": "Sambhar Salt Lake",
+   "url": "https://en.wikipedia.org/wiki/Sambhar_Salt_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-839": {
+   "answer": "Gobind Sagar",
+   "title": "Gobind Sagar",
+   "url": "https://en.wikipedia.org/wiki/Gobind_Sagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-840": {
+   "answer": "Jog Falls",
+   "title": "Jog Falls",
+   "url": "https://en.wikipedia.org/wiki/Jog_Falls",
    "via": "glossary",
    "status": "ok"
   }

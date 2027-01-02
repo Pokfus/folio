@@ -286,6 +286,7 @@ window.GLOSSARY_WIKI = {
 "Group_polarisation": "Group polarization",
 "Gugak": "Traditional music of Korea",
 "Gukjagam": "Kukchagam",
+"Gulf_of_Khambhat": "Gulf of Khambhāt",
 "Gwangju_massacre": "Gwangju Uprising",
 "Gwangmu_Reform": "Kwangmu Reform",
 "Hadrians_Wall": "Hadrian's Wall",

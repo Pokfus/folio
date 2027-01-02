@@ -23,9 +23,9 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written by 31 December 2026 — 110 cards.** The first three decks are complete with 36 state and
-union territory cards, 34 capital cards and 40 other great cities. Water and mountains have no cards
-yet. The next planned card is **`gin-801` Ganges**.
+**Written by 2 January 2027 — 150 cards.** The first four decks are complete with 36 state and
+union territory cards, 34 capital cards, 40 other great cities and 40 rivers, lakes and seas. The
+next planned card is **`gin-901` Himalayas** in Mountains, deserts and caves.
 
     node .claude/next-cards.js gin- 5
 
@@ -169,25 +169,23 @@ decks", 📖 `docs/china-geography-card-plan.md` "The physical decks" and 📖
 plateau / plain / desert / salt marsh / hills / cave / rock shelter / crater / valley> marked on the map is
 ___."), no extra `questions`; ten sentences in two blocks of five — what the feature is and how it was made,
 then what people did with it; `undatable: true` unless a date is the feature's own; `difficulty` by how well
-the NAME is known; the source bar by difficulty (`srcTargetFor`); three `why` items; a glossary term per
-answer. Tag 1 `place`, then `geography`, `india`, and the subject. The facts grid is Russia's with **States**
+the NAME is known; the source bar by difficulty (`srcTargetFor`); a glossary term per
+answer. Leave out `why` under the 29 November rule in `docs/card-authoring.md`. Tag 1 `place`, then `geography`, `india`, and the subject. The facts grid is Russia's with **States**
 for *Federal subjects* (the 36 by this collection's names; a neighbouring country named where a feature is
 shared). **A range with no honest spine of fetched summit coordinates gets no locator** and is deferred, as
 Russia deferred seven.
 
-### Rivers: the `rivers.js` names, read on 2026-10-30
+### Rivers: the `rivers.js` names used on 2026-12-31
 
 A river card traces its line only if `locator.rivers` names its EXACT `rivers.js` entries. Read out of the file:
 
-    Ganges        Ganges                 (to 90.4° E — check whether the drawing runs on as the Padma)
-    Brahmaputra   Brahmaputra            (Assam and Bangladesh; Dihang is the Siang in Arunachal, Yarlung the
-                                          Tibetan course, Luhit the Lohit — add only what the sources make the
-                                          Brahmaputra's own course)
+    Ganges        Ganges
+    Brahmaputra   Yarlung, Dihang, Brahmaputra
     Indus         Indus                  Yamuna       Yamuna          Godavari    Godävari (sic)
     Narmada       Narmada                Krishna      Krishna         Kaveri      Cauvery, Kolidam (its lower branch)
     Sutlej        Sutlej                 Mahanadi     Mahäna Nadï (sic)          Chambal     Chambal
-    Tapti         Tapti                  Jhelum       Jhelum          Chenab      Chenab
-    Beas          Beas                   Ravi         Ravi            Kosi        Sapt (the Sapt Koshi — check)
+    Tapti         Tapi                   Jhelum       Jhelum          Chenab      Chenab
+    Beas          Beas                   Ravi         Ravi            Kosi        Sapt (the Sapt Koshi)
     Son           Son                    Ghaghara     Ghäghara (sic)  Gandak      Gandak
     Teesta        Tista                  Tungabhadra  Tungabhadra
 
@@ -245,6 +243,17 @@ which overwrites in silence. *Bengal*, *Kashmir* and *Hyderabad* (the city again
 the same care.
 
 ## As written
+
+**2 January 2027 — `gin-801`–`gin-840`.** Rivers, lakes and seas has 40 map questions. The
+Brahmaputra trace follows the Yarlung and Dihang into the main channel. The Kaveri includes the
+Kollidam branch, and the Kosi follows the line named `Sapt`. The Hooghly uses a point at its mouth.
+The Sutlej appears both as a river and as the source of the reservoir at Gobind Sagar. The date
+on the reservoir card marks completion of the Bhakra Dam.
+
+Where the water level changes the extent of a lake, the facts give a seasonal range when the
+sources provide one. A `?` marks a measurement the sources do not establish. The card notes
+identify competing estimates of river length. The answers Krishna River and Son River use the
+full names to distinguish their glossary entries from other uses of the same words.
 
 **31 December 2026 — `gin-702`–`gin-740`.** These 39 cards join Ahmedabad to complete Other great
 cities. Each question marks one city. The tables compare census populations in 1991, 2001 and 2011
@@ -451,7 +460,7 @@ All 40 locator map questions are complete, in the order of the 2011 census list 
 
 ## Rivers, lakes and seas — `geo-india-water`
 
-Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a waterfall.
+All 40 map questions are complete, with 22 river traces and 18 points.
 
   gin-801  Ganges
   gin-802  Brahmaputra
@@ -461,7 +470,7 @@ Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a 
   gin-806  Arabian Sea
   gin-807  Godavari
   gin-808  Narmada
-  gin-809  Krishna
+  gin-809  Krishna River
   gin-810  Kaveri
   gin-811  Sundarbans
   gin-812  Sutlej
@@ -478,7 +487,7 @@ Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a 
   gin-823  Beas
   gin-824  Ravi
   gin-825  Kosi
-  gin-826  Son
+  gin-826  Son River
   gin-827  Ghaghara
   gin-828  Gandak
   gin-829  Teesta

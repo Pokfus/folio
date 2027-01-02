@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2467 · ongoing.** 19,193 terms, 461 complete, 590 in research, 194 blocked, 17,948 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2468 · ongoing.** 19,225 terms, 461 complete, 590 in research, 194 blocked, 17,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+India geography cards `gin-801`–`gin-840` add 32 entries to screening. The Ganges, Brahmaputra, Indus, Yamuna, Bay of Bengal, Arabian Sea, Hooghly River and Beas reuse existing entries. The Beas appears under its ancient name, *Hyphasis*. The Krishna and Son rivers have dedicated entries at `Krishna_River` and `Sone_River`.
 
 India geography cards `gin-702`–`gin-740` add 34 city entries to screening. Surat, Pune, Agra, Varanasi and Madurai reuse existing entries. The entry for Salem in Tamil Nadu uses `Salem,_Tamil_Nadu` to keep it separate from Oregon’s capital. The card links to the Tamil Nadu article.
 
