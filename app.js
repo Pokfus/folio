@@ -339,6 +339,10 @@
   function historyDateText(text) {
     return text.replace(/[()[\]]/g, "");
   }
+  // The answer stands in mid-sentence, so "Early 8th century BCE" loses its capital there.
+  function historyDateAnswer(text) {
+    return historyDateText(text).replace(/^(?:Early|Mid|Late|Spring|Summer|Autumn|Winter)\b/, s => s.toLowerCase());
+  }
 
   // Only accept known passive forms. A suffix alone cannot distinguish
   // "founded" from "reigned", and the distinction changes the fact.
@@ -1513,7 +1517,7 @@
     const source = CARD_BY_ID[parent];
     const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
     const answer = row.kind ? factText(row.answer) :
-      historyDateText(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
+      historyDateAnswer(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
     return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
@@ -47398,7 +47402,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (others.length === 3) break;
       others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
     }
-    const choices = others.map(r => ({ ...r, answer: historyDateText(useRange ? ww2Range(r.answer) : r.answer) }));
+    const choices = others.map(r => ({ ...r, answer: historyDateAnswer(useRange ? ww2Range(r.answer) : r.answer) }));
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
   }
 
