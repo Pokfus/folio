@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2498 · ongoing.** 19,870 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,626 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2499 · ongoing.** 19,936 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,692 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Each Philosophy card from `phi-101` to `phi-200` has four cited follow-up questions and one glossary match. The batch adds 66 entries and reuses 34, including 19 revised definitions and two updates to references. All 100 terms remain at screening. Of the 66 new headings, 63 carry dates. The Presocratic sources problem, the Socratic problem and justified true belief span multiple periods. The Socratic method uses the existing *Elenchus* entry. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry are outside this batch.
 
 Biology cards `bio-901`–`bio-1000` complete the collection. All 100 match one term each. The batch adds 89 entries to screening, revises *Climate change*, *Infectious disease*, *Cholera*, *Obesity*, *Simple random sample* and *Three Rs*, and reuses five definitions. The new and revised headings date the IUCN Red List, the publication of the Three Rs and the launch of the Human Cell Atlas. The other new terms describe biological processes, conditions, methods and fields without a single defining year. The project home page for the Human Cell Atlas documents the founding of its consortium.
 

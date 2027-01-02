@@ -145,7 +145,7 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `vikingage-card-plan.md` | The Viking Age (`vikingage`) | `vk-` |
 | `japan-card-plan.md` | Japan (`japan`) | `jp-` |
 | `psychology-card-plan.md` | Psychology (`psych`) — the first that is not history | `ps-` |
-| `philosophy-card-plan.md` | Philosophy (`phil`) | `ph-` |
+| `philosophy-card-plan.md` | Philosophy (`phil`) | `phi-` |
 | `biology-card-plan.md` | Biology (`bio`) | `bio-` |
 | `dinosaurs-card-plan.md` | Dinosaurs (`dino`) — **DORMANT** since 2026-11-12, its cards renumbered into Palaeontology | `dino-` |
 | `palaeontology-card-plan.md` | Palaeontology (`paleo`) — replaced Dinosaurs; its appendix is the `dino-` → `pal-` table | `pal-` |
