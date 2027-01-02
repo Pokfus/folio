@@ -280,7 +280,7 @@
        oceans, deserts, mountain ranges, continents, etc.) should always appear by having their area highlighted, and should never be marked only by a dot"). The place's own
        outline out of atlas/data/area-outlines.js (build-area-outlines.js: the Atlas's own coast for an island, water.bin for a lake, Natural Earth's region and marine polygons,
        OpenStreetMap's for a historical region), keyed by the glossary slug (`data-map-gloss`) or the card. Land is shaded in the selection's gold, cut to the land; water in the
-       water's blue, cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is its name alone, never shaded (2026-12-04),
+       same gold (2027-01-01; it was the water's blue), cut to the water; the window draws no dot for it and stands its name on its ground. A studied sibling with an outline is its name alone, never shaded (2026-12-04),
        never a dot. A place the file does not answer keeps the drawing it had. The file is asked for before the first frame (`need`), so the dot never flashes. */
     const glossSlug = isGloss ? String(host.getAttribute("data-map-gloss") || "") : "";
     const AREA_PLACE = /^(sea|ocean|strait|gulf|lake|island|island-group|range|region)$/;
@@ -464,6 +464,17 @@
     function fit() {
       /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens on the area's outline,
          just fitting it (fitView, 2026-12-10; it was about half the window across) — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
+      /* a WATER opens on its own outline whatever its card's `zoom` says (2027-01-01: that zoom framed a dot, and Tokyo Bay, Lake Ashi or the Aral Sea were a few pixels of gold at it); one that
+         runs round the globe or over the 180th meridian is framed about its own middle. A card with further places of its own keeps its zoom. */
+      const ow = !memFrame && !targets.length && !extras.length ? ownOutline() : null;
+      if (ow && ow.water) {
+        const b = ringsBox(ow.rings), pts = flat(ow.rings); let c0 = null;
+        if (b[2] - b[0] >= 180) {
+          let x = 0, y = 0, z = 0; for (const q of pts) { const k = Math.cos(q[1] * DEG); x += k * Math.cos(q[0] * DEG); y += k * Math.sin(q[0] * DEG); z += Math.sin(q[1] * DEG); }
+          c0 = [Math.atan2(y, x) / DEG, Math.max(-78, Math.min(78, Math.atan2(z, Math.hypot(x, y)) / DEG))];
+        }
+        const f = fitView(pts, c0, ow.lake ? CMAP_ZMAX : 200); if (f) { home = f; return; }
+      }
       const oo0 = !zoomAttr && !memFrame && !targets.length ? ownOutline() : null;   // a locator's own frame wins (2026-12-15, gr-371: Samos the island against his life from Samos to Metapontum)
       if (oo0) {
         const b = ringsBox(oo0.rings), f = b[2] - b[0] < 180 ? fitView(flat(oo0.rings), null, 60) : null;
@@ -595,6 +606,46 @@
       const mask = api.landMask ? api.landMask(water2) : null;
       if (mask) { a.setTransform(1, 0, 0, 1, 0, 0); a.globalCompositeOperation = "destination-in"; a.drawImage(mask, 0, 0, mask.width, mask.height, 0, 0, areaCv.width, areaCv.height); a.globalCompositeOperation = "source-over"; }
       ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(areaCv, 0, 0); ctx.restore();
+    }
+    /* THE OWN WATER IS GOLD, LIKE A STATE (2027-01-01, the owner: "the atlas locators for oceans and lakes are currently dots. They should instead be gold highlighted areas like states").
+       A sea, an ocean, a gulf, a strait or a lake is filled in the selection's gold and edged in its white line. The edge is read off the PAINTED shape — the rings cut to the water — so
+       it runs along the true coast, and the seams between the polygons a source splits one sea into never show. `slack` (degrees) grows the rings by what their simplification can have
+       cut off, so no strip of plain water is left along the shore; a lake is its own shape and takes none. */
+    const spanOf = (rings) => { const b = ringsBBox(rings); return Math.hypot(b[2] - b[0], b[3] - b[1]); };
+    const slackCache = new WeakMap(), waterSlack = (rings, coarse) => { if (!slackCache.has(rings)) slackCache.set(rings, coarse ? 0.1 : ((n) => n > 60 ? 0.15 : Math.max(0.004, Math.min(0.05, n / 60)))(spanOf(rings))); return slackCache.get(rings); };
+    /* the ring as the globe shows it: a stretch behind the globe runs along its rim, so an ocean wider than the view is filled to the edge of the disc (addPath lifts the pen there, and the
+       subpath then closed straight across the globe) */
+    function rimPath(c, api, ring) {
+      const cx = api.cw / 2, cy = api.ch / 2, R = 0.46 * Math.min(api.cw, api.ch) * (rimZoom || 1); let first = true, prev = null;
+      const put = (lon, lat) => { const p = api.project(lon, lat); let x = p[0], y = p[1]; if (p[2] < 0) { const dx = x - cx, dy = y - cy, n = Math.hypot(dx, dy) || 1; x = cx + dx / n * R; y = cy + dy / n * R; } if (first) { c.moveTo(x, y); first = false; } else c.lineTo(x, y); };
+      for (let i = 0; i <= ring.length; i++) {
+        const q = ring[i % ring.length];
+        if (prev) { let dl = q[0] - prev[0]; if (dl > 180) dl -= 360; else if (dl < -180) dl += 360; const n = Math.min(120, Math.ceil(Math.max(Math.abs(dl), Math.abs(q[1] - prev[1])) / SEG)); for (let s = 1; s < n; s++) put(prev[0] + dl * s / n, prev[1] + (q[1] - prev[1]) * s / n); }
+        put(q[0], q[1]); prev = q;
+      }
+      c.closePath();
+    }
+    let rimZoom = 1;
+    let solidCv = null, edgeCv = null;
+    const sized = (c) => { c = c || document.createElement("canvas"); if (c.width !== cv.width || c.height !== cv.height) { c.width = cv.width; c.height = cv.height; } const g = c.getContext("2d"); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.clearRect(0, 0, c.width, c.height); return c; };
+    function paintWaterArea(st, ctx, api, rings, lake, slack) {
+      solidCv = sized(solidCv); edgeCv = sized(edgeCv);
+      const s = solidCv.getContext("2d"), e = edgeCv.getContext("2d"), line = selLine(TINT_SEL.line), solid = "rgb(" + TINT_SEL.rgb + ")";
+      rimZoom = st.zoom;
+      const shape = (m) => {
+        m.beginPath(); for (const ring of rings) rimPath(m, api, ring);
+        m.fillStyle = solid; m.fill();
+        if (slack) { const px = Math.min(40, 2 * slack * Math.PI / 180 * 0.46 * Math.min(api.cw, api.ch) * st.zoom); m.lineJoin = "round"; m.strokeStyle = solid; m.lineWidth = Math.max(1, px); m.stroke(); }
+      };
+      if (lake) { s.setTransform(api.dpr, 0, 0, api.dpr, 0, 0); shape(s); } else paintMasked(s, api, shape, true);
+      const d = 1.6 * api.dpr;
+      for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; e.drawImage(solidCv, Math.cos(a) * d, Math.sin(a) * d); }
+      e.globalCompositeOperation = "source-in"; e.fillStyle = line; e.fillRect(0, 0, edgeCv.width, edgeCv.height);
+      e.globalCompositeOperation = "destination-out"; e.drawImage(solidCv, 0, 0);
+      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.globalAlpha = TINT_SEL.fillA; ctx.drawImage(solidCv, 0, 0); ctx.globalAlpha = 1;
+      if (!api.fast) { ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 5 * api.dpr; }
+      ctx.drawImage(edgeCv, 0, 0); ctx.restore();
     }
     /* WAR WINDOWS: THE TWO PRINCIPAL SIDES ARE NAMED ON THE MAP and nothing else is written over it. `ATLAS_WARS` carries the card's name for each side ("Rome", "Carthage", "Han, Zhao, Wei, Chu, Yan and Qi"); the names stand where
        each side stands in the war's years (the engine's `warSides`: the mean direction of the side's faces). THE ONE LEGEND is the plain-text one under the window (`cardWarKeyHTML`, app.js: the swatches, "victors" and "defeated", the card's own
@@ -885,26 +936,26 @@
       const W = api.cw, H = api.ch, shelf = locKind === "shelf", sea = locKind === "sea";
       if (memHist && memHasPaint) paintExtents(ctx, api);   // a members group's extents (2026-11-19): under every mark and name
       // the authored area (or a water place's known outline, shaded as a sea)
-      const wr = waterRings(), oo = !wr ? ownOutline() : null, areaRings = locArea || wr || (oo && oo.water ? oo.rings : null), seaLike = sea || (!!(wr || (oo && oo.water)) && !locArea);
+      const oo = ownOutline(), wr = oo ? null : waterRings(), areaRings = locArea || wr || (oo && oo.water ? oo.rings : null), seaLike = sea || (!!(wr || (oo && oo.water)) && !locArea);
       // a studied sibling's area is NOT shaded (2026-12-04, on request: Mesopotamia was tinted in every World History window): only the card's own area is; a sibling keeps its name alone (below)
-      const ownEdge = (wet, bare) => (bare ? (f) => f(ctx) : (f) => paintMasked(ctx, api, f, wet))((m) => {   // the band just inside the own outline, cut to the water or the land
+      const ownEdge = () => paintMasked(ctx, api, (m) => {   // the band just inside a land area's own outline, cut to the land (a water's edge: paintWaterArea)
         if (!landCv) landCv = document.createElement("canvas");
         if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }
         const o = landCv.getContext("2d"); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, landCv.width, landCv.height); o.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
         o.beginPath(); for (const ring of oo.rings) addPath(o, api, ring, true);
-        o.lineJoin = "round"; o.strokeStyle = wet ? waterInk : selLine(TINT_SEL.line); o.lineWidth = wet ? 2 : 2.2; o.stroke();
+        o.lineJoin = "round"; o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 2.2; o.stroke();
         o.globalCompositeOperation = "destination-in"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";   // the half of the stroke INSIDE the area: outside it an island's band would be cut away with the sea
         m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
-      });
+      }, false);
       if (oo && !oo.water) {   // a land area's own outline: the selection's gold over the land, and the band round it (a water's is filled below, as a sea, then banded)
         paintMasked(ctx, api, (m) => { m.beginPath(); for (const ring of oo.rings) addPath(m, api, ring, true); m.fillStyle = tintFill; m.fill(); }, false);
-        ownEdge(false);
+        ownEdge();
       }
       if (areaRings) {
         const sea = seaLike;
         const paintArea = (m) => {
           m.beginPath(); for (const ring of areaRings) (locArea ? addAreaPath(m, api, ring) : addPath(m, api, ring, true));
-          m.globalAlpha = sea ? 0.38 : 1; m.fillStyle = sea ? water : tintFill; m.fill(); m.globalAlpha = 1;
+          m.fillStyle = tintFill; m.fill();
           if (locArea) { m.beginPath(); for (const ring of areaRings) addPath(m, api, ring, true); }   // the outline is the rings' own edge, never the rim
           if (locArea && locLand) {   // the union's outer edge only (see LAND REGIONS)
             if (!landCv) landCv = document.createElement("canvas");
@@ -914,11 +965,11 @@
             o.setLineDash([7, 5]); o.strokeStyle = selLine(TINT_SEL.line); o.lineWidth = 2; o.stroke(); o.setLineDash([]);
             o.globalCompositeOperation = "destination-out"; o.fillStyle = "#000"; o.fill(); o.globalCompositeOperation = "source-over";
             m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.drawImage(landCv, 0, 0); m.restore();
-          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = sea ? water : selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }   // Find it's marine outline is filled only: Natural Earth splits a sea into several polygons, whose shared edges would show as seams
+          } else if (locArea) { m.setLineDash([7, 5]); m.strokeStyle = selLine(TINT_SEL.line); m.lineWidth = 2; m.stroke(); m.setLineDash([]); }
         };
         const ownLake = !!(oo && oo.lake && !wr && !locArea);
-        if (shelf || ownLake) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
-        if (oo && oo.water && !wr && !locArea) ownEdge(true, ownLake);
+        if (sea && !locArea) paintWaterArea(st, ctx, api, areaRings, ownLake, ownLake ? 0 : waterSlack(areaRings, !!wr));
+        else if (shelf) paintArea(ctx); else paintMasked(ctx, api, paintArea, sea);
       }
       if (areaSet) {   // a set of areas in two shades (members.areas): the lighter second part first, the first part over it; even-odd, so a ring's holes stay open
         const tints = [X.TINT_AREA1 || TINT_SEL, X.TINT_AREA2 || TINT_SEL], thin = api.fast ? 0.6 : 0.9;
@@ -1028,7 +1079,8 @@
       else if (locSpine) { const mh = Math.max(3, Math.min(9, 3.4 * Math.sqrt(st.zoom / CMAP_ZLOC))), mw = mh * 0.85; for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("peak", p[0], p[1] - mh * 0.1, mw + 1, mh * 0.65 + 1); } }
       let ownDotAt = null;
       const ownDesert = !isGloss && !!dot && !!window.AtlasStudy && !!window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert";   // a desert is an area: no dot once named, as a water (2026-11-19)
-      const isWater = waterName() || !!(oo && oo.water), noDotWater = ((isWater || ownDesert) && (revealed || !!locArea || !!wr)) || !!oo, isPeak = !isWater && peakMark();
+      const isWater = waterName() || !!(oo && oo.water), waterPx = oo && oo.water ? spanOf(oo.rings) * Math.PI / 180 * 0.46 * Math.min(api.cw, api.ch) * st.zoom : 0, tinyWater = waterPx > 0 && waterPx < 7,   // a cove too small to see at this zoom keeps its dot (Sydney Cove; the West Lake with its poet's birthplace in view)
+        noDotWater = !tinyWater && (((isWater || ownDesert) && (revealed || !!locArea || !!wr)) || !!oo), isPeak = !isWater && peakMark();
       /* THE SQUARE IS A CAPITAL'S (2026-11-16, the owner: "in gloss popup atlas windows, locations should only ever use square icons if they are currently the capital city of a country"):
          a glossary window's own point is the red square only when its registry kind is `capital` (a present-day national capital; app.js glossWindowHTML clears the kind where Natural
          Earth's flag is not one), every other point the red circle. A card's window keeps its rule: the square without a sibling, the circle with them. */
@@ -1047,7 +1099,8 @@
       const ownLabelAt = locLabelPt && locLabelPt.length ? locLabelPt[0] : isWall && locSpine ? locSpine[Math.floor(locSpine.length / 2)] : locArea && locArea.length ? (() => { const b = ringsBBox(locArea); return [wrapLon((b[0] + b[2]) / 2), (b[1] + b[3]) / 2]; })() : dot ? dot.c : targets.length ? targets[0].c : null;
       // a members window drawn on a past year with no seat names nothing of its own: its present-day keys are only the fallback and the frame (the Three Kingdoms' "China", 2026-10-29)
       if (revealed && ownLabelAt && nm0 && !(locKind === "river" && !!ownLines) && !(memHist && !dot)) {
-        const p = api.project(ownLabelAt[0], ownLabelAt[1]);
+        const p = api.project(ownLabelAt[0], ownLabelAt[1]), under = waterPx >= 7 && waterPx < 80 && p[2] >= 0;
+        if (under) { const b = ringsBBox(oo.rings), m = api.project((b[0] + b[2]) / 2, (b[1] + b[3]) / 2), s = api.project((b[0] + b[2]) / 2, b[1]); p[0] = m[0]; p[1] = s[1] + 13; }   // a water its name would cover: the name stands just under it
         if (p[2] >= 0) {
           const beside = !!dot && !noDotWater && locKind !== "region" && locKind !== "range" && !isWall && locKind !== "sea" && locKind !== "shelf";
           /* AN AREA'S NAME IS ITALIC (2026-11-14, the owner: "region labels (e.g. Faiyum, Cyclades, Eastern Desert etc.) should be italicised"): every own name that stands ON its ground rather than

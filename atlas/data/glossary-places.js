@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0925e496bee50b3a","counts":{"terms":1823,"points":1587,"countries":236,"windows":2945,"faces":462,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8f24468452b73983","counts":{"terms":1823,"points":1587,"countries":236,"windows":2946,"faces":462,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3716,6 +3716,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0925e496bee50b3a","counts":
 "Oka_(river)":[43.984,56.333,"coord",0,0,0],
 "Okayama":[133.917,34.672,"town",0,0,0],
 "Okazaki,_Aichi":[137.174,34.954,"coord",0,0,0],
+"Okinawa_Island":[127.928,26.479,"coord",0,0,0],
 "Oklahoma":[-97.131,35.452,"admin1","adm1:usa:us-ok",0,9.81,-103.001,33.647,-94.439,37],
 "Oklahoma_City":[-97.521,35.472,"town",0,0,0],
 "Olbia":[31.902,46.692,"site",0,0,0],

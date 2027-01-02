@@ -1388,16 +1388,6 @@
     const flags = derivativeCollection(source.id).id === "flags";
     const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
     const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
-    if (flags) {
-      const term = marked("Flag of " + subject);
-      if (row.kind === "design") return term + "<br>" + before + blank + after;
-      if (!before && !after && /^(?:Adopted|First adopted|First hoisted|First raised|First flown|First used|Restored|Approved|Confirmed|Designed|Readopted)$/.test(label)) {
-        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on" : "in";
-        return "The flag of " + marked(subject) + " was " + label.toLowerCase() + " " + when + " " + blank + ".";
-      }
-      return term + "<br>" + esc(label) + " · " + before + blank + after;
-    }
-
     // Some capitals share the country's name, and a battle's name often
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
@@ -1415,47 +1405,33 @@
       if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
       if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
     }
+    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
+    let hide = null, place = "", map = "";
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
-        const map = cardMapSpec(source);
-        if (map) {
-          const place = map.dot ? "the marked city" : "the shaded territory";
-          return cardMapHTML(map) + marked(place) + "<br>" + esc(label) + " · " + blank;
-        }
-        const title = subject.replace(hidden, "…");
-        const clue = stripHtml(source.question).replace(hidden, "…");
-        term = clue.includes("_____") ? esc(clue).replace("_____", () => marked(title)) : marked(title);
+        const spec = cardMapSpec(source);
+        if (spec) { map = cardMapHTML(spec); place = spec.dot ? "the marked city" : "the shaded territory"; }
+        else hide = hidden;
       }
     }
-    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
-    const year = row.year ? " in " + row.year : "";
-    if (row.kind === "figure") {
-      if (/^(Capital|Largest city|Highest point|Population|Area|Surface area|Length|Height|Maximum depth|Average depth|Elevation)$/.test(label)) {
-        return "The " + label.toLowerCase() + " of " + term + year + (year ? " was " : " is ") + blank + ".";
-      }
-      if (label === "Artist") return "The artist who created " + term + " was " + blank + ".";
-      if (label === "Range") return "The mountain range that includes " + term + " is the " + blank + ".";
-      if (/^(Country|State|Province)$/.test(label)) return term + " is in " + blank + ".";
-      if (label === "Material") return term + " was made from " + blank + ".";
-      if (label === "Location" && source.artwork) return term + " is held at " + blank + ".";
-      if (label === "Prefecture") return term + " is in the prefecture of " + blank + ".";
-    }
-    if (row.kind === "detail" && !row.context && !before && !after) {
-      if (label === "System" && answer.toLowerCase() === subject.toLowerCase() + " system") {
-        return "The " + term + " belongs to the " + blank + ".";
-      }
-      if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Capital|Main export)$/.test(label)) {
-        return "The " + label.toLowerCase() + " of " + term + " is " + blank + ".";
-      }
-      if (/^(?:Carved|Painted|Sculpted|Built|Founded|Published|Signed|Adopted)$/.test(label) &&
-          row.answer.match(WORLD_DATE_RX)?.[0] === row.answer) {
-        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on " : /ago$/.test(row.answer) ? "" : "in ";
-        return term + " was " + label.toLowerCase() + " " + when + blank + ".";
-      }
-    }
-    const cue = row.context ? label + " · " + row.context : label + year;
-    return term + "<br>" + esc(factText(cue)) + " · " + before + blank + after;
+    const compose = window.FolioDerivativeClues?.factSentence;
+    if (!compose) return term + "<br>" + esc(label) + " · " + before + blank + after;   // never drawn: the study page waits for the file
+    const ask = besides => map + compose({
+      title: subject, question: factText(source.question || ""), abstract: factText(source.abstract || ""), label, kind: row.kind, year: row.year || "",
+      before: factText(row.before || ""), answer, after: factText(row.after || ""), context: factText(row.context || ""),
+      person: /class="dt-k">(?:Birth|Born|Death|Died)</.test(source.answerDate || ""), geo: /^geo/.test(derivativeCollection(source.id).id),
+      flag: flags, artwork: !!source.artwork, hide, subject: place,
+      plain: derivativeRows(source).some(r => r.kind && r.id !== row.id && r.answer === row.answer),   // two rows with one answer would blank the same sentence
+      besides,
+    }, marked, blank, esc);
+    // Two rows of one label can come out as the same question: the later one names the earlier one's answer.
+    const siblings = derivativeRows(source).filter(r => r.kind && r.label === row.label);
+    const earlier = siblings.slice(0, siblings.findIndex(r => r.id === row.id)).map(r => [factQuestion(source, r), factText(r.answer)]);
+    const named = [];
+    let prompt = ask("");
+    for (let twin; (twin = earlier.find(e => e[0] === prompt && !named.includes(e[1])));) { named.push(twin[1]); prompt = ask(named.join("; ")); }
+    return prompt;
   }
 
   // The setting belongs to the source deck, including in a pooled review or
@@ -41069,7 +41045,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
-    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
+    if (ids.some(id => derivativeRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
     }
     const st = { done: 0, total: 0, bytes: 0 };
@@ -47974,7 +47950,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
       const parent = derivativeSource(id);
       if (parent !== id) {
-        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
+        const needsClues = true;   // every derivative question is worded by derivative-clues.js
         if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
           root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
           // Do not show a guessed sentence if the authored clues failed to load.
@@ -51883,7 +51859,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            draws and names its river, and one whose term does not, does not — visibly, on the card. */
         const al = (window.GLOSSARY_ALIASES || {})[t.replace(/\s+/g, "_")] || (window.GLOSSARY_ALIASES || {})[t];
         if (Array.isArray(al)) al.forEach((a) => { const v = String(a || "").trim(); if (v) termName.set(v.toLowerCase(), t); });
-        locRiverNames(c).forEach((v) => termName.set(v, t));
+        // a BATTLE fought along a river (in-049, ww2-342) is not the river's name: the line carries the locator's own name
+        const rivT = (c.tags || []).includes("battle") && c.locator && c.locator.name ? c.locator.name : t;
+        locRiverNames(c).forEach((v) => termName.set(v, rivT));
       }
       const l = cardLocator(c);
       /* A REGION AND A RANGE ARE LEFT OFF EVERY OTHER CARD'S MAP (Aug 2026, on request: "Regions and
@@ -56447,11 +56425,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      reader asked to put Ancient Rome in the "Cultures" row is being asked to agree to one reading of a word
      that has several. The same request asked for every category to be read that strictly — see
      THREAD_DESCRIBES below — and this was the one it named outright.
-     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'"). */
+     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'").
+     `institution` FOLLOWED IN JAN 2027, ON REQUEST ("it's too broad"). */
   const THREAD_BROAD = new Set([
     "history", "place", "archaeology", "geography", "science", "prehistory", "concept", "object",
     "era", "person", "nature", "palaeontology", "geology", "evolution", "politics", "technology",
-    "event", "literature", "culture", "practice",
+    "event", "literature", "culture", "practice", "institution",
   ]);
   // At most ONE group per family, because these are the tags that NEST — a region inside a region, a period
   // inside a period. Everything else (a kind, a discipline, a practice) sits beside its neighbours rather

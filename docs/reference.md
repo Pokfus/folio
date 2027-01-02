@@ -5565,7 +5565,14 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Flag cards use the design description and flag events only. Language decks have no derivatives.
   Study loads the authored date clues and detail questions from `derivative-clues.js` on
   demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
-  affected cards in `hasDetailClues` for study and offline saves. Scheduling and progress
+  affected cards in `hasDetailClues`.
+  **Every detail and figure question is a full sentence with a clue** (2027-01-02, on request: the
+  prompt used to be "Nile Delta / Named for · ____"). A row with no authored wording goes to
+  `factSentence` in `derivative-clues.js`. It blanks the fact in the background's own sentence where
+  one states it. Otherwise it gives a clue (the card's own question with the answer filled in, or a
+  sentence of the background, never one that gives the fact away) and a question made from the row's
+  label. Two rows that would ask the same thing are told apart by naming the earlier answer. Every
+  derivative therefore needs the file before it is drawn, in study and in an offline save. Scheduling and progress
   use the original rows in `app.js` and work before the text loads.
   After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
   Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
