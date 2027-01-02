@@ -2542,5 +2542,245 @@
     return "";
   }
 
-  window.FolioDerivativeClues = { REVIEWED_DATES, WW2_ACTIONS, WW2_PEOPLE, REVIEWED_DETAILS, historyDateClue };
+  /* EVERY FACT IS ASKED IN FULL SENTENCES WITH CLUES (2027-01-02, on request: "derivative questions are still not formulated the same way as normal card questions (i.e. full sentences
+     with clues, rather than a minimal term …)"). A data row is a label and a fragment ("Named for · the Greek letter delta"), which used to be shown as it stood. Where no question is
+     authored for the row (REVIEWED_DETAILS), it is composed here, in this order:
+       1. the sentence of the card's own background that states the fact, with the fact blanked;
+       2. the card's own question with its answer filled in, as the clue, then a question made out of the label ("What was the Nile Delta named for?").
+     A clue that would give the answer away is left out. Everything is plain text until `html` marks the term and the blank. */
+  const PREP = /\b(?:for|by|to|in|from|with|as|at|after|on|of|into|near|against|over|under|through|before|between|upon|until)$/i;
+  const IRREGULAR = new Set("found built begun born held made known written taken drawn sent set cut won lost burnt split spread sold sung told fought struck sunk seen led left put given hidden paid met worn woven shown grown overthrown laid bought kept chosen shot rebuilt thrown broken stolen sworn spoken cast brought caught read hung dug fed understood bred torn driven forgotten beaten rewritten undone".split(" "));
+  const ACTIVE = new Set("died began ended arose rose fell ruled reigned lived fled became left returned joined married retired came went emerged appeared collapsed started ceased moved resigned declined survived lasted grew flourished surrendered broke escaped arrived disappeared erupted failed succeeded burned".split(" "));
+  const PERSON_ACTIVE = new Set("wrote won lost took served worked studied taught trained fought travelled visited gave made built founded painted composed led conquered commanded governed sailed invaded campaigned preached discovered published saw met sent said held".split(" "));
+  const BOTH = new Set("won lost fought built founded published held made led sent met painted composed conquered discovered trained".split(" "));
+  const VERBS3 = new Set("covers holds shows means offers controls contains includes feeds drains joins links lasts begins ends opens runs reports lies rests depends leads flows belongs stands sits measures uses needs requires produces removes carries differs applies acts explains describes tells survives allows prevents gives makes takes turns follows comes goes works serves separates compares affects adds".split(" "));
+  const ADVERBS = new Set("first last probably finally also newly later officially once now twice best widely still formally long mostly mainly usually often partly never largely again".split(" "));
+  // the nouns a thing has, so "the outcome of the war"; any other is asked "in the case of" it
+  const HAS = new Set(("outcome result results meaning origin origins source sources cause causes purpose aim aims goal size extent length height width depth area weight mass volume population growth capital capitals name names title titles " +
+    "rank role roles function functions members membership leader leaders founder founders author authors contents subject subjects setting shape form forms structure parts material materials region regions territory homeland heartland centre centres seat site sites " +
+    "location mouth route course end start beginning casualties losses deaths dead toll commander commanders strength father mother parents husband wife wives children son sons daughter successor predecessor heir teacher pupil pupils rival rivals allies enemies partner owner builder architect " +
+    "language languages script text texts copies version versions edition evidence example examples types kinds type kind stages steps phases effect effects consequence consequences aftermath legacy importance symbol symbols emblem emblems colour colours cult temple temples tomb burial " +
+    "method methods process mechanism basis measure limit limits range scope duration age date period peak number share cost price value tax budget reign accession office offices duties duty powers power status surface temperature composition output product products input exports industry crops climate " +
+    "theme themes topic topics plot hero setting style technique decoration feature features motif find finds discovery discoverer discoverers achievement achievements works work book books deed deeds career fate death birth burial reburial festival rite rites ritual offerings god gods goddess consort " +
+    "target trigger signal substrate pattern patterns model test focus claim idea ideas argument goal question criticism application applications use uses advantage risk risks boundary boundaries borders neighbours basin outflow outlet inflow tributaries islands peaks summit divisions provinces districts headquarters army fleet " +
+    "motto religion faith flag design symbolism population density elevation volume charter constitution currency cities city layout plan walls gates harbours harbour base garrison").split(" "));
+  const PEOPLE = /^(?:(?:\w+ )?(?:father|mother|parents?|founders?|authors?|commanders?|leaders?|husband|wife|successors?|predecessor|builders?|owners?|teachers?|partner|rivals?|consort|son|sons|daughter|brother|sister|opponents?|king|queen|regent|general|architects?|artists?|sculptor|patron|inventors?|discoverers?|first holder|holder|heir|killer|victor|loser|winner))$/i;
+  const PLACE = new Set(["location", "place", "setting", "where", "lies", "position", "found at", "findspot"]);
+  const MONTH = "January|February|March|April|May|June|July|August|September|October|November|December";
+  const DATE = "(?:(?:c\\. |about |around |probably |perhaps |possibly |late |early |mid-|autumn |spring |summer |winter )*(?:\\d{1,2}(?:\\s?[–-]\\s?\\d{1,2})? )?(?:(?:" + MONTH + ") )?\\d{1,4}(?:/\\d{1,4})?(?:\\s?[–-]\\s?(?:c\\. )?\\d{1,4})?(?: ?(?:BCE|CE|BC|AD))?|(?:late |early |mid-)?\\d{1,2}(?:st|nd|rd|th)(?:\\s?[–-]\\s?\\d{1,2}(?:st|nd|rd|th))? century(?: (?:BCE|CE))?)";
+  const DATE_ONLY = new RegExp("^" + DATE + "$"), HAS_YEAR = /\d{3,4}|\d (?:BCE|CE)|century/;
+  const rxq = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const flat = h => String(h || "").replace(/<sup[^>]*>[\s\S]*?<\/sup>/g, "").replace(/<(?:br|\/p|\/div)[^>]*>/g, " ").replace(/<[^>]*>/g, "")
+    .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  const upper = s => s.replace(/^([“‘"(]*)(\p{Ll})/u, (m, a, b) => a + b.toUpperCase());
+  const sentencesOf = text => text.split(/(?<!\b[A-Z]|\bSt|\bMt|\bDr|\bMr|\bc|\bca|\bGen|\bMrs|\bJr|\bvs|\bno|\bNo)(?<=[.?!][’”]?) +(?=[“‘A-Z\d])/).map(s => s.trim()).filter(Boolean);
+  const when = d => (/^(?:by|in|on|from|before|after|probably|perhaps|possibly|until|between|since|during|at|as|late in|early in)\b/i.test(d) ? d[0].toLowerCase() + d.slice(1) :
+    /^(?:c\. |about |around )/.test(d) ? d.replace(/^(?:c\. |about |around )/, "around ") : /^\d{1,2}(?:\s?[–-]\s?\d{1,2})? (?!BCE|CE|BC\b|AD\b)[A-Z]/.test(d) ? "on " + d : /century/.test(d) ? "in the " + d : "in " + d);
+  const STOP = new Set("the a an of and or in on at to by for from with as its his her their was were is are that this which who it he she they about into over under than then but not one two three".split(" "));
+  const wordsOf = s => (s.toLowerCase().match(/[\p{L}\d]+/gu) || []).filter(w => w.length > 2 && !STOP.has(w)).map(w => w.length > 5 ? w.slice(0, 5) : w);
+
+  /* q: { title, question, abstract, label, before, answer, after, context, year, person, flag, hide, subject } — plain text but for question and abstract (authored HTML). */
+  function factSentence(q, mark, blank, esc) {
+    const TERM = "\u0001", GAP = "\u0002", CAP = "\u0003";   // the term, the blank, the term at the start of a sentence
+    const answer = q.answer.trim(), core = answer.replace(/^(?:the|a|an) /i, "").replace(/[,;:]+$/, "");
+    const leak = new RegExp("(?<![\\p{L}\\d])" + rxq(core) + "(?![\\p{L}\\d])", "iu");
+    const termRx = new RegExp("(?<![\\p{L}\\d])" + rxq(q.title) + "(?![\\p{L}\\d])", "giu");
+    const html = text => {
+      let out = text.replace(/\s+([.,;?])/g, "$1").replace(/\s+/g, " ").trim();
+      if (q.hide) out = out.replace(q.hide, "…");
+      const shown = q.hide ? q.title.replace(q.hide, "…") : q.title;
+      let first = true;   // the term is marked once
+      return esc(out).replace(new RegExp("[" + TERM + CAP + "]", "g"), c => { const w = c === CAP ? upper(shown) : shown, f = first; first = false; return f ? mark(w) : esc(w); })
+        .replace(new RegExp(GAP, "g"), () => blank);
+    };
+    const abs = flat(q.abstract), rawQ = String(q.question || ""), openQ = flat(rawQ.replace(/<span class="blank">[\s\S]*?<\/span>/g, GAP));
+    // the article the card's own sentence gives the term: "the Nile Delta", "a hoplite", "Cleopatra"
+    const art = q.subject || /^[A-Z]{2,}\d*$/.test(q.title) ? "" : (openQ.match(new RegExp("\\b(the|an?) (?:so-called )?" + GAP, "i")) || abs.match(new RegExp("^(The|An?) " + rxq(q.title) + "(?![\\p{L}\\d])", "iu")) || ["", ""])[1].toLowerCase();
+    const T = q.flag ? "the flag of " + TERM : q.subject || (art ? art + " " : "") + TERM, TC = q.flag ? "The flag of " + TERM : q.subject ? upper(q.subject) : art ? upper(art) + " " + TERM : CAP;
+    function direct0() { return new RegExp(GAP + "[^.]{0,80}?\\b(?:is|was|has|had)\\b").test(openQ); }
+    const many = !direct0() && art === "the" && /[^suis]s$/.test(q.title) && !/ of | in | for /.test(q.title) || new RegExp(GAP + "(?:,[^,]{3,80},)? (?:were|are|have)\\b").test(openQ);
+    const lead = openQ + " " + (sentencesOf(abs)[0] || "");
+    const direct = openQ.match(new RegExp(GAP + "[^.]{0,80}?\\b(is|are|has|have|means|was|were|had)\\b"));
+    const now = direct ? /^(?:is|are|has|have|means)$/.test(direct[1]) : (lead.match(/\b(?:is|are|has|have|means|marks|lies|can)\b/g) || []).length > (lead.match(/\b(?:was|were|had|became|\w+ed)\b/g) || []).length;
+    const be = (plural) => now ? (plural ? "are" : "is") : (plural ? "were" : "was"), did = now ? (many ? "do" : "does") : "did";
+
+    /* ---- the clue ---- */
+    const gives = (text, loose) => {
+      const t = text.toLowerCase(); if (leak.test(text)) return true;
+      if ((answer.match(/\d{3,}/g) || []).some(n => new RegExp("\\b" + n + "\\b").test(text))) return true;
+      const a = wordsOf(core).filter(w => !wordsOf(q.title).includes(w)), have = new Set(wordsOf(t));
+      return a.length > 0 && a.filter(w => have.has(w)).length / a.length >= (loose ? 0.75 : 0.5);
+    };
+    const clue = (() => {
+      if (q.subject) return "";
+      const own = openQ.replace(new RegExp(GAP, "g"), TERM), c = [];
+      if (!q.flag && openQ.includes(GAP) && !/on the map|is shaded|flag is shown|flag shown|shown (?:here|above)|pictured/i.test(openQ)) c.push(own);
+      const first = sentencesOf(abs).find(s => termRx.test(s) | (termRx.lastIndex = 0)); if (first && first.split(" ").length <= 45) c.push(first.replace(termRx, TERM));
+      for (const s of sentencesOf(abs)) { termRx.lastIndex = 0; if (s !== first && termRx.test(s) && s.split(" ").length <= 35 && !/^(?:It|He|She|They|This|That|These|Those|But|Yet|So|Its|His|Her|Their|Another|Both)\b/.test(s)) c.push(s.replace(termRx, TERM)); }
+      // the sentence after the first, its pronoun turned back into the name
+      const second = sentencesOf(abs)[1];
+      if (!q.flag && first && first === sentencesOf(abs)[0] && /^(?:It|He|She) (?:is|was|has|had|became|lies|began|stood|ruled|served|wrote|made|led|won|took|runs|covers|marks|forms|helps|can|may|did|\w+ed)\b/.test(second || "") && second.split(" ").length <= 35)
+        c.push(second.replace(/^(?:It|He|She)\b/, (art ? upper(art) + " " : "") + TERM));
+      for (const loose of [false, true]) for (let s of c) {
+        s = s.trim(); if (!/[.?!][’”]?$/.test(s)) s += ".";
+        if (q.flag && (!/\bflag\b/i.test(s) || /\bthem\b/.test(s))) continue;
+        if (q.hide ? true : !gives(s.replace(new RegExp(TERM, "g"), ""), loose)) return s[0] === TERM ? CAP + s.slice(1) : s;
+      }
+      return "";
+    })();
+
+    /* ---- the label ---- */
+    const label = q.label.trim(), first = label.split(" ")[0], ws = label.toLowerCase().split(" ");
+    const proper = /[A-Z\d]/.test(first.slice(1)) || /^\p{Lu}\p{L}+[’']s$/u.test(first) && !/^(?:Today|World|King|Queen|Women|Men|Father|Mother)/.test(first) ||
+      /(?:[^dh]ian|ean|ese|nish|lish|tish|wish|kish)$|^(?:Mongol|Greek|French|Dutch|Roman|German|Arab|Viking|Nazi|Soviet|Hindu|Buddhist|Muslim|Christian|Nile|Tang|Song|Ming|Qing|Han|Zhou|Shang|Rome|Athens|Sparta|Manchu|Turkish|Mughal|Ottoman|Maratha|Sikh|Latin|Sanskrit|Czech|US|UN|EU|UK)$/.test(first) ||
+      new RegExp("[\\p{Ll},] " + rxq(first) + "(?![\\p{L}])", "u").test(abs + " " + openQ);
+    const l = proper ? label : label[0].toLowerCase() + label.slice(1);
+    const before = q.before.trim(), after = q.after.replace(/\.$/, ""), ctx = q.context.split(" · ")[0].replace(/\s*\([^)]*\)/g, "").trim();
+    const isPart = w => !/^(?:need|creed|deed|seed|feed|reed|breed|speed|greed|bed|seabed|riverbed|red|dead|shed|watershed|hundred|sacred|used|breed|weed|embed)$/.test(w) && /ed$/.test(w) || IRREGULAR.has(w);
+    const isVerb = w => isPart(w) || ACTIVE.has(w) || PERSON_ACTIVE.has(w);
+    const i0 = ADVERBS.has(ws[0]) && ws.length > 1 ? 1 : 0, prep = PREP.test(label), lastW = ws[ws.length - 1];
+    const active = w => ACTIVE.has(w) || (q.person && PERSON_ACTIVE.has(w)) || (PERSON_ACTIVE.has(w) && !BOTH.has(w));
+    const plural = w => /s$/.test(w) && !/(?:ss|us|is|ics|basis|means|series|news)$/.test(w) || /^(?:people|men|women|children|feet|dead|data|media|phenomena|criteria)$/.test(w);
+    const dateBefore = new RegExp("^(" + DATE + ")(?: \\([^)]*\\))?\\s*[,:;]?$").exec(before), D = dateBefore && HAS_YEAR.test(dateBefore[1]) ? dateBefore[1] : "";
+    const ctxDate = DATE_ONLY.test(ctx) && HAS_YEAR.test(ctx) ? ctx : "", at = D || ctxDate, atW = at ? " " + when(at) : "";
+    const isDate = HAS_YEAR.test(answer) && (DATE_ONLY.test(answer) || answer.split(" ").length < 8 && new RegExp("^(?:\\d|c\\. |" + MONTH + ").*\\b(?:" + MONTH + ")\\b.*\\d{3,4}(?: (?:BCE|CE))?$").test(answer)), body = before || after;
+    // the event a label names, as a clause: "it was crowned", "the school was opened", "the treaty ended"
+    const clause = (() => {
+      if (prep) return "";
+      if (ws.length - i0 === 1 && isVerb(ws[i0])) { const adv = i0 ? ws[0] + " " : ""; return active(ws[i0]) ? [T, adv + ws[i0]] : [T, (many ? "were " : "was ") + adv + ws[i0]]; }
+      if (ws.length > 1 && isVerb(lastW) && !isVerb(ws[0]) && !/^(?:last|first) (?:read|cast)$/.test(l)) {
+        const noun = l.slice(0, l.length - lastW.length).trim(), adv = (noun.match(/ (first|last|finally|officially)$/) || [""])[0], n = adv ? noun.slice(0, -adv.length) : noun, nw = n.toLowerCase().split(" ").pop();
+        if (ADVERBS.has(n.toLowerCase())) return "";
+        const NP = (proper || /^(?:his|her|its|the|all|most|two|three|four|\d)/i.test(n) ? "" : "the ") + n;
+        return active(lastW) && !BOTH.has(lastW) ? [NP, adv.trim() + " " + lastW] : [NP, (plural(nw) ? "were" : "was") + adv + " " + lastW];
+      }
+      if (ws.length > 1 && i0 === 0 && /^(?:became|made|named|called|declared|crowned|elected|created|added|sent|moved|returned|joined|renamed|left|given|ceded|sold|lost|taken|born|settled|admitted|abolished|retaken|begun|signed|banned|freed|opened)$/.test(ws[0])) return active(ws[0]) ? [T, l] : [T, (many ? "were " : "was ") + l];
+      return "";
+    })();
+    const own = clause && clause[0] === T, say = clause ? (own ? TC : upper(clause[0])) + " " + clause[1] : "", inT = clause && !own && !clue ? " in the story of " + T : "";
+    const np = (/^(?:the|its|his|her|their|all|most|other|some|two|three|four)\b/i.test(l) || /^\S+[’']s?\b/.test(l) && proper || proper && !/ \p{Ll}/u.test(label) ? "" : "the ") + l, head = lastW.replace(/[^\p{L}]/gu, "");
+    const tail = (() => {   // ", dated c. 510 BCE" after the gap is a fact to show beside the question
+      const m = after.match(new RegExp("^,? (?:in |on |by |from )?(" + DATE + ")$")); return m && HAS_YEAR.test(m[1]) ? m[1] : "";
+    })();
+    const fragment = (/^[,;:]/.test(after) ? "" : "") + (D ? when(D) + before.slice(before.indexOf(D) + D.length) : before) + (before ? " " : "") + GAP + after;
+
+    const quoted = () => "Which fact about " + T + " goes with the words “" + l + "”" + (D ? " and the date " + D : tail ? " and the date " + tail : "") + "?";
+    let ask = (() => {
+      if (q.kind === "design") return "The flag of " + TERM + " can be described like this: " + before + (before ? " " : "") + GAP + after + ".";
+      // a Russian date in both calendars: the row's answer is the calendar's name, or the date in the other one
+      const cal = answer.match(/^(.*?)\b(New|Old) Style\b/);
+      if (cal) {
+        const what = /^(?:date|fought|battle)$/i.test(label) ? T : /^(?:birth|born|death|died)$/i.test(label) ? "the " + (/^b/i.test(label) ? "birth" : "death") + " of " + T : "“" + label + "” in the account of " + T;
+        const given = (before.match(new RegExp(DATE)) || [at || (HAS_YEAR.test(ctx) ? (ctx.match(new RegExp(DATE)) || [""])[0] : "")])[0];
+        if (!/\d/.test(cal[1].replace(/\(.*?\)/g, ""))) { if (given) return "By which calendar is " + given + " the date of " + what + "?"; }
+        else if (DATE_ONLY.test(cal[1].trim().replace(/[,(]+$/, ""))) return "What is the " + cal[2] + " Style date of " + what + "?";
+      }
+      // ages
+      if (/\(\s*(?:aged?|at)(?: about)?$/i.test(before) || /^aged? /i.test(before) && /^[\d–\- ]+$/.test(answer)) {
+        const d = (before.match(new RegExp("^(" + DATE + ")(?=[ ,(])")) || [])[1], on = d && HAS_YEAR.test(d) ? " " + when(d) : "";
+        if (/^(?:death|died|dies|killed|executed|murdered|assassinated)/i.test(label)) return "How old was " + T + " at death" + on + "?";
+        return own ? say + on + ". How old was " + T + " at the time?" : clause ? "How old was " + T + " when " + clause.join(" ") + on + "?" : "How old was " + T + on + ", at the time of " + (proper ? "“" + label + "”" : np) + "?";
+      }
+      // continuation lines: the first line is the clue, this line is the rest of it
+      if (q.context) {
+        const place = /^\p{Lu}[\p{L}’' -]+(?:,|$)/u.test(answer) && !body;
+        if (/^(?:birth|born)$/i.test(label)) return ctxDate ? (place ? "Where was " : "What is known about the birth of ") + T + (place ? " born" : "") + " " + when(ctxDate) + "?" : "What else is known about the birth of " + T + ", besides this: " + flat(q.context.replace(/ · /g, ", ")) + "?";
+        if (/^(?:death|died|dies)$/i.test(label)) return (place ? "Where did " + T + " die" : "What is known about the death of " + T) + (ctxDate ? " " + when(ctxDate) : ", besides this: " + flat(q.context.replace(/ · /g, ", "))) + "?";
+        const c = flat(q.context.replace(/ · /g, ", "));
+        const told = clause ? say + " " + (ctxDate || new RegExp("^" + DATE).test(c) ? when(c) : ": " + c) : upper(np) + " of " + T + " " + be(plural(head)) + (ctxDate ? " dated " + ctxDate : " " + (/^[A-Z]/.test(c) ? ": " : "") + c);
+        return told.replace(" :", ":") + ". " + (body ? "The record adds: " + fragment + "." : "What else is known about this?");
+      }
+      // the labels that turn up on hundreds of cards
+      if (!after || tail) {
+        const late = tail ? " " + when(tail) : "";
+        if (/^(?:birth|born)$/i.test(label)) return isDate && !body ? "When was " + T + " born?" : !before || D ? (isDate ? "When was " : /^[\p{Lu}]/u.test(answer) ? "Where was " : "") + (isDate || /^[\p{Lu}]/u.test(answer) ? T + " born" + atW + late + "?" : TC + " was born" + atW + " " + GAP + late + ".") : TC + " was born " + fragment + ".";
+        if (/^(?:death|died|dies)$/i.test(label)) return isDate && !body ? "When did " + T + " die?" : (!before || D) && /^\p{Lu}/u.test(answer) ? "Where did " + T + " die" + atW + late + "?" : (!before || D) && !isDate ? "What is known about the death of " + T + atW + late + "?" : TC + " died " + fragment + ".";
+        if (!before && label === "Location" && q.artwork) return TC + " is held at " + GAP + ".";
+        if (!before && PLACE.has(l.toLowerCase())) return "Where " + be(many) + " " + T + late + "?";
+        if (!before && /^found$/i.test(label) && !isDate) return "Where " + (many ? "were " : "was ") + T + " found" + late + "?";
+      }
+      if (q.geo && !body) {
+        if (/^constitution$/i.test(label)) return "What date is given for the constitution in force in " + T + "?";
+        if (/^population growth$/i.test(label)) return "By how much has the population of " + T + " changed, and over which years?";
+        if (/^rank in /i.test(label)) return "How does " + T + " rank by population " + l.slice(5).replace(/^in (?!the |its )/, (m) => /^in (?:prefecture|province|state|country)/.test(l.slice(5)) ? "in its " : m) + "?";
+        if (/^(?:independence|statehood|abolition|unification)$/i.test(label)) return "When did " + T + " gain " + l + "?";
+        if (/^UN member(?:ship)?$/.test(label)) return "When did " + T + " join the United Nations?";
+        if (/^countries$/i.test(label)) return "Which country or countries " + (now ? "does " : "did ") + T + " lie in or touch?";
+        if (/^protected as$/i.test(label)) return "Under what name is " + T + ", or part of it, protected?";
+        if (/^area as drawn$/i.test(label)) return "How large was " + T + " as the map draws it?";
+        if (/^map year$/i.test(label)) return "Which year’s borders does the map of " + T + " show?";
+      }
+      if (/^(?:name )?meaning$|^name means$|^means$/i.test(label) && !body) return "What does the name " + (q.person || art ? "of " + T : "“" + TERM + "”") + " mean?";
+      const nm = label.match(/^(.+) means$/i); if (nm && !body) return "What does the " + nm[1].toLowerCase() + " of " + T + " mean?";
+      // a label with a preposition at its end: "Named for", "Home to", "Rests on"
+      if (prep && !body) {
+        const w0 = ws[i0] || "";
+        if (VERBS3.has(w0)) return "What does " + T + " " + w0.replace(/ies$/, "ie").replace(/([^i])es$/, (m, a) => /[sxz]$|ch$|sh$/.test(a) ? a : a + "e").replace(/([^se])s$/, "$1") + " " + ws.slice(i0 + 1).join(" ") + "?";
+        if (isPart(w0)) { const by = ws[ws.length - 1] === "by"; return (by ? "Who or what " : "What ") + (by ? be(many).replace(/^is$/, "was").replace(/^are$/, "were") + " " + T + " " + l + "?" : (many ? "were " : "was ") + T + " " + l + "?"); }
+        if (active(w0)) return "What is known about how " + T + " " + l + "?";
+        if (/^(?:home|capital|heir|patron|part|close|next|due|common|famous|active|similar|known|best known|now|early|successor|opposed|sacred|source|ancestor)\b/.test(l)) return "What " + be(many) + " " + T + " " + l + "?";
+        if (/^(?:god|goddess|lord|lady|king|queen|ruler|symbols?|head|son|daughter|brother|sister|wife|husband) of$/.test(l)) return "What or whom " + be(many) + " " + T + " the " + l + "?";
+        return quoted();
+      }
+      if (ws.length === 1 && VERBS3.has(ws[0]) && !/^(?:means|uses|lies)$/.test(ws[0]) && !body) return "What does " + T + " " + ws[0].replace(/([^s])s$/, "$1") + "?";
+      if (/^now in$/i.test(label) && !body) return "Where is " + T + " now?";
+      if (/^(?:before|after|in|on|at|under|over|by|from|with|during|since|until|among|near|for|to|behind|inside|outside|against)$/.test(ws[0]) && !body) return isDate ? "What date is given for " + T + " under the heading “" + label + "”?" : "What is recorded about " + T + " " + l + "?";
+      const adv = l.match(/^(.+) (today|now|then|later|earlier)$/); if (adv && !clause && !body) return "What " + (/today|now/.test(adv[2]) ? (plural(adv[1].split(" ").pop()) ? "are" : "is") : be(plural(adv[1].split(" ").pop()))) + " the " + adv[1] + " of " + T + " " + adv[2] + "?";
+      if (q.geo && !body && /^rain and heat$/i.test(label)) return "Which years do the rainfall and temperature figures for " + T + " cover?";
+      // an event
+      if (clause) {
+        if (!body && isDate) return "When " + (/^(?:was|were) /.test(clause[1]) ? clause[1].split(" ")[0] + " " + clause[0] + " " + clause[1].replace(/^\w+ /, "") + inT + "?" : "was it that " + clause.join(" ") + inT + "?");
+        if (/\b(?:called|named|renamed|nicknamed|known)$/.test(l) && !body) return "What " + (many ? "were " : "was ") + clause[0] + " " + clause[1].replace(/^(?:was|were) /, "") + inT + "?";
+        if (body && (D || /^(?:by|in|on|at|from|under|near|to|with|between|after|before|for|about|around|c\.|probably|perhaps|possibly|late|early|mid|until|over|nearly|as)\b/i.test(before) || !before) && !(before && !D && /^[A-Z]/.test(before) && !/^(?:By|In|On|At|From|Under|Near|To|With|Between|After|Before|For|About|Around|Probably|Perhaps|Possibly|Late|Early|Mid|Until|Over|Nearly|As)\b/.test(before)))
+          if (before) return say + inT + " " + (D ? fragment : fragment[0].toLowerCase() + fragment.slice(1)) + ".";
+        if (!body && /^(?:by|in|on|at|from|under|near|to|with|between|after|before|for|until|over|as|when|during|along|inside|across|off|beside|outside)\b/i.test(answer)) return say + inT + " " + GAP + ".";
+        if (!body && /^(?:about |around |nearly |some |over |more than )?[\d,.]+/.test(answer)) return say + inT + ". What figure is given for this?";
+        if (!before && tail) return "What is known about how " + clause.join(" ") + inT + " " + when(tail) + "?";
+        const ld = before.match(new RegExp("^(" + DATE + ")(?=[ ,;(])")); if (ld && HAS_YEAR.test(ld[1])) return say + inT + " " + when(ld[1]) + before.slice(ld[1].length) + (/[(–-]$/.test(before) ? "" : " ") + GAP + after + ".";
+        if (body) return "The record says that " + clause.join(" ") + inT + ": " + fragment + ".";
+        return "What is known about how " + clause.join(" ") + inT + "?";
+      }
+      if (!body) {   // the figure boxes, and the plain measures
+        const of = (w) => "The " + l + " of " + T + (q.year ? " in " + q.year + " was " : " " + w + " ") + GAP + ".";
+        if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Surface area|Maximum depth|Average depth|Elevation|Capital|Main export|Largest city|Highest point)$/.test(label)) return of("is");
+        if (label === "Artist") return "The artist who created " + T + " was " + GAP + ".";
+        if (label === "Range" && q.kind === "figure") return "The mountain range that includes " + T + " is the " + GAP + ".";
+        if (/^(?:Country|State|Province)$/.test(label)) return TC + " is in " + GAP + ".";
+        if (label === "Prefecture") return TC + " is in the prefecture of " + GAP + ".";
+      }
+      // a noun
+      const named = proper && !label.split(" ").slice(1).some(w => /^\p{Ll}/u.test(w) && !/^(?:of|the|and|de|la|le)$/.test(w)) && ws.length < 5 && !/(?:[’']s)\b/.test(first) && !/[A-Z]/.test(first.slice(1));
+      const ofT = (HAS.has(head) || PEOPLE.test(label) || q.kind === "figure" ? " of " : " in the case of ") + T, who = PEOPLE.test(label) && !/^\d/.test(answer);
+      const year = q.year ? " in " + q.year : "";
+      if (named) return body && !D && !tail ? "In the account of " + T + ", “" + label + "” stands for " + fragment + "." : isDate && !body ? "What date goes with “" + label + "” in the account of " + T + "?" : "What is recorded about “" + label + "”" + (at ? " " + when(at) : tail ? " " + when(tail) : "") + " in connection with " + T + "?";
+      const odd = ws.length > 1 && (IRREGULAR.has(ws[0]) || isVerb(ws[0]) && (!/ed$/.test(ws[0]) || PREP.test(ws[1])) || /^(?:unlike|as|like|not|no|how|why|who|what|if|so)$/.test(ws[0]) || ws.slice(1).some(w => /^(?:to|into|for|by|as|from|at|under|after|before)$/.test(w)) && !/^(?:road|right|way|route|threat|reason|name|word|term|claim|link|time|tax|tribute)/.test(l));
+      if (odd && (!body || D && !after || tail && !before)) return isDate && !body ? "What date goes with the words “" + l + "” in the account of " + T + "?" : quoted();
+      if (!body && isDate) return "What date is given for " + np + ofT + "?";
+      if (!body || D && !after || tail && !before) return (who ? "Who " : "What ") + be(plural(head)) + " " + np + ofT + (D ? " " + when(D) : tail ? " " + when(tail) : year) + "?";
+      return "One entry in the account of " + T + ", “" + label + "”, reads: " + before + (before && !/[(–-]$/.test(before) ? " " : "") + GAP + after + ".";
+    })();
+
+    if (q.besides) ask = /\?$/.test(ask) ? ask.slice(0, -1) + (ask.includes(", besides this: ") ? "; " : ", besides this: ") + q.besides + "?" : ask.slice(0, -1) + " (besides this: " + q.besides + ").";
+
+    /* ---- the background's own sentence ---- */
+    if (!q.plain && !q.besides && !q.flag && !q.hide && !q.subject && core.length > 3 && !/^[\d,.–\- ]+$/.test(core) && !gives(q.title)) {
+      const stems = wordsOf(label), near = [...(before + " " + after + " " + q.context).matchAll(/\d{3,4}/g)].map(m => m[0]);
+      const all = new RegExp("(?<![\\p{L}\\d])" + rxq(core) + "(?![\\p{L}\\d])", "giu"); let best = null;
+      for (const s of sentencesOf(abs)) {
+        if ((s.match(all) || []).length !== 1) continue;   // one blank to a question
+        const n = s.split(" ").length; if (n < 9 || n > 45 || /[“‘(][^”’)]*$/.test(s.replace(/[\p{L}]’[\p{L}]/gu, "")) ) continue;
+        const have = new Set(wordsOf(s.replace(all, ""))), has = termRx.test(s); termRx.lastIndex = 0;
+        const score = stems.filter(w => have.has(w)).length * 3 + near.filter(y => s.includes(y)).length * 2 + (core.split(" ").length >= 3 ? 2 : 0) + (has ? 1 : 0);
+        if (score >= 3 && (!best || score > best.score)) best = { s, n, has, score };
+      }
+      if (best) {
+        let s = best.s.replace(all, GAP).replace(termRx, TERM); if (s[0] === TERM) s = CAP + s.slice(1);
+        if (best.has) return html(s);
+        if (clue && (clue + " " + s).split(" ").length <= 60) return html(clue + " " + s);
+      }
+    }
+    return html((clue ? clue + " " : "") + ask) + (ask.endsWith("?") ? "<br>" + blank : "");
+  }
+
+  window.FolioDerivativeClues = { REVIEWED_DATES, WW2_ACTIONS, WW2_PEOPLE, REVIEWED_DETAILS, historyDateClue, factSentence };
 })();
