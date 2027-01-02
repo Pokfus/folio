@@ -35,15 +35,56 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2525", released: "2026-12-31T04:51Z" };
+window.FOLIO_VERSION = { v: "1.2526", released: "2027-01-02T03:58Z" };
 
 window.CHANGELOG = [
   {
-    d: "2026-12-31",
-    t: "New history and science cards and three planned collections",
+    d: "2027-01-02",
+    t: "Astronomy and ecology cards, fuller questions and historical borders",
     items: [
+      "The glossary distinguishes the Shōsōin medicines from the wider collection and links the priest-king to the right figure in India and Mesopotamia.",
+      "<b>Astronomy</b> gains 200 cards and 838 follow-up questions, <b>Biology</b> gains 100 cards, and the glossary gains 279 entries and 15 revised definitions.",
+      "Follow-up questions about a card’s details are now written by hand, each a full sentence with clues, in place of automatic ones.",
+      "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
+      "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
+      "One question is removed from <b>What share?</b>.",
+      "Date questions are now written by hand, one for each date on a card, in place of garbled automatic ones.",
+      "47 cards, mostly in the history collections, are corrected: some that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
+      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks."
+    ],
+  },
+  {
+    d: "2027-01-01",
+    t: "Japan, Russia and Mughal India rechecked, and early Rome’s borders",
+    items: [
+      "Oceans, seas, straits, bays and lakes on <b>Atlas</b> windows are now filled in gold like states, and the window opens on the whole water.",
+      "85 cards about battles and sieges now have an <b>Atlas</b> window marking where the fighting took place.",
+      "The <b>Roman Kingdom</b>’s borders are redrawn as an estimate: a belt round the city at first, and from 600 BCE the land from the sea to the Alban Hills.",
+      "<b>Find it</b> now accepts a tap anywhere inside a desert, plain, large lake or large island, not only near its middle.",
+      "Maps on <b>Geography</b> cards now shade more deserts, plains, lakes and islands instead of marking a dot.",
+      "One question is removed from <b>What share?</b>.",
+      "On wider screens, a collection finished for the day shows its check mark without the words “Done today”.",
+      "A finished minigame’s tile on the home page shows its check mark or star without the word “Played” or “Perfect”.",
+      "100 <b>Russia</b> cards, from Peter the Great’s last reforms to Borodino, are rechecked, with corrected dates and a new table each.",
+      "The 99 glossary entries that go with those <b>Russia</b> cards are rewritten with more sources.",
+      "8 of those <b>Russia</b> cards gain a picture, and 4 picture descriptions are corrected.",
+      "100 <b>India</b> cards on the Mughals and the states that followed them are rewritten for beginners and rechecked against their sources.",
+      "99 <b>India</b> cards gain a picture, and 16 gain a place on the map.",
+      "99 glossary entries on Mughal and 18th-century India are rewritten or added.",
+      "Rewrote and rechecked 100 more <b>Japan</b> cards, on the age of civil war, its unifiers and the first Europeans, adding tables, pictures and maps.",
+      "100 new <b>Ancient Mesopotamia</b> cards, each with a matching glossary entry and dated follow-up questions; 55 have a picture."
+    ]
+  },
+  {
+    d: "2026-12-31",
+    t: "More Atlas coverage, new cards and three planned collections",
+    items: [
+      "The <b>Atlas</b> now shows more states in 4,349 years, including every year from 1969 to 1990, when the map used to be blank.",
+      "The last 100 <b>World History</b> cards are rechecked against their sources and gain tables and think-it-through questions.",
+      "97 <b>World History</b> cards gain a picture.",
+      "74 glossary entries on the world since 1918 are rewritten with more sources.",
       "Great Britain, the Middle Ages and the Netherlands join Planned, each with nine decks and 40 subdecks.",
-      "<b>Ancient Mesopotamia</b> opens with 100 cards, 400 derivative questions and 73 new glossary entries.",
+      "<b>Ancient Mesopotamia</b> opens with 200 cards, 807 derivative questions, 150 new glossary entries.",
       "<b>France</b> opens with 100 cards in <b>Gaul and the Franks</b>, 466 derivative questions and 70 new glossary entries.",
       "<b>Astronomy</b> gains 100 cards with 403 derivative questions, 98 new glossary entries and two revised definitions.",
       "<b>Historical States</b> gains five classical world cards and <b>Biology</b> gains 100 Animal Form and Function cards, 79 new glossary entries and 19 revised definitions.",
@@ -59,7 +100,13 @@ window.CHANGELOG = [
       "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck.",
       "Revised 70 <b>Glossary</b> entries and 56 cards, including Astronomy, Biology, Visual Art and Ancient Egypt, with clearer dates, sources and picture credits.",
       "The table on each card now closes and reopens with the <b>Background</b> section.",
-      "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table."
+      "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table.",
+      "Rechecked <b>India</b> cards 101 to 400 against their sources, correcting facts and dates and adding a table to every one.",
+      "125 more <b>India</b> cards now have a picture.",
+      "Seven <b>Russia</b> cards gain a picture.",
+      "Rechecked the first 300 <b>Russia</b> cards against their sources, correcting facts and dates and adding a table to every one.",
+      "Rewrote and rechecked the first 300 <b>Japan</b> cards, from the Old Stone Age to the Muromachi age, correcting facts and dates and adding tables, pictures and maps.",
+      "74 new map cards and 68 new glossary entries complete <b>The states and union territories</b>, <b>The capitals</b> and <b>Other great cities</b> in India’s Geography collection."
     ]
   },
   {

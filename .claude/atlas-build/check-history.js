@@ -56,6 +56,14 @@ const note = (m) => { if (!quiet) console.log(`        \x1b[2m${m}\x1b[0m`); };
    against Cliopatria's faces; a failure names a fault of the source or of the conflation, never a fact to bend. */
 const ASSERT = [
   // [place, lon, lat, year, "in" | "out", entity id]
+  // Keep the two sides of each long shared line separate. An overlap with
+  // the wrong neighbour is a failure even if the correct owner is present.
+  ["Washington", -77.011, 38.901, 1970, "in", "pol:united_states"], ["Washington", -77.011, 38.901, 1970, "out", "pol:canada"],
+  ["Ottawa", -75.702, 45.419, 1970, "in", "pol:canada"], ["Ottawa", -75.702, 45.419, 1970, "out", "pol:united_states"],
+  ["Luanda", 13.232, -8.836, 2000, "in", "pol:angola"], ["Luanda", 13.232, -8.836, 2000, "out", "pol:democratic_republic_of_the_congo"],
+  ["Kinshasa", 15.313, -4.328, 2000, "in", "pol:democratic_republic_of_the_congo"],
+  ["Algiers", 3.049, 36.765, 1980, "in", "pol:algeria"], ["Algiers", 3.049, 36.765, 1980, "out", "pol:france_fifth_republic"],
+  ["Baghdad", 44.392, 33.341, 2021, "in", "pol:iraq"], ["Baghdad", 44.392, 33.341, 2021, "out", "pol:united_states"],
   ["Lisbon", -9.139, 38.708, 1601, "in", "pol:portugal_1800"], ["Lisbon", -9.139, 38.708, 1651, "in", "pol:portuguese_empire"],
   ["Gao", -0.05, 16.2667, 1594, "in", "pol:songhai"], ["Gao", -0.05, 16.2667, 1608, "out", "pol:songhai"],
   ["Rome", 12.48, 41.90, -300, "in", "pol:rome"], ["Rome", 12.48, 41.90, -100, "in", "pol:rome"], ["Rome", 12.48, 41.90, 100, "in", "pol:rome"], ["Rome", 12.48, 41.90, 300, "in", "pol:rome"],
@@ -411,7 +419,7 @@ function run() {
   {
     let epochs = 0, borderBad = 0, borderOpenBad = 0, coastBad = 0, crossBad = 0, contestedBad = 0, sameSide = 0;
     const samples = [], coastSamples = []; const crossSites = new Map(), crossByLod = [0, 0, 0];
-    /* The 1800 and 1900 series reuse the SAME Greenland hairpin (arcs 67953 × 67955 on 2026-12-24).
+    /* The 1800 and 1900 series and the postwar Denmark series reuse the SAME Greenland hairpin (arcs 67953 × 67955 on 2026-12-24).
        Measured in 10 and 4 alive sets respectively. The two inner vertices miss by one quantum of longitude
        at 67° N (about 11 m). Pin both complete segments in source units regardless of order or direction.
        Any other crossing fails, even at this location, and a listed fault that disappears must be removed. */
@@ -420,7 +428,7 @@ function run() {
       [[-53.8865, 67.1355], [-53.84625, 67.13925]],
       [[-53.8465, 67.13925], [-53.86275, 67.13375]],
     ].map((pair) => segmentKey(...pair.map((p) => p.map((v) => Math.round(v / Q))))).sort().join("|");
-    const KNOWN_CROSSINGS = ["pol:greenland", "pol:greenland_1800"].map((entity) => ({
+    const KNOWN_CROSSINGS = ["pol:greenland", "pol:greenland_1800", "pol:denmark_modern"].map((entity) => ({
       entity, at: [-53.8464, 67.1392], segments: greenland, why: "west Greenland coast hairpin, one quantum apart (1900 audit N10, 1800 audit N17)",
     }));
     const knownCross = new Map();
@@ -477,7 +485,11 @@ function run() {
     // set the two coarse levels now have 11 + 10 crossings instead of 2 + 4. The new 1603 set repeats 5.
     // 1904/1154 coarse, 254 distinct pairs × LOD. No changed segments beyond 1595–1608, no new finest
     // crossings. Preserve the two exact Greenland exceptions and the existing quarter-margin formula.
-    const COARSE_MEASURED = 3058, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
+    // 2026-12-31. The 253 additional series and 106 extended ones bring
+    // previously empty epochs and their coasts into this count. 4,405 at
+    // level 0 and 2,154 at level 1, 338 distinct arc pairs × level. No
+    // new finest-level intersection outside the pinned Greenland hairpin.
+    const COARSE_MEASURED = 6559, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
     (fine || coarse > COARSE_BUDGET) ? bad("per epoch: no two drawn segments of the alive faces cross at the finest level, and under " + COARSE_BUDGET + " at the coarser levels", `${crossBad} (${crossSites.size} distinct arc pairs × LOD; per LOD ${crossByLod.join("/")}); ${(verbose ? samples : samples.slice(0, 6)).filter((s) => s.startsWith("crossing")).join("; ")}`) : ok("per epoch: no two drawn segments of the alive faces cross at the finest level; coarser levels within budget", `${coarse} coarse-level crossings over all alive sets (budget ${COARSE_BUDGET}; per LOD ${crossByLod.join("/")}, ${crossSites.size} distinct arc pairs × LOD)`);
     contestedBad ? bad("per epoch: a contested face's partners are alive", `${contestedBad}`) : ok("per epoch: a contested face's partners are alive");
   }
@@ -515,7 +527,49 @@ function run() {
     // Norwegian epochs and complete path (1200/installed/seam.csv).
     const norway = "pol:kingdom_of_norway|self|16.9,68.1";
     const norwayLine = [[66886, 272321], [68224, 272481], [66886, 272321]];
+    // The expanded intervals expose these short gaps and retraced edges.
+    // Pin the complete directed paths in source units and their time limits.
+    // A changed line, even with the same rounded midpoint, is a new finding.
+    const datedEdges = {
+      "pol:first_sealand_dynasty|pol:babylonia|48.1,30.8": {
+        from: -1600, to: -1459, paths: [[[192340, 123297], [192381, 123288]]],
+        why: "The 1,010 m segment faces Babylonia across a gap between 67 and 100 m at its midpoint."
+      },
+      "pol:vakataka_kingdom|pol:gupta|75.0,24.5": {
+        from: 490, to: 500, paths: [[[300148, 98003], [300136, 98003]]],
+        why: "The 304 m segment faces the Gupta line across a gap between 67 and 100 m."
+      },
+      "pol:kalmar_union|self|16.9,68.1": {
+        from: 1402, to: 1428, paths: [norwayLine],
+        why: "The Kalmar Union repeats the same out-and-back segment as the Norwegian row."
+      },
+      "pol:timurid_empire|self|71.6,38.8": {
+        from: 1497, to: 1501, paths: [[[286674, 154955], [286197, 155472], [286674, 154955]]],
+        why: "A 17,701 m segment returns along itself inside the Timurid face."
+      },
+      "pol:spanish_empire|self|-73.8,-43.3": {
+        from: 1828, to: 1833, paths: [[[-295141, -173276], [-295172, -173313]], [[-295172, -173313], [-295150, -173279]]],
+        why: "A narrow notch on Chiloé. The 135 m probes cross its two sides, while the 33 m probes stay in the notch."
+      },
+      "pol:german_africa|pol:british_africa|20.9,-22.0": {
+        from: 1885, to: 1889, paths: [[[83792, -87832], [83807, -87831]]],
+        why: "The 388 m segment and its neighbour are separated by less than 67 m at the midpoint."
+      },
+      "pol:france_third_republic|pol:andorra|1.6,42.6": {
+        from: 1938, to: 1938, paths: [[[6292, 170537], [6172, 170597], [6111, 170594], [5994, 170561], [5946, 170563]]],
+        why: "The French and Andorran lines run almost together. Even the 4 m probe on the other side reaches Andorra."
+      },
+      "pol:british_africa|self|47.7,31.0": {
+        from: 1943, to: 1944, paths: [[[190956, 124059], [190620, 123802], [190956, 124059]]],
+        why: "The wartime British row retraces its 10,731 m segment at the head of the Gulf."
+      },
+      "pol:russian_federation|pol:estonia|27.5,58.5": {
+        from: 1992, to: 2021, paths: [[[110158, 234098], [110160, 234113]]],
+        why: "Lake Peipus. The same 418 m open edge as in 1600 faces Estonia across a gap under 67 m."
+      }
+    };
     const KNOWN_ONE_SIDED = {
+      ...Object.fromEntries(Object.entries(datedEdges).map(([key, edge]) => [key, edge.why])),
       [norway]: "Norway, 1199–1201. Both offsets lie on the mainland beside a retraced arc (1200 audit A5).",
       [bohemia]: "Bohemia, 1300. The open line doubles back inside the northern boundary (1300 audit A6).",
       [horde]: "Golden Horde, 1399–1401. Both offsets land inside the face beside the Lithuanian junction.",
@@ -532,19 +586,38 @@ function run() {
       "pol:soviet_1920|pol:estonia_1918|27.5,58.5": "the same line in 1920: Cliopatria's Soviet republics of 1920 (the League window's states) and Estonia meet along the Narva–Pskov line within 135 m without sharing it",
     };
     const wx = (x, px) => { let d = x - px; if (d > X180) d -= 2 * X180; else if (d < -X180) d += 2 * X180; return d; };
+    // A coastline ring is shared by many dated faces. Key it by the actual
+    // directed arcs to avoid storing millions of copies of island vertices.
     const ringCache = new Map();
-    const ringOf = (fi, ri) => { const k = fi + ":" + ri; let r = ringCache.get(k); if (r) return r; const pts = []; for (const ref of T.faces[fi].rings[ri]) { let g = geom(Math.abs(ref) - 1, LODS - 1); if (ref < 0) g = g.slice().reverse(); for (let i = pts.length ? 1 : 0; i < g.length; i++) pts.push(g[i]); } let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity, wrap = false; for (let i = 0; i < pts.length; i++) { if (pts[i][1] < y0) y0 = pts[i][1]; if (pts[i][1] > y1) y1 = pts[i][1]; if (pts[i][0] < x0) x0 = pts[i][0]; if (pts[i][0] > x1) x1 = pts[i][0]; if (i && Math.abs(pts[i][0] - pts[i - 1][0]) > X180) wrap = true; } r = { pts, y0, y1, x0, x1, wrap };
+    const ringOf = (fi, ri) => { const k = T.faces[fi].rings[ri].join(","); let r = ringCache.get(k); if (r) return r; const pts = []; for (const ref of T.faces[fi].rings[ri]) { let g = geom(Math.abs(ref) - 1, LODS - 1); if (ref < 0) g = g.slice().reverse(); for (let i = pts.length ? 1 : 0; i < g.length; i++) pts.push(g[i]); } let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity, wrap = false; for (let i = 0; i < pts.length; i++) { if (pts[i][1] < y0) y0 = pts[i][1]; if (pts[i][1] > y1) y1 = pts[i][1]; if (pts[i][0] < x0) x0 = pts[i][0]; if (pts[i][0] > x1) x1 = pts[i][0]; if (i && Math.abs(pts[i][0] - pts[i - 1][0]) > X180) wrap = true; } r = { pts, y0, y1, x0, x1, wrap };
       /* a ring that spans more than half the globe once unwrapped (the Soviet republics of 1920, the Baltic to Chukotka: 190°) folds over itself when its longitudes are
          unwrapped about a test point on the far side (Canada), and the even-odd rule then finds the point inside it (2026-10-25, the League's 1920 states). Such a ring is
          tested on its own continuous longitudes instead, the point shifted by a whole turn either way. */
       /* …and so does any ring whose span holds the test point's antimeridian (the Soviet republics' 20°E–180° ring torn about a point in Canada): every ring that closes on
          its own continuous longitudes (all but a ring round a pole) is tested that way */
-      { const u = [pts[0].slice()]; for (let i = 1; i < pts.length; i++) { let x = pts[i][0]; while (x - u[i - 1][0] > X180) x -= 2 * X180; while (u[i - 1][0] - x > X180) x += 2 * X180; u.push([x, pts[i][1]]); } if (Math.abs(u[u.length - 1][0] - u[0][0]) < X180) { r.upts = u; r.ux0 = Infinity; r.ux1 = -Infinity; for (const q of u) { if (q[0] < r.ux0) r.ux0 = q[0]; if (q[0] > r.ux1) r.ux1 = q[0]; } } }
+      if (!wrap && Math.abs(pts[pts.length - 1][0] - pts[0][0]) < X180) {
+        r.upts = pts; r.ux0 = x0; r.ux1 = x1;
+      } else { const u = [pts[0].slice()]; for (let i = 1; i < pts.length; i++) { let x = pts[i][0]; while (x - u[i - 1][0] > X180) x -= 2 * X180; while (u[i - 1][0] - x > X180) x += 2 * X180; u.push([x, pts[i][1]]); } if (Math.abs(u[u.length - 1][0] - u[0][0]) < X180) { r.upts = u; r.ux0 = Infinity; r.ux1 = -Infinity; for (const q of u) { if (q[0] < r.ux0) r.ux0 = q[0]; if (q[0] > r.ux1) r.ux1 = q[0]; } } }
       ringCache.set(k, r); return r; };
     const inRing = (px, py, pts) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const ax = wx(pts[i][0], px), ay = pts[i][1], bx = wx(pts[j][0], px), by = pts[j][1]; if ((ay > py) !== (by > py) && 0 < ((bx - ax) * (py - ay)) / (by - ay) + ax) c = !c; } return c; };
     const inPlain = (px, py, pts) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const ax = pts[i][0], ay = pts[i][1], bx = pts[j][0], by = pts[j][1]; if ((ay > py) !== (by > py) && px < ((bx - ax) * (py - ay)) / (by - ay) + ax) c = !c; } return c; };
     const ringsByFace = [];
-    const inFace = (px, py, fi) => { let c = false; const rs = ringsByFace[fi] || (ringsByFace[fi] = T.faces[fi].rings.map((_, ri) => ringOf(fi, ri))); for (const r of rs) { if (py < r.y0 || py > r.y1 || (!r.wrap && !r.upts && (px < r.x0 || px > r.x1))) continue; if (r.upts ? [-1, 0, 1].some((k) => { const sx = px + k * 2 * X180; return sx >= r.ux0 && sx <= r.ux1 && inPlain(sx, py, r.upts); }) : inRing(px, py, r.pts)) c = !c; } return c; };
+    const inFace = (px, py, fi) => {
+      let face = ringsByFace[fi];
+      if (!face) {
+        const rings = T.faces[fi].rings.map((_, ri) => ringOf(fi, ri));
+        let y0 = Infinity, y1 = -Infinity;
+        for (const r of rings) { y0 = Math.min(y0, r.y0); y1 = Math.max(y1, r.y1); }
+        face = ringsByFace[fi] = { rings, y0, y1 };
+      }
+      if (py < face.y0 || py > face.y1) return false;
+      let c = false;
+      for (const r of face.rings) {
+        if (py < r.y0 || py > r.y1 || (!r.wrap && !r.upts && (px < r.x0 || px > r.x1))) continue;
+        if (r.upts ? [-1, 0, 1].some((k) => { const sx = px + k * 2 * X180; return sx >= r.ux0 && sx <= r.ux1 && inPlain(sx, py, r.upts); }) : inRing(px, py, r.pts)) c = !c;
+      }
+      return c;
+    };
     const seen = new Set(), found = new Map(); let epochs = 0, tested = 0, skipped = 0;
     for (let yi = 0; yi + 1 < years.length; yi++) {
       const y = years[yi]; const faces = aliveAt(y); if (!faces.length) continue; const key = faces.join(","); if (seen.has(key)) continue; seen.add(key); epochs++;
@@ -565,6 +638,9 @@ function run() {
         if (!why) continue;
         const ent = H.entities[T.faces[own].entity].id;
         let rk = `${ent}|${other}|${(Math.round(mx * Q * 10) / 10).toFixed(1)},${(Math.round(my * Q * 10) / 10).toFixed(1)}`;
+        const edge = datedEdges[rk];
+        if (edge && (Q !== 0.00025 || y < edge.from || years[yi + 1] - 1 > edge.to ||
+          !edge.paths.some((path) => g.length === path.length && g.every(([x, y], i) => x === path[i][0] && y === path[i][1])))) rk += "|unexpected";
         if (rk === peipus && (y !== 1600 || years[yi + 1] !== 1602 || lineKey(g) !== peipusLine)) rk += "|unexpected";
         if (rk === horde && (y !== 1399 || years[yi + 1] !== 1402 || found.has(rk) ||
           g.length !== hordeSpur.length || !g.every((pt, i) => pt[0] === hordeSpur[i][0] && pt[1] === hordeSpur[i][1]))) rk += "|unexpected";

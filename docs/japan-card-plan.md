@@ -449,7 +449,7 @@ that comes to hand.
     jp-055  Continental immigrants and their skills
     jp-056  The introduction of writing to Japan
     jp-057  The earliest inscriptions found in Japan
-    jp-058  The Kofun aristocracy
+    jp-058  The Kofun aristocracy and its titles (kabane)
     jp-059  The end of the Kofun age
     jp-060  Japan in East Asia by 550
 
@@ -529,11 +529,11 @@ that comes to hand.
     jp-124  The decline of public land
     jp-125  Provincial governors and the zuryō
     jp-126  Kebiishi
-    jp-127  The Heian calendar and the ritual year
+    jp-127  The Engishiki and the ritual year
     jp-128  Onmyōdō
     jp-129  Taboo, direction and daily life at court
     jp-130  Sugawara no Michizane
-    jp-131  The end of the embassies to China
+    jp-131  Ennin and the last embassies to China
     jp-132  Heian Japan without China
     jp-133  Kūkai
     jp-134  Shingon Buddhism
@@ -608,7 +608,7 @@ that comes to hand.
     jp-197  Battle of Yashima
     jp-198  Battle of Dan-no-ura
     jp-199  The Tale of the Heike
-    jp-200  What the Genpei War settled
+    jp-200  Emperor Go-Shirakawa and what the Genpei War settled
 
 ## The Warrior Age
 

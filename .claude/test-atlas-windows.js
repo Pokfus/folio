@@ -243,7 +243,7 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
          build-card-faces.js documents, the three reasons' lists do not overlap, and the union is exactly the locator cards the registry and the cards define as water. The rule is re-derived here
          from the registry and the cards themselves, not read back from the file it checks. */
       const R = require("./places-registry.js"), { loadCards } = require("./card-io.js");
-      const reg = R.loadRegistry(), WATER_KINDS = new Set(["river", "lake", "sea", "ocean", "strait", "gulf"]), NAME = /\b(lake|lagoon|loch|lough|bay|gulf|strait|channel|sea|river)\b/i;
+      const reg = R.loadRegistry(), WATER_KINDS = new Set(["river", "lake", "sea", "ocean", "strait", "gulf"]), NAME = /\b(lake|lagoon|loch|lough|bay|gulf|straits?|channel|sea|ocean|river)\b/i;
       const expReg = [], expDecl = [], expName = [], resolvedKind = {};
       for (const c of loadCards().cards) {
         if (!c.locator) continue;

@@ -184,6 +184,29 @@ const tapCentre = async (page) => { const box = await (await page.$(".atlas2-can
     check("no page errors", errors.length === 0, errors.slice(0, 3).join(" | "));
     await page.close();
   }
+  /* (c2) THE BORDERS OF THE PAST COME BACK TOO (2027-01-02, on a report: Find it asked for a state "as it stood in 1451" on a board with no border at all). The history's style and arc
+     tables were kept as objects of the dead context, so a past year drew nothing while historyOK() said it had. The picture is what is compared: the same view before and after. */
+  console.log("\n\x1b[1m(c2) a past year after a lost and restored context\x1b[0m\n");
+  {
+    const page = await browser.newPage({ viewport: { width: 800, height: 600 } });
+    await page.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });
+    const errors = errorsOf(page), dead = [];
+    page.on("console", (m) => { if (/does not belong to this context/.test(m.text())) dead.push(m.text()); });
+    await page.goto(base + "#map", { waitUntil: "load" });
+    await ready(page);
+    await page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2; c.setLayers({ relief: false }); c.setView(78, 20, 2); c.setYear(1451); });
+    const settled = () => page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return !c.renderer.lost && c.renderer.levelLoaded(2) && c.tilesSettled() && c.waterSettled() && c.historyOK() && !c.timeInfo().fading; }, null, { timeout: 60000 }).then(() => sleep(600)).then(() => true, () => false);
+    const shot = (key) => page.evaluate((key) => { const c = document.querySelector(".atlas2").__atlas2, g = c.renderer.gl.canvas; c.renderer.render(c.view); const o = document.createElement("canvas"); o.width = g.width; o.height = g.height; const x = o.getContext("2d"); x.drawImage(g, 0, 0); const d = x.getImageData(0, 0, o.width, o.height).data, was = window.__shot; if (key === "before") { window.__shot = d; return 0; } let n = 0; for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - was[i]) + Math.abs(d[i + 1] - was[i + 1]) + Math.abs(d[i + 2] - was[i + 2]) > 24) n++; return n / (d.length / 4); }, key);
+    check("1451 is drawn before the loss", await settled()); await shot("before");
+    await page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2; window.__ext = c.renderer.gl.getExtension("WEBGL_lose_context"); window.__ext.loseContext(); });
+    await sleep(300); await page.evaluate(() => window.__ext.restoreContext()); await sleep(300);
+    check("...and the history is in again after the restore", await settled());
+    const diff = await shot("after");
+    check("the past year's states and borders are the picture they were (under 0.2% of the pixels differ)", diff < 0.002, (diff * 100).toFixed(2) + "%");
+    check("nothing of the dead context is used", dead.length === 0, dead.length + " warnings");
+    check("no page errors", errors.length === 0, errors.slice(0, 3).join(" | "));
+    await page.close();
+  }
   console.log("\n\x1b[1m(d) a worker that fails to start\x1b[0m\n");
   {
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
