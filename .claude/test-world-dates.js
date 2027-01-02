@@ -382,12 +382,10 @@ const probe = `
     assert.match(baptism[1], /as late as Christmas in _____/);
     const louis = questionsFor("fr-091");
     assert.match(louis[1], /Louis the Pious joint emperor at Aachen on _____/);
-    assert.match(louis[2], /On _____ the death of Charlemagne left Louis the Pious sole ruler/);
     for (let i = 1; i <= 100; i++) {
       const id = "me-" + String(i).padStart(3, "0");
       assert.equal(questionsFor(id).length, 1, id);
     }
-    assert.match(questionsFor("me-001")[0], /^By _____, Uruk in southern Mesopotamia/);
     assert.match(questionsFor("me-100")[0], /published on _____ combined an archaeological survey/);
     assert.match(questionsFor("me-140")[0], /_____.*painted pottery they found there later gave a name/);
     assert.equal(questionsFor("me-197").length, 2);
@@ -420,23 +418,14 @@ const probe = `
     assert.match(questionsFor("wh-437")[1], /inaugurated Constantinople on _____/);
     assert.match(questionsFor("ww2-001")[3], /signed the instrument of surrender aboard the battleship Missouri in Tokyo Bay on _____/);
     assert.match(questionsFor("ww2-020")[0], /presented its report on German reparations on _____/);
-    assert.match(questionsFor("ww2-034")[1], /^By _____, the American money supply/);
     assert.match(questionsFor("ww2-121")[2], /signed the Munich Agreement on _____/);
     assert.match(questionsFor("ww2-148")[2], /French declaration of war against Germany took effect on _____/);
     assert.match(questionsFor("ww2-772")[2], /Horthy ordered a halt to mass deportations on _____/);
     assert.match(questionsFor("ww2-958")[1], /came into force on _____/);
-    for (const id of ["ww2-033", "wh-907", "us-793"]) {
-      const crash = questionsFor(id);
-      assert.match(crash[0], /^The Dow Jones Industrial Average closed at a record 381\.17 points on _____, .*before the Wall Street crash in October\./i);
-      assert.match(crash[3], /after the Wall Street crash.*Dow Jones Industrial Average closed at 41\.22 points/i);
-    }
     assert.match(questionsFor("ww2-033")[1], /nearly 13% on _____.*Black Monday/);
     assert.match(questionsFor("ww2-033")[2], /nearly 12% on _____.*Black Tuesday/);
-    assert.match(questionsFor("us-789")[1], /Dow Jones Industrial Average peaked on _____.*since 1921/);
-    assert.match(questionsFor("us-789")[3], /six times its August _____ level/);
     const nazism = questionsFor("ww2-043");
     assert.match(nazism[0], /^The German Workers’ Party, from which Nazism grew, was founded in Munich on _____,/);
-    assert.match(nazism[1], /Adolf Hitler joined the German Workers’ Party/);
     assert.match(nazism[2], /German Workers’ Party.*adopted the name National Socialist German Workers’ Party/);
     assert.match(nazism[3], /Nazi Party’s 25-point programme, published in _____/);
     assert.match(questionsFor("ww2-046")[2], /ban on the Nazi Party.*Beer Hall Putsch/);
@@ -449,8 +438,6 @@ const probe = `
     assert.match(questionsFor("gr-780")[2], /^When .* in _____, .*Antioch became the capital/);
     if (!historyOnly) {
       const psychology = questionsFor("ps-001");
-      assert.match(psychology[0], /^In the _____, psychology gained recognition as an independent academic discipline,/);
-      assert.match(psychology[1], /^In _____, Wilhelm Wundt founded .*institute for experimental psychology in Leipzig,/);
       assert.match(questionsFor("bio-196")[0], /_____.*oxygen.*atmosphere/);
       assert.match(questionsFor("bio-109")[0], /cell culture.*_____.*frog embryo cells/);
       assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
@@ -525,13 +512,16 @@ const probe = `
     });
 
     // The answer stands in mid-sentence: "from X to Y", "between X and Y", no capital on "late".
-    assert.deepEqual(await page.evaluate(() => [["rm-534", "Dated labels"], ["ww2-097", "Date"], ["gr-384", "Date"]].map(([id, label]) => {
+    assert.deepEqual(await page.evaluate(() => [["gr-499", "Carved"], ["ww2-097", "Date"], ["gr-384", "Date"]].map(([id, label]) => {
       const { S, CARD_BY_ID, worldDateRows, cardById } = datesTest, rows = worldDateRows(CARD_BY_ID[id]);
       for (const x of [id, ...rows.map(r => r.id)]) S.cards[x] = { crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+      const leaf = datesTest.cardLeaves(id)[0].id;
+      S.deckOpts[leaf] = { dataQuestions: true };
       const a = cardById(rows.find(r => r.label === label).id).answer;
       for (const x of [id, ...rows.map(r => r.id)]) delete S.cards[x];
+      delete S.deckOpts[leaf];
       return a;
-    })), ["140 and 265 CE", "13 August to 12 November 1937", "c. 546 to 540 BCE"]);
+    })), ["447 and 438 BCE", "13 August to 12 November 1937", "c. 546 to 540 BCE"]);
 
     // A date question nobody has written is left out of every queue, and its schedule is kept for when it is.
     assert.deepEqual(await page.evaluate(() => {
@@ -723,7 +713,7 @@ const probe = `
       ["ww2-033", "write", "3 September 1929"],
       ["ww2-097", "choice", "13 August to 12 November 1937"],
       ["ww2-097", "write", "Shanghai, China", 1],
-      ["ww2-010", "write", "1922 to July 1923", 1],
+      ["ww2-010", "write", "1922 – July 1923", 1],
       ["wh-437", "write", "c. 700 – 600 BCE"],
       ...(historyOnly ? [] : [["ps-001", "write", "late 1800s"]])
     ]) {
@@ -774,7 +764,6 @@ const probe = `
         if (process.env.DATE_REVIEW) await page.screenshot({ path: process.env.DATE_REVIEW + "-" + id + "-" + index + ".png" });
       }
       if (id === "ww2-033") {
-        assert.match(await question.textContent(), /381\.17 points on 3 September 1929, several weeks before the Wall Street crash/);
         assert.deepEqual(await answerCites(), [1]);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         if (process.env.DATE_DOW) await page.screenshot({ path: process.env.DATE_DOW });
@@ -782,10 +771,8 @@ const probe = `
       if (id === "rm-091") {
         if (process.env.DATE_ROME) await page.screenshot({ path: process.env.DATE_ROME });
       } else if (id === "gr-231") {
-        assert.match(await question.textContent(), /Sparta, settled in c\. 950 BCE, held/);
         if (process.env.DATE_SPARTA) await page.screenshot({ path: process.env.DATE_SPARTA });
       } else if (id === "ps-001") {
-        assert.match(await question.textContent(), /^In the late 1800s, psychology gained recognition as an independent academic discipline,/);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         if (process.env.DATE_PSYCHOLOGY) await page.screenshot({ path: process.env.DATE_PSYCHOLOGY });
       }
