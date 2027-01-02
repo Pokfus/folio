@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12618 | the title is the article |
-| `redirect-variant` | 668 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12670 | the title is the article |
+| `redirect-variant` | 673 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1203 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1215 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 345 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 350 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2026 | nothing matched; no link |
+| `none` | 2052 | nothing matched; no link |
 
-**14632 of 17141 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14701 of 17241 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1203)
+## Redirected to a differently named article — check each (1215)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -799,6 +799,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `phi-060` **syllogistic logic** → [Term logic](https://en.wikipedia.org/wiki/Term_logic) (from `Syllogistic logic`)
 - `phi-098` **actual infinity** → [Actual and potential infinity](https://en.wikipedia.org/wiki/Actual_and_potential_infinity) (from `Actual infinity`)
 - `phi-100` **unreasonable effectiveness of mathematics** → [The Unreasonable Effectiveness of Mathematics in the Natural Sciences](https://en.wikipedia.org/wiki/The_Unreasonable_Effectiveness_of_Mathematics_in_the_Natural_Sciences) (from `Unreasonable effectiveness of mathematics`)
+- `phi-118` **four elements** → [Classical element](https://en.wikipedia.org/wiki/Classical_element) (from `Four elements`)
+- `phi-153` **tripartite soul** → [Plato's theory of soul](https://en.wikipedia.org/wiki/Plato's_theory_of_soul) (from `Tripartite soul`)
+- `phi-154` **philosopher-king** → [Philosopher king](https://en.wikipedia.org/wiki/Philosopher_king) (from `Philosopher-king`)
+- `phi-156` **divided line** → [Analogy of the divided line](https://en.wikipedia.org/wiki/Analogy_of_the_divided_line) (from `Divided line`)
+- `phi-163` **Plato's Symposium** → [Symposium (Plato)](https://en.wikipedia.org/wiki/Symposium_(Plato)) (from `Plato's Symposium`)
+- `phi-170` **Plato's Parmenides** → [Parmenides (dialogue)](https://en.wikipedia.org/wiki/Parmenides_(dialogue)) (from `Plato's Parmenides`)
+- `phi-173` **Plato's Laws** → [Laws (dialogue)](https://en.wikipedia.org/wiki/Laws_(dialogue)) (from `Plato's Laws`)
+- `phi-177` **Aristotelian corpus** → [Works of Aristotle](https://en.wikipedia.org/wiki/Works_of_Aristotle) (from `Aristotelian corpus`)
+- `phi-178` **Aristotle's categories** → [Categories (Aristotle)](https://en.wikipedia.org/wiki/Categories_(Aristotle)) (from `Aristotle's categories`)
+- `phi-181` **matter and form** → [Hylomorphism](https://en.wikipedia.org/wiki/Hylomorphism) (from `Matter and form`)
+- `phi-188` **Aristotle's Metaphysics** → [Metaphysics (Aristotle)](https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)) (from `Aristotle's Metaphysics`)
+- `phi-198` **practical wisdom** → [Phronesis](https://en.wikipedia.org/wiki/Phronesis) (from `Practical wisdom`)
 - `ps-004` **mental process** → [Cognition](https://en.wikipedia.org/wiki/Cognition) (from `Mental process`)
 - `ps-011` **nature and nurture** → [Nature versus nurture](https://en.wikipedia.org/wiki/Nature_versus_nurture) (from `Nature and nurture`)
 - `ps-024` **blank slate** → [Tabula rasa](https://en.wikipedia.org/wiki/Tabula_rasa) (from `Blank slate`)
@@ -1537,7 +1549,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (345)
+## Section redirects — no dedicated page (350)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1770,6 +1782,11 @@ Wikipedia treats these as part of another article. No link.
 - `phi-020` **philosophical progress** — `Philosophical progress` only redirects into `Metaphilosophy#Progress`
 - `phi-055` **axiomatic method** — `Axiomatic method` only redirects into `Axiomatic system#Axiomatic method`
 - `phi-072` **semantic completeness** — `Semantic completeness` only redirects into `Completeness (logic)#Semantic completeness`
+- `phi-106` **arche** — `Arche` only redirects into `First principle#Ancient Greek philosophy`
+- `phi-137` **Socratic intellectualism** — `Socratic intellectualism` only redirects into `Moral intellectualism#Ancient moral intellectualism`
+- `phi-150` **third man argument** — `Third man argument` only redirects into `Parmenides (dialogue)#Third Man argument`
+- `phi-160` **Meno's paradox** — `Meno's paradox` only redirects into `Meno#Meno's paradox`
+- `phi-167` **justified true belief** — `Justified true belief` only redirects into `Definitions of knowledge#Justified true belief`
 - `ps-025` **substance dualism** — `Substance dualism` only redirects into `Mind–body dualism#Substance dualism`
 - `ps-050` **imageless thought** — `Imageless thought` only redirects into `Oswald Külpe#Imageless thought`
 - `ps-101` **WEIRD** — `WEIRD` only redirects into `Psychology#WEIRD bias`
@@ -1887,7 +1904,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2026)
+## No article found (2052)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3471,6 +3488,32 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
+- `phi-102` **Milesian school**
+- `phi-111` **flux and the unity of opposites** — search suggests `Unity of opposites`, `Dialectic`, `Heraclitus`, `Divergence theorem`, `Becoming (philosophy)`
+- `phi-114` **way of truth and the way of opinion** — search suggests `The Way of Kings`, `The Stormlight Archive`, `On Nature (Parmenides)`, `Born This Way (album)`, `Turtles all the way down`
+- `phi-121` **Leucippus and Democritus** — search suggests `Leucippus`, `Democritus`, `Pre-Socratic philosophy`, `Atomism`, `History of atheism`
+- `phi-123` **Presocratic sources problem** — search suggests `Pre-Socratic philosophy`, `History of philosophy`, `Ontology`, `Introduction to Metaphysics (Heidegger book)`, `Leucippus`
+- `phi-124` **Greek cosmogony** — search suggests `Cosmogony`, `Chaos (cosmogony)`, `Early Greek cosmology`, `Nyx`, `Erebus`
+- `phi-125` **inquiry into nature** — search suggests `The Wealth of Nations`, `Metaphysics`, `Inquiry`, `An Inquiry into the Good`, `Natural science`
+- `phi-128` **man is the measure of all things** — search suggests `Protagoras`, `Sophist`, `Peritrope`, `Theaetetus (dialogue)`, `Renaissance`
+- `phi-130` **nomos and physis** — search suggests `Physis`, `History of anarchism`, `Alexander (play)`, `Berserker`, `Angie Hobbs`
+- `phi-131` **rhetoric and philosophy**
+- `phi-135` **Socratic ignorance** — search suggests `Socrates`, `Socratic method`, `Socratic problem`, `I know that I know nothing`, `Edward Goodwin Ballard`
+- `phi-142` **Socratic definition**
+- `phi-143` **Socratic schools** — search suggests `Socratic questioning`, `Socratic method`, `Hellenistic philosophy`, `Pre-Socratic philosophy`, `Socrates`
+- `phi-147` **Platonic dialogue**
+- `phi-152` **justice in the Republic** — search suggests `Chief Justice of the Supreme Court of Korea`, `Ministry of Justice (South Korea)`, `Ministry of Justice (Czech Republic)`, `Ministry of Justice (Poland)`, `Ministry of Justice (Taiwan)`
+- `phi-162` **Plato's arguments for immortality** — search suggests `Phaedo`, `Republic (Plato)`, `Immortality`, `Plato`, `Socrates`
+- `phi-169` **problem of not-being** — search suggests `Ontology`, `P versus NP problem`, `Egocentric predicament`, `Hard problem of consciousness`, `Problem of evil`
+- `phi-175` **Plato's critique of writing and art** — search suggests `Plato's Atlantis`, `Phaedrus (dialogue)`, `Persecution and the Art of Writing`, `Allegorical interpretations of Plato`, `Armadillo shoe`
+- `phi-179` **Aristotelian substance** — search suggests `Aristotelianism`, `Unmoved mover`, `Aristotelian physics`, `Substance theory`, `Hylomorphism`
+- `phi-184` **teleology in nature** — search suggests `Teleology`, `Kant's teleology`, `Teleology in biology`, `Human nature`, `Teleological argument`
+- `phi-186` **motion and place in Aristotle** — search suggests `Aristotle`, `Physics (Aristotle)`, `Zeno's paradoxes`, `Potentiality and actuality`, `Unmoved mover`
+- `phi-187` **Aristotle's account of time** — search suggests `Physics (Aristotle)`, `Aristotle`, `Aristotle's views on women`, `Natural slavery`, `Aristotle's biology`
+- `phi-189` **being qua being**
+- `phi-194` **scientific demonstration**
+- `phi-197` **virtue as a mean** — search suggests `Golden mean (philosophy)`, `Virtue`, `Aristotelian ethics`, `Nicomachean Ethics`, `Virtue signalling`
+- `phi-200` **friendship in Aristotle** — search suggests `Friendship`, `Nicomachean Ethics`, `Aristotle and Dante Discover the Secrets of the Universe`, `Philia`, `Aristotle`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
 - `ps-030` **localisation of function** — search suggests `Id, ego and superego`, `Functional specialization (brain)`, `Neuropsychology`, `Lateralization of brain function`, `Interaural time difference`
 - `ps-033` **specific nerve energies** — search suggests `Perception`, `Pain theories`, `Sense`, `Physiological psychology`, `Parasympathetic nervous system`

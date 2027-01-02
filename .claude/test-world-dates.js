@@ -220,13 +220,13 @@ const probe = `
         }
       }
       // A fact and its date can produce two prompts from the same source row.
-      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901]]) for (let n = first; n < first + 100; n++) {
+      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901], ["phi-", 101]]) for (let n = first; n < first + 100; n++) {
         const id = prefix + n;
         const questions = rows(id);
         const covered = new Set(questions.map(r => r.citeIndex));
-        if (first === 901) {
+        if (first === 901 || prefix === "phi-") {
           const card = CARD_BY_ID[id];
-          if (prefix === "bio-" && (questions.length !== 4 || questions.some(row => factAsked(card, row).by !== "own"))) {
+          if ((prefix === "bio-" || prefix === "phi-") && (questions.length !== 4 || questions.some(row => factAsked(card, row).by !== "own"))) {
             throw Error(id + " needs four authored fact questions");
           }
           for (const row of questions) {
