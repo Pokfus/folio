@@ -35,9 +35,16 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2486", released: "2027-01-01T04:34Z" };
+window.FOLIO_VERSION = { v: "1.2487", released: "2027-01-02T00:42Z" };
 
 window.CHANGELOG = [
+  {
+    d: "2027-01-02",
+    t: "Historical borders return in Find it",
+    items: [
+      "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
+    ],
+  },
   {
     d: "2027-01-01",
     t: "Japan, Russia and Mughal India rechecked, and early Rome’s borders",
