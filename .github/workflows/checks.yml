@@ -371,6 +371,9 @@ jobs:
       - name: date-questions
         if: ${{ !cancelled() }}
         run: node .claude/date-questions.js audit
+      - name: fact-questions (the same rules over the questions about everything but the dates)
+        if: ${{ !cancelled() }}
+        run: node .claude/fact-questions.js audit
       - name: check-style
         if: ${{ !cancelled() }}
         run: node .claude/check-style.js

@@ -9,7 +9,7 @@ const historyOnly = process.argv.includes("--history");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateWritten, ensureClues, dateLineRowCites, derivativeRows, factQuestion, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateWritten, ensureClues, dateLineRowCites, derivativeRows, factQuestion, factAsked, factWritten, factAnswer, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
     holdReleased: () => Date.now() > _holdUntil,
     applyProgress, progressBlob, emptyProgress, buildBack, studyChoices, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday, ensureCardExtra, ensureData,
@@ -106,10 +106,10 @@ const probe = `
     // The home screen and scheduler do not need the authored question text.
     assert.equal(await page.evaluate(() => !!window.FolioDerivativeClues), false);
     assert.equal(await page.evaluate(() => datesTest.ensureData("derivativeClues")), true);
-    assert.equal(await page.evaluate(async () => (await Promise.all(window.DATE_CLUES_INDEX.files.map(p => datesTest.ensureClues(p + "-001")))).every(Boolean)), true);
+    assert.equal(await page.evaluate(async () => (await Promise.all([...new Set([...window.DATE_CLUES_INDEX.files, ...window.FACT_CLUES_INDEX.files])].map(p => datesTest.ensureClues(p + "-001")))).every(Boolean)), true);
     // Every populated field is represented, even on a card without dates.
     const coverage = await page.evaluate(() => {
-      const { S, CARDS, CARD_BY_ID, derivativeRows, derivativeSource, factQuestion,
+      const { S, CARDS, CARD_BY_ID, derivativeRows, derivativeSource, factQuestion, factAsked, factWritten, factAnswer,
         deckAnswerMode, deckDerivativeQuestions, applyProgress, progressBlob, emptyProgress, cardById,
         rootCollectionOf, CARD_TO_NODE, studyChoices, sectionOf, buildBack, factText, factKey } = datesTest;
       const previous = progressBlob();
@@ -121,7 +121,7 @@ const probe = `
         "disputed ended estimate force from in julian last later least mainly modern more near of on one or over perhaps " +
         "probably revised since than the to tradition traditionally under until up usual with").split(" "));
       const wordsIn = s => s.toLowerCase().match(/[\p{L}\d]+/gu) || [];
-      let count = 0, flags = 0, figures = 0, details = 0;
+      let count = 0, flags = 0, figures = 0, details = 0, unasked = 0;
       const box = document.createElement("div");
       for (const card of CARDS) {
         const node = CARD_TO_NODE[card.id], root = rootCollectionOf(node);
@@ -180,7 +180,10 @@ const probe = `
           if (ids.has(row.id) || derivativeSource(row.id) !== card.id || !row.answer.trim() || row.answer === "?") throw Error(row.id);
           ids.add(row.id);
           if (!row.kind) continue;
-          const prompt = factQuestion(card, row);
+          const { by, html: prompt } = factAsked(card, row), asked = by !== "none" && by !== "off";
+          // Every fact question is written by hand, and one that nobody has written is not asked.
+          if (factWritten(card, row) !== asked) throw Error("fact-clues/index.js lags its text at " + row.id + " (" + by + "): run .claude/fact-questions.js index");
+          if (!asked) { unasked++; continue; }
           // A full sentence or question, never the bare "term, label, blank".
           if (/<br>[^<?]* · /.test(prompt) || (!/\?<br><span class="blank">[^<]*<\/span>$/.test(prompt) && !/[.?!][’”]?$/.test(prompt)) ||
               /[\u0001-\u0003]/.test(prompt)) throw Error("Not a sentence: " + row.id + " " + prompt);
@@ -206,8 +209,6 @@ const probe = `
       if (jupiter.length !== 4 || !jupiter[0].includes("Which four aspects of nature did the Romans believe Jupiter governed?") ||
           !jupiter[1].includes("Greek god") || !jupiter[2].includes("emblems") ||
           !jupiter[3].includes("two goddesses")) throw Error(jupiter);
-      if (!detailsFor("gjp-037").some(q => q.includes("Toyama domain established")) ||
-          !detailsFor("ps-619").some(q => q.includes("without counting?"))) throw Error("Ambiguous domain");
       for (let n = 1; n <= 300; n++) {
         // Two dated rows on one card can also ask for the rest of the row, so later cards may have a fifth.
         const id = "me-" + String(n).padStart(3, "0");
@@ -235,6 +236,7 @@ const probe = `
           if (/[{}@·]|\b(?:linked to|dates? to)\b|^For |\b(on|in|during|from) _____ \1\b/.test(box.textContent) ||
               box.querySelectorAll(".blank").length !== 1) throw Error(row.id + " " + prompt);
           if (row.kind) {
+            if (!factWritten(card, row)) continue;
             wwDetails++;
             if (row.answer.length > 2 && box.textContent.toLowerCase().includes(row.answer.toLowerCase())) {
               throw Error("Detail visible in " + row.id);
@@ -283,9 +285,9 @@ const probe = `
         S.cards[id] = learned;
         box.innerHTML = buildBack(card);
         if (box.querySelector(".dt, .av-row, .card-facts, .ans-side")) throw Error("Data on " + id);
-        for (const row of rows(id).filter(r => r.kind || datesTest.dateWritten(card, r))) {
+        for (const row of rows(id).filter(r => r.kind ? factWritten(card, r) : datesTest.dateWritten(card, r))) {
           const c = cardById(row.id);
-          if (!c || c.answer !== factText(row.answer)) throw Error("Not unlocked " + row.id);
+          if (!c || c.answer !== (row.kind ? factAnswer(card, row) : factText(row.answer))) throw Error("Not unlocked " + row.id);
           const choices = studyChoices(c, leaf, 42);
           if (!choices || !choices.includes(c) || new Set(choices.map(o => factKey(o.answer))).size !== choices.length ||
               choices.some(o => rootCollectionOf(CARD_TO_NODE[derivativeSource(o.id)]) !== rootCollectionOf(leaf))) throw Error("Choices " + row.id);
@@ -296,7 +298,7 @@ const probe = `
         }
       }
       applyProgress(previous, true);
-      return { questions: ids.size, cards: count, flags, figures, details, subjects: [...subjects].sort() };
+      return { questions: ids.size, unasked, cards: count, flags, figures, details, subjects: [...subjects].sort() };
     });
     assert.deepEqual(coverage.subjects, ["Geography", "History", "Philosophy", "Science", "The Arts"]);
     console.log("Verified derivative coverage and choices", coverage);

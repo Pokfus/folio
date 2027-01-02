@@ -39,6 +39,7 @@ before changing the thing it names.
 | `daily-study.md` | The pooled review, per-deck limits, the three orders, the reader's own groups and the deck rows. |
 | `date-lines.md` | The card date line — the three parsing faults that yield a wrong sort year, and the whole-deck conversion. |
 | `date-questions.md` | Writing a date question by hand: the rules, good and bad examples, the tool. An unwritten one is hidden. |
+| `fact-questions.md` | Writing a fact question by hand (everything in a data section that is not a date): the rules, the shorter answer, the row not asked, the tool. |
 | `eager-path.md` | The eager load path and the splits taken off it — the artefact pool, the cards, the glossary, then the glossary's definitions and the card question pool — and the loader trap the card split left behind. |
 | `scheduler.md` | The day boundary, the SM-2 port, FSRS and its optimiser, load balancing, burying. |
 | `minigames.md` | The nine daily games, their pools, and the faults a one-day test cannot see. |

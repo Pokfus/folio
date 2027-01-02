@@ -413,11 +413,24 @@
   }
   function dateCluesBundle(id) {
     const prefix = cardExtraPrefix(id), name = "dateClues:" + prefix;
-    if (!DATE_CLUE_FILES().includes(prefix)) return null;
-    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: ["date-clues/" + prefix + ".js"] };
+    const dirs = [["date-clues/", window.DATE_CLUES_INDEX], ["fact-clues/", window.FACT_CLUES_INDEX]].filter(d => d[1]?.files.includes(prefix));
+    if (!dirs.length) return null;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: dirs.map(d => d[0] + prefix + ".js") };
     return name;
   }
-  const DATE_CLUE_FILES = () => window.DATE_CLUES_INDEX?.files || [];
+  // The same for the facts beside the dates: fact-clues/<prefix>.js holds the text, and its
+  // eager index how many a card has (`part`, which of them, where some are not asked).
+  function factWritten(source, row) {
+    const [, prefix, n] = source.id.match(/^(.+)-(\d+)$/) || [];
+    const rows = derivativeRows(source).filter(r => r.kind), part = window.FACT_CLUES_INDEX?.part[source.id];
+    return part ? !!(Math.floor(parseInt(part, 16) / 2 ** rows.indexOf(row)) & 1) :
+      parseInt(window.FACT_CLUES_INDEX?.[prefix]?.[+n] || "0", 36) === rows.length;
+  }
+  function factKeyOf(source, row) { return reviewKey(derivativeRows(source).filter(r => r.kind === row.kind), row); }
+  function factClue(source, row) {
+    const own = row.kind === "detail" ? window.FOLIO_FACT_CLUES?.[source.id]?.[factKeyOf(source, row)] : null;
+    return Array.isArray(own) ? { text: own[0], answer: own[1] } : own === 0 ? { off: true } : own ? { text: own } : null;
+  }
   // The clues every collection shares, and this card's own collection's date questions.
   function ensureClues(id) {
     const own = dateCluesBundle(id);
@@ -1448,58 +1461,52 @@
   function factText(text) {
     return unitizeText(String(text).replace(/&KN\{([^}]+)\}/g, "$1"), unitSystem() === "imperial");
   }
-  function factQuestion(source, row) {
+  // Who wrote this row's question, and the question. "own" is the card's text in fact-clues/, "reviewed" and "fixed" are older ones,
+  // "label" is the wording its box has on every card, "off" is a row not worth asking, "none" one nobody has written (factWritten hides it).
+  function factAsked(source, row) {
     const blank = '<span class="blank">_____</span>';
     const marked = name => '<span class="date-term fact-term">' + esc(name) + '</span>';
-    const subject = stripHtml(source.answer);
-    const flags = derivativeCollection(source.id).id === "flags";
-    const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
+    const subject = stripHtml(source.answer), label = row.label, clue = factClue(source, row);
+    if (clue) return clue.off ? { by: "off", html: "" } : { by: "own", html: reviewedText(factText(clue.text), subject, marked, blank) };
     const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
-    // Some capitals share the country's name, and a battle's name often
-    // contains its location. Use the original map or clues in those cases.
-    let term = marked(subject);
-    const answer = factText(row.answer);
+    const term = marked(subject), answer = factText(row.answer);
     if (row.kind === "detail" && hasDetailClues(source)) {
       const reviewed = reviewedDetail(source, row, subject, blank, marked);
-      if (reviewed) return reviewed;
+      if (reviewed) return { by: "reviewed", html: reviewed };
     }
     if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
       const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
-      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
-        event + " the " + term + ". At what level did it close?<br>" + blank;
+      return { by: "fixed", html: "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank };
     }
     if (source.id === "ww2-043") {
-      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
-      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+      if (label === "Party founded") return { by: "fixed", html: "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + "." };
+      if (label === "Programme") return { by: "fixed", html: "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920." };
     }
-    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
-    let hide = null, place = "", map = "";
+    if (row.capital) return { by: "fixed", html: esc(row.capital) + " became the capital of " + term + " in " + blank + "." };
+    if (row.kind === "design") return { by: "label", html: "The flag of " + term + " can be described like this: " + before + blank + after.replace(/\.$/, "") + "." };
+    const words = row.kind === "figure" && window.FolioDerivativeClues?.FIGURE_QUESTIONS[label];
+    if (!words) return { by: "none", html: term + "<br>" + esc(row.caption || label) + " · " + before + blank + after };
+    // Some capitals share the country's name. The map, or the name with that word taken out, asks without telling.
+    let map = "", name = subject, place = "";
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
         const spec = cardMapSpec(source);
         if (spec) { map = cardMapHTML(spec); place = spec.dot ? "the marked city" : "the shaded territory"; }
-        else hide = hidden;
+        else name = subject.replace(hidden, "…");
       }
     }
-    const compose = window.FolioDerivativeClues?.factSentence;
-    if (!compose) return term + "<br>" + esc(label) + " · " + before + blank + after;   // never drawn: the study page waits for the file
-    const ask = besides => map + compose({
-      title: subject, question: factText(source.question || ""), abstract: factText(source.abstract || ""), label, kind: row.kind, year: row.year || "",
-      before: factText(row.before || ""), answer, after: factText(row.after || ""), context: factText(row.context || ""),
-      person: /class="dt-k">(?:Birth|Born|Death|Died)</.test(source.answerDate || ""), geo: /^geo/.test(derivativeCollection(source.id).id),
-      flag: flags, artwork: !!source.artwork, hide, subject: place,
-      plain: derivativeRows(source).some(r => r.kind && r.id !== row.id && r.answer === row.answer),   // two rows with one answer would blank the same sentence
-      besides,
-    }, marked, blank, esc);
-    // Two rows of one label can come out as the same question: the later one names the earlier one's answer.
-    const siblings = derivativeRows(source).filter(r => r.kind && r.label === row.label);
-    const earlier = siblings.slice(0, siblings.findIndex(r => r.id === row.id)).map(r => [factQuestion(source, r), factText(r.answer)]);
-    const named = [];
-    let prompt = ask("");
-    for (let twin; (twin = earlier.find(e => e[0] === prompt && !named.includes(e[1])));) { named.push(twin[1]); prompt = ask(named.join("; ")); }
-    return prompt;
+    // A box that holds no fact, or whose fact is the whole name on the card, is not asked.
+    if (!place && !/\p{L}/u.test(name) || /^(?:Unknown|no agreed estimate|Prefecture)$/i.test(answer)) return { by: "off", html: "" };
+    const article = !place && window.FolioDerivativeClues.withThe(subject) ? "the " : "";
+    let text = (Array.isArray(words) ? words[row.year ? 1 : 0] : words).replace("{year}", row.year || "");
+    text = place ? text.replace("@", "[" + place + "]") : text.replace("@", article + "[" + name + "]");
+    text = text.replace(/^(\[?)(\p{Ll})/u, (m, a, b) => a + b.toUpperCase());
+    return { by: "label", html: map + reviewedText(text, subject, marked, blank) + (text.endsWith("?") ? "<br>" + blank : "") };
   }
+  function factQuestion(source, row) { return factAsked(source, row).html; }
+  function factAnswer(source, row) { return factText(factClue(source, row)?.answer || row.answer); }
 
   // The setting belongs to the source deck, including in a pooled review or
   // a resumed session. Keep the saved dataQuestions key for older profiles.
@@ -1511,7 +1518,7 @@
   function unlockedDerivatives(id) {
     if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
     const source = CARD_BY_ID[id];
-    const rows = derivativeRows(source).filter(r => r.kind || dateWritten(source, r));
+    const rows = derivativeRows(source).filter(r => r.kind ? factWritten(source, r) : dateWritten(source, r));
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
   }
@@ -1520,7 +1527,7 @@
     if (!row) return null;
     const source = CARD_BY_ID[parent];
     const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
-    const answer = row.kind ? factText(row.answer) :
+    const answer = row.kind ? factAnswer(source, row) :
       historyDateAnswer(dateRange(row.answer, dateRangeWord(question)));
     return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
@@ -41219,7 +41226,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
     if (ids.some(id => derivativeRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
-      for (const p of new Set(ids.map(cardExtraPrefix))) if (DATE_CLUE_FILES().includes(p)) extras.push(offlineUrl("date-clues/" + p + ".js"));
+      for (const p of new Set(ids.map(cardExtraPrefix))) for (const f of DATA_BUNDLES[dateCluesBundle(p + "-1")]?.files || []) extras.push(offlineUrl(f));
     }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
