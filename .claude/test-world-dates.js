@@ -180,6 +180,9 @@ const probe = `
           ids.add(row.id);
           if (!row.kind) continue;
           const prompt = factQuestion(card, row);
+          // A full sentence or question, never the bare "term, label, blank".
+          if (/<br>[^<?]* · /.test(prompt) || (!/\?<br><span class="blank">[^<]*<\/span>$/.test(prompt) && !/[.?!][’”]?$/.test(prompt)) ||
+              /[\u0001-\u0003]/.test(prompt)) throw Error("Not a sentence: " + row.id + " " + prompt);
           if (prompts.has(prompt) || prompt.split('class="blank"').length !== 2 ||
               (flag && !/flag of/i.test(prompt))) throw Error(row.id + " " + prompt);
           if (card.tags?.includes("deity") || row.label === "Domain") {

@@ -4,7 +4,8 @@
      NODE_PATH=… node .claude/test-findit-areas.js [screenshot-dir]
 
    One game on a phone. Its rounds are swapped for place rounds of our own before each is shown, and each is played with a real tap and the Guess button. The tap of the report is the first.
-   Re-run after touching `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` in build-area-outlines.js, or gw-915's locator. */
+   Then seven water cards, whose windows must be filled in gold.
+   Re-run after touching `paintWaterArea` / `rimPath` / `fit`, `OWN_WATER` / `SEA_PARTS`, `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` in build-area-outlines.js, or gw-915's locator. */
 "use strict";
 const path = require("path");
 const { chromium } = require("playwright");
@@ -42,6 +43,14 @@ const ROUNDS = [
     if (!want) { await page.touchscreen.tap(p[0], p[1]); await page.click("#mgConfirm"); await page.waitForTimeout(300); }
     await settle(); if (SHOTS) { await page.waitForTimeout(1000); await page.screenshot({ path: path.join(SHOTS, "findit-" + i + ".png") }); }
     if (i + 1 < ROUNDS.length) { await swap(i + 1); await page.click("#mgNext"); await page.waitForTimeout(400); await settle(); }
+  }
+  /* A WATER CARD'S WINDOW IS GOLD, LIKE A STATE (2027-01-01): the lake, the bay, the strait, the whole ocean are filled, where each was a dot or the water's blue; its own zoom (which framed a dot) gives way to its outline */
+  for (const [id, least] of [["gw-836", 0.05], ["gw-803", 0.1], ["gw-821", 0.05], ["gjp-804", 0.08], ["gjp-819", 0.001], ["gw-817", 0.1], ["ww2-541", 0.2]]) {
+    await page.goto(srv.base + "?x=" + id + "#card/" + id); await page.waitForFunction(() => { const h = document.querySelector(".map-card"); return h && h._folioMap && !h.classList.contains("mc-loading"); }, null, { timeout: 60000 });
+    await page.locator(".map-card").first().scrollIntoViewIfNeeded();
+    const gold = () => page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 190 && d[i] - d[i + 2] > 90 && d[i + 1] > 130) n++; return n / (d.length / 4); });
+    let g = 0; for (let k = 0; k < 40 && g < least; k++) { await page.waitForTimeout(300); g = await gold(); }
+    check(CARDS.get(id).locator.name + ": filled in gold on its card", g >= least, (g * 100).toFixed(1) + " % of the window");
   }
   check("no page errors", !errors.length, errors.slice(0, 2).join(" | "));
   await browser.close(); srv.close(); console.log("\n" + pass + " ok, " + fail + " failed"); process.exit(fail ? 1 : 0);
