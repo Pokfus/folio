@@ -28468,7 +28468,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mastaba_of_Ti": "c. 2445 – 2421 BCE",
 "Meidum_Geese": "c. 2613 – 2589 BCE",
 "Egyptian_blue": "from c. 3100 BCE",
-"Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
+"Seated_statues_of_Rahotep_and_Nofret": "c. 2613–2589 or 2575–2551 BCE",
 "Kaaper": "Second half of the 4th or early 5th Dynasty (c. 2500 BCE)",
 "Tomb_of_Two_Brothers": "c. 1900–1800 BCE",
 "Obelisk": "3rd millennium BCE onwards",
@@ -29979,7 +29979,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Salaminia": "Recorded in 427 and 415 BCE",
 "Sanshin": "In use by the 15th century",
 "Saturn's_hexagon": "Recorded since 1980",
-"Saturn_(planet)": "Formed about 4.5 billion years ago"
+"Saturn_(planet)": "Formed about 4.5 billion years ago",
+"Sealed_train": "Journey of 9–16 April 1917"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -38201,7 +38202,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sunk_relief": ["sunk relief","sunken relief","incised relief"],
 "Meidum_Geese": ["Meidum geese","Geese of Meidum","Medum Geese"],
 "Egyptian_blue": ["blue frit","calcium copper silicate","caeruleum"],
-"Seated_statues_of_Rahotep_and_Nofret": ["Rahotep and Nofret","statues of Rahotep and Nofret","Rahotep and Nofert"],
+"Seated_statues_of_Rahotep_and_Nofret": ["Rahotep and Nofret","statues of Rahotep and Nofret","Rahotep and Nofert","Rahotep and Nefert"],
 "Copper_statues_of_Pepi_I": ["copper statue of Pepi I","copper statues of Pepy I","copper statue of Pepy I"],
 "Kaaper": ["Ka-aper","Sheikh el-Beled","Sheikh el-Balad","Kaapiru"],
 "Cavetto": ["cavetto cornice","cavetto cornices","cavetto moulding","cavetto molding"],

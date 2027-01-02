@@ -3525,6 +3525,8 @@
     "in-880": ["Bengali_language"], // The origin of a textile.
     "bio-058": ["Skeleton"], // Carbon atoms in a fatty acid.
     "Sanshin": ["Water"],
+    "Seated_Statue_of_Hatshepsut": ["Royal_titles_in_Mesopotamia"], // Egyptian titles.
+    "eg-938": ["Leaf"], // The title leaves the king’s identity open.
     "jp-928": ["Water"], // Water buffalo horn.
     "art-093": ["Ancient_Rome"], // The museum location in modern Rome.
     "Servant_statue": ["Somatosensory_system"],

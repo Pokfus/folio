@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2540 · ongoing.** 20,171 terms, 711 complete, 340 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2541 · ongoing.** 20,171 terms, 714 complete, 337 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Sealed train, Seated Statue of Hatshepsut and Seated statues of Rahotep and Nofret. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Sebek-khu Stele, Senet and Serekh. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1809,3 +1809,11 @@ The Ashmolean’s object E.3632 dates to about 3100 BCE and stands 31.5 cm with 
 Checked 16 open glossary references, both reader sizes, the paired cards, both citation paths for eight rows and the new questions. PR run 53308302579 on 07da95a25 had 31 failing checks also present on unchanged main run 53300380716. The branch passed the offline question and portrait index checks that failed there. At 1.2539 the reader left 1,646 rows uncited and inference alone left 2,741. Keep the existing relief and WebGL investigations separate.
 
 The 20,171 terms in 527 batches include 711 complete, 340 in research, 194 blocked and 18,926 screened only. Objects have 597 complete, 220 in research and 247 screened only. The 467 outstanding reassessments include 127 blocked. In object-014, 21 are complete, 18 in research and 2 screened only. Resume object-014 at Sealed train, Seated Statue of Hatshepsut and Seated statues of Rahotep and Nofret.
+
+**2 January 2027 · 1.2541 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Sealed train, Hatshepsut, Rahotep and Nofret.** The 9–16 April 1917 journey includes a ferry and further travel after the German crossing. Use 3 April Julian only as the local equivalent of the arrival on 16 April. Lenin reported 32 political exiles including 19 Bolsheviks. The route map shows more than the carriage agreement covered.
+
+The downloadable Met scan from the catalogue landing page restored access to Keller pp. 171–73, Arnold pp. 270–76 and Dorman pp. 267–69. The seated limestone 29.3.2 differs from its granite counterpart and from kneeling donors. Prefer the Met’s current 197 cm to the catalogue’s 195 cm and keep its c. 1473–1458 BCE object date. The later context of the head matters for claims about the damage. For Rahotep and Nofret, the Alexandrina list after Shaw puts Sneferu around 2613–2589 BCE and ARCE around 2575–2551 BCE. The headings and questions distinguish both. Petrie describes the blocked chamber. The title alone leaves the father’s identity open.
+
+Checked 12 open glossary references, the paired cards and example, 11 rows through both citation paths, question wording, both reader sizes and all three city or site maps. Suppressed links to Mesopotamian titles and the botanical leaf. The preceding group at 1a03bce0a passed the full 27,738 active History and Science date checks, including study and mobile, with five hidden.
+
+The 20,171 terms in 527 batches include 714 complete, 337 in research, 194 blocked and 18,926 screened only. Objects have 600 complete, 217 in research and 247 screened only. The 464 outstanding reassessments include 127 blocked. In object-014, 24 are complete, 15 in research and 2 screened only. Resume object-014 at Sebek-khu Stele, Senet and Serekh.
