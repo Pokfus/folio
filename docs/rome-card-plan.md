@@ -733,9 +733,10 @@ overlap table assigns to Greece's `gr-876`: the term is written deck-agnosticall
 rather than as Rome's adversary, so `gr-876` reuses it when Greece reaches it — the pairing rule is
 satisfied by a term that already exists. **`rm-386 The propaganda war of the 30s BCE` is answered by the
 `will of Mark Antony`**, the one document the campaign turned on and a sibling of `rm-372`'s. And
-**`rm-390` states no Arles provenance in its prose**: the marble copy is the card's picture and the
-Commons file documents it, but nothing openable from here cites it, so the abstract rests on the
-Res Gestae for the wording and says only that the gold shield is lost.
+**`rm-390` now documents the Arles copy.** The original draft lacked an accessible source for its
+provenance. [Barron](https://www.judaism-and-rome.org/shield-augustus-ae-1952-165) records the find
+under the forum in 1951. The eighth consulship dates the copy to 26 BCE. The shield in Rome was
+awarded in January 27 BCE and the date of its dedication remains disputed.
 
 **Two more lines were retitled writing `rm-391`–`rm-400`, and both for the reason the deck keeps
 giving: the obvious term is already spent.** **`rm-397 The Augustan settlement of the provinces`** is

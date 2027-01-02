@@ -102,6 +102,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Mochlos | settled c. 3100 – 1200 BCE; town burnt c. 1470 BCE | INSTAP Study Center; the LM III cemetery at Limenaria runs c. 1400 – 1250 BCE (Galanakis's review), which `gr-034` uses |
 | Pseira | early town destroyed c. 1750 BCE; rebuilt town destroyed c. 1470 BCE | INSTAP Study Center: destroyed in MM IIB, rebuilt in LM IA, burnt at the end of LM IB |
 | Shaft graves at Mycenae | c. 1650 – 1500 BCE | Rutter, Lesson 16: Grave Circle B ca. 1650 – 1550, Grave Circle A ca. 1600 – 1500 (Dickinson shortens both to 1600 – 1500) |
+| Figure-of-eight shields in mainland art | Grave Circle A c. 1600 – 1500 BCE, House of Shields burnt in the mid-13th century BCE, ivory box fragment c. 1250 – 1150 BCE | Lewartowski 2019, 74, Rutter, Lesson 16 and Papadimitriou 2015, 206, 212 and MM 1688 (`gr-090`) |
 | Mycenaean civilisation | c. 1650 – 1100 BCE | the Dickinson College Mycenae Excavations page dates LH I from ca. 1650; the Athens museum gives 1600 – 1100 and puts the end in the 11th century BCE (`gr-056`) |
 | Grave Circle B | c. 1650 – 1550 BCE | Rutter, Lesson 16; the ministry's c. 1700 BCE for the first rulers is no longer followed (`gr-058`, `gr-061`) |
 | Grave Circle A | burials c. 1600 – 1500 BCE; refurbished c. 1250 BCE | Rutter, Lesson 16; Odysseus: taken inside the new wall of LH IIIB1 with the Lion Gate and "refurbished and used for ancestral cults" (`gr-060`) |
@@ -351,7 +352,7 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Spartan army | Plataea 479 BCE; Sphacteria 425 BCE; Mantinea 418 BCE; Nemea 394 BCE; Leuctra 371 BCE, some 700 full citizens of about 2,500 in four morai | Herodotus 9.28; Hawkins 2011; Kulesza 2022 (`gr-255`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
 | Hippeis of Sparta | Mantinea 418 BCE; arrest of Cinadon c. 399 BCE (Kulesza lists 401/400 to 397) | Thucydides 5.72; Kulesza 2022, 256 (`gr-257`) |
-| Spartan iron money | private coins banned 404 BCE, after Plutarch; first silver coins early 3rd century BCE, under Areus I | Kulesza 2022, 35, 254, 289; Cartledge 1975, 272 (`gr-258`) |
+| Spartan iron money | Plutarch reports a debate over private possession of gold and silver in 404 BCE. First Spartan silver coins under Areus I, early 3rd century BCE. Polybius names iron in the 2nd century BCE. | Plutarch, Lysander 17, Polybius 6.49, Kulesza 2022, 35, 289 and Cartledge 1975, 272 (`gr-258`) |
 | Hyacinthia | delayed the Spartan army 479 BCE; named in the treaty with Athens 421 BCE; Hyacinthus not traceable at Amyclae before the 6th century BCE | Kulesza 2022, 194, 234–35; Pavlides 2011, 55, 59 (`gr-259`) |
 | delete the pins 1025 and 725: they date feasting at the sanctuary, not the festival | the sources of `gr-259` (`gr-259`) |  |
 | Mora | first recorded 403 BCE, perhaps created 418 – 403 BCE; Lechaeum 390 BCE; Leuctra 371 BCE; 12 lochoi in the 360s BCE | Kulesza 2022, 162–64; Christesen 2025, 201–2; Hawkins 2011 (`gr-256`) |
@@ -693,7 +694,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Sicilian Expedition | sailed 415 BCE with 134 triremes (Thucydides; 140 in Diodorus); siege of Syracuse 414 – 413 BCE; destroyed September 413 BCE | Thucydides 6–7; Diodorus 13.2–19; Pelling 2022; D’Earmo 2013 (`gr-552`) |
 | Segesta (Egesta) | the treaty with Athens 418/417 BCE (now favoured; 458/457 BCE on the older reading); the appeal 415 BCE; Carthage destroys Selinus 409 BCE; ravaged by Agathocles 307 BCE; the unfinished temple late 5th century BCE | Thatcher 2024; Attic Inscriptions Online, IG I³ 11; Diodorus 13.43–59, 20.71 (`gr-553`) |
 | Herms | mutilated in a single night in the spring or early summer of 415 BCE, the exact night disputed (full moon in Andocides 1.38, no moon in Plutarch, Alcibiades 20); Andocides’ defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1; Swan’s review of Hamel (`gr-554`) |
-| Salaminia | with the Paralus off Ionia and at Corcyra 427 BCE; sent to Sicily 415 BCE; later replaced by the ship of Ammon (named in the Constitution of the Athenians 61.7); Antigonis and Demetrias added at the end of the 4th century BCE | Thucydides 3.33, 3.77, 6.53–61; Suda On Line sigma 47 and pi 390 (`gr-555`) |
+| Salaminia | Sighting off Clarus and fighting at Corcyra in summer 427 BCE. The recall from Sicily followed in summer 415 BCE. Aristophanes staged *Birds* in 414 BCE. | Thucydides 3.25–33, 3.77 and 6.53–61, Suda On Line sigma 47 and pi 390, *Birds* 143–147 and the introduction to Gutenberg 3013 (`gr-555`) |
 | Siege of Syracuse by Athens | begun in summer 414 BCE; Gylippus arrives the same summer; Plemmyrium lost in spring 413 BCE; night attack on Epipolae in summer 413 BCE; ended September 413 BCE | Thucydides 6.96–7.87; Diodorus 13.7–19; Pelling 2022; D’Earmo 2013 (`gr-556`) |
 | Gylippus | birth and death unknown; sent to Sicily 414 BCE; Nicias surrenders to him 413 BCE; the theft after Aegospotami, 405 or 404 BCE (300 of 1,500 talents in Diodorus, 30 of 1,000 in Plutarch, Nicias 28); his end told in three ways | Thucydides 6.93–7.86; Diodorus 13.106; Plutarch, Nicias 28, Lysander 16–17; Athenaeus 6.234a (`gr-557`) |
 | Battle of the Great Harbour | September 413 BCE, exact day not recorded (after the lunar eclipse of 27–28 August); about 110 ships against 76 in Thucydides, 115 against 74 in Diodorus | Thucydides 7.50–75; Diodorus 13.13–17; NASA eclipse catalogue; D’Earmo 2013 (`gr-558`) |
@@ -904,7 +905,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
 | Macedonian phalanx | from 359 BCE, by Philip II (Diodorus 16.3); one view after 338 BCE | Diodorus; Markle 1978 (`gr-696`) |
 | Battle of Pydna | 22 June 168 BCE | Johstono and Taylor 2022 (`gr-696`) |
-| Sarissa | usually from Philip II’s reign (359–336 BCE); one view after 338 BCE | Hammond; Bellshaw; Markle 1978 (`gr-697`) |
+| Sarissa | Philip II reigned from 359 to 336 BCE. The introduction of the infantry pike is disputed. In use on the Danube in 335 BCE and at Pydna on 22 June 168 BCE. | Hammond 1997 on Markle 1978, Bellshaw 2018, Arrian 1.1 and 1.3–4 with Chinnock note 42, Wasson on Pydna (`gr-697`) |
 | Third Sacred War | 356 – 346 BCE | Efstathiou 2017; Harris 1995 (`gr-698`) |
 | Third Sacred War: battle of Neon | 354 BCE | Furman 2017 (`gr-698`) |
 | Third Sacred War: Crocus Field | 352 BCE (353 BCE in Bowden 2003) | Harris 1995 (`gr-698`) |
@@ -942,7 +943,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Miletus: Date | Summer 334 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
 | siege of Miletus: Afterwards | Lost to the Persians again, until 332 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
 | siege of Halicarnassus: Date | Autumn 334 BCE | Arrian, The Anabasis of Alexander 1.20–23 and 2.5, trans. E. J. Chinnock (London:… (`gr-713`) |
-| Gordian Knot: Undone | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
+| Gordian Knot: Visit | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
 | battle of Issus: Date | Autumn 333 BCE, about November | Arrian, The Anabasis of Alexander 2.6–14, trans. E. J. Chinnock (London: Hodder and… (`gr-715`) |
 | Darius III: Birth | c. 380 BCE | Diodorus Siculus, Library of History 17.5, trans. C. Bradford Welles, Loeb… (`gr-716`) |
 | Darius III: Became king | c. autumn 336 BCE, after the killing of Arses | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
@@ -973,7 +974,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Bessus: Reigned | 330 – 329 BCE, as Artaxerxes V | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
 | Bessus: Captured | 329 BCE, given up by his own allies | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
 | Bessus: Death | 329 or 328 BCE, executed | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
-| Persian dress: Alexander | Wore parts of it from 330 BCE | Herodotus, Histories 7.61, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-729`) |
+| Persian dress: Alexander | Began wearing parts of it in 330 BCE, early autumn in the chronology of Plutarch’s edition | Plutarch, [Alexander 45 and note 1](https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Alex.%2045), trans. Perrin. Compare Diodorus 17.77.5 and Olbrycht on the diadem (`gr-729`). |
 | proskynesis: Alexander’s try | 327 BCE, now doubted by some | Herodotus, Histories 1.134 and 7.136, trans. A. D. Godley, Loeb Classical Library… (`gr-730`) |
 | Philotas: Death | Autumn 330 BCE, by javelins or by stoning | Joan Hill, “Ancient and Modern Treatment of Alexander the Great” (Master’s thesis,… (`gr-731`) |
 | murder of Parmenion: Date | Autumn 330 BCE | Arrian, The Anabasis of Alexander 3.26 and 6.27, trans. E. J. Chinnock (London:… (`gr-732`) |
@@ -1690,7 +1691,7 @@ gr-086: 1400; 1200
 gr-087: 1650; 1500; 1400; 1200
 gr-088: 1400; 1960
 gr-089: 1850; 1700; 1200
-gr-090: 1600; 1500; 1450; 1400
+gr-090: 1600; 1500; 1250; 1150
 gr-091: 1300; 1200
 gr-092: 1500; 1400; 1889
 gr-093: 1600; 1200
@@ -2141,7 +2142,7 @@ gr-551: 416
 gr-552: 415; 413
 gr-553: 418; 415; 307
 gr-554: 415
-gr-555: 427; 415
+gr-555: 427; 415; 414
 gr-556: 414; 413
 gr-557: 414; 413
 gr-558: 413

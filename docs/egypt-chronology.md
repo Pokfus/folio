@@ -94,6 +94,7 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Middle Kingdom | c. 2055 – 1650 BCE | confirmed B20 (the Art Institute of Chicago, after Shaw; `eg-147`, `eg-175`, `eg-200`) |
 | Second Intermediate Period | c. 1650 – 1550 BCE | confirmed B16 (the Art Institute of Chicago, after Shaw; `eg-159`) |
 | New Kingdom | c. 1550 – 1069 BCE | confirmed Dec 2026 (the Bibliotheca Alexandrina's kings list, which names Shaw 2000 as its source: its 18th, 19th and 20th Dynasties, 1550 – 1069) |
+| Figured ostraca in Theban collections | New Kingdom c. 1550 – 1069 BCE, Ramesside c. 1295 – 1069 BCE. Turin dates Cat. 7052 to 1292 – 1077 BCE and the Met dates 26.7.1453 to c. 1200 – 1080 BCE. | Haring 2020 on the uncertainty of the dates, Bibliotheca Alexandrina for the periods, Museo Egizio and the Met for their own chronologies (`eg-943`) |
 | Third Intermediate Period | c. 1069 – 664 BCE | confirmed Dec 2026 (the same list) |
 | Late Period | 664 – 332 BCE | confirmed Dec 2026 (the same list) |
 | Ptolemaic Period | 332 – 30 BCE | confirmed Dec 2026 (a second kings list that names Shaw as its source; see "The 26th Dynasty to the Ptolemies") |
@@ -233,7 +234,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
 | black-topped pottery common / rare by (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
-| the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
+| six Gebelein bodies, collective range (68.2%) / tattooed woman and man separately (95.4%) / six acquired | c. 3932 – 3030 BCE / c. 3351 – 3092 BCE and c. 3341 – 3017 BCE / 1899 | Friedman and others 2018, sections 1 and 3.1 (`eg-035`) |
 | Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
 | Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
 | Maadi: matched with Naqada I–II / radiocarbon | c. 3900 – 3400 BCE / c. 3700 – 3500 BCE | Tristant and Midant-Reynes 2011; Hartung 2013 (`eg-041`) |
@@ -282,6 +283,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the 4.2-kiloyear event (one study's BCE date) / the interval in BP | c. 2200 BCE / c. 4300 – 3800 BP | Weiss 2022; Bini et al. (`eg-139`) |
 | the Seventh and Eighth Dynasties together (conventional) / the Eighth alone (Hornung, Krauss and Warburton) | c. 2181 – 2160 BCE / c. 2150 – 2120 BCE | the Art Institute of Chicago, after Shaw; Bárta (`eg-142`, `eg-143`) |
 | the Ninth and Tenth Dynasties together (conventional) | c. 2160 – 2025 BCE | the Art Institute of Chicago, after Shaw (`eg-145`) |
+| Royal pairs of stelae at Abydos and the stela of Mentuwoser | c. 3000 – 2890 BCE and c. 1944 BCE respectively | O’Connor 1987 and Shaw for the royal pairs, Met 12.184 for the steward’s stela in year 17 of Senusret I (`eg-771`) |
+| Plain cones at Asasif, beginnings of stamping at Thebes and the cone of Abekh | c. 2125 – 1985 BCE, late in the period c. 1580 – 1550 BCE and c. 1550 – 1300 BCE respectively | Barrios Mufrege, Hayes pp. 34–35, Shaw and Met 13.180.42 (`eg-767`) |
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
 | funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
 | the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
@@ -382,6 +385,22 @@ The range c. 2375 – 2181 BCE on `eg-713` spans the reign of Unas through the e
 
 See Hays, *The Organization of the Pyramid Texts*, chronology and PT 600, and the Metropolitan Museum’s *List of Rulers of Ancient Egypt and Nubia* and object 21.2.66, linked on `eg-713`.
 
+### Kaaper and private statue chambers
+
+For `eg-940` Porter and Moss place C 8 in the late Fourth or early Fifth Dynasty. Bárta allows the second half of the Fourth on architectural grounds. Around 2500 BCE expresses this uncertainty in the conventional chronology. No evidence ties the tomb to particular regnal boundaries. The Egyptian Museum places the statue in the Fifth Dynasty in its own chronology.
+
+For `eg-950` the conventional Fourth Dynasty range dates evidence for dedicated private statue chambers in Bárta. Earlier statue placements remain possible. The royal figure of Hor belongs to the early Thirteenth Dynasty. Neale’s table 1.4 shows why the surviving king list cannot supply his regnal years. The old endpoints of 1773 and 1650 BCE describe a wider period. Aufrère dates entry into the tomb to 10 April 1894.
+
+### The Lateran Obelisk
+
+The Karnak heading on `eg-395` uses the reign of Thutmose IV on `eg-273`, about 1400–1390 BCE. The south inscription in Breasted §833 gives 35 years in the workshop and no regnal year for the erection. The [City of Rome](https://www.turismoroma.it/en/places/lateran-obelisk) and [the Roman inventory of obelisks](https://www.romeartlover.it/Obelisks.html) support 357 CE for the Circus Maximus. Digital Karnak gives 356. The latter source's 33.1 metres for the Karnak monument and the city's 32.18 metres for the shaft in Rome belong to different settings. The pieces were found in 1587. The city dates the inauguration of the restored monument to 3 August 1588.
+
+### Burial figures and papyrus rolls
+
+For `eg-776`, [UCL](https://www.ucl.ac.uk/museums-static/digitalegypt/burialcustoms/shabtis.html) dates the characteristic overseer with a whip to the early Third Intermediate Period, about 1069–850 BCE. Earlier clothing alone is inconclusive. The [Met](https://www.metmuseum.org/art/collection/search/591818) dates Henettawy’s example to about 990–970 BCE.
+
+For `eg-926`, [Kamrin](https://www.metmuseum.org/essays/papyrus-in-ancient-egypt) places the tomb with Hemaka’s blank roll around 2900 BCE and the written records from Wadi el-Jarf around 2500 BCE. Brooklyn’s rounded 3000 BCE dates the format generally. Neither find supplies the date of invention.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -410,7 +429,7 @@ eg-029: 4000; 3500
 eg-030: 3500; 3200
 eg-031: 3200; 3000
 eg-033: 4400; 3300; 3200; 3100
-eg-035: 3932; 3030; 3351; 3017
+eg-035: 3932; 3030; 3351; 3092; 3341; 3017; 1899
 eg-036: 4500; 3800; 3500
 eg-037: 3498; 3413
 eg-039: 3700; 3050
@@ -676,7 +695,7 @@ eg-391: 1550; 1069
 eg-392: 2112; 2063; 1294; 1279
 eg-393: 2112; 2063
 eg-394: 1294; 1213
-eg-395: 1400; 1390; 357
+eg-395: 1400; 1390; 357; 1587; 1588
 eg-396: 1479; 1425
 eg-397: 1479; 1425
 eg-398: 1390; 1352; 1279; 1213
@@ -953,15 +972,15 @@ eg-763: 2494; 2181; 2160; 2055
 eg-764: 1773; 1650
 eg-765: 1773; 1650
 eg-766: 1479; 1425
-eg-767: 2125; 1985; 1580; 1550
+eg-767: 2125; 1985; 1580; 1550; 1300
 eg-768: 2613; 2494; 2487; 2475
 eg-769: 2558; 2532; 2300; 1504; 1069
 eg-770: 2381; 2323
-eg-771: 3000; 2055; 1650; 1069; 664
+eg-771: 3000; 2890; 1944; 1069; 664
 eg-772: 1956; 1911
 eg-774: 2686; 2160; 1069
 eg-775: 1550; 1295; 1336; 1327
-eg-776: 1186; 656
+eg-776: 1069; 850; 990; 970
 eg-777: 2350; 1850
 eg-778: 3660; 3640
 eg-779: 1950; 1750
@@ -1102,7 +1121,7 @@ eg-922: 1550; 1069; 1225
 eg-923: 1800; 1750; 1100
 eg-924: 2686; 2613
 eg-925: 1985; 1773
-eg-926: 3000
+eg-926: 2900; 2500
 eg-927: 200 CE
 eg-930: 1700; 1895; 1896
 eg-931: 3000; 2686
@@ -1110,15 +1129,15 @@ eg-934: 2445; 2421
 eg-936: 2613; 2589
 eg-937: 3100
 eg-938: 2613; 2589
-eg-940: 2558; 2487
+eg-940: 2500
 eg-941: 2055; 1650
-eg-943: 1550; 1069
+eg-943: 1550; 1069; 1295; 1292; 1077; 1200; 1080
 eg-944: 1900; 1800
 eg-945: 3200
 eg-946: 1479; 1425
 eg-947: 1961; 1878; 1910
 eg-948: 3000; 2890; 1390; 1352
-eg-950: 1773; 1650
+eg-950: 2613; 2494; 1894
 eg-951: 2667; 2648
 eg-954: 2667; 2648
 eg-955: 2000

@@ -35,14 +35,36 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2505", released: "2027-01-02T15:51Z" };
+window.FOLIO_VERSION = { v: "1.2548", released: "2027-01-02T16:48Z" };
 
 window.CHANGELOG = [
   {
     d: "2027-01-02",
     t: "Biology and Astronomy reach 1,000 cards each",
     items: [
+      "The <b>Glossary</b> explains why Sirius shines so brightly and dates early depictions of the sistrum and sitar.",
+      "The <b>Glossary</b> distinguishes traces of silk from woven cloth and dates the lifting of a silver coffin at Tanis.",
+      "The <b>Glossary</b> dates a kabuki scene, the gift of medicines at Nara and the fire that destroyed Rome’s Sibylline Books.",
+      "The <b>Glossary</b> dates the Egyptian royal kilt and Shu brocade and explains how small moons hold rings in place.",
+      "The <b>Saturn</b> card links to Titan and Enceladus again.",
+      "The <b>Glossary</b> shows workers in an Egyptian granary, examines the date on the Seven-Branched Sword and explains how writing entered Shang bronzes.",
+      "The <b>Glossary</b> looks at a soldier’s memorial, the rules of senet and the way Egyptian kings wrote their names.",
+      "The <b>Glossary</b> follows Lenin’s route home, traces the colours of Hatshepsut’s headcloth and compares two dates for the statues of Rahotep and Nofret.",
+      "The <b>Glossary</b> explains how Saturn’s rings reveal its rotation, how its polar winds trace a hexagon and what survives of Egypt’s Scorpion Macehead.",
+      "The <b>Glossary</b> explains how to drape a sari, how Macedonian infantry used the sarissa and what makes a fat saturated.",
+      "The <b>Glossary</b> follows an Athenian trireme, an Okinawan lute and an Etruscan couple sculpted in clay.",
+      "The <b>Glossary</b> traces the voyages of Aurora and Exodus and shows how Russian icon painters worked.",
+      "The <b>Glossary</b> dates the smiles at Seosan and Gyeongju and traces Roman grants of citizenship on bronze.",
       "<b>Biology</b>, <b>Astronomy</b> and <b>Philosophy</b> add 200 cards each, <b>France</b>, <b>Palaeontology</b> and <b>Economics</b> 100 each, with 3,699 follow-ups, 762 new terms and 75 revisions.",
+      "The <b>Glossary</b> explains why Saturn’s rings are hard to date, how starlight revealed the rings of Uranus and how Egyptian flintworkers made ripples in stone.",
+      "The <b>Glossary</b> explains the missing year on Tutankhamun’s stela, why the Riace bronzes may be the same age and how ribosomes join amino acids.",
+      "New questions cover Asian trade, Korea’s royal observatory and two flybys in the Kuiper belt, and the Falernian wine card clarifies Galen’s drinking ages.",
+      "Practice questions now distinguish competing dates for Egyptian objects, the coins of Menander I and the Didarganj Yakshi.",
+      "New practice questions cover the Dunhuang star chart, Korean inscriptions, ancient sculpture and Cassini’s observations.",
+      "The <b>Glossary</b> distinguishes the two goats from Ur, traces Japan’s red seal trade and explains how pine resin seals a wound.",
+      "The <b>Lusitania</b> card now marks the wreck off Ireland, the railway card locates Skerne Bridge, and the glossary explains how quartzite breaks.",
+      "New practice questions cover Greek armour, Roman emblems, early electron microscopes, Korean epitaphs and Japanese artefacts.",
+      "The glossary distinguishes the Shōsōin medicines from the wider collection and links the priest-king to the right figure in India and Mesopotamia.",
       "Follow-up questions about a card’s details are now written by hand, each a full sentence with clues, in place of automatic ones.",
       "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
@@ -99,6 +121,7 @@ window.CHANGELOG = [
       "On phones, Undo now stays above the study card when you reveal the answer.",
       "Session summaries now cover the whole day in each subject, <b>Keep studying</b> opens the next unfinished subject and <b>Continue with</b> uses the same list as Home.",
       "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck.",
+      "Revised 70 <b>Glossary</b> entries and 56 cards, including Astronomy, Biology, Visual Art and Ancient Egypt, with clearer dates, sources and picture credits.",
       "The table on each card now closes and reopens with the <b>Background</b> section.",
       "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table.",
       "Rechecked <b>India</b> cards 101 to 400 against their sources, correcting facts and dates and adding a table to every one.",
@@ -118,6 +141,8 @@ window.CHANGELOG = [
       "<b>Astronomy</b> reaches 700 cards with 200 new cards, 195 new glossary entries and two updated entries.",
       "<b>Economics</b> gains 100 cards in <b>Microeconomics</b>, 97 new glossary entries and two revised definitions.",
       "<b>Palaeontology</b> reaches 200 cards with 100 new cards, 85 new glossary entries and 14 updated entries.",
+      "Kaaper’s wooden portrait from Saqqara joins <b>Who is this?</b>.",
+      "Revised 86 <b>Glossary</b> entries and 73 cards with clearer dates, new sources, photographs and a diagram of the Sun’s surroundings.",
       "Several <b>History</b> and <b>Science</b> date questions now use complete sentences that make clear which event to date.",
       "The Atlas adds one selectable state for 20 years."
     ]
@@ -142,13 +167,17 @@ window.CHANGELOG = [
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
       "The <b>Psychology</b> collection gains 400 cards, 393 new glossary entries and seven updated entries.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
-      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",,
+      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",
       "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
-      "Revised 38 <b>Glossary</b> entries with 22 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Revised 116 <b>Glossary</b> entries with 76 clearer dates and periods, new sources, illustrations and photo credits.",
+      "A Roman name no longer opens the glossary entry for a boarding bridge.",
+      "The <b>Library</b> now recognises dates such as 15 March 44 BCE when deciding which glossary links belong in a book.",
+      "Long source links under enlarged pictures now wrap to fit a phone screen.",
       "Sorting the <b>Glossary</b> by date now puts entries dated to a century or a range of centuries in chronological order.",
       "The <b>Glossary</b> now sorts ages in millions and billions of years correctly. The Calico card explains when Britain restricted the use of printed cottons.",
       "The early archery card now maps finds from Uzbekistan, and the Bukhansan card explains why scholars favour late 568.",
       "In <b>History</b> and <b>Science</b>, long-press an active collection or deck on Home to turn on <b>Data questions</b> and practise dates after learning each card.",
+      "The <b>Didarganj Yakshi</b> now sorts by its disputed carving period, and Library links recognise lunar dates and Egyptian regnal years.",
       "In <b>History</b>, data questions now weave the missing date into the sentence without brackets or parentheses.",
       "When you reveal the answer to a <b>data question</b>, the data section now omits the entire row containing that answer.",
       "<b>Data questions</b> in History and Science now put the original term, clues about the event and the missing date in one sentence.",

@@ -48,3 +48,5 @@ They are the rules of the card questions (`docs/card-authoring.md` "Questions"),
     node .claude/date-questions.js put batch.txt            stores it, rebuilds the index, and names any question the app refuses
 
 One question a line: `gr-010|Great fire|sentence`. The key is the one the worksheet prints.
+
+Run `node .claude/date-questions.js audit` to check stored prompts against the current cards offline. It reads the same answers as the reader and needs no temporary dump.

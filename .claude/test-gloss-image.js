@@ -180,11 +180,12 @@ async function openGlossEditor(page, base, key) {
      met exactly this and its note is in CLAUDE.md; this is the same trap one table over. */
   await page.waitForFunction(() => window.GLOSSARY_IMAGES && Object.keys(window.GLOSSARY_IMAGES).length > 0,
     null, { timeout: 30000 });
-  await page.evaluate((src) => {
+  const credit = "https://example.org/wiki/File:NAD_oxidation_reduction.svg";
+  await page.evaluate(({ src, credit }) => {
     Object.keys(window.GLOSSARY).forEach((k) => {
-      window.GLOSSARY_IMAGES[k] = { src: src, title: "A test plate", desc: "Something depicted.", credit: "https://example.org/plate" };
+      window.GLOSSARY_IMAGES[k] = { src, title: "A test plate", desc: "Something depicted.", credit };
     });
-  }, PNG);
+  }, { src: PNG, credit });
   await openAnyGloss(page);
 
   check("a glossary popup opened", await page.locator(".gloss-win").count() === 1);
@@ -267,7 +268,12 @@ async function openGlossEditor(page, base, key) {
   }));
   check("the viewer shows the image title", cap.t === "A test plate", cap.t);
   check("the viewer shows the image description", cap.d === "Something depicted.", cap.d);
-  check("a URL source becomes a link", cap.c === "https://example.org/plate", cap.c);
+  check("a URL source becomes a link", cap.c === credit, cap.c);
+  const desktop = page.viewportSize();
+  await page.setViewportSize({ width: 390, height: 844 });
+  check("a long credit fits the phone caption without horizontal scrolling",
+    await page.locator(".iv-meta").evaluate(el => el.clientWidth > 0 && el.scrollWidth <= el.clientWidth));
+  await page.setViewportSize(desktop);
 
   /* HOVER THE PICTURE, NOT THE STAGE. The caption moved INSIDE `.iv-stage` in Sep 2026 so it sits
      directly under the image at any shape — which means the stage's own centre, where Playwright's

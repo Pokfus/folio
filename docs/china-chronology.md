@@ -447,7 +447,8 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | Warring States warfare | c. 475 (or 453) – 221 BCE; cavalry is older than Zhao's dress order of 307 BCE | `cnh-171` |
 | the crossbow: oldest trigger dug up / the Shiji's massed crossbows at Maling | c. 600 – 500 BCE (Qufu) / 341 BCE | `cnh-172` |
 | mass infantry: Wu and Yue / in use / Changping | 506 – 476 BCE / 453 – 221 BCE / 260 BCE | `cnh-173` |
-| iron: oldest castings / annealing | c. 900 – 700 BCE (two scraps, perhaps accidental) / by c. 500 – 400 BCE | Han and Chen 2013 (`cnh-175`) |
+| Tianma-Qucun fragments, possibly accidental | c. 900 – 700 BCE, narrowed to c. 800 – 700 BCE | Han and Chen 2013, 169, fig. 1 and Liu and Wood 2025, §3.2 (`cnh-175`) |
+| Annealing and the Warring States period | by c. 500 – 400 BCE, usual period 475 – 221 BCE | Liu and Wood 2025, §3.2 and Cartwright, “Warring States Period” (`cnh-175`) |
 | coinage: the Guanzhuang mint / round coins / Qin's ban liang / after conquest | c. 640 – 550 BCE / from about 350 BCE / 336 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
 | cities: the period / Han takes Zheng's capital / Linzi sacked | 453 – 221 BCE / 375 BCE / 284 BCE | `cnh-177` |
 | the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
@@ -777,7 +778,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
 | the huizi issued by the state / small notes / permanent / 329 million strings | Ordered in 1160, issued in 1160 or 1161 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | Theobald dates government issues to 1160, von Glahn 2025 p. 11 to 1161. The Song shi 181 dates the order to Shaoxing 30 and mentions the office the next year (`cnh-454`) |
 | Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
-| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
+| Guan ware, northern kiln and Hangzhou production | Ye Zhi places the northern kiln in the Zhenghe era, which began in 1111. The change to Chonghe came in the eleventh lunar month of 1118. Southern Song court 1127 – 1279, capital at Hangzhou from 1138. The V&A vase type dates from the mid-12th century. | Ye Zhi in Tao Zongyi 29, [Song shi 21](https://zh.wikisource.org/wiki/宋史/卷021), Theobald, Cartwright, the Met and V&A C.25-1935 (`cnh-456`) |
 | Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
 | the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
 | Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
@@ -1435,15 +1436,15 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Arthur Waley: birth / british museum / first big book / death | 19 August 1889 (16 August in his obituary) / 1913 – 1929 / 1918 (age 28–29) / 27 June 1966 (age 76) | the card’s sources (`cnh-942`) |
 | Six principles of Chinese painting: earlier dating / later dating / ranking | c. 490 – 500 CE, under the Southern Qi / c. 502 – 519 CE, under the Liang / 27 painters in six classes | the card’s sources (`cnh-943`) |
 | Lantingji Xu: gathering / poems | 22 April 353 CE / 37 or 41, by 26 poets | the card’s sources (`cnh-944`) |
-| Four Treasures of the Study: first book / name first found | Ninth month of 986 CE / A poem by Mei Yaochen, d. 1060 | the card’s sources (`cnh-945`) |
+| Four Treasures of the Study, preface and name | Su Yijian’s preface, ninth lunar month of 986 CE. Mei Yaochen (1002–1060) uses the name in a poem. | Siku notice to Wenfang sipu and Zhang 2017, 171–76 (`cnh-945`) |
 | Wu Daozi: birth / at court / jialing mural / death | c. 685 – 690 CE / c. 720 – 750 CE / c. 750 CE (age c. 60–65) / c. 758 – 760 CE (age c. 68–75) | the card’s sources (`cnh-946`) |
 | Mustard Seed Garden Manual of Painting: part 1 / parts 2 and 3 | 1679, on landscape / 1701, or 1687 in one account | the card’s sources (`cnh-947`) |
 | Huang Quan: birth / six cranes mural / at court / death | c. 900 CE, or 903 CE / 944 CE (age c. 40–44) / To 965 CE, for the rulers of Shu / 965 CE (age c. 61–65) | the card’s sources (`cnh-948`) |
 | Night Revels of Han Xizai: original / surviving copy | c. 900 – 1000 CE, by Gu Hongzhong / c. 1127 – 1279, by one curator’s view | the card’s sources (`cnh-949`) |
 | Four Masters of the Yuan dynasty: lives / famous scroll | 1269 – 1385, first birth to last death / Huang’s Fuchun Mountains, c. 1347 – 1350 | the card’s sources (`cnh-950`) |
-| Handscroll: painted since / usual height | At least c. 300 – 400 CE / 23 – 36 cm (9 – 14 in) | the card’s sources (`cnh-951`) |
+| Handscroll: painted by / usual height / illustrated | 4th century CE / 23 – 36 centimetres (9 – 14 inches) / 1508 | the card’s sources (`cnh-951`) |
 | Xiling Seal Society: founded / first president | 1904, in late autumn by its own story / Wu Changshuo, elected in 1913 | the card’s sources (`cnh-952`) |
-| Mao Gong ding: cast / found / size / inscription | c. 827 – 782 BCE, under King Xuan / c. 1850, known by 1852 / 53.8 cm (21.2 in) high, 34.7 kg (76.5 lb) / 497 characters by one count, 499 by another | the card’s sources (`cnh-953`) |
+| Mao Gong ding | King Xuan reigned c. 827 – 782 BCE. Škrabal dates the casting to the late ninth century BCE. Reportedly found late in the Daoguang reign, which ended in 1850. Height 53.8 cm (21.2 in), weight 34.7 kg (76.5 lb). The museum lists 499 characters for the rubbing and 500 for the vessel. | National Palace Museum and Škrabal (`cnh-953`) |
 | Jade burial suit, period / personal prohibition / tomb entered | Han dynasty, 206 BCE – 220 CE / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May or June 1968, accounts differ | the card’s sources (`cnh-954`) |
 | Ding ware: made / most admired | c. 800 – 1300 CE, late Tang to Yuan / 1111 – 1125 CE, by a guide of 1387 | the card’s sources (`cnh-955`) |
 | Longquan celadon: dated pieces / shipwreck / unesco listing | c. 1000 – 1450, Northern Song to early Ming / 1323, over 12,000 pieces aboard, by one count / 28 September – 2 October 2009 session | the card’s sources (`cnh-956`) |
@@ -1459,7 +1460,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Wu Liang Shrine: carved / honours / dug out | c. 150 CE, the traditional date / Wu Liang, who died on 4 July 151 CE / autumn 1786, by Huang Yi | the card’s sources (`cnh-966`) |
 | Bianzhong: early sets / Marquis Yi | c. 1046 – 771 BCE, the Western Zhou / Buried no earlier than 433 BCE | the card’s sources (`cnh-967`) |
 | Pipa: name explained / famous poem / music printed | 25 – 220 CE, in an Eastern Han dictionary / autumn 816 CE, by Bai Juyi / 1818, the first pipa anthology | the card’s sources (`cnh-968`) |
-| Guqin: early form / proclaimed / on unesco’s list / strings | c. 433 BCE, short, with ten strings / 7 November 2003, by UNESCO / 4 November 2008 / Seven, over 13 small studs | the card’s sources (`cnh-969`) |
+| Guqin: early form / strings / studs / illustrated | c. 433 BCE, ten strings / Seven / 13 small studs / Late 16th century | the card’s sources (`cnh-969`) |
 | Kunqu: new style / proclaimed / on unesco’s list | 1500s, shaped by Wei Liangfu / 18 May 2001, by UNESCO / 4 November 2008 | the card’s sources (`cnh-970`) |
 | Mei Lanfang: birth / stage debut / new york opening / death | 22 October 1894 / 17 August 1904 (age 9) / 17 February 1930 (age 35) / 8 August 1961 (age 66) | the card’s sources (`cnh-971`) |
 | Dingjun Mountain: filmed / first showing | 1905, three scenes of an opera / 28 December 1905, by one account | the card’s sources (`cnh-972`) |
@@ -1805,7 +1806,7 @@ cnh-170: 338; 221; 325; 316
 cnh-171: 475; 453; 221
 cnh-172: 600; 500; 341
 cnh-173: 453; 221; 260
-cnh-175: 900; 700; 500; 400
+cnh-175: 900; 700; 800; 500; 400; 475; 221
 cnh-176: 640; 550; 336
 cnh-177: 453; 221; 284
 cnh-178: 318; 296; 287; 221
@@ -2208,7 +2209,7 @@ cnh-452: 1141; 1142; 1161
 cnh-453: 1161
 cnh-454: 1160; 1161; 1163; 1168
 cnh-455: 711; 1087; 2021
-cnh-456: 1111; 1118; 1127
+cnh-456: 1111; 1118; 1127; 1279; 1138
 cnh-458: 1274
 cnh-459: 1130; 1179; 1189; 1200
 cnh-460: 1196; 1202; 1241; 1313

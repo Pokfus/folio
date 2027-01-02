@@ -2024,7 +2024,7 @@
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
   /* …and jp-609 (2026-12-17): Japan's Factory Act of 1911 is not the British Factory Acts */
-  const GLOSS_OFF_CARD = {"gr-338": ["Bronze", "Clay"], "gr-314": ["Hipparchus_of_Nicaea", "Hipparchus_(son_of_Peisistratus)", "Hippocrates", "Pottery"], "gr-286": ["Cyprus", "Egypt", "Armour", "Four_Hundred"], "gr-276": ["Greece", "Olympic_Games", "Marble", "Silver", "Peninsula"], "gr-255": ["Silver"], "gr-254": ["Silver", "Gold", "Bronze"], "gr-253": ["Horse"], "gr-219": ["Water", "Convoy", "Cattle", "Colony"], "gr-208": ["Naxos"], "gr-189": ["Greece", "Asia", "Italy", "Pottery", "Gold", "Bronze", "Clay", "Water"], "gr-181": ["Armour", "Bronze"], "gr-174": ["Starets", "Greece", "Megara", "Gerousia", "Council"], "gr-164": ["Hymn", "Tholos_tomb", "Syria", "Marble", "Bronze"], "gr-163": ["Water", "Pisa", "Armour", "Germany", "Gold", "Ivory", "Limestone"], "gr-121": ["Clay", "Chania"], "rm-966": ["Asia"], "rm-959": ["Livilla", "Spain", "Senate"], "rm-956": ["Ancient_Greece", "Truth"], "rm-953": ["Starets"], "rm-952": ["Classic_of_Poetry", "Ancient_Greece", "Philippi"], "rm-950": ["Marcus_Antonius_Pallas", "Ancient_Greece"], "rm-949": ["Andes"], "rm-910": ["Greece"], "rm-906": ["Greece", "Temple_of_Castor_and_Pollux"], "rm-905": ["Greece", "Marcus_Furius_Camillus", "Paris", "Republic"], "rm-901": ["Republic", "Battle_of_the_Colline_Gate"], "rm-888": ["Greece"], "rm-876": ["Greece", "Vatican_City"], "rm-872": ["Republic"], "rm-832": ["Naples"], "rm-771": ["Antipater", "Syria"], "rm-770": ["Archelaus_(general)", "Samaria_(ancient_city)", "Syria"], "rm-769": ["Greece", "Ancient_Greece"], "rm-765": ["Ancient_Egypt", "Cyrus_the_Great", "Julius_Caesar", "Ancient_Greece"], "rm-758": ["Augusta", "Suetonius", "Colony"], "rm-697": ["Council", "Republic", "Senate"], "rm-668": ["Greece"], "rm-657": ["Spain"], "rm-655": ["Marius_and_Sulla", "Republic", "Julia_(gens)", "Germany", "Great_Britain", "Ancient_Egypt", "Syria"], "rm-644": ["Titus"], "rm-640": ["France", "Spain", "Roman_Italy", "Portugal", "Romania"], "rm-637": ["Socrates", "Ancient_Greece", "Persia"], "rm-619": ["Ancient_Greece", "Council", "Spain", "Liber"], "rm-615": ["Hippopotamus", "Africa"], "rm-594": ["Attica"], "rm-586": ["Socrates", "Council"], "rm-584": ["Socrates"], "rm-583": ["Socrates", "Council", "Chalcedon", "Ancient_Greece", "Ancient_Egypt"], "rm-566": ["Julius_Caesar"], "rm-562": ["Augusta", "Augustus"], "rm-544": ["Starets", "Marcus_Aurelius", "Battle_of_Carrhae"], "rm-525": ["Augusta", "Germany", "Great_Britain", "Providence", "Gnaeus_Julius_Agricola"], "rm-522": ["Augustus"], "rm-520": ["Palatine_Hill", "Vatican_City"], "rm-503": ["Commodus", "Julius_Caesar", "Syria", "Africa", "Asia"], "rm-494": ["Selinus", "Germany"], "rm-490": ["Starets"], "rm-481": ["God", "Germanicus", "Lucius_Appuleius_Saturninus"], "rm-480": ["Germany"], "rm-474": ["Attica", "Taste", "Jordan"], "rm-471": ["Vespasian", "Starets", "Germany", "Great_Britain", "Berenice_Troglodytica"], "rm-470": ["Council", "First_Jewish–Roman_War", "Sanctuary"], "rm-469": ["Pilgrims_(Plymouth_Colony)", "Water", "Syria"], "rm-465": ["Great_Britain", "Asia"], "rm-456": ["Titus", "Cambridge", "Spain"], "rm-451": ["Florus", "Syria"], "rm-421": ["The_Liberator_(newspaper)", "Germany"], "rm-417": ["Chronology", "Germany", "Wolf"], "rm-382": ["Kos", "Water"], "rm-376": ["Starets", "Julius_Caesar"], "rm-374": ["Spain", "Africa", "College_of_Pontiffs"], "rm-372": ["Order_of_Assassins"], "rm-370": ["Salamis"], "rm-363": ["Africa", "Council"], "rm-353": ["Napoleon", "Germany"], "rm-352": ["Gold", "Council"], "rm-348": ["Senate"], "rm-344": ["Spoke", "Senate"], "rm-342": ["Antipater", "Senate"], "rm-340": ["Senate", "Marius_and_Sulla"], "rm-339": ["Republic", "Marius_and_Sulla", "Africa", "Senate", "Monograph"], "rm-326": ["Republic", "Marius_and_Sulla", "Spain", "Gold"], "rm-321": ["Senate", "Marius_and_Sulla", "Republic"], "rm-309": ["Republic", "Africa", "Asia", "Dictatorship"], "rm-294": ["Senate", "Africa", "Marius_and_Sulla"], "rm-285": ["Tiberius", "Senate", "Asia", "Roman_Italy"], "rm-281": ["Starets", "Tiberius", "Treaty", "Tuscany"], "rm-276": ["Cambridge", "Republic", "Senate", "Tyranny"], "rm-273": ["Senate", "Roman_Italy"], "rm-271": ["Senate", "Roman_Italy"], "rm-235": ["Libya", "Gold"], "rm-234": ["Senate", "Libya", "Treaty"], "rm-231": ["Roman_Italy", "Spain", "Libya", "Horse"], "rm-224": ["Spain"], "rm-220": ["Senate", "Horse", "Latin", "Republic"], "rm-218": ["Lucius_Aemilius_Paullus_Macedonicus", "Marcus_Terentius_Varro", "Senate", "Horse", "Spain", "Roman_Italy", "Libya"], "rm-212": ["Horse", "Roman_Italy"], "rm-211": ["Horse", "Roman_Italy"], "rm-209": ["Senate", "Spain", "Roman_Italy", "Horse"], "rm-186": ["Senate", "Libya", "Spain", "Roman_Italy", "Claudius"], "rm-182": ["Libya", "Spain", "Treaty", "Hamilcar_Barca", "Hannibal", "Roman_Italy"], "rm-180": ["Claudius", "Victorian_era", "Gaul"], "rm-176": ["Horse", "Senate", "Victorian_era", "Gold", "Silver"], "rm-167": ["Roman_Italy"], "rm-164": ["Titus_Annius_Milo", "Allied_invasion_of_Sicily", "Horse", "Libya", "Roman_Italy"], "rm-138": ["Claudius", "Water"], "rm-126": ["Gaul", "Citadel", "Bird", "Dog", "Starets"], "rm-124": ["Gaul", "Citadel", "Treaty", "Gold"], "rm-110": ["Embassy", "Ring_shout"], "rm-109": ["Senate", "Horse", "Titus", "Marius_and_Sulla"], "rm-108": ["Dictatorship", "Senate", "Horse"], "rm-107": ["Treaty", "Latin", "Truth", "Senate"], "rm-103": ["Republic", "Senate"], "rm-095": ["Iron", "Labrys"], "rm-092": ["Republic", "Embassy", "Senate", "Spain"], "rm-084": ["Senate", "Licinius"], "rm-083": ["Republic", "Senate", "Caste_system_in_India", "Bird"], "rm-073": ["Republic"], "rm-068": ["Chariot", "Greek_altar", "Water"], "rm-058": ["Envoy", "Umbrian_language"], "rm-054": ["Bronze", "Wolf", "Roman_Italy", "Republic", "Clay", "Coinage", "Asia"], "rm-050": ["Citadel", "Iron", "Gold", "Dog", "Republic", "Gaul"], "rm-049": ["First_settlement_of_27_BCE"], "rm-046": ["Senate", "Jupiter_(god)"], "rm-022": ["Roman_Italy", "Gene", "Colony"], "rm-003": ["Roman_Italy", "Vatican_City", "Water", "Senate"], "rm-002": ["Roman_Italy", "Peninsula", "Clay", "Sheep"], "rm-001": ["Peninsula", "Roman_Italy", "Roman_law", "Gene", "Citizenship", "Spoke", "Colony", "Alphabet"], "jp-609": ["Factory_Acts"], "rm-066": ["Ainu_bark_cloth"], "rm-898": ["Ainu_bark_cloth"], "Comitium": ["Ainu_bark_cloth"], "gjp-733": ["Kamuy"], "ww2-111": ["Republic"], "gr-899": ["Greece", "Hymn"], "gr-898": ["Greece", "Hymn", "Sanctuary"], "gr-897": ["Silver", "Bronze", "Spoke", "Hymn", "Persia"], "gr-896": ["Hymn", "Gold", "Chariot", "Bronze", "Sanctuary", "Marble", "Horse", "Armour"], "gr-893": ["Greece"], "gr-892": ["Horse", "Cattle", "Pottery", "Earth"], "gr-891": ["Greece"], "gr-890": ["Wheat", "Gold", "Ivory"], "gr-881": ["Greece"], "gr-874": ["Beak", "Wheat", "Italy"], "gr-842": ["Herodotus", "Menoeceus", "Vatican_City"], "gr-841": ["Atom", "Italy"], "gr-819": ["Phidias", "Conon", "Gelon"], "gr-701": ["Iran"], "gr-692": ["Embassy", "Envoy"], "gr-682": ["Pythia"], "gr-632": ["Draco"], "gr-607": ["Citizenship", "Babylon", "Acharnae"], "gr-600": ["Marble", "Orestes"], "gr-597": ["Bird", "Dog", "Prophet"], "gr-591": ["Tortoise"], "gr-521": ["Cyrus_the_Great"], "gr-511": ["Benefit_society"], "gr-495": ["Pilgrims_(Plymouth_Colony)", "Gold", "Ivory"], "gr-467": ["Constitution", "Starets"], "gr-450": ["Starets", "Greece"], "gr-440": ["Envoy", "Skull", "Bronze"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus", "Truth", "Chronology", "Propaganda", "Coinage", "Ancient_Greece", "Ethiopia"], "rm-387": ["Horse", "Treaty", "Water"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-102": ["Cattle", "Greece", "Pottery"], "gr-128": ["Proclus"], "gr-130": ["Paris", "Envoy", "Armour"], "gr-131": ["Cattle"], "gr-144": ["Italy", "Pottery"], "gr-229": ["Hippias_(tyrant)", "Bronze", "Polynices", "Horse", "Armour"], "gr-231": ["Peninsula"], "gr-365": ["Phrygian_language", "Ethiopia"], "gr-422": ["Arrowhead"], "gr-522": ["Sparta", "Gold"], "gr-595": ["Oedipus"], "gr-895": ["Ides_(calendar)", "Greece"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian", "Greece"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)", "Horse", "Republic"], "rm-325": ["Republic", "Marius_and_Sulla", "Spain", "Africa", "Senate", "Horse"], "rm-327": ["Great_power", "Peninsula", "Gaul"], "rm-343": ["Rome", "Dictatorship", "Spain", "Marius_and_Sulla", "Senate", "Great_Britain", "Africa", "College_of_Pontiffs"], "rm-427": ["Julius_Caesar", "Chronology", "Autocracy", "Senate", "Republic", "Great_Britain", "Naples"], "rm-430": ["Great_Britain", "Ancient_Greece", "Greek_altar"], "rm-439": ["Ancient_Greece", "Coinage", "Gold", "Silver", "Senate", "Chronology", "Naples"], "rm-443": ["Great_Britain", "Coinage", "Ancient_Greece", "Suetonius", "Colony"], "rm-446": ["Truth", "Gaul"], "rm-478": ["Marcus_Atilius_Regulus", "Taste", "Marius_and_Sulla", "Colony"], "rm-506": ["Great_Britain"], "rm-515": ["Gold", "Iron"], "rm-577": ["Horse", "Great_Britain"], "rm-621": ["Great_Britain", "Spain", "Africa", "Castle", "Orestes"], "rm-630": ["Gold", "Silver", "Iron", "Embassy"], "rm-641": ["Wuxing_(Chinese_philosophy)", "Republic", "Julia_(gens)", "Germany", "Spain", "Africa", "Egypt", "Syria", "Iberia", "Albania"], "rm-642": ["Spain", "Syria", "Africa", "Egypt", "Germany", "Augusta"], "rm-716": ["Republic", "Citizenship", "Battle_of_Heraclea", "Treaty"], "rm-720": ["Republic", "Referendum", "Senate", "Constitution", "Regia"], "rm-763": ["Great_Britain"], "rm-766": ["River_delta", "Treaty", "Senate", "Envoy", "Citizenship", "Ancient_Egypt", "Horse"], "rm-868": ["Cemetery", "Chemistry", "Thrace"], "rm-904": ["Treaty", "Marcus_Atilius_Regulus"], "rm-908": ["Greek_altar", "Crop", "Cattle", "Hymn"], "rm-909": ["Venus_(mythology)", "Greece", "Battle_of_the_Colline_Gate", "Romani_people"], "rm-912": ["Greece", "Greek_altar", "Truth", "Titus"], "rm-988": ["Water", "Republic"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age", "Ivan_Pavlov", "Sabi_(Korea)", "Water"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-117": ["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"], "wh-124": ["Water"], "wh-167": ["Water", "Mace_(bludgeon)"], "wh-139": ["Rus'_people", "Greek_altar"], "wh-171": ["Water", "Battle_of_Gaugamela", "Mediterranean"], "wh-182": ["Starets", "Water"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-060": ["Bird", "Horse"], "rm-175": ["Claudius", "Battle_of_Asculum", "Julia_(gens)"], "rm-179": ["France", "Spain", "Portugal", "Romania", "Gold", "Peninsula", "Vatican_City", "Council", "Bronze"], "rm-181": ["Peninsula", "Claudius"], "rm-210": ["Armenia", "Peninsula", "Spain", "Syria", "Tiberius", "Marcus_Terentius_Varro"], "rm-336": ["Battle_of_Dyrrhachium"], "rm-350": ["Germany", "Great_Britain"], "rm-359": ["Marius_and_Sulla", "Senate", "Gaul", "Ancient_Greece", "Horse"], "rm-360": ["Spain", "Africa", "Senate", "Ancient_Greece", "Ancient_Egypt", "Juba", "Starets", "Horse", "Treaty", "Republic"], "rm-369": ["Argentina", "Ancient_Greece", "Senate"], "rm-371": ["Senate", "Republic", "Chronology", "Actium"], "rm-383": ["Chronology", "Horse", "Propaganda", "Medes", "Spoke", "Senate", "Armenia", "Ancient_Greece"], "ko-116": ["Sumo"], "ko-268": ["Sumo"], "ko-271": ["Sumo"], "ko-279": ["Sumo"], "ko-280": ["Sumo"], "jp-510": ["Noro_(priestess)"], "gr-115": ["Ionians"], "gr-105": ["Abydos,_Egypt", "Water", "Horse"], "gr-058": ["Greece"], "gr-057": ["Priam"], "gr-056": ["Greece", "Spoke"], "gr-008": ["Greece"], "gr-006": ["Greece"], "gr-978": ["Greece", "Spoke", "Starets"], "gr-977": ["Greece", "Bird", "Truth", "Libya"], "gr-966": ["Greece"], "gr-965": ["Mount_Ida", "Mount_Olympus", "Hymn"], "gr-963": ["Orchomenos"], "gr-952": ["Mount_Ida", "Horse", "Proclus"], "gr-951": ["Raga"], "gr-946": ["Cattle"], "gr-935": ["Spoke", "Creon"], "gr-928": ["Amazon_River", "Council"], "gr-922": ["Hyginus_Gromaticus"], "gr-919": ["Horse"], "gr-915": ["Greece"], "gr-910": ["Earth_and_water"], "gr-908": ["Greece"], "gr-906": ["Greece", "Earth", "Italy", "Joan_of_Arc"], "gr-903": ["Lycurgus", "Hymn"], "gr-902": ["Cattle", "Hymn"], "gr-901": ["Greece", "Hymn", "Earth_and_water", "Armour"], "gr-900": ["Greece", "Bird"], "wh-115": ["State_of_Palestine"], "wh-219": ["State_of_Palestine"], "wh-223": ["State_of_Palestine"], "wh-224": ["State_of_Palestine"], "wh-256": ["State_of_Palestine"], "wh-442": ["State_of_Palestine"], "wh-457": ["State_of_Palestine"], "wh-460": ["State_of_Palestine"], "wh-463": ["State_of_Palestine"], "wh-469": ["State_of_Palestine"], "wh-888": ["State_of_Palestine", "Memorial_(society)"], "wh-889": ["State_of_Palestine"], "wh-890": ["State_of_Palestine"], "wh-866": ["State_of_Palestine", "Providence"], "wh-184": ["Mari_people"], "wh-185": ["Mari_people"], "wh-186": ["Mari_people"], "wh-188": ["Mari_people"], "wh-189": ["Mari_people"], "wh-196": ["Mari_people"], "wh-272": ["Mari_people"], "wh-569": ["Mari_people"], "wh-048": ["American_bison"], "wh-052": ["American_bison"], "wh-074": ["American_bison"], "wh-076": ["American_bison"], "wh-077": ["American_bison"], "wh-078": ["American_bison"], "wh-097": ["American_bison"], "wh-178": ["Greek_altar"], "wh-192": ["Greek_altar"], "wh-216": ["Greek_altar"], "wh-306": ["Greek_altar"], "wh-346": ["Greek_altar"], "wh-445": ["Greek_altar"], "wh-493": ["Greek_altar"], "wh-628": ["Greek_altar"], "wh-876": ["Memorial_(society)"], "wh-877": ["Memorial_(society)"], "wh-937": ["Memorial_(society)"], "wh-965": ["Memorial_(society)", "Roman_censor"], "wh-995": ["Memorial_(society)"], "wh-111": ["Millet_(Ottoman_Empire)"], "wh-130": ["Millet_(Ottoman_Empire)"], "wh-132": ["Millet_(Ottoman_Empire)"], "wh-231": ["Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"], "wh-474": ["Vizier_(Ancient_Egypt)"], "wh-478": ["Vizier_(Ancient_Egypt)"], "wh-483": ["Vizier_(Ancient_Egypt)"], "wh-484": ["Vizier_(Ancient_Egypt)"], "wh-694": ["Vizier_(Ancient_Egypt)"], "wh-140": ["Cell_(biology)"], "wh-492": ["Cell_(biology)"], "wh-758": ["Cell_(biology)"], "wh-936": ["Cell_(biology)"], "wh-073": ["Somatosensory_system", "Isaac_Newton"], "wh-260": ["Somatosensory_system"], "wh-814": ["Somatosensory_system"], "wh-857": ["Somatosensory_system"], "wh-885": ["Ministry_of_Munitions_(Japan)"], "wh-886": ["Ministry_of_Munitions_(Japan)"], "wh-501": ["Saga_(city)"], "wh-412": ["Raga"], "wh-577": ["Raga"], "wh-514": ["Merchant_guild_(Russian_Empire)"], "wh-840": ["Merchant_guild_(Russian_Empire)"], "wh-673": ["New_Policies_(Song_dynasty)"], "wh-595": ["Jin_dynasty_(266–420)"], "wh-330": ["Cyrus_the_Great"], "wh-868": ["Cyrus_the_Great"], "wh-106": ["Lime_(material)"], "wh-883": ["Tide"], "wh-816": ["Providence"], "wh-146": ["Tala_(music)"], "wh-704": ["Dara_(Gaya)"], "wh-909": ["The_Emergency_(India)"], "wh-977": ["The_Emergency_(India)"], "wh-982": ["Truth"], "wh-983": ["Truth"], "wh-254": ["Earth"], "wh-422": ["God"], "wh-070": ["Ivan_Pavlov"], "wh-164": ["Ivan_Pavlov"], "wh-064": ["Stanley,_Falkland_Islands"], "wh-915": ["Stanley,_Falkland_Islands"], "wh-107": ["Geometric_period"], "wh-282": ["Battle_of_Gaugamela"], "wh-290": ["Cosmopolitan_distribution"], "wh-895": ["Roman_censor"], "wh-428": ["Memory_consolidation"], "wh-605": ["Memory_consolidation"], "wh-504": ["Warren_Hastings"], "wh-509": ["Warren_Hastings"], "wh-603": ["Tula,_Russia"], "wh-604": ["Tula,_Russia"], "wh-684": ["Commonwealth_of_Nations"], "wh-744": ["White_movement"], "wh-259": ["Italic_peoples"]};   // ko-116, ko-268, ko-271, ko-279, ko-280: their "Sumo" are the Sumo Mohe, a people of the north, not the Japanese wrestling; jp-510: its Noro is the scholar Noro Genjō, not a Ryukyuan priestess; rm-066, rm-898, Comitium: their "Attus" is the augur Attus Navius, not the Ainu bark cloth; gjp-733: its "Kamui" is the town in the Kamikawa basin, not the Ainu kamuy; eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand, its Pavlov the Moravian site, its Sabi Tell Sabi Abyad and its water the everyday word; wh-051: its "water" and "ice" are everyday words, not topics; wh-124: "Water decided it" is the everyday word; wh-167: its water is the everyday word and its mace head the Scorpion Macehead, linked by hand; wh-182: its "elders" are the elders of Uruk, not Orthodox monks, and its waters the everyday word; wh-171: its "Arbela" is the Assyrian city, now Erbil, not the battle that took its name, its "Mediterranean" a climate, and its water the everyday word; wh-139: its "Rhos" is part of Craig Rhos-y-felin, a Welsh quarry, and its Altar Stone a Stonehenge megalith, linked by hand; wh-117: its zebra-taming "Dutch" and "German" were colonists in Africa, not the countries, its millets are the grain, and its "Ice Age" is the Last Glacial Period, linked by hand; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird wh- cards (2026-12-20, World History full audit §3, docs/full-audits/wh-full-audit.md): each key switched off there is a common word or another thing of the same name in that sentence — an altar that is not Greek, steppe or extinct bison, a Samanid or Ottoman vizier, millet the grain, a monastic or prison cell, "touch" the verb, a memorial that is not the Russian society, Mari the Syrian city, Palestine the region, and the one-offs §3 lists;
+  const GLOSS_OFF_CARD = {"gr-338": ["Bronze", "Clay"], "gr-314": ["Hipparchus_of_Nicaea", "Hipparchus_(son_of_Peisistratus)", "Hippocrates", "Pottery"], "gr-286": ["Cyprus", "Egypt", "Armour", "Four_Hundred"], "gr-276": ["Greece", "Olympic_Games", "Marble", "Silver", "Peninsula"], "gr-255": ["Silver"], "gr-254": ["Silver", "Gold", "Bronze"], "gr-253": ["Horse"], "gr-219": ["Water", "Convoy", "Cattle", "Colony"], "gr-208": ["Naxos"], "gr-189": ["Greece", "Asia", "Italy", "Pottery", "Gold", "Bronze", "Clay", "Water"], "gr-181": ["Armour", "Bronze"], "gr-174": ["Starets", "Greece", "Megara", "Gerousia", "Council"], "gr-164": ["Hymn", "Tholos_tomb", "Syria", "Marble", "Bronze"], "gr-163": ["Water", "Pisa", "Armour", "Germany", "Gold", "Ivory", "Limestone"], "gr-121": ["Clay", "Chania"], "rm-966": ["Asia"], "rm-959": ["Livilla", "Spain", "Senate"], "rm-956": ["Ancient_Greece", "Truth"], "rm-953": ["Starets"], "rm-952": ["Classic_of_Poetry", "Ancient_Greece", "Philippi"], "rm-950": ["Marcus_Antonius_Pallas", "Ancient_Greece"], "rm-949": ["Andes"], "rm-910": ["Greece"], "rm-906": ["Greece", "Temple_of_Castor_and_Pollux"], "rm-905": ["Greece", "Marcus_Furius_Camillus", "Paris", "Republic"], "rm-901": ["Republic", "Battle_of_the_Colline_Gate"], "rm-888": ["Greece"], "rm-876": ["Greece", "Vatican_City"], "rm-872": ["Republic"], "rm-832": ["Naples"], "rm-771": ["Antipater", "Syria"], "rm-770": ["Archelaus_(general)", "Samaria_(ancient_city)", "Syria"], "rm-769": ["Greece", "Ancient_Greece"], "rm-765": ["Ancient_Egypt", "Cyrus_the_Great", "Julius_Caesar", "Ancient_Greece"], "rm-758": ["Augusta", "Suetonius", "Colony"], "rm-697": ["Council", "Republic", "Senate"], "rm-668": ["Greece"], "rm-657": ["Spain", "Mainz", "Pompeii"], "rm-655": ["Marius_and_Sulla", "Republic", "Julia_(gens)", "Germany", "Great_Britain", "Ancient_Egypt", "Syria"], "rm-644": ["Titus"], "rm-640": ["France", "Spain", "Roman_Italy", "Portugal", "Romania"], "rm-637": ["Socrates", "Ancient_Greece", "Persia"], "rm-619": ["Ancient_Greece", "Council", "Spain", "Liber"], "rm-615": ["Hippopotamus", "Africa"], "rm-594": ["Attica"], "rm-586": ["Socrates", "Council"], "rm-584": ["Socrates"], "rm-583": ["Socrates", "Council", "Chalcedon", "Ancient_Greece", "Ancient_Egypt"], "rm-566": ["Julius_Caesar"], "rm-562": ["Augusta", "Augustus"], "rm-544": ["Starets", "Marcus_Aurelius", "Battle_of_Carrhae"], "rm-525": ["Augusta", "Germany", "Great_Britain", "Providence", "Gnaeus_Julius_Agricola"], "rm-522": ["Augustus"], "rm-520": ["Palatine_Hill", "Vatican_City"], "rm-503": ["Commodus", "Julius_Caesar", "Syria", "Africa", "Asia"], "rm-494": ["Selinus", "Germany"], "rm-490": ["Starets"], "rm-481": ["God", "Germanicus", "Lucius_Appuleius_Saturninus"], "rm-480": ["Germany"], "rm-474": ["Attica", "Taste", "Jordan"], "rm-471": ["Vespasian", "Starets", "Germany", "Great_Britain", "Berenice_Troglodytica"], "rm-470": ["Council", "First_Jewish–Roman_War", "Sanctuary"], "rm-469": ["Pilgrims_(Plymouth_Colony)", "Water", "Syria"], "rm-465": ["Great_Britain", "Asia"], "rm-456": ["Titus", "Cambridge", "Spain"], "rm-451": ["Florus", "Syria"], "rm-421": ["The_Liberator_(newspaper)", "Germany"], "rm-417": ["Chronology", "Germany", "Wolf"], "rm-382": ["Kos", "Water"], "rm-376": ["Starets", "Julius_Caesar"], "rm-374": ["Spain", "Africa", "College_of_Pontiffs"], "rm-372": ["Order_of_Assassins"], "rm-370": ["Salamis"], "rm-363": ["Africa", "Council"], "rm-353": ["Napoleon", "Germany"], "rm-352": ["Gold", "Council"], "rm-348": ["Senate"], "rm-344": ["Spoke", "Senate"], "rm-342": ["Antipater", "Senate"], "rm-340": ["Senate", "Marius_and_Sulla"], "rm-339": ["Republic", "Marius_and_Sulla", "Africa", "Senate", "Monograph"], "rm-326": ["Republic", "Marius_and_Sulla", "Spain", "Gold"], "rm-321": ["Senate", "Marius_and_Sulla", "Republic"], "rm-309": ["Republic", "Africa", "Asia", "Dictatorship"], "rm-294": ["Senate", "Africa", "Marius_and_Sulla"], "rm-285": ["Tiberius", "Senate", "Asia", "Roman_Italy"], "rm-281": ["Starets", "Tiberius", "Treaty", "Tuscany"], "rm-276": ["Cambridge", "Republic", "Senate", "Tyranny"], "rm-273": ["Senate", "Roman_Italy"], "rm-271": ["Senate", "Roman_Italy"], "rm-235": ["Libya", "Gold"], "rm-234": ["Senate", "Libya", "Treaty"], "rm-231": ["Roman_Italy", "Spain", "Libya", "Horse"], "rm-224": ["Spain"], "rm-220": ["Senate", "Horse", "Latin", "Republic"], "rm-218": ["Lucius_Aemilius_Paullus_Macedonicus", "Marcus_Terentius_Varro", "Senate", "Horse", "Spain", "Roman_Italy", "Libya"], "rm-212": ["Horse", "Roman_Italy"], "rm-211": ["Horse", "Roman_Italy"], "rm-209": ["Senate", "Spain", "Roman_Italy", "Horse"], "rm-186": ["Senate", "Libya", "Spain", "Roman_Italy", "Claudius"], "rm-182": ["Libya", "Spain", "Treaty", "Hamilcar_Barca", "Hannibal", "Roman_Italy"], "rm-180": ["Claudius", "Victorian_era", "Gaul"], "rm-176": ["Horse", "Senate", "Victorian_era", "Gold", "Silver"], "rm-167": ["Roman_Italy"], "rm-164": ["Titus_Annius_Milo", "Allied_invasion_of_Sicily", "Horse", "Libya", "Roman_Italy"], "rm-138": ["Claudius", "Water"], "rm-126": ["Gaul", "Citadel", "Bird", "Dog", "Starets"], "rm-124": ["Gaul", "Citadel", "Treaty", "Gold"], "rm-110": ["Embassy", "Ring_shout"], "rm-109": ["Senate", "Horse", "Titus", "Marius_and_Sulla"], "rm-108": ["Dictatorship", "Senate", "Horse"], "rm-107": ["Treaty", "Latin", "Truth", "Senate"], "rm-103": ["Republic", "Senate"], "rm-095": ["Iron", "Labrys", "Roman_Italy", "France"], "rm-092": ["Republic", "Embassy", "Senate", "Spain"], "rm-084": ["Senate", "Licinius"], "rm-083": ["Republic", "Senate", "Caste_system_in_India", "Bird"], "rm-073": ["Republic"], "rm-068": ["Chariot", "Greek_altar", "Water"], "rm-058": ["Envoy", "Umbrian_language"], "rm-054": ["Bronze", "Wolf", "Roman_Italy", "Republic", "Clay", "Coinage", "Asia"], "rm-050": ["Citadel", "Iron", "Gold", "Dog", "Republic", "Gaul"], "rm-049": ["First_settlement_of_27_BCE"], "rm-046": ["Senate", "Jupiter_(god)"], "rm-022": ["Roman_Italy", "Gene", "Colony"], "rm-003": ["Roman_Italy", "Vatican_City", "Water", "Senate"], "rm-002": ["Roman_Italy", "Peninsula", "Clay", "Sheep"], "rm-001": ["Peninsula", "Roman_Italy", "Roman_law", "Gene", "Citizenship", "Spoke", "Colony", "Alphabet"], "jp-609": ["Factory_Acts"], "rm-066": ["Ainu_bark_cloth"], "rm-898": ["Ainu_bark_cloth"], "Comitium": ["Ainu_bark_cloth"], "gjp-733": ["Kamuy"], "ww2-111": ["Republic"], "gr-899": ["Greece", "Hymn"], "gr-898": ["Greece", "Hymn", "Sanctuary"], "gr-897": ["Silver", "Bronze", "Spoke", "Hymn", "Persia"], "gr-896": ["Hymn", "Gold", "Chariot", "Bronze", "Sanctuary", "Marble", "Horse", "Armour"], "gr-893": ["Greece"], "gr-892": ["Horse", "Cattle", "Pottery", "Earth"], "gr-891": ["Greece"], "gr-890": ["Wheat", "Gold", "Ivory"], "gr-881": ["Greece"], "gr-874": ["Beak", "Wheat", "Italy"], "gr-842": ["Herodotus", "Menoeceus", "Vatican_City"], "gr-841": ["Atom", "Italy"], "gr-819": ["Phidias", "Conon", "Gelon"], "gr-701": ["Iran"], "gr-692": ["Embassy", "Envoy"], "gr-682": ["Pythia"], "gr-632": ["Draco"], "gr-607": ["Citizenship", "Babylon", "Acharnae"], "gr-600": ["Marble", "Orestes"], "gr-597": ["Bird", "Dog", "Prophet"], "gr-591": ["Tortoise"], "gr-521": ["Cyrus_the_Great"], "gr-511": ["Benefit_society"], "gr-495": ["Pilgrims_(Plymouth_Colony)", "Gold", "Ivory"], "gr-467": ["Constitution", "Starets"], "gr-450": ["Starets", "Greece"], "gr-440": ["Envoy", "Skull", "Bronze"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus", "Truth", "Chronology", "Propaganda", "Coinage", "Ancient_Greece", "Ethiopia"], "rm-387": ["Horse", "Treaty", "Water"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-102": ["Cattle", "Greece", "Pottery"], "gr-128": ["Proclus"], "gr-130": ["Paris", "Envoy", "Armour"], "gr-131": ["Cattle"], "gr-144": ["Italy", "Pottery"], "gr-229": ["Hippias_(tyrant)", "Bronze", "Polynices", "Horse", "Armour"], "gr-231": ["Peninsula"], "gr-365": ["Phrygian_language", "Ethiopia"], "gr-422": ["Arrowhead"], "gr-522": ["Sparta", "Gold"], "gr-595": ["Oedipus"], "gr-895": ["Ides_(calendar)", "Greece"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian", "Greece"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)", "Horse", "Republic"], "rm-325": ["Republic", "Marius_and_Sulla", "Spain", "Africa", "Senate", "Horse"], "rm-327": ["Great_power", "Peninsula", "Gaul"], "rm-343": ["Rome", "Dictatorship", "Spain", "Marius_and_Sulla", "Senate", "Great_Britain", "Africa", "College_of_Pontiffs"], "rm-427": ["Julius_Caesar", "Chronology", "Autocracy", "Senate", "Republic", "Great_Britain", "Naples"], "rm-430": ["Great_Britain", "Ancient_Greece", "Greek_altar"], "rm-439": ["Ancient_Greece", "Coinage", "Gold", "Silver", "Senate", "Chronology", "Naples"], "rm-443": ["Great_Britain", "Coinage", "Ancient_Greece", "Suetonius", "Colony"], "rm-446": ["Truth", "Gaul"], "rm-478": ["Marcus_Atilius_Regulus", "Taste", "Marius_and_Sulla", "Colony"], "rm-506": ["Great_Britain"], "rm-515": ["Gold", "Iron"], "rm-577": ["Horse", "Great_Britain"], "rm-621": ["Great_Britain", "Spain", "Africa", "Castle", "Orestes"], "rm-630": ["Gold", "Silver", "Iron", "Embassy"], "rm-641": ["Wuxing_(Chinese_philosophy)", "Republic", "Julia_(gens)", "Germany", "Spain", "Africa", "Egypt", "Syria", "Iberia", "Albania"], "rm-642": ["Spain", "Syria", "Africa", "Egypt", "Germany", "Augusta"], "rm-716": ["Republic", "Citizenship", "Battle_of_Heraclea", "Treaty"], "rm-720": ["Republic", "Referendum", "Senate", "Constitution", "Regia"], "rm-763": ["Great_Britain"], "rm-766": ["River_delta", "Treaty", "Senate", "Envoy", "Citizenship", "Ancient_Egypt", "Horse"], "rm-868": ["Cemetery", "Chemistry", "Thrace"], "rm-904": ["Treaty", "Marcus_Atilius_Regulus"], "rm-908": ["Greek_altar", "Crop", "Cattle", "Hymn", "Thought"], "rm-909": ["Venus_(mythology)", "Greece", "Battle_of_the_Colline_Gate", "Romani_people"], "rm-912": ["Greece", "Greek_altar", "Truth", "Titus"], "rm-988": ["Water", "Republic"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age", "Ivan_Pavlov", "Sabi_(Korea)", "Water"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-117": ["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"], "wh-124": ["Water"], "wh-167": ["Water", "Mace_(bludgeon)"], "wh-139": ["Rus'_people", "Greek_altar"], "wh-171": ["Water", "Battle_of_Gaugamela", "Mediterranean"], "wh-182": ["Starets", "Water"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-060": ["Bird", "Horse"], "rm-175": ["Claudius", "Battle_of_Asculum", "Julia_(gens)"], "rm-179": ["France", "Spain", "Portugal", "Romania", "Gold", "Peninsula", "Vatican_City", "Council", "Bronze"], "rm-181": ["Peninsula", "Claudius"], "rm-210": ["Armenia", "Peninsula", "Spain", "Syria", "Tiberius", "Marcus_Terentius_Varro"], "rm-336": ["Battle_of_Dyrrhachium"], "rm-350": ["Germany", "Great_Britain"], "rm-359": ["Marius_and_Sulla", "Senate", "Gaul", "Ancient_Greece", "Horse"], "rm-360": ["Spain", "Africa", "Senate", "Ancient_Greece", "Ancient_Egypt", "Juba", "Starets", "Horse", "Treaty", "Republic"], "rm-369": ["Argentina", "Ancient_Greece", "Senate"], "rm-371": ["Senate", "Republic", "Chronology", "Actium"], "rm-383": ["Chronology", "Horse", "Propaganda", "Medes", "Spoke", "Senate", "Armenia", "Ancient_Greece"], "ko-116": ["Sumo"], "ko-268": ["Sumo"], "ko-271": ["Sumo"], "ko-279": ["Sumo"], "ko-280": ["Sumo"], "jp-510": ["Noro_(priestess)"], "gr-115": ["Ionians"], "gr-105": ["Abydos,_Egypt", "Water", "Horse"], "gr-058": ["Greece"], "gr-057": ["Priam"], "gr-056": ["Greece", "Spoke"], "gr-008": ["Greece"], "gr-006": ["Greece"], "gr-978": ["Greece", "Spoke", "Starets"], "gr-977": ["Greece", "Bird", "Truth", "Libya"], "gr-966": ["Greece"], "gr-965": ["Mount_Ida", "Mount_Olympus", "Hymn"], "gr-963": ["Orchomenos"], "gr-952": ["Mount_Ida", "Horse", "Proclus"], "gr-951": ["Raga"], "gr-946": ["Cattle"], "gr-935": ["Spoke", "Creon"], "gr-928": ["Amazon_River", "Council"], "gr-922": ["Hyginus_Gromaticus"], "gr-919": ["Horse"], "gr-915": ["Greece"], "gr-910": ["Earth_and_water"], "gr-908": ["Greece"], "gr-906": ["Greece", "Earth", "Italy", "Joan_of_Arc"], "gr-903": ["Lycurgus", "Hymn"], "gr-902": ["Cattle", "Hymn"], "gr-901": ["Greece", "Hymn", "Earth_and_water", "Armour"], "gr-900": ["Greece", "Bird"], "wh-115": ["State_of_Palestine"], "wh-219": ["State_of_Palestine"], "wh-223": ["State_of_Palestine"], "wh-224": ["State_of_Palestine"], "wh-256": ["State_of_Palestine"], "wh-442": ["State_of_Palestine"], "wh-457": ["State_of_Palestine"], "wh-460": ["State_of_Palestine"], "wh-463": ["State_of_Palestine"], "wh-469": ["State_of_Palestine"], "wh-888": ["State_of_Palestine", "Memorial_(society)"], "wh-889": ["State_of_Palestine"], "wh-890": ["State_of_Palestine"], "wh-866": ["State_of_Palestine", "Providence"], "wh-184": ["Mari_people"], "wh-185": ["Mari_people"], "wh-186": ["Mari_people"], "wh-188": ["Mari_people"], "wh-189": ["Mari_people"], "wh-196": ["Mari_people"], "wh-272": ["Mari_people"], "wh-569": ["Mari_people"], "wh-048": ["American_bison"], "wh-052": ["American_bison"], "wh-074": ["American_bison"], "wh-076": ["American_bison"], "wh-077": ["American_bison"], "wh-078": ["American_bison"], "wh-097": ["American_bison"], "wh-178": ["Greek_altar"], "wh-192": ["Greek_altar"], "wh-216": ["Greek_altar"], "wh-306": ["Greek_altar"], "wh-346": ["Greek_altar"], "wh-445": ["Greek_altar"], "wh-493": ["Greek_altar"], "wh-628": ["Greek_altar"], "wh-876": ["Memorial_(society)"], "wh-877": ["Memorial_(society)"], "wh-937": ["Memorial_(society)"], "wh-965": ["Memorial_(society)", "Roman_censor"], "wh-995": ["Memorial_(society)"], "wh-111": ["Millet_(Ottoman_Empire)"], "wh-130": ["Millet_(Ottoman_Empire)"], "wh-132": ["Millet_(Ottoman_Empire)"], "wh-231": ["Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"], "wh-474": ["Vizier_(Ancient_Egypt)"], "wh-478": ["Vizier_(Ancient_Egypt)"], "wh-483": ["Vizier_(Ancient_Egypt)"], "wh-484": ["Vizier_(Ancient_Egypt)"], "wh-694": ["Vizier_(Ancient_Egypt)"], "wh-140": ["Cell_(biology)"], "wh-492": ["Cell_(biology)"], "wh-758": ["Cell_(biology)"], "wh-936": ["Cell_(biology)"], "wh-073": ["Somatosensory_system", "Isaac_Newton"], "wh-260": ["Somatosensory_system"], "wh-814": ["Somatosensory_system"], "wh-857": ["Somatosensory_system"], "wh-885": ["Ministry_of_Munitions_(Japan)"], "wh-886": ["Ministry_of_Munitions_(Japan)"], "wh-501": ["Saga_(city)"], "wh-412": ["Raga"], "wh-577": ["Raga"], "wh-514": ["Merchant_guild_(Russian_Empire)"], "wh-840": ["Merchant_guild_(Russian_Empire)"], "wh-673": ["New_Policies_(Song_dynasty)"], "wh-595": ["Jin_dynasty_(266–420)"], "wh-330": ["Cyrus_the_Great"], "wh-868": ["Cyrus_the_Great"], "wh-106": ["Lime_(material)"], "wh-883": ["Tide"], "wh-816": ["Providence"], "wh-146": ["Tala_(music)"], "wh-704": ["Dara_(Gaya)"], "wh-909": ["The_Emergency_(India)"], "wh-977": ["The_Emergency_(India)"], "wh-982": ["Truth"], "wh-983": ["Truth"], "wh-254": ["Earth"], "wh-422": ["God"], "wh-070": ["Ivan_Pavlov"], "wh-164": ["Ivan_Pavlov"], "wh-064": ["Stanley,_Falkland_Islands"], "wh-915": ["Stanley,_Falkland_Islands"], "wh-107": ["Geometric_period"], "wh-282": ["Battle_of_Gaugamela"], "wh-290": ["Cosmopolitan_distribution"], "wh-895": ["Roman_censor"], "wh-428": ["Memory_consolidation"], "wh-605": ["Memory_consolidation"], "wh-504": ["Warren_Hastings"], "wh-509": ["Warren_Hastings"], "wh-603": ["Tula,_Russia"], "wh-604": ["Tula,_Russia"], "wh-684": ["Commonwealth_of_Nations"], "wh-744": ["White_movement"], "wh-259": ["Italic_peoples"]};   // ko-116, ko-268, ko-271, ko-279, ko-280: their "Sumo" are the Sumo Mohe, a people of the north, not the Japanese wrestling; jp-510: its Noro is the scholar Noro Genjō, not a Ryukyuan priestess; rm-066, rm-898, Comitium: their "Attus" is the augur Attus Navius, not the Ainu bark cloth; gjp-733: its "Kamui" is the town in the Kamikawa basin, not the Ainu kamuy; eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand, its Pavlov the Moravian site, its Sabi Tell Sabi Abyad and its water the everyday word; wh-051: its "water" and "ice" are everyday words, not topics; wh-124: "Water decided it" is the everyday word; wh-167: its water is the everyday word and its mace head the Scorpion Macehead, linked by hand; wh-182: its "elders" are the elders of Uruk, not Orthodox monks, and its waters the everyday word; wh-171: its "Arbela" is the Assyrian city, now Erbil, not the battle that took its name, its "Mediterranean" a climate, and its water the everyday word; wh-139: its "Rhos" is part of Craig Rhos-y-felin, a Welsh quarry, and its Altar Stone a Stonehenge megalith, linked by hand; wh-117: its zebra-taming "Dutch" and "German" were colonists in Africa, not the countries, its millets are the grain, and its "Ice Age" is the Last Glacial Period, linked by hand; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird wh- cards (2026-12-20, World History full audit §3, docs/full-audits/wh-full-audit.md): each key switched off there is a common word or another thing of the same name in that sentence — an altar that is not Greek, steppe or extinct bison, a Samanid or Ottoman vizier, millet the grain, a monastic or prison cell, "touch" the verb, a memorial that is not the Russian society, Mari the Syrian city, Palestine the region, and the one-offs §3 lists;
   /* …and the Greece full audit's one-card wrong senses (2026-12-19, on request; docs/greece-full-audit.md §3), kept in their own table so the
      difficulty-2 rework, which edits GLOSS_OFF_CARD, never meets this change on the same line. Each entry names the key the card must not open:
      a book or play title read as a common noun (Birds, Republic, Truth, Hymn), a name read as an animal or a metal (the Wooden Horse, the Lady of
@@ -2202,7 +2202,7 @@
     "gr-634": ["Epidemic"],
     "gr-635": ["Timaeus_(historian)"],
     "gr-641": ["Dalton_(unit)"],
-    "gr-646": ["Pythagoras"],
+    "gr-646": ["Ionians", "Pythagoras"], // The Ionian Sea off Riace Marina.
     "gr-649": ["Amazon_River"],
     "gr-658": ["Wheel"],
     "gr-652": ["Somatosensory_system"],
@@ -2221,7 +2221,7 @@
     "gr-691": ["Eratosthenes"],
     "gr-694": ["Embassy", "Council"],
     "gr-696": ["Historiē"],
-    "gr-697": ["Metacom"],
+    "gr-697": ["Metacom", "Balkan_campaign_(World_War_II)", "Leaf"],
     "gr-698": ["Council"],
     "gr-700": ["Hegemon_system", "Council"],
     "gr-701": ["Historiē"],
@@ -2360,7 +2360,8 @@
     "rm-005": ["Romani_people"], "rm-006": ["Millet_(Ottoman_Empire)"], "rm-030": ["Priscus"], "rm-056": ["Romani_people"],
     "rm-057": ["Romani_people"], "rm-076": ["Priscus"], "rm-078": ["Sangmin"], "rm-083": ["Ainu_bark_cloth"], "rm-086": ["Son_of_Ra", "Niger"],
     "rm-101": ["Marriage_bar"], "rm-104": ["Referendum"], "rm-114": ["Referendum"], "rm-116": ["Licinius"], "rm-120": ["Chōnin"],
-    "rm-128": ["Licinius"], "rm-131": ["Referendum"], "rm-135": ["Referendum"], "rm-148": ["Referendum"], "rm-151": ["Unequal_treaties"],
+    "rm-128": ["Licinius"], "rm-129": ["Corvus_(boarding_device)"], // Marcus Valerius Corvus
+    "rm-131": ["Referendum"], "rm-135": ["Referendum"], "rm-148": ["Referendum"], "rm-151": ["Unequal_treaties"],
     "rm-158": ["Germany"], "rm-179": ["Hispania"], "rm-183": ["Gerousia"], "rm-185": ["Libya"], "rm-193": ["Libya"], "rm-194": ["Libya"],
     "rm-197": ["Chōnin"], "rm-200": ["Dominion"], "rm-202": ["Dominion"], "rm-203": ["Chōnin", "Libya"], "rm-207": ["Dominion"],
     "rm-223": ["Dominion"], "rm-226": ["Libya"], "rm-239": ["Starets"], "rm-240": ["Mali"], "rm-241": ["Metacom"], "rm-243": ["Ring_shout"],
@@ -2393,12 +2394,12 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber", "Amyclae"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
     "rm-895": ["Marius_and_Sulla"], "rm-896": ["Marcus_Licinius_Crassus"], "rm-897": ["Marius_and_Sulla"], "rm-898": ["Marius_and_Sulla"],
-    "rm-915": ["Augusta", "Greek_altar"],
+    "rm-915": ["Augusta", "Greek_altar", "Epigram", "Cupid"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
@@ -2428,7 +2429,7 @@
     "wh-219": ["State_of_Palestine"], "wh-222": ["God"], "wh-223": ["Battle_of_Midway", "Starets", "State_of_Palestine"], "wh-224": ["State_of_Palestine"],
     "wh-226": ["Great_power"], "wh-227": ["The_Valley,_Anguilla"], "wh-231": ["Chōnin", "Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"],
     "wh-240": ["Suda", "Spoke"], "wh-242": ["Ear", "Karma"], "wh-247": ["Sangmin"], "wh-250": ["Shu_(Egyptian_god)"], "wh-251": ["Buffer_solution"],
-    "wh-253": ["Sense"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
+    "wh-253": ["Sense"], "wh-254": ["Thought"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
     "wh-265": ["Bronze_tripod_cauldron"], "wh-266": ["Starets", "Great_power"], "wh-267": ["Spoke", "Great_power"], "wh-268": ["Great_power"],
     "wh-270": ["United_States_House_of_Representatives", "Spoke"], "wh-271": ["State_of_Palestine"], "wh-279": ["Great_power"],
     "wh-282": ["Scale_(zoology)"], "wh-284": ["Starets"], "wh-285": ["Chōnin", "Spoke"], "wh-286": ["Ops"], "wh-288": ["Taste"],
@@ -2501,7 +2502,7 @@
     "wh-767": ["White_movement", "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau", "Wheel", "Plantations_in_the_American_South"],
     "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
     "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
-    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
+    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola", "Animal_locomotion"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
     "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
     "wh-802": ["Napoleon"], "wh-803": ["Chōnin", "Roman_Republic", "Roman_legion", "Sulla's_march_on_Rome"], "wh-806": ["Napoleon"], "wh-807": ["Historiē"],
     "wh-808": ["Historiē", "Concilium_provinciae"], "wh-809": ["State_of_Palestine"], "wh-813": ["Somatosensory_system"], "wh-815": ["Historiē"],
@@ -2531,6 +2532,7 @@
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
      state of New York → the city, a "white house" → White_House, a "council" of a Native nation → Council). */
   const GLOSS_OFF_CARD_US = {
+    "us-763": ["John_Brown_(abolitionist)"], // The shipbuilder at Clydebank.
     "us-001": ["Latin"], "us-003": ["American_bison"], "us-009": ["Savanna"], "us-011": ["New_York_City"],
     "us-016": ["Pilgrims_(Plymouth_Colony)"], "us-019": ["Council"], "us-021": ["Chōnin", "Wooden_wall_oracle"],
     "us-025": ["United_States_House_of_Representatives"], "us-026": ["White_House"], "us-027": ["United_States_House_of_Representatives"],
@@ -2577,7 +2579,7 @@
     "us-262": ["Cherokee", "Early_American_currency", "United_States_House_of_Representatives"],
     "us-263": ["Early_American_currency", "Wilmington_(Delaware)"], "us-264": ["Serapis", "United_States_Congress"], "us-265": ["Serapis"],
     "us-266": ["United_States_Congress"], "us-269": ["United_States_Congress"], "us-270": ["New_York_City"], "us-271": ["Ethiopia"],
-    "us-272": ["New_York_City"], "us-273": ["Council", "Ottawa"], "us-274": ["United_States_Congress"],
+    "us-272": ["New_York_City"], "us-273": ["Council", "Ottawa"], "us-274": ["United_States_Congress", "Spain"],
     "us-275": ["Council", "Roman_censor", "United_States_Congress"], "us-276": ["Senate", "United_States_Congress"],
     "us-277": ["Princeton_University", "United_States_Congress"], "us-278": ["New_York_City", "United_States_Congress"],
     "us-279": ["United_States_Congress"], "us-280": ["United_States_Congress"], "us-282": ["New_York_City", "United_States_Congress"],
@@ -2609,7 +2611,7 @@
     "us-461": ["Savanna"], "us-462": ["Austin"], "us-463": ["Savanna"], "us-464": ["Anderson_shelter", "Dover"], "us-465": ["Lydia", "Mirabai"],
     "us-466": ["Austin"], "us-471": ["European_rabbit", "Saint_Helena"], "us-472": ["United_States_House_of_Representatives"],
     "us-473": ["Ring_shout"], "us-474": ["Saint_Helena"], "us-475": ["Flint"], "us-476": ["New_York_City"], "us-478": ["Savanna", "York"],
-    "us-479": ["European_rabbit"], "us-480": ["Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
+    "us-479": ["European_rabbit"], "us-480": ["Alexandria", "Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
     "us-485": ["Silver"], "us-486": ["Georgetown,_Guyana", "Israel"], "us-487": ["Saint_Helena"], "us-488": ["European_rabbit"],
     "us-490": ["Savanna"], "us-494": ["Truth"], "us-498": ["Jerusalem"], "us-499": ["United_States_House_of_Representatives"],
     "us-500": ["New_York_City", "Iron"],
@@ -2758,7 +2760,7 @@
     "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
     "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
     "cnh-422": ["Jingnan_campaign", "Emperor_Taizong_of_Tang"], "cnh-423": ["Seogyeong"], "cnh-425": ["Eastern_Han"],
-    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar"], "cnh-454": ["Hui_Shi"],
+    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar", "Thought"], "cnh-454": ["Hui_Shi"],
     "cnh-477": ["Emperor_Wu_of_Song"],
     "cnh-472": ["Xia_dynasty"],
     "cnh-497": ["Shakya"],
@@ -2825,6 +2827,7 @@
   /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
      Egypt card may open it for an Egyptian official's title. */
   const GLOSS_OFF_CARD_EG = {
+    "eg-044": ["Abusir", "Early_Dynastic_Period_(Mesopotamia)"], // Abusir el-Meleq and the Egyptian period.
     "eg-841": ["Hatshepsut"],   // Nebamun’s wife shares the pharaoh’s name
     "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
     "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
@@ -2832,7 +2835,7 @@
     "eg-899": ["Athanasius_of_Alexandria", "Cleopatra_VII"],
     /* eg-901 to eg-1000 (2026-12-24, docs/full-audits/eg-901-1000.md) */
     "eg-911": ["State_of_Palestine", "Chōnin"], "eg-922": ["Somatosensory_system"], "eg-927": ["Inaros_II"], "eg-941": ["Colossus_of_Rhodes"],
-    "eg-942": ["Mari_people"], "eg-945": ["Cell_(biology)"], "eg-954": ["Composite_order", "Opet_Festival"], "eg-960": ["Great_Palace_of_Constantinople"],
+    "eg-942": ["Mari_people"], "eg-943": ["France", "Ancient_Egypt"], "eg-945": ["Cell_(biology)"], "eg-954": ["Composite_order", "Opet_Festival"], "eg-960": ["Great_Palace_of_Constantinople"],
     "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
     "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
@@ -2970,7 +2973,7 @@
     "jp-306": ["Firm_(economics)", "Pilgrims_(Plymouth_Colony)", "Thought"], "jp-307": ["Sangmin"], "jp-308": ["Sound", "Akashi,_Hyōgo"],
     "jp-313": ["Sense"], "jp-320": ["Suzuki_Harunobu", "Noda,_Chiba"], "jp-321": ["Starets"], "jp-323": ["Tell_(archaeology)", "Thought"],
     "jp-324": ["Tell_(archaeology)"], "jp-328": ["Historiē", "Starets"], "jp-329": ["Heart", "Historiē"], "jp-332": ["Equites"],
-    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
+    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain", "Japanese_silk"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
     "jp-349": ["Equites", "Thought"], "jp-350": ["Sound", "Thought"], "jp-351": ["Gautama_Buddha", "Classical_Japanese"],
     "jp-354": ["Suzuki_Harunobu", "Classical_Japanese"], "jp-355": ["Tell_(archaeology)", "Classical_Japanese"],
     "jp-356": ["Suzuki_Harunobu", "Metacom"], "jp-358": ["Starets"], "jp-360": ["Thought"], "jp-361": ["Spoke"], "jp-363": ["Indirect_rule"],
@@ -3053,6 +3056,8 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "bio-071": ["Spinal_column"], // The backbone here is the sugar and phosphate chain in DNA.
+    "New_Orleans_(steamboat)": ["Lydia", "Madrid"], // Lydia Roosevelt and the New Madrid earthquakes.
     // Language and archaeology use such words as “root”, “stem” and “impressed” in different senses.
     "me-003": ["Battle_of_Gaugamela"],
     "me-004": ["Attention"],
@@ -3107,7 +3112,13 @@
     "Tigris": ["Arabs"],
     "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-149": ["Equator"], // Saturn’s equator.
+    "astro-152": ["Prometheus", "Pandora"], // The two moons beside Saturn’s F ring.
+    "astro-163": ["Burakumin"], // Eta here names a ring of Uranus.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
+    "astro-131": ["Vikings"], // The two Viking landers.
+    "astro-210": ["Star"], // A shooting star is the light of a meteor.
+    "astro-120": ["Galileo_Galilei"], // The December 1990 spacecraft flyby.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
     "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
@@ -3155,6 +3166,7 @@
     "astro-380": ["Evolution"],
     "astro-389": ["Evolution"],
     "astro-392": ["Equator"],
+    "astro-430": ["Ageing"], // The winds come from ageing stars.
     "astro-433": ["Historiē"],
     "astro-436": ["Historiē", "Evolution"],
     "astro-439": ["Diffusion"],
@@ -3432,34 +3444,106 @@
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
-    Dakhla_Stela: ["Mut"],
+    Dakhla_Stela: ["Mut", "Lyon"], // Mut is the town and Lyons the officer.
+    "art-051": ["Rama"], // Daya Ram Sahni
+    "in-021": ["Rama", "Indus_River"], // Sahni and the cities of the Indus civilisation
+    "gr-648": ["Ancient_Rome"], // Rome is the modern findspot and museum location of the Lancellotti copy.
+    Donation_stela: ["Libya", "Egypt"], "eg-525": ["Libya"], // Local Libyan rulers in ancient Egypt.
     Dream_Stele: ["Sphinx"],
-    Dunhuang_Star_Chart: ["Great_Britain"],
-    Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Dunhuang_Star_Chart: ["Great_Britain"], "cnh-982": ["Great_Britain"], // British Library.
+    "Dōtaku": ["Iwakura_Tomomi"], "jp-036": ["Iwakura_Tomomi"], // The Kamo-Iwakura findspot.
+    Ear_stela: ["Egypt"], // Ancient temples.
+    Egyptian_statue_of_Darius_the_Great: ["Egypt"], // Achaemenid rule.
+    Emakimono: ["Japan"], "jp-165": ["Japan"], // The artistic tradition.
+    Enigma_machine: ["Germany"], "ww2-897": ["Germany", "Great_Britain", "Wheel"], // Wartime services and rotors.
+    Epitaph: ["China"], "ko-093": ["China"], // Tang China.
+    Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
+    Eunbyeong: ["Sukjong_of_Joseon"], "ko-330": ["Sukjong_of_Joseon"], // Goryeo’s namesake king.
+    Euphronios_Krater: ["National_Archaeological_Museum,_Athens", "Sleep"], "art-094": ["Sleep"], // Hypnos.
+    "Fabergé_egg": ["Russia"], "ru-981": ["Russia", "Japan"], // The two empires.
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
-    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
+    "rm-975": ["National_Archaeological_Museum,_Athens", "Venice"], // Naples and Palazzo Venezia.
+    Fasces: ["Labrys", "Rome"], // Vetulonia and ancient Rome.
+    "cnh-945": ["European_rabbit"], // Brush materials give no species.
+    Funerary_stela: ["Egypt"], // First Dynasty at Abydos.
+    Gabinja: ["Korea"], "ko-437": ["Korea", "Wiryeseong"], // Joseon, including Hanseong in Sejo’s comparison row.
+    Gangnido: ["Korea", "Japan"], "ko-480": ["Korea", "Japan", "China", "Italy", "Thought"], // Historical map and the verb.
+    "ko-430": ["Korea", "China", "Wiryeseong"], // Joseon, including Sejo’s birthplace, and Yuan China.
+    Garum: ["Spain", "Black_pepper"], "rm-819": ["Spain", "Black_pepper", "Amber", "Europe"], // Iberian fish, white pepper, sauce colour and a species name.
+    Gebelein_predynastic_mummies: ["Sheep"], "eg-035": ["Sheep"], // Possible Barbary sheep, Ammotragus lervia.
+    Genji_Monogatari_Emaki: ["Japan"], "jp-166": ["Japan"], // Heian painting.
+    "astro-176": ["Carbon"], // Carbon monoxide.
+    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang", "China"],
+    "ko-202": ["Lelang", "China", "Gautama_Buddha"], // The monastery, Northern Wei and the 29th Buddha of the series.
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
+    "ko-152": ["Buyeo", "China"], // The town near the temple, and the legendary mountain.
+    Gladius: ["Spain"], // The ancient sword type.
     "Goguryeo_Monument,_Chungju": ["Goryeo"],
-    Gommateshwara_statue: ["Ganges", "Rice"],
+    Gommateshwara_statue: ["Ganges", "Rice"], "in-823": ["Ganges"], // The Ganga dynasty.
+    Guqin: ["Somatosensory_system"],
     Handscroll: ["Colophon_(publishing)"],
+    Head_cone: ["Thought"], // A verb describing an earlier interpretation.
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
     "Iapetus_(moon)": ["Equator"],
-    Iconostasis: ["Sanctuary", "Greek_altar"],
+    Iconostasis: ["Sanctuary", "Greek_altar", "Byzantium"], // Orthodox worship and the Byzantine Empire.
+    "ru-841": ["Sanctuary", "Greek_altar", "Byzantium"],
+    Imagines_maiorum: ["Attention"], "rm-824": ["Attention"], // Public notice at a funeral.
     Inariyama_sword: ["Saitama_(city)"],
+    "jp-057": ["Saitama_(city)", "Kumamoto", "Burakumin"], // Two prefectures and the Eta Funayama mound.
+    "jp-996": ["Leaf"], // Hammering steel leaves a grain.
+    "astro-110": ["Australia", "California"], // Names of radial velocity surveys.
+    "K-ration": ["Tin"], "ww2-920": ["Tin"], // A food container.
+    Khadi: ["Wheel"], "in-664": ["Wheel"], // A spinning wheel for yarn.
+    "eg-234": ["Libya"], // A Libyan in a scene of Seti I.
+    "pal-112": ["Somatosensory_system"], // Insects touch the resin.
+    "art-039": ["Thought"], // What the conservators expected.
+    "Kohl_(cosmetics)": ["Egypt"], // The Badarian period, with ancient Egypt already linked.
+    "cnh-525": ["Panama"], // The ruins of the city.
+    Kaaper: ["Thought"], "eg-940": ["Thought"], // The workmen thought they saw a likeness.
+    "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
+    "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.
     Lakes_and_rivers_of_Titan: ["Titans"],
+    Lararium: ["Greek_altar"], // A Roman household shrine.
+    "rm-466": ["Leaf"], // A gap in the records leaves the interval uncertain.
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],
     Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
     Onion_dome: ["Alexander_Pushkin"],
+    Osnaburg: ["Alexandria"], // Ramsay’s shop was in Virginia.
+    "rm-658": ["Joint"], // Iron fastened to a wooden shaft.
+    "ww2-795": ["Thought"], // How prisoners described themselves.
+    Overseer_shabti: ["Overseer"], // A funerary figure in Egypt. The linked occupation concerns US plantations.
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
+    "ko-151": ["Buyeo"], // Modern Buyeo, the site of Sabi, distinct from the northern kingdom.
+    "ko-213": ["Mold"], // A tool for shaping clay.
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
-    "SS_Exodus": ["State_of_Palestine"],
+    "ru-840": ["Root", "Leaf", "Council"], // Figurative roots, gold leaf and a church council.
+    "SS_Exodus": ["State_of_Palestine", "Great_Britain"],
+    "ww2-987": ["State_of_Palestine", "Great_Britain", "Water"], // Mandate Palestine, the administering power and territorial waters.
+    "in-880": ["Bengali_language"], // The origin of a textile.
+    "in-979": ["Water", "Ravi_River"], // A water pipe and the musician Ravi Shankar.
+    "eg-848": ["Water"], // One of Plutarch’s four elements.
+    "bio-058": ["Skeleton"], // Carbon atoms in a fatty acid.
+    "Sanshin": ["Water"],
+    "eg-208": ["Sobek"], // Part of the soldier’s name.
+    "eg-851": ["Throwing_stick", "Water"], // Gaming sticks and a sign on the board.
+    "eg-073": ["Naqada"], // The archaeological period.
+    "Seated_Statue_of_Hatshepsut": ["Royal_titles_in_Mesopotamia"], // Egyptian titles.
+    "eg-938": ["Leaf"], // The title leaves the king’s identity open.
+    "jp-928": ["Water"], // Water buffalo horn.
+    "art-093": ["Ancient_Rome"], // The museum location in modern Rome.
     "Servant_statue": ["Somatosensory_system"],
+    "Seven-Branched_Sword": ["Nara_(city)"],
+    "ko-154": ["Nara_(city)"], // Part of the museum name. The shrine is in Tenri.
+    "cnh-070": ["Mold"], // Clay moulds for casting bronze.
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
+    Silk: ["Japanese_silk"], // Raw silk here describes the fibre in general.
+    "eg-449": ["Nile"], // Title of the magazine reporting the opening.
+    "Sinan_(compass)": ["Leaf"], // “Leaves” is a verb.
     "Sterol": ["Alcohol_(drug)"],
     "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
     Thirteen_Altars: ["Greek_altar"], // Sanctuary at Lavinium in Latium.
@@ -3632,9 +3716,16 @@
     Ecological_resilience: ["Psychological_resilience"],
     Coral_reef: ["Colony"],
     Chigi_vase: ["Paris"],
-    Pensive_Bodhisattva: ["Somatosensory_system"],
+    Pensive_Bodhisattva: ["Somatosensory_system", "Leaf"], // “Leaves” is a verb here.
+    Peroxisome: ["Hydrogen"], // Only the compound hydrogen peroxide here.
     Mask_of_Tutankhamun: ["White_movement"],
     Mask_of_Sargon: ["Akkadian_language"],
+    "art-052": ["Akkadian_language"], // The king.
+    "art-044": ["Leaf", "Thought"], // Gold leaf and a tentative identification.
+    Red_seal_ships: ["Japanese_silk"], // Silk imported into Japan.
+    "art-036": ["White_movement"], // Inlaid eyes.
+    "eg-964": ["Bes"], // This Bes was a priest of Horus at Edfu.
+    "eg-763": ["Australia"], // Australian is part of the museum’s name.
     Prometheus: ["Iapetus_(moon)"],
     "gw-320": ["Iapetus_(moon)"],
     "gw-698": ["Iapetus_(moon)"],
@@ -4585,8 +4676,17 @@
     if (!t) return null;
     // A range such as "9th–13th centuries CE" shares the era at the end.
     // Use the first century as in glossTermStart, without changing the displayed period.
-    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)$/i.exec(t);
-    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
+    // A later date or a second era must not displace the opening century or millennium.
+    const period = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*(?:(?:early|mid|late) )?[1-9]\d?(?:st|nd|rd|th))? (centur(?:y|ies)|millenni(?:um|a)) (BCE|BC|CE|AD)\b/i.exec(t);
+    if (period) {
+      const span = /^m/i.test(period[2]) ? 1000 : 100;
+      return /^b/i.test(period[3]) ? -span * period[1] : span * (period[1] - 1) + 1;
+    }
+    // A year and an ordinal can share an era, as in "1000 – 1st century BCE".
+    const mixed = /^\D*(\d{3,4})\s*-\s*(?:(?:early|mid|late) )?\d{1,2}(?:st|nd|rd|th) century (BCE|BC|CE|AD)\b/i.exec(t);
+    if (mixed) return /^b/i.test(mixed[2]) ? -mixed[1] : +mixed[1];
+    // A final era can apply to a range and an alternative date together.
+    t = t.replace(/(\b\d{1,4}\s*-\s*\d{1,4})(\s+or\s+(?:c\.\s*)?\d{1,4}\s*(BCE|BC|CE|AD)\b)/gi, "$1 $3$2");
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
@@ -7700,6 +7800,8 @@
      backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
      `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
   const GLOSS_SURFACE_ONLY_IN = {
+    // Elsewhere a priest-king can mean a ruler such as Pinedjem I (eg-447).
+    "priest-king": { roots: ["col-43", "art", "mesopotamia"], tags: ["india", "pakistan", "uruk"] },
     // The bare verb is common. Keep the archaeological term searchable without linking verbs.
     tell: { roots: [], tags: [] },
     tells: { roots: [], tags: [] },
@@ -7838,6 +7940,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (surfRoot === "mesopotamia" && surface.toLowerCase() === "priest-king" && "Priest-king_of_Uruk" in (window.GLOSSARY || {})) key = "Priest-king_of_Uruk";
         if (proteinSynthesis && key === "Translation") key = GLOSS_REDIRECT_IN.bio.Translation;
         if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
@@ -42038,19 +42141,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
     if (/\b(?:Bya|Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
-    if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
-      const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
-      return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
-    }
-    const m = /(\d{1,5})(?:st|nd|rd|th)?/.exec(s);
+    // In "15 March 44 BCE" only the era distinguishes the short year from the day.
+    // Keep the first year even when a later event in the heading supplies the month.
+    // A numbered month or lunar date can also start with a regnal year or day.
+    const hasMonth = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|lunar month|month \d{1,2})\b/i.test(s);
+    const m = hasMonth ? /\b(\d{3,4}|\d{1,2}(?=\s+(?:BCE|CE)\b))\b/.exec(s) : /(\d{1,5})(?:st|nd|rd|th)?/.exec(s);
     if (!m) return null;
     const n = +m[1], rest = s.slice(m.index + m[0].length), clause = rest.split(/[;,(]/)[0];
     const here = /^\s*(?:centur(?:y|ies)\s*)?(BCE|CE)\b/.exec(rest);
     const bce = here ? here[1] === "BCE" : /\bBCE\b/.test(clause);
     let y;
-    if (/^(?:\s*[–-]\s*\d{1,2}(?:st|nd|rd|th))?\s+centur/.test(rest)) y = bce ? -n * 100 : (n - 1) * 100 + 1;
-    else if (/^(?:\s*[–-]\s*\d{1,2}(?:st|nd|rd|th))?\s+millenni/.test(rest)) y = bce ? -n * 1000 : (n - 1) * 1000 + 1;
-    else y = bce ? -n : n;
+    const period = /^(?:\s*[–-]\s*(?:(?:early|mid|late) )?\d{1,2}(?:st|nd|rd|th))?\s+(centur|millenni)/i.exec(rest);
+    // A year followed by a century, as in "1293 – early 16th century", still starts with a year.
+    if (period && /(?:st|nd|rd|th)$/i.test(m[0])) {
+      const span = /^m/i.test(period[1]) ? 1000 : 100;
+      y = bce ? -n * span : (n - 1) * span + 1;
+    } else y = bce ? -n : n;
     // "d. 43 BCE" dates a death; the life began up to a long lifetime before it
     if (/\b(?:d\.|died)\s*(?:c\.\s*)?$/i.test(s.slice(0, m.index))) y -= 90;
     return y;

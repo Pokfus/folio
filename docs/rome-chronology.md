@@ -175,7 +175,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Republic | 509 BCE (tradition) – 27 BCE (a convention: the senate names Octavian Augustus) | `rm-091` |
 | consuls take office on 1 January | from 153 BCE | `rm-092`. **"Named consuls from 305 BCE"** was AUC 305 (= 449 BCE) in Zonaras 7.19 misread as a BCE year; gone |
 | Fasti Capitolini: last entry / found | 13 CE / 1546 – 1547 (Rose 2005: 1546; Ramsay: 1547) | `rm-093` |
-| fasces: the Vetulonia tomb / a state emblem | c. 700 – 600 BCE / 1926 | `rm-095` |
+| fasces: the Vetulonia parallel / French seal / Italian election symbol / decree / in force | mid-7th century BCE / 1792 / 25 October 1919 (Brennan) / 12 December 1926 / 15 December 1926 (Royal Decree-Law 2061, art. 1, Gazzetta Ufficiale 288) | `rm-095` |
 | Horatius at the bridge; the war with Porsena | 508 BCE; 508 – 507 BCE (tradition; the Loeb Livy's margin and Livius) | `rm-097`, `rm-098` |
 | Lake Regillus / the Castor temple dedicated | 499 BCE (Livy) or 496 BCE (Dionysius), tradition / 484 BCE | `rm-099` |
 | Foedus Cassianum | 493 BCE (tradition), to the Latin War, 340 – 338 BCE (allowed to lapse for many years; peace renewed 358 BCE, Livy 7.12.7) | `rm-100`, `rm-011` |
@@ -274,7 +274,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Hiero II: reigned / peace with Rome | c. 269 – 215 BCE (Polybius's 54 years counted back from 215; the kingship 270 – 264 by other scholars) / 263 BCE | `rm-189` |
 | the siege of Agrigentum | begun about June 262 BCE; about 7 months, so the fall near the turn of 262 / 261 BCE | `rm-190`, `rm-186` |
 | the first Roman fleet: decided / the squadron lost at Lipara | 261 BCE / 260 BCE (the usual chronology, Livius.org) | `rm-191` |
-| the corvus: first used / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
+| the corvus: first reported / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
 | the Battle of Mylae / Cape Ecnomus | 260 BCE / 256 BCE | `rm-193`, `rm-194` |
 | the African expedition: landed / the army defeated / the fleet wrecked | 256 BCE / 255 BCE / 255 BCE | `rm-195` |
 | Regulus: consul / consul again / captured | 267 BCE / 256 BCE / 255 BCE | `rm-196` |
@@ -477,8 +477,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
 | the auxilia: a levy listed by Livy / the Batavian revolt / the Constitutio Antoniniana | 171 BCE / 69–70 CE / 212 CE | `rm-651` |
 | the ala: the grant to the turma Salluitana at Asculum | 89 BCE | `rm-652` |
-| the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
-| the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
+| the gladius: proposed adoption (possibly gradual) / cavalry use / Šmihel burial | 216 – 209 BCE or after the war / by 200 BCE / c. 175 BCE | `rm-657` |
+| the pilum: proposed tactical changes / Castellruf finds / Marius's pin as reported by Plutarch | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
 | the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
 | circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
 | triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |
@@ -545,7 +545,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the castellum aquae: the Senate’s decree on drawing water / the tank at Nîmes | 11 BCE / first half of the 1st century CE | `rm-839` |
 | the hora: the first sundial at Rome (Pliny’s two accounts) / a correct one / Nasica’s water clock | 293 or 263 BCE / 164 BCE / 159 BCE | `rm-840` |
 | villa rustica: large farms most numerous in central Italy / Villa Regina at Boscoreale buried | 1st century BCE / 79 CE | `rm-861` |
-| Falernian: the vintage of Opimius / the earliest known label / exports last | 121 BCE / 102 BCE / until at least c. 300 CE | `rm-862` |
+| Falernian: the vintage of Opimius / attested on a jar | 121 BCE / 102 BCE (White, p. 1 and n. 3, and Gimadeev on the consular date). An earlier estimate of exports to c. 300 CE needs verification in the full Arthur paper. | `rm-862` |
 | trapetum: early examples at Olynthus (older rotary olive mills are reported) | 4th century BCE | `rm-863` |
 | tegula: tiled roofs in Greece / in Italy / in Rome | 7th century BCE / c. 650 – 625 BCE / 580s BCE | `rm-865` |
 | the first venatio on record: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
@@ -628,7 +628,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Actium | 2 September 31 BCE (Dio) | `rm-387` |
 | Egypt: Alexandria taken / the Philae stele | 1 August 30 BCE / April 29 BCE | `rm-388` |
 | the first settlement / named Augustus | 13 January 27 BCE / 16 January 27 BCE | `rm-389` |
-| the clipeus virtutis: voted / the Arles copy / found | 27 BCE / 26 BCE / 1951 | `rm-390` |
+| clipeus virtutis award / Arles copy / discovery / silver denarius | January 27 BCE / 26 BCE / 1951 / c. 19–18 BCE | `rm-390` · Jones, *Cambridge Ancient History* 10, 129–30 and Barron, [AE 1952, 165](https://www.judaism-and-rome.org/shield-augustus-ae-1952-165). The [Praeneste calendar](https://www.attalus.org/docs/cil/add_8.html) dates the crown vote to 13 January and the name to 16 January. The shield’s dedication is disputed. [Lawrence 65](https://www2.lawrence.edu/dept/art/BUERGER/CATALOGUE/065.HTML) dates the coin. |
 | Augustus as princeps senatus | 28 BCE – 14 CE | `rm-391` |
 | the second settlement / the consulship resigned | 23 BCE / 1 July 23 BCE (the moderns' day; Dio gives none) | `rm-392` |
 | the tribunician power: sacrosanct / rights voted / counted from | 36 BCE / 30 BCE / 23 BCE | `rm-393` |
@@ -712,7 +712,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the arcanum imperii: the years / the Histories written | 68 – 69 CE / c. 104 – 109 CE (the Loeb editor) | `rm-463` |
 | the revolt of the Batavi | 69 – 70 CE | `rm-464` |
 | Vespasian: born / reigned / died | 17 November 9 CE / 69 – 79 CE / 23 June (Suetonius) or 24 June 79 CE (the Cambridge Ancient History) | `rm-465` |
-| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | December 69 CE, probably law early in 70 CE / before May 1347 / 1576 | `rm-466` |
+| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | 21 or 22 December 69 CE (the day after Vitellius died, Charlesworth puts the vote on 22 December), publication possibly early in January 70 CE (Hellems) / before Cola became tribune in May 1347 / 1576 | `rm-466` |
 | the fiscus: a central chest / fiscal courts | 41 – 54 CE (one older view) / 53 CE | `rm-467` |
 | adlectio: Claudius censor / the Flavian censors / Domitian censor for life | 47 – 48 CE / 73 – 74 CE / 85 CE (Trajan dropped the title) | `rm-468` |
 | the siege of Jerusalem / the outer wall taken | April – September 70 CE / May 70 CE | `rm-469` |
@@ -802,7 +802,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the legionary: service fixed at 16 years / 12,000 sesterces after 20 years | 13 BCE / 5 CE (both Cassius Dio; 25 years or more in practice) | `rm-646` |
 | the sacramentum: two Upper Rhine legions (the Fourth and Twenty-second) refuse it to Galba / go over to Vitellius | 1 January / 3 January 69 CE | `rm-648` |
 | legionary pay: first paid (tradition) / the mutineers' rate / Domitian's fourth instalment / Severus's rise | 406 BCE / 14 CE / 84 CE (after the Chatti victory of 83) / 197 CE | `rm-649` |
-| military diplomas: earliest known (fleet) / the Malpas diploma / auxiliaries' children excluded / last auxiliary / last of all (praetorian) | 52 CE / 19 January 103 CE / c. 140 CE / 203 CE / 306 CE | `rm-650` |
+| military diplomas, earliest known fleet grant / Malpas grant / ordinary grant to existing children ends for auxiliaries / later auxiliary example / latest known grant | 11 December 52 CE / 19 January 103 CE / late 140 CE / 206 CE / 306 CE (Greene, n. 47, supersedes the former 203 CE cutoff, and Eck 2025, nn. 10, 16, 71 and 75, dates the other grants) | `rm-650` |
 | the vigiles: founded / at the arrest of Sejanus / doubled | 6 CE / 31 CE / 205 CE | `rm-654` |
 | the Roman navy: first large fleet / Aegates Islands / Actium | 261 BCE / 241 BCE / 31 BCE | `rm-655` |
 | the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
@@ -935,7 +935,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Lives of the Caesars dedicated to Septicius Clarus as prefect (119 – 122 CE) | c. 120 CE | `rm-967` |
 | the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
 | the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
-| the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
+| the Farnese Hercules: proposed Greek model / Roman marble / baths dedicated / body recovered / original legs restored and statue taken to Naples | late 4th century BCE (Uffizi) / early 3rd century CE (Cambridge) / 216 CE (European History Online) / 1546 (Getty and Met, with the head found six years earlier according to Getty) / 1787 (Getty) | `rm-975` |
 | the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
 | the Maison Carrée: built / one dating (Livius) / inscription read / Jefferson’s Capitol design / museum / World Heritage | c. 10 BCE – 5 CE / 20 BCE / 1758 / 1785 / 1824 / 2023 | `rm-979` |
 | Roman concrete: in use at Rome (one study) / the Pompeii building site | c. 175 – 150 BCE / 79 CE | `rm-980` |
@@ -1077,7 +1077,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Baths of Agrippa: begun / the Aqua Virgo arrives / left to the people | 25 BCE / 19 BCE / 12 BCE | `rm-883` |
 | the pontifex maximus: last known holder, Gratian (still so styled in 379 CE; the refusal is Zosimus 4.36 alone, undated) | died 383 CE | `rm-896` |
 | the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
-| garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
+| Greek *garos* in drama, meaning uncertain / Roman *garum* in a dressing for eel | 5th century BCE / Book II published in 30 or 29 BCE | Horace, *Satires* 2.8.42–50, Grant on publication and Grainger 2024 on the earlier Greek fragments (`rm-819`) |
+| Adro Vello vat 1 bone, calibrated 95.4% interval | 84 – 394 CE | Themudo et al. 2025, results (`rm-819`) |
 | the Regionary Catalogues: 46,602 insulae and 1,790 domus are the closing totals; the Notitia’s regions add up to 44,300 insulae | — | `rm-827`, `rm-829`, `rm-830` |
 | Ostia: mostly deserted / Gregoriopolis founded nearby | by about the mid-6th century CE / 9th century CE | `rm-847` |
 | Portus: Rome’s main seaport / abandoned | 4th – 6th century CE / around the 10th or 11th century CE | `rm-848` |
@@ -1215,7 +1216,7 @@ rm-090: 400; 130; 115
 rm-091: 509; 27
 rm-092: 509; 153
 rm-093: 509; 13; 1547
-rm-095: 1926
+rm-095: 1792; 12 December 1926; 15 December 1926
 rm-096: 509
 rm-097: 508
 rm-098: 508; 507
@@ -1576,7 +1577,7 @@ rm-462: 69
 rm-463: 68; 104; 109
 rm-464: 69; 70
 rm-465: 9; 69; 79
-rm-466: 69; 1347; 1576
+rm-466: 69; 70; 1347; 1576
 rm-467: 41; 54; 53
 rm-468: 47; 48; 73; 74; 85
 rm-469: 70
@@ -1753,14 +1754,14 @@ rm-646: 13; 5
 rm-647: 9
 rm-648: 216; 69
 rm-649: 406; 84
-rm-650: 52; 140; 203
+rm-650: 11 December 52; 140; 206; 306
 rm-651: 69–70; 212
 rm-652: 89
 rm-653: 41; 69; 85
 rm-654: 6; 31; 205
 rm-655: 261; 241; 31
 rm-656: 27; 15; 69; 79
-rm-657: 216; 200
+rm-657: 216; 209; 200; 175
 rm-658: 390; 360; 225; 200; 101
 rm-659: 400; 256
 rm-660: 15; 9; 122; 138
@@ -1878,6 +1879,7 @@ rm-852: 280; 264; 211; 141
 rm-853: 310; 52; 62; 204
 rm-858: 310; 315
 rm-860: 160
+rm-862: 102 BCE
 rm-866: 67
 rm-868: 264; 434; 435
 rm-869: 81; 96; 1937
@@ -1954,7 +1956,7 @@ rm-970: 1380; 1416; 1417; 1459
 rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
-rm-975: 200; 300; 1546
+rm-975: Early 3rd century CE; 216 CE; 1546; 1787
 rm-976: 79; 2023
 rm-977: 200; 80; 15; 50; 79
 rm-978: 300; 350; 1950; 1954

@@ -9,7 +9,7 @@ const historyOnly = process.argv.includes("--history");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateWritten, ensureClues, dateLineRowCites, derivativeRows, factQuestion, factAsked, factWritten, factAnswer, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateWritten, ensureClues, dateLineRowCites, derivativeRows, factQuestion, factAsked, factWritten, factAnswer, factText, factKey, reviewKey, factKeyOf, deckAnswerMode, deckDerivativeQuestions,
     holdReleased: () => Date.now() > _holdUntil,
     applyProgress, progressBlob, emptyProgress, buildBack, studyChoices, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday, ensureCardExtra, ensureData,
@@ -108,6 +108,26 @@ const probe = `
     assert.equal(await page.evaluate(() => datesTest.ensureData("derivativeClues")), true);
     assert.equal(await page.evaluate(async () => (await Promise.all([...new Set([...window.DATE_CLUES_INDEX.files, ...window.FACT_CLUES_INDEX.files])].map(p => datesTest.ensureClues(p + "-001")))).every(Boolean)), true);
     // Every populated field is represented, even on a card without dates.
+    // A cold CI checkout has no authoring dumps. Compare every offline
+    // audit key and answer with the live reader, including split details.
+    const offline = require("./question-rows.js").questionRows(require("./card-io.js").loadCards());
+    const live = await page.evaluate(() => {
+      const { CARDS, worldDateRows, derivativeRows, reviewKey, factKeyOf } = datesTest;
+      const dates = [], facts = [];
+      for (const card of CARDS) {
+        const rows = worldDateRows(card);
+        for (const r of rows) dates.push([card.id + "|" + reviewKey(rows, r), r.answer]);
+        for (const r of derivativeRows(card)) if (r.kind === "detail") {
+          facts.push([card.id + "|" + factKeyOf(card, r), { a: r.answer, b: r.before || "", f: r.after || "", c: r.context || "" }]);
+        }
+      }
+      return { dates, facts };
+    });
+    for (const kind of ["dates", "facts"]) {
+      assert.equal(offline[kind].size, live[kind].length, kind + " audit coverage");
+      for (const [k, answer] of live[kind]) assert.deepEqual(offline[kind].get(k), answer, k);
+    }
+
     const coverage = await page.evaluate(() => {
       const { S, CARDS, CARD_BY_ID, derivativeRows, derivativeSource, factQuestion, factAsked, factWritten, factAnswer,
         deckAnswerMode, deckDerivativeQuestions, applyProgress, progressBlob, emptyProgress, cardById,
@@ -447,6 +467,15 @@ const probe = `
     assert.match(questionsFor("ww2-020")[0], /presented its report on German reparations on _____/);
     assert.match(questionsFor("ww2-121")[2], /signed the Munich Agreement on _____/);
     assert.match(questionsFor("ww2-148")[2], /French declaration of war against Germany took effect on _____/);
+    assert.match(questionsFor("rm-908")[0], /at Satricum in the period _____/);
+    assert.match(questionsFor("rm-908")[1], /perhaps on _____/);
+    assert.match(questionsFor("ww2-567")[1], /revived the system on _____/);
+    assert.match(questionsFor("ww2-699")[0], /Second World War from _____/);
+    assert.match(questionsFor("ww2-795")[0], /broadened Paragraph 175 on _____/);
+    assert.match(questionsFor("ww2-795")[3], /parliament voted on _____ to overturn/);
+    assert.match(questionsFor("ww2-832")[1], /received the first awards on _____/);
+    assert.match(questionsFor("ww2-897")[2], /army model entered service on _____/);
+    assert.match(questionsFor("ww2-920")[1], /Quartermaster General on _____/);
     assert.match(questionsFor("ww2-772")[2], /Horthy ordered a halt to mass deportations on _____/);
     assert.match(questionsFor("ww2-958")[1], /came into force on _____/);
     assert.match(questionsFor("ww2-033")[1], /nearly 13% on _____.*Black Monday/);

@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T15:45Z",
+ "generated": "2027-01-02T16:07Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 12894,
-  "redirect-broader": 1238,
+  "redirect-broader": 1236,
   "redirect-variant": 694,
-  "section-redirect": 367,
-  "none": 2162,
+  "section-redirect": 366,
+  "none": 2165,
   "disambig-resolved": 124,
   "disambiguation": 122,
   "list-page": 12,
@@ -26470,11 +26470,12 @@
   },
   "rm-390": {
    "answer": "clipeus virtutis",
-   "title": "Clipeus",
-   "url": "https://en.wikipedia.org/wiki/Clipeus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Clipeus virtutis"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true,
+   "note": "Clipeus covers shields in general. The award to Augustus is one example."
   },
   "rm-391": {
    "answer": "princeps",
@@ -44269,12 +44270,10 @@
   },
   "rm-915": {
    "answer": "lararium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Lararium",
-   "target": "Lares#Lararia"
+   "title": "Lararium",
+   "url": "https://en.wikipedia.org/wiki/Lararium",
+   "via": "glossary",
+   "status": "ok"
   },
   "rm-916": {
    "answer": "feriae",
@@ -87152,11 +87151,12 @@
   },
   "eg-941": {
    "answer": "colossal statue",
-   "title": "Colossal statue",
-   "url": "https://en.wikipedia.org/wiki/Colossal_statue",
+   "title": null,
+   "url": null,
    "via": "manual",
-   "status": "ok",
-   "manual": true
+   "status": "none",
+   "manual": true,
+   "note": "Colossal statue redirects to Statue. The destination covers sculpture at any scale."
   },
   "eg-942": {
    "answer": "sphinx",
@@ -90086,10 +90086,11 @@
   },
   "in-184": {
    "answer": "Dinara",
-   "title": "Dinara",
-   "url": "https://en.wikipedia.org/wiki/Dinara",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "in-185": {
    "answer": "Iron pillar of Delhi",
@@ -91797,16 +91798,10 @@
   },
   "ko-202": {
    "answer": "Yeonga Buddha",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gilt-bronze Buddha with Inscription: \"Seventh Year of Yeonga\"",
-    "Korean Buddhist sculpture",
-    "National Treasure (South Korea)",
-    "Anwon of Goguryeo"
-   ]
+   "title": "Gilt-bronze Buddha with Inscription: \"Seventh Year of Yeonga\"",
+   "url": "https://en.wikipedia.org/wiki/Gilt-bronze_Buddha_with_Inscription:_%22Seventh_Year_of_Yeonga%22",
+   "via": "glossary",
+   "status": "ok"
   },
   "ko-203": {
    "answer": "Pensive Bodhisattva",
@@ -92041,11 +92036,11 @@
   },
   "ko-229": {
    "answer": "Manpasikjeok",
-   "title": "Daegeum",
-   "url": "https://en.wikipedia.org/wiki/Daegeum",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Manpasikjeok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ko-230": {
    "answer": "Gyerim Area Command",

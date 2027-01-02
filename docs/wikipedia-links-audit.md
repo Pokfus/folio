@@ -30,17 +30,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `redirect-variant` | 694 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 124 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1238 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1236 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 367 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 366 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 2162 | nothing matched; no link |
+| `none` | 2165 | nothing matched; no link |
 
-**14971 of 17641 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14969 of 17641 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1238)
+## Redirected to a differently named article — check each (1236)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -654,7 +654,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-217` **Silla–Tang alliance** → [Goguryeo–Tang War](https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Tang_War) (from `Silla–Tang alliance`)
 - `ko-218` **Baekje–Tang War** → [Paekche–Tang War](https://en.wikipedia.org/wiki/Paekche%E2%80%93Tang_War) (from `Baekje–Tang War`)
 - `ko-228` **Gameunsa** → [Kamŭnsa](https://en.wikipedia.org/wiki/Kam%C5%ADnsa) (from `Gameunsa`)
-- `ko-229` **Manpasikjeok** → [Daegeum](https://en.wikipedia.org/wiki/Daegeum) (from `Manpasikjeok`)
 - `ko-233` **Middle Period** → [Middle Ages](https://en.wikipedia.org/wiki/Middle_Ages) (from `Middle Period`)
 - `ko-264` **Jang Bogo** → [Chang Pogo](https://en.wikipedia.org/wiki/Chang_Pogo) (from `Jang Bogo`)
 - `ko-266` **Balhae** → [Parhae](https://en.wikipedia.org/wiki/Parhae) (from `Balhae`)
@@ -968,7 +967,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `rm-321` **fall of the Roman Republic** → [Crisis of the Roman Republic](https://en.wikipedia.org/wiki/Crisis_of_the_Roman_Republic) (from `Fall of the Roman Republic`)
 - `rm-332` **lex Gabinia** → [Lex Gabinia de piratis persequendis](https://en.wikipedia.org/wiki/Lex_Gabinia_de_piratis_persequendis) (from `Lex Gabinia`)
 - `rm-384` **Cleopatra VII** → [Cleopatra](https://en.wikipedia.org/wiki/Cleopatra) (from `Cleopatra VII`)
-- `rm-390` **clipeus virtutis** → [Clipeus](https://en.wikipedia.org/wiki/Clipeus) (from `Clipeus virtutis`)
 - `rm-406` **ludi saeculares** → [Secular Games](https://en.wikipedia.org/wiki/Secular_Games) (from `Ludi saeculares`)
 - `rm-407` **ius trium liberorum** → [Jus trium liberorum](https://en.wikipedia.org/wiki/Jus_trium_liberorum) (from `Ius trium liberorum`)
 - `rm-415` **Divus Augustus** → [Roman imperial cult](https://en.wikipedia.org/wiki/Roman_imperial_cult) (from `Divus Augustus`)
@@ -1577,7 +1575,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (367)
+## Section redirects — no dedicated page (366)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1903,7 +1901,6 @@ Wikipedia treats these as part of another article. No link.
 - `rm-824` **imagines maiorum** — `Imagines maiorum` only redirects into `Roman funerary practices#Imagines ("images")`
 - `rm-887` **Fasti Praenestini** — `Fasti Praenestini` only redirects into `Fasti#Extant fasti`
 - `rm-892` **pax deorum** — `Pax deorum` only redirects into `Glossary of ancient Roman religion#pax deorum`
-- `rm-915` **lararium** — `Lararium` only redirects into `Lares#Lararia`
 - `rm-920` **prodigium** — `Prodigium` only redirects into `Glossary of ancient Roman religion#prodigium`
 - `rm-930` **superstitio** — `Superstitio` only redirects into `Glossary of ancient Roman religion#superstitio`
 - `rm-938` **Roman satire** — `Satura` only redirects into `Satire#Term`
@@ -1949,7 +1946,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2162)
+## No article found (2165)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2636,6 +2633,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-930` **Ramesseum Papyri**
 - `eg-938` **Rahotep and Nofret** — search suggests `Nofret`, `Prince Rahotep`, `Art of ancient Egypt`, `Prince Djedi`, `Old Kingdom of Egypt`
 - `eg-939` **ancient Egyptian statue**
+- `eg-941` **colossal statue**
 - `eg-943` **figured ostracon**
 - `eg-945` **ancient Egyptian metalwork**
 - `eg-946` **core-formed glass** — search suggests `Egyptian faience`, `History of glass`, `Glass bead making`, `Roman glass`, `Hellenistic glass`
@@ -2893,6 +2891,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-167` **Buddhist aniconism** — search suggests `Aniconism in Buddhism`, `Aniconism`, `Sanchi Stupa`, `The Buddha`, `Buddhist art`
 - `in-175` **Nigama** — search suggests `Municipal corporation (India)`, `Economic history of India`, `List of urban local bodies in Odisha`, `Brindavan Gardens`, `Tenali Rama`
 - `in-179` **Allahabad pillar inscription** — search suggests `Allahabad Pillar`, `Pillars of Ashoka`, `Minor Pillar Edicts`, `Prayagraj`, `Iron pillar of Delhi`
+- `in-184` **Dinara**
 - `in-264` **Pallava–Chalukya wars** — search suggests `Eastern Chalukyas`, `Chalukya dynasty`, `Battle of Pullalur`, `Middle kingdoms of India`, `Western Chalukya Empire`
 - `in-267` **Tamil bhakti** — search suggests `Bhakti movement`, `Tamils`, `Tamil Nadu`, `Bhakti`, `Bhakti yoga`
 - `in-277` **Chola expedition to the Ganges** — search suggests `Chola Expedition of the Ganges`, `Chola Empire`, `Rajendra I`, `Chola dynasty`, `Arinjaya Chola`
@@ -3144,7 +3143,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-118` **gyeongdang** — search suggests `Gyongdang`, `Chang Hŭnghyo`
 - `ko-148` **jwapyeong** — search suggests `The King of Legend`, `Paekche`, `Mireuksa`, `Mireuksaji Stone Pagoda`, `Goi of Baekje`
 - `ko-157` **Naje alliance** — search suggests `Rosa Luxemburg`
-- `ko-202` **Yeonga Buddha** — search suggests `Gilt-bronze Buddha with Inscription: "Seventh Year of Yeonga"`, `Korean Buddhist sculpture`, `National Treasure (South Korea)`, `Anwon of Goguryeo`
 - `ko-203` **Pensive Bodhisattva** — search suggests `National Museum of Korea`, `Guanyin`, `Korean Buddhist sculpture`, `National Treasure (South Korea)`, `Korean art`
 - `ko-206` **Sijomyo** — search suggests `Myo (shrine)`
 - `ko-210` **Ureuk** — search suggests `Ureuk and the Gypsies`, `Traditional music of Korea`, `Goryeong County`, `Gayageum`, `Choi Jae-rim`
@@ -3153,6 +3151,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-223` **Battle of Gibeolpo** — search suggests `Silla–Tang War`, `Silla`, `List of naval battles`
 - `ko-224` **Soburi Province** — search suggests `List of administrative division name changes`, `Paekche`
 - `ko-227` **Paegang garrison** — search suggests `Kim Am`, `Parhae`
+- `ko-229` **Manpasikjeok**
 - `ko-230` **Gyerim Area Command** — search suggests `Gyerim Territory Area Command`, `Gyerim`, `Ungjin Commandery`, `Military history of Korea`, `Protectorate General to Pacify the East`
 - `ko-231` **Bodeok** — search suggests `Bodeok-dong`, `Ansŭng`, `Tohamsan`, `Goguryeo restoration movement`, `Gyeongju`
 - `ko-232` **Nine Oath Banners** — search suggests `Vertical banner`, `Jimin`, `Atomwaffen Division`, `Kim Dae-jung`, `January 6 United States Capitol attack`
@@ -3900,6 +3899,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-386` **will of Mark Antony** — search suggests `Mark Antony`, `List of Rome (TV series) characters`, `Mark Anthony`, `War of Actium`, `Antony and Cleopatra`
 - `rm-388` **annexation of Egypt** — search suggests `Cleopatra`, `Caesarion`, `Egypt`, `Ptolemy XII Auletes`, `Bosnian Crisis`
 - `rm-389` **first settlement** — search suggests `Rome`, `Founding of Rome`, `Ancient Rome`, `Seven hills of Rome`, `Ostia (Rome)`
+- `rm-390` **clipeus virtutis**
 - `rm-392` **second settlement** — search suggests `Rome`, `Ancient Rome`, `Ostia (Rome)`, `Romulus`, `Founding of Rome`
 - `rm-394` **imperium proconsulare maius** — search suggests `Augustus`, `Reign of Augustus`, `Principate`, `History of the Roman Empire`, `Imperial Roman army`
 - `rm-398` **discharge gratuity** — search suggests `Seattle`, `Order of Saint James of Altopascio`, `List of United States presidential vetoes`, `Dissolution of the monasteries`, `Ottoman Egypt`
