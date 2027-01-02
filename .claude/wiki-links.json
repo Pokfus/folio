@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-02T15:45Z",
+ "generated": "2027-01-02T16:56Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12894,
-  "redirect-broader": 1238,
-  "redirect-variant": 694,
-  "section-redirect": 367,
-  "none": 2162,
+  "ok": 12939,
+  "redirect-broader": 1241,
+  "redirect-variant": 700,
+  "section-redirect": 368,
+  "none": 2202,
   "disambig-resolved": 124,
-  "disambiguation": 122,
+  "disambiguation": 124,
   "list-page": 12,
   "undefined": 2,
-  "search-match": 16,
+  "search-match": 19,
   "no-article": 9,
   "exact": 1
  },
@@ -140575,6 +140575,1016 @@
     "Charles VI of France",
     "The Coronation of Edward VII",
     "Coronation of Louis XVI"
+   ]
+  },
+  "fr-201": {
+   "answer": "trial of Joan of Arc",
+   "title": "Trial of Joan of Arc",
+   "url": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-202": {
+   "answer": "rehabilitation of Joan of Arc",
+   "title": "Rehabilitation trial of Joan of Arc",
+   "url": "https://en.wikipedia.org/wiki/Rehabilitation_trial_of_Joan_of_Arc",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Rehabilitation of Joan of Arc"
+  },
+  "fr-203": {
+   "answer": "reconquest of Normandy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "1449 in France",
+    "Philip II of France",
+    "Charles VII of France",
+    "Liberation of France",
+    "Charles II of Navarre"
+   ]
+  },
+  "fr-204": {
+   "answer": "Battle of Castillon",
+   "title": "Battle of Castillon",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-205": {
+   "answer": "economic impact of the Hundred Years’ War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hundred Years' War",
+    "First Hundred Years' War",
+    "Hundred Years' War, 1369–1389",
+    "Economic impact of the Iran war (2026–present)",
+    "Economic impact of the Gaza war"
+   ]
+  },
+  "fr-206": {
+   "answer": "routiers",
+   "title": "Routiers",
+   "url": "https://en.wikipedia.org/wiki/Routiers",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-207": {
+   "answer": "taille",
+   "title": "Taille",
+   "url": "https://en.wikipedia.org/wiki/Taille",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-208": {
+   "answer": "compagnies d’ordonnance",
+   "title": "Compagnie d'ordonnance",
+   "url": "https://en.wikipedia.org/wiki/Compagnie_d'ordonnance",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Compagnies d'ordonnance"
+  },
+  "fr-209": {
+   "answer": "Charles VII of France",
+   "title": "Charles VII of France",
+   "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-210": {
+   "answer": "aftermath of the Hundred Years’ War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hundred Years' War",
+    "Hundred Years' War, 1369–1389",
+    "Second Hundred Years' War",
+    "First Hundred Years' War",
+    "Hundred Years' War, 1337–1360"
+   ]
+  },
+  "fr-211": {
+   "answer": "Louis XI of France",
+   "title": "Louis XI",
+   "url": "https://en.wikipedia.org/wiki/Louis_XI",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Louis XI of France"
+  },
+  "fr-212": {
+   "answer": "interview at Péronne",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Quentin Durward",
+    "Peretta Peronne",
+    "Monaco",
+    "Battle of Agincourt",
+    "Charles, Cardinal of Lorraine"
+   ]
+  },
+  "fr-213": {
+   "answer": "Burgundian succession crisis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Burgundian State",
+    "French–Habsburg rivalry",
+    "List of wars of succession in Europe",
+    "Armagnac–Burgundian Civil War",
+    "France"
+   ]
+  },
+  "fr-214": {
+   "answer": "union of Brittany with France",
+   "title": "Union of the Duchy of Brittany with the Crown of France",
+   "url": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France",
+   "via": "search",
+   "status": "search-match",
+   "manual": true
+  },
+  "fr-215": {
+   "answer": "expansion of the French royal domain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Integration of Normandy into the royal domain of the Kingdom of France",
+    "Provinces of France",
+    "Territorial evolution of France",
+    "Kingdom of France",
+    "List of French monarchs"
+   ]
+  },
+  "fr-216": {
+   "answer": "Italian Wars",
+   "title": "Italian Wars",
+   "url": "https://en.wikipedia.org/wiki/Italian_Wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-217": {
+   "answer": "invasion of Italy by Charles VIII",
+   "title": "Italian War of 1494–1495",
+   "url": "https://en.wikipedia.org/wiki/Italian_War_of_1494%E2%80%931495",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-218": {
+   "answer": "conquest of Milan by Louis XII",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Louis XII",
+    "Italian Wars of 1499–1504",
+    "Louis XIV",
+    "Louis XI",
+    "Francis I of France"
+   ]
+  },
+  "fr-219": {
+   "answer": "Battle of Marignano",
+   "title": "Battle of Marignano",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marignano",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-220": {
+   "answer": "Francis I of France",
+   "title": "Francis I of France",
+   "url": "https://en.wikipedia.org/wiki/Francis_I_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-221": {
+   "answer": "Treaty of Madrid",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Treaty of Madrid",
+   "suggestions": [
+    "Treaty of Madrid (1339)",
+    "Treaty of Madrid (1526)",
+    "Treaty of Madrid (1617)",
+    "Treaty of Madrid (1621)",
+    "Treaty of Madrid (1630)",
+    "Treaty of Madrid (1667)"
+   ]
+  },
+  "fr-222": {
+   "answer": "Battle of Pavia",
+   "title": "Battle of Pavia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pavia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-223": {
+   "answer": "rivalry between Francis I and Charles V",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Empire of Charles V",
+    "Francis I of France",
+    "French–Habsburg rivalry",
+    "Charles III, Duke of Bourbon",
+    "House of Valois"
+   ]
+  },
+  "fr-224": {
+   "answer": "Franco-Ottoman alliance",
+   "title": "Franco-Ottoman alliance",
+   "url": "https://en.wikipedia.org/wiki/Franco-Ottoman_alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-225": {
+   "answer": "Peace of Cateau-Cambrésis",
+   "title": "Treaty of Cateau-Cambrésis",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Cateau-Cambr%C3%A9sis",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Peace of Cateau-Cambrésis"
+  },
+  "fr-226": {
+   "answer": "Italian influence on the French Renaissance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Renaissance",
+    "Northern Renaissance",
+    "French Renaissance architecture",
+    "Gardens of the French Renaissance",
+    "Italian Renaissance"
+   ]
+  },
+  "fr-227": {
+   "answer": "Renaissance monarchy in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Renaissance",
+    "List of French monarchs",
+    "Kingdom of France",
+    "Dual monarchy of England and France",
+    "French Renaissance literature"
+   ]
+  },
+  "fr-228": {
+   "answer": "Concordat of Bologna",
+   "title": "Concordat of Bologna",
+   "url": "https://en.wikipedia.org/wiki/Concordat_of_Bologna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-229": {
+   "answer": "royal officeholders in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "President of France",
+    "Ministry for Europe and Foreign Affairs (France)",
+    "List of prime ministers of France",
+    "Francis I of France",
+    "List of presidents of France"
+   ]
+  },
+  "fr-230": {
+   "answer": "venality of office",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Venality",
+    "French Revolution",
+    "Francis II of France",
+    "Economic history of France",
+    "Abolition of feudalism in France"
+   ]
+  },
+  "fr-231": {
+   "answer": "French Renaissance",
+   "title": "French Renaissance",
+   "url": "https://en.wikipedia.org/wiki/French_Renaissance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-232": {
+   "answer": "French humanism",
+   "title": "Humanism in France",
+   "url": "https://en.wikipedia.org/wiki/Humanism_in_France",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "French humanism"
+  },
+  "fr-233": {
+   "answer": "Guillaume Budé",
+   "title": "Guillaume Budé",
+   "url": "https://en.wikipedia.org/wiki/Guillaume_Bud%C3%A9",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-234": {
+   "answer": "Collège Royal",
+   "title": "Collège de France",
+   "url": "https://en.wikipedia.org/wiki/Coll%C3%A8ge_de_France",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-235": {
+   "answer": "Renaissance printing in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Renaissance",
+    "French Renaissance literature",
+    "Northern Renaissance",
+    "Humanism in France",
+    "Renaissance"
+   ]
+  },
+  "fr-236": {
+   "answer": "François Rabelais",
+   "title": "François Rabelais",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-237": {
+   "answer": "La Pléiade",
+   "title": "La Pléiade",
+   "url": "https://en.wikipedia.org/wiki/La_Pl%C3%A9iade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-238": {
+   "answer": "Pierre de Ronsard",
+   "title": "Pierre de Ronsard",
+   "url": "https://en.wikipedia.org/wiki/Pierre_de_Ronsard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-239": {
+   "answer": "Michel de Montaigne",
+   "title": "Michel de Montaigne",
+   "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-240": {
+   "answer": "Montaigne’s Essays",
+   "title": "Essays (Montaigne)",
+   "url": "https://en.wikipedia.org/wiki/Essays_(Montaigne)",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-241": {
+   "answer": "châteaux of the Loire",
+   "title": "Châteaux of the Loire Valley",
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teaux_of_the_Loire_Valley",
+   "via": "search",
+   "status": "search-match",
+   "manual": true
+  },
+  "fr-242": {
+   "answer": "Château de Chambord",
+   "title": "Château de Chambord",
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-243": {
+   "answer": "School of Fontainebleau",
+   "title": "School of Fontainebleau",
+   "url": "https://en.wikipedia.org/wiki/School_of_Fontainebleau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-244": {
+   "answer": "French Renaissance garden",
+   "title": "Gardens of the French Renaissance",
+   "url": "https://en.wikipedia.org/wiki/Gardens_of_the_French_Renaissance",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "French Renaissance garden"
+  },
+  "fr-245": {
+   "answer": "Parisian chanson",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Chanson",
+    "Chanson réaliste",
+    "Pierre Cadéac",
+    "French Renaissance",
+    "Michèle (song)"
+   ]
+  },
+  "fr-246": {
+   "answer": "Ordinance of Villers-Cotterêts",
+   "title": "Ordinance of Villers-Cotterêts",
+   "url": "https://en.wikipedia.org/wiki/Ordinance_of_Villers-Cotter%C3%AAts",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-247": {
+   "answer": "French as a language of law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Law of France",
+    "Languages of France",
+    "French language",
+    "Law French",
+    "French language in Canada"
+   ]
+  },
+  "fr-248": {
+   "answer": "standardisation of French",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France",
+    "France–United Kingdom relations",
+    "Bourbon Restoration in France",
+    "History of French",
+    "Languages of France"
+   ]
+  },
+  "fr-249": {
+   "answer": "court of Francis I",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Francis I of France",
+    "Francis II of France",
+    "Claude of France",
+    "Triboulet",
+    "Francis III of Brittany"
+   ]
+  },
+  "fr-250": {
+   "answer": "royal patronage of the French Renaissance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Renaissance",
+    "Charles VIII of France",
+    "Francis I of France",
+    "Renaissance art",
+    "Northern Renaissance"
+   ]
+  },
+  "fr-251": {
+   "answer": "French Reformation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reformation",
+    "Kingdom of France",
+    "French Wars of Religion",
+    "Reformation Wall",
+    "Renée of France"
+   ]
+  },
+  "fr-252": {
+   "answer": "Circle of Meaux",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Guillaume Briçonnet (bishop of Meaux)",
+    "Marie Antoinette",
+    "Jean-Claude Brialy",
+    "William Farel",
+    "Francis II of France"
+   ]
+  },
+  "fr-253": {
+   "answer": "Affair of the Placards",
+   "title": "Affair of the Placards",
+   "url": "https://en.wikipedia.org/wiki/Affair_of_the_Placards",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-254": {
+   "answer": "John Calvin",
+   "title": "John Calvin",
+   "url": "https://en.wikipedia.org/wiki/John_Calvin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-255": {
+   "answer": "Calvin’s Geneva",
+   "title": "Calvin's Geneva",
+   "url": "https://en.wikipedia.org/wiki/Calvin's_Geneva",
+   "via": "search",
+   "status": "ok"
+  },
+  "fr-256": {
+   "answer": "Huguenots",
+   "title": "Huguenots",
+   "url": "https://en.wikipedia.org/wiki/Huguenots",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-257": {
+   "answer": "Huguenot communities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Huguenots",
+    "Huguenot cross",
+    "List of people with Huguenot ancestry",
+    "Huguenot (disambiguation)",
+    "Huguenot Church"
+   ]
+  },
+  "fr-258": {
+   "answer": "first national synod of the French Reformed churches",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reformed Church of France",
+    "Communion of Reformed Evangelical Churches",
+    "United Reformed Churches in North America",
+    "Reformed Church in America",
+    "Canadian and American Reformed Churches"
+   ]
+  },
+  "fr-259": {
+   "answer": "Huguenot nobility",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Huguenots",
+    "French Wars of Religion",
+    "List of people with Huguenot ancestry",
+    "Protestantism in France",
+    "Louis XIII"
+   ]
+  },
+  "fr-260": {
+   "answer": "persecution of Protestants under Henry II",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Henry II of France",
+    "Francis II of France",
+    "Persecution of Huguenots under Louis XV",
+    "French Confession of Faith",
+    "Reformation"
+   ]
+  },
+  "fr-261": {
+   "answer": "Chambre Ardente",
+   "title": "Chambre Ardente",
+   "url": "https://en.wikipedia.org/wiki/Chambre_Ardente",
+   "via": "answer",
+   "status": "ok"
+  },
+  "fr-262": {
+   "answer": "Protestant printing in French",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Henry IV of France",
+    "French Renaissance",
+    "French Wars of Religion",
+    "Huguenots",
+    "1559–1562 French political crisis"
+   ]
+  },
+  "fr-263": {
+   "answer": "Catholic reform in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Catholic Church in France",
+    "Reformed Church of France",
+    "Religion in France",
+    "Catholic League (French)",
+    "Secularism in France"
+   ]
+  },
+  "fr-264": {
+   "answer": "Gallican Church",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Gallican",
+   "suggestions": []
+  },
+  "fr-265": {
+   "answer": "royal Gallicanism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gallicanism",
+    "Kingdom of France",
+    "Louis XIV",
+    "France in the early modern period",
+    "Declaration of the Clergy of France"
+   ]
+  },
+  "fr-266": {
+   "answer": "reception of the Council of Trent in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Council of Trent",
+    "Louis XIV",
+    "Charles IX's grand tour of France",
+    "1559–1562 French political crisis",
+    "Counter-Reformation"
+   ]
+  },
+  "fr-267": {
+   "answer": "Jesuits in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jesuits",
+    "The Jesuits in North America in the Seventeenth Century",
+    "New France",
+    "Suppression of the Society of Jesus",
+    "The Jesuit Relations"
+   ]
+  },
+  "fr-268": {
+   "answer": "Huguenot crescent",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Henry II of France",
+    "List of place names of French origin in the United States",
+    "New France",
+    "1638 in France",
+    "Louis XIV"
+   ]
+  },
+  "fr-269": {
+   "answer": "Edict of Saint-Germain",
+   "title": "Edict of Saint-Germain",
+   "url": "https://en.wikipedia.org/wiki/Edict_of_Saint-Germain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-270": {
+   "answer": "Catholic majority in France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Catholic Church in France",
+    "Religion in France",
+    "Monarchism in France",
+    "Protestantism in France",
+    "Secularism in France"
+   ]
+  },
+  "fr-271": {
+   "answer": "French Wars of Religion",
+   "title": "French Wars of Religion",
+   "url": "https://en.wikipedia.org/wiki/French_Wars_of_Religion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-272": {
+   "answer": "Conspiracy of Amboise",
+   "title": "Amboise conspiracy",
+   "url": "https://en.wikipedia.org/wiki/Amboise_conspiracy",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-273": {
+   "answer": "Catherine de’ Medici",
+   "title": "Catherine de' Medici",
+   "url": "https://en.wikipedia.org/wiki/Catherine_de'_Medici",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-274": {
+   "answer": "massacre of Vassy",
+   "title": "Massacre of Vassy",
+   "url": "https://en.wikipedia.org/wiki/Massacre_of_Vassy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-275": {
+   "answer": "first French War of Religion",
+   "title": "First French War of Religion (1562–1563)",
+   "url": "https://en.wikipedia.org/wiki/First_French_War_of_Religion_(1562%E2%80%931563)",
+   "via": "search",
+   "status": "ok"
+  },
+  "fr-276": {
+   "answer": "noble factions in the French Wars of Religion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Wars of Religion",
+    "Charles IX of France",
+    "First French War of Religion in the provinces",
+    "European wars of religion",
+    "1559–1562 French political crisis"
+   ]
+  },
+  "fr-277": {
+   "answer": "House of Guise",
+   "title": "House of Guise",
+   "url": "https://en.wikipedia.org/wiki/House_of_Guise",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-278": {
+   "answer": "Bourbon claim to the French throne",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Louis Alphonse de Bourbon",
+    "Bourbon claim to the Spanish throne",
+    "Balthazar Napoléon IV de Bourbon",
+    "Charles X of France",
+    "Infante Jaime, Duke of Segovia"
+   ]
+  },
+  "fr-279": {
+   "answer": "Colloquy of Poissy",
+   "title": "Colloquy of Poissy",
+   "url": "https://en.wikipedia.org/wiki/Colloquy_of_Poissy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-280": {
+   "answer": "Peace of Saint-Germain-en-Laye",
+   "title": "Peace of Saint-Germain-en-Laye",
+   "url": "https://en.wikipedia.org/wiki/Peace_of_Saint-Germain-en-Laye",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-281": {
+   "answer": "Saint Bartholomew’s Day massacre",
+   "title": "St. Bartholomew's Day massacre",
+   "url": "https://en.wikipedia.org/wiki/St._Bartholomew's_Day_massacre",
+   "via": "search",
+   "status": "search-match"
+  },
+  "fr-282": {
+   "answer": "provincial Saint Bartholomew’s Day massacres",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "St. Bartholomew's Day massacre",
+    "St. Bartholomew's Day massacre in the provinces",
+    "France",
+    "Massacre of Vassy",
+    "List of Indian massacres in North America"
+   ]
+  },
+  "fr-283": {
+   "answer": "fourth French War of Religion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French Wars of Religion",
+    "French Fourth Republic",
+    "First French War of Religion in the provinces",
+    "First French War of Religion (1562–1563)",
+    "France"
+   ]
+  },
+  "fr-284": {
+   "answer": "United Provinces of the Midi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France",
+    "List of confederations",
+    "List of Catholic dioceses in France",
+    "Armorial of France",
+    "Languedoc-Roussillon"
+   ]
+  },
+  "fr-285": {
+   "answer": "monarchomachs",
+   "title": "Monarchomachs",
+   "url": "https://en.wikipedia.org/wiki/Monarchomachs",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-286": {
+   "answer": "politiques",
+   "title": "Politique",
+   "url": "https://en.wikipedia.org/wiki/Politique",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Politiques"
+  },
+  "fr-287": {
+   "answer": "Jean Bodin",
+   "title": "Jean Bodin",
+   "url": "https://en.wikipedia.org/wiki/Jean_Bodin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-288": {
+   "answer": "Catholic League",
+   "title": "Catholic League (French)",
+   "url": "https://en.wikipedia.org/wiki/Catholic_League_(French)",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Catholic League (France)"
+  },
+  "fr-289": {
+   "answer": "Day of the Barricades",
+   "title": "Day of the Barricades",
+   "url": "https://en.wikipedia.org/wiki/Day_of_the_Barricades",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-290": {
+   "answer": "War of the Three Henries",
+   "title": "War of the Three Henrys",
+   "url": "https://en.wikipedia.org/wiki/War_of_the_Three_Henrys",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "War of the Three Henries"
+  },
+  "fr-291": {
+   "answer": "assassination of Henry III",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assassination of Henry III",
+   "target": "Henry III of France#Death"
+  },
+  "fr-292": {
+   "answer": "Henry IV of France",
+   "title": "Henry IV of France",
+   "url": "https://en.wikipedia.org/wiki/Henry_IV_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-293": {
+   "answer": "siege of Paris in 1590",
+   "title": "Siege of Paris (1590)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1590)",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-294": {
+   "answer": "conversion of Henry IV",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Henry IV of France",
+    "Succession of Henry IV of France",
+    "Paris is well worth a mass",
+    "Henriade",
+    "French Wars of Religion"
+   ]
+  },
+  "fr-295": {
+   "answer": "Edict of Nantes",
+   "title": "Edict of Nantes",
+   "url": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-296": {
+   "answer": "Huguenot places of safety",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of people with Huguenot ancestry",
+    "France",
+    "Massacre at Matanzas Inlet",
+    "Henry IV of France",
+    "Spanish assault on French Florida"
+   ]
+  },
+  "fr-297": {
+   "answer": "reconstruction under Henry IV",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Henry V of England",
+    "Jardin du Luxembourg",
+    "Henry IV, Holy Roman Emperor",
+    "Charles de Gontaut, 1st Duke of Biron",
+    "Wars of the Roses"
+   ]
+  },
+  "fr-298": {
+   "answer": "Maximilien de Béthune, duke of Sully",
+   "title": "Maximilien de Béthune, Duke of Sully",
+   "url": "https://en.wikipedia.org/wiki/Maximilien_de_B%C3%A9thune%2C_Duke_of_Sully",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-299": {
+   "answer": "assassination of Henry IV",
+   "title": "Assassination of Henry IV",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Henry_IV",
+   "via": "answer",
+   "status": "ok"
+  },
+  "fr-300": {
+   "answer": "cost of the French Wars of Religion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kingdom of France",
+    "Francis II of France",
+    "France",
+    "House of Bourbon",
+    "War of the Three Henrys"
    ]
   }
  }
