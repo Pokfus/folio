@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2500 · ongoing.** 20,025 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,781 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2502 · ongoing.** 20,025 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,781 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Palaeontology adds 100 cards from `pal-141` to `pal-246`, skipping the six Dinosaurs cards already at 145–147, 195, 202 and 207. Each new card has four cited follow-up questions and one glossary match. The batch adds 89 entries, revises *Badlands*, *Cyanobacteria*, *Great Oxidation Event*, *Eukaryogenesis* and *Multicellular organism*, and reuses six entries unchanged. All 100 terms remain at screening. Of the 89 new headings, 28 carry dates. Ten use geological names for the age of the deposits, fossils or events.
 

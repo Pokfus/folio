@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2027-01-01T23:05:16.660Z",
+ "generated": "2027-01-02T04:07:23.788Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 698,
  "sources": [
@@ -853,6 +853,10 @@ window.ATLAS_CREDITS = {
      "sha256": "0b49aac350c9ca34b0682bcc4a39724d748256fcee97d7c0f65a6ab1390e5617",
      "shareAlike": false,
      "files": [
+      {
+       "path": "atlas/data/area-outlines.js",
+       "count": 1
+      },
       {
        "path": "atlas/data/relief-detail/",
        "count": 1
