@@ -1,0 +1,146 @@
+type,view,metric,original,installed,change
+gesture,v2 / drag,max,150.0,133.3,-16.7
+gesture,v2 / drag,mean,21.1,21.2,0.1
+gesture,v2 / drag,n,1208,1243,35.0
+gesture,v2 / drag,over50,17,12,-5.0
+gesture,v2 / drag,p99,99.9,50.0,-49.9
+gesture,v2 / drag,repeat_p95,   33.4 / 33.4 / 33.4 (33.4),   33.4 / 33.4 / 49.9 (33.4),
+gesture,v2 / pinch,max,183.4,200.1,16.7
+gesture,v2 / pinch,mean,23.2,23.5,0.3
+gesture,v2 / pinch,p95,50.1,66.6,16.5
+gesture,v2 / pinch,p99,83.4,100.0,16.6
+gesture,v2 / pinch,repeat_p95,   33.4 / 50.1 / 66.7 (50.1),   66.6 / 66.7 / 66.7 (66.7),
+gesture,v2 / scrub,max,200.0,183.3,-16.7
+gesture,v2 / scrub,mean,19.1,19.2,0.1
+gesture,v2 / scrub,n,486,504,18.0
+gesture,v2 / scrub,over50,8,6,-2.0
+gesture,v2 / scrub,p90,16.7,16.8,0.1
+gesture,v2 / scrub,p95,16.8,33.3,16.5
+gesture,v2 / scrub,p99,149.9,116.6,-33.3
+gesture,v2 / scrub,repeat_p95,   16.8 / 16.8 / 33.3 (16.8),   16.8 / 33.3 / 33.4 (33.3),
+gesture,v2 / wheel,max,233.4,216.7,-16.7
+gesture,v2 / wheel,mean,19.9,22.7,2.8
+gesture,v2 / wheel,n,309,295,-14.0
+gesture,v2 / wheel,over50,5,12,7.0
+gesture,v2 / wheel,p90,16.7,16.8,0.1
+gesture,v2 / wheel,p95,16.8,33.4,16.6
+gesture,v2 / wheel,p99,166.7,183.4,16.7
+gesture,v2 / wheel,repeat_p95,   16.8 / 16.8 / 33.2 (16.8),   33.3 / 33.4 / 33.4 (33.4),
+gesture,v2 Full / drag,max,166.6,116.8,-49.8
+gesture,v2 Full / drag,mean,21.4,21.3,-0.1
+gesture,v2 Full / drag,n,1201,1230,29.0
+gesture,v2 Full / drag,over50,12,14,2.0
+gesture,v2 Full / drag,p99,50.0,50.1,0.1
+gesture,v2 Full / pinch,max,200.0,183.4,-16.6
+gesture,v2 Full / pinch,mean,24.9,23.3,-1.6
+gesture,v2 Full / pinch,n,514,523,9.0
+gesture,v2 Full / pinch,over50,32,31,-1.0
+gesture,v2 Full / pinch,p99,150.0,100.0,-50.0
+gesture,v2 Full / wheel,max,233.3,233.4,0.1
+gesture,v2 Full / wheel,mean,22.2,21.9,-0.3
+gesture,v2 Full / wheel,n,296,301,5.0
+gesture,v2 Full / wheel,over50,14,13,-1.0
+gesture,v2 Full / wheel,p95,49.9,33.3,-16.6
+gesture,v2 Full / wheel,p99,183.3,150.0,-33.3
+gesture,v2 stage0 / drag,max,183.3,150.0,-33.3
+gesture,v2 stage0 / drag,mean,33.2,36.8,3.6
+gesture,v2 stage0 / drag,n,1252,1244,-8.0
+gesture,v2 stage0 / drag,over50,256,360,104.0
+gesture,v2 stage0 / drag,p90,83.3,83.4,0.1
+gesture,v2 stage0 / drag,repeat_p95,   50.0 / 100.0 / 116.6 (100.0),   100.0 / 100.0 / 100.0 (100.0),
+gesture,v2+relief / drag,max,166.6,150.1,-16.5
+gesture,v2+relief / drag,mean,20.4,21.4,1.0
+gesture,v2+relief / drag,n,1211,1206,-5.0
+gesture,v2+relief / drag,over50,14,33,19.0
+gesture,v2+relief / drag,p99,66.6,100.0,33.4
+gesture,v2+relief / drag,repeat_p95,   33.4 / 33.4 / 33.4 (33.4),   33.4 / 33.4 / 50.0 (33.4),
+gesture,v2+relief / pinch,max,183.3,216.7,33.4
+gesture,v2+relief / pinch,mean,23.0,24.2,1.2
+gesture,v2+relief / pinch,n,520,515,-5.0
+gesture,v2+relief / pinch,over50,35,33,-2.0
+gesture,v2+relief / wheel,max,183.3,216.7,33.4
+gesture,v2+relief / wheel,mean,21.3,21.1,-0.2
+gesture,v2+relief / wheel,n,296,291,-5.0
+gesture,v2+relief / wheel,over50,13,10,-3.0
+gesture,v2+relief / wheel,p95,33.5,33.4,-0.1
+gesture,v2+relief / wheel,p99,149.9,166.7,16.8
+gesture,v2+relief / wheel,repeat_p95,   33.3 / 49.9 / 66.6 (49.9),   33.4 / 33.4 / 50.0 (33.4),
+mark,Aegean,mean,0.00,0.10,0.1
+mark,Aegean,p95,1.50,1.60,0.1
+mark,Aegean at the cap,p95,1.50,1.60,0.1
+mark,"Black Sea, 450 BCE",mean,0.30,0.80,0.5
+mark,"Black Sea, 450 BCE",p95,1.50,1.60,0.1
+mark,Europe,mean,0.20,0.30,0.1
+mark,Europe,p95,1.50,1.60,0.1
+mark,"Europe, 1500",p95,1.50,1.60,0.1
+mark,"Europe, 1900",p95,1.50,1.60,0.1
+mark,"Mediterranean, 1 CE",p95,1.50,1.60,0.1
+mark,"Mediterranean, 216 BCE (no war tint)",mean,0.80,0.90,0.1
+mark,"Mediterranean, 216 BCE (no war tint)",p95,1.50,1.60,0.1
+mark,"Steppe, 450 CE",mean,0.20,0.30,0.1
+mark,"Steppe, 450 CE",p95,1.50,1.60,0.1
+mark,"Steppe, 660 CE",mean,4.00,0.20,-3.8
+mark,"Steppe, 660 CE",p95,1.50,1.60,0.1
+mark,"Western Europe, June 1944 (no front line)",mean,0.40,0.60,0.2
+mark,"Western Europe, June 1944 (no front line)",p95,1.50,1.60,0.1
+mark,globe,p95,1.50,1.60,0.1
+view,off / Aegean,mean,18.9,18.5,-0.4
+view,off / Aegean at the cap,mean,18.6,18.0,-0.6
+view,"off / Black Sea, 450 BCE",max,233.3,183.3,-50.0
+view,"off / Black Sea, 450 BCE",mean,22.6,22.4,-0.2
+view,"off / Black Sea, 450 BCE",p95,33.4,66.7,33.3
+view,off / Europe,mean,23.0,25.7,2.7
+view,off / Europe,p95,33.4,116.7,83.3
+view,"off / Europe, 1500",max,183.3,166.7,-16.6
+view,"off / Europe, 1500",mean,21.0,18.1,-2.9
+view,"off / Europe, 1500",p95,33.3,16.7,-16.6
+view,"off / Europe, 1900",max,250.0,233.3,-16.7
+view,"off / Europe, 1900",mean,31.0,31.4,0.4
+view,"off / Europe, 1900",p95,66.8,83.4,16.6
+view,"off / Mediterranean, 1 CE",max,116.7,100.0,-16.7
+view,"off / Mediterranean, 1 CE",mean,18.3,20.5,2.2
+view,"off / Mediterranean, 1 CE",p95,16.8,33.4,16.6
+view,"off / Mediterranean, 216 BCE (no war tint)",max,116.7,99.9,-16.8
+view,"off / Mediterranean, 216 BCE (no war tint)",mean,18.8,19.7,0.9
+view,"off / Mediterranean, 216 BCE (no war tint)",p95,33.3,33.4,0.1
+view,"off / Steppe, 450 CE",max,133.3,150.0,16.7
+view,"off / Steppe, 450 CE",mean,18.9,19.4,0.5
+view,"off / Steppe, 660 CE",mean,19.5,19.4,-0.1
+view,"off / Western Europe, June 1944 (no front line)",max,150.0,133.4,-16.6
+view,"off / Western Europe, June 1944 (no front line)",mean,21.0,20.9,-0.1
+view,"off / Western Europe, June 1944 (no front line)",p95,33.3,33.4,0.1
+view,off / globe,max,100.0,166.7,66.7
+view,off / globe,mean,19.2,19.8,0.6
+view,off / globe,p95,33.4,33.3,-0.1
+view,on / Aegean,max,166.7,200.0,33.3
+view,on / Aegean,mean,19.7,22.1,2.4
+view,on / Aegean,p95,16.8,50.0,33.2
+view,on / Aegean at the cap,max,216.6,150.0,-66.6
+view,on / Aegean at the cap,mean,19.9,21.9,2.0
+view,on / Aegean at the cap,p95,33.4,50.0,16.6
+view,"on / Black Sea, 450 BCE",max,199.9,216.7,16.8
+view,"on / Black Sea, 450 BCE",mean,23.4,24.7,1.3
+view,on / Europe,max,216.7,233.3,16.6
+view,on / Europe,mean,18.7,23.3,4.6
+view,on / Europe,p95,16.8,33.4,16.6
+view,"on / Europe, 1500",max,183.3,216.6,33.3
+view,"on / Europe, 1500",mean,22.0,21.9,-0.1
+view,"on / Europe, 1500",p95,33.4,33.3,-0.1
+view,"on / Europe, 1900",max,216.6,200.0,-16.6
+view,"on / Europe, 1900",mean,31.1,31.5,0.4
+view,"on / Europe, 1900",p95,66.6,66.7,0.1
+view,"on / Mediterranean, 1 CE",mean,19.0,19.3,0.3
+view,"on / Mediterranean, 1 CE",p95,16.8,33.4,16.6
+view,"on / Mediterranean, 216 BCE (no war tint)",max,133.3,116.6,-16.7
+view,"on / Mediterranean, 216 BCE (no war tint)",mean,18.6,18.3,-0.3
+view,"on / Mediterranean, 216 BCE (no war tint)",p95,33.3,16.8,-16.5
+view,"on / Steppe, 450 CE",max,166.7,233.3,66.6
+view,"on / Steppe, 450 CE",p95,33.4,33.3,-0.1
+view,"on / Steppe, 660 CE",max,166.7,183.3,16.6
+view,"on / Steppe, 660 CE",mean,19.6,20.4,0.8
+view,"on / Steppe, 660 CE",p95,49.9,50.0,0.1
+view,"on / Western Europe, June 1944 (no front line)",max,166.5,183.3,16.8
+view,"on / Western Europe, June 1944 (no front line)",mean,20.7,21.2,0.5
+view,on / globe,max,133.3,100.0,-33.3
+view,on / globe,mean,22.3,20.5,-1.8
+view,on / globe,p95,66.6,50.0,-16.6
