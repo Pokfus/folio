@@ -809,7 +809,7 @@ refuse. `Republic` is the same shape and worse. `Empire` likewise.
     fr-262  Printing and the spread of reform
     fr-263  Catholic reform in France
     fr-264  The Gallican Church
-    fr-265  Gallicanism
+    fr-265  Royal Gallicanism
     fr-266  The Council of Trent and France
     fr-267  The Jesuits in France
     fr-268  Religion and regional division

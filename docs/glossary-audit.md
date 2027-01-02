@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2505 · ongoing.** 20,264 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2506 · ongoing.** 20,360 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 19,116 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+France cards `fr-201`–`fr-300` each match one glossary entry. The batch adds 96 terms, revises the entries for Michel de Montaigne and his *Essays*, and adds a spelling variant to the Saint Bartholomew’s Day massacre. John Calvin keeps his existing entry. All 100 terms remain at screening. Card 265 covers the royal form of Gallicanism because card 140 already introduces the broader doctrine.
+
+The 400 cited rows yield 143 date questions and 290 fact questions, including separate questions on ages and places. Nine battles and wars have overviews. Fifty-seven cards link to Wikipedia. Eight share a reviewed picture with their glossary entry. After two searches, 92 cards still lack a verified illustration. The 30 stale reviews predate this batch.
 
 France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
 

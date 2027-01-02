@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12894 | the title is the article |
-| `redirect-variant` | 694 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12939 | the title is the article |
+| `redirect-variant` | 700 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 124 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1238 | redirected to a differently named article — listed below, a glance each |
+| `search-match` | 19 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1241 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 367 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 2162 | nothing matched; no link |
+| `section-redirect` | 368 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 124 | only a disambiguation page; no link could be chosen |
+| `none` | 2202 | nothing matched; no link |
 
-**14971 of 17641 cards get a link.** The three "no link" rows are the honest state: a card whose
+**15028 of 17741 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1238)
+## Redirected to a differently named article — check each (1241)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -354,6 +354,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `fr-118` **French conquest of Normandy** → [Invasion of Normandy by Philip II of France](https://en.wikipedia.org/wiki/Invasion_of_Normandy_by_Philip_II_of_France) (from `French conquest of Normandy`)
 - `fr-127` **veneration of relics** → [Relic](https://en.wikipedia.org/wiki/Relic) (from `Veneration of relics`)
 - `fr-153` **medieval tournament** → [Tournament (medieval)](https://en.wikipedia.org/wiki/Tournament_(medieval)) (from `Medieval tournament`)
+- `fr-225` **Peace of Cateau-Cambrésis** → [Treaty of Cateau-Cambrésis](https://en.wikipedia.org/wiki/Treaty_of_Cateau-Cambr%C3%A9sis) (from `Peace of Cateau-Cambrésis`)
+- `fr-232` **French humanism** → [Humanism in France](https://en.wikipedia.org/wiki/Humanism_in_France) (from `French humanism`)
+- `fr-244` **French Renaissance garden** → [Gardens of the French Renaissance](https://en.wikipedia.org/wiki/Gardens_of_the_French_Renaissance) (from `French Renaissance garden`)
 - `gc-810` **Amur River** → [Amur](https://en.wikipedia.org/wiki/Amur) (from `Amur River`)
 - `geo-517` **St. Paul** → [Paul the Apostle](https://en.wikipedia.org/wiki/Paul_the_Apostle) (from `St. Paul`)
 - `geo-908` **Mammoth Cave** → [Mammoth Cave National Park](https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park) (from `Mammoth Cave`)
@@ -1412,12 +1415,15 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (16)
+## Matched by search — check each (19)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
 - `astro-592` **Milky Way satellite galaxy** → [Satellite galaxies of the Milky Way](https://en.wikipedia.org/wiki/Satellite_galaxies_of_the_Milky_Way)
 - `cnh-013` **Chinese flood myth** → [Chinese flood myths](https://en.wikipedia.org/wiki/Chinese_flood_myths)
+- `fr-214` **union of Brittany with France** → [Union of the Duchy of Brittany with the Crown of France](https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France)
+- `fr-241` **châteaux of the Loire** → [Châteaux of the Loire Valley](https://en.wikipedia.org/wiki/Ch%C3%A2teaux_of_the_Loire_Valley)
+- `fr-281` **Saint Bartholomew’s Day massacre** → [St. Bartholomew's Day massacre](https://en.wikipedia.org/wiki/St._Bartholomew's_Day_massacre)
 - `gr-499` **Parthenon metopes** → [Metopes of the Parthenon](https://en.wikipedia.org/wiki/Metopes_of_the_Parthenon)
 - `jp-037` **moated settlement** → [Moated settlements](https://en.wikipedia.org/wiki/Moated_settlements)
 - `ko-071` **Han commanderies** → [Four Commanderies of Han](https://en.wikipedia.org/wiki/Four_Commanderies_of_Han)
@@ -1433,7 +1439,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (122)
+## Disambiguation pages that could not be settled (124)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1452,6 +1458,8 @@ Pick the right article by hand, or leave the card without a link.
 - `cnh-359` **Zhenguan era** — `Zhenguan` is a disambiguation page
 - `eg-655` **Theophilus of Alexandria** — `Theophilus of Alexandria` is a disambiguation page; its links: `Theophilus III of Alexandria`, `Theophilus I of Alexandria`
 - `eg-970` **Egyptomania** — `Egyptomania` is a disambiguation page; its links: `Egyptomania in the United States`
+- `fr-221` **Treaty of Madrid** — `Treaty of Madrid` is a disambiguation page; its links: `Treaty of Madrid (1339)`, `Treaty of Madrid (1526)`, `Treaty of Madrid (1617)`, `Treaty of Madrid (1621)`, `Treaty of Madrid (1630)`, `Treaty of Madrid (1667)`
+- `fr-264` **Gallican Church** — `Gallican` is a disambiguation page
 - `geo-502` **Austin** — `Austin` is a disambiguation page; its links: `Austin, Arkansas`, `Austin, Chicago`, `Austin, Colorado`, `Austin, Indiana`, `Austin, Kentucky`, `Austin, Manitoba`
 - `geo-504` **Providence** — `Providence` is a disambiguation page; its links: `Divine providence`, `Eye of Providence`, `Fort Providence`, `HMS Providence`, `Old Providence`, `Providence, Alabama`
 - `geo-509` **Augusta** — `Augusta` is a disambiguation page; its links: `The Augustas`, `254 Augusta`, `Augusta, Arkansas`, `Augusta, Georgia`, `Augusta, Illinois`, `Augusta, Indiana`
@@ -1577,7 +1585,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (367)
+## Section redirects — no dedicated page (368)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1738,6 +1746,7 @@ Wikipedia treats these as part of another article. No link.
 - `fr-105` **Capetian miracle** — `Capetian miracle` only redirects into `Capetian dynasty#Capetian miracle`
 - `fr-133` **master masons** — `Master mason` only redirects into `Freemasonry#degrees`
 - `fr-197` **kingdom of Bourges** — `Kingdom of Bourges` only redirects into `Charles VII of France#King of Bourges`
+- `fr-291` **assassination of Henry III** — `Assassination of Henry III` only redirects into `Henry III of France#Death`
 - `gin-920` **Malwa Plateau** — `Malwa Plateau` only redirects into `Malwa#Geography`
 - `gr-016` **Neopalatial period** — `Neopalatial period` only redirects into `Minoan chronology#Neopalatial period`
 - `gr-075` **decipherment of Linear B** — `Decipherment of Linear B` only redirects into `Linear B#Discovery and decipherment`
@@ -1949,7 +1958,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2162)
+## No article found (2202)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2697,6 +2706,46 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `fr-180` **Capetian state** — search suggests `Capetian dynasty`, `Flag of France`, `France in the Middle Ages`, `France`, `Capetian House of Anjou`
 - `fr-182` **Edward III’s claim to the French throne** — search suggests `English claims to the French throne`, `Edward III`, `Succession to the French throne`, `Succession to the British throne`, `Edward IV`
 - `fr-200` **coronation of Charles VII** — search suggests `Joan of Arc at the Coronation of Charles VII`, `Charles VII of France`, `Charles VI of France`, `The Coronation of Edward VII`, `Coronation of Louis XVI`
+- `fr-203` **reconquest of Normandy** — search suggests `1449 in France`, `Philip II of France`, `Charles VII of France`, `Liberation of France`, `Charles II of Navarre`
+- `fr-205` **economic impact of the Hundred Years’ War** — search suggests `Hundred Years' War`, `First Hundred Years' War`, `Hundred Years' War, 1369–1389`, `Economic impact of the Iran war (2026–present)`, `Economic impact of the Gaza war`
+- `fr-210` **aftermath of the Hundred Years’ War** — search suggests `Hundred Years' War`, `Hundred Years' War, 1369–1389`, `Second Hundred Years' War`, `First Hundred Years' War`, `Hundred Years' War, 1337–1360`
+- `fr-212` **interview at Péronne** — search suggests `Quentin Durward`, `Peretta Peronne`, `Monaco`, `Battle of Agincourt`, `Charles, Cardinal of Lorraine`
+- `fr-213` **Burgundian succession crisis** — search suggests `Burgundian State`, `French–Habsburg rivalry`, `List of wars of succession in Europe`, `Armagnac–Burgundian Civil War`, `France`
+- `fr-215` **expansion of the French royal domain** — search suggests `Integration of Normandy into the royal domain of the Kingdom of France`, `Provinces of France`, `Territorial evolution of France`, `Kingdom of France`, `List of French monarchs`
+- `fr-218` **conquest of Milan by Louis XII** — search suggests `Louis XII`, `Italian Wars of 1499–1504`, `Louis XIV`, `Louis XI`, `Francis I of France`
+- `fr-223` **rivalry between Francis I and Charles V** — search suggests `Empire of Charles V`, `Francis I of France`, `French–Habsburg rivalry`, `Charles III, Duke of Bourbon`, `House of Valois`
+- `fr-226` **Italian influence on the French Renaissance** — search suggests `French Renaissance`, `Northern Renaissance`, `French Renaissance architecture`, `Gardens of the French Renaissance`, `Italian Renaissance`
+- `fr-227` **Renaissance monarchy in France** — search suggests `French Renaissance`, `List of French monarchs`, `Kingdom of France`, `Dual monarchy of England and France`, `French Renaissance literature`
+- `fr-229` **royal officeholders in France** — search suggests `President of France`, `Ministry for Europe and Foreign Affairs (France)`, `List of prime ministers of France`, `Francis I of France`, `List of presidents of France`
+- `fr-230` **venality of office** — search suggests `Venality`, `French Revolution`, `Francis II of France`, `Economic history of France`, `Abolition of feudalism in France`
+- `fr-235` **Renaissance printing in France** — search suggests `French Renaissance`, `French Renaissance literature`, `Northern Renaissance`, `Humanism in France`, `Renaissance`
+- `fr-245` **Parisian chanson** — search suggests `Chanson`, `Chanson réaliste`, `Pierre Cadéac`, `French Renaissance`, `Michèle (song)`
+- `fr-247` **French as a language of law** — search suggests `Law of France`, `Languages of France`, `French language`, `Law French`, `French language in Canada`
+- `fr-248` **standardisation of French** — search suggests `France`, `France–United Kingdom relations`, `Bourbon Restoration in France`, `History of French`, `Languages of France`
+- `fr-249` **court of Francis I** — search suggests `Francis I of France`, `Francis II of France`, `Claude of France`, `Triboulet`, `Francis III of Brittany`
+- `fr-250` **royal patronage of the French Renaissance** — search suggests `French Renaissance`, `Charles VIII of France`, `Francis I of France`, `Renaissance art`, `Northern Renaissance`
+- `fr-251` **French Reformation** — search suggests `Reformation`, `Kingdom of France`, `French Wars of Religion`, `Reformation Wall`, `Renée of France`
+- `fr-252` **Circle of Meaux** — search suggests `Guillaume Briçonnet (bishop of Meaux)`, `Marie Antoinette`, `Jean-Claude Brialy`, `William Farel`, `Francis II of France`
+- `fr-257` **Huguenot communities** — search suggests `Huguenots`, `Huguenot cross`, `List of people with Huguenot ancestry`, `Huguenot (disambiguation)`, `Huguenot Church`
+- `fr-258` **first national synod of the French Reformed churches** — search suggests `Reformed Church of France`, `Communion of Reformed Evangelical Churches`, `United Reformed Churches in North America`, `Reformed Church in America`, `Canadian and American Reformed Churches`
+- `fr-259` **Huguenot nobility** — search suggests `Huguenots`, `French Wars of Religion`, `List of people with Huguenot ancestry`, `Protestantism in France`, `Louis XIII`
+- `fr-260` **persecution of Protestants under Henry II** — search suggests `Henry II of France`, `Francis II of France`, `Persecution of Huguenots under Louis XV`, `French Confession of Faith`, `Reformation`
+- `fr-262` **Protestant printing in French** — search suggests `Henry IV of France`, `French Renaissance`, `French Wars of Religion`, `Huguenots`, `1559–1562 French political crisis`
+- `fr-263` **Catholic reform in France** — search suggests `Catholic Church in France`, `Reformed Church of France`, `Religion in France`, `Catholic League (French)`, `Secularism in France`
+- `fr-265` **royal Gallicanism** — search suggests `Gallicanism`, `Kingdom of France`, `Louis XIV`, `France in the early modern period`, `Declaration of the Clergy of France`
+- `fr-266` **reception of the Council of Trent in France** — search suggests `Council of Trent`, `Louis XIV`, `Charles IX's grand tour of France`, `1559–1562 French political crisis`, `Counter-Reformation`
+- `fr-267` **Jesuits in France** — search suggests `Jesuits`, `The Jesuits in North America in the Seventeenth Century`, `New France`, `Suppression of the Society of Jesus`, `The Jesuit Relations`
+- `fr-268` **Huguenot crescent** — search suggests `Henry II of France`, `List of place names of French origin in the United States`, `New France`, `1638 in France`, `Louis XIV`
+- `fr-270` **Catholic majority in France** — search suggests `Catholic Church in France`, `Religion in France`, `Monarchism in France`, `Protestantism in France`, `Secularism in France`
+- `fr-276` **noble factions in the French Wars of Religion** — search suggests `French Wars of Religion`, `Charles IX of France`, `First French War of Religion in the provinces`, `European wars of religion`, `1559–1562 French political crisis`
+- `fr-278` **Bourbon claim to the French throne** — search suggests `Louis Alphonse de Bourbon`, `Bourbon claim to the Spanish throne`, `Balthazar Napoléon IV de Bourbon`, `Charles X of France`, `Infante Jaime, Duke of Segovia`
+- `fr-282` **provincial Saint Bartholomew’s Day massacres** — search suggests `St. Bartholomew's Day massacre`, `St. Bartholomew's Day massacre in the provinces`, `France`, `Massacre of Vassy`, `List of Indian massacres in North America`
+- `fr-283` **fourth French War of Religion** — search suggests `French Wars of Religion`, `French Fourth Republic`, `First French War of Religion in the provinces`, `First French War of Religion (1562–1563)`, `France`
+- `fr-284` **United Provinces of the Midi** — search suggests `France`, `List of confederations`, `List of Catholic dioceses in France`, `Armorial of France`, `Languedoc-Roussillon`
+- `fr-294` **conversion of Henry IV** — search suggests `Henry IV of France`, `Succession of Henry IV of France`, `Paris is well worth a mass`, `Henriade`, `French Wars of Religion`
+- `fr-296` **Huguenot places of safety** — search suggests `List of people with Huguenot ancestry`, `France`, `Massacre at Matanzas Inlet`, `Henry IV of France`, `Spanish assault on French Florida`
+- `fr-297` **reconstruction under Henry IV** — search suggests `Henry V of England`, `Jardin du Luxembourg`, `Henry IV, Holy Roman Emperor`, `Charles de Gontaut, 1st Duke of Biron`, `Wars of the Roses`
+- `fr-300` **cost of the French Wars of Religion** — search suggests `Kingdom of France`, `Francis II of France`, `France`, `House of Bourbon`, `War of the Three Henrys`
 - `gjp-927` **Akiyoshidai**
 - `gjp-928` **Akiyoshidō Cave**
 - `gr-005` **Early Minoan Crete** — search suggests `Minoan civilization`, `Crete`, `Minoan pottery`, `History of Crete`, `Minoan palaces`
