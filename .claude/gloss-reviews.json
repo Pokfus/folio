@@ -30431,10 +30431,10 @@
     ]
   },
   "Silk": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c8c2df4e03d3d135deda",
-    "cardDigest": "f73891ee8abfa2dc5216",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "7d8734876b37b9ba7dba",
+    "cardDigest": "520b4ea3ddfc48f2ad33",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -30443,24 +30443,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "improved",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Reviewed the unflagged entry against Gong’s soil samples, Britannica and wh-254. Avoided inferring domestication or a preserved textile. Checked the 1882 plate and added its Commons source. Two Nature links returned 503.",
+    "notes": "Read Britannica, Gong’s sampling and negative result for M466, Zheng’s ash analysis and Zhou’s dating results. Jiahu c. 6500 BCE dates the burial context. Two positive soil samples establish neither cloth nor domestication. Zhang and Yang §4.2 reports woven Qingtai fragments c. 3500–3100 BCE. Only one of the three Sapalli Tepe cocoons was directly dated to 1940–1765 cal BCE. Checked the full 1882 Women’s Silk Culture Association plate and US public domain record, the Silk destination, tags, links and both wh-254 citation paths. Rechecked the table against Hosie’s original account and revised the three explanations using the flight and genome studies.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c8c2df4e03d3d135deda",
+        "cardDigest": "f73891ee8abfa2dc5216",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "improved",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Reviewed the unflagged entry against Gong’s soil samples, Britannica and wh-254. Avoided inferring domestication or a preserved textile. Checked the 1882 plate and added its Commons source. Two Nature links returned 503.",
+        "issues": []
+      }
+    ]
   },
   "Silver": {
     "reviewedOn": "2026-12-26",
@@ -30488,10 +30508,10 @@
     "issues": []
   },
   "Silver_coffin_of_Psusennes_I": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c01ee6c32094fc3665ac",
-    "cardDigest": "7739e3f16de5e913659e",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "fc188a938b3811196cf4",
+    "cardDigest": "d93538c9c87c34d3b441",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -30500,30 +30520,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Montet’s description of the prayer and underside with the opening date in Nile and eg-449. The mask and the silver case are separate objects. The image shows the latter.",
+    "notes": "Read Montet in French pp. 119–23, 142–44, Bryan’s catalogue, Mushett Cole pp. 67–68 and Nile. Kept the standard reign c. 1039–991 BCE and alternative death c. 988 BCE in year 49. Montet dates chamber entry to 15 February and separation of the base to 23 February 1940. Nile gives 1 March for the opening, a distinction the first-hand account does not make. Confirmed the band, cobra and Nut’s position outside the base. Distinguished the mask inside from the silver lid in Aidan McRae Thomson’s CC BY-SA 2.0 photograph. Checked eg-449, both row checks, aliases, related links and lack of an exact article.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c01ee6c32094fc3665ac",
+        "cardDigest": "7739e3f16de5e913659e",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Montet’s description of the prayer and underside with the opening date in Nile and eg-449. The mask and the silver case are separate objects. The image shows the latter.",
+        "issues": []
+      }
+    ]
   },
   "Sinan_(compass)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "367c961ce2158348b2ad",
+    "reviewedOn": "2027-01-02",
+    "digest": "7fa7663e843e4adec461",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -30532,25 +30572,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "improved",
+    "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Wang’s wording against Kingdon’s interview and the Smith reconstruction. Added two precise aliases instead of claiming the personal name Sinan. The model is modern. The history of the compass is broader.",
+    "notes": "Read Wang Chong’s actual wording 司南之杓，投之於地，其柢指南 in Lunheng 52, Kingdon’s interview, Silverman’s reconstruction discussion and Britannica on magnetic alignment. Date the written description to the first century CE. The Smith catalogue title alone cannot date a working ladle to 220 BCE. Silverman’s 1999 steel experiment and the illustrated reconstruction are distinct. Inspected the rounded bowl, plate, crop by Hohum and Typo’s CC BY-SA 3.0 record. Checked both aliases and related links. Broader compass topics and namesakes are unsuitable. No paired card or Atlas site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "367c961ce2158348b2ad",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Wang’s wording against Kingdon’s interview and the Smith reconstruction. Added two precise aliases instead of claiming the personal name Sinan. The model is modern. The history of the compass is broader.",
+        "issues": []
+      }
+    ]
   },
   "Sirius": {
     "reviewedOn": "2026-12-26",

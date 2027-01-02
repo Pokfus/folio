@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2546 · ongoing.** 20,265 terms, 726 complete, 325 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2547 · ongoing.** 20,265 terms, 729 complete, 322 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
@@ -209,7 +209,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Silk, Silver coffin of Psusennes I and Sinan (compass). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-015 at Sirius, Sistrum and Sitar. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1857,3 +1857,9 @@ The 20,265 terms in 532 batches include 723 complete, 328 in research, 194 block
 The Sibylline Books were distinct from the later Sibylline Oracles. The heading records the traditional consultation of 496 BCE. The fire fell on 6 July 83 BCE by Roman reckoning. The card gives the transfer date of 12 BCE according to Suetonius and leaves earlier proposals open. The illustration shows a legend. Checked 13 open references in the glossary, four card rows under both citation systems, five questions, the Rome locator, images, links and both readers.
 
 The 20,265 terms in 532 batches include 726 complete, 325 in research, 194 blocked and 19,020 screened only. Objects have 612 complete, 205 in research and 249 screened only. The 452 outstanding reassessments include 127 blocked. In object-014, 36 are complete, 3 in research and 2 screened only. Resume object-014 at Silk, Silver coffin of Psusennes I and Sinan (compass).
+
+**2 January 2027 · 1.2547 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Silk, Silver coffin of Psusennes I and Sinan.** All 39 previously reviewed entries in object-014 have regained approval. Its two screened entries retain their assignments. At Jiahu two of three graves yielded traces of fibroin. The approximate date belongs to the context. Woven fragments survive at Qingtai and one of three Sapalli Tepe cocoons was dated directly. At Tanis the king’s burial around 991 or 988 BCE is distinct from entry into the chamber on 15 February 1940, separation of the coffin base on 23 February and the opening reported for 1 March. The sinan date belongs to Wang Chong’s account. The modern photograph cannot document an ancient specimen.
+
+The three reviews use twelve open works across the three entries. All eight date and detail rows on wh-254 and eg-449 have explicit and inferred support. Checked the two readers, citations, images, licences, related terms and links. Kept both non-matches in the Wikipedia register and added no Atlas windows.
+
+The 20,265 terms in 532 batches include 729 complete, 322 in research, 194 blocked and 19,020 screened only. Objects have 615 complete, 202 in research and 249 screened only. The 449 outstanding reassessments include 127 blocked. In object-015, 9 are complete, 30 in research and 1 screened only. Resume object-015 at Sirius, Sistrum and Sitar.

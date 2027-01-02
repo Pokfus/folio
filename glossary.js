@@ -21136,7 +21136,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Western_Zhou": "c. 1046 – 771 BCE",
 "Mandate_of_Heaven": "from c. 1046 BCE",
 "Chinese_characters": "from c. 1250 BCE",
-"Silk": "earliest evidence c. 6500 BCE",
+"Silk": "Possible evidence c. 6500 BCE",
 "Jade": "worked from c. 7200 BCE",
 "Yamnaya_culture": "c. 3300 – 2500 BCE",
 "Horse_domestication": "c. 3500 – 2200 BCE",
@@ -28322,7 +28322,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pinedjem_I": "11th century BCE",
 "Psusennes_I": "c. 1039–991 BCE",
 "Royal_tombs_of_Tanis": "21st and 22nd Dynasties",
-"Silver_coffin_of_Psusennes_I": "c. 991 BCE",
+"Silver_coffin_of_Psusennes_I": "Burial c. 991 or 988 BCE",
 "Sons_of_Horus": "Old Kingdom to Roman Period",
 "Cartonnage": "First Intermediate Period to Roman Period",
 "Nubia": "c. 3800 BCE onwards",
@@ -30172,7 +30172,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shendyt": "By the 4th Dynasty, c. 2500 BCE",
 "Shu_brocade": "By the 2nd century BCE",
 "Shuriken": "On stage by 1778",
-"Sibylline_Books": "Consulted by 496 BCE in Roman tradition"
+"Sibylline_Books": "Consulted by 496 BCE in Roman tradition",
+"Sinan_(compass)": "Described in the 1st century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

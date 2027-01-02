@@ -2429,7 +2429,7 @@
     "wh-219": ["State_of_Palestine"], "wh-222": ["God"], "wh-223": ["Battle_of_Midway", "Starets", "State_of_Palestine"], "wh-224": ["State_of_Palestine"],
     "wh-226": ["Great_power"], "wh-227": ["The_Valley,_Anguilla"], "wh-231": ["Chōnin", "Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"],
     "wh-240": ["Suda", "Spoke"], "wh-242": ["Ear", "Karma"], "wh-247": ["Sangmin"], "wh-250": ["Shu_(Egyptian_god)"], "wh-251": ["Buffer_solution"],
-    "wh-253": ["Sense"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
+    "wh-253": ["Sense"], "wh-254": ["Thought"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
     "wh-265": ["Bronze_tripod_cauldron"], "wh-266": ["Starets", "Great_power"], "wh-267": ["Spoke", "Great_power"], "wh-268": ["Great_power"],
     "wh-270": ["United_States_House_of_Representatives", "Spoke"], "wh-271": ["State_of_Palestine"], "wh-279": ["Great_power"],
     "wh-282": ["Scale_(zoology)"], "wh-284": ["Starets"], "wh-285": ["Chōnin", "Spoke"], "wh-286": ["Ops"], "wh-288": ["Taste"],
@@ -3539,6 +3539,9 @@
     "cnh-070": ["Mold"], // Clay moulds for casting bronze.
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
+    Silk: ["Japanese_silk"], // Raw silk here describes the fibre in general.
+    "eg-449": ["Nile"], // Title of the magazine reporting the opening.
+    "Sinan_(compass)": ["Leaf"], // “Leaves” is a verb.
     "Sterol": ["Alcohol_(drug)"],
     "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
     Thirteen_Altars: ["Greek_altar"], // Sanctuary at Lavinium in Latium.
