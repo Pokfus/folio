@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12782 | the title is the article |
-| `redirect-variant` | 686 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12835 | the title is the article |
+| `redirect-variant` | 688 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1227 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1233 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 355 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 364 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 2107 | nothing matched; no link |
+| `none` | 2137 | nothing matched; no link |
 
-**14838 of 17441 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14899 of 17541 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1227)
+## Redirected to a differently named article — check each (1233)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -289,6 +289,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-157` **economic profit** → [Profit (economics)](https://en.wikipedia.org/wiki/Profit_(economics)) (from `Economic profit`)
 - `ec-159` **shutdown point** → [Shutdown (economics)](https://en.wikipedia.org/wiki/Shutdown_(economics)) (from `Shutdown point`)
 - `ec-171` **monopoly pricing** → [Monopoly price](https://en.wikipedia.org/wiki/Monopoly_price) (from `Monopoly pricing`)
+- `ec-207` **asymmetric information** → [Information asymmetry](https://en.wikipedia.org/wiki/Information_asymmetry) (from `Asymmetric information`)
+- `ec-224` **real GDP** → [Real gross domestic product](https://en.wikipedia.org/wiki/Real_gross_domestic_product) (from `Real GDP`)
+- `ec-237` **index numbers** → [Index (economics)](https://en.wikipedia.org/wiki/Index_(economics)) (from `Index numbers`)
+- `ec-247` **net exports** → [Balance of trade](https://en.wikipedia.org/wiki/Balance_of_trade) (from `Net exports`)
+- `ec-253` **household consumption** → [Consumption (economics)](https://en.wikipedia.org/wiki/Consumption_(economics)) (from `Household consumption`)
+- `ec-287` **German hyperinflation** → [Hyperinflation in the Weimar Republic](https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic) (from `German hyperinflation`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
@@ -1564,7 +1570,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (355)
+## Section redirects — no dedicated page (364)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1703,6 +1709,15 @@ Wikipedia treats these as part of another article. No link.
 - `ec-158` **normal profit** — `Normal profit` only redirects into `Profit (economics)#Normal profit`
 - `ec-193` **negative externality** — `Negative externality` only redirects into `Externality#Negative`
 - `ec-194` **positive externality** — `Positive externality` only redirects into `Externality#Positive`
+- `ec-213` **agency relationship** — `Agency relationship` only redirects into `Law of agency#Agency relationships`
+- `ec-225` **GDP per capita** — `GDP per capita` only redirects into `Gross domestic product#GDP per capita`
+- `ec-241` **unemployment rate** — `Unemployment rate` only redirects into `Unemployment#Measurement`
+- `ec-258` **types of unemployment** — `Types of unemployment` only redirects into `Unemployment#Definitions, types, and theories`
+- `ec-261` **cyclical unemployment** — `Cyclical unemployment` only redirects into `Unemployment#Cyclical unemployment`
+- `ec-266` **labour force participation rate** — `Labour force participation rate` only redirects into `Unemployment#Labor force participation rate`
+- `ec-277` **inflation expectations** — `Inflation expectations` only redirects into `Inflation#Inflation expectations`
+- `ec-282` **costs of inflation** — `Costs of inflation` only redirects into `Inflation#Negative`
+- `ec-290` **deflationary spiral** — `Deflationary spiral` only redirects into `Deflation#Deflationary spiral`
 - `eg-018` **Faiyum A culture** — `Faiyum A culture` only redirects into `Prehistoric Egypt#Faiyum A culture`
 - `eg-096` **Heb-sed court** — `Heb-sed court` only redirects into `Pyramid of Djoser#Heb-sed court`
 - `eg-100` **Meidum Pyramid** — `Meidum Pyramid` only redirects into `Meidum#Pyramid`
@@ -1924,7 +1939,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2107)
+## No article found (2137)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2443,6 +2458,36 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-181` **cartel instability** — search suggests `OPEC`, `Limitation of the Vend`, `Neoliberalism`, `Economic bubble`, `Robert Pindyck`
 - `ec-190` **dynamic competition** — search suggests `The Economics of Imperfect Competition`, `Competition (economics)`, `Economic equilibrium`, `Competition`, `Competition law theory`
 - `ec-199` **Coasean bargaining**
+- `ec-201` **non-rivalry and non-excludability** — search suggests `Rivalry (economics)`, `Excludability`, `Goods`, `Property rights (economics)`, `Public good`
+- `ec-206` **commons governance** — search suggests `Governance`, `Commons`, `Regulatory economics`, `Law and economics`, `Corporate governance`
+- `ec-216` **merit and demerit goods** — search suggests `Merit good`, `Demerit good`, `Merit (Buddhism)`, `State-owned enterprise`, `Reserve Bank of India`
+- `ec-220` **comparative institutional analysis** — search suggests `Centre for the Comparative Analysis of Law and Economics, Economics of Law, Economics of Institutions`, `New institutional economics`, `Varieties of Capitalism`, `Why Nations Fail`, `New institutionalism`
+- `ec-223` **three approaches to GDP** — search suggests `Gross domestic product`, `Measures of national income and output`, `Economy of the United States`, `Capability approach`, `Economy of China`
+- `ec-227` **unpaid household services** — search suggests `Unpaid work`, `Feminist economics`, `Homemaking`, `Gross domestic product`, `Reproduction (economics)`
+- `ec-228` **economic welfare**
+- `ec-229` **social indicators**
+- `ec-234` **informal employment rate** — search suggests `Employment rate`, `Informal economy`, `Workforce`, `The General Theory of Employment, Interest and Money`, `Harris–Todaro model`
+- `ec-236` **statistical revisions** — search suggests `Mathematical economics`, `Keynesian economics`, `Bureau of Labor Statistics`, `Statistical hypothesis test`, `Econometrics`
+- `ec-239` **expenditure weights** — search suggests `Consumer price index`, `Price index`, `Consumer price index in the United States`, `Household economics`, `Törnqvist index`
+- `ec-245` **international price comparisons**
+- `ec-249` **long-run aggregate supply**
+- `ec-250` **macroeconomic equilibrium** — search suggests `Dynamic stochastic general equilibrium`, `Disequilibrium macroeconomics`, `Macroeconomics`, `New classical macroeconomics`, `Economic equilibrium`
+- `ec-251` **expenditure multiplier** — search suggests `Multiplier (economics)`, `Keynesian economics`, `Balanced budget`, `Complex multiplier`, `Automatic stabilizer`
+- `ec-254` **business investment** — search suggests `Business economics`, `Outline of business`, `Index of economics articles`, `Saving`, `Business`
+- `ec-263` **unemployment hysteresis** — search suggests `Hysteresis (economics)`, `Hysteresis`, `Unemployment`, `Structural unemployment`, `NAIBER`
+- `ec-268` **costs of unemployment** — search suggests `Labour economics`, `Economics`, `Arthur Cecil Pigou`, `Unemployment`, `Hysteresis (economics)`
+- `ec-270` **employment lag** — search suggests `Goodwin model (economics)`, `Keynesian economics`, `Employment`, `Joseph Kitchin`, `Hysteresis (economics)`
+- `ec-272` **inflation rate**
+- `ec-279` **Phillips curve shifts** — search suggests `Phillips curve`, `Beveridge curve`, `History of macroeconomic thought`, `IS–LM model`, `AD–AS model`
+- `ec-280` **expectations-augmented Phillips curve** — search suggests `Phillips curve`, `AD–AS model`, `Macroeconomics`, `IS–LM model`, `Lucas aggregate supply function`
+- `ec-283` **shoe-leather and menu costs** — search suggests `Shoe leather cost`, `Menu cost`, `Inflation`, `Operations management`, `Consumer behaviour`
+- `ec-284` **redistribution through inflation** — search suggests `Inflation`, `Saltwater and freshwater economics`, `War finance`, `Modern Monetary Theory`, `Binary economics`
+- `ec-291` **sacrifice ratio** — search suggests `Production (economics)`, `Theories of taxation`, `Production-possibility frontier`, `Indifference curve`, `Henry Sidgwick`
+- `ec-292` **Great Inflation** — search suggests `Inflation`, `Real and nominal value`, `Inflationism`, `Deflation`, `Demand-pull inflation`
+- `ec-294` **post-pandemic inflation surge** — search suggests `2021–2023 inflation surge`, `Inflation`, `Deflation`, `Hyperinflation in the Weimar Republic`, `Cost-of-living crisis`
+- `ec-295` **supply and demand shocks** — search suggests `Demand shock`, `Supply shock`, `Supply and demand`, `Shock (economics)`, `AD–AS model`
+- `ec-297` **business cycle turning points** — search suggests `Business cycle`, `Keynesian economics`, `Inventory turnover`, `Monetary-disequilibrium theory`, `History of macroeconomic thought`
+- `ec-299` **technical recession**
 - `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`

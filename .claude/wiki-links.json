@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T12:03Z",
+ "generated": "2027-01-02T12:44Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12782,
-  "redirect-broader": 1227,
-  "redirect-variant": 686,
-  "section-redirect": 355,
-  "none": 2107,
+  "ok": 12835,
+  "redirect-broader": 1233,
+  "redirect-variant": 688,
+  "section-redirect": 364,
+  "none": 2137,
   "disambig-resolved": 122,
   "disambiguation": 122,
   "list-page": 12,
@@ -138785,6 +138785,906 @@
    "title": "Laozi",
    "url": "https://en.wikipedia.org/wiki/Laozi",
    "via": "glossary",
+   "status": "ok"
+  },
+  "ec-201": {
+   "answer": "non-rivalry and non-excludability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Rivalry (economics)",
+    "Excludability",
+    "Goods",
+    "Property rights (economics)",
+    "Public good"
+   ]
+  },
+  "ec-202": {
+   "answer": "free-rider problem",
+   "title": "Free-rider problem",
+   "url": "https://en.wikipedia.org/wiki/Free-rider_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-203": {
+   "answer": "club goods",
+   "title": "Club good",
+   "url": "https://en.wikipedia.org/wiki/Club_good",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Club goods"
+  },
+  "ec-204": {
+   "answer": "common-pool resources",
+   "title": "Common-pool resource",
+   "url": "https://en.wikipedia.org/wiki/Common-pool_resource",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Common-pool resources"
+  },
+  "ec-205": {
+   "answer": "tragedy of the commons",
+   "title": "Tragedy of the commons",
+   "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-206": {
+   "answer": "commons governance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Governance",
+    "Commons",
+    "Regulatory economics",
+    "Law and economics",
+    "Corporate governance"
+   ]
+  },
+  "ec-207": {
+   "answer": "asymmetric information",
+   "title": "Information asymmetry",
+   "url": "https://en.wikipedia.org/wiki/Information_asymmetry",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Asymmetric information"
+  },
+  "ec-208": {
+   "answer": "adverse selection",
+   "title": "Adverse selection",
+   "url": "https://en.wikipedia.org/wiki/Adverse_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-209": {
+   "answer": "market for lemons",
+   "title": "The Market for Lemons",
+   "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-210": {
+   "answer": "moral hazard",
+   "title": "Moral hazard",
+   "url": "https://en.wikipedia.org/wiki/Moral_hazard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-211": {
+   "answer": "signalling",
+   "title": "Signalling (economics)",
+   "url": "https://en.wikipedia.org/wiki/Signalling_(economics)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-212": {
+   "answer": "screening",
+   "title": "Screening (economics)",
+   "url": "https://en.wikipedia.org/wiki/Screening_(economics)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-213": {
+   "answer": "agency relationship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Agency relationship",
+   "target": "Law of agency#Agency relationships"
+  },
+  "ec-214": {
+   "answer": "incomplete markets",
+   "title": "Incomplete markets",
+   "url": "https://en.wikipedia.org/wiki/Incomplete_markets",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-215": {
+   "answer": "missing markets",
+   "title": "Missing market",
+   "url": "https://en.wikipedia.org/wiki/Missing_market",
+   "via": "variant",
+   "status": "ok"
+  },
+  "ec-216": {
+   "answer": "merit and demerit goods",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Merit good",
+    "Demerit good",
+    "Merit (Buddhism)",
+    "State-owned enterprise",
+    "Reserve Bank of India"
+   ]
+  },
+  "ec-217": {
+   "answer": "government failure",
+   "title": "Government failure",
+   "url": "https://en.wikipedia.org/wiki/Government_failure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-218": {
+   "answer": "regulatory capture",
+   "title": "Regulatory capture",
+   "url": "https://en.wikipedia.org/wiki/Regulatory_capture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-219": {
+   "answer": "unintended consequences",
+   "title": "Unintended consequences",
+   "url": "https://en.wikipedia.org/wiki/Unintended_consequences",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-220": {
+   "answer": "comparative institutional analysis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Centre for the Comparative Analysis of Law and Economics, Economics of Law, Economics of Institutions",
+    "New institutional economics",
+    "Varieties of Capitalism",
+    "Why Nations Fail",
+    "New institutionalism"
+   ]
+  },
+  "ec-221": {
+   "answer": "gross domestic product",
+   "title": "Gross domestic product",
+   "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-222": {
+   "answer": "value added",
+   "title": "Value added",
+   "url": "https://en.wikipedia.org/wiki/Value_added",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-223": {
+   "answer": "three approaches to GDP",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gross domestic product",
+    "Measures of national income and output",
+    "Economy of the United States",
+    "Capability approach",
+    "Economy of China"
+   ]
+  },
+  "ec-224": {
+   "answer": "real GDP",
+   "title": "Real gross domestic product",
+   "url": "https://en.wikipedia.org/wiki/Real_gross_domestic_product",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Real GDP"
+  },
+  "ec-225": {
+   "answer": "GDP per capita",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "GDP per capita",
+   "target": "Gross domestic product#GDP per capita"
+  },
+  "ec-226": {
+   "answer": "purchasing power parity",
+   "title": "Purchasing power parity",
+   "url": "https://en.wikipedia.org/wiki/Purchasing_power_parity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-227": {
+   "answer": "unpaid household services",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Unpaid work",
+    "Feminist economics",
+    "Homemaking",
+    "Gross domestic product",
+    "Reproduction (economics)"
+   ]
+  },
+  "ec-228": {
+   "answer": "economic welfare",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-229": {
+   "answer": "social indicators",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-230": {
+   "answer": "Human Development Index",
+   "title": "Human Development Index",
+   "url": "https://en.wikipedia.org/wiki/Human_Development_Index",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-231": {
+   "answer": "green accounting",
+   "title": "Green accounting",
+   "url": "https://en.wikipedia.org/wiki/Green_accounting",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ec-232": {
+   "answer": "national accounts",
+   "title": "National accounts",
+   "url": "https://en.wikipedia.org/wiki/National_accounts",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-233": {
+   "answer": "informal economy",
+   "title": "Informal economy",
+   "url": "https://en.wikipedia.org/wiki/Informal_economy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-234": {
+   "answer": "informal employment rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Employment rate",
+    "Informal economy",
+    "Workforce",
+    "The General Theory of Employment, Interest and Money",
+    "Harris–Todaro model"
+   ]
+  },
+  "ec-235": {
+   "answer": "gross national income",
+   "title": "Gross national income",
+   "url": "https://en.wikipedia.org/wiki/Gross_national_income",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-236": {
+   "answer": "statistical revisions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mathematical economics",
+    "Keynesian economics",
+    "Bureau of Labor Statistics",
+    "Statistical hypothesis test",
+    "Econometrics"
+   ]
+  },
+  "ec-237": {
+   "answer": "index numbers",
+   "title": "Index (economics)",
+   "url": "https://en.wikipedia.org/wiki/Index_(economics)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Index numbers"
+  },
+  "ec-238": {
+   "answer": "consumer price index",
+   "title": "Consumer price index",
+   "url": "https://en.wikipedia.org/wiki/Consumer_price_index",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-239": {
+   "answer": "expenditure weights",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Consumer price index",
+    "Price index",
+    "Consumer price index in the United States",
+    "Household economics",
+    "Törnqvist index"
+   ]
+  },
+  "ec-240": {
+   "answer": "substitution bias",
+   "title": "Substitution bias",
+   "url": "https://en.wikipedia.org/wiki/Substitution_bias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-241": {
+   "answer": "unemployment rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Unemployment rate",
+   "target": "Unemployment#Measurement"
+  },
+  "ec-242": {
+   "answer": "labour force survey",
+   "title": "Labour Force Survey",
+   "url": "https://en.wikipedia.org/wiki/Labour_Force_Survey",
+   "via": "search",
+   "status": "ok"
+  },
+  "ec-243": {
+   "answer": "net worth",
+   "title": "Net worth",
+   "url": "https://en.wikipedia.org/wiki/Net_worth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-244": {
+   "answer": "chain linking",
+   "title": "Chain linking",
+   "url": "https://en.wikipedia.org/wiki/Chain_linking",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-245": {
+   "answer": "international price comparisons",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-246": {
+   "answer": "aggregate demand",
+   "title": "Aggregate demand",
+   "url": "https://en.wikipedia.org/wiki/Aggregate_demand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-247": {
+   "answer": "net exports",
+   "title": "Balance of trade",
+   "url": "https://en.wikipedia.org/wiki/Balance_of_trade",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Net exports"
+  },
+  "ec-248": {
+   "answer": "aggregate supply",
+   "title": "Aggregate supply",
+   "url": "https://en.wikipedia.org/wiki/Aggregate_supply",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-249": {
+   "answer": "long-run aggregate supply",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-250": {
+   "answer": "macroeconomic equilibrium",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dynamic stochastic general equilibrium",
+    "Disequilibrium macroeconomics",
+    "Macroeconomics",
+    "New classical macroeconomics",
+    "Economic equilibrium"
+   ]
+  },
+  "ec-251": {
+   "answer": "expenditure multiplier",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Multiplier (economics)",
+    "Keynesian economics",
+    "Balanced budget",
+    "Complex multiplier",
+    "Automatic stabilizer"
+   ]
+  },
+  "ec-252": {
+   "answer": "accelerator effect",
+   "title": "Accelerator effect",
+   "url": "https://en.wikipedia.org/wiki/Accelerator_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-253": {
+   "answer": "household consumption",
+   "title": "Consumption (economics)",
+   "url": "https://en.wikipedia.org/wiki/Consumption_(economics)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Household consumption"
+  },
+  "ec-254": {
+   "answer": "business investment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Business economics",
+    "Outline of business",
+    "Index of economics articles",
+    "Saving",
+    "Business"
+   ]
+  },
+  "ec-255": {
+   "answer": "animal spirits",
+   "title": "Animal spirits (Keynes)",
+   "url": "https://en.wikipedia.org/wiki/Animal_spirits_(Keynes)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-256": {
+   "answer": "paradox of thrift",
+   "title": "Paradox of thrift",
+   "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-257": {
+   "answer": "unemployment",
+   "title": "Unemployment",
+   "url": "https://en.wikipedia.org/wiki/Unemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-258": {
+   "answer": "types of unemployment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Types of unemployment",
+   "target": "Unemployment#Definitions, types, and theories"
+  },
+  "ec-259": {
+   "answer": "frictional unemployment",
+   "title": "Frictional unemployment",
+   "url": "https://en.wikipedia.org/wiki/Frictional_unemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-260": {
+   "answer": "structural unemployment",
+   "title": "Structural unemployment",
+   "url": "https://en.wikipedia.org/wiki/Structural_unemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-261": {
+   "answer": "cyclical unemployment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cyclical unemployment",
+   "target": "Unemployment#Cyclical unemployment"
+  },
+  "ec-262": {
+   "answer": "natural rate of unemployment",
+   "title": "Natural rate of unemployment",
+   "url": "https://en.wikipedia.org/wiki/Natural_rate_of_unemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-263": {
+   "answer": "unemployment hysteresis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hysteresis (economics)",
+    "Hysteresis",
+    "Unemployment",
+    "Structural unemployment",
+    "NAIBER"
+   ]
+  },
+  "ec-264": {
+   "answer": "Okun's law",
+   "title": "Okun's law",
+   "url": "https://en.wikipedia.org/wiki/Okun's_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-265": {
+   "answer": "full employment",
+   "title": "Full employment",
+   "url": "https://en.wikipedia.org/wiki/Full_employment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-266": {
+   "answer": "labour force participation rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Labour force participation rate",
+   "target": "Unemployment#Labor force participation rate"
+  },
+  "ec-267": {
+   "answer": "underemployment",
+   "title": "Underemployment",
+   "url": "https://en.wikipedia.org/wiki/Underemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-268": {
+   "answer": "costs of unemployment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Labour economics",
+    "Economics",
+    "Arthur Cecil Pigou",
+    "Unemployment",
+    "Hysteresis (economics)"
+   ]
+  },
+  "ec-269": {
+   "answer": "youth unemployment",
+   "title": "Youth unemployment",
+   "url": "https://en.wikipedia.org/wiki/Youth_unemployment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-270": {
+   "answer": "employment lag",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goodwin model (economics)",
+    "Keynesian economics",
+    "Employment",
+    "Joseph Kitchin",
+    "Hysteresis (economics)"
+   ]
+  },
+  "ec-271": {
+   "answer": "inflation",
+   "title": "Inflation",
+   "url": "https://en.wikipedia.org/wiki/Inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-272": {
+   "answer": "inflation rate",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-273": {
+   "answer": "demand-pull inflation",
+   "title": "Demand-pull inflation",
+   "url": "https://en.wikipedia.org/wiki/Demand-pull_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-274": {
+   "answer": "cost-push inflation",
+   "title": "Cost-push inflation",
+   "url": "https://en.wikipedia.org/wiki/Cost-push_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-275": {
+   "answer": "quantity theory of money",
+   "title": "Quantity theory of money",
+   "url": "https://en.wikipedia.org/wiki/Quantity_theory_of_money",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-276": {
+   "answer": "neutrality of money",
+   "title": "Neutrality of money",
+   "url": "https://en.wikipedia.org/wiki/Neutrality_of_money",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-277": {
+   "answer": "inflation expectations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Inflation expectations",
+   "target": "Inflation#Inflation expectations"
+  },
+  "ec-278": {
+   "answer": "Phillips curve",
+   "title": "Phillips curve",
+   "url": "https://en.wikipedia.org/wiki/Phillips_curve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-279": {
+   "answer": "Phillips curve shifts",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Phillips curve",
+    "Beveridge curve",
+    "History of macroeconomic thought",
+    "IS–LM model",
+    "AD–AS model"
+   ]
+  },
+  "ec-280": {
+   "answer": "expectations-augmented Phillips curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Phillips curve",
+    "AD–AS model",
+    "Macroeconomics",
+    "IS–LM model",
+    "Lucas aggregate supply function"
+   ]
+  },
+  "ec-281": {
+   "answer": "stagflation",
+   "title": "Stagflation",
+   "url": "https://en.wikipedia.org/wiki/Stagflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-282": {
+   "answer": "costs of inflation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Costs of inflation",
+   "target": "Inflation#Negative"
+  },
+  "ec-283": {
+   "answer": "shoe-leather and menu costs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shoe leather cost",
+    "Menu cost",
+    "Inflation",
+    "Operations management",
+    "Consumer behaviour"
+   ]
+  },
+  "ec-284": {
+   "answer": "redistribution through inflation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inflation",
+    "Saltwater and freshwater economics",
+    "War finance",
+    "Modern Monetary Theory",
+    "Binary economics"
+   ]
+  },
+  "ec-285": {
+   "answer": "indexation",
+   "title": "Indexation",
+   "url": "https://en.wikipedia.org/wiki/Indexation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-286": {
+   "answer": "hyperinflation",
+   "title": "Hyperinflation",
+   "url": "https://en.wikipedia.org/wiki/Hyperinflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-287": {
+   "answer": "German hyperinflation",
+   "title": "Hyperinflation in the Weimar Republic",
+   "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "German hyperinflation"
+  },
+  "ec-288": {
+   "answer": "deflation",
+   "title": "Deflation",
+   "url": "https://en.wikipedia.org/wiki/Deflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-289": {
+   "answer": "debt deflation",
+   "title": "Debt deflation",
+   "url": "https://en.wikipedia.org/wiki/Debt_deflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-290": {
+   "answer": "deflationary spiral",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Deflationary spiral",
+   "target": "Deflation#Deflationary spiral"
+  },
+  "ec-291": {
+   "answer": "sacrifice ratio",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Production (economics)",
+    "Theories of taxation",
+    "Production-possibility frontier",
+    "Indifference curve",
+    "Henry Sidgwick"
+   ]
+  },
+  "ec-292": {
+   "answer": "Great Inflation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inflation",
+    "Real and nominal value",
+    "Inflationism",
+    "Deflation",
+    "Demand-pull inflation"
+   ]
+  },
+  "ec-293": {
+   "answer": "Great Moderation",
+   "title": "Great Moderation",
+   "url": "https://en.wikipedia.org/wiki/Great_Moderation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-294": {
+   "answer": "post-pandemic inflation surge",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2021–2023 inflation surge",
+    "Inflation",
+    "Deflation",
+    "Hyperinflation in the Weimar Republic",
+    "Cost-of-living crisis"
+   ]
+  },
+  "ec-295": {
+   "answer": "supply and demand shocks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Demand shock",
+    "Supply shock",
+    "Supply and demand",
+    "Shock (economics)",
+    "AD–AS model"
+   ]
+  },
+  "ec-296": {
+   "answer": "business cycle",
+   "title": "Business cycle",
+   "url": "https://en.wikipedia.org/wiki/Business_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-297": {
+   "answer": "business cycle turning points",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Business cycle",
+    "Keynesian economics",
+    "Inventory turnover",
+    "Monetary-disequilibrium theory",
+    "History of macroeconomic thought"
+   ]
+  },
+  "ec-298": {
+   "answer": "recession",
+   "title": "Recession",
+   "url": "https://en.wikipedia.org/wiki/Recession",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-299": {
+   "answer": "technical recession",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-300": {
+   "answer": "economic depression",
+   "title": "Economic depression",
+   "url": "https://en.wikipedia.org/wiki/Economic_depression",
+   "via": "answer",
    "status": "ok"
   }
  }

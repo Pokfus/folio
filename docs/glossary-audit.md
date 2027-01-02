@@ -96,6 +96,12 @@ Six headings date a paper, a model or the introduction of a term. The other 94 c
 
 Card `ec-103` shares a demand and revenue diagram with its entry. Illustrations remain open for 101–102 and 104–200. Repeat searches returned unrelated results or hit Commons rate limits, and the textbook diagrams reviewed fell below the resolution threshold.
 
+Economics cards `ec-201`–`ec-300` each have one unambiguous glossary match. The batch adds 96 terms to the screening queue and updates the definition and sources for *Gross domestic product*. It reuses *Purchasing power parity*, *Stagflation* and *Hyperinflation in the Weimar Republic*. The abbreviation *CPI* already opens *Communist Party of India*, so the price index uses its full name.
+
+Ten headings date a publication, finding or historical episode. The others cover concepts without a single defining date. The German hyperinflation entry retains its wider historical context. The card dates the most acute phase from July 1922 to November 1923. The Great Moderation heading gives the period in the United States and the card asks when it ended. No new term needs an Atlas location. Thirty-eight entries lack a dedicated reference article.
+
+Cards `ec-277`, `ec-287` and `ec-294` share two charts and a banknote with their entries. Illustrations remain open for 201–276, 278–286, 288–293 and 295–300. Repeat searches encountered Commons limits and returned unrelated works or near-duplicate charts.
+
 Biology cards `bio-601`–`bio-700` each have one unambiguous glossary match. The batch adds 97 terms to the screening queue and revises *Pollen* and *Seed dormancy*. The review for *Bile* now covers `bio-678`. Its diagram of bile salts around a fat droplet complements the card’s photograph of bile.
 
 The heading for the Green Revolution dates the first major phase of adoption from 1966 to 1985. The card also dates earlier wheat crosses and trials. The other 99 headings describe organisms, structures, substances, processes and concepts without a single defining date. Sixteen entries lack a dedicated reference article. All 100 cards have illustrations and 99 share them with their glossary entries.
