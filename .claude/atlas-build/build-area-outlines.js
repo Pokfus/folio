@@ -14,11 +14,15 @@
 
    WHERE EACH OUTLINE COMES FROM, first match wins:
      · an island (and Natural Earth's island points): the ring of the Atlas's OWN coast (topology.bin, OpenStreetMap land polygons) that contains the
-       row's point, or the nearest within ISLAND_SNAP_KM — so the shading meets the coast the window draws;
+       row's point, or the nearest within ISLAND_SNAP_KM — so the shading meets the coast the window draws. An island several countries (or the United
+       Kingdom's nations) share is one ring for each in topology.bin: `wholeIsland` joins them along their borders (2027-01-02, on a report: Great Britain
+       was England alone, Ireland the Republic, New Guinea its eastern half, Borneo Kalimantan, Hispaniola the Dominican Republic, Cyprus the south). A point the coast has no islet for
+       (Tiber Island, Pharos) then finds a continent, which is refused below, where it used to shade all of Italy or Egypt;
      · a lake of the gazetteer (`geom` l<n>): its faces in water.bin (HydroLAKES); a lake of places.js: the water.bin lake face containing its point;
      · `reg:<NE id>` (islands groups, ranges, deserts, plains…): Natural Earth's region polygon of that id; `sea:<NE id>`: its marine polygon;
      · a places.js row: Natural Earth's region or marine polygon with the row's Wikidata id; else OpenStreetMap's polygon whose `wikidata` tag is the
        row's item, found through Nominatim (`--fetch` asks and caches the answers in area-outlines-osm.json; the build reads only the cache).
+     · OWN_LAND below (2027-01-02): two islands by their point, and the plains, uplands and basins build-plains.js derives (its PLAINS);
      · ECO below (2027-01-01): a desert no source above outlines, as the union of RESOLVE's ecoregions of that desert.
    A geography question's locator (`ask`) whose card names no area place is joined to the registry BY NAME (2027-01-01: World Geography's and Russia's
    deserts, plains, islands and lakes were dots, and Find it scored a desert within 150 km of its dot).
@@ -41,7 +45,7 @@ const argv = process.argv.slice(2), install = argv.includes("--install"), fetchO
 const AREA = new Set(["sea", "ocean", "strait", "gulf", "lake", "island", "island-group", "range", "region"]);
 const WATER = new Set(["sea", "ocean", "strait", "gulf", "lake"]);
 const ISLAND_SNAP_KM = 6;
-const BUDGET = 800000;
+const BUDGET = 900000;
 const ASK_KINDS = new Set(["lake", "island", "island-group", "region"]), ASK_KM = 500;   // the kinds an unplaced question is joined to by name, and how far the row's label point may lie from the card's (Cuba's is 402 km, a homonym's is not near)
 /* card → the RESOLVE 2017 ecoregions whose union is its outline. The Arabian Desert: the ecoregions RESOLVE itself names a desert on the peninsula — 809 Arabian desert, 810 Arabian sand desert, 811 Arabian-Persian Gulf
    coastal plain desert, 831 North Arabian desert, 840 South Arabian plains and plateau desert. The Red Sea coast, the western highlands and the fog coast are ecoregions of their own and stay out. */
@@ -59,9 +63,21 @@ const OWN_WATER = {
   "gw-801": ["ocean", "Q98"], "gw-803": ["ocean", "Q97"], "ww2-541": ["ocean", "Q97"], "gw-806": ["ocean", "Q1239"], "gw-810": ["ocean", "Q788"], "gw-821": ["ocean", "Q7354"],
   "gjp-810": ["sea", "Q41602"], "gru-815": ["sea", "Q41602"], "gjp-811": ["sea", "Q45341"], "gru-804": ["sea", "Q166"], "gw-816": ["sea", "Q166"], "gru-805": ["sea", "Q545"], "gw-828": ["sea", "Q545"], "gru-811": ["sea", "Q44133"],
   "gru-814": ["sea", "Q45823"], "gru-818": ["sea", "Q33629"], "gru-819": ["gulf", "Q14686"], "gru-831": ["sea", "Q7988"], "gru-832": ["sea", "Q159252"], "gru-835": ["strait", "Q110802"], "gru-839": ["gulf", "Q745945"],
+  "gin-805": ["sea", "Q38684"], "gin-806": ["sea", "Q58705"], "gin-835": ["sea", "Q47632"], "gin-820": ["gulf", "Q622811"], "gin-833": ["gulf", "Q654010"], "gin-834": ["gulf", "Q844917"],
+  "gin-816": ["lake", "Q325391"], "gin-817": ["lake", "Q2047322"], "gin-831": ["lake", "Q2995601"], "gin-832": ["lake", "Q2641899"], "gin-836": ["lake", "Q744741"], "gin-837": ["lake", "Q708366"], "gin-838": ["lake", "Q1141317"], "gin-839": ["lake", "Q5575508"],
   "gw-805": ["sea", "Q4918"], "gw-814": ["sea", "Q23406"], "gw-817": ["strait", "Q36124"], "gw-819": ["sea", "Q1247"], "gw-824": ["sea", "Q1693"], "gw-826": ["gulf", "Q34675"], "me-147": ["gulf", "Q34675"], "gw-831": ["strait", "Q48359"],
   "gw-825": ["strait", "Q35958"], "gw-844": ["gulf", "Q12630"], "gw-848": ["sea", "Q37660"],
 };   // a third item is the name OpenStreetMap knows it by
+/* card → its own land, for a locator no registry row answers (2027-01-02, on request): an island by its point (the coast's ring), or a plain no source outlines, derived by build-plains.js
+   (area-outlines-plains.json). `plain` may sit on a registry row's id, so that the glossary window of the same plain is shaded too. */
+const OWN_LAND = {
+  "gw-329": { id: "area:tierra-del-fuego", kind: "island" }, "gw-330": { id: "area:severny-island", kind: "island" },
+  "gru-908": { id: "area:east-european-plain", plain: "east-european" }, "gin-907": { id: "area:indo-gangetic-plain", plain: "indo-gangetic" },
+  "gjp-915": { id: "pl:q1124865", plain: "kanto" }, "gjp-937": { id: "area:nobi-plain", plain: "nobi" }, "gjp-938": { id: "area:ishikari-plain", plain: "ishikari" },
+  "geo-819": { id: "pl:q597281", plain: "everglades" }, "gc-920": { id: "pl:q284780", plain: "turpan" }, "gru-922": { id: "area:valdai-hills", plain: "valdai" },
+  "gin-915": { id: "area:shillong-plateau", plain: "shillong" }, "gin-920": { id: "area:malwa-plateau", plain: "malwa" },
+  "gin-913": { id: "area:rann-of-kutch", qid: "Q4026866" }, "gc-939": { id: "area:badain-jaran", qid: "Q939033" },   // OpenStreetMap's own polygon
+};
 /* A bay OpenStreetMap has only as a point: its LIMITS, a coarse ring that runs over the land round it and crosses the water only at its mouths — the window cuts it to the water, so the shore is the Atlas's
    own. Osaka Bay lies between the Akashi Strait (Awaji's north tip) and the Kitan Strait (Awaji – Tomogashima – Kada). */
 const LIMITS = { "Q999162": [[134.99, 34.68], [135.0, 34.6], [134.93, 34.5], [134.9, 34.4], [134.94, 34.29], [135.07, 34.27], [135.3, 34.3], [135.5, 34.45], [135.56, 34.76], [135.2, 34.76]] };
@@ -141,6 +157,28 @@ function topoRings(T, face, force) {
   return out;
 }
 
+/* The whole landmass a country's ring belongs to: from a start ring, every country ring (adm0 — the states and nations of adm1 lie over the same ground) that shares an arc with it, and so on, then the
+   arcs only ONE of them uses, stitched end to end: the coast, with no border in it. Null when no country ring shares an arc with the start or the stitching does not close. */
+function landmasses(T) {
+  const rings = [], users = new Map();
+  T.faces.forEach((f) => { const e = T.header.entities[f.entity]; if (!e || !/^adm0:/.test(e.id)) return; for (const refs of f.rings) { const i = rings.push(refs) - 1; for (const a of refs) { const k = Math.abs(a); if (!users.has(k)) users.set(k, new Set()); users.get(k).add(i); } } });
+  const end = (ref, last) => { const a = Math.abs(ref) - 1, i = (ref > 0) === last ? T.arcOffset[a + 1] - 1 : T.arcOffset[a]; return T.lon[i] + "," + T.lat[i]; };
+  return (startArcs) => {
+    const got = new Set(), stack = []; for (const a of startArcs) for (const i of users.get(Math.abs(a)) || []) if (!got.has(i)) { got.add(i); stack.push(i); }
+    while (stack.length) for (const a of rings[stack.pop()]) for (const i of users.get(Math.abs(a))) if (!got.has(i)) { got.add(i); stack.push(i); }
+    if (!got.size) return null;   // one ring is an answer too: Great Britain's, where the point fell in England's
+    const n = new Map(); for (const i of got) for (const a of rings[i]) n.set(Math.abs(a), (n.get(Math.abs(a)) || 0) + 1);
+    const from = new Map(); let left = 0; for (const i of got) for (const a of rings[i]) if (n.get(Math.abs(a)) === 1) { const k = end(a, false); if (!from.has(k)) from.set(k, []); from.get(k).push(a); left++; }
+    const out = [];
+    for (const k0 of from.keys()) while (from.get(k0).length) {
+      const refs = []; let k = k0;
+      do { const l = from.get(k); if (!l || !l.length) return null; const a = l.pop(); left--; refs.push(a); k = end(a, true); } while (k !== k0);
+      out.push(refs);
+    }
+    return left ? null : topoRings(T, { rings: out });
+  };
+}
+
 /* ---------- the places wanted ---------- */
 function wanted(reg) {
   const g = { window: {} };
@@ -157,6 +195,7 @@ function wanted(reg) {
   for (const c of loadCards().cards) {
     if (!c.locator) continue;
     if (ECO[c.id]) { cards[c.id] = ECO[c.id].id; continue; }
+    if (OWN_LAND[c.id]) { const o = OWN_LAND[c.id]; cards[c.id] = o.id; ids.add(o.id); own.set(o.id, { id: o.id, kind: o.kind || "region", plain: o.plain, qid: o.qid, name: c.locator.name, at: c.locator.at }); continue; }
     if (OWN_WATER[c.id]) { const [kind, qid, osmName] = OWN_WATER[c.id], id = rowOfQ.get(qid) || "water:" + qid; cards[c.id] = id; ids.add(id); if (!reg.rows.has(id) && !own.has(id)) own.set(id, { id, kind, qid, name: c.locator.name, aliases: osmName ? [osmName] : [], at: c.locator.at }); continue; }
     const rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean); if (!rows.some((q) => AREA.has(q.kind)) && c.locator.ask && !c.locator.kind && c.locator.at) { const hit = askRow(c.locator); if (hit) { cards[c.id] = hit.id; ids.add(hit.id); continue; } }
     if (!rows.length) continue;
@@ -207,18 +246,25 @@ function build() {
   const core = F.readFile(path.join(DATA, "topology.bin"));
   const water = F.readFile(path.join(DATA, "water.bin"));
   // every land ring of the Atlas's own coast, with its box (the islands' source)
-  const land = []; core.faces.forEach((f) => { for (const ring of topoRings(core, f)) land.push({ ring, b: bbox(ring) }); });
+  const land = []; core.faces.forEach((f) => { for (const refs of f.rings) for (const ring of topoRings(core, { rings: [refs] })) land.push({ ring, refs, b: bbox(ring) }); });
+  const wholeIsland = landmasses(core);
   const lakeFaces = new Map(); water.faces.forEach((f, i) => { if (!lakeFaces.has(f.entity)) lakeFaces.set(f.entity, []); lakeFaces.get(f.entity).push(i); });
   const lakeRings = []; water.faces.forEach((f) => { const e = water.header.entities[f.entity]; if (e && e.kind === "lake") for (const ring of topoRings(water, f)) lakeRings.push({ ring, b: bbox(ring), e: e.name ? f.entity : f }); });   // the nameless lakes share ONE entity: each is its own face
   const osm = fs.existsSync(OSM_CACHE) ? JSON.parse(fs.readFileSync(OSM_CACHE, "utf8")) : { note: "", rows: {} };
+  const plains = JSON.parse(fs.readFileSync(path.join(HERE, "area-outlines-plains.json"), "utf8")).rows;
   const places = {}, from = {}, missing = [];
+  const whole = (L) => {   // the largest ring of the landmass is its coast; the others are holes (a lake between two countries)
+    const rs = wholeIsland(L.refs); if (!rs || !rs.length) return [L.ring];
+    const size = (g) => { const b = bbox(g); return (b[2] - b[0]) * (b[3] - b[1]); };
+    return [rs.sort((a, b) => size(b) - size(a))[0]];
+  };
   const islandRing = (pt) => {
     let hit = null;
-    for (const L of land) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) { const a = (L.b[2] - L.b[0]) * (L.b[3] - L.b[1]); if (!hit || a < hit.a) hit = { ring: L.ring, a }; }
-    if (hit) return [hit.ring];
+    for (const L of land) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) { const a = (L.b[2] - L.b[0]) * (L.b[3] - L.b[1]); if (!hit || a < hit.a) hit = { L, a }; }
+    if (hit) return whole(hit.L);
     let best = null; const pad = ISLAND_SNAP_KM / 80;
-    for (const L of land) { if (pt[0] < L.b[0] - pad || pt[0] > L.b[2] + pad || pt[1] < L.b[1] - pad || pt[1] > L.b[3] + pad) continue; const d = nearKm(pt, L.ring); if (d <= ISLAND_SNAP_KM && (!best || d < best.d)) best = { ring: L.ring, d }; }
-    return best ? [best.ring] : null;
+    for (const L of land) { if (pt[0] < L.b[0] - pad || pt[0] > L.b[2] + pad || pt[1] < L.b[1] - pad || pt[1] > L.b[3] + pad) continue; const d = nearKm(pt, L.ring); if (d <= ISLAND_SNAP_KM && (!best || d < best.d)) best = { L, d }; }
+    return best ? whole(best.L) : null;
   };
   const lakeAt = (pt) => { for (const L of lakeRings) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) return lakeRings.filter((x) => x.e === L.e).map((x) => x.ring); return null; };
   const toFetch = [];
@@ -233,6 +279,7 @@ function build() {
     if (!rings && src === "reg") { const x = regions.byNe.get(Number(id.slice(4))); if (x) { rings = x.parts; how = "ne-regions"; } }
     if (!rings && src === "sea") { const x = marine.byNe.get(Number(id.slice(4))); if (x) { rings = x.parts; how = "ne-marine"; } }
     if (!rings && row.qid) { const xs = (WATER.has(kind) ? marine : regions).byQ.get(row.qid) || []; if (xs.length) { rings = xs.flatMap((x) => x.parts); how = WATER.has(kind) ? "ne-marine" : "ne-regions"; } }
+    if (!rings && row.plain) { rings = (plains[row.plain] || {}).rings; how = "plains"; if (!rings) throw new Error(row.plain + ": not in area-outlines-plains.json (build-plains.js --write)"); }
     if (!rings && LIMITS[row.qid]) { rings = [LIMITS[row.qid].concat([LIMITS[row.qid][0]])]; how = "limits"; }
     if (!rings && row.qid && osm.rows[row.qid]) { rings = osm.rows[row.qid].rings; how = "osm " + osm.rows[row.qid].osm; }
     if (!rings && row.qid && (!(row.qid in osm.rows) || (retry && osm.rows[row.qid] === null && !(osm.retried || []).includes(row.qid)))) toFetch.push(row);
@@ -272,7 +319,7 @@ if (fetchOsm && res.toFetch.length) {
 }
 const keep = (o) => { const out = {}; for (const [k, v] of Object.entries(o)) if (res.places[v]) out[k] = v; return out; };
 const payload = { format: 1, places: res.places, cards: keep(res.W.cards), gloss: keep(res.W.gloss) };
-const sources = headerSources(["ne-10m-regions-polys", "ne-10m-marine-polys", "osm-land-polygons", "hydrolakes", "resolve-ecoregions-2017"]).concat(Object.values(res.from).some((h) => h.startsWith("osm")) ? [{ id: "osm-nominatim-areas", name: "OpenStreetMap — the polygons of the regions, islands and waters whose wikidata tag is the item of a place Folio's windows show, found through Nominatim (area-outlines-osm.json)", version: "as cached in .claude/atlas-build/area-outlines-osm.json", url: "https://nominatim.openstreetmap.org/", licence: "ODbL-1.0", licenceUrl: "https://www.openstreetmap.org/copyright", attribution: "© OpenStreetMap contributors, Open Database License (ODbL) 1.0.", retrieved: "2026-12-04", sha256: null }] : []);
+const sources = headerSources(["ne-10m-regions-polys", "ne-10m-marine-polys", "osm-land-polygons", "hydrolakes", "resolve-ecoregions-2017", "etopo-2022-15s"]).concat(Object.values(res.from).some((h) => h.startsWith("osm")) ? [{ id: "osm-nominatim-areas", name: "OpenStreetMap — the polygons of the regions, islands and waters whose wikidata tag is the item of a place Folio's windows show, found through Nominatim (area-outlines-osm.json)", version: "as cached in .claude/atlas-build/area-outlines-osm.json", url: "https://nominatim.openstreetmap.org/", licence: "ODbL-1.0", licenceUrl: "https://www.openstreetmap.org/copyright", attribution: "© OpenStreetMap contributors, Open Database License (ODbL) 1.0.", retrieved: "2026-12-04", sha256: null }] : []);
 const body = "/* sources: " + JSON.stringify(sources) + " */\n" +
   "/* atlas/data/area-outlines.js — GENERATED by .claude/atlas-build/build-area-outlines.js (docs/atlas-v2-card-windows.md \"Areas shaded, never a dot\"). Do not edit.\n" +
   "   `places`: registry id → [\"l\" land | \"w\" sea | \"k\" lake, rings as flat [lon, lat, lon, lat…] arrays]; `cards`: card id → the registry id of its own place; `gloss`: glossary slug → registry id.\n" +
