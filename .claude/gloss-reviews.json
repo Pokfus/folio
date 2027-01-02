@@ -27884,10 +27884,10 @@
     ]
   },
   "Quartzite": {
-    "reviewedOn": "2026-12-26",
-    "digest": "5e2e2e267f2c68aa83f2",
+    "reviewedOn": "2027-01-02",
+    "digest": "2f40d31008692cc8a4dc",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -27896,7 +27896,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -27905,21 +27905,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked King’s fracture criterion against the National Park Service classification and compared the material with Quartz and Sandstone. Chose a labelled specimen with a scale. No quarry window.",
+    "notes": "Read King and Britannica on the fracture test, Earle on mineral orientation and the National Park Service classification. Compared Sandstone and Quartz. No single date or site for a metamorphic rock. Checked the scaled specimen from the Dent Parrachée above Sollières, Gabriel Haute Maurienne’s CC BY-SA 4.0 photograph, credit and caption. Checked links and citations on both readers.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5e2e2e267f2c68aa83f2",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked King’s fracture criterion against the National Park Service classification and compared the material with Quartz and Sandstone. Chose a labelled specimen with a scale. No quarry window.",
+        "issues": []
+      }
+    ]
   },
   "RMS_Lusitania": {
-    "reviewedOn": "2026-12-26",
-    "digest": "144d3f5c2fc05dfa8349",
-    "cardDigest": "8cb56f245d005d976525",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "1df981a49d4e0a54fe0c",
+    "cardDigest": "5085abf74f8f39ff1c32",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -27928,31 +27948,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
-    "atlas": "ok",
+    "imageChange": "metadata",
+    "atlas": "improved",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Set the start to the launch on us-763. Compared the Board of Trade cargo manifest and Greenwich account without assuming ammunition caused the second blast. Kept the photograph’s port uncertain. The vessel and Roman province are distinct.",
+    "notes": "Read the Board of Trade inquiry on crew, passengers, manifest and losses alongside Greenwich, Britannica, the RNLI and the Irish survey. Distinguished the inquiry’s 124 American passengers lost from the 128 Americans reported elsewhere. Used the survey’s one torpedo and left the second blast unexplained. Checked Panayi on the riots, the 13 May note and the US entry record. Separated launch, maiden voyage and sinking, and kept the British count. Compared the locator with INFOMAR GSI 155, W08561 in the Irish wreck dataset. The map now marks the wreck off Kinsale. Bain’s cropped photograph shows the liner, with the port uncertain. Checked the Library of Congress record and Commons rights. Kept the article and alias separate from the Roman province. Suppressed the abolitionist on the builder. Tested both readers and the map.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "144d3f5c2fc05dfa8349",
+        "cardDigest": "8cb56f245d005d976525",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Set the start to the launch on us-763. Compared the Board of Trade cargo manifest and Greenwich account without assuming ammunition caused the second blast. Kept the photograph’s port uncertain. The vessel and Roman province are distinct.",
+        "issues": []
+      }
+    ]
   },
   "Rail_transport": {
-    "reviewedOn": "2026-12-26",
-    "digest": "09018a5d11378461e1d0",
-    "cardDigest": "831cb1d68cad283d53e1",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "db4488b1dfedbb3e3273",
+    "cardDigest": "dc2006170062e2c975af",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -27961,24 +28000,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "improved",
-    "atlas": "ok",
+    "imageChange": "metadata",
+    "atlas": "improved",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Reviewed the unflagged entry and wh-785. Distinguished the public steam run from earlier mine haulage and the intercity opening. Retained Skinner’s watercolour of the 1825 bridge. The transport mode extends beyond that route.",
+    "notes": "Reviewed this unflagged entry and wh-785. Compared Agricola’s truck with the Tyne wagonways, Trevithick’s steam trial, the Middleton rack locomotives, Stockton and Darlington’s public opening and the Liverpool and Manchester intercity service. Retained the four dates as milestones. The mode itself has no single start. Checked the three existing questions and their sources on labour, safety and railway time, the Historic England listing and both public domain reproductions. Skinner’s watercolour predates opening day. Dobbin’s painting followed roughly half a century later. Verified Skerne Bridge in Darlington on both readers and suppressed the biological reading of Locomotion. No window for a worldwide method.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "09018a5d11378461e1d0",
+        "cardDigest": "831cb1d68cad283d53e1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "improved",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Reviewed the unflagged entry and wh-785. Distinguished the public steam run from earlier mine haulage and the intercity opening. Retained Skinner’s watercolour of the 1825 bridge. The transport mode extends beyond that route.",
+        "issues": []
+      }
+    ]
   },
   "Raising_a_Flag_over_the_Reichstag": {
     "reviewedOn": "2026-12-26",

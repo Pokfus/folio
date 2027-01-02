@@ -2502,7 +2502,7 @@
     "wh-767": ["White_movement", "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau", "Wheel", "Plantations_in_the_American_South"],
     "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
     "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
-    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
+    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola", "Animal_locomotion"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
     "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
     "wh-802": ["Napoleon"], "wh-803": ["Chōnin", "Roman_Republic", "Roman_legion", "Sulla's_march_on_Rome"], "wh-806": ["Napoleon"], "wh-807": ["Historiē"],
     "wh-808": ["Historiē", "Concilium_provinciae"], "wh-809": ["State_of_Palestine"], "wh-813": ["Somatosensory_system"], "wh-815": ["Historiē"],
@@ -2532,6 +2532,7 @@
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
      state of New York → the city, a "white house" → White_House, a "council" of a Native nation → Council). */
   const GLOSS_OFF_CARD_US = {
+    "us-763": ["John_Brown_(abolitionist)"], // The shipbuilder at Clydebank.
     "us-001": ["Latin"], "us-003": ["American_bison"], "us-009": ["Savanna"], "us-011": ["New_York_City"],
     "us-016": ["Pilgrims_(Plymouth_Colony)"], "us-019": ["Council"], "us-021": ["Chōnin", "Wooden_wall_oracle"],
     "us-025": ["United_States_House_of_Representatives"], "us-026": ["White_House"], "us-027": ["United_States_House_of_Representatives"],

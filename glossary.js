@@ -25262,7 +25262,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Industrial_Workers_of_the_World": "1905–present",
 "Selective_Service_Act_of_1917": "1917–1919",
 "Sussex_pledge": "1916–1917",
-"RMS_Lusitania": "1906–1915",
+"RMS_Lusitania": "Launched 7 June 1906 – sunk 7 May 1915",
 "Zimmermann_telegram": "1917",
 "United_States_declaration_of_war_on_Germany_(1917)": "1917",
 "American_Expeditionary_Forces": "1917–1920",
