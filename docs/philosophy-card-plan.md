@@ -12,9 +12,9 @@ are not repeated here.
 
 ## How to use this (the whole point of the file)
 
-**The next card to write is the lowest `ph-NNN` not yet in `data.js`.**
+**The next card to write is the lowest `phi-NNN` not yet in `data.js`.**
 
-    node -e "global.window={};require('./data.js');const h=new Set(window.CARD_DATA.map(c=>c.id));for(let i=1;i<=1000;i++){const id='ph-'+String(i).padStart(3,'0');if(!h.has(id)){console.log(id);break}}"
+    node .claude/next-cards.js phi- 1
 
 Look the number up below, research it, write it, and add it with the deck id this file gives:
 
@@ -27,7 +27,7 @@ There is deliberately **no progress file**. `data.js` says what exists and this 
 planned; the next card is whatever falls between them, so the two can never come to disagree about
 where the work had got to.
 
-The padding above is right for every id but the last: the ids are `phi-001` … `phi-999`, then `phi-1000`.
+The ids run from `phi-001` to `phi-999`, then `phi-1000`.
 
 ## What a line in this list is, and is not
 
@@ -49,7 +49,7 @@ invent a date, a name or a definition. If a topic cannot be sourced, say so and 
 hue and its `COLLECTION_ICON` row all ship with the file, as they did for Egypt, the Second World War,
 Japan and Psychology.
 
-**The id is `phil`**, following the readable-id precedent, and **the card prefix is `ph-`**, free of
+**The id is `phil`**, following the readable-id precedent, and **the card prefix is `phi-`**, free of
 every existing prefix (`wh-`, `gr-`, `rm-`, `us-`, `ru-`, `in-`, `cnh-`, `eg-`, `ww2-`, `jp-`, `ps-`,
 `geo-`) and no prefix of any of them — note in particular that it is distinct from Psychology's `ps-`,
 which is the one pair on the shelf a typo could confuse.
