@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T03:23Z",
+ "generated": "2027-01-02T03:44Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12545,
-  "redirect-broader": 1189,
-  "redirect-variant": 666,
-  "section-redirect": 342,
-  "none": 2018,
+  "ok": 12670,
+  "redirect-broader": 1213,
+  "redirect-variant": 673,
+  "section-redirect": 349,
+  "none": 2055,
   "disambig-resolved": 122,
   "disambiguation": 119,
   "list-page": 12,
@@ -135339,6 +135339,1651 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "bio-901": {
+   "answer": "overexploitation",
+   "title": "Overexploitation",
+   "url": "https://en.wikipedia.org/wiki/Overexploitation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-902": {
+   "answer": "pollution",
+   "title": "Pollution",
+   "url": "https://en.wikipedia.org/wiki/Pollution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-903": {
+   "answer": "plastic pollution",
+   "title": "Plastic pollution",
+   "url": "https://en.wikipedia.org/wiki/Plastic_pollution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-904": {
+   "answer": "climate change",
+   "title": "Climate change",
+   "url": "https://en.wikipedia.org/wiki/Climate_change",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-905": {
+   "answer": "ocean acidification",
+   "title": "Ocean acidification",
+   "url": "https://en.wikipedia.org/wiki/Ocean_acidification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-906": {
+   "answer": "coral bleaching",
+   "title": "Coral bleaching",
+   "url": "https://en.wikipedia.org/wiki/Coral_bleaching",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-907": {
+   "answer": "phenological mismatch",
+   "title": "Match/mismatch",
+   "url": "https://en.wikipedia.org/wiki/Match%2Fmismatch",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Phenological mismatch"
+  },
+  "bio-908": {
+   "answer": "range shift",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Alfred G. Mayer",
+    "Human biology",
+    "Endemism",
+    "Lists of extinct species",
+    "Nuclear magnetic resonance spectroscopy of proteins"
+   ]
+  },
+  "bio-909": {
+   "answer": "endangered species",
+   "title": "Endangered species",
+   "url": "https://en.wikipedia.org/wiki/Endangered_species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-910": {
+   "answer": "IUCN Red List",
+   "title": "IUCN Red List",
+   "url": "https://en.wikipedia.org/wiki/IUCN_Red_List",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-911": {
+   "answer": "protected area",
+   "title": "Protected area",
+   "url": "https://en.wikipedia.org/wiki/Protected_area",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-912": {
+   "answer": "wildlife corridor",
+   "title": "Wildlife corridor",
+   "url": "https://en.wikipedia.org/wiki/Wildlife_corridor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-913": {
+   "answer": "reintroduction",
+   "title": "Species reintroduction",
+   "url": "https://en.wikipedia.org/wiki/Species_reintroduction",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Reintroduction"
+  },
+  "bio-914": {
+   "answer": "rewilding",
+   "title": "Rewilding",
+   "url": "https://en.wikipedia.org/wiki/Rewilding",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-915": {
+   "answer": "sustainable use",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-916": {
+   "answer": "conservation genetics",
+   "title": "Conservation genetics",
+   "url": "https://en.wikipedia.org/wiki/Conservation_genetics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-917": {
+   "answer": "ecosystem-based management",
+   "title": "Ecosystem-based management",
+   "url": "https://en.wikipedia.org/wiki/Ecosystem-based_management",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-918": {
+   "answer": "community-based conservation",
+   "title": "Community-based conservation",
+   "url": "https://en.wikipedia.org/wiki/Community-based_conservation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-919": {
+   "answer": "conservation effectiveness",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Conservation biology",
+    "Evidence-based conservation",
+    "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+    "Nature conservation",
+    "Conservation and restoration of cultural property"
+   ]
+  },
+  "bio-920": {
+   "answer": "conservation prioritisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Conservation and restoration of cultural property",
+    "Genetic erosion",
+    "Marxan",
+    "Marine coastal ecosystem",
+    "Biodiversity offsetting"
+   ]
+  },
+  "bio-921": {
+   "answer": "animal behaviour",
+   "title": "Animal behaviour",
+   "url": "https://en.wikipedia.org/wiki/Animal_behaviour",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-922": {
+   "answer": "innate behaviour",
+   "title": "Instinct",
+   "url": "https://en.wikipedia.org/wiki/Instinct",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Innate behaviour"
+  },
+  "bio-923": {
+   "answer": "taxis",
+   "title": "Taxis",
+   "url": "https://en.wikipedia.org/wiki/Taxis",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-924": {
+   "answer": "fixed action pattern",
+   "title": "Fixed action pattern",
+   "url": "https://en.wikipedia.org/wiki/Fixed_action_pattern",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-925": {
+   "answer": "animal learning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-926": {
+   "answer": "filial imprinting",
+   "title": "Imprinting (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Imprinting_(psychology)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Filial imprinting"
+  },
+  "bio-927": {
+   "answer": "ethology",
+   "title": "Ethology",
+   "url": "https://en.wikipedia.org/wiki/Ethology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-928": {
+   "answer": "foraging",
+   "title": "Foraging",
+   "url": "https://en.wikipedia.org/wiki/Foraging",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-929": {
+   "answer": "optimal foraging theory",
+   "title": "Optimal foraging theory",
+   "url": "https://en.wikipedia.org/wiki/Optimal_foraging_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-930": {
+   "answer": "territoriality",
+   "title": "Territory (animal)",
+   "url": "https://en.wikipedia.org/wiki/Territory_(animal)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Territoriality"
+  },
+  "bio-931": {
+   "answer": "animal migration",
+   "title": "Animal migration",
+   "url": "https://en.wikipedia.org/wiki/Animal_migration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-932": {
+   "answer": "animal navigation",
+   "title": "Animal navigation",
+   "url": "https://en.wikipedia.org/wiki/Animal_navigation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-933": {
+   "answer": "circadian rhythm",
+   "title": "Circadian rhythm",
+   "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-934": {
+   "answer": "hibernation",
+   "title": "Hibernation",
+   "url": "https://en.wikipedia.org/wiki/Hibernation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-935": {
+   "answer": "animal communication",
+   "title": "Animal communication",
+   "url": "https://en.wikipedia.org/wiki/Animal_communication",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-936": {
+   "answer": "honest signalling",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Honest signalling",
+   "target": "Signalling theory#Honest signals"
+  },
+  "bio-937": {
+   "answer": "courtship",
+   "title": "Courtship",
+   "url": "https://en.wikipedia.org/wiki/Courtship",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-938": {
+   "answer": "mating system",
+   "title": "Mating system",
+   "url": "https://en.wikipedia.org/wiki/Mating_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-939": {
+   "answer": "parental investment",
+   "title": "Parental investment",
+   "url": "https://en.wikipedia.org/wiki/Parental_investment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-940": {
+   "answer": "social insect",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-941": {
+   "answer": "eusociality",
+   "title": "Eusociality",
+   "url": "https://en.wikipedia.org/wiki/Eusociality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-942": {
+   "answer": "dominance hierarchy",
+   "title": "Dominance hierarchy",
+   "url": "https://en.wikipedia.org/wiki/Dominance_hierarchy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-943": {
+   "answer": "cooperation in animals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cooperation in animals",
+   "target": "Cooperation#Cooperation in animals"
+  },
+  "bio-944": {
+   "answer": "animal tool use",
+   "title": "Tool use by non-human animals",
+   "url": "https://en.wikipedia.org/wiki/Tool_use_by_non-human_animals",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Animal tool use"
+  },
+  "bio-945": {
+   "answer": "ethogram",
+   "title": "Ethogram",
+   "url": "https://en.wikipedia.org/wiki/Ethogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-946": {
+   "answer": "human biology",
+   "title": "Human biology",
+   "url": "https://en.wikipedia.org/wiki/Human_biology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-947": {
+   "answer": "infectious disease",
+   "title": "Infection",
+   "url": "https://en.wikipedia.org/wiki/Infection",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Infectious disease"
+  },
+  "bio-948": {
+   "answer": "epidemiology",
+   "title": "Epidemiology",
+   "url": "https://en.wikipedia.org/wiki/Epidemiology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-949": {
+   "answer": "pandemic",
+   "title": "Pandemic",
+   "url": "https://en.wikipedia.org/wiki/Pandemic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-950": {
+   "answer": "tuberculosis",
+   "title": "Tuberculosis",
+   "url": "https://en.wikipedia.org/wiki/Tuberculosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-951": {
+   "answer": "malaria",
+   "title": "Malaria",
+   "url": "https://en.wikipedia.org/wiki/Malaria",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-952": {
+   "answer": "cholera",
+   "title": "Cholera",
+   "url": "https://en.wikipedia.org/wiki/Cholera",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-953": {
+   "answer": "non-communicable disease",
+   "title": "Non-communicable disease",
+   "url": "https://en.wikipedia.org/wiki/Non-communicable_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-954": {
+   "answer": "metastasis",
+   "title": "Metastasis",
+   "url": "https://en.wikipedia.org/wiki/Metastasis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-955": {
+   "answer": "cancer treatment",
+   "title": "Cancer treatment",
+   "url": "https://en.wikipedia.org/wiki/Cancer_treatment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-956": {
+   "answer": "coronary artery disease",
+   "title": "Coronary artery disease",
+   "url": "https://en.wikipedia.org/wiki/Coronary_artery_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-957": {
+   "answer": "obesity",
+   "title": "Obesity",
+   "url": "https://en.wikipedia.org/wiki/Obesity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-958": {
+   "answer": "type 2 diabetes",
+   "title": "Type 2 diabetes",
+   "url": "https://en.wikipedia.org/wiki/Type_2_diabetes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-959": {
+   "answer": "genetic disorder",
+   "title": "Genetic disorder",
+   "url": "https://en.wikipedia.org/wiki/Genetic_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-960": {
+   "answer": "cystic fibrosis",
+   "title": "Cystic fibrosis",
+   "url": "https://en.wikipedia.org/wiki/Cystic_fibrosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-961": {
+   "answer": "Huntington’s disease",
+   "title": "Huntington's disease",
+   "url": "https://en.wikipedia.org/wiki/Huntington's_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-962": {
+   "answer": "genetic screening",
+   "title": "Genetic screening",
+   "url": "https://en.wikipedia.org/wiki/Genetic_screening",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-963": {
+   "answer": "pharmacodynamics",
+   "title": "Pharmacodynamics",
+   "url": "https://en.wikipedia.org/wiki/Pharmacodynamics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-964": {
+   "answer": "drug discovery",
+   "title": "Drug discovery",
+   "url": "https://en.wikipedia.org/wiki/Drug_discovery",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-965": {
+   "answer": "clinical trial",
+   "title": "Clinical trial",
+   "url": "https://en.wikipedia.org/wiki/Clinical_trial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-966": {
+   "answer": "antimicrobial",
+   "title": "Antimicrobial",
+   "url": "https://en.wikipedia.org/wiki/Antimicrobial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-967": {
+   "answer": "organ transplantation",
+   "title": "Transplantation (medicine)",
+   "url": "https://en.wikipedia.org/wiki/Transplantation_(medicine)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Organ transplantation"
+  },
+  "bio-968": {
+   "answer": "ageing",
+   "title": "Ageing",
+   "url": "https://en.wikipedia.org/wiki/Ageing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-969": {
+   "answer": "health inequity",
+   "title": "Health equity",
+   "url": "https://en.wikipedia.org/wiki/Health_equity",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Health inequity"
+  },
+  "bio-970": {
+   "answer": "public health",
+   "title": "Public health",
+   "url": "https://en.wikipedia.org/wiki/Public_health",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-971": {
+   "answer": "biotechnology",
+   "title": "Biotechnology",
+   "url": "https://en.wikipedia.org/wiki/Biotechnology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-972": {
+   "answer": "industrial fermentation",
+   "title": "Industrial fermentation",
+   "url": "https://en.wikipedia.org/wiki/Industrial_fermentation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-973": {
+   "answer": "industrial enzyme",
+   "title": "Industrial enzymes",
+   "url": "https://en.wikipedia.org/wiki/Industrial_enzymes",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Industrial enzyme"
+  },
+  "bio-974": {
+   "answer": "bioreactor",
+   "title": "Bioreactor",
+   "url": "https://en.wikipedia.org/wiki/Bioreactor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-975": {
+   "answer": "recombinant human insulin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Recombinant DNA",
+    "Insulin",
+    "Insulin-like growth factor 1",
+    "List of recombinant proteins",
+    "Growth hormone"
+   ]
+  },
+  "bio-976": {
+   "answer": "transgenic crop",
+   "title": "Genetically modified crops",
+   "url": "https://en.wikipedia.org/wiki/Genetically_modified_crops",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Transgenic crop"
+  },
+  "bio-977": {
+   "answer": "genetically modified food",
+   "title": "Genetically modified food",
+   "url": "https://en.wikipedia.org/wiki/Genetically_modified_food",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-978": {
+   "answer": "synthetic biology",
+   "title": "Synthetic biology",
+   "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-979": {
+   "answer": "biofuel",
+   "title": "Biofuel",
+   "url": "https://en.wikipedia.org/wiki/Biofuel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-980": {
+   "answer": "bioremediation",
+   "title": "Bioremediation",
+   "url": "https://en.wikipedia.org/wiki/Bioremediation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-981": {
+   "answer": "stem cell therapy",
+   "title": "Stem-cell therapy",
+   "url": "https://en.wikipedia.org/wiki/Stem-cell_therapy",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Stem cell therapy"
+  },
+  "bio-982": {
+   "answer": "human genome editing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-983": {
+   "answer": "dual-use research",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Synthetic biology",
+    "Do-it-yourself biology",
+    "Michael Levin (biologist)",
+    "Gain-of-function research",
+    "Smithsonian Conservation Biology Institute"
+   ]
+  },
+  "bio-984": {
+   "answer": "gene patent",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-985": {
+   "answer": "biofortification",
+   "title": "Biofortification",
+   "url": "https://en.wikipedia.org/wiki/Biofortification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-986": {
+   "answer": "systematic review",
+   "title": "Systematic review",
+   "url": "https://en.wikipedia.org/wiki/Systematic_review",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-987": {
+   "answer": "simple random sampling",
+   "title": "Simple random sample",
+   "url": "https://en.wikipedia.org/wiki/Simple_random_sample",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Simple random sampling"
+  },
+  "bio-988": {
+   "answer": "biostatistics",
+   "title": "Biostatistics",
+   "url": "https://en.wikipedia.org/wiki/Biostatistics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-989": {
+   "answer": "standard deviation",
+   "title": "Standard deviation",
+   "url": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-990": {
+   "answer": "statistical hypothesis testing",
+   "title": "Statistical hypothesis test",
+   "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_test",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Statistical hypothesis testing"
+  },
+  "bio-991": {
+   "answer": "field research",
+   "title": "Field research",
+   "url": "https://en.wikipedia.org/wiki/Field_research",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-992": {
+   "answer": "laboratory",
+   "title": "Laboratory",
+   "url": "https://en.wikipedia.org/wiki/Laboratory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-993": {
+   "answer": "Three Rs",
+   "title": "Three Rs (animal research)",
+   "url": "https://en.wikipedia.org/wiki/Three_Rs_(animal_research)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-994": {
+   "answer": "peer review",
+   "title": "Peer review",
+   "url": "https://en.wikipedia.org/wiki/Peer_review",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-995": {
+   "answer": "replication",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "bio-996": {
+   "answer": "big data",
+   "title": "Big data",
+   "url": "https://en.wikipedia.org/wiki/Big_data",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-997": {
+   "answer": "citizen science",
+   "title": "Citizen science",
+   "url": "https://en.wikipedia.org/wiki/Citizen_science",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-998": {
+   "answer": "science communication",
+   "title": "Science communication",
+   "url": "https://en.wikipedia.org/wiki/Science_communication",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-999": {
+   "answer": "biologist",
+   "title": "Biologist",
+   "url": "https://en.wikipedia.org/wiki/Biologist",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-1000": {
+   "answer": "Human Cell Atlas",
+   "title": "Human Cell Atlas",
+   "url": "https://en.wikipedia.org/wiki/Human_Cell_Atlas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-101": {
+   "answer": "Presocratic philosophy",
+   "title": "Pre-Socratic philosophy",
+   "url": "https://en.wikipedia.org/wiki/Pre-Socratic_philosophy",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Presocratic philosophy"
+  },
+  "phi-104": {
+   "answer": "Anaximander",
+   "title": "Anaximander",
+   "url": "https://en.wikipedia.org/wiki/Anaximander",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-102": {
+   "answer": "Milesian school",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-103": {
+   "answer": "Thales",
+   "title": "Thales of Miletus",
+   "url": "https://en.wikipedia.org/wiki/Thales_of_Miletus",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Thales"
+  },
+  "phi-105": {
+   "answer": "Anaximenes",
+   "title": "Anaximenes of Miletus",
+   "url": "https://en.wikipedia.org/wiki/Anaximenes_of_Miletus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-106": {
+   "answer": "arche",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Arche",
+   "target": "First principle#Ancient Greek philosophy"
+  },
+  "phi-107": {
+   "answer": "Pythagoras",
+   "title": "Pythagoras",
+   "url": "https://en.wikipedia.org/wiki/Pythagoras",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-108": {
+   "answer": "Pythagoreanism",
+   "title": "Pythagoreanism",
+   "url": "https://en.wikipedia.org/wiki/Pythagoreanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-109": {
+   "answer": "Xenophanes",
+   "title": "Xenophanes",
+   "url": "https://en.wikipedia.org/wiki/Xenophanes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-110": {
+   "answer": "Heraclitus",
+   "title": "Heraclitus",
+   "url": "https://en.wikipedia.org/wiki/Heraclitus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-111": {
+   "answer": "flux and the unity of opposites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Unity of opposites",
+    "Dialectic",
+    "Heraclitus",
+    "Divergence theorem",
+    "Becoming (philosophy)"
+   ]
+  },
+  "phi-112": {
+   "answer": "logos",
+   "title": "Logos",
+   "url": "https://en.wikipedia.org/wiki/Logos",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-113": {
+   "answer": "Parmenides",
+   "title": "Parmenides",
+   "url": "https://en.wikipedia.org/wiki/Parmenides",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-114": {
+   "answer": "way of truth and the way of opinion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "The Way of Kings",
+    "The Stormlight Archive",
+    "On Nature (Parmenides)",
+    "Born This Way (album)",
+    "Turtles all the way down"
+   ]
+  },
+  "phi-115": {
+   "answer": "Zeno of Elea",
+   "title": "Zeno of Elea",
+   "url": "https://en.wikipedia.org/wiki/Zeno_of_Elea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-116": {
+   "answer": "Zeno's paradoxes",
+   "title": "Zeno's paradoxes",
+   "url": "https://en.wikipedia.org/wiki/Zeno's_paradoxes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-117": {
+   "answer": "Empedocles",
+   "title": "Empedocles",
+   "url": "https://en.wikipedia.org/wiki/Empedocles",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-118": {
+   "answer": "four elements",
+   "title": "Classical element",
+   "url": "https://en.wikipedia.org/wiki/Classical_element",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Four elements"
+  },
+  "phi-119": {
+   "answer": "Anaxagoras",
+   "title": "Anaxagoras",
+   "url": "https://en.wikipedia.org/wiki/Anaxagoras",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-120": {
+   "answer": "nous",
+   "title": "Nous",
+   "url": "https://en.wikipedia.org/wiki/Nous",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-123": {
+   "answer": "Presocratic sources problem",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pre-Socratic philosophy",
+    "History of philosophy",
+    "Ontology",
+    "Introduction to Metaphysics (Heidegger book)",
+    "Leucippus"
+   ]
+  },
+  "phi-124": {
+   "answer": "Greek cosmogony",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmogony",
+    "Chaos (cosmogony)",
+    "Early Greek cosmology",
+    "Nyx",
+    "Erebus"
+   ]
+  },
+  "phi-125": {
+   "answer": "inquiry into nature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "The Wealth of Nations",
+    "Metaphysics",
+    "Inquiry",
+    "An Inquiry into the Good",
+    "Natural science"
+   ]
+  },
+  "phi-126": {
+   "answer": "sophists",
+   "title": "Sophist",
+   "url": "https://en.wikipedia.org/wiki/Sophist",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sophists"
+  },
+  "phi-127": {
+   "answer": "Protagoras",
+   "title": "Protagoras",
+   "url": "https://en.wikipedia.org/wiki/Protagoras",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-128": {
+   "answer": "man is the measure of all things",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Protagoras",
+    "Sophist",
+    "Peritrope",
+    "Theaetetus (dialogue)",
+    "Renaissance"
+   ]
+  },
+  "phi-121": {
+   "answer": "Leucippus and Democritus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Leucippus",
+    "Democritus",
+    "Pre-Socratic philosophy",
+    "Atomism",
+    "History of atheism"
+   ]
+  },
+  "phi-122": {
+   "answer": "ancient atomism",
+   "title": "Atomism",
+   "url": "https://en.wikipedia.org/wiki/Atomism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-129": {
+   "answer": "Gorgias",
+   "title": "Gorgias",
+   "url": "https://en.wikipedia.org/wiki/Gorgias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-130": {
+   "answer": "nomos and physis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Physis",
+    "History of anarchism",
+    "Alexander (play)",
+    "Berserker",
+    "Angie Hobbs"
+   ]
+  },
+  "phi-131": {
+   "answer": "rhetoric and philosophy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-133": {
+   "answer": "Socratic problem",
+   "title": "Socratic problem",
+   "url": "https://en.wikipedia.org/wiki/Socratic_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-134": {
+   "answer": "Socratic method",
+   "title": "Socratic method",
+   "url": "https://en.wikipedia.org/wiki/Socratic_method",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-135": {
+   "answer": "Socratic ignorance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Socrates",
+    "Socratic method",
+    "Socratic problem",
+    "I know that I know nothing",
+    "Edward Goodwin Ballard"
+   ]
+  },
+  "phi-136": {
+   "answer": "unexamined life",
+   "title": "The unexamined life is not worth living",
+   "url": "https://en.wikipedia.org/wiki/The_unexamined_life_is_not_worth_living",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-137": {
+   "answer": "Socratic intellectualism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Socratic intellectualism",
+   "target": "Moral intellectualism#Ancient moral intellectualism"
+  },
+  "phi-132": {
+   "answer": "Socrates",
+   "title": "Socrates",
+   "url": "https://en.wikipedia.org/wiki/Socrates",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-138": {
+   "answer": "trial of Socrates",
+   "title": "Trial of Socrates",
+   "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-139": {
+   "answer": "Plato's Apology",
+   "title": "Apology (Plato)",
+   "url": "https://en.wikipedia.org/wiki/Apology_(Plato)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-140": {
+   "answer": "Crito",
+   "title": "Crito",
+   "url": "https://en.wikipedia.org/wiki/Crito",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-141": {
+   "answer": "Euthyphro dilemma",
+   "title": "Euthyphro dilemma",
+   "url": "https://en.wikipedia.org/wiki/Euthyphro_dilemma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-142": {
+   "answer": "Socratic definition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-143": {
+   "answer": "Socratic schools",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Socratic questioning",
+    "Socratic method",
+    "Hellenistic philosophy",
+    "Pre-Socratic philosophy",
+    "Socrates"
+   ]
+  },
+  "phi-144": {
+   "answer": "Cynics",
+   "title": "Cynicism (philosophy)",
+   "url": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-145": {
+   "answer": "Diogenes of Sinope",
+   "title": "Diogenes",
+   "url": "https://en.wikipedia.org/wiki/Diogenes",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Diogenes of Sinope"
+  },
+  "phi-146": {
+   "answer": "Plato",
+   "title": "Plato",
+   "url": "https://en.wikipedia.org/wiki/Plato",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-147": {
+   "answer": "Platonic dialogue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-148": {
+   "answer": "theory of Forms",
+   "title": "Theory of forms",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_forms",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Theory of Forms"
+  },
+  "phi-149": {
+   "answer": "participation in the Forms",
+   "title": "Participation (philosophy)",
+   "url": "https://en.wikipedia.org/wiki/Participation_(philosophy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-150": {
+   "answer": "third man argument",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Third man argument",
+   "target": "Parmenides (dialogue)#Third Man argument"
+  },
+  "phi-151": {
+   "answer": "Plato's Republic",
+   "title": "Republic (Plato)",
+   "url": "https://en.wikipedia.org/wiki/Republic_(Plato)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-152": {
+   "answer": "justice in the Republic",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Chief Justice of the Supreme Court of Korea",
+    "Ministry of Justice (South Korea)",
+    "Ministry of Justice (Czech Republic)",
+    "Ministry of Justice (Poland)",
+    "Ministry of Justice (Taiwan)"
+   ]
+  },
+  "phi-153": {
+   "answer": "tripartite soul",
+   "title": "Plato's theory of soul",
+   "url": "https://en.wikipedia.org/wiki/Plato's_theory_of_soul",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tripartite soul"
+  },
+  "phi-154": {
+   "answer": "philosopher-king",
+   "title": "Philosopher king",
+   "url": "https://en.wikipedia.org/wiki/Philosopher_king",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Philosopher-king"
+  },
+  "phi-156": {
+   "answer": "divided line",
+   "title": "Analogy of the divided line",
+   "url": "https://en.wikipedia.org/wiki/Analogy_of_the_divided_line",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Divided line"
+  },
+  "phi-157": {
+   "answer": "Form of the Good",
+   "title": "Form of the Good",
+   "url": "https://en.wikipedia.org/wiki/Form_of_the_Good",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-158": {
+   "answer": "Meno",
+   "title": "Meno",
+   "url": "https://en.wikipedia.org/wiki/Meno",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-159": {
+   "answer": "Platonic recollection",
+   "title": "Anamnesis (philosophy)",
+   "url": "https://en.wikipedia.org/wiki/Anamnesis_(philosophy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-160": {
+   "answer": "Meno's paradox",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Meno's paradox",
+   "target": "Meno#Meno's paradox"
+  },
+  "phi-161": {
+   "answer": "Phaedo",
+   "title": "Phaedo",
+   "url": "https://en.wikipedia.org/wiki/Phaedo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-162": {
+   "answer": "Plato's arguments for immortality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Phaedo",
+    "Republic (Plato)",
+    "Immortality",
+    "Plato",
+    "Socrates"
+   ]
+  },
+  "phi-155": {
+   "answer": "allegory of the cave",
+   "title": "Allegory of the cave",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-163": {
+   "answer": "Plato's Symposium",
+   "title": "Symposium (Plato)",
+   "url": "https://en.wikipedia.org/wiki/Symposium_(Plato)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Plato's Symposium"
+  },
+  "phi-164": {
+   "answer": "Platonic love",
+   "title": "Platonic love",
+   "url": "https://en.wikipedia.org/wiki/Platonic_love",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-165": {
+   "answer": "Phaedrus",
+   "title": "Phaedrus (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Phaedrus_(dialogue)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-166": {
+   "answer": "Plato's Theaetetus",
+   "title": "Theaetetus (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Theaetetus_(dialogue)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-167": {
+   "answer": "justified true belief",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Justified true belief",
+   "target": "Definitions of knowledge#Justified true belief"
+  },
+  "phi-168": {
+   "answer": "Plato's Sophist",
+   "title": "Sophist (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Sophist_(dialogue)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-169": {
+   "answer": "problem of not-being",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ontology",
+    "P versus NP problem",
+    "Egocentric predicament",
+    "Hard problem of consciousness",
+    "Problem of evil"
+   ]
+  },
+  "phi-170": {
+   "answer": "Plato's Parmenides",
+   "title": "Parmenides (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Parmenides_(dialogue)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Plato's Parmenides"
+  },
+  "phi-171": {
+   "answer": "Plato's Timaeus",
+   "title": "Timaeus (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Timaeus_(dialogue)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-172": {
+   "answer": "demiurge",
+   "title": "Demiurge",
+   "url": "https://en.wikipedia.org/wiki/Demiurge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-173": {
+   "answer": "Plato's Laws",
+   "title": "Laws (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Laws_(dialogue)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Plato's Laws"
+  },
+  "phi-174": {
+   "answer": "Academy",
+   "title": "Platonic Academy",
+   "url": "https://en.wikipedia.org/wiki/Platonic_Academy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-175": {
+   "answer": "Plato's critique of writing and art",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Plato's Atlantis",
+    "Phaedrus (dialogue)",
+    "Persecution and the Art of Writing",
+    "Allegorical interpretations of Plato",
+    "Armadillo shoe"
+   ]
+  },
+  "phi-176": {
+   "answer": "Aristotle",
+   "title": "Aristotle",
+   "url": "https://en.wikipedia.org/wiki/Aristotle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-177": {
+   "answer": "Aristotelian corpus",
+   "title": "Works of Aristotle",
+   "url": "https://en.wikipedia.org/wiki/Works_of_Aristotle",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Aristotelian corpus"
+  },
+  "phi-178": {
+   "answer": "Aristotle's categories",
+   "title": "Categories (Aristotle)",
+   "url": "https://en.wikipedia.org/wiki/Categories_(Aristotle)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Aristotle's categories"
+  },
+  "phi-179": {
+   "answer": "Aristotelian substance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aristotelianism",
+    "Unmoved mover",
+    "Aristotelian physics",
+    "Substance theory",
+    "Hylomorphism"
+   ]
+  },
+  "phi-180": {
+   "answer": "hylomorphism",
+   "title": "Hylomorphism",
+   "url": "https://en.wikipedia.org/wiki/Hylomorphism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-182": {
+   "answer": "four causes",
+   "title": "Four causes",
+   "url": "https://en.wikipedia.org/wiki/Four_causes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-183": {
+   "answer": "potentiality and actuality",
+   "title": "Potentiality and actuality",
+   "url": "https://en.wikipedia.org/wiki/Potentiality_and_actuality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-184": {
+   "answer": "teleology in nature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Teleology",
+    "Kant's teleology",
+    "Teleology in biology",
+    "Human nature",
+    "Teleological argument"
+   ]
+  },
+  "phi-181": {
+   "answer": "matter and form",
+   "title": "Hylomorphism",
+   "url": "https://en.wikipedia.org/wiki/Hylomorphism",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Matter and form"
+  },
+  "phi-185": {
+   "answer": "Aristotle's Physics",
+   "title": "Physics (Aristotle)",
+   "url": "https://en.wikipedia.org/wiki/Physics_(Aristotle)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-186": {
+   "answer": "motion and place in Aristotle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aristotle",
+    "Physics (Aristotle)",
+    "Zeno's paradoxes",
+    "Potentiality and actuality",
+    "Unmoved mover"
+   ]
+  },
+  "phi-187": {
+   "answer": "Aristotle's account of time",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Physics (Aristotle)",
+    "Aristotle",
+    "Aristotle's views on women",
+    "Natural slavery",
+    "Aristotle's biology"
+   ]
+  },
+  "phi-188": {
+   "answer": "Aristotle's Metaphysics",
+   "title": "Metaphysics (Aristotle)",
+   "url": "https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Aristotle's Metaphysics"
+  },
+  "phi-189": {
+   "answer": "being qua being",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-190": {
+   "answer": "unmoved mover",
+   "title": "Unmoved mover",
+   "url": "https://en.wikipedia.org/wiki/Unmoved_mover",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-191": {
+   "answer": "Organon",
+   "title": "Organon",
+   "url": "https://en.wikipedia.org/wiki/Organon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-192": {
+   "answer": "syllogism",
+   "title": "Syllogism",
+   "url": "https://en.wikipedia.org/wiki/Syllogism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-193": {
+   "answer": "Posterior Analytics",
+   "title": "Posterior Analytics",
+   "url": "https://en.wikipedia.org/wiki/Posterior_Analytics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-194": {
+   "answer": "scientific demonstration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-195": {
+   "answer": "Nicomachean Ethics",
+   "title": "Nicomachean Ethics",
+   "url": "https://en.wikipedia.org/wiki/Nicomachean_Ethics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-196": {
+   "answer": "eudaimonia",
+   "title": "Eudaimonia",
+   "url": "https://en.wikipedia.org/wiki/Eudaimonia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-197": {
+   "answer": "virtue as a mean",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Golden mean (philosophy)",
+    "Virtue",
+    "Aristotelian ethics",
+    "Nicomachean Ethics",
+    "Virtue signalling"
+   ]
+  },
+  "phi-198": {
+   "answer": "practical wisdom",
+   "title": "Phronesis",
+   "url": "https://en.wikipedia.org/wiki/Phronesis",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Practical wisdom"
+  },
+  "phi-199": {
+   "answer": "akrasia",
+   "title": "Akrasia",
+   "url": "https://en.wikipedia.org/wiki/Akrasia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-200": {
+   "answer": "friendship in Aristotle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Friendship",
+    "Nicomachean Ethics",
+    "Aristotle and Dante Discover the Secrets of the Universe",
+    "Philia",
+    "Aristotle"
+   ]
   }
  }
 }

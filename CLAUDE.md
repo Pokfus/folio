@@ -297,8 +297,8 @@ have not this session.
 | The Viking Age | `vikingage` | `vk-` | `docs/vikingage-card-plan.md` | 9 / 39 | empty |
 | Japan | `japan` | `jp-` | `docs/japan-card-plan.md` | 9 / 34 | complete: 1000 plan lines, 1000 cards |
 | Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | complete: 1000 plan lines, 1000 cards |
-| Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
-| Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |
+| Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 200 cards, contiguous — next is `phi-201` |
+| Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | complete: 1000 plan lines, 1000 cards |
 | Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: 200 cards including 100 reused Dinosaurs cards (see plan appendix), next is `pal-141` |
 | Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | complete: 1000 plan lines, 1000 cards |
 | Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`200` written, next is `ec-201` |

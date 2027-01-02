@@ -5565,8 +5565,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Flag cards use the design description and flag events only. Language decks have no derivatives.
   Study loads the authored date clues and detail questions from `derivative-clues.js` on
   demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
-  affected cards in `hasDetailClues`. Astronomy cards 801–1000 and Biology cards 801–900 have an authored question for every
-  row, and `test-world-dates.js` checks that none is missing.
+  affected cards in `hasDetailClues`. Astronomy and Biology cards 801–1000 have an authored question for every
+  row. Biology cards 901–1000 use `fact-clues/bio.js`, with four cited questions per card checked by `test-world-dates.js`.
   **Every fact question is written by hand, and an unwritten one is not asked** (2027-01-02, on request: "all questions should be
   hand written"). The prompt used to be "Nile Delta / Named for · ____", then a sentence composed from the row's label, which read
   "What was the climax in the case of the Han–Xiongnu wars". That composer (`factSentence`) is gone. `factAsked` in `app.js` takes the

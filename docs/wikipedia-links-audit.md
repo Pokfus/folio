@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12545 | the title is the article |
-| `redirect-variant` | 666 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12670 | the title is the article |
+| `redirect-variant` | 673 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1189 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1213 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 342 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 349 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2018 | nothing matched; no link |
+| `none` | 2055 | nothing matched; no link |
 
-**14543 of 17041 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14699 of 17241 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1189)
+## Redirected to a differently named article — check each (1213)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -194,6 +194,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-873` **restoration ecology** → [Ecological restoration](https://en.wikipedia.org/wiki/Ecological_restoration) (from `Restoration ecology`)
 - `bio-883` **boreal forest** → [Taiga](https://en.wikipedia.org/wiki/Taiga) (from `Boreal forest`)
 - `bio-886` **mountain ecosystem** → [Montane ecosystem](https://en.wikipedia.org/wiki/Montane_ecosystem) (from `Mountain ecosystem`)
+- `bio-907` **phenological mismatch** → [Match/mismatch](https://en.wikipedia.org/wiki/Match%2Fmismatch) (from `Phenological mismatch`)
+- `bio-922` **innate behaviour** → [Instinct](https://en.wikipedia.org/wiki/Instinct) (from `Innate behaviour`)
+- `bio-926` **filial imprinting** → [Imprinting (psychology)](https://en.wikipedia.org/wiki/Imprinting_(psychology)) (from `Filial imprinting`)
+- `bio-930` **territoriality** → [Territory (animal)](https://en.wikipedia.org/wiki/Territory_(animal)) (from `Territoriality`)
+- `bio-944` **animal tool use** → [Tool use by non-human animals](https://en.wikipedia.org/wiki/Tool_use_by_non-human_animals) (from `Animal tool use`)
+- `bio-947` **infectious disease** → [Infection](https://en.wikipedia.org/wiki/Infection) (from `Infectious disease`)
+- `bio-967` **organ transplantation** → [Transplantation (medicine)](https://en.wikipedia.org/wiki/Transplantation_(medicine)) (from `Organ transplantation`)
+- `bio-969` **health inequity** → [Health equity](https://en.wikipedia.org/wiki/Health_equity) (from `Health inequity`)
+- `bio-976` **transgenic crop** → [Genetically modified crops](https://en.wikipedia.org/wiki/Genetically_modified_crops) (from `Transgenic crop`)
+- `bio-981` **stem cell therapy** → [Stem-cell therapy](https://en.wikipedia.org/wiki/Stem-cell_therapy) (from `Stem cell therapy`)
+- `bio-987` **simple random sampling** → [Simple random sample](https://en.wikipedia.org/wiki/Simple_random_sample) (from `Simple random sampling`)
+- `bio-990` **statistical hypothesis testing** → [Statistical hypothesis test](https://en.wikipedia.org/wiki/Statistical_hypothesis_test) (from `Statistical hypothesis testing`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -786,6 +798,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `phi-060` **syllogistic logic** → [Term logic](https://en.wikipedia.org/wiki/Term_logic) (from `Syllogistic logic`)
 - `phi-098` **actual infinity** → [Actual and potential infinity](https://en.wikipedia.org/wiki/Actual_and_potential_infinity) (from `Actual infinity`)
 - `phi-100` **unreasonable effectiveness of mathematics** → [The Unreasonable Effectiveness of Mathematics in the Natural Sciences](https://en.wikipedia.org/wiki/The_Unreasonable_Effectiveness_of_Mathematics_in_the_Natural_Sciences) (from `Unreasonable effectiveness of mathematics`)
+- `phi-118` **four elements** → [Classical element](https://en.wikipedia.org/wiki/Classical_element) (from `Four elements`)
+- `phi-153` **tripartite soul** → [Plato's theory of soul](https://en.wikipedia.org/wiki/Plato's_theory_of_soul) (from `Tripartite soul`)
+- `phi-154` **philosopher-king** → [Philosopher king](https://en.wikipedia.org/wiki/Philosopher_king) (from `Philosopher-king`)
+- `phi-156` **divided line** → [Analogy of the divided line](https://en.wikipedia.org/wiki/Analogy_of_the_divided_line) (from `Divided line`)
+- `phi-163` **Plato's Symposium** → [Symposium (Plato)](https://en.wikipedia.org/wiki/Symposium_(Plato)) (from `Plato's Symposium`)
+- `phi-170` **Plato's Parmenides** → [Parmenides (dialogue)](https://en.wikipedia.org/wiki/Parmenides_(dialogue)) (from `Plato's Parmenides`)
+- `phi-173` **Plato's Laws** → [Laws (dialogue)](https://en.wikipedia.org/wiki/Laws_(dialogue)) (from `Plato's Laws`)
+- `phi-177` **Aristotelian corpus** → [Works of Aristotle](https://en.wikipedia.org/wiki/Works_of_Aristotle) (from `Aristotelian corpus`)
+- `phi-178` **Aristotle's categories** → [Categories (Aristotle)](https://en.wikipedia.org/wiki/Categories_(Aristotle)) (from `Aristotle's categories`)
+- `phi-181` **matter and form** → [Hylomorphism](https://en.wikipedia.org/wiki/Hylomorphism) (from `Matter and form`)
+- `phi-188` **Aristotle's Metaphysics** → [Metaphysics (Aristotle)](https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)) (from `Aristotle's Metaphysics`)
+- `phi-198` **practical wisdom** → [Phronesis](https://en.wikipedia.org/wiki/Phronesis) (from `Practical wisdom`)
 - `ps-004` **mental process** → [Cognition](https://en.wikipedia.org/wiki/Cognition) (from `Mental process`)
 - `ps-011` **nature and nurture** → [Nature versus nurture](https://en.wikipedia.org/wiki/Nature_versus_nurture) (from `Nature and nurture`)
 - `ps-024` **blank slate** → [Tabula rasa](https://en.wikipedia.org/wiki/Tabula_rasa) (from `Blank slate`)
@@ -1523,7 +1547,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (342)
+## Section redirects — no dedicated page (349)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1638,6 +1662,8 @@ Wikipedia treats these as part of another article. No link.
 - `bio-830` **resource partitioning** — `Resource partitioning` only redirects into `Ecological niche#Resource partitioning`
 - `bio-854` **net primary production** — `Net primary production` only redirects into `Primary production#GPP and NPP`
 - `bio-857` **pyramid of biomass** — `Pyramid of biomass` only redirects into `Ecological pyramid#Pyramid of biomass`
+- `bio-936` **honest signalling** — `Honest signalling` only redirects into `Signalling theory#Honest signals`
+- `bio-943` **cooperation in animals** — `Cooperation in animals` only redirects into `Cooperation#Cooperation in animals`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1754,6 +1780,11 @@ Wikipedia treats these as part of another article. No link.
 - `phi-020` **philosophical progress** — `Philosophical progress` only redirects into `Metaphilosophy#Progress`
 - `phi-055` **axiomatic method** — `Axiomatic method` only redirects into `Axiomatic system#Axiomatic method`
 - `phi-072` **semantic completeness** — `Semantic completeness` only redirects into `Completeness (logic)#Semantic completeness`
+- `phi-106` **arche** — `Arche` only redirects into `First principle#Ancient Greek philosophy`
+- `phi-137` **Socratic intellectualism** — `Socratic intellectualism` only redirects into `Moral intellectualism#Ancient moral intellectualism`
+- `phi-150` **third man argument** — `Third man argument` only redirects into `Parmenides (dialogue)#Third Man argument`
+- `phi-160` **Meno's paradox** — `Meno's paradox` only redirects into `Meno#Meno's paradox`
+- `phi-167` **justified true belief** — `Justified true belief` only redirects into `Definitions of knowledge#Justified true belief`
 - `ps-025` **substance dualism** — `Substance dualism` only redirects into `Mind–body dualism#Substance dualism`
 - `ps-050` **imageless thought** — `Imageless thought` only redirects into `Oswald Külpe#Imageless thought`
 - `ps-101` **WEIRD** — `WEIRD` only redirects into `Psychology#WEIRD bias`
@@ -1870,7 +1901,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2018)
+## No article found (2055)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2234,6 +2265,17 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-875` **ecosystem concept** — search suggests `Ecosystem engineer`, `Biology`, `Aquatic ecosystem`, `Species`, `Conservation biology`
 - `bio-877` **climate envelope** — search suggests `Species distribution modelling`, `Outline of biology`, `Human climate niche`, `Climate change and invasive species`, `Species distribution`
 - `bio-885` **Mediterranean scrub** — search suggests `Mediterranean forests, woodlands, and scrub`, `Coastal sage scrub`, `Mediterranean Sea`, `California chaparral and woodlands`, `Chaparral`
+- `bio-908` **range shift** — search suggests `Alfred G. Mayer`, `Human biology`, `Endemism`, `Lists of extinct species`, `Nuclear magnetic resonance spectroscopy of proteins`
+- `bio-915` **sustainable use**
+- `bio-919` **conservation effectiveness** — search suggests `Conservation biology`, `Evidence-based conservation`, `The Unreasonable Effectiveness of Mathematics in the Natural Sciences`, `Nature conservation`, `Conservation and restoration of cultural property`
+- `bio-920` **conservation prioritisation** — search suggests `Conservation and restoration of cultural property`, `Genetic erosion`, `Marxan`, `Marine coastal ecosystem`, `Biodiversity offsetting`
+- `bio-925` **animal learning**
+- `bio-940` **social insect**
+- `bio-975` **recombinant human insulin** — search suggests `Recombinant DNA`, `Insulin`, `Insulin-like growth factor 1`, `List of recombinant proteins`, `Growth hormone`
+- `bio-982` **human genome editing**
+- `bio-983` **dual-use research** — search suggests `Synthetic biology`, `Do-it-yourself biology`, `Michael Levin (biologist)`, `Gain-of-function research`, `Smithsonian Conservation Biology Institute`
+- `bio-984` **gene patent**
+- `bio-995` **replication**
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
@@ -3445,6 +3487,32 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
+- `phi-102` **Milesian school**
+- `phi-111` **flux and the unity of opposites** — search suggests `Unity of opposites`, `Dialectic`, `Heraclitus`, `Divergence theorem`, `Becoming (philosophy)`
+- `phi-114` **way of truth and the way of opinion** — search suggests `The Way of Kings`, `The Stormlight Archive`, `On Nature (Parmenides)`, `Born This Way (album)`, `Turtles all the way down`
+- `phi-121` **Leucippus and Democritus** — search suggests `Leucippus`, `Democritus`, `Pre-Socratic philosophy`, `Atomism`, `History of atheism`
+- `phi-123` **Presocratic sources problem** — search suggests `Pre-Socratic philosophy`, `History of philosophy`, `Ontology`, `Introduction to Metaphysics (Heidegger book)`, `Leucippus`
+- `phi-124` **Greek cosmogony** — search suggests `Cosmogony`, `Chaos (cosmogony)`, `Early Greek cosmology`, `Nyx`, `Erebus`
+- `phi-125` **inquiry into nature** — search suggests `The Wealth of Nations`, `Metaphysics`, `Inquiry`, `An Inquiry into the Good`, `Natural science`
+- `phi-128` **man is the measure of all things** — search suggests `Protagoras`, `Sophist`, `Peritrope`, `Theaetetus (dialogue)`, `Renaissance`
+- `phi-130` **nomos and physis** — search suggests `Physis`, `History of anarchism`, `Alexander (play)`, `Berserker`, `Angie Hobbs`
+- `phi-131` **rhetoric and philosophy**
+- `phi-135` **Socratic ignorance** — search suggests `Socrates`, `Socratic method`, `Socratic problem`, `I know that I know nothing`, `Edward Goodwin Ballard`
+- `phi-142` **Socratic definition**
+- `phi-143` **Socratic schools** — search suggests `Socratic questioning`, `Socratic method`, `Hellenistic philosophy`, `Pre-Socratic philosophy`, `Socrates`
+- `phi-147` **Platonic dialogue**
+- `phi-152` **justice in the Republic** — search suggests `Chief Justice of the Supreme Court of Korea`, `Ministry of Justice (South Korea)`, `Ministry of Justice (Czech Republic)`, `Ministry of Justice (Poland)`, `Ministry of Justice (Taiwan)`
+- `phi-162` **Plato's arguments for immortality** — search suggests `Phaedo`, `Republic (Plato)`, `Immortality`, `Plato`, `Socrates`
+- `phi-169` **problem of not-being** — search suggests `Ontology`, `P versus NP problem`, `Egocentric predicament`, `Hard problem of consciousness`, `Problem of evil`
+- `phi-175` **Plato's critique of writing and art** — search suggests `Plato's Atlantis`, `Phaedrus (dialogue)`, `Persecution and the Art of Writing`, `Allegorical interpretations of Plato`, `Armadillo shoe`
+- `phi-179` **Aristotelian substance** — search suggests `Aristotelianism`, `Unmoved mover`, `Aristotelian physics`, `Substance theory`, `Hylomorphism`
+- `phi-184` **teleology in nature** — search suggests `Teleology`, `Kant's teleology`, `Teleology in biology`, `Human nature`, `Teleological argument`
+- `phi-186` **motion and place in Aristotle** — search suggests `Aristotle`, `Physics (Aristotle)`, `Zeno's paradoxes`, `Potentiality and actuality`, `Unmoved mover`
+- `phi-187` **Aristotle's account of time** — search suggests `Physics (Aristotle)`, `Aristotle`, `Aristotle's views on women`, `Natural slavery`, `Aristotle's biology`
+- `phi-189` **being qua being**
+- `phi-194` **scientific demonstration**
+- `phi-197` **virtue as a mean** — search suggests `Golden mean (philosophy)`, `Virtue`, `Aristotelian ethics`, `Nicomachean Ethics`, `Virtue signalling`
+- `phi-200` **friendship in Aristotle** — search suggests `Friendship`, `Nicomachean Ethics`, `Aristotle and Dante Discover the Secrets of the Universe`, `Philia`, `Aristotle`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
 - `ps-030` **localisation of function** — search suggests `Id, ego and superego`, `Functional specialization (brain)`, `Neuropsychology`, `Lateralization of brain function`, `Interaural time difference`
 - `ps-033` **specific nerve energies** — search suggests `Perception`, `Pain theories`, `Sense`, `Physiological psychology`, `Parasympathetic nervous system`

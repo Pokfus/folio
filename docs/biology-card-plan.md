@@ -119,7 +119,7 @@ last subdeck, `bio-practice`, cards sampling, statistics, animal research, peer 
 — the Psychology plan's methods deck at a smaller scale, and for the same reason: a reader who cannot
 read an error bar cannot evaluate a finding. Where biology has live arguments — `bio-379` the extended
 synthesis, `bio-401` group selection, `bio-407` the biological species concept, `bio-875` the ecosystem concept,
-`bio-920` what conservation biology argues about — they are carded as arguments with the positions
+`bio-920` how conservation biologists set priorities — they are carded as arguments with the positions
 named, not resolved.
 
 **Fifth: the applied and contested subjects are carded as biology, not as opinion.** GM crops, gene
@@ -1462,9 +1462,9 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-915  Sustainable use
     bio-916  Conservation genetics
     bio-917  Ecosystem-based management
-    bio-918  Conservation and people
-    bio-919  Measuring conservation success
-    bio-920  What conservation biology argues about
+    bio-918  Community-based conservation
+    bio-919  Measuring conservation effectiveness
+    bio-920  Conservation prioritisation
 
 ## Behaviour, Health and Biology Today
 
@@ -1472,10 +1472,10 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-921  Animal behaviour
     bio-922  Innate behaviour
-    bio-923  Reflexes and taxes
+    bio-923  Taxis and kinesis
     bio-924  Fixed action patterns
     bio-925  Learned behaviour in animals
-    bio-926  Imprinting
+    bio-926  Filial imprinting
     bio-927  Ethology
     bio-928  Foraging behaviour
     bio-929  Optimal foraging theory
@@ -1494,7 +1494,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-942  Dominance hierarchies
     bio-943  Cooperation in animals
     bio-944  Tool use in animals
-    bio-945  Studying behaviour in the wild
+    bio-945  The ethogram
 
 ### Human health and disease — `bio-health`
 
@@ -1506,22 +1506,22 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-951  Malaria
     bio-952  Cholera
     bio-953  Non-communicable disease
-    bio-954  Cancer
+    bio-954  Cancer and metastasis
     bio-955  Cancer treatment
-    bio-956  Heart disease and its risk factors
+    bio-956  Coronary artery disease and its risk factors
     bio-957  Obesity
     bio-958  Type 2 diabetes as a public health problem
     bio-959  Genetic disease
     bio-960  Cystic fibrosis
     bio-961  Huntington's disease
     bio-962  Genetic screening
-    bio-963  Drugs and how they work
+    bio-963  Pharmacodynamics
     bio-964  Drug discovery
     bio-965  Clinical trials
-    bio-966  Antibiotic and antiviral medicines
+    bio-966  Antimicrobial medicines
     bio-967  Organ transplantation
     bio-968  Ageing and human health
-    bio-969  Global health inequality
+    bio-969  Health inequity
     bio-970  Public health and prevention
 
 ### Biotechnology and society — `bio-biotech`
@@ -1530,32 +1530,32 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-972  Fermentation in industry
     bio-973  Enzymes in biotechnology
     bio-974  Bioreactors
-    bio-975  Insulin production by genetic engineering
+    bio-975  Recombinant human insulin
     bio-976  Transgenic crops
-    bio-977  The GM crops debate
+    bio-977  Genetically modified food
     bio-978  Synthetic biology
     bio-979  Biofuels
     bio-980  Bioremediation
     bio-981  Stem cell therapy
     bio-982  Gene editing in humans
     bio-983  Biosecurity and dual-use research
-    bio-984  Patenting life
-    bio-985  Biotechnology and food security
+    bio-984  Gene patents
+    bio-985  Biofortification and food security
 
 ### Doing biology — `bio-practice`
 
-    bio-986  How biological knowledge is made
-    bio-987  Sampling and experimental design in biology
+    bio-986  Systematic reviews of biological evidence
+    bio-987  Simple random sampling in biology
     bio-988  Statistics in biology
     bio-989  Standard deviation and error bars
     bio-990  Statistical tests in biology
     bio-991  Fieldwork
     bio-992  The laboratory
-    bio-993  Animals in research
+    bio-993  The Three Rs in animal research
     bio-994  Peer review and publication
     bio-995  Replication in biology
     bio-996  Big data in biology
     bio-997  Citizen science
     bio-998  Science communication and public trust
     bio-999  Careers in the biological sciences
-    bio-1000  Where biology is going
+    bio-1000  The Human Cell Atlas
