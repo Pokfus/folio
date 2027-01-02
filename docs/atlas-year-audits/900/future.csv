@@ -1,0 +1,76 @@
+control,matched,table,id,name,kind,ll,lower,upper,dated,how,tradition,bounds900
+Oviedo,"[""oviedo""]",ATLAS_GAZETTEER,city:1159134927,Oviedo,town,"[-5.83,43.35]",,,[],,False,undated
+Leon,"[""leon""]",ATLAS_GAZETTEER,city:1159149689,León de Los Aldama,city,"[-101.702,21.152]",,,[],,False,undated
+Leon,"[""leon""]",ATLAS_GAZETTEER,city:1159146425,León,town,"[-86.879,12.436]",,,[],,False,undated
+Winchester,"[""winchester""]",ATLAS_PLACES,pl:q172157,Winchester,city,"[-1.3086,51.0633]",,,[],,False,undated
+Pavia,[],,,,,,,,,,,no exact registry match
+Pliska,[],,,,,,,,,,,no exact registry match
+Preslav,[],,,,,,,,,,,no exact registry match
+Fustat,[],,,,,,,,,,,no exact registry match
+Cairo,"[""cairo""]",ATLAS_GAZETTEER,city:1159151603,Cairo,capital,"[31.248,30.052]",969,,[],,False,False
+Bukhara,"[""bukhara""]",ATLAS_GAZETTEER,city:1159149337,Bukhara,town,"[64.43,39.78]",,,[],,False,undated
+Chang'an,"[""chang an""]",ATLAS_PLACES,pl:q6501000,Chang'an,site,"[108.8583,34.3083]",,,[],,False,undated
+Chang'an,"[""xi an"",""xian""]",ATLAS_GAZETTEER,city:1159151363,Xi'an,city,"[108.893,34.277]",,,[],,False,undated
+Luoyang,"[""luoyang""]",ATLAS_GAZETTEER,city:1159147063,Luoyang,city,"[112.468,34.682]",,,[],,False,undated
+Gyeongju,[],,,,,,,,,,,no exact registry match
+Jeonju,"[""chonju"",""jeonju""]",ATLAS_GAZETTEER,city:1159137925,Jeonju,town,"[127.14,35.831]",757,,[],w,False,True
+Songak,"[""kaesong""]",ATLAS_GAZETTEER,city:1159129631,Kaesong,town,"[126.564,37.964]",,,[],,False,undated
+Hariharalaya,[],,,,,,,,,,,no exact registry match
+Yasodharapura,[],,,,,,,,,,,no exact registry match
+Prague,"[""prague"",""praha""]",ATLAS_GAZETTEER,city:1159151359,Prague,capital,"[14.464,50.085]",701,,[],,False,True
+Krakow,"[""krakow""]",ATLAS_GAZETTEER,city:1159149709,Kraków,town,"[19.958,50.062]",,,[],,False,undated
+Gniezno,[],,,,,,,,,,,no exact registry match
+Kyiv,"[""kiev"",""kyiv""]",ATLAS_GAZETTEER,city:1159151495,Kyiv,capital,"[30.515,50.435]",482,,[],,False,True
+Novgorod,"[""novgorod""]",ATLAS_GAZETTEER,adm1:rus:ru-ngr,Novgorod,admin1,"[31.994,58.219]",,,[],,False,non-city
+Novgorod,"[""novgorod""]",ATLAS_GAZETTEER,city:1159150695,Nizhny Novgorod,city,"[43.998,56.335]",1221,,[],,False,False
+Novgorod,"[""novgorod"",""veliky novgorod""]",ATLAS_GAZETTEER,city:1159146503,Veliky Novgorod,town,"[31.33,58.5]",859,,[],,False,True
+Dublin,"[""dublin""]",ATLAS_GAZETTEER,city:1159151309,Dublin,capital,"[-6.251,53.335]",,,[],,False,undated
+York,"[""york""]",ATLAS_PLACES,pl:q42462,York,city,"[-1.0833,53.95]",,,[],,False,undated
+Venice,"[""venice""]",ATLAS_GAZETTEER,city:1159150277,Venice,town,"[12.335,45.439]",421,,[],,False,True
+Paris,"[""paris""]",ATLAS_GAZETTEER,city:1159151613,Paris,capital,"[2.331,48.869]",-400,,[],,False,True
+Baghdad,"[""baghdad""]",ATLAS_GAZETTEER,city:1159151547,Baghdad,capital,"[44.392,33.341]",762,,[],,False,True
+Bagan,"[""pagan""]",ATLAS_GAZETTEER,pt:1159104751,Pagan,island,"[145.785,18.12]",,,[],,False,non-city
+Angkor,"[""siem reap""]",ATLAS_GAZETTEER,city:1159150325,Siem Reap,town,"[103.85,13.367]",,,[],,False,undated
+Amsterdam,"[""amsterdam""]",ATLAS_GAZETTEER,city:1159151519,Amsterdam,capital,"[4.915,52.352]",1300,,[],,False,False
+Oslo,"[""kristiania"",""oslo""]",ATLAS_GAZETTEER,city:1159151281,Oslo,capital,"[10.748,59.919]",,,"[[1624,1876,""Christiania"",""Q585""],[1877,1924,""Kristiania"",""Q585""]]",,False,undated
+Riga,"[""riga""]",ATLAS_GAZETTEER,city:1159150811,Riga,capital,"[24.1,56.95]",1201,,[],,False,False
+Stockholm,"[""stockholm""]",ATLAS_GAZETTEER,city:1159151507,Stockholm,capital,"[18.095,59.353]",1187,,[],,False,False
+Berlin,"[""berlin""]",ATLAS_GAZETTEER,city:1159151529,Berlin,capital,"[13.4,52.524]",1244,,[],,False,False
+Moscow,"[""moscow""]",ATLAS_GAZETTEER,adm1:rus:ru-mow,Moscow Oblast,admin1,"[38.627,55.271]",,,[],,False,non-city
+Moscow,"[""moscow"",""moskva""]",ATLAS_GAZETTEER,adm1:rus:ru-mos,Moscow,admin1,"[37.601,55.752]",,,[],,False,non-city
+Moscow,"[""moscow"",""moskva""]",ATLAS_GAZETTEER,city:1159151585,Moscow,capital,"[37.614,55.754]",1147,,[],c,False,False
+St Petersburg,"[""leningrad"",""saint petersburg""]",ATLAS_GAZETTEER,adm1:rus:ru-len,Leningrad,admin1,"[33.652,60.084]",,,[],,False,non-city
+St Petersburg,"[""saint petersburg"",""sankt peterburg""]",ATLAS_GAZETTEER,adm1:rus:ru-spe,Saint Petersburg,admin1,"[30.326,59.759]",,,[],,False,non-city
+St Petersburg,"[""saint petersburg"",""sankt peterburg"",""st petersburg""]",ATLAS_GAZETTEER,city:1159151291,Saint Petersburg,city,"[30.314,59.941]",1703,,[],,False,False
+New Amsterdam,"[""new amsterdam""]",ATLAS_PLACES,pl:q223308,New Amsterdam,site,"[-74.0124,40.7037]",1624,,[],o,False,False
+New Amsterdam,"[""new york""]",ATLAS_GAZETTEER,adm1:usa:us-ny,New York,admin1,"[-75.074,43.232]",,,[],,False,non-city
+New Amsterdam,"[""new york"",""new york city""]",ATLAS_GAZETTEER,city:1159151575,New York City,city,"[-73.982,40.752]",1624,,[],,False,False
+Québec,"[""quebec"",""quebec city""]",ATLAS_GAZETTEER,city:1159151065,Quebec City,town,"[-71.246,46.84]",1608,,[],,False,False
+Jamestown,"[""jamestown""]",ATLAS_PLACES,pl:q30970,"Jamestown, Saint Helena",city,"[-5.7179,-15.9251]",,,[],,False,undated
+Jamestown,"[""jamestown""]",ATLAS_PLACES,pl:q323813,Jamestown,town,"[-76.7775,37.2092]",1607,,[],,False,False
+Philadelphia,"[""philadelphia""]",ATLAS_GAZETTEER,city:1159151243,Philadelphia,city,"[-75.172,40.002]",1682,,[],,False,False
+Buenos Aires,"[""buenos aires""]",ATLAS_GAZETTEER,city:1159151559,Buenos Aires,capital,"[-58.399,-34.601]",1580,,[],,False,False
+Buenos Aires,"[""buenos aires""]",ATLAS_GAZETTEER,lake:87,Buenos Aires,lake,"[-71.409,-46.511]",,,[],,False,non-city
+Rio de Janeiro,"[""rio de janeiro""]",ATLAS_GAZETTEER,city:1159151619,Rio de Janeiro,city,"[-43.227,-22.923]",1565,,[],,False,False
+Salvador,"[""salvador""]",ATLAS_GAZETTEER,city:1159151453,Salvador,city,"[-38.482,-12.968]",,,[],,False,undated
+Cape Town,"[""cape town""]",ATLAS_GAZETTEER,city:1159151583,Cape Town,capital,"[18.433,-33.918]",,,[],,False,undated
+Marrakesh,"[""marrakech"",""marrakesh""]",ATLAS_GAZETTEER,city:1159150675,Marrakesh,town,"[-8.002,31.632]",,,[],,False,undated
+Timbuktu,"[""timbuktu""]",ATLAS_PLACES,pl:q9427,Timbuktu,city,"[-2.9994,16.7733]",1100,,[],c,True,False
+Mrauk U,[],,,,,,,,,,,no exact registry match
+Ayutthaya,"[""ayutthaya"",""phra nakhon si ayutthaya""]",ATLAS_GAZETTEER,city:1159134449,Phra Nakhon Si Ayutthaya,town,"[100.568,14.359]",,,[],,False,undated
+Ava,[],,,,,,,,,,,no exact registry match
+Chiang Mai,"[""chiang mai""]",ATLAS_GAZETTEER,city:1159149407,Chiang Mai,town,"[98.98,18.8]",,,[],,False,undated
+Batavia,"[""batavia"",""jakarta""]",ATLAS_GAZETTEER,city:1159151599,Jakarta,capital,"[106.827,-6.172]",1527,,"[[1527,1618,""Jayakarta"",""Q3630""],[1619,1941,""Batavia"",""Q1199713""]]",,False,False
+Manila,"[""manila""]",ATLAS_GAZETTEER,city:1159151525,Manila,capital,"[120.98,14.606]",1571,,[],,False,False
+Bombay,"[""bombay"",""mumbai""]",ATLAS_GAZETTEER,city:1159151611,Mumbai,city,"[72.855,19.019]",1507,,"[[1534,1660,""Bombaim"",""Q1156""],[1661,1994,""Bombay"",""Q1156""]]",,False,False
+Madras,"[""chennai"",""madras""]",ATLAS_GAZETTEER,city:1159151431,Chennai,city,"[80.278,13.092]",,,"[[1639,1995,""Madras"",""Q1352""]]",,False,undated
+Calcutta,"[""calcutta"",""kolkata""]",ATLAS_GAZETTEER,city:1159151617,Kolkata,city,"[88.323,22.497]",,,"[[1690,2000,""Calcutta"",""Q1348""]]",,False,undated
+Delhi,"[""new delhi""]",ATLAS_GAZETTEER,city:1159151541,New Delhi,capital,"[77.2,28.6]",1911,,[],,False,False
+Delhi,"[""delhi""]",ATLAS_GAZETTEER,city:1159151405,Delhi,city,"[77.228,28.672]",-510,,[],,False,True
+Karakorum,"[""karakorum""]",ATLAS_PLACES,pl:q62677,Karakorum,site,"[102.8238,47.1975]",1220,,[],o,True,False
+Dadu,"[""beijing""]",ATLAS_GAZETTEER,adm1:chn:cn-bj,Beijing,admin1,"[116.471,40.353]",,,[],,False,non-city
+Dadu,"[""beijing"",""dadu""]",ATLAS_GAZETTEER,city:1159151595,Beijing,capital,"[116.386,39.931]",,,"[[1199,1201,""Zhongdu"",""Q956""],[1399,1401,""Beiping"",""Q956""]]",,False,undated
+Dadu,"[""dadu""]",ATLAS_GAZETTEER,river:1159116839,Dadu,river,"[101.88,30.908]",,,[],,False,non-city
+Shangdu,"[""shangdu""]",ATLAS_PLACES,pl:q471765,Shangdu,site,"[116.1852,42.358]",1256,,"[[1256,1263,""Kaiping"",""Q471765""]]",o,False,False
+Tokyo,"[""edo"",""tokyo""]",ATLAS_GAZETTEER,city:1159151609,Tokyo,capital,"[139.749,35.687]",,,"[[1590,1867,""Edo"",""Q215646""]]",,False,undated
+Sydney,"[""sydney""]",ATLAS_GAZETTEER,city:1159151623,Sydney,city,"[151.183,-33.918]",,,[],,False,undated

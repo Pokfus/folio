@@ -1,0 +1,7 @@
+key,point,lon,lat,source,reason
+P400a,Ganzhou,114.933,25.831,P400,Jiangxi namesake. Use P400 in the Hexi corridor.
+P507,Hariharalaya,104.86707,11.44161,cities500 1825322,Roluos namesake south of Phnom Penh. Use the temple group locator P507a.
+P606,Jamestown,-73.95347,40.71427,cities500 5144580,Brooklyn namesake of Williamsburg. Use Jamestown P606a.
+P192a,Newfoundland,-60.0,53.23,P192,Provincial locator in Labrador. Use the island point P192.
+P560,Old Dongola,30.47689,19.18163,cities500 363417,Modern Dongola is a separate place. Use P560a and the actual seat.
+P417,Shiwei,119.9,51.33333,cities500 2034859,Modern town name is unsafe evidence for Shiwei territory.

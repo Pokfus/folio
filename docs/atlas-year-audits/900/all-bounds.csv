@@ -1,0 +1,6 @@
+id,table,name,kind,ll,years,reason,dated
+pl:q34217,ATLAS_PLACES,Oxford,city,"[-1.2578,51.7519]","[901,null]",,[]
+city:1159151285,ATLAS_GAZETTEER,Lahore,city,"[74.348,31.562]","[901,null]",w,[]
+city:1159149529,ATLAS_GAZETTEER,Pskov,town,"[28.33,57.83]","[903,null]",,[]
+city:1159139065,ATLAS_GAZETTEER,Poznań,town,"[16.9,52.406]","[901,null]",w,[]
+city:1159139051,ATLAS_GAZETTEER,Wrocław,town,"[17.03,51.11]","[901,null]",,[]

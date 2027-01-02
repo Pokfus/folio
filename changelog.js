@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2534", released: "2027-01-02T05:15Z" };
+window.FOLIO_VERSION = { v: "1.2535", released: "2027-01-02T13:05Z" };
 
 window.CHANGELOG = [
   {
     d: "2027-01-02",
     t: "Biology and Astronomy reach 1,000 cards each",
     items: [
+      "<b>Biology</b>, <b>Astronomy</b> and <b>Philosophy</b> gain 200 cards each, <b>Palaeontology</b> and <b>Economics</b> 100 each, with 3,239 follow-ups, 668 new glossary entries and 73 revisions.",
       "The <b>Glossary</b> explains why Saturn’s rings are hard to date, how starlight revealed the rings of Uranus and how Egyptian flintworkers made ripples in stone.",
       "The <b>Glossary</b> explains the missing year on Tutankhamun’s stela, why the Riace bronzes may be the same age and how ribosomes join amino acids.",
       "New questions cover Asian trade, Korea’s royal observatory and two flybys in the Kuiper belt, and the Falernian wine card clarifies Galen’s drinking ages.",
@@ -51,14 +52,15 @@ window.CHANGELOG = [
       "The <b>Lusitania</b> card now marks the wreck off Ireland, the railway card locates Skerne Bridge, and the glossary explains how quartzite breaks.",
       "New practice questions cover Greek armour, Roman emblems, early electron microscopes, Korean epitaphs and Japanese artefacts.",
       "The glossary distinguishes the Shōsōin medicines from the wider collection and links the priest-king to the right figure in India and Mesopotamia.",
-      "<b>Biology</b> and <b>Astronomy</b> each gain 200 cards and <b>Philosophy</b> gains 100, with 2,038 follow-up questions, 434 new glossary entries and 40 revised definitions.",
       "Follow-up questions about a card’s details are now written by hand, each a full sentence with clues, in place of automatic ones.",
       "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
       "One question is removed from <b>What share?</b>.",
       "Date questions are now written by hand, one for each date on a card, in place of garbled automatic ones.",
       "47 cards, mostly in the history collections, are corrected: some that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
-      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks."
+      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks.",
+      "Islands shared by several countries, such as <b>Great Britain</b>, Ireland and Borneo, are now highlighted whole on card maps and in Find it.",
+      "28 more plains, plateaus, islands, seas and lakes, such as the <b>East European Plain</b>, are now highlighted areas on their maps instead of dots."
     ],
   },
   {

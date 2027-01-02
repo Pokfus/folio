@@ -1,0 +1,9 @@
+dataset,id,ei,from,to,fi,kind,unlinked,cls,area,fingerprint,parts,base,names,seats,partners,cards,qid
+local,pol:kingdom_of_asturias,201,879,909,1793,polity,True,1,126560,424e3bbf47f743bfe56071b1d2895170236b4d2adf3234813af452c09fbf4d5a,4,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,724,731,1862,polity,True,1,77106,bfa7e4ee8356442ec2817378506cec134f7a453d5c830039524c3cbf26c66bf1,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,732,749,1870,polity,True,1,77106,bfa7e4ee8356442ec2817378506cec134f7a453d5c830039524c3cbf26c66bf1,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,750,754,1895,polity,True,1,77373,28861caf95fcbef5ce17d22ae99fbf99d64fece4c71df4bbed3791ed6493fa1d,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,755,824,1920,polity,True,1,77395,e45f6bfc04b4a1209a888b88c358b72b2691317a9b01916afead8c323cfa00aa,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,825,869,2039,polity,True,1,121284,4da8ea440bc953b5dbf3d2daf0e48089453a3d61109214bdf13077bcba8500d1,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,870,877,2137,polity,True,1,122233,ac681f1ab6a29249ca92d8c80568d89ecc6d176f90715bc5cf404e1eda5424bd,6,Kingdom of Asturias,[],[],[],[],Q231392
+main,pol:kingdom_of_asturias,248,878,909,2179,polity,True,1,126560,424e3bbf47f743bfe56071b1d2895170236b4d2adf3234813af452c09fbf4d5a,4,Kingdom of Asturias,[],[],[],[],Q231392

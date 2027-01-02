@@ -1,0 +1,65 @@
+build,line,text
+original,2,"The drag rule's self-test (synthetic frames with CI's numbers: runs 3627 and 3635 — 7 of 1,172 frames over 100 ms, worst 150 ms, the release frames inside the count)"
+original,12,"WebGL2 renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+original,14,"Frame intervals, ms (rAF to rAF), pooled over 3 repeats of each gesture; v2 = #map (rivers and lakes on); +relief = v2 with relief; v1 (deleted in Phase 5) is the constants V1_REF: drag 200, wheel 333.2, pinch 350, scrub 150 ms pooled p90, heap undefined MB"
+original,16,gesture   target        n    mean     p50     p90     p95     p99     max  >50ms   per-repeat p95 (median)
+original,18,"(v2 stage0: the drag with the gesture stage forced to 0 and locked — full resolution, the view's own level — reported, not gated; the learnt stage after the gestures was 2, escalations 17, stalls ignored 23, GPU timer false)"
+original,26,"drag      v2         during the gesture: n 1178 p90    33.3 max   150.0;  release frames: 133.4 / 133.4 / 116.7 ms, worst 133.4 ms"
+original,27,"drag      v2+relief  during the gesture: n 1160 p90    33.3 max   150.1;  release frames: 83.3 / 83.3 / 166.6 ms, worst 166.6 ms"
+original,28,"pinch     v2         during the gesture: n 400 p90    49.9 max    83.4;  release frames: 183.4 / 83.3 / 133.3 / 133.3 / 99.9 / 116.7 ms, worst 183.4 ms at LOD 1: 132904 tri + 40494 seg, 5467 river, 15173 lake seg, 14579 lake tri, 240 draws"
+original,29,"pinch     v2+relief  during the gesture: n 401 p90    49.9 max   150.0;  release frames: 166.6 / 83.4 / 183.3 / 83.4 / 166.6 / 133.4 ms, worst 183.3 ms at LOD 1: 145544 tri + 44701 seg, 5731 river, 26464 lake seg, 25935 lake tri, 303 draws"
+original,30,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 601 ms max 614; compose p50 476 ms max 537; upload p50 16.7 ms max 33.7; 0 8.9 MB 177+150+20.1 ms, 1:2-0 4.0 MB 593+246+16.7 ms, 1:3-0 4.5 MB 601+480+1.8 ms, 1:0-0 4.2 MB 608+476+33.7 ms, 1:1-0 4.2 MB 614+537+1.8 ms"
+original,32,"ready: v2 9042 ms (fetch 149 ms, 3018212 bytes, first paint 921 ms, worker 3439 ms; water 4355348 bytes in 351 ms)"
+original,33,"v2 levels: 0:55167tri/33496seg/223ms 1:244228tri/156611seg/600ms 2:1362749tri/882018seg/2334ms; uploads ms {""0"":6,""1"":13,""2"":116}; water levels: 0:2945riv/3213lake/2917tri/25ms 1:32877riv/54634lake/52760tri/143ms 2:246109riv/883590lake/888163tri/2655ms"
+original,34,"v2 renderer draw time (CPU side, ms): p50 0.40, max 19.80; last frame: level 0, 91614 triangles + 21710 segments in 157 draw calls; gesture stage 2 (0 none, 1 half resolution, 2 half resolution and one coarser level during a gesture — learnt in the rehearsals)"
+original,35,"JS heap: v2 65 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+original,39,view                 km/px   LOD  tiles   triangles  segments   rivers  lakeSeg  lakeTri  relief   draws    mean     p95     max   history tri/seg/faces
+original,53,The Full Atlas on at the widest view (stacks removed: every flagged place and polity is its own mark)
+original,55,gesture   target        n    mean     p50     p90     p95     p99     max  >50ms
+original,59,"marks at the start: 757 drawn of 763 laid out (mode full); the marks' own pass: mean 0.72 ms, p95 1.50 ms, max 7.80 ms over 600 frames (the labels' whole pass p95 1.90 ms)"
+original,61,"Marks drawn in a still frame of the Full Atlas, per fixed view (budget in brackets)"
+original,78,view                 km/px   LOD  tiles   triangles  segments   rivers  lakeSeg  lakeTri  relief   draws    mean     p95     max   history tri/seg/faces
+original,92,"the #map?perf overlay at the cap, relief on:"
+original,93,gesture stage 2 (learnt 2)  escalations 81  recoveries 14  stalls ignored 72  heap 65 MB
+original,94,frame ms (last 120): mean 93.5  p95 266.7  max 366.6
+original,95,draw 11.90 ms  47019 tri  23951 seg  251 calls
+original,96,water: 5045 river seg  9422 lake seg  9188 lake tri  level 1  tiles 0/0 (6 resident)
+original,97,"relief: on strength 0.70 fade 1.00  patches 2/2 (5 resident, 25.8 MB fetched)  detail 0/0 mix 0.00 (35 resident, 0.4 MB fetched)"
+original,98,LOD 1 (core 1)  6.000 km/px  zoom 3.58  gesture stage 2
+original,99,"tiles: 0 drawn, 0 parents, 0 wanted, 0 pending, 3 resident, 3 fetched (590 KB), 0 evicted"
+original,100,lakes culled: 18 tri  24 seg (under 2 px²)
+original,101,"labels: 28 placed of 122 (normal, phone)  layout 24.8 ms (p95 95.0)  sprites 1.9 ms (p95 9.2)  draw 0.10 ms (p95 0.40)"
+original,102,year 216 BC  alive 27  history 16 faces 6980 tri 1242 seg  meshes 289  year change p95 2.40 ms
+original,103,heap 65 MB  dpr 1  792×644  phone
+installed,2,"The drag rule's self-test (synthetic frames with CI's numbers: runs 3627 and 3635 — 7 of 1,172 frames over 100 ms, worst 150 ms, the release frames inside the count)"
+installed,12,"WebGL2 renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+installed,14,"Frame intervals, ms (rAF to rAF), pooled over 3 repeats of each gesture; v2 = #map (rivers and lakes on); +relief = v2 with relief; v1 (deleted in Phase 5) is the constants V1_REF: drag 200, wheel 333.2, pinch 350, scrub 150 ms pooled p90, heap undefined MB"
+installed,16,gesture   target        n    mean     p50     p90     p95     p99     max  >50ms   per-repeat p95 (median)
+installed,18,"(v2 stage0: the drag with the gesture stage forced to 0 and locked — full resolution, the view's own level — reported, not gated; the learnt stage after the gestures was 1, escalations 20, stalls ignored 24, GPU timer false)"
+installed,26,"drag      v2         during the gesture: n 1182 p90    33.4 max   116.7;  release frames: 116.6 / 133.3 / 116.7 ms, worst 133.3 ms"
+installed,27,"drag      v2+relief  during the gesture: n 1175 p90    33.3 max   149.9;  release frames: 116.7 / 150.1 / 116.7 ms, worst 150.1 ms"
+installed,28,"pinch     v2         during the gesture: n 403 p90    33.4 max   100.0;  release frames: 116.6 / 83.3 / 116.7 / 166.6 / 200.1 / 150.0 ms, worst 200.1 ms at LOD 1: 135990 tri + 39826 seg, 5529 river, 14807 lake seg, 14261 lake tri, 238 draws"
+installed,29,"pinch     v2+relief  during the gesture: n 403 p90    49.9 max   100.0;  release frames: 200.0 / 116.7 / 216.7 / 133.3 / 150.0 / 100.0 ms, worst 216.7 ms at LOD 1: 143066 tri + 43860 seg, 5363 river, 26449 lake seg, 25917 lake tri, 306 draws"
+installed,30,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 582 ms max 643; compose p50 560 ms max 706; upload p50 5.2 ms max 27.5; 0 8.9 MB 382+280+27.5 ms, 1:3-0 4.5 MB 538+342+4.7 ms, 1:0-0 4.2 MB 582+560+11.6 ms, 1:1-0 4.2 MB 637+573+5.2 ms, 1:2-0 4.0 MB 643+706+2.5 ms"
+installed,32,"ready: v2 8335 ms (fetch 227 ms, 3018212 bytes, first paint 1118 ms, worker 3158 ms; water 4355348 bytes in 152 ms)"
+installed,33,"v2 levels: 0:55167tri/33496seg/272ms 1:244228tri/156611seg/568ms 2:1362749tri/882018seg/1979ms; uploads ms {""0"":2,""1"":4,""2"":46}; water levels: 0:2945riv/3213lake/2917tri/29ms 1:32877riv/54634lake/52760tri/164ms 2:246109riv/883590lake/888163tri/2310ms"
+installed,34,"v2 renderer draw time (CPU side, ms): p50 0.40, max 1.30; last frame: level 0, 92006 triangles + 21732 segments in 157 draw calls; gesture stage 1 (0 none, 1 half resolution, 2 half resolution and one coarser level during a gesture — learnt in the rehearsals)"
+installed,35,"JS heap: v2 65 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+installed,39,view                 km/px   LOD  tiles   triangles  segments   rivers  lakeSeg  lakeTri  relief   draws    mean     p95     max   history tri/seg/faces
+installed,53,The Full Atlas on at the widest view (stacks removed: every flagged place and polity is its own mark)
+installed,55,gesture   target        n    mean     p50     p90     p95     p99     max  >50ms
+installed,59,"marks at the start: 757 drawn of 763 laid out (mode full); the marks' own pass: mean 0.72 ms, p95 1.60 ms, max 14.80 ms over 600 frames (the labels' whole pass p95 2.00 ms)"
+installed,61,"Marks drawn in a still frame of the Full Atlas, per fixed view (budget in brackets)"
+installed,78,view                 km/px   LOD  tiles   triangles  segments   rivers  lakeSeg  lakeTri  relief   draws    mean     p95     max   history tri/seg/faces
+installed,92,"the #map?perf overlay at the cap, relief on:"
+installed,93,gesture stage 2 (learnt 2)  escalations 88  recoveries 14  stalls ignored 68  heap 65 MB
+installed,94,frame ms (last 120): mean 81.0  p95 250.1  max 350.0
+installed,95,draw 0.60 ms  11463 tri  5485 seg  111 calls
+installed,96,water: 453 river seg  2164 lake seg  1854 lake tri  level 0  tiles 0/0 (6 resident)
+installed,97,"relief: off strength 0.70 fade 1.00  patches 0/2 (5 resident, 25.8 MB fetched)  detail 0/0 mix 0.00 (30 resident, 0.4 MB fetched)"
+installed,98,LOD 0 (core 0)  6.000 km/px  zoom 3.58  gesture stage 2 half-res coarser
+installed,99,"tiles: 0 drawn, 0 parents, 0 wanted, 0 pending, 3 resident, 3 fetched (590 KB), 0 evicted"
+installed,100,lakes culled: 0 tri  0 seg (under 2 px²)
+installed,101,"labels: 30 placed of 126 (normal, phone)  layout 23.9 ms (p95 86.5)  sprites 2.7 ms (p95 8.9)  draw 0.30 ms (p95 0.50)"
+installed,102,year 216 BC  alive 27  history 16 faces 3193 tri 1049 seg  meshes 357  year change p95 2.50 ms
+installed,103,heap 65 MB  dpr 1  792×644  phone

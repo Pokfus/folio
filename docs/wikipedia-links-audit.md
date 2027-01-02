@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12670 | the title is the article |
-| `redirect-variant` | 673 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12835 | the title is the article |
+| `redirect-variant` | 688 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1213 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1231 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 349 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2055 | nothing matched; no link |
+| `section-redirect` | 363 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
+| `none` | 2140 | nothing matched; no link |
 
-**14699 of 17241 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14897 of 17541 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1213)
+## Redirected to a differently named article — check each (1231)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -289,6 +289,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-157` **economic profit** → [Profit (economics)](https://en.wikipedia.org/wiki/Profit_(economics)) (from `Economic profit`)
 - `ec-159` **shutdown point** → [Shutdown (economics)](https://en.wikipedia.org/wiki/Shutdown_(economics)) (from `Shutdown point`)
 - `ec-171` **monopoly pricing** → [Monopoly price](https://en.wikipedia.org/wiki/Monopoly_price) (from `Monopoly pricing`)
+- `ec-207` **asymmetric information** → [Information asymmetry](https://en.wikipedia.org/wiki/Information_asymmetry) (from `Asymmetric information`)
+- `ec-224` **real GDP** → [Real gross domestic product](https://en.wikipedia.org/wiki/Real_gross_domestic_product) (from `Real GDP`)
+- `ec-237` **index numbers** → [Index (economics)](https://en.wikipedia.org/wiki/Index_(economics)) (from `Index numbers`)
+- `ec-247` **net exports** → [Balance of trade](https://en.wikipedia.org/wiki/Balance_of_trade) (from `Net exports`)
+- `ec-253` **household consumption** → [Consumption (economics)](https://en.wikipedia.org/wiki/Consumption_(economics)) (from `Household consumption`)
+- `ec-287` **German hyperinflation** → [Hyperinflation in the Weimar Republic](https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic) (from `German hyperinflation`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
@@ -781,6 +787,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `pal-052` **geological timescale** → [Geologic time scale](https://en.wikipedia.org/wiki/Geologic_time_scale) (from `Geological timescale`)
 - `pal-092` **potassium–argon dating** → [K–Ar dating](https://en.wikipedia.org/wiki/K%E2%80%93Ar_dating) (from `Potassium–argon dating`)
 - `pal-114` **asphalt seeps** → [Tar pit](https://en.wikipedia.org/wiki/Tar_pit) (from `Asphalt seeps`)
+- `pal-152` **ichnotaxa** → [Ichnotaxon](https://en.wikipedia.org/wiki/Ichnotaxon) (from `Ichnotaxa`)
+- `pal-191` **computed tomography** → [CT scan](https://en.wikipedia.org/wiki/CT_scan) (from `Computed tomography`)
+- `pal-200` **finite element analysis** → [Finite element method](https://en.wikipedia.org/wiki/Finite_element_method) (from `Finite element analysis`)
+- `pal-237` **multicellularity** → [Multicellular organism](https://en.wikipedia.org/wiki/Multicellular_organism) (from `Multicellularity`)
+- `pal-246` **Ediacaran Period** → [Ediacaran](https://en.wikipedia.org/wiki/Ediacaran) (from `Ediacaran Period`)
 - `pal-637` **Dinosauria** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Dinosauria`)
 - `pal-645` **non-avian dinosaur** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Non-avian dinosaur`)
 - `pal-661` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
@@ -810,6 +821,13 @@ The answer redirects to an article with another name. Most are the same subject 
 - `phi-181` **matter and form** → [Hylomorphism](https://en.wikipedia.org/wiki/Hylomorphism) (from `Matter and form`)
 - `phi-188` **Aristotle's Metaphysics** → [Metaphysics (Aristotle)](https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)) (from `Aristotle's Metaphysics`)
 - `phi-198` **practical wisdom** → [Phronesis](https://en.wikipedia.org/wiki/Phronesis) (from `Practical wisdom`)
+- `phi-237` **Yoga philosophy** → [Yoga (philosophy)](https://en.wikipedia.org/wiki/Yoga_(philosophy)) (from `Yoga philosophy`)
+- `phi-257` **Gautama Buddha** → [The Buddha](https://en.wikipedia.org/wiki/The_Buddha) (from `Gautama Buddha`)
+- `phi-259` **dukkha** → [Duḥkha](https://en.wikipedia.org/wiki/Du%E1%B8%A5kha) (from `Dukkha`)
+- `phi-262` **anicca** → [Impermanence (Buddhism)](https://en.wikipedia.org/wiki/Impermanence_(Buddhism)) (from `Anicca`)
+- `phi-263` **dependent origination** → [Pratītyasamutpāda](https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da) (from `Dependent origination`)
+- `phi-265` **five aggregates** → [Skandha](https://en.wikipedia.org/wiki/Skandha) (from `Five aggregates`)
+- `phi-299` **Daoism** → [Taoism](https://en.wikipedia.org/wiki/Taoism) (from `Daoism`)
 - `ps-004` **mental process** → [Cognition](https://en.wikipedia.org/wiki/Cognition) (from `Mental process`)
 - `ps-011` **nature and nurture** → [Nature versus nurture](https://en.wikipedia.org/wiki/Nature_versus_nurture) (from `Nature and nurture`)
 - `ps-024` **blank slate** → [Tabula rasa](https://en.wikipedia.org/wiki/Tabula_rasa) (from `Blank slate`)
@@ -1406,7 +1424,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (119)
+## Disambiguation pages that could not be settled (122)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1498,6 +1516,9 @@ Pick the right article by hand, or leave the card without a link.
 - `me-074` **polyvalence** — `Polyvalence` is a disambiguation page; its links: `Polyvalence (music)`
 - `me-209` **independent invention** — `Independent invention` is a disambiguation page
 - `me-267` **sanga** — `Sanga` is a disambiguation page; its links: `Sanga District`, `Nasiksthan Sanga`, `Rana Sanga`, `Sanga, Angola`, `Sanga, Bhiwani`, `Sanga, Gabon`
+- `pal-156` **borings** — `Boring` is a disambiguation page; its links: `Boring, Maryland`, `Boring, Oregon`, `Boring, Tennessee`, `Boring (earth)`, `Boring (manufacturing)`, `David Boring`
+- `pal-175` **field jacket** — `Field jacket` is a disambiguation page; its links: `M-1941 field jacket`, `M-1951 field jacket`, `M-1965 field jacket`
+- `phi-202` **political animal** — `Political Animal` is a disambiguation page; its links: `Political Animals (miniseries)`, `Political Animals (rugby)`, `Political Animal (radio show)`, `Political Animals (video game)`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1547,7 +1568,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (349)
+## Section redirects — no dedicated page (363)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1686,6 +1707,15 @@ Wikipedia treats these as part of another article. No link.
 - `ec-158` **normal profit** — `Normal profit` only redirects into `Profit (economics)#Normal profit`
 - `ec-193` **negative externality** — `Negative externality` only redirects into `Externality#Negative`
 - `ec-194` **positive externality** — `Positive externality` only redirects into `Externality#Positive`
+- `ec-213` **agency relationship** — `Agency relationship` only redirects into `Law of agency#Agency relationships`
+- `ec-225` **GDP per capita** — `GDP per capita` only redirects into `Gross domestic product#GDP per capita`
+- `ec-241` **unemployment rate** — `Unemployment rate` only redirects into `Unemployment#Measurement`
+- `ec-258` **types of unemployment** — `Types of unemployment` only redirects into `Unemployment#Definitions, types, and theories`
+- `ec-261` **cyclical unemployment** — `Cyclical unemployment` only redirects into `Unemployment#Cyclical unemployment`
+- `ec-266` **labour force participation rate** — `Labour force participation rate` only redirects into `Unemployment#Labor force participation rate`
+- `ec-277` **inflation expectations** — `Inflation expectations` only redirects into `Inflation#Inflation expectations`
+- `ec-282` **costs of inflation** — `Costs of inflation` only redirects into `Inflation#Negative`
+- `ec-290` **deflationary spiral** — `Deflationary spiral` only redirects into `Deflation#Deflationary spiral`
 - `eg-018` **Faiyum A culture** — `Faiyum A culture` only redirects into `Prehistoric Egypt#Faiyum A culture`
 - `eg-096` **Heb-sed court** — `Heb-sed court` only redirects into `Pyramid of Djoser#Heb-sed court`
 - `eg-100` **Meidum Pyramid** — `Meidum Pyramid` only redirects into `Meidum#Pyramid`
@@ -1774,6 +1804,7 @@ Wikipedia treats these as part of another article. No link.
 - `pal-115` **natural mummification** — `Natural mummification` only redirects into `Mummy#Natural`
 - `pal-116` **subfossil** — `Subfossil` only redirects into `Fossil#Subfossils`
 - `pal-118` **preservation potential** — `Preservation potential` only redirects into `Taphonomy#Taphonomic biases in the fossil record`
+- `pal-199` **geometric morphometrics** — `Geometric morphometrics` only redirects into `Morphometrics#Landmark-based geometric morphometrics`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
 - `pal-666` **ossified tendons** — `Ossified tendons` only redirects into `Tendon#Ossified tendons`
@@ -1785,6 +1816,10 @@ Wikipedia treats these as part of another article. No link.
 - `phi-150` **third man argument** — `Third man argument` only redirects into `Parmenides (dialogue)#Third Man argument`
 - `phi-160` **Meno's paradox** — `Meno's paradox` only redirects into `Meno#Meno's paradox`
 - `phi-167` **justified true belief** — `Justified true belief` only redirects into `Definitions of knowledge#Justified true belief`
+- `phi-214` **Stoic physics** — `Stoic physics` only redirects into `Stoicism#Physics`
+- `phi-215` **Stoic logic** — `Stoic logic` only redirects into `Stoicism#Logic`
+- `phi-241` **Indian atomism** — `Indian atomism` only redirects into `Atomism#India`
+- `phi-293` **Five Relationships** — `Five relationships` only redirects into `Chinese kinship#Kinship and Chinese societies`
 - `ps-025` **substance dualism** — `Substance dualism` only redirects into `Mind–body dualism#Substance dualism`
 - `ps-050` **imageless thought** — `Imageless thought` only redirects into `Oswald Külpe#Imageless thought`
 - `ps-101` **WEIRD** — `WEIRD` only redirects into `Psychology#WEIRD bias`
@@ -1901,7 +1936,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2055)
+## No article found (2140)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2420,6 +2455,36 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-181` **cartel instability** — search suggests `OPEC`, `Limitation of the Vend`, `Neoliberalism`, `Economic bubble`, `Robert Pindyck`
 - `ec-190` **dynamic competition** — search suggests `The Economics of Imperfect Competition`, `Competition (economics)`, `Economic equilibrium`, `Competition`, `Competition law theory`
 - `ec-199` **Coasean bargaining**
+- `ec-201` **non-rivalry and non-excludability** — search suggests `Rivalry (economics)`, `Excludability`, `Goods`, `Property rights (economics)`, `Public good`
+- `ec-206` **commons governance** — search suggests `Governance`, `Commons`, `Regulatory economics`, `Law and economics`, `Corporate governance`
+- `ec-216` **merit and demerit goods** — search suggests `Merit good`, `Demerit good`, `Merit (Buddhism)`, `State-owned enterprise`, `Reserve Bank of India`
+- `ec-220` **comparative institutional analysis** — search suggests `Centre for the Comparative Analysis of Law and Economics, Economics of Law, Economics of Institutions`, `New institutional economics`, `Varieties of Capitalism`, `Why Nations Fail`, `New institutionalism`
+- `ec-223` **three approaches to GDP** — search suggests `Gross domestic product`, `Measures of national income and output`, `Economy of the United States`, `Capability approach`, `Economy of China`
+- `ec-227` **unpaid household services** — search suggests `Unpaid work`, `Feminist economics`, `Homemaking`, `Gross domestic product`, `Reproduction (economics)`
+- `ec-228` **economic welfare**
+- `ec-229` **social indicators**
+- `ec-234` **informal employment rate** — search suggests `Employment rate`, `Informal economy`, `Workforce`, `The General Theory of Employment, Interest and Money`, `Harris–Todaro model`
+- `ec-236` **statistical revisions** — search suggests `Mathematical economics`, `Keynesian economics`, `Bureau of Labor Statistics`, `Statistical hypothesis test`, `Econometrics`
+- `ec-239` **expenditure weights** — search suggests `Consumer price index`, `Price index`, `Consumer price index in the United States`, `Household economics`, `Törnqvist index`
+- `ec-245` **international price comparisons**
+- `ec-249` **long-run aggregate supply**
+- `ec-250` **macroeconomic equilibrium** — search suggests `Dynamic stochastic general equilibrium`, `Disequilibrium macroeconomics`, `Macroeconomics`, `New classical macroeconomics`, `Economic equilibrium`
+- `ec-251` **expenditure multiplier** — search suggests `Multiplier (economics)`, `Keynesian economics`, `Balanced budget`, `Complex multiplier`, `Automatic stabilizer`
+- `ec-254` **business investment** — search suggests `Business economics`, `Outline of business`, `Index of economics articles`, `Saving`, `Business`
+- `ec-263` **unemployment hysteresis** — search suggests `Hysteresis (economics)`, `Hysteresis`, `Unemployment`, `Structural unemployment`, `NAIBER`
+- `ec-268` **costs of unemployment** — search suggests `Labour economics`, `Economics`, `Arthur Cecil Pigou`, `Unemployment`, `Hysteresis (economics)`
+- `ec-270` **employment lag** — search suggests `Goodwin model (economics)`, `Keynesian economics`, `Employment`, `Joseph Kitchin`, `Hysteresis (economics)`
+- `ec-272` **inflation rate**
+- `ec-279` **Phillips curve shifts** — search suggests `Phillips curve`, `Beveridge curve`, `History of macroeconomic thought`, `IS–LM model`, `AD–AS model`
+- `ec-280` **expectations-augmented Phillips curve** — search suggests `Phillips curve`, `AD–AS model`, `Macroeconomics`, `IS–LM model`, `Lucas aggregate supply function`
+- `ec-283` **shoe-leather and menu costs** — search suggests `Shoe leather cost`, `Menu cost`, `Inflation`, `Operations management`, `Consumer behaviour`
+- `ec-284` **redistribution through inflation** — search suggests `Inflation`, `Saltwater and freshwater economics`, `War finance`, `Modern Monetary Theory`, `Binary economics`
+- `ec-291` **sacrifice ratio** — search suggests `Production (economics)`, `Theories of taxation`, `Production-possibility frontier`, `Indifference curve`, `Henry Sidgwick`
+- `ec-292` **Great Inflation** — search suggests `Inflation`, `Real and nominal value`, `Inflationism`, `Deflation`, `Demand-pull inflation`
+- `ec-294` **post-pandemic inflation surge** — search suggests `2021–2023 inflation surge`, `Inflation`, `Deflation`, `Hyperinflation in the Weimar Republic`, `Cost-of-living crisis`
+- `ec-295` **supply and demand shocks** — search suggests `Demand shock`, `Supply shock`, `Supply and demand`, `Shock (economics)`, `AD–AS model`
+- `ec-297` **business cycle turning points** — search suggests `Business cycle`, `Keynesian economics`, `Inventory turnover`, `Monetary-disequilibrium theory`, `History of macroeconomic thought`
+- `ec-299` **technical recession**
 - `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`
@@ -3485,7 +3550,46 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `pal-120` **fossil record bias** — search suggests `OpenAlex`, `Fossil`, `Taphonomy`, `Survivorship bias`, `Mastodon`
 - `pal-124` **palaeoproteomics**
 - `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
+- `pal-148` **Karoo Basin**
+- `pal-150` **Las Hoyas**
+- `pal-151` **ichnology**
+- `pal-153` **trackways**
+- `pal-154` **trackway speed estimation** — search suggests `Wakinyantanka`, `Tyrannosaurus`, `Reptile`, `Study of animal locomotion`, `Trace fossil`
+- `pal-161` **tooth marks** — search suggests `2026 in archosaur paleontology`, `Tyrannosaurus`, `Dinosaur diet and feeding`, `Feeding ecology of Tyrannosaurus`, `Lignophagia`
+- `pal-163` **fossil nests** — search suggests `Cuckoo`, `Dinosaur egg`, `Meiolania`, `Bird nest`, `Nest`
+- `pal-166` **Treptichnus pedum**
+- `pal-167` **Cruziana and Rusophycus** — search suggests `Rusophycus`, `Cruziana`, `Deep Spring Formation`, `Cambrian explosion`, `Trace fossil`
+- `pal-169` **megatracksites** — search suggests `Bull Canyon Dinosaur Tracks Overlook`, `Dinosaur Stomping Grounds`, `Camarasaurus`, `Süntel Formation`, `List of organisms named after famous people (born 1975–present)`
+- `pal-171` **fossil prospecting** — search suggests `Prospecting`, `Hydrocarbon exploration`, `List of human evolution fossils`, `Fossil trade`, `Prospect Park (Brooklyn)`
+- `pal-176` **quarry map** — search suggests `Holy Trinity Church, Headington Quarry`, `Dinorwic quarry`, `Handöls quarry`, `Quenast quarry`, `Dinosaur National Monument`
+- `pal-177` **screen-washing** — search suggests `Screen printing`, `Plasma display`, `Greenwashing`, `Squeegee`, `The Washing Machine`
+- `pal-179` **air scribe** — search suggests `Circuit Scribe`, `Spider-Man: Brand New Day`, `VideoScribe`, `Nur Khan`, `Alexander Armatas`
+- `pal-180` **acid preparation** — search suggests `Tartaric acid`, `Terephthalic acid`, `Phosphorous acid`, `Octatriacontanoic acid`, `ATC code A09`
+- `pal-181` **consolidants** — search suggests `Polyvinyl acetate`, `Hydroxypropyl cellulose`, `Acrylic resin`, `Marble`, `Maintenance`
+- `pal-182` **fossil casts** — search suggests `Fossil`, `Fossil fuel`, `Schiele Museum of Natural History`, `Fossil Butte National Monument`, `Kuckaraukia`
+- `pal-183` **mounted skeletons** — search suggests `Stegosaurus`, `National Natural History Museum of China`, `Giant human skeletons`, `Dinosauria (museum)`, `Feeding ecology of Tyrannosaurus`
+- `pal-184` **specimen numbers**
+- `pal-185` **pyrite decay** — search suggests `Marcasite`, `Gyrosteus`, `Byne's disease`, `Peloneustes`, `Pliosaurus`
+- `pal-186` **fossil collecting law** — search suggests `Fossil collecting`, `Fossil`, `Fossil Group`, `Fossil trade`, `Moroccan fossil trade`
+- `pal-189` **fossil repatriation** — search suggests `Bolortsetseg Minjin`, `Moroccan fossil trade`, `Fossil trade`, `Kabwe 1`, `History of paleontology in the United States`
+- `pal-192` **synchrotron imaging** — search suggests `Synchrotron`, `Tomography`, `Synchrotron light source`, `Australian Synchrotron`, `Phase-contrast X-ray imaging`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
+- `pal-196` **lines of arrested growth**
+- `pal-198` **clumped isotope thermometry** — search suggests `Clumped isotopes`, `Hydrogen isotope biogeochemistry`, `Magnesite`, `Maniraptora`, `Reference materials for stable isotope analysis`
+- `pal-201` **biomechanical modelling** — search suggests `Biomechanics and Modeling in Mechanobiology`, `Biomechanics`, `Biomechanics (journal)`, `Simulation`, `Sports biomechanics`
+- `pal-206` **ancient DNA authentication** — search suggests `Ancient DNA`, `DNA profiling`, `Authentication (law)`, `Genetic history of the Middle East`, `Archaeogenetics`
+- `pal-209` **muscle scars** — search suggests `Adductor muscles (bivalve)`, `Scar`, `Kirengellida`, `Pallial line`, `Orthida`
+- `pal-211` **Jack Hills zircons** — search suggests `Jack Hills`, `Hadean zircon`, `Zircon`, `Hadean`, `Prebiotic atmosphere`
+- `pal-214` **earliest evidence of life** — search suggests `Earliest known life forms`, `Abiogenesis`, `Timeline of life`, `History of life`, `Life`
+- `pal-216` **Strelley Pool stromatolites** — search suggests `Stromatolite`, `Marble Bar, Western Australia`, `Earliest known life forms`, `Paleoarchean`, `Microbialite`
+- `pal-217` **Apex chert controversy** — search suggests `Evolution of bacteria`, `Earliest known life forms`, `Permian–Triassic extinction event`, `Early modern human`, `Desulfovibrio magneticus`
+- `pal-220` **carbon isotope fractionation** — search suggests `Carbon-13`, `Fractionation of carbon isotopes in oxygenic photosynthesis`, `Isotope fractionation`, `Hydrogen isotope biogeochemistry`, `Equilibrium fractionation`
+- `pal-225` **Shark Bay stromatolites**
+- `pal-227` **alkaline hydrothermal vent hypothesis** — search suggests `Lost City Hydrothermal Field`, `Hydrothermal vent`, `Iron–sulfur world hypothesis`, `Hydrothermal vent microbial communities`, `Hot spring`
+- `pal-229` **Lomagundi–Jatuli event** — search suggests `Great Oxidation Event`, `Lomagundi-Jatuli Carbon Isotope Excursion`, `Rhyacian`, `Boring Billion`, `Δ13C`
+- `pal-230` **decline of stromatolites** — search suggests `Stromatolite`, `Siderian`, `Timeline of Earth`, `Fossil`, `Lynn J. Rothschild`
+- `pal-238` **vase-shaped microfossils** — search suggests `Protist`, `Tonian`, `Melanocyrillium`, `Chuar Group`, `2026 in paleontology`
+- `pal-241` **sponge biomarkers**
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
 - `phi-102` **Milesian school**
 - `phi-111` **flux and the unity of opposites** — search suggests `Unity of opposites`, `Dialectic`, `Heraclitus`, `Divergence theorem`, `Becoming (philosophy)`
@@ -3513,6 +3617,22 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `phi-194` **scientific demonstration**
 - `phi-197` **virtue as a mean** — search suggests `Golden mean (philosophy)`, `Virtue`, `Aristotelian ethics`, `Nicomachean Ethics`, `Virtue signalling`
 - `phi-200` **friendship in Aristotle** — search suggests `Friendship`, `Nicomachean Ethics`, `Aristotle and Dante Discover the Secrets of the Universe`, `Philia`, `Aristotle`
+- `phi-210` **Epicurean pleasure** — search suggests `Epicureanism`, `Epicurus`, `Hedonism`, `Hedone`, `Ataraxia`
+- `phi-217` **living according to nature** — search suggests `Marx's theory of human nature`, `Polemon of Athens`, `Beyond Good and Evil`, `Diogenes`, `Zeno of Citium`
+- `phi-221` **ancient scepticism** — search suggests `Philosophical skepticism`, `Pyrrhonism`, `Bugonia`, `Academic skepticism`, `Skepticism`
+- `phi-225` **philosophy as a way of life** — search suggests `Pierre Hadot`, `Philosophy`, `Philosopher`, `Donald J. Robertson`, `Sage (philosophy)`
+- `phi-234` **six darshanas** — search suggests `Darshan (Indian religions)`, `Darshana Banik`, `Dayananda Saraswati`, `Dadupanth`, `Tirumalai Krishnamacharya`
+- `phi-236` **purusha and prakriti** — search suggests `Prakriti`, `Hindu cosmology`, `Karala Janaka`, `Trikona`, `Ardhanarishvara`
+- `phi-239` **inference in Indian philosophy** — search suggests `Indian philosophy`, `Hindu philosophy`, `Inference`, `Rule of inference`, `Charvaka`
+- `phi-246` **maya in Advaita** — search suggests `Maya (religion)`, `Advaita Vedanta`, `Vikṣepa`, `Brahman`, `Vedanta`
+- `phi-275` **consciousness-only**
+- `phi-278` **Dignaga and Dharmakirti** — search suggests `Dignāga`, `Dharmakirti`, `Apoha`, `Buddhist logico-epistemology`, `Svasaṃvedana`
+- `phi-281` **Buddhist philosophy of mind** — search suggests `Buddhist philosophy`, `Mind in Eastern philosophy`, `Philosophy of mind`, `Douglas Duckworth`, `Luminous mind`
+- `phi-282` **Buddhist no-self in modern philosophy** — search suggests `Buddhist philosophy`, `Self`, `Eastern philosophy`, `Buddhists`, `Self-cultivation`
+- `phi-284` **Tibetan Buddhist philosophy** — search suggests `Buddhist philosophy`, `Kadam (Tibetan Buddhism)`, `Tibetan Buddhism`, `Douglas Duckworth`, `History of Tibetan Buddhism`
+- `phi-285` **Buddhist–Hindu debates** — search suggests `Soteriology`, `Buddhist logico-epistemology`, `Persecution of Buddhists`, `Persecution of Hindus`, `Hindu code bills`
+- `phi-296` **human nature is good** — search suggests `Human nature`, `Marx's theory of human nature`, `Human Nature discography`, `Good`, `Human Nature (Madonna song)`
+- `phi-298` **human nature is bad** — search suggests `Human nature`, `Xunzi (book)`, `Misanthropy`, `Human Nature (Michael Jackson song)`, `Human Nature (Madonna song)`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
 - `ps-030` **localisation of function** — search suggests `Id, ego and superego`, `Functional specialization (brain)`, `Neuropsychology`, `Lateralization of brain function`, `Interaural time difference`
 - `ps-033` **specific nerve energies** — search suggests `Perception`, `Pain theories`, `Sense`, `Physiological psychology`, `Parasympathetic nervous system`

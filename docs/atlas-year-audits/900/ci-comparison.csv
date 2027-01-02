@@ -1,0 +1,1352 @@
+first,second,job,kind,summary,left,right,change
+52645793634.1,52649045566.1,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),1,1,0
+52645793634.1,52649045566.1,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,1,0
+52645793634.1,52649045566.1,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",1,1,0
+52645793634.1,52649045566.1,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52645793634.1,52649045566.1,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52645793634.1,52649045566.1,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52645793634.1,52649045566.1,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52645793634.1,52649045566.1,Card window phone fixes,assertion,the next button steps on,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,...and no ink is laid,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"...and one button back into it, naming the place",0,1,1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,...and so does the pane's button,1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"...how often it has been opened, where the database says",0,1,1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,...shelved by tradition and form,0,1,1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"...the pane sets the text out: written, translator, length, original, where it is shelved",0,1,1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,...where the reader is and when they were last there,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"[phone] On your desk: the text last read, and when",1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"[tablet] On your desk: the text last read, and when",1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,a double click opens a text,1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),suite,test-library-room,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 1 of 7),suite,test-whiteboard,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,24 km/px: 41 of 42 capitals in their own country,1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),suite,test-atlas-render,1,0,-1
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52645793634.1,52649045566.1,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52645793634.1,52649045566.1,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52645793634.1,52649045566.1,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0
+52649045566.1,52649045566.2,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),1,1,0
+52649045566.1,52649045566.2,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,1,0
+52649045566.1,52649045566.2,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",1,1,0
+52649045566.1,52649045566.2,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52649045566.1,52649045566.2,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52649045566.1,52649045566.2,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52649045566.1,52649045566.2,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52649045566.1,52649045566.2,Card window phone fixes,assertion,the next button steps on,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,...and no ink is laid,1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"...and one button back into it, naming the place",1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"...how often it has been opened, where the database says",1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,...shelved by tradition and form,1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"...the pane sets the text out: written, translator, length, original, where it is shelved",1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,...where the reader is and when they were last there,1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),suite,test-library-room,1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 1 of 7),suite,test-whiteboard,1,0,-1
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52649045566.1,52649045566.2,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52649045566.1,52649045566.2,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52649045566.1,52649045566.2,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0
+52649045566.1,52744386225.1,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),1,1,0
+52649045566.1,52744386225.1,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,1,0
+52649045566.1,52744386225.1,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",1,1,0
+52649045566.1,52744386225.1,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52649045566.1,52744386225.1,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52649045566.1,52744386225.1,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52649045566.1,52744386225.1,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52649045566.1,52744386225.1,Card window phone fixes,assertion,the next button steps on,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,...and no ink is laid,1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"...and one button back into it, naming the place",1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"...how often it has been opened, where the database says",1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,...shelved by tradition and form,1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"...the pane sets the text out: written, translator, length, original, where it is shelved",1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,...where the reader is and when they were last there,1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),suite,test-library-room,1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 1 of 7),suite,test-whiteboard,1,0,-1
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),assertion,…and a new card arrives before the reviews are finished,0,1,1
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52649045566.1,52744386225.1,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52649045566.1,52744386225.1,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52649045566.1,52744386225.1,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0
+52744386225.1,52744572789.1,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),1,0,-1
+52744386225.1,52744572789.1,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,0,-1
+52744386225.1,52744572789.1,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",1,0,-1
+52744386225.1,52744572789.1,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52744386225.1,52744572789.1,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52744386225.1,52744572789.1,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52744386225.1,52744572789.1,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52744386225.1,52744572789.1,Card window phone fixes,assertion,the next button steps on,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),assertion,...and no ink is laid,0,1,1
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 1 of 7),suite,test-whiteboard,0,1,1
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),assertion,…and a new card arrives before the reviews are finished,1,0,-1
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52744386225.1,52744572789.1,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52744386225.1,52744572789.1,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52744386225.1,52744572789.1,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0
+52857986720.1,52858559238.1,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),0,1,1
+52857986720.1,52858559238.1,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,1,0
+52857986720.1,52858559238.1,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",0,1,1
+52857986720.1,52858559238.1,Atlas v2 frame gate,assertion,pinch,0,1,1
+52857986720.1,52858559238.1,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,"every quote shows only its English text, author and source, without a translation control",1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,the next button steps on,1,1,0
+52857986720.1,52858559238.1,Card window phone fixes,assertion,the running order showed every shipped quote,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),assertion,"every quote shows only its English text, author and source, without a translation control",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),assertion,the running order showed every shipped quote,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 1 of 7),suite,test-daily-quote-gloss,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,24 km/px: 41 of 42 capitals in their own country,0,1,1
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),suite,test-atlas-render,0,1,1
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52857986720.1,52858559238.1,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52857986720.1,52858559238.1,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52857986720.1,52858559238.1,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0
+52858559238.1,52859036148.1,Atlas v2 frame gate,assertion,Full Atlas (757 marks at the widest view),1,1,0
+52858559238.1,52859036148.1,Atlas v2 frame gate,assertion,"India, Map (every state line of admin1.bin)",1,1,0
+52858559238.1,52859036148.1,Atlas v2 frame gate,assertion,"India, Personal (Uttar Pradesh discovered)",1,1,0
+52858559238.1,52859036148.1,Atlas v2 frame gate,assertion,pinch,1,0,-1
+52858559238.1,52859036148.1,Card window phone fixes,assertion,"ArrowRight steps on (216 BCE, step 2 of 8)",1,1,0
+52858559238.1,52859036148.1,Card window phone fixes,assertion,"Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables",1,1,0
+52858559238.1,52859036148.1,Card window phone fixes,assertion,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE),1,1,0
+52858559238.1,52859036148.1,Card window phone fixes,assertion,"every quote shows only its English text, author and source, without a translation control",1,0,-1
+52858559238.1,52859036148.1,Card window phone fixes,assertion,"the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)",1,1,0
+52858559238.1,52859036148.1,Card window phone fixes,assertion,the next button steps on,1,1,0
+52858559238.1,52859036148.1,Card window phone fixes,assertion,the running order showed every shipped quote,1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,...where the reader is and when they were last there,0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"[phone] On your desk: the text last read, and when",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"[tablet] On your desk: the text last read, and when",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"every quote shows only its English text, author and source, without a translation control",1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,the running order showed every shipped quote,1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),assertion,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),suite,test-atlas-dark-labels,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),suite,test-atlas-embed,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),suite,test-atlas-windows,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),suite,test-daily-quote-gloss,1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 1 of 7),suite,test-library-room,0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,...and every measurement-looking bracket is one the engine RECOGNISES,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,...with no imperial bracket left behind,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"first account: home shows the ordinary review banner, not the first-run hero",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-058 has Mycenae age by age, the first rulers first and Pausanias last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-1000 has its table, Who was cursed, and why?",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-231 has Sparta's rise and fall, the League first and Alaric last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-255 has the Spartan army in the field, Plataea first and Leuctra last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-265 has when the allies agreed and when they did not, c. 525 BCE first and 382 BCE last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-283 has what later Athens said about Draco, the inscription first and other writers last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-286's data section is the archonship, 594/593 BCE, his old age, the banned loans and the Seven Sages",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,gr-403's data section is four rows and its date is no day,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,gr-422's data section is four rows and its date is no day (the days are disputed),1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-440's data section is birth, Thurii, still writing and death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-495 has its history as a table, the older temple first and the restorations last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-521 has the war year by year, the raid on Plataea first and the surrender last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,gr-587's data section holds the prose's three dates,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,gr-595's data section gives the birth as c. 497 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-600 has his life and dated plays, from his birth to the Bacchae",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-607 has his plays year by year, 427 to 388 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-627 has his life, from his birth to his death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-677 has his life, from his birth to his death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-682 has his life, from Stagira to Chalcis",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-692 has his life and speeches, from 384 to 322 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-701 has his reign year by year, from 356 to 323 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-802 lists the suspects in its destruction, 48 BCE to the slow fires",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-874 has the campaign step by step, winter 32–31 BCE to Nicopolis",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"gr-876 has her life, the birth first and her death last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"…its years counted from 776 BCE (14th 724 and 15th 720, 93rd 408)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"…with Caesarion born in 47 BCE, probably in summer",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,…with Chrysippus head from around 230 to 206 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,"…with Kylon in the 7th century BCE, never c. 632",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,…with Nestor's Cup c. 750 – 700 BCE and linked,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),assertion,…with the Garden bought in 307/306 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),suite,test-account-switch,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),suite,test-greece-card-extras,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 2 of 7),suite,test-units,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,...titled Collections,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,...with a Collections <title>,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-050 has the Capitoline's long history, the first settlement to late antiquity",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-068 has the Circus Maximus stage by stage, legend to 103 CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-073 has the citizen counts, tradition to 74 CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-083 has the patrician order from Romulus to Claudius,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-084 has the quarrel of the orders, 494 to 27 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-088 has the Forum through the ages, landfill to 1803",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-092 has the consulship from 509 BCE to late antiquity,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-103 has the tribunate from the secession to Augustus,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-108 has his life as tradition tells it, birth to the second dictatorship",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-109 has the dictatorship from 501 to 44 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-138 has the road stage by stage, 312 BCE to Procopius",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-164 has his life from birth to Argos,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-167 sets the remark in Plutarch, Diodorus and Dio side by side",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-181's data section gives the destruction, 146 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-182 shades Carthage on the borders of 264 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-186 sets out the First Punic War year by year, 264 to 241 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-209 sets out the Second Punic War year by year, 219 to 202 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-212 sets out the elephants in six battles, Heraclea to Thapsus",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-224's data section and background agree on his birth, Zama and death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-224's life table runs from his birth at Rome to his death at Liternum,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-231's data section prints the year alone, the site as uncertain, and its painting is at 960px",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-271 sets out what Rome took from the Greeks, field by field",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-273's life table opens with Cato's birth and runs to his death,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-281 names the years of its data section in the background, and its picture is Pogliaghi's engraving at 960px",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-281's life table opens with Tiberius's birth and ends with his killing,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-285 writes 12 colonies and names his birth year,0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit),1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-294's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-326 names 115 BCE, hedged, in the background and 71 BCE in the data section, and shows the Louvre head at 960px",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-326's life table opens with Crassus's birth and ends at Carrhae,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-336 has a new man's career, the quaestorship first and his death last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-339's data section no longer gives an unsourced birth year, and Segoni's painting is at 960px",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-340 sets out the plot from the Senate's decree to the executions and the last battle,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-344 sets out the course of the alliance from 60 to 53 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-348 sets out landmarks of the violence from 133 to 52 BCE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-350 has the war year by year, 58 to 51 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-352 sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-370 sets out Brutus's life from his birth to Philippi,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-374 sets out the course of the triumvirate,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-382 sets out Agrippa's life from his birth to his death,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-383 has Antony's career, Gaul to his death at Alexandria",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-383's data section is birth, triumvir, Actium and death, four rows",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-384's data section is birth, reign, Met Antony and death, four rows",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-399 sets out the landmarks of the guard,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-417 sets out Tiberius's life from his birth to Misenum,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-421 sets out Arminius's career,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-427 has four years in power, 37 to 41 CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-427's reign starts on 18 March 37 CE and ends on 24 January 41 CE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-430's data section has Britain 43 CE and four rows,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-439 has fourteen years, 54 to 68 CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-439's data section is birth, the name he was born with, accession, the fire and death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-443's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-446's data section gives the outbreak, 19 July 64 CE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-451 sets out the course of the war,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-465 sets out Vespasian's life from his birth to his death near Reate,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-471 sets out Titus's life from his birth to his death,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-472 sets out Masada through time,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-474's data section is the victory, the building, the rebuilding and the size",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-475's data section gives begun, dedicated, size and seating",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-478's data section gives the colony, the burial, the excavation and the population",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-479's data section gives the burial under the ash, the finds of 1709 and 1752 and the victims",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-506's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-508 sets out the Pantheon through time,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-515's table outlines his life, birth to death (2026-12-17, on request)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-525 shows the realm in 143 CE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-566's data section gives the birth only with its source beside it in the background (245 CE, one modern list, footnote 3)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-619 lists six bishops of Rome from Linus to Gelasius,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-621 has Rome's falls one by one, Britain to the western empire",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-621's data section gives the division of 395, the sack of 410, Carthage and the usual end",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-630 has Attila's career, joint rule first and the death last",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-630's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-637 shows the realm in 395 CE,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-641's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-670 sets out towers at four sieges,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-697 counts the senators from Romulus to Augustus,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-716 has who had which rights, citizens to peregrines",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-757 follows Britain and Rome in eight steps,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-766 has the city's troubles under Rome, 38 CE to the end of the Serapeum",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-770 lists who governed Judaea in seven rows,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-901 lists the Vestals who were put on trial,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-904 has Jupiter's titles, Optimus Maximus to Tonans",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-905 lists five of Juno's titles,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-908's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"rm-909's data section opens with the temple of 295 BCE, then realm, Greek match and son",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-910 tells the temple's story in seven rows,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-949 tells Virgil's life from his birth,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,rm-959 tells Seneca's life from his birth,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,the question on the card names the year,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),assertion,"…with the years 813, 753, 751, 750, 747 and 728 BCE",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),suite,test-library,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),suite,test-past-states,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 3 of 7),suite,test-rome-card-extras,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,24 km/px: 41 of 42 capitals in their own country,1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,[home] a Who is this? tile,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),assertion,"the light theme, the darker land: the fill or the outline reads at least 3:1 against the ground on every mark",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),suite,test-atlas-mark-outline,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),suite,test-atlas-render,1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),suite,test-media-source,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 4 of 7),suite,test-whoisthis,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"1. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4): the sample point is beyond the shadow",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"1. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±2), not the bare land",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"1. Clear puts the light out (the grey again, ±3)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,1. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"1. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × 0.7, ±4)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"2. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±4)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 6",0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): 0 of 8",1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (3 read),1,0,-1
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,2. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (4 read),0,1,1
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"2. Clear puts the state's light out (the grey again, ±2)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"2. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±4)",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"Card: ...but the collection's home city is always on the map, as a square",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,[390px] the review title is on one line,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,a point with two states under it,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),assertion,"with High contrast on, every text colour clears its WCAG ratio",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-a11y,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-atlas-popups,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-card-locator,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-findit-pick,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-land-changes,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 5 of 7),suite,test-review-decks,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,[390px] ...at the TOP right,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,[390px] Home carries the editor button,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,"light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),assertion,night: the river names' own colour is unchanged (#7eb6e4),1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),suite,test-atlas-rivers,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),suite,test-atlas-study,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),suite,test-layout,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 6 of 7),suite,test-library-sort,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),assertion,[wy] …and the answer is a readable year,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),assertion,the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),assertion,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))",1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),suite,test-atlas-relief,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),suite,test-atlas-undiscovered,1,1,0
+52858559238.1,52859036148.1,Playwright suites (shard 7 of 7),suite,test-minigames,1,1,0
+52858559238.1,52859036148.1,no-browser suites and checkers,assertion,rows left uncited stay at or under the ceiling,1,1,0
+52858559238.1,52859036148.1,no-browser suites and checkers,assertion,"the flag is only ever written as true, never as a note or a falsy leftover",1,1,0

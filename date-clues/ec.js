@@ -8,5 +8,9 @@ Object.assign(window.FOLIO_DATE_CLUES = window.FOLIO_DATE_CLUES || {}, {
 "ec-137": {"Formulation":"The @ was put forward in _, to explain why families hardly change their spending when a pay packet is unusually large or small for a while."},
 "ec-140": {"Term":"The term @ was introduced in _ for the way people decide when they lack the time, the facts or the brainpower to weigh up every alternative."},
 "ec-163": {"Model":"The idea of @ was worked out in a model of _, in which a person sets an acceptable standard and stops looking as soon as something meets it."},
-"ec-198": {"Paper":"The paper behind the @ was published in _, and argued that neighbours with clear rights and free bargaining could settle a nuisance between themselves."}
+"ec-198": {"Paper":"The paper behind the @ was published in _, and argued that neighbours with clear rights and free bargaining could settle a nuisance between themselves."},
+"ec-287": {"Onset":"The most severe phase of the @ began in _ as disputes over reparations undermined confidence in the value of the mark.","Stabilisation":"The stabilisation that ended the @ took hold in _ when a new currency entered circulation and the authorities curbed money creation."},
+"ec-292": {"Beginning":"The American @ began in _ as strong demand and efforts to maintain high employment put increasing pressure on prices.","Embargo":"The oil embargo that intensified the @ began in _ and sharply raised the cost of energy for American households and businesses.","End":"The American @ is conventionally dated as ending in _ after tighter monetary policy helped bring price increases down from their peak."},
+"ec-293": {"Turning point":"Financial turmoil in _ marked the end of the @ in the United States after a long period of unusually small fluctuations in output growth."},
+"ec-294": {"Onset":"The @ became apparent in _ as economies reopened and suppliers struggled to meet the demand for goods after widespread restrictions.","Energy shock":"During the @, Russia’s invasion of Ukraine in _ put additional pressure on food and energy prices in Europe and beyond."}
 });

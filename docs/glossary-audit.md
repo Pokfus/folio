@@ -1,7 +1,15 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2534 · ongoing.** 19,937 terms, 696 complete, 355 in research, 194 blocked, 18,692 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2535 · ongoing.** 20,171 terms, 696 complete, 355 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
+
+Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
+
+The 400 cited data rows supply 401 follow-up questions because `phi-220` asks separately about the date of death and age at death. We found dedicated articles for 79 cards. Only `phi-201`, `phi-220`, `phi-257`, `phi-270`, `phi-276` and `phi-288` have verified pictures. The remaining 94 need another search after Commons limited requests and other results failed to show the subject directly. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry remain outside the batch.
+
+Palaeontology adds 100 cards from `pal-141` to `pal-246`, skipping the six Dinosaurs cards already at 145–147, 195, 202 and 207. Each new card has four cited follow-up questions and one glossary match. The batch adds 89 entries, revises *Badlands*, *Cyanobacteria*, *Great Oxidation Event*, *Eukaryogenesis* and *Multicellular organism*, and reuses six entries unchanged. All 100 terms remain at screening. Of the 89 new headings, 28 carry dates. Ten use geological names for the age of the deposits, fossils or events.
+
+Thirty cards have verified illustrations. The corresponding terms share 29 of them and *Citizen science* retains its existing illustration. Image research remains open for cards 142, 144, 148, 157–158, 163–164, 166–171, 173–175, 177–189, 191, 196–198, 200–201, 203–206, 208–211, 213–214, 216–217, 219–220, 222–224, 226–227, 229–230, 232–241 and 243–246. Fifty-eight cards link to Wikipedia. After review of titles and redirects, article searches remain open for 148, 150–151, 153–154, 156, 161, 163, 166–167, 169, 171, 175–177, 179–186, 189, 192, 196, 198–199, 201, 206, 209, 211, 214, 216–217, 220, 225, 227, 229–230, 238 and 241.
 
 Each Philosophy card from `phi-101` to `phi-200` has four cited follow-up questions and one glossary match. The batch adds 66 entries and reuses 34, including 19 revised definitions and two updates to references. All 100 terms remain at screening. Of the 66 new headings, 63 carry dates. The Presocratic sources problem, the Socratic problem and justified true belief span multiple periods. The Socratic method uses the existing *Elenchus* entry. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry are outside this batch.
 
@@ -88,6 +96,12 @@ Economics cards `ec-101`–`ec-200` each have one unambiguous glossary match. Th
 Six headings date a paper, a model or the introduction of a term. The other 94 cover concepts, market arrangements and patterns of behaviour without a single defining date. None calls for an Atlas location. Nineteen terms lack a dedicated reference link.
 
 Card `ec-103` shares a demand and revenue diagram with its entry. Illustrations remain open for 101–102 and 104–200. Repeat searches returned unrelated results or hit Commons rate limits, and the textbook diagrams reviewed fell below the resolution threshold.
+
+Economics cards `ec-201`–`ec-300` each have one unambiguous glossary match. The batch adds 96 terms to the screening queue and updates the definition and sources for *Gross domestic product*. It reuses *Purchasing power parity*, *Stagflation* and *Hyperinflation in the Weimar Republic*. The abbreviation *CPI* already opens *Communist Party of India*, so the price index uses its full name.
+
+Ten headings date a publication, finding or historical episode. The others cover concepts without a single defining date. The German hyperinflation entry retains its wider historical context. The card dates the most acute phase from July 1922 to November 1923. The Great Moderation heading gives the period in the United States and the card asks when it ended. No new term needs an Atlas location. Thirty-eight entries lack a dedicated reference article.
+
+Cards `ec-277`, `ec-287` and `ec-294` share two charts and a banknote with their entries. Illustrations remain open for 201–276, 278–286, 288–293 and 295–300. Repeat searches encountered Commons limits and returned unrelated works or near-duplicate charts.
 
 Biology cards `bio-601`–`bio-700` each have one unambiguous glossary match. The batch adds 97 terms to the screening queue and revises *Pollen* and *Seed dormancy*. The review for *Bile* now covers `bio-678`. Its diagram of bile salts around a fat droplet complements the card’s photograph of bile.
 
@@ -1741,3 +1755,7 @@ Inspected the three changed review pairs before regeneration. The register check
 On the branch through #1354 the date citation test passed 13/14. The reader left 1,635 rows uncited against 1,553, with 2,589 by inference alone. Unchanged main run 53244172949 had 1,667 uncited in the reader. Units passed 50/52 with bio-808, bio-886, Zakros and four unrecognised brackets on eg-748, eg-962 and eg-947. Difficulty passed 84/85 with false flags on 33 Psychology, six Economics and eight Philosophy cards. Who is this passed 25/26, still missing the Home tile.
 
 The no-browser job on PR run 53251668645 failed the same date, difficulty, question and eager size checks as main. The question suites without reader dumps reported 5,434 date and 1,257 fact faults on the PR, compared with 5,391 and 1,256 on main. The eager path measured 5,915 KB versus 5,907 on main, both above 5,700. The place checks now pass. Keep #961 separate. Watch #1355 and #1357 for shared indexes and #1356 for Atlas changes.
+
+**2 January 2027 · 1.2535 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through #1356 at 6a4039f7a.** Integrated #1358, #1355, #1357, #1359 and #1356. Compared every card and glossary row against both parents, including the 14 changed geography cards, the 300 new cards and the 234 additional terms. The 14 geography changes come from main and explain the place test’s comparison against the pre-merge head. Retained all manual Wikipedia decisions. The rebuilt report links 14,897 of 17,541 cards. Rebuilt both question indexes and the Atlas credits. The register has 20,171 entries in 527 batches, zero drift and the same 1,245 reviews. Resume object-014 at the Seosan triad.
+
+PR run 53253280203 shared 31 failing checks with unchanged main run 53244172949. On the PR the Atlas gesture test also exceeded its limit for the full map and both India views. Main passed that gate but failed check-whoisthis. The renderer and frame test were identical across these revisions. The cause of the timing difference is open. The combined deck has 1,648 uncited rows in the reader, 2,743 by inference alone and the same 47 false flags.

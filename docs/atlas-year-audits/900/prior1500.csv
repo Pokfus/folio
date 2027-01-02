@@ -1,0 +1,68 @@
+card,proposed_area_label,current,labels,match
+wh-622,Naples,"[""pol:florence"",""pol:genoa"",""pol:milan"",""pol:papal_states"",""pol:savoy"",""pol:venice""]","[""Florence"",""Genoa"",""Milan"",""Papal States"",""Savoy"",""Venice""]",False
+wh-520,Aragon,[],[],False
+wh-520,Castile,[],[],False
+wh-661,Castile,[],[],False
+wh-662,Castile,[],[],False
+wh-675,Castile,[],[],False
+wh-660,Portugal,[],[],False
+wh-662,Portugal,[],[],False
+wh-662,Portuguese Atlantic islands,[],[],False
+wh-675,Portuguese Atlantic islands,[],[],False
+wh-497,Austrian Habsburg lands,[],[],False
+wh-647,Austrian Habsburg lands,[],[],False
+wh-497,Bohemia,[],[],False
+ru-094,Hungary,[],[],False
+ru-113,Poland and Lithuania,[],[],False
+ru-177,Poland and Lithuania,[],[],False
+ru-110,Teutonic state,[],[],False
+ru-110,Livonia,[],[],False
+ru-207,Livonia,[],[],False
+ru-126,Muscovy,[],[],False
+ru-161,Muscovy,[],[],False
+ru-177,Muscovy,[],[],False
+ru-184,Muscovy,[],[],False
+ru-185,Pskov,[],[],False
+ru-161,Ryazan,[],[],False
+ru-184,Ryazan,[],[],False
+ru-186,Ryazan,[],[],False
+ru-191,Qasim,[],[],False
+ru-125,Kazan,[],[],False
+ru-167,Kazan,[],[],False
+ru-191,Astrakhan,[],[],False
+ru-204,Astrakhan,[],[],False
+ru-167,Nogai,[],[],False
+ru-224,Sibir,[],[],False
+wh-682,Sibir,[],[],False
+ru-167,Great Horde,[],[],False
+in-375,Aq Qoyunlu,[],[],False
+in-401,Timurid realms,[],[],False
+in-402,Timurid realms,[],[],False
+wh-700,Timurid realms,[],[],False
+in-402,Shaybanids,[],[],False
+wh-700,Shaybanids,[],[],False
+ru-122,Moghulistan,[],[],False
+ru-124,Moghulistan,[],[],False
+in-301,Delhi Sultanate,[],[],False
+in-336,Delhi Sultanate,[],[],False
+in-386,Kashmir,[],[],False
+in-339,Bengal,[],[],False
+in-388,Bengal,[],[],False
+in-369,Berar,[],[],False
+in-370,Berar,[],[],False
+in-366,Bahmani remnant,[],[],False
+in-369,Bahmani remnant,[],[],False
+in-370,Bahmani remnant,[],[],False
+wh-538,Ashikaga,[],[],False
+wh-721,Ashikaga,[],[],False
+jp-258,Ashikaga,[],[],False
+jp-285,Ashikaga,[],[],False
+wh-721,Japanese domains,[],[],False
+jp-311,Japanese domains,[],[],False
+jp-916,Ryukyu,[],[],False
+cnh-502,Northern Yuan,[],[],False
+wh-555,Demak,"[""pol:majapahit""]","[""Majapahit""]",False
+wh-663,Cebu,[],[],False
+eg-476,Alodia,"[""pol:alodia""]","[""Alodia""]",True
+wh-428,Late Maya,[],[],False
+wh-605,Purépecha,"[""pol:aztec""]","[""Aztec Empire""]",False

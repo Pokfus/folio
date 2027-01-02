@@ -1,0 +1,109 @@
+{
+  "before": {
+    "vertices": 613590,
+    "arcs": 160578,
+    "faces": 5084,
+    "entities": 791,
+    "steps": 5535
+  },
+  "after": {
+    "vertices": 613624,
+    "arcs": 160579,
+    "faces": 5085,
+    "entities": 792,
+    "steps": 5536
+  },
+  "intervals": 767,
+  "rows": 5614,
+  "steps": {
+    "same": 5535,
+    "add": 1
+  },
+  "renumbered_faces": 3548,
+  "renumbered_entities": 3154,
+  "entity_changes": [
+    "pol:kingdom_of_asturias"
+  ],
+  "header_changed": [
+    "arcClass",
+    "arcEmpty",
+    "counts",
+    "entities",
+    "faceAnchor",
+    "faceClass",
+    "faceKm2",
+    "history",
+    "sections",
+    "steps"
+  ],
+  "scope_changed": [
+    "epochs",
+    "series",
+    "unlinked"
+  ],
+  "trial": [
+    "ei",
+    "fi"
+  ],
+  "gain": {
+    "id": "pol:kingdom_of_asturias",
+    "ei": 201,
+    "from": 879,
+    "to": 909,
+    "fi": 1793,
+    "kind": "polity",
+    "unlinked": true,
+    "cls": 1,
+    "area": 126560,
+    "fingerprint": "424e3bbf47f743bfe56071b1d2895170236b4d2adf3234813af452c09fbf4d5a",
+    "parts": 4,
+    "base": "Kingdom of Asturias",
+    "names": [],
+    "seats": [],
+    "partners": [],
+    "cards": [],
+    "qid": "Q231392"
+  },
+  "changed": [
+    {
+      "id": "pol:kingdom_of_asturias",
+      "status": "add",
+      "changed": [
+        "anchor",
+        "cards",
+        "cls",
+        "entity",
+        "id",
+        "kind",
+        "km2",
+        "label",
+        "partners",
+        "parts",
+        "qid",
+        "seats",
+        "shape",
+        "unlinked"
+      ],
+      "fi_before": null,
+      "fi_after": 1793,
+      "ei_before": null,
+      "ei_after": 201,
+      "step_before": [],
+      "step_after": [
+        879,
+        909
+      ],
+      "kind": "polity",
+      "shape_before": null,
+      "shape_after": "424e3bbf47f743bfe56071b1d2895170236b4d2adf3234813af452c09fbf4d5a",
+      "label_before": null,
+      "label_after": "Kingdom of Asturias",
+      "seats_before": null,
+      "seats_after": [],
+      "other_changes": "",
+      "start": 879,
+      "until_exclusive": 910,
+      "unit": "year"
+    }
+  ]
+}

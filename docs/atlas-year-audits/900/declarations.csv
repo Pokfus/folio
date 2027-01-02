@@ -1,0 +1,816 @@
+first,source,field,target,name,reciprocal
+843,3108,MemberOf,3121,(Anglo-Saxon England),True
+843,3109,Components,3114,Kingdom of the Franks,True
+843,3109,Components,3120,(Kingdom of the Franks),True
+843,3114,MemberOf,3109,(Carolingian Empire),True
+843,3114,MemberOf,3120,(Kingdom of the Franks),True
+843,3119,Components,3105,Khazaria,False
+843,3119,Components,3136,Byzantine Empire,False
+843,3121,Components,2766,Kingdom of Northumbria,True
+843,3121,Components,3134,Kingdom of Wessex,True
+843,3121,Components,3108,Kingdom of East Anglia,True
+843,3121,Components,3122,Kingdom of Mercia,True
+843,3122,MemberOf,3121,(Anglo-Saxon England),True
+843,3123,Components,3125,Kingdom of Gwent,True
+843,3123,Components,2030,Kingdom of Morgannwg,True
+843,3123,Components,2635,Kingdom of Powys,True
+843,3123,Components,2653,Kingdom of Gwynedd,True
+843,3123,Components,2026,Kingdom of Brycheiniog,True
+843,3123,Components,2785,Strathclyde,True
+843,3123,Components,2660,Cornwall,True
+843,3123,Components,2447,Brythons,True
+843,3125,MemberOf,3123,(Brythonic Kingdoms),True
+843,3120,Components,3114,Kingdom of the Franks,True
+843,3120,MemberOf,3109,(Carolingian Empire),True
+843,3132,Components,3018,Papal States,False
+843,3132,Components,3136,Byzantine Empire,False
+843,3134,MemberOf,3121,(Anglo-Saxon England),True
+843,2635,MemberOf,3123,(Brythonic Kingdoms),True
+843,2653,MemberOf,3123,(Brythonic Kingdoms),True
+843,2660,MemberOf,3123,(Brythonic Kingdoms),True
+843,2766,MemberOf,3121,(Anglo-Saxon England),True
+843,2785,MemberOf,3123,(Brythonic Kingdoms),True
+843,2447,MemberOf,3123,(Brythonic Kingdoms),True
+843,2026,MemberOf,3123,(Brythonic Kingdoms),True
+843,2030,MemberOf,3123,(Brythonic Kingdoms),True
+850,3142,Components,3105,Khazaria,False
+850,3142,Components,3150,Byzantine Empire,False
+850,3149,MemberOf,3158,(Carolingian Empire),True
+850,3154,Components,3145,Papal States,False
+850,3154,Components,3150,Byzantine Empire,False
+850,3156,MemberOf,3158,(Carolingian Empire),True
+850,3158,Components,3149,Middle Franks,True
+850,3158,Components,3156,West Franks,True
+850,3158,Components,3168,East Franks,True
+850,3168,MemberOf,3158,(Carolingian Empire),True
+850,3169,Components,3168,East Franks,False
+850,3169,Components,3158,(Carolingian Empire),False
+850,3169,Components,3156,West Franks,False
+850,3169,Components,3149,Middle Franks,False
+860,3108,MemberOf,3207,(Anglo-Saxon England),True
+860,3125,MemberOf,3208,(Brythonic Kingdoms),True
+860,3134,MemberOf,3207,(Anglo-Saxon England),True
+860,2660,MemberOf,3208,(Brythonic Kingdoms),True
+860,3178,MemberOf,3208,(Brythonic Kingdoms),True
+860,3184,MemberOf,3195,(Carolingian Empire),True
+860,3188,Components,3184,East Franks,False
+860,3188,Components,3195,(Carolingian Empire),False
+860,3188,Components,3192,West Franks,False
+860,3192,MemberOf,3195,(Carolingian Empire),True
+860,3195,Components,3192,West Franks,True
+860,3195,Components,3184,East Franks,True
+860,3196,Components,3145,Papal States,False
+860,3196,Components,3202,Byzantine Empire,False
+860,3197,MemberOf,3208,(Brythonic Kingdoms),True
+860,3204,MemberOf,3207,(Anglo-Saxon England),True
+860,3206,Components,3105,Khazaria,False
+860,3206,Components,3202,Byzantine Empire,False
+860,3207,Components,2766,Kingdom of Northumbria,True
+860,3207,Components,3134,Kingdom of Wessex,True
+860,3207,Components,3108,Kingdom of East Anglia,True
+860,3207,Components,3204,Kingdom of Mercia,True
+860,3208,Components,3125,Kingdom of Gwent,True
+860,3208,Components,2030,Kingdom of Morgannwg,True
+860,3208,Components,2026,Kingdom of Brycheiniog,True
+860,3208,Components,3197,Kingdom of Gwynedd,True
+860,3208,Components,2660,Cornwall,True
+860,3208,Components,2785,Strathclyde,True
+860,3208,Components,3178,Brythons,True
+860,2766,MemberOf,3207,(Anglo-Saxon England),True
+860,2785,MemberOf,3208,(Brythonic Kingdoms),True
+860,2026,MemberOf,3208,(Brythonic Kingdoms),True
+860,2030,MemberOf,3208,(Brythonic Kingdoms),True
+866,3125,MemberOf,3255,(Brythonic Kingdoms),True
+866,3134,MemberOf,3251,(Anglo-Saxon England),True
+866,2660,MemberOf,3255,(Brythonic Kingdoms),True
+866,3178,MemberOf,3255,(Brythonic Kingdoms),True
+866,3184,MemberOf,3231,(Carolingian Empire),True
+866,3221,Components,3184,East Franks,False
+866,3221,Components,3231,(Carolingian Empire),False
+866,3221,Components,3229,West Franks,False
+866,3229,MemberOf,3231,(Carolingian Empire),True
+866,3230,MemberOf,3251,(Anglo-Saxon England),True
+866,3231,Components,3229,West Franks,True
+866,3231,Components,3184,East Franks,True
+866,3236,Components,3226,Abbasid Caliphate,False
+866,3236,Components,3220,Ziyadid dynasty,False
+866,3244,Components,3145,Papal States,False
+866,3244,Components,3242,Byzantine Empire,False
+866,3245,MemberOf,3255,(Brythonic Kingdoms),True
+866,3250,Components,3233,Khazaria,False
+866,3250,Components,3242,Byzantine Empire,False
+866,3251,Components,3252,Kingdom of Northumbria,True
+866,3251,Components,3134,Kingdom of Wessex,True
+866,3251,Components,3230,Kingdom of East Anglia,True
+866,3251,Components,3253,Kingdom of Mercia,True
+866,3252,MemberOf,3251,(Anglo-Saxon England),True
+866,3253,MemberOf,3251,(Anglo-Saxon England),True
+866,3255,Components,3125,Kingdom of Gwent,True
+866,3255,Components,2030,Kingdom of Morgannwg,True
+866,3255,Components,2026,Kingdom of Brycheiniog,True
+866,3255,Components,3245,Kingdom of Gwynedd,True
+866,3255,Components,2660,Cornwall,True
+866,3255,Components,2785,Strathclyde,True
+866,3255,Components,3178,Brythons,True
+866,2785,MemberOf,3255,(Brythonic Kingdoms),True
+866,2026,MemberOf,3255,(Brythonic Kingdoms),True
+866,2030,MemberOf,3255,(Brythonic Kingdoms),True
+870,3125,MemberOf,3266,(Brythonic Kingdoms),True
+870,3134,MemberOf,3265,(Anglo-Saxon England),True
+870,2660,MemberOf,3266,(Brythonic Kingdoms),True
+870,3260,MemberOf,3266,(Brythonic Kingdoms),True
+870,3263,MemberOf,3265,(Anglo-Saxon England),True
+870,3264,MemberOf,3265,(Anglo-Saxon England),True
+870,3265,Components,3264,Kingdom of Northumbria,True
+870,3265,Components,3134,Kingdom of Wessex,True
+870,3265,Components,3263,Kingdom of Mercia,True
+870,3266,Components,3125,Kingdom of Gwent,True
+870,3266,Components,2030,Kingdom of Morgannwg,True
+870,3266,Components,2026,Kingdom of Brycheiniog,True
+870,3266,Components,3260,Kingdom of Gwynedd,True
+870,3266,Components,2660,Cornwall,True
+870,3266,Components,3281,Strathclyde,True
+870,3266,Components,3272,Brythons,True
+870,3268,MemberOf,3279,(Carolingian Empire),True
+870,3269,Components,3268,East Franks,False
+870,3269,Components,3279,(Carolingian Empire),False
+870,3269,Components,3277,West Franks,False
+870,3272,MemberOf,3266,(Brythonic Kingdoms),True
+870,3277,MemberOf,3279,(Carolingian Empire),True
+870,3279,Components,3277,West Franks,True
+870,3279,Components,3268,East Franks,True
+870,3281,MemberOf,3266,(Brythonic Kingdoms),True
+870,3282,Components,3275,Abbasid Caliphate,False
+870,3282,Components,3220,Ziyadid dynasty,False
+870,2026,MemberOf,3266,(Brythonic Kingdoms),True
+870,2030,MemberOf,3266,(Brythonic Kingdoms),True
+875,3125,MemberOf,3307,(Brythonic Kingdoms),True
+875,2660,MemberOf,3307,(Brythonic Kingdoms),True
+875,3264,MemberOf,3305,(Anglo-Saxon England),True
+875,3281,MemberOf,3307,(Brythonic Kingdoms),True
+875,3287,Components,3294,Abbasid Caliphate,False
+875,3287,Components,3220,Ziyadid dynasty,False
+875,3288,MemberOf,3290,(Carolingian Empire),True
+875,3290,Components,3288,West Franks,True
+875,3290,Components,3296,East Franks,True
+875,3292,MemberOf,3307,(Brythonic Kingdoms),True
+875,3296,MemberOf,3290,(Carolingian Empire),True
+875,3300,Components,3296,East Franks,False
+875,3300,Components,3290,(Carolingian Empire),False
+875,3300,Components,3288,West Franks,False
+875,3302,MemberOf,3305,(Anglo-Saxon England),True
+875,3305,Components,3264,Kingdom of Northumbria,True
+875,3305,Components,3318,Kingdom of Wessex,True
+875,3305,Components,3302,Kingdom of Mercia,True
+875,3307,Components,3125,Kingdom of Gwent,True
+875,3307,Components,2030,Kingdom of Morgannwg,True
+875,3307,Components,2026,Kingdom of Brycheiniog,True
+875,3307,Components,3317,Kingdom of Gwynedd,True
+875,3307,Components,2660,Cornwall,True
+875,3307,Components,3281,Strathclyde,True
+875,3307,Components,3292,Brythons,True
+875,3317,MemberOf,3307,(Brythonic Kingdoms),True
+875,3318,MemberOf,3305,(Anglo-Saxon England),True
+875,2026,MemberOf,3307,(Brythonic Kingdoms),True
+875,2030,MemberOf,3307,(Brythonic Kingdoms),True
+876,3264,MemberOf,3329,(Anglo-Saxon England),True
+876,3302,MemberOf,3329,(Anglo-Saxon England),True
+876,3325,MemberOf,3329,(Anglo-Saxon England),True
+876,3329,Components,3264,Kingdom of Northumbria,True
+876,3329,Components,3325,Kingdom of Wessex,True
+876,3329,Components,3302,Kingdom of Mercia,True
+876,3335,MemberOf,3339,(Carolingian Empire),True
+876,3336,Components,3335,East Franks,False
+876,3336,Components,3339,(Carolingian Empire),False
+876,3336,Components,3338,West Franks,False
+876,3337,Components,3333,Abbasid Caliphate,False
+876,3337,Components,3220,Ziyadid dynasty,False
+876,3338,MemberOf,3339,(Carolingian Empire),True
+876,3339,Components,3338,West Franks,True
+876,3339,Components,3335,East Franks,True
+878,3125,MemberOf,3354,(Brythonic Kingdoms),True
+878,2660,MemberOf,3354,(Brythonic Kingdoms),True
+878,3281,MemberOf,3354,(Brythonic Kingdoms),True
+878,3340,MemberOf,3354,(Brythonic Kingdoms),True
+878,3341,Components,3348,Abbasid Caliphate,False
+878,3341,Components,3220,Ziyadid dynasty,False
+878,3343,Components,3344,West Franks,True
+878,3343,Components,3353,East Franks,True
+878,3344,MemberOf,3343,(Carolingian Empire),True
+878,3350,MemberOf,3354,(Brythonic Kingdoms),True
+878,3352,Components,3353,East Franks,False
+878,3352,Components,3343,(Carolingian Empire),False
+878,3352,Components,3344,West Franks,False
+878,3353,MemberOf,3343,(Carolingian Empire),True
+878,3354,Components,3125,Kingdom of Gwent,True
+878,3354,Components,3340,Kingdom of Powys,True
+878,3354,Components,3365,Kingdom of Gwynedd,True
+878,3354,Components,3281,Strathclyde,True
+878,3354,Components,3359,Kingdom of Seisyllwg,True
+878,3354,Components,2030,Kingdom of Morgannwg,True
+878,3354,Components,2026,Kingdom of Brycheiniog,True
+878,3354,Components,2660,Cornwall,True
+878,3354,Components,3350,Brythons,True
+878,3355,MemberOf,3356,(Anglo-Saxon England),True
+878,3356,Components,3358,Kingdom of Northumbria,True
+878,3356,Components,3364,Kingdom of Wessex,True
+878,3356,Components,3355,Kingdom of Mercia,True
+878,3358,MemberOf,3356,(Anglo-Saxon England),True
+878,3359,MemberOf,3354,(Brythonic Kingdoms),True
+878,3364,MemberOf,3356,(Anglo-Saxon England),True
+878,3365,MemberOf,3354,(Brythonic Kingdoms),True
+878,2026,MemberOf,3354,(Brythonic Kingdoms),True
+878,2030,MemberOf,3354,(Brythonic Kingdoms),True
+880,3358,MemberOf,3375,(Anglo-Saxon England),True
+880,3375,Components,3358,Kingdom of Northumbria,True
+880,3375,Components,3379,Kingdom of Wessex,True
+880,3375,Components,3377,Kingdom of Mercia,True
+880,3377,MemberOf,3375,(Anglo-Saxon England),True
+880,3379,MemberOf,3375,(Anglo-Saxon England),True
+880,3380,Components,3382,West Franks,True
+880,3380,Components,3385,East Franks,True
+880,3382,MemberOf,3380,(Carolingian Empire),True
+880,3383,Components,3385,East Franks,False
+880,3383,Components,3380,(Carolingian Empire),False
+880,3383,Components,3382,West Franks,False
+880,3385,MemberOf,3380,(Carolingian Empire),True
+882,3388,Components,3389,West Franks,True
+882,3389,MemberOf,3388,(Carolingian Empire),True
+884,2660,MemberOf,3407,(Brythonic Kingdoms),True
+884,3281,MemberOf,3407,(Brythonic Kingdoms),True
+884,3340,MemberOf,3407,(Brythonic Kingdoms),True
+884,3350,MemberOf,3407,(Brythonic Kingdoms),True
+884,3358,MemberOf,3408,(Anglo-Saxon England),True
+884,3359,MemberOf,3407,(Brythonic Kingdoms),True
+884,3365,MemberOf,3407,(Brythonic Kingdoms),True
+884,3400,Components,3404,Abbasid Caliphate,False
+884,3400,Components,3220,Ziyadid dynasty,False
+884,3402,Components,3403,West Franks,True
+884,3403,MemberOf,3402,(Carolingian Empire),True
+884,3407,Components,3412,Kingdom of Gwent,True
+884,3407,Components,3340,Kingdom of Powys,True
+884,3407,Components,3365,Kingdom of Gwynedd,True
+884,3407,Components,3281,Strathclyde,True
+884,3407,Components,3359,Kingdom of Seisyllwg,True
+884,3407,Components,2030,Kingdom of Morgannwg,True
+884,3407,Components,2026,Kingdom of Brycheiniog,True
+884,3407,Components,2660,Cornwall,True
+884,3407,Components,3350,Brythons,True
+884,3408,Components,3358,Kingdom of Northumbria,True
+884,3408,Components,3413,Kingdom of Wessex,True
+884,3408,Components,3409,Kingdom of Mercia,True
+884,3409,MemberOf,3408,(Anglo-Saxon England),True
+884,3412,MemberOf,3407,(Brythonic Kingdoms),True
+884,3413,MemberOf,3408,(Anglo-Saxon England),True
+884,2026,MemberOf,3407,(Brythonic Kingdoms),True
+884,2030,MemberOf,3407,(Brythonic Kingdoms),True
+886,3358,MemberOf,3418,(Anglo-Saxon England),True
+886,3409,MemberOf,3418,(Anglo-Saxon England),True
+886,3418,Components,3358,Kingdom of Northumbria,True
+886,3418,Components,3422,Kingdom of Wessex,True
+886,3418,Components,3409,Kingdom of Mercia,True
+886,3422,MemberOf,3418,(Anglo-Saxon England),True
+886,3429,Components,3436,Abbasid Caliphate,False
+886,3429,Components,3220,Ziyadid dynasty,False
+886,3431,Components,3220,Ziyadid dynasty,False
+886,3431,Components,3427,Samanid Empire,False
+886,3433,Components,3434,West Franks,True
+886,3434,MemberOf,3433,(Carolingian Empire),True
+887,3441,MemberOf,3449,(Carolingian Empire),True
+887,3446,Components,3447,East Franks,False
+887,3446,Components,3441,Upper Burgundy,False
+887,3446,Components,3449,(Carolingian Empire),False
+887,3446,Components,3450,West Franks,False
+887,3447,MemberOf,3449,(Carolingian Empire),True
+887,3449,Components,3441,Upper Burgundy,True
+887,3449,Components,3450,West Franks,True
+887,3449,Components,3447,East Franks,True
+887,3450,MemberOf,3449,(Carolingian Empire),True
+888,3441,MemberOf,3458,(Carolingian Empire),True
+888,3447,MemberOf,3458,(Carolingian Empire),True
+888,3454,Components,3447,East Franks,False
+888,3454,Components,3441,Upper Burgundy,False
+888,3454,Components,3458,(Carolingian Empire),False
+888,3454,Components,3457,West Franks,False
+888,3457,MemberOf,3458,(Carolingian Empire),True
+888,3458,Components,3441,Upper Burgundy,True
+888,3458,Components,3457,West Franks,True
+888,3458,Components,3447,East Franks,True
+888,3459,Components,3220,Ziyadid dynasty,False
+888,3459,Components,3461,Samanid Empire,False
+892,3358,MemberOf,3468,(Anglo-Saxon England),True
+892,3409,MemberOf,3468,(Anglo-Saxon England),True
+892,3441,MemberOf,3475,(Carolingian Empire),True
+892,3457,MemberOf,3475,(Carolingian Empire),True
+892,3468,Components,3358,Kingdom of Northumbria,True
+892,3468,Components,3471,Kingdom of Wessex,True
+892,3468,Components,3409,Kingdom of Mercia,True
+892,3471,MemberOf,3468,(Anglo-Saxon England),True
+892,3474,Components,3476,Abbasid Caliphate,False
+892,3474,Components,3220,Ziyadid dynasty,False
+892,3475,Components,3441,Upper Burgundy,True
+892,3475,Components,3457,West Franks,True
+892,3475,Components,3481,East Franks,True
+892,3480,Components,3481,East Franks,False
+892,3480,Components,3441,Upper Burgundy,False
+892,3480,Components,3475,(Carolingian Empire),False
+892,3480,Components,3457,West Franks,False
+892,3481,MemberOf,3475,(Carolingian Empire),True
+896,3358,MemberOf,3505,(Anglo-Saxon England),True
+896,3409,MemberOf,3505,(Anglo-Saxon England),True
+896,3483,Components,3220,Ziyadid dynasty,False
+896,3483,Components,3511,Samanid Empire,False
+896,3485,Components,3499,Upper Burgundy,True
+896,3485,Components,3486,West Franks,True
+896,3485,Components,3491,East Franks,True
+896,3486,MemberOf,3485,(Carolingian Empire),True
+896,3487,Components,3495,Abbasid Caliphate,False
+896,3487,Components,3220,Ziyadid dynasty,False
+896,3490,Components,3491,East Franks,False
+896,3490,Components,3499,Upper Burgundy,False
+896,3490,Components,3485,(Carolingian Empire),False
+896,3490,Components,3486,West Franks,False
+896,3491,MemberOf,3485,(Carolingian Empire),True
+896,3499,MemberOf,3485,(Carolingian Empire),True
+896,3505,Components,3358,Kingdom of Northumbria,True
+896,3505,Components,3513,Kingdom of Wessex,True
+896,3505,Components,3409,Kingdom of Mercia,True
+896,3513,MemberOf,3505,(Anglo-Saxon England),True
+898,2660,MemberOf,3528,(Brythonic Kingdoms),True
+898,3281,MemberOf,3528,(Brythonic Kingdoms),True
+898,3340,MemberOf,3528,(Brythonic Kingdoms),True
+898,3350,MemberOf,3528,(Brythonic Kingdoms),True
+898,3358,MemberOf,3526,(Anglo-Saxon England),True
+898,3359,MemberOf,3528,(Brythonic Kingdoms),True
+898,3365,MemberOf,3528,(Brythonic Kingdoms),True
+898,3520,MemberOf,3526,(Anglo-Saxon England),True
+898,3523,MemberOf,3528,(Brythonic Kingdoms),True
+898,3525,MemberOf,3540,(Carolingian Empire),True
+898,3526,Components,3358,Kingdom of Northumbria,True
+898,3526,Components,3520,Kingdom of Wessex,True
+898,3528,Components,3523,Kingdom of Gwent,True
+898,3528,Components,3340,Kingdom of Powys,True
+898,3528,Components,3365,Kingdom of Gwynedd,True
+898,3528,Components,3281,Strathclyde,True
+898,3528,Components,3359,Kingdom of Seisyllwg,True
+898,3528,Components,2030,Kingdom of Morgannwg,True
+898,3528,Components,2026,Kingdom of Brycheiniog,True
+898,3528,Components,2660,Cornwall,True
+898,3528,Components,3350,Brythons,True
+898,3529,MemberOf,3540,(Carolingian Empire),True
+898,3531,Components,3529,East Franks,False
+898,3531,Components,3525,Upper Burgundy,False
+898,3531,Components,3540,(Carolingian Empire),False
+898,3531,Components,3537,West Franks,False
+898,3537,MemberOf,3540,(Carolingian Empire),True
+898,3540,Components,3525,Upper Burgundy,True
+898,3540,Components,3537,West Franks,True
+898,3540,Components,3529,East Franks,True
+898,3541,Components,3220,Ziyadid dynasty,False
+898,3541,Components,3515,Samanid Empire,False
+898,3545,Components,3536,Abbasid Caliphate,False
+898,3545,Components,3220,Ziyadid dynasty,False
+898,2026,MemberOf,3528,(Brythonic Kingdoms),True
+898,2030,MemberOf,3528,(Brythonic Kingdoms),True
+899,2660,MemberOf,3551,(Brythonic Kingdoms),True
+899,3281,MemberOf,3551,(Brythonic Kingdoms),True
+899,3340,MemberOf,3551,(Brythonic Kingdoms),True
+899,3350,MemberOf,3551,(Brythonic Kingdoms),True
+899,3358,MemberOf,3549,(Anglo-Saxon England),True
+899,3359,MemberOf,3551,(Brythonic Kingdoms),True
+899,3365,MemberOf,3551,(Brythonic Kingdoms),True
+899,3537,MemberOf,3555,(Carolingian Empire),True
+899,3547,MemberOf,3551,(Brythonic Kingdoms),True
+899,3548,MemberOf,3555,(Carolingian Empire),True
+899,3549,Components,3358,Kingdom of Northumbria,True
+899,3549,Components,3554,Kingdom of Wessex,True
+899,3549,Components,3550,Kingdom of Mercia,True
+899,3550,MemberOf,3549,(Anglo-Saxon England),True
+899,3551,Components,3547,Kingdom of Gwent,True
+899,3551,Components,3340,Kingdom of Powys,True
+899,3551,Components,3365,Kingdom of Gwynedd,True
+899,3551,Components,3281,Strathclyde,True
+899,3551,Components,3359,Kingdom of Seisyllwg,True
+899,3551,Components,2030,Kingdom of Morgannwg,True
+899,3551,Components,2026,Kingdom of Brycheiniog,True
+899,3551,Components,2660,Cornwall,True
+899,3551,Components,3350,Brythons,True
+899,3552,MemberOf,3555,(Carolingian Empire),True
+899,3554,MemberOf,3549,(Anglo-Saxon England),True
+899,3555,Components,3548,Upper Burgundy,True
+899,3555,Components,3560,East Franks,True
+899,3555,Components,3537,West Franks,True
+899,3555,Components,3552,Middle Franks,True
+899,3559,Components,3563,Abbasid Caliphate,False
+899,3559,Components,3220,Ziyadid dynasty,False
+899,3560,MemberOf,3555,(Carolingian Empire),True
+899,3561,Components,3560,East Franks,False
+899,3561,Components,3548,Upper Burgundy,False
+899,3561,Components,3555,(Carolingian Empire),False
+899,3561,Components,3552,Middle Franks,False
+899,3561,Components,3537,West Franks,False
+899,2026,MemberOf,3551,(Brythonic Kingdoms),True
+899,2030,MemberOf,3551,(Brythonic Kingdoms),True
+900,3589,Components,3547,Kingdom of Gwent,True
+900,3589,Components,2030,Kingdom of Morgannwg,True
+900,3589,Components,2026,Kingdom of Brycheiniog,True
+900,3589,Components,3365,Kingdom of Gwynedd,True
+900,3589,Components,2660,Cornwall,True
+900,3589,Components,3281,Strathclyde,True
+900,3589,Components,3350,Brythons,True
+900,3589,Components,3582,Kingdom of Seisyllwg,True
+900,2660,MemberOf,3589,(Brythonic Kingdoms),True
+900,3281,MemberOf,3589,(Brythonic Kingdoms),True
+900,3350,MemberOf,3589,(Brythonic Kingdoms),True
+900,3365,MemberOf,3589,(Brythonic Kingdoms),True
+900,3537,MemberOf,3567,(Carolingian Empire),True
+900,3547,MemberOf,3589,(Brythonic Kingdoms),True
+900,2026,MemberOf,3589,(Brythonic Kingdoms),True
+900,3564,Components,3220,Ziyadid dynasty,False
+900,3564,Components,3594,Samanid Empire,False
+900,2030,MemberOf,3589,(Brythonic Kingdoms),True
+900,3567,Components,3581,Upper Burgundy,True
+900,3567,Components,3537,West Franks,True
+900,3567,Components,3571,East Franks,True
+900,3567,Components,3583,Kingdom of Lower Burgundy,True
+900,3570,Components,3577,Abbasid Caliphate,False
+900,3570,Components,3220,Ziyadid dynasty,False
+900,3571,MemberOf,3567,(Carolingian Empire),True
+900,3574,Components,3571,East Franks,False
+900,3574,Components,3583,Kingdom of Lower Burgundy,False
+900,3574,Components,3581,Upper Burgundy,False
+900,3574,Components,3567,(Carolingian Empire),False
+900,3574,Components,3537,West Franks,False
+900,3581,MemberOf,3567,(Carolingian Empire),True
+900,3582,MemberOf,3589,(Brythonic Kingdoms),True
+900,3583,MemberOf,3567,(Carolingian Empire),True
+911,3596,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3597,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3598,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3600,MemberOf,3611,(Anglo-Saxon England),True
+911,3602,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3609,Components,3621,Later Liang Dynasty,True
+911,3609,Components,3619,Former Shu,True
+911,3609,Components,3646,Southern Wu,True
+911,3609,Components,3597,Min,True
+911,3609,Components,3598,Later Jin,True
+911,3609,Components,3602,Southern Han,True
+911,3609,Components,3632,Wuyue,True
+911,3609,Components,3649,Qi Kingdom,True
+911,3609,Components,3596,Yan Kingdom,True
+911,3609,Components,3642,Southern Chu,True
+911,3611,Components,3358,Kingdom of Northumbria,True
+911,3611,Components,3600,Kingdom of Wessex,True
+911,3611,Components,3550,Kingdom of Mercia,True
+911,3612,Components,3547,Kingdom of Gwent,True
+911,3612,Components,3644,Kingdom of Powys,True
+911,3612,Components,3365,Kingdom of Gwynedd,True
+911,3612,Components,3281,Strathclyde,True
+911,3612,Components,3623,Kingdom of Seisyllwg,True
+911,3612,Components,2030,Kingdom of Morgannwg,True
+911,3612,Components,2026,Kingdom of Brycheiniog,True
+911,3612,Components,2660,Cornwall,True
+911,3612,Components,3350,Brythons,True
+911,3619,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3621,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3622,MemberOf,3652,(Carolingian Empire),True
+911,3623,MemberOf,3612,(Brythonic Kingdoms),True
+911,3632,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3640,Components,3624,Kingdom of Germany,False
+911,3640,Components,3652,(Carolingian Empire),False
+911,3640,Components,3622,Upper Burgundy,False
+911,3640,Components,3648,West Franks,False
+911,3642,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3644,MemberOf,3612,(Brythonic Kingdoms),True
+911,3645,Components,3635,Abbasid Caliphate,False
+911,3645,Components,3220,Ziyadid dynasty,False
+911,3646,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3648,MemberOf,3652,(Carolingian Empire),True
+911,3649,MemberOf,3609,(Five Dynasties and Ten Kingdoms),True
+911,3650,Components,3220,Ziyadid dynasty,False
+911,3650,Components,3605,Samanid Empire,False
+911,3652,Components,3622,Upper Burgundy,True
+911,3652,Components,3648,West Franks,True
+911,2660,MemberOf,3612,(Brythonic Kingdoms),True
+911,3281,MemberOf,3612,(Brythonic Kingdoms),True
+911,3350,MemberOf,3612,(Brythonic Kingdoms),True
+911,3358,MemberOf,3611,(Anglo-Saxon England),True
+911,3365,MemberOf,3612,(Brythonic Kingdoms),True
+911,3547,MemberOf,3612,(Brythonic Kingdoms),True
+911,3550,MemberOf,3611,(Anglo-Saxon England),True
+911,2026,MemberOf,3612,(Brythonic Kingdoms),True
+911,2030,MemberOf,3612,(Brythonic Kingdoms),True
+922,3597,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3602,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3632,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3642,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3646,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3659,MemberOf,3672,(Anglo-Saxon England),True
+922,3662,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3663,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3664,MemberOf,3674,(Brythonic Kingdoms),True
+922,3668,MemberOf,3680,(Holy Roman Empire),True
+922,3670,MemberOf,3672,(Anglo-Saxon England),True
+922,3671,Components,3663,Later Liang Dynasty,True
+922,3671,Components,3662,Former Shu,True
+922,3671,Components,3646,Southern Wu,True
+922,3671,Components,3597,Min,True
+922,3671,Components,3602,Southern Han,True
+922,3671,Components,3632,Wuyue,True
+922,3671,Components,3691,Qi Kingdom,True
+922,3671,Components,3642,Southern Chu,True
+922,3671,Components,3683,Former Jin,True
+922,3672,Components,3358,Kingdom of Northumbria,True
+922,3672,Components,3659,Kingdom of Wessex,True
+922,3672,Components,3670,Kingdom of Mercia,True
+922,3674,Components,3547,Kingdom of Gwent,True
+922,3674,Components,2030,Kingdom of Morgannwg,True
+922,3674,Components,3700,Kingdom of Powys,True
+922,3674,Components,2026,Kingdom of Brycheiniog,True
+922,3674,Components,2660,Cornwall,True
+922,3674,Components,3281,Strathclyde,True
+922,3674,Components,3350,Brythons,True
+922,3674,Components,3664,Kingdom of Seisyllwg,True
+922,2660,MemberOf,3674,(Brythonic Kingdoms),True
+922,3680,Components,3668,Kingdom of Germany,True
+922,3683,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3690,MemberOf,3696,(Carolingian Empire),True
+922,3691,MemberOf,3671,(Five Dynasties and Ten Kingdoms),True
+922,3692,Components,3220,Ziyadid dynasty,False
+922,3692,Components,3655,Samanid Empire,False
+922,3696,Components,3690,West Franks,True
+922,3700,MemberOf,3674,(Brythonic Kingdoms),True
+922,3701,Components,3688,Abbasid Caliphate,False
+922,3701,Components,3220,Ziyadid dynasty,False
+922,3281,MemberOf,3674,(Brythonic Kingdoms),True
+922,3350,MemberOf,3674,(Brythonic Kingdoms),True
+922,3358,MemberOf,3672,(Anglo-Saxon England),True
+922,3547,MemberOf,3674,(Brythonic Kingdoms),True
+922,2026,MemberOf,3674,(Brythonic Kingdoms),True
+922,2030,MemberOf,3674,(Brythonic Kingdoms),True
+926,3597,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3602,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3632,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3646,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3664,MemberOf,3727,(Brythonic Kingdoms),True
+926,2660,MemberOf,3727,(Brythonic Kingdoms),True
+926,3700,MemberOf,3727,(Brythonic Kingdoms),True
+926,3712,Components,3735,Kingdom of Germany,True
+926,3714,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3715,Components,3707,Abbasid Caliphate,False
+926,3715,Components,3220,Ziyadid dynasty,False
+926,3717,MemberOf,3718,(Carolingian Empire),True
+926,3718,Components,3733,Upper Burgundy,True
+926,3718,Components,3717,West Franks,True
+926,3718,Components,3734,Kingdom of Lower Burgundy,True
+926,3719,MemberOf,3726,(Anglo-Saxon England),True
+926,3723,Components,3714,Southern Chu,True
+926,3723,Components,3731,Later Tang,True
+926,3723,Components,3646,Southern Wu,True
+926,3723,Components,3597,Min,True
+926,3723,Components,3728,Jingnan,True
+926,3723,Components,3602,Southern Han,True
+926,3723,Components,3632,Wuyue,True
+926,3724,MemberOf,3726,(Anglo-Saxon England),True
+926,3726,Components,3724,Kingdom of Northumbria,True
+926,3726,Components,3719,Kingdom of Wessex,True
+926,3727,Components,3730,Kingdom of Gwent,True
+926,3727,Components,2030,Kingdom of Morgannwg,True
+926,3727,Components,3700,Kingdom of Powys,True
+926,3727,Components,2026,Kingdom of Brycheiniog,True
+926,3727,Components,2660,Cornwall,True
+926,3727,Components,3281,Strathclyde,True
+926,3727,Components,3350,Brythons,True
+926,3727,Components,3664,Kingdom of Seisyllwg,True
+926,3728,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3730,MemberOf,3727,(Brythonic Kingdoms),True
+926,3731,MemberOf,3723,(Five Dynasties and Ten Kingdoms),True
+926,3733,MemberOf,3718,(Carolingian Empire),True
+926,3734,MemberOf,3718,(Carolingian Empire),True
+926,3735,MemberOf,3712,(Holy Roman Empire),True
+926,3281,MemberOf,3727,(Brythonic Kingdoms),True
+926,3350,MemberOf,3727,(Brythonic Kingdoms),True
+926,2026,MemberOf,3727,(Brythonic Kingdoms),True
+926,2030,MemberOf,3727,(Brythonic Kingdoms),True
+936,3602,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3632,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3646,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3664,MemberOf,3758,(Brythonic Kingdoms),True
+936,3700,MemberOf,3758,(Brythonic Kingdoms),True
+936,3714,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3730,MemberOf,3758,(Brythonic Kingdoms),True
+936,3742,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3744,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3747,Components,3757,Kingdom of England,True
+936,3747,Components,3775,Danelaw,True
+936,3749,MemberOf,3781,(Carolingian Empire),True
+936,3751,MemberOf,3768,(Holy Roman Empire),True
+936,3756,Components,3714,Southern Chu,True
+936,3756,Components,3602,Southern Han,True
+936,3756,Components,3646,Southern Wu,True
+936,3756,Components,3742,Min,True
+936,3756,Components,3759,Jingnan,True
+936,3756,Components,3744,Later Jin,True
+936,3756,Components,3632,Wuyue,True
+936,3756,Components,3784,Later Shu,True
+936,3757,MemberOf,3747,(Kingdom of England),True
+936,3758,Components,3730,Kingdom of Gwent,True
+936,3758,Components,2030,Kingdom of Morgannwg,True
+936,3758,Components,3700,Kingdom of Powys,True
+936,3758,Components,2026,Kingdom of Brycheiniog,True
+936,3758,Components,3774,Cornwall,True
+936,3758,Components,3281,Strathclyde,True
+936,3758,Components,3772,Brythons,True
+936,3758,Components,3664,Kingdom of Seisyllwg,True
+936,3759,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3766,Components,3779,Kingdom of Denmark,True
+936,3768,Components,3751,Kingdom of Germany,True
+936,3772,MemberOf,3758,(Brythonic Kingdoms),True
+936,3774,MemberOf,3758,(Brythonic Kingdoms),True
+936,3775,MemberOf,3747,(Kingdom of England),True
+936,3778,MemberOf,3781,(Carolingian Empire),True
+936,3779,MemberOf,3766,(Kingdom of Denmark),True
+936,3781,Components,3749,Upper Burgundy,True
+936,3781,Components,3778,West Franks,True
+936,3784,MemberOf,3756,(Five Dynasties and Ten Kingdoms),True
+936,3281,MemberOf,3758,(Brythonic Kingdoms),True
+936,3789,Components,3777,Abbasid Caliphate,False
+936,3789,Components,3220,Ziyadid dynasty,False
+936,2026,MemberOf,3758,(Brythonic Kingdoms),True
+936,2030,MemberOf,3758,(Brythonic Kingdoms),True
+947,3759,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3781,Components,3808,Upper Burgundy,True
+947,3790,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3792,MemberOf,3799,(Brythonic Kingdoms),True
+947,3281,MemberOf,3799,(Brythonic Kingdoms),True
+947,3798,MemberOf,3810,(Kingdom of England),True
+947,3799,Components,3281,Strathclyde,True
+947,3799,Components,3806,Kingdom of Seisyllwg,True
+947,3799,Components,3835,Kingdom of Morgannwg,True
+947,3799,Components,3792,Kingdom of Brycheiniog,True
+947,3799,Components,3819,Brythons,True
+947,3801,Components,3830,Later Han,True
+947,3801,Components,3832,Southern Chu,True
+947,3801,Components,3790,Southern Han,True
+947,3801,Components,3829,Southern Wu,True
+947,3801,Components,3759,Jingnan,True
+947,3801,Components,3837,Later Shu,True
+947,3801,Components,3817,Wuyue,True
+947,3805,MemberOf,3825,(Holy Roman Empire),True
+947,3806,MemberOf,3799,(Brythonic Kingdoms),True
+947,3808,MemberOf,3781,(Carolingian Empire),True
+947,3810,Components,3798,Kingdom of England,True
+947,3810,Components,3815,Danelaw,True
+947,3815,MemberOf,3810,(Kingdom of England),True
+947,3817,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3819,MemberOf,3799,(Brythonic Kingdoms),True
+947,3825,Components,3805,Kingdom of Germany,True
+947,3827,Components,3839,Kingdom of Denmark,True
+947,3829,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3830,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3832,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3835,MemberOf,3799,(Brythonic Kingdoms),True
+947,3837,MemberOf,3801,(Five Dynasties and Ten Kingdoms),True
+947,3839,MemberOf,3827,(Kingdom of Denmark),True
+960,3759,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3837,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3842,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3847,MemberOf,3860,(Brythonic Kingdoms),True
+960,3848,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3849,MemberOf,3860,(Brythonic Kingdoms),True
+960,3852,MemberOf,3867,(Holy Roman Empire),True
+960,3854,Components,3862,Kingdom of England,True
+960,3855,MemberOf,3860,(Brythonic Kingdoms),True
+960,3859,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3860,Components,3855,Kingdom of Gwent,True
+960,3860,Components,3899,Kingdom of Morgannwg,True
+960,3860,Components,3895,Kingdom of Powys,True
+960,3860,Components,3849,Kingdom of Gwynedd,True
+960,3860,Components,3847,Kingdom of Brycheiniog,True
+960,3860,Components,3898,Strathclyde,True
+960,3860,Components,3880,Brythons,True
+960,3861,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3862,MemberOf,3854,(Kingdom of England),True
+960,3863,Components,3859,Northern Han,True
+960,3863,Components,3842,Southern Tang,True
+960,3863,Components,3848,Southern Han,True
+960,3863,Components,3861,Later Zhou,True
+960,3863,Components,3759,Jingnan,True
+960,3863,Components,3837,Later Shu,True
+960,3863,Components,3874,Wuyue,True
+960,3867,Components,3852,Kingdom of Germany,True
+960,3870,Components,3891,Kingdom of Denmark,True
+960,3874,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+960,3880,MemberOf,3860,(Brythonic Kingdoms),True
+960,3888,Components,3893,West Franks,True
+960,3890,Components,3220,Ziyadid dynasty,False
+960,3890,Components,3845,Samanid Empire,False
+960,3891,MemberOf,3870,(Kingdom of Denmark),True
+960,3893,MemberOf,3888,(Carolingian Empire),True
+960,3895,MemberOf,3860,(Brythonic Kingdoms),True
+960,3898,MemberOf,3860,(Brythonic Kingdoms),True
+960,3899,MemberOf,3860,(Brythonic Kingdoms),True
+961,3863,Components,-1,Later Zhou,False
+961,3901,MemberOf,3913,(Holy Roman Empire),True
+961,3913,Components,3901,Kingdom of Germany,True
+962,3863,Components,3929,Jingnan,True
+962,3863,Components,3921,Later Shu,True
+962,3916,Components,3926,Holy Roman Empire,True
+962,3920,Components,3220,Ziyadid dynasty,False
+962,3920,Components,3924,Samanid Empire,False
+962,3921,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+962,3925,MemberOf,3930,(Kingdom of Poland),True
+962,3926,MemberOf,3916,(Holy Roman Empire),True
+962,3929,MemberOf,3863,(Five Dynasties and Ten Kingdoms),True
+962,3930,Components,3925,Kingdom of Poland,True
+970,3932,MemberOf,3963,(Five Dynasties and Ten Kingdoms),True
+970,3935,Components,3965,Holy Roman Empire,True
+970,3936,Components,3947,Kingdom of Denmark,True
+970,3946,Components,3220,Ziyadid dynasty,False
+970,3946,Components,3955,Samanid Empire,False
+970,3947,MemberOf,3936,(Kingdom of Denmark),True
+970,3949,MemberOf,3963,(Five Dynasties and Ten Kingdoms),True
+970,3951,MemberOf,3963,(Five Dynasties and Ten Kingdoms),True
+970,3953,MemberOf,3960,(Kingdom of Poland),True
+970,3960,Components,3953,Kingdom of Poland,True
+970,3962,MemberOf,3963,(Five Dynasties and Ten Kingdoms),True
+970,3963,Components,3962,Northern Han,True
+970,3963,Components,3949,Southern Han,True
+970,3963,Components,3951,Southern Tang,True
+970,3963,Components,3932,Wuyue,True
+970,3965,MemberOf,3935,(Holy Roman Empire),True
+980,3847,MemberOf,3988,(Brythonic Kingdoms),True
+980,3849,MemberOf,3988,(Brythonic Kingdoms),True
+980,3855,MemberOf,3988,(Brythonic Kingdoms),True
+980,3895,MemberOf,3988,(Brythonic Kingdoms),True
+980,3899,MemberOf,3988,(Brythonic Kingdoms),True
+980,3971,MemberOf,3988,(Brythonic Kingdoms),True
+980,3973,MemberOf,3975,(Carolingian Empire),True
+980,3974,Components,3220,Ziyadid dynasty,False
+980,3974,Components,4005,Samanid Empire,False
+980,3975,Components,3973,West Franks,True
+980,3981,MemberOf,3988,(Brythonic Kingdoms),True
+980,3987,Components,3999,Holy Roman Empire,True
+980,3988,Components,3855,Kingdom of Gwent,True
+980,3988,Components,3899,Kingdom of Morgannwg,True
+980,3988,Components,3895,Kingdom of Powys,True
+980,3988,Components,3849,Kingdom of Gwynedd,True
+980,3988,Components,3847,Kingdom of Brycheiniog,True
+980,3988,Components,3971,Strathclyde,True
+980,3988,Components,3981,Brythons,True
+980,3989,MemberOf,3996,(Kingdom of England),True
+980,3990,Components,4010,Kingdom of Poland,True
+980,3996,Components,3989,Kingdom of England,True
+980,3999,MemberOf,3987,(Holy Roman Empire),True
+980,4010,MemberOf,3990,(Kingdom of Poland),True
+990,4017,MemberOf,4062,(Holy Roman Empire),True
+990,4020,MemberOf,4051,(Kingdom of France),True
+990,4022,MemberOf,4051,(Kingdom of France),True
+990,4024,MemberOf,4051,(Kingdom of France),True
+990,4026,Components,4030,Kingdom of Poland,True
+990,4030,MemberOf,4026,(Kingdom of Poland),True
+990,4037,MemberOf,4051,(Kingdom of France),True
+990,4038,Components,4037,County of Vexin,False
+990,4038,Components,4024,County of Blôis,False
+990,4038,Components,4047,County of Rouergue,False
+990,4038,Components,4065,Duchy of Normandy,False
+990,4038,Components,4044,County of Vermandois,False
+990,4038,Components,4051,(Kingdom of France),False
+990,4038,Components,4020,County of Toulouse,False
+990,4038,Components,4057,County of Champagne,False
+990,4038,Components,4063,Duchy of Brittany,False
+990,4038,Components,4022,Duchy of Gascony,False
+990,4038,Components,4058,County of Anjou,False
+990,4038,Components,4040,County of Flanders,False
+990,4038,Components,4059,Duchy of Aquitaine,False
+990,4038,Components,4067,Kingdom of France,False
+990,4038,Components,4043,County of Maine,False
+990,4040,MemberOf,4051,(Kingdom of France),True
+990,4043,MemberOf,4051,(Kingdom of France),True
+990,4044,MemberOf,4051,(Kingdom of France),True
+990,4047,MemberOf,4051,(Kingdom of France),True
+990,4048,MemberOf,4060,(Kingdom of Denmark),True
+990,4049,Components,3220,Ziyadid dynasty,False
+990,4049,Components,4033,Samanid Empire,False
+990,4051,Components,4037,County of Vexin,True
+990,4051,Components,4057,County of Champagne,True
+990,4051,Components,4063,Duchy of Brittany,True
+990,4051,Components,4022,Duchy of Gascony,True
+990,4051,Components,4024,County of Blôis,True
+990,4051,Components,4047,County of Rouergue,True
+990,4051,Components,4058,County of Anjou,True
+990,4051,Components,4065,Duchy of Normandy,True
+990,4051,Components,4044,County of Vermandois,True
+990,4051,Components,4040,County of Flanders,True
+990,4051,Components,4067,Kingdom of France,True
+990,4051,Components,4059,Duchy of Aquitaine,True
+990,4051,Components,4020,County of Toulouse,True
+990,4051,Components,4043,County of Maine,True
+990,4057,MemberOf,4051,(Kingdom of France),True
+990,4058,MemberOf,4051,(Kingdom of France),True
+990,4059,MemberOf,4051,(Kingdom of France),True
+990,4060,Components,4048,Kingdom of Denmark,True
+990,4062,Components,4017,Holy Roman Empire,True
+990,4063,MemberOf,4051,(Kingdom of France),True
+990,4065,MemberOf,4051,(Kingdom of France),True
+990,4067,MemberOf,4051,(Kingdom of France),True

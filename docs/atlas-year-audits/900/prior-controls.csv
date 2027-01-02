@@ -1,0 +1,13 @@
+origin,point,year,lon,lat,native,grid,native_edge,grid_edge,gridlon,gridlat
+Lemnos,Lemnos,1467,25.21525,39.92425,contested:byzantium+genoa,contested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1468,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1469,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1470,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1471,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1472,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1473,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1474,25.21525,39.92425,nested:byzantium+genoa,nested:byzantium+genoa,,,25.21525,39.92425
+Lemnos,Lemnos,1475,25.21525,39.92425,contested:genoa+venice,contested:genoa+venice,,,25.21525,39.92425
+Malacca,Malacca,1459,102.2511,2.1889,,,,,102.251,2.189
+Malacca,Malacca,1485,102.2511,2.1889,,,,,102.251,2.189
+Malacca,Malacca,1511,102.2511,2.1889,,,,,102.251,2.189
