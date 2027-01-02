@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12670 | the title is the article |
-| `redirect-variant` | 673 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12739 | the title is the article |
+| `redirect-variant` | 676 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1215 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1222 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 350 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2052 | nothing matched; no link |
+| `section-redirect` | 354 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 2068 | nothing matched; no link |
 
-**14701 of 17241 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14780 of 17341 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1215)
+## Redirected to a differently named article — check each (1222)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -811,6 +811,13 @@ The answer redirects to an article with another name. Most are the same subject 
 - `phi-181` **matter and form** → [Hylomorphism](https://en.wikipedia.org/wiki/Hylomorphism) (from `Matter and form`)
 - `phi-188` **Aristotle's Metaphysics** → [Metaphysics (Aristotle)](https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)) (from `Aristotle's Metaphysics`)
 - `phi-198` **practical wisdom** → [Phronesis](https://en.wikipedia.org/wiki/Phronesis) (from `Practical wisdom`)
+- `phi-237` **Yoga philosophy** → [Yoga (philosophy)](https://en.wikipedia.org/wiki/Yoga_(philosophy)) (from `Yoga philosophy`)
+- `phi-257` **Gautama Buddha** → [The Buddha](https://en.wikipedia.org/wiki/The_Buddha) (from `Gautama Buddha`)
+- `phi-259` **dukkha** → [Duḥkha](https://en.wikipedia.org/wiki/Du%E1%B8%A5kha) (from `Dukkha`)
+- `phi-262` **anicca** → [Impermanence (Buddhism)](https://en.wikipedia.org/wiki/Impermanence_(Buddhism)) (from `Anicca`)
+- `phi-263` **dependent origination** → [Pratītyasamutpāda](https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da) (from `Dependent origination`)
+- `phi-265` **five aggregates** → [Skandha](https://en.wikipedia.org/wiki/Skandha) (from `Five aggregates`)
+- `phi-299` **Daoism** → [Taoism](https://en.wikipedia.org/wiki/Taoism) (from `Daoism`)
 - `ps-004` **mental process** → [Cognition](https://en.wikipedia.org/wiki/Cognition) (from `Mental process`)
 - `ps-011` **nature and nurture** → [Nature versus nurture](https://en.wikipedia.org/wiki/Nature_versus_nurture) (from `Nature and nurture`)
 - `ps-024` **blank slate** → [Tabula rasa](https://en.wikipedia.org/wiki/Tabula_rasa) (from `Blank slate`)
@@ -1408,7 +1415,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (119)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1500,6 +1507,7 @@ Pick the right article by hand, or leave the card without a link.
 - `me-074` **polyvalence** — `Polyvalence` is a disambiguation page; its links: `Polyvalence (music)`
 - `me-209` **independent invention** — `Independent invention` is a disambiguation page
 - `me-267` **sanga** — `Sanga` is a disambiguation page; its links: `Sanga District`, `Nasiksthan Sanga`, `Rana Sanga`, `Sanga, Angola`, `Sanga, Bhiwani`, `Sanga, Gabon`
+- `phi-202` **political animal** — `Political Animal` is a disambiguation page; its links: `Political Animals (miniseries)`, `Political Animals (rugby)`, `Political Animal (radio show)`, `Political Animals (video game)`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1549,7 +1557,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (350)
+## Section redirects — no dedicated page (354)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1787,6 +1795,10 @@ Wikipedia treats these as part of another article. No link.
 - `phi-150` **third man argument** — `Third man argument` only redirects into `Parmenides (dialogue)#Third Man argument`
 - `phi-160` **Meno's paradox** — `Meno's paradox` only redirects into `Meno#Meno's paradox`
 - `phi-167` **justified true belief** — `Justified true belief` only redirects into `Definitions of knowledge#Justified true belief`
+- `phi-214` **Stoic physics** — `Stoic physics` only redirects into `Stoicism#Physics`
+- `phi-215` **Stoic logic** — `Stoic logic` only redirects into `Stoicism#Logic`
+- `phi-241` **Indian atomism** — `Indian atomism` only redirects into `Atomism#India`
+- `phi-293` **Five Relationships** — `Five relationships` only redirects into `Chinese kinship#Kinship and Chinese societies`
 - `ps-025` **substance dualism** — `Substance dualism` only redirects into `Mind–body dualism#Substance dualism`
 - `ps-050` **imageless thought** — `Imageless thought` only redirects into `Oswald Külpe#Imageless thought`
 - `ps-101` **WEIRD** — `WEIRD` only redirects into `Psychology#WEIRD bias`
@@ -1904,7 +1916,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2052)
+## No article found (2068)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3514,6 +3526,22 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `phi-194` **scientific demonstration**
 - `phi-197` **virtue as a mean** — search suggests `Golden mean (philosophy)`, `Virtue`, `Aristotelian ethics`, `Nicomachean Ethics`, `Virtue signalling`
 - `phi-200` **friendship in Aristotle** — search suggests `Friendship`, `Nicomachean Ethics`, `Aristotle and Dante Discover the Secrets of the Universe`, `Philia`, `Aristotle`
+- `phi-210` **Epicurean pleasure** — search suggests `Epicureanism`, `Epicurus`, `Hedonism`, `Hedone`, `Ataraxia`
+- `phi-217` **living according to nature** — search suggests `Marx's theory of human nature`, `Polemon of Athens`, `Beyond Good and Evil`, `Diogenes`, `Zeno of Citium`
+- `phi-221` **ancient scepticism** — search suggests `Philosophical skepticism`, `Pyrrhonism`, `Bugonia`, `Academic skepticism`, `Skepticism`
+- `phi-225` **philosophy as a way of life** — search suggests `Pierre Hadot`, `Philosophy`, `Philosopher`, `Donald J. Robertson`, `Sage (philosophy)`
+- `phi-234` **six darshanas** — search suggests `Darshan (Indian religions)`, `Darshana Banik`, `Dayananda Saraswati`, `Dadupanth`, `Tirumalai Krishnamacharya`
+- `phi-236` **purusha and prakriti** — search suggests `Prakriti`, `Hindu cosmology`, `Karala Janaka`, `Trikona`, `Ardhanarishvara`
+- `phi-239` **inference in Indian philosophy** — search suggests `Indian philosophy`, `Hindu philosophy`, `Inference`, `Rule of inference`, `Charvaka`
+- `phi-246` **maya in Advaita** — search suggests `Maya (religion)`, `Advaita Vedanta`, `Vikṣepa`, `Brahman`, `Vedanta`
+- `phi-275` **consciousness-only**
+- `phi-278` **Dignaga and Dharmakirti** — search suggests `Dignāga`, `Dharmakirti`, `Apoha`, `Buddhist logico-epistemology`, `Svasaṃvedana`
+- `phi-281` **Buddhist philosophy of mind** — search suggests `Buddhist philosophy`, `Mind in Eastern philosophy`, `Philosophy of mind`, `Douglas Duckworth`, `Luminous mind`
+- `phi-282` **Buddhist no-self in modern philosophy** — search suggests `Buddhist philosophy`, `Self`, `Eastern philosophy`, `Buddhists`, `Self-cultivation`
+- `phi-284` **Tibetan Buddhist philosophy** — search suggests `Buddhist philosophy`, `Kadam (Tibetan Buddhism)`, `Tibetan Buddhism`, `Douglas Duckworth`, `History of Tibetan Buddhism`
+- `phi-285` **Buddhist–Hindu debates** — search suggests `Soteriology`, `Buddhist logico-epistemology`, `Persecution of Buddhists`, `Persecution of Hindus`, `Hindu code bills`
+- `phi-296` **human nature is good** — search suggests `Human nature`, `Marx's theory of human nature`, `Human Nature discography`, `Good`, `Human Nature (Madonna song)`
+- `phi-298` **human nature is bad** — search suggests `Human nature`, `Xunzi (book)`, `Misanthropy`, `Human Nature (Michael Jackson song)`, `Human Nature (Madonna song)`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
 - `ps-030` **localisation of function** — search suggests `Id, ego and superego`, `Functional specialization (brain)`, `Neuropsychology`, `Lateralization of brain function`, `Interaural time difference`
 - `ps-033` **specific nerve energies** — search suggests `Perception`, `Pain theories`, `Sense`, `Physiological psychology`, `Parasympathetic nervous system`

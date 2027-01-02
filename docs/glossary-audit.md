@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2499 · ongoing.** 19,936 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,692 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2500 · ongoing.** 19,985 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,741 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
+
+The 400 cited data rows supply 401 follow-up questions because `phi-220` asks separately about the date of death and age at death. We found dedicated articles for 79 cards. Only `phi-201`, `phi-220`, `phi-257`, `phi-270`, `phi-276` and `phi-288` have verified pictures. The remaining 94 need another search after Commons limited requests and other results failed to show the subject directly. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry remain outside the batch.
 
 Each Philosophy card from `phi-101` to `phi-200` has four cited follow-up questions and one glossary match. The batch adds 66 entries and reuses 34, including 19 revised definitions and two updates to references. All 100 terms remain at screening. Of the 66 new headings, 63 carry dates. The Presocratic sources problem, the Socratic problem and justified true belief span multiple periods. The Socratic method uses the existing *Elenchus* entry. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry are outside this batch.
 

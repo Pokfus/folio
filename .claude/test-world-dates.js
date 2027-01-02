@@ -220,14 +220,16 @@ const probe = `
         }
       }
       // A fact and its date can produce two prompts from the same source row.
-      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901], ["phi-", 101]]) for (let n = first; n < first + 100; n++) {
+      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901], ["phi-", 101], ["phi-", 201]]) for (let n = first; n < first + 100; n++) {
         const id = prefix + n;
         const questions = rows(id);
         const covered = new Set(questions.map(r => r.citeIndex));
         if (first === 901 || prefix === "phi-") {
           const card = CARD_BY_ID[id];
-          if ((prefix === "bio-" || prefix === "phi-") && (questions.length !== 4 || questions.some(row => factAsked(card, row).by !== "own"))) {
-            throw Error(id + " needs four authored fact questions");
+          // Marcus Aurelius has a separate prompt for his age at death.
+          const expected = id === "phi-220" ? 5 : 4;
+          if ((prefix === "bio-" || prefix === "phi-") && (questions.length !== expected || questions.some(row => factAsked(card, row).by !== "own"))) {
+            throw Error(id + " needs " + expected + " authored fact questions");
           }
           for (const row of questions) {
             box.innerHTML = row.kind ? factQuestion(card, row) : datesTest.worldDateQuestion(card, row);
