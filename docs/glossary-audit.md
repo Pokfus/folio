@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2537 · ongoing.** 20,171 terms, 702 complete, 349 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2538 · ongoing.** 20,171 terms, 705 complete, 346 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Salaminia, Sanshin and Sarcophagus of the Spouses. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Sari, Sarissa and Saturated fat. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1775,3 +1775,15 @@ The President Warfield entered service in 1928. The Exodus voyage left Sète on 
 Checked 15 open glossary references, both screen sizes, images, links, keyboard controls, Petrograd framing, all twelve date questions and both citation paths. PR run 53301491676 recorded 1,648 uncited reader rows after the merge. At db8ede0df the count fell to 1,647 and inference alone left 2,742. All 27,729 active date questions there passed the full study and mobile suite, with five hidden.
 
 The 20,171 terms in 527 batches include 702 complete, 349 in research, 194 blocked and 18,926 screened only. Objects have 588 complete, 229 in research and 247 screened only. The 476 outstanding reassessments include 127 blocked. In object-014, 12 are complete, 27 in research and 2 screened only. Resume object-014 at Salaminia, Sanshin and Sarcophagus of the Spouses.
+
+**2 January 2027 · 1.2538 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Salaminia, Sanshin and the Sarcophagus of the Spouses.** Thucydides closes the fourth year before the report from Clarus. The season is summer 427 BCE, despite a 428 label in one online chronology. The recall of Alcibiades in summer 415 BCE and the staging of Birds in 414 BCE are separate. The Lenormant relief does not identify a particular hull.
+
+The late fourteenth-century arrival of the sanshin from Fujian is a tradition. Date the heading by court patronage in the fifteenth century. The instrument reached Sakai in the Eiroku era, 1558–70. The Japanese National Archives confirms 4 April 1879 for the announcement establishing Okinawa Prefecture, resolving the 1897 discrepancy. The photograph shows synthetic material. Villa Giulia records the urn’s height and length as 140 and 202 cm. Keep the date of manufacture separate from the excavation reports of 9 and 11 April 1881 and acquisition on 9 October 1893. Checked thirteen open glossary references, both widths and both citation paths for all eight rows.
+
+Compared PR 53301491676 with main 53300380716. Both failed the date and fact audits on a clean checkout. Some additional prompts here also failed. Without temporary browser dumps the audits had substituted empty answers, turning dated phrases into incomplete sentences. Both now parse current deck rows through the reader’s own functions. Missing keys fail explicitly. At 1d817b53c the offline answers matched all 27,737 date rows and 46,013 detail rows in the browser. Ten obsolete prompts no longer had a corresponding detail. Removing them left the live index unchanged. The world dates test compares both sets of answers on each run.
+
+Other failures shared by those runs included date citations (1,648 here and 1,680 on main against 1,553), difficulty, discovery, the portrait check and initial download size. At 1d817b53c the reader left 1,646 rows uncited and inference alone left 2,741. A separate local comparison of the earlier Atlas frame gate stopped after 42 minutes on unchanged a9ad158ec without a usable timing result. Leave that difference open.
+
+The same seven offline checks failed at 1d817b53c in PR run 53305267901. Regenerating the portrait index picked up the two Philosophy additions from main, Marcus Aurelius and Vasubandhu. All 556 previous ids remain. The local builder confirms 558. Both question audits now pass with 24,731 stored date prompts and 43,654 stored facts, and the full comparison with the reader passed. All 27,735 active date questions passed the length and coverage checks. Five are still hidden.
+
+The 20,171 terms in 527 batches include 705 complete, 346 in research, 194 blocked and 18,926 screened only. Objects have 591 complete, 226 in research and 247 screened only. The 473 outstanding reassessments include 127 blocked. In object-014, 15 are complete, 24 in research and 2 screened only. Resume object-014 at Sari, Sarissa and Saturated fat.

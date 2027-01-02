@@ -3522,6 +3522,9 @@
     "ru-840": ["Root", "Leaf", "Council"], // Figurative roots, gold leaf and a church council.
     "SS_Exodus": ["State_of_Palestine", "Great_Britain"],
     "ww2-987": ["State_of_Palestine", "Great_Britain", "Water"], // Mandate Palestine, the administering power and territorial waters.
+    "Sanshin": ["Water"],
+    "jp-928": ["Water"], // Water buffalo horn.
+    "art-093": ["Ancient_Rome"], // The museum location in modern Rome.
     "Servant_statue": ["Somatosensory_system"],
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],

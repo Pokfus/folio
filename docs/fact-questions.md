@@ -57,3 +57,5 @@ They are the rules of the card questions (`docs/card-authoring.md` "Questions"),
     node .claude/fact-questions.js put batch.txt            stores it and rebuilds the index
 
 One question a line: `gr-001|First palaces|sentence`. The key is the one the worksheet prints.
+
+Run `node .claude/fact-questions.js audit` to check stored prompts against the current cards offline. It reads the same answers as the reader and needs no temporary dump.

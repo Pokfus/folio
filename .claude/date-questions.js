@@ -182,9 +182,13 @@ async function put(batches) {
   if (refused.length) process.exit(1);
 }
 function audit() {
-  const dated = fs.existsSync(DUMP) ? new Map(readDump().map(x => [x.id + "|" + x.k, x.d])) : new Map(); let n = 0, bad = 0;
+  const data = require("./card-io.js").loadCards();
+  const byId = new Map(data.cards.map(c => [c.id, c]));
+  const { dates } = require("./question-rows.js").questionRows(data);
+  let n = 0, bad = 0;
   for (const p of files()) for (const [id, qs] of Object.entries(load(p))) for (const [k, text] of Object.entries(qs)) {
-    const c = cards().get(id), label = k.replace(/#\d+$/, ""), f = !c ? ["no such card"] : !c.answerDate.includes(">" + label + "<") ? ["the card has no row “" + label + "”"] : faults(c, k, dated.get(id + "|" + k) || "", text);
+    const c = byId.get(id), date = dates.get(id + "|" + k);
+    const f = !c ? ["no such card"] : !date ? ["the card has no date row “" + k + "”"] : faults(c, k, date, text);
     n++; if (f.length) { bad++; console.log(id + "|" + k + "  " + f.join("; ") + "\n      " + text); }
   }
   console.log(n + " stored date questions, " + bad + " at fault"); process.exit(bad ? 1 : 0);

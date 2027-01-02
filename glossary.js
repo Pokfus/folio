@@ -29975,7 +29975,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "The_Market_for_Lemons": "Paper published in 1970",
 "Roman_military_diploma": "Surviving examples, 11 December 52 to 306 CE",
 "Russian_cruiser_Aurora": "Launched 24 May 1900",
-"SS_Exodus": "Entered service in 1928"
+"SS_Exodus": "Entered service in 1928",
+"Salaminia": "Recorded in 427 and 415 BCE",
+"Sanshin": "In use by the 15th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47774,7 +47776,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sicilian_Expedition": ["event","warfare","greece","athens"],
 "Egesta": ["place","city","greece","history"],
 "Mutilation_of_the_Herms": ["event","religion","politics","greece","athens"],
-"Salaminia": ["object","politics","greece","athens"],
+"Salaminia": ["object","politics","greece","athens","history","navy"],
 "Gylippus": ["person","warfare","greece","history"],
 "Battle_of_the_Great_Harbour": ["battle","event","warfare","greece"],
 "Demosthenes_(general)": ["person","warfare","greece","athens"],

@@ -694,7 +694,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Sicilian Expedition | sailed 415 BCE with 134 triremes (Thucydides; 140 in Diodorus); siege of Syracuse 414 – 413 BCE; destroyed September 413 BCE | Thucydides 6–7; Diodorus 13.2–19; Pelling 2022; D’Earmo 2013 (`gr-552`) |
 | Segesta (Egesta) | the treaty with Athens 418/417 BCE (now favoured; 458/457 BCE on the older reading); the appeal 415 BCE; Carthage destroys Selinus 409 BCE; ravaged by Agathocles 307 BCE; the unfinished temple late 5th century BCE | Thatcher 2024; Attic Inscriptions Online, IG I³ 11; Diodorus 13.43–59, 20.71 (`gr-553`) |
 | Herms | mutilated in a single night in the spring or early summer of 415 BCE, the exact night disputed (full moon in Andocides 1.38, no moon in Plutarch, Alcibiades 20); Andocides’ defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1; Swan’s review of Hamel (`gr-554`) |
-| Salaminia | with the Paralus off Ionia and at Corcyra 427 BCE; sent to Sicily 415 BCE; later replaced by the ship of Ammon (named in the Constitution of the Athenians 61.7); Antigonis and Demetrias added at the end of the 4th century BCE | Thucydides 3.33, 3.77, 6.53–61; Suda On Line sigma 47 and pi 390 (`gr-555`) |
+| Salaminia | Sighting off Clarus and fighting at Corcyra in summer 427 BCE. The recall from Sicily followed in summer 415 BCE. Aristophanes staged *Birds* in 414 BCE. | Thucydides 3.25–33, 3.77 and 6.53–61, Suda On Line sigma 47 and pi 390, *Birds* 143–147 and the introduction to Gutenberg 3013 (`gr-555`) |
 | Siege of Syracuse by Athens | begun in summer 414 BCE; Gylippus arrives the same summer; Plemmyrium lost in spring 413 BCE; night attack on Epipolae in summer 413 BCE; ended September 413 BCE | Thucydides 6.96–7.87; Diodorus 13.7–19; Pelling 2022; D’Earmo 2013 (`gr-556`) |
 | Gylippus | birth and death unknown; sent to Sicily 414 BCE; Nicias surrenders to him 413 BCE; the theft after Aegospotami, 405 or 404 BCE (300 of 1,500 talents in Diodorus, 30 of 1,000 in Plutarch, Nicias 28); his end told in three ways | Thucydides 6.93–7.86; Diodorus 13.106; Plutarch, Nicias 28, Lysander 16–17; Athenaeus 6.234a (`gr-557`) |
 | Battle of the Great Harbour | September 413 BCE, exact day not recorded (after the lunar eclipse of 27–28 August); about 110 ships against 76 in Thucydides, 115 against 74 in Diodorus | Thucydides 7.50–75; Diodorus 13.13–17; NASA eclipse catalogue; D’Earmo 2013 (`gr-558`) |
@@ -2142,7 +2142,7 @@ gr-551: 416
 gr-552: 415; 413
 gr-553: 418; 415; 307
 gr-554: 415
-gr-555: 427; 415
+gr-555: 427; 415; 414
 gr-556: 414; 413
 gr-557: 414; 413
 gr-558: 413

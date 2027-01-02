@@ -165,12 +165,14 @@ async function put(batches) {
   await index();
 }
 function audit() {
-  const rows = fs.existsSync(DUMP) ? new Map(readDump().map(x => [x.id + "|" + x.k, x])) : new Map(); let n = 0, bad = 0;
+  const data = require("./card-io.js").loadCards();
+  const byId = new Map(data.cards.map(c => [c.id, c]));
+  const { facts } = require("./question-rows.js").questionRows(data);
+  let n = 0, bad = 0;
   for (const p of files()) for (const [id, qs] of Object.entries(load(p))) for (const [k, v] of Object.entries(qs)) {
-    const c = cards().get(id), label = k.replace(/#\d+$/, ""), [text, answer] = Array.isArray(v) ? v : [v, ""], row = rows.get(id + "|" + k);
-    n++; if (!c || v === 0 && c.answerDate.includes(">" + label + "<")) { if (!c) { bad++; console.log(id + "  no such card"); } continue; }
-    const f = !c.answerDate.includes(">" + label + "<") ? ["the card has no row “" + label + "”"] : row ? faults(c, k, row, text, answer) : common(c, k, answer || "", text);
-    if (f.length) { bad++; console.log(id + "|" + k + "  " + f.join("; ") + "\n      " + text); }
+    const c = byId.get(id), row = facts.get(id + "|" + k), [text, answer] = Array.isArray(v) ? v : [v, ""];
+    const f = !c ? ["no such card"] : !row ? ["the card has no detail row “" + k + "”"] : v === 0 ? [] : faults(c, k, row, text, answer);
+    n++; if (f.length) { bad++; console.log(id + "|" + k + "  " + f.join("; ") + "\n      " + text); }
   }
   console.log(n + " stored fact questions, " + bad + " at fault"); process.exit(bad ? 1 : 0);
 }
