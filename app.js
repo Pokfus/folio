@@ -2202,7 +2202,7 @@
     "gr-634": ["Epidemic"],
     "gr-635": ["Timaeus_(historian)"],
     "gr-641": ["Dalton_(unit)"],
-    "gr-646": ["Pythagoras"],
+    "gr-646": ["Ionians", "Pythagoras"], // The Ionian Sea off Riace Marina.
     "gr-649": ["Amazon_River"],
     "gr-658": ["Wheel"],
     "gr-652": ["Somatosensory_system"],
