@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12545 | the title is the article |
-| `redirect-variant` | 666 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12618 | the title is the article |
+| `redirect-variant` | 668 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1191 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1203 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 343 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 345 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2015 | nothing matched; no link |
+| `none` | 2026 | nothing matched; no link |
 
-**14545 of 17041 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14632 of 17141 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1191)
+## Redirected to a differently named article — check each (1203)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -194,6 +194,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-873` **restoration ecology** → [Ecological restoration](https://en.wikipedia.org/wiki/Ecological_restoration) (from `Restoration ecology`)
 - `bio-883` **boreal forest** → [Taiga](https://en.wikipedia.org/wiki/Taiga) (from `Boreal forest`)
 - `bio-886` **mountain ecosystem** → [Montane ecosystem](https://en.wikipedia.org/wiki/Montane_ecosystem) (from `Mountain ecosystem`)
+- `bio-907` **phenological mismatch** → [Match/mismatch](https://en.wikipedia.org/wiki/Match%2Fmismatch) (from `Phenological mismatch`)
+- `bio-922` **innate behaviour** → [Instinct](https://en.wikipedia.org/wiki/Instinct) (from `Innate behaviour`)
+- `bio-926` **filial imprinting** → [Imprinting (psychology)](https://en.wikipedia.org/wiki/Imprinting_(psychology)) (from `Filial imprinting`)
+- `bio-930` **territoriality** → [Territory (animal)](https://en.wikipedia.org/wiki/Territory_(animal)) (from `Territoriality`)
+- `bio-944` **animal tool use** → [Tool use by non-human animals](https://en.wikipedia.org/wiki/Tool_use_by_non-human_animals) (from `Animal tool use`)
+- `bio-947` **infectious disease** → [Infection](https://en.wikipedia.org/wiki/Infection) (from `Infectious disease`)
+- `bio-967` **organ transplantation** → [Transplantation (medicine)](https://en.wikipedia.org/wiki/Transplantation_(medicine)) (from `Organ transplantation`)
+- `bio-969` **health inequity** → [Health equity](https://en.wikipedia.org/wiki/Health_equity) (from `Health inequity`)
+- `bio-976` **transgenic crop** → [Genetically modified crops](https://en.wikipedia.org/wiki/Genetically_modified_crops) (from `Transgenic crop`)
+- `bio-981` **stem cell therapy** → [Stem-cell therapy](https://en.wikipedia.org/wiki/Stem-cell_therapy) (from `Stem cell therapy`)
+- `bio-987` **simple random sampling** → [Simple random sample](https://en.wikipedia.org/wiki/Simple_random_sample) (from `Simple random sampling`)
+- `bio-990` **statistical hypothesis testing** → [Statistical hypothesis test](https://en.wikipedia.org/wiki/Statistical_hypothesis_test) (from `Statistical hypothesis testing`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1525,7 +1537,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (343)
+## Section redirects — no dedicated page (345)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1640,6 +1652,8 @@ Wikipedia treats these as part of another article. No link.
 - `bio-830` **resource partitioning** — `Resource partitioning` only redirects into `Ecological niche#Resource partitioning`
 - `bio-854` **net primary production** — `Net primary production` only redirects into `Primary production#GPP and NPP`
 - `bio-857` **pyramid of biomass** — `Pyramid of biomass` only redirects into `Ecological pyramid#Pyramid of biomass`
+- `bio-936` **honest signalling** — `Honest signalling` only redirects into `Signalling theory#Honest signals`
+- `bio-943` **cooperation in animals** — `Cooperation in animals` only redirects into `Cooperation#Cooperation in animals`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1873,7 +1887,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2015)
+## No article found (2026)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2237,6 +2251,17 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-875` **ecosystem concept** — search suggests `Ecosystem engineer`, `Biology`, `Aquatic ecosystem`, `Species`, `Conservation biology`
 - `bio-877` **climate envelope** — search suggests `Species distribution modelling`, `Outline of biology`, `Human climate niche`, `Climate change and invasive species`, `Species distribution`
 - `bio-885` **Mediterranean scrub** — search suggests `Mediterranean forests, woodlands, and scrub`, `Coastal sage scrub`, `Mediterranean Sea`, `California chaparral and woodlands`, `Chaparral`
+- `bio-908` **range shift** — search suggests `Alfred G. Mayer`, `Human biology`, `Endemism`, `Lists of extinct species`, `Nuclear magnetic resonance spectroscopy of proteins`
+- `bio-915` **sustainable use**
+- `bio-919` **conservation effectiveness** — search suggests `Conservation biology`, `Evidence-based conservation`, `The Unreasonable Effectiveness of Mathematics in the Natural Sciences`, `Nature conservation`, `Conservation and restoration of cultural property`
+- `bio-920` **conservation prioritisation** — search suggests `Conservation and restoration of cultural property`, `Genetic erosion`, `Marxan`, `Marine coastal ecosystem`, `Biodiversity offsetting`
+- `bio-925` **animal learning**
+- `bio-940` **social insect**
+- `bio-975` **recombinant human insulin** — search suggests `Recombinant DNA`, `Insulin`, `Insulin-like growth factor 1`, `List of recombinant proteins`, `Growth hormone`
+- `bio-982` **human genome editing**
+- `bio-983` **dual-use research** — search suggests `Synthetic biology`, `Do-it-yourself biology`, `Michael Levin (biologist)`, `Gain-of-function research`, `Smithsonian Conservation Biology Institute`
+- `bio-984` **gene patent**
+- `bio-995` **replication**
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
