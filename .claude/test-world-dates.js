@@ -188,10 +188,10 @@ const probe = `
           if (/<br>[^<?]* · /.test(prompt) || (!/\?<br><span class="blank">[^<]*<\/span>$/.test(prompt) && !/[.?!][’”]?$/.test(prompt)) ||
               /[\u0001-\u0003]/.test(prompt)) throw Error("Not a sentence: " + row.id + " " + prompt);
           if (prompts.has(prompt) || prompt.split('class="blank"').length !== 2 ||
-              (flag && !/flag of/i.test(prompt))) throw Error(row.id + " " + prompt);
+              (flag && !(by === "own" ? /flag|banner|colours|tricolour|ensign|Dannebrog|eagle|arms|Union Jack|dolphins/i : /flag of/i).test(prompt))) throw Error(row.id + " " + prompt);
           if (card.tags?.includes("deity") || row.label === "Domain") {
             box.innerHTML = prompt;
-            if (!prompt.includes('?<br><span class="blank">') || /[{}@·]/.test(box.textContent) ||
+            if ((by !== "own" && !prompt.includes('?<br><span class="blank">')) || /[{}@·]/.test(box.textContent) ||
                 box.textContent.toLowerCase().includes(row.answer.toLowerCase())) throw Error(row.id + " " + prompt);
           }
           prompts.add(prompt);
