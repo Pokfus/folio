@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2493 · ongoing.** 19,688 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,444 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2497 · ongoing.** 19,781 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,537 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-901`–`astro-1000` complete the plan. Each matches one glossary entry. The 93 new entries join screening. Five definitions carry over unchanged, and the entries for Galileo Galilei and Isaac Newton have revised text and sources. All 400 data rows have citations and authored prompts, with 68 date questions and 370 detail questions including places and ages.
+
+Sixty cards link to dedicated articles. Eight share verified illustrations with the glossary (919, 922, 927, 929, 947, 953, 955 and 960). The other 92 remain open for image research after a search limited by Commons rate limits.
 
 India geography cards `gin-901`–`gin-940` add 34 entries to screening. The Himalayas, Thar Desert, Deccan Plateau, Indo-Gangetic Plain, Aravalli Range and Bhimbetka rock shelters reuse existing entries.
 

@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T02:41Z",
+ "generated": "2027-01-02T03:23Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12485,
+  "ok": 12545,
   "redirect-broader": 1191,
   "redirect-variant": 666,
   "section-redirect": 343,
-  "none": 1975,
+  "none": 2015,
   "disambig-resolved": 122,
   "disambiguation": 119,
   "list-page": 12,
@@ -134544,6 +134544,806 @@
    "url": "https://en.wikipedia.org/wiki/Saddle_Peak_(Andaman_Islands)",
    "via": "glossary",
    "status": "ok"
+  },
+  "astro-901": {
+   "answer": "Very Large Telescope",
+   "title": "Very Large Telescope",
+   "url": "https://en.wikipedia.org/wiki/Very_Large_Telescope",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-902": {
+   "answer": "Atacama Large Millimeter/submillimeter Array",
+   "title": "Atacama Large Millimeter Array",
+   "url": "https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-903": {
+   "answer": "mission life cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-904": {
+   "answer": "spacecraft integration and testing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-905": {
+   "answer": "Extremely Large Telescope",
+   "title": "Extremely Large Telescope",
+   "url": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-906": {
+   "answer": "multi-messenger astronomy",
+   "title": "Multi-messenger astronomy",
+   "url": "https://en.wikipedia.org/wiki/Multi-messenger_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-907": {
+   "answer": "cosmic ray air shower",
+   "title": "Air shower (physics)",
+   "url": "https://en.wikipedia.org/wiki/Air_shower_(physics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-908": {
+   "answer": "cosmic ray acceleration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-909": {
+   "answer": "ultra-high-energy cosmic rays",
+   "title": "Ultra-high-energy cosmic ray",
+   "url": "https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-910": {
+   "answer": "neutrino astronomy",
+   "title": "Neutrino astronomy",
+   "url": "https://en.wikipedia.org/wiki/Neutrino_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-911": {
+   "answer": "IceCube Neutrino Observatory",
+   "title": "IceCube Neutrino Observatory",
+   "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-912": {
+   "answer": "Supernova 1987A neutrino burst",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-913": {
+   "answer": "gravitational waves",
+   "title": "Gravitational wave",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_wave",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-914": {
+   "answer": "LIGO–Virgo network",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-915": {
+   "answer": "GW150914",
+   "title": "First observation of gravitational waves",
+   "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-916": {
+   "answer": "GW170817",
+   "title": "GW170817",
+   "url": "https://en.wikipedia.org/wiki/GW170817",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-917": {
+   "answer": "pulsar timing array",
+   "title": "Pulsar timing array",
+   "url": "https://en.wikipedia.org/wiki/Pulsar_timing_array",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-918": {
+   "answer": "gravitational-wave background",
+   "title": "Gravitational wave background",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_wave_background",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-919": {
+   "answer": "Laser Interferometer Space Antenna",
+   "title": "Laser Interferometer Space Antenna",
+   "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-920": {
+   "answer": "electromagnetic counterpart",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-921": {
+   "answer": "solstitial alignment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-922": {
+   "answer": "Babylonian astronomy",
+   "title": "Babylonian astronomy",
+   "url": "https://en.wikipedia.org/wiki/Babylonian_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-923": {
+   "answer": "Babylonian planetary ephemerides",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-924": {
+   "answer": "Egyptian astronomy",
+   "title": "Egyptian astronomy",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-925": {
+   "answer": "archaeoastronomy",
+   "title": "Archaeoastronomy",
+   "url": "https://en.wikipedia.org/wiki/Archaeoastronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-926": {
+   "answer": "ancient Greek astronomy",
+   "title": "Ancient Greek astronomy",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Greek_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-927": {
+   "answer": "Ptolemaic system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-928": {
+   "answer": "Eratosthenes’ measurement of Earth",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-929": {
+   "answer": "Hipparchus of Nicaea",
+   "title": "Hipparchus",
+   "url": "https://en.wikipedia.org/wiki/Hipparchus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-930": {
+   "answer": "Almagest",
+   "title": "Almagest",
+   "url": "https://en.wikipedia.org/wiki/Almagest",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-931": {
+   "answer": "epicycles and deferents",
+   "title": "Deferent and epicycle",
+   "url": "https://en.wikipedia.org/wiki/Deferent_and_epicycle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-932": {
+   "answer": "Chinese astronomical records",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-933": {
+   "answer": "guest star of 1054",
+   "title": "SN 1054",
+   "url": "https://en.wikipedia.org/wiki/SN_1054",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-934": {
+   "answer": "Indian mathematical astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-935": {
+   "answer": "astronomy in the Islamic world",
+   "title": "Astronomy in the medieval Islamic world",
+   "url": "https://en.wikipedia.org/wiki/Astronomy_in_the_medieval_Islamic_world",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-936": {
+   "answer": "astrolabe",
+   "title": "Astrolabe",
+   "url": "https://en.wikipedia.org/wiki/Astrolabe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-937": {
+   "answer": "Maragha Observatory",
+   "title": "Maragheh observatory",
+   "url": "https://en.wikipedia.org/wiki/Maragheh_observatory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-938": {
+   "answer": "Tusi couple",
+   "title": "Tusi couple",
+   "url": "https://en.wikipedia.org/wiki/Tusi_couple",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-939": {
+   "answer": "Ulugh Beg",
+   "title": "Ulugh Beg",
+   "url": "https://en.wikipedia.org/wiki/Ulugh_Beg",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-940": {
+   "answer": "Maya astronomy",
+   "title": "Maya astronomy",
+   "url": "https://en.wikipedia.org/wiki/Maya_astronomy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-941": {
+   "answer": "medieval European astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-942": {
+   "answer": "celestial navigation",
+   "title": "Celestial navigation",
+   "url": "https://en.wikipedia.org/wiki/Celestial_navigation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-943": {
+   "answer": "armillary sphere",
+   "title": "Armillary sphere",
+   "url": "https://en.wikipedia.org/wiki/Armillary_sphere",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-944": {
+   "answer": "pre-telescopic star catalogues",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-945": {
+   "answer": "naked-eye astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-946": {
+   "answer": "Copernican revolution",
+   "title": "Copernican Revolution",
+   "url": "https://en.wikipedia.org/wiki/Copernican_Revolution",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-947": {
+   "answer": "Nicolaus Copernicus",
+   "title": "Nicolaus Copernicus",
+   "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-948": {
+   "answer": "De revolutionibus orbium coelestium",
+   "title": "De revolutionibus orbium coelestium",
+   "url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-949": {
+   "answer": "annual parallax problem",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-950": {
+   "answer": "Tycho Brahe",
+   "title": "Tycho Brahe",
+   "url": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-951": {
+   "answer": "Uraniborg",
+   "title": "Uraniborg",
+   "url": "https://en.wikipedia.org/wiki/Uraniborg",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-952": {
+   "answer": "Tychonic system",
+   "title": "Tychonic system",
+   "url": "https://en.wikipedia.org/wiki/Tychonic_system",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-953": {
+   "answer": "Johannes Kepler",
+   "title": "Johannes Kepler",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-954": {
+   "answer": "Astronomia nova",
+   "title": "Astronomia nova",
+   "url": "https://en.wikipedia.org/wiki/Astronomia_nova",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-955": {
+   "answer": "Galileo Galilei",
+   "title": "Galileo Galilei",
+   "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-956": {
+   "answer": "Galilean telescope",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-957": {
+   "answer": "Sidereus Nuncius",
+   "title": "Sidereus Nuncius",
+   "url": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-958": {
+   "answer": "phases of Venus",
+   "title": "Phases of Venus",
+   "url": "https://en.wikipedia.org/wiki/Phases_of_Venus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-959": {
+   "answer": "trial of Galileo",
+   "title": "Galileo affair",
+   "url": "https://en.wikipedia.org/wiki/Galileo_affair",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-960": {
+   "answer": "Isaac Newton",
+   "title": "Isaac Newton",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-961": {
+   "answer": "Principia Mathematica",
+   "title": "Philosophiæ Naturalis Principia Mathematica",
+   "url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-962": {
+   "answer": "Newton’s moon test",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-963": {
+   "answer": "Halley’s prediction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-964": {
+   "answer": "transit of Venus method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-965": {
+   "answer": "annual aberration of starlight",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-966": {
+   "answer": "stellar astrophysics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-967": {
+   "answer": "spectroscopic identification of elements",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-968": {
+   "answer": "Fraunhofer lines",
+   "title": "Fraunhofer lines",
+   "url": "https://en.wikipedia.org/wiki/Fraunhofer_lines",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-969": {
+   "answer": "discovery of helium",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-970": {
+   "answer": "astrophotography",
+   "title": "Astrophotography",
+   "url": "https://en.wikipedia.org/wiki/Astrophotography",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-971": {
+   "answer": "Harvard computers",
+   "title": "Harvard Computers",
+   "url": "https://en.wikipedia.org/wiki/Harvard_Computers",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-972": {
+   "answer": "Annie Jump Cannon",
+   "title": "Annie Jump Cannon",
+   "url": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-973": {
+   "answer": "Cecilia Payne-Gaposchkin",
+   "title": "Cecilia Payne-Gaposchkin",
+   "url": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-974": {
+   "answer": "Henrietta Swan Leavitt",
+   "title": "Henrietta Swan Leavitt",
+   "url": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-975": {
+   "answer": "Great Debate",
+   "title": "Great Debate (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Great_Debate_(astronomy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-976": {
+   "answer": "Hubble’s Andromeda distance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-977": {
+   "answer": "Lemaître’s expanding universe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-978": {
+   "answer": "primeval atom hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-979": {
+   "answer": "steady-state theory",
+   "title": "Steady-state model",
+   "url": "https://en.wikipedia.org/wiki/Steady-state_model",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-980": {
+   "answer": "evidence for the hot Big Bang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-981": {
+   "answer": "Jansky’s discovery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-982": {
+   "answer": "Space Age",
+   "title": "Space Age",
+   "url": "https://en.wikipedia.org/wiki/Space_Age",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-983": {
+   "answer": "Penzias and Wilson’s discovery",
+   "title": "Discovery of cosmic microwave background radiation",
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-984": {
+   "answer": "computational astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-985": {
+   "answer": "theory of stellar structure",
+   "title": "Stellar structure",
+   "url": "https://en.wikipedia.org/wiki/Stellar_structure",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-986": {
+   "answer": "professional astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-987": {
+   "answer": "telescope time allocation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-988": {
+   "answer": "open astronomical data",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-989": {
+   "answer": "Rubin’s Legacy Survey of Space and Time",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-990": {
+   "answer": "machine learning in astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-991": {
+   "answer": "citizen science in astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-992": {
+   "answer": "Sungrazer Project",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-993": {
+   "answer": "planetarium",
+   "title": "Planetarium",
+   "url": "https://en.wikipedia.org/wiki/Planetarium",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-994": {
+   "answer": "NameExoWorlds",
+   "title": "NameExoWorlds",
+   "url": "https://en.wikipedia.org/wiki/NameExoWorlds",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-995": {
+   "answer": "International Astronomical Union",
+   "title": "International Astronomical Union",
+   "url": "https://en.wikipedia.org/wiki/International_Astronomical_Union",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-996": {
+   "answer": "responsible outdoor lighting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-997": {
+   "answer": "satellite constellations",
+   "title": "Satellite constellation",
+   "url": "https://en.wikipedia.org/wiki/Satellite_constellation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-998": {
+   "answer": "ʻImiloa Astronomy Center",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-999": {
+   "answer": "Earth orientation measurements",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-1000": {
+   "answer": "astronomy and astrophysics decadal survey",
+   "title": "Astronomy and Astrophysics Decadal Survey",
+   "url": "https://en.wikipedia.org/wiki/Astronomy_and_Astrophysics_Decadal_Survey",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   }
  }
 }

@@ -220,9 +220,20 @@ const probe = `
         }
       }
       // A fact and its date can produce two prompts from the same source row.
-      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["bio-", 801]]) for (let n = first; n < first + 100; n++) {
+      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801]]) for (let n = first; n < first + 100; n++) {
         const id = prefix + n;
         const covered = new Set(rows(id).map(r => r.citeIndex));
+        if (first === 901) {
+          const card = CARD_BY_ID[id];
+          for (const row of rows(id)) {
+            box.innerHTML = row.kind ? factQuestion(card, row) : datesTest.worldDateQuestion(card, row);
+            const written = row.kind ? factWritten(card, row) : datesTest.dateWritten(card, row);
+            if (!written || !card.dateCites?.[row.citeIndex]?.length || box.querySelectorAll(".blank").length !== 1 ||
+                /[{}@]/.test(box.textContent) || box.textContent.toLowerCase().includes(row.answer.toLowerCase())) {
+              throw Error(row.id + " " + box.textContent);
+            }
+          }
+        }
         for (let i = 0; i < 4; i++) {
           if (!covered.has(i)) throw Error(id + " missing a derivative for data row " + (i + 1));
         }

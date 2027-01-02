@@ -26,7 +26,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12485 | the title is the article |
+| `ok` | 12545 | the title is the article |
 | `redirect-variant` | 666 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
@@ -34,9 +34,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 343 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1975 | nothing matched; no link |
+| `none` | 2015 | nothing matched; no link |
 
-**14485 of 16941 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14545 of 17041 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1873,7 +1873,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1975)
+## No article found (2015)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2102,6 +2102,46 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-884` **astronomical colour key** — search suggests `History of astronomy`, `Astronomy`, `Indian Astronomical Observatory`, `Star`, `Archaeoastronomy`
 - `astro-894` **planetary orbiter** — search suggests `Orbit`, `BepiColombo`, `Kepler's laws of planetary motion`, `Glossary of astronomy`, `Mercury (planet)`
 - `astro-899` **Apollo lunar landings**
+- `astro-903` **mission life cycle**
+- `astro-904` **spacecraft integration and testing**
+- `astro-908` **cosmic ray acceleration**
+- `astro-912` **Supernova 1987A neutrino burst**
+- `astro-914` **LIGO–Virgo network**
+- `astro-920` **electromagnetic counterpart**
+- `astro-921` **solstitial alignment**
+- `astro-923` **Babylonian planetary ephemerides**
+- `astro-927` **Ptolemaic system**
+- `astro-928` **Eratosthenes’ measurement of Earth**
+- `astro-932` **Chinese astronomical records**
+- `astro-934` **Indian mathematical astronomy**
+- `astro-941` **medieval European astronomy**
+- `astro-944` **pre-telescopic star catalogues**
+- `astro-945` **naked-eye astronomy**
+- `astro-949` **annual parallax problem**
+- `astro-956` **Galilean telescope**
+- `astro-962` **Newton’s moon test**
+- `astro-963` **Halley’s prediction**
+- `astro-964` **transit of Venus method**
+- `astro-965` **annual aberration of starlight**
+- `astro-966` **stellar astrophysics**
+- `astro-967` **spectroscopic identification of elements**
+- `astro-969` **discovery of helium**
+- `astro-976` **Hubble’s Andromeda distance**
+- `astro-977` **Lemaître’s expanding universe**
+- `astro-978` **primeval atom hypothesis**
+- `astro-980` **evidence for the hot Big Bang**
+- `astro-981` **Jansky’s discovery**
+- `astro-984` **computational astronomy**
+- `astro-986` **professional astronomy**
+- `astro-987` **telescope time allocation**
+- `astro-988` **open astronomical data**
+- `astro-989` **Rubin’s Legacy Survey of Space and Time**
+- `astro-990` **machine learning in astronomy**
+- `astro-991` **citizen science in astronomy**
+- `astro-992` **Sungrazer Project**
+- `astro-996` **responsible outdoor lighting**
+- `astro-998` **ʻImiloa Astronomy Center**
+- `astro-999` **Earth orientation measurements**
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
