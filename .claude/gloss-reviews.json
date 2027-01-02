@@ -29377,13 +29377,13 @@
   "Saturn_(planet)": {
     "reviewedOn": "2027-01-02",
     "digest": "6c5ebe0ec222ee073a9b",
-    "cardDigest": "8b0d5c42f81c93c19503",
+    "cardDigest": "0e2da41811583f6d330b",
     "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
@@ -29396,7 +29396,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Read NASA’s formation account and fact sheet, the mission history and both ring studies including the rotation posterior. Kept the interior estimate distinct from cloud and radio periods and the formation estimate separate from Cassini’s timeline. Replaced the disputed composite with the 6 October 2004 mosaic PIA06193. Checked NASA, JPL and Commons rights, credit and pixels. Checked the planetary article, both readers and links. The register also matches the god in rm-912 by answer. Inspected that separate card, fresco, article and Rome locator and left them intact. No planetary Atlas pin.",
+    "notes": "Read NASA’s formation account and fact sheet, the mission history and both ring studies including the rotation posterior. Kept the interior estimate distinct from cloud and radio periods and the formation estimate separate from Cassini’s timeline. Replaced the disputed composite with the 6 October 2004 mosaic PIA06193. Checked NASA, JPL and Commons rights, credit and pixels. Checked the planetary article, both readers and links. The register also matches the god in rm-912 by answer. Inspected that separate card, fresco, article and Rome locator and left them intact. No planetary Atlas pin. The first revision omitted the two named satellites from the card. Checked the NASA passage on Titan’s methane lakes and Enceladus’s water jets and restored both reader links in 1.2543.",
     "issues": [],
     "history": [
       {
@@ -29454,6 +29454,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Checked the OpenStax mass and density table and NASA’s rotation and tilt. Selected the Cassini mosaic on astro-148. The first literal match rm-912 and its image concern the god. Avoided a changing moon total.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2027-01-02",
+        "digest": "6c5ebe0ec222ee073a9b",
+        "cardDigest": "8b0d5c42f81c93c19503",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Read NASA’s formation account and fact sheet, the mission history and both ring studies including the rotation posterior. Kept the interior estimate distinct from cloud and radio periods and the formation estimate separate from Cassini’s timeline. Replaced the disputed composite with the 6 October 2004 mosaic PIA06193. Checked NASA, JPL and Commons rights, credit and pixels. Checked the planetary article, both readers and links. The register also matches the god in rm-912 by answer. Inspected that separate card, fresco, article and Rome locator and left them intact. No planetary Atlas pin.",
         "issues": []
       }
     ]
@@ -29848,42 +29873,10 @@
     ]
   },
   "Servant_statue": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9817441d8ec4dd8627f6",
+    "reviewedOn": "2027-01-02",
+    "digest": "bb085ebfd8c1762c22a5",
     "cardDigest": null,
-    "status": "research",
-    "action": "improved",
-    "description": "improved",
-    "facts": "improved",
-    "citations": "improved",
-    "links": "improved",
-    "wiki": "ok",
-    "image": "ok",
-    "imageCheck": "na",
-    "imageChange": "omitted",
-    "atlas": "ok",
-    "window": "na",
-    "windowChange": "na",
-    "date": "ok",
-    "tags": "ok",
-    "aliases": "ok",
-    "cards": "na",
-    "related": "ok",
-    "notes": "Checked Breasted on placement and Hill catalogue 137 on the pose and restored knife. No paired asset or dedicated article. Rejected a relief of men bringing oxen and later funerary substitutes as illustrations of the statue type. Suppressed the sensory-system link on toes touching the base.",
-    "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
-  },
-  "Seven-Branched_Sword": {
-    "reviewedOn": "2026-12-26",
-    "digest": "344a4cb9c2f2906d1cdc",
-    "cardDigest": "f836b6a218f8340f0b08",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -29896,21 +29889,65 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "na",
     "related": "ok",
-    "notes": "Compared Aston p. 251 with No’s reading of the inscription and ko-154. Avoided treating the chronicle as proof of the precise year or direction of tribute. Credited the Seoul replica.",
+    "notes": "Read Roth’s analysis and table 1, Hill cat. 137, the Alexandrina list and the Met record 20.3.11. Dated the emergence to the late 4th Dynasty around 2500 BCE. The named sons and daughters qualify the traditional label. Kept the butcher distinct from the early 12th Dynasty granary and checked the raised heel and restored knife. Matched DP351557 to the granary, its six carriers and nine other workers, and verified the Met’s open rights. Checked the absent article, terms, links, both readers and the absence of a single site or paired card.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9817441d8ec4dd8627f6",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Breasted on placement and Hill catalogue 137 on the pose and restored knife. No paired asset or dedicated article. Rejected a relief of men bringing oxen and later funerary substitutes as illustrations of the statue type. Suppressed the sensory-system link on toes touching the base.",
+        "issues": []
+      }
+    ]
+  },
+  "Seven-Branched_Sword": {
+    "reviewedOn": "2027-01-02",
+    "digest": "3b6f36a73935abe16522",
+    "cardDigest": "7edd54fc768771c3a33b",
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "improved",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "Read Imai’s report of the 2025 scan, the Korean metalwork and Gujeo entries, Park on competing readings of relations, the chronicle history, Aston book IX p. 251 and Japan’s designation record. The scan favours manufacture in 369 CE over 468 CE. Distinguished the tenth day of the ninth month in Jingū’s 52nd year, printed as 252, from a proposed mission in 372 and National Treasure designation on 14 November 1953. No firm conclusion about tribute. Checked Tenri, the article, alternate names, the Seoul replica photographed by draq at Flickr account hendry under CC BY 2.0 and both readers. Excluded the city link inside the museum name.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -29944,6 +29981,31 @@
             "date or period"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "344a4cb9c2f2906d1cdc",
+        "cardDigest": "f836b6a218f8340f0b08",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Aston p. 251 with No’s reading of the inscription and ko-154. Avoided treating the chronicle as proof of the precise year or direction of tribute. Credited the Seoul replica.",
+        "issues": []
       }
     ]
   },
@@ -29973,15 +30035,15 @@
     "issues": []
   },
   "Shang_bronze_inscriptions": {
-    "reviewedOn": "2026-12-26",
-    "digest": "76b20ae9990aa468d7c4",
-    "cardDigest": "32b22aa0462dc0764b57",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "b6837494a7862cc2139f",
+    "cardDigest": "626f1b755af76805c09b",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "ok",
     "imageCheck": "na",
@@ -29989,20 +30051,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Campbell ch. 5 in the direct UCLA PDF and Cao on emblems. Checked cnh-070 and distinguished later Zhou accounts. Harvard served a minimal shell. Rejected the later Song ding and a general article on bronze writing.",
+    "notes": "Read the full Harvard record 1943.52.109.A-B, Campbell ch. 5 and table 5.1, Cao on grave evidence, the Freer catalogue, both chronological accounts and the Met casting essay. Distinguished late Shang from the last nine kings at Anyang. Checked the matching cast signs, single sign and unusual reward of cowries. Qualified clan readings. No dedicated article or single point. Rechecked the restricted Harvard image and declined to substitute the later Song ding or a modern drawing without secure object provenance. Checked both readers and the paired card. Suppressed the fungal link on a casting mould.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "76b20ae9990aa468d7c4",
+        "cardDigest": "32b22aa0462dc0764b57",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Campbell ch. 5 in the direct UCLA PDF and Cao on emblems. Checked cnh-070 and distinguished later Zhou accounts. Harvard served a minimal shell. Rejected the later Song ding and a general article on bronze writing.",
+        "issues": []
+      }
+    ]
   },
   "Shendyt": {
     "reviewedOn": "2026-12-26",

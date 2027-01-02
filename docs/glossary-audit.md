@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2542 · ongoing.** 20,171 terms, 717 complete, 334 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2543 · ongoing.** 20,171 terms, 720 complete, 331 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Servant statue, Seven-Branched Sword and Shang bronze inscriptions. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Shendyt, Shepherd moon and Shu brocade. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1825,3 +1825,15 @@ The Abu Rawash squares may attest senet around 3100–2900 BCE. The tomb scene o
 Checked 14 open glossary references, both readers, illustrations, links, paired cards, the senet example and both citation paths for twelve rows. The preceding group at 0c54a1315 passed all 27,740 active History and Science date checks. The extra calendar prompt gives 51,025 active fact questions with 2,020 intentionally excluded. All 43,653 stored fact prompts passed.
 
 The 20,171 terms in 527 batches include 717 complete, 334 in research, 194 blocked and 18,926 screened only. Objects have 603 complete, 214 in research and 247 screened only. The 461 outstanding reassessments include 127 blocked. In object-014, 27 are complete, 12 in research and 2 screened only. Resume object-014 at Servant statue, Seven-Branched Sword and Shang bronze inscriptions.
+
+**2 January 2027 · 1.2543 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Servant statue, Seven-Branched Sword and Shang bronze inscriptions.** Roth’s table includes named sons and daughters among people at work in tombs. Use an approximate onset around 2500 BCE. The sources do not support a hard end in 1850 BCE. Hill’s limestone butcher has a restored knife. The new image shows the distinct wooden granary from Meketre’s tomb around 1981–1975 BCE. The photograph is the Met’s DP351557, accession 20.3.11. The neighbouring bakery is a different object.
+
+The Nara National Museum’s 2025 scan favours Taihe 4 (369 CE) over the proposed 468 CE reading. The date of manufacture cannot establish the embassy date. Aston’s translation of the Nihon shoki, compiled in 720, prints 252 for the tenth day of the ninth month in Jingū’s 52nd year. The Korean Gujeo account assigns the mission to 372. Use neither as a certain date for the gift. Checked the National Treasure designation on 14 November 1953 against Japan’s register. The photograph shows a replica in Seoul. Credit the Flickr display name as well as the account. The revised card now uses only one source per non-English language.
+
+Harvard now serves the full description of the matching cast signs on a 12th-century BCE wine vessel. Separate the broader late Shang period around 1300–1046 BCE from the shorter chronology for the last nine kings at Anyang around 1250–1046 BCE. The Freer catalogue’s cowrie gift illustrates one kind of reward. Cao questions a uniform reading of the marks as clan names. Retain the omission of an illustration pending a suitably documented view of the writing itself.
+
+Checked 14 open glossary references, both readers, the new illustration, Tenri framing and both citation paths for eight rows. At 212c50281 the reader left 1,645 rows uncited and inference alone left 2,740. All 27,743 active History and Science date questions at that revision passed the study and mobile checks. PR runs 53314472135 and 53315951660 had four failed checks also present on unchanged main run 53300380716, and nine cancelled jobs each.
+
+The glossary page test caught two lost links in the first Saturn revision. Restored Titan and Enceladus in the card’s background from NASA’s Saturn Facts and checked both destinations. The tests remain unchanged. The twelve entries since 1.2539 cite 56 open references. All 39 detail and date rows on the eleven paired cards passed explicit and inferred citation checks. Across the collection 1,644 rows lack citations in the reader and inference alone leaves 2,739.
+
+The 20,171 terms in 527 batches include 720 complete, 331 in research, 194 blocked and 18,926 screened only. Objects have 606 complete, 211 in research and 247 screened only. The 458 outstanding reassessments include 127 blocked. In object-014, 30 are complete, 9 in research and 2 screened only. Resume object-014 at Shendyt, Shepherd moon and Shu brocade.

@@ -23791,7 +23791,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peter_the_Great": "1672–1725",
 "Gustavus_Adolphus": "1594 - 1632",
 "Treaty_of_Stolbovo": "1617",
-"Shang_bronze_inscriptions": "c. 1300 – 1046 BCE",
+"Shang_bronze_inscriptions": "Late Shang, c. 1300–1046 BCE",
 "Jewang_ungi": "1287",
 "Acerbo_Law": "1923",
 "Akkadian_language": "3rd millennium BCE – 1st century CE",
@@ -26406,7 +26406,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Raemkai": "fl. c. 2400 BCE",
 "Senebtisi": "c. 1850–1775 BCE",
 "Overseer_shabti": "Early Third Intermediate Period, c. 1069–850 BCE",
-"Servant_statue": "c. 2500–1850 BCE",
+"Servant_statue": "From c. 2500 BCE",
 "Abutiu": "Inscription probably 5th or 6th Dynasty",
 "Soul_house": "c. 1950–1750 BCE",
 "Heqanakht_Papyri": "c. 1956–1911 BCE",
@@ -29982,7 +29982,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Saturn_(planet)": "Formed about 4.5 billion years ago",
 "Sealed_train": "Journey of 9–16 April 1917",
 "Senet": "Possibly from c. 3100–2900 BCE",
-"Serekh": "From the late 4th millennium BCE"
+"Serekh": "From the late 4th millennium BCE",
+"Seven-Branched_Sword": "Probably made in 369 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35930,7 +35931,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Marananta": ["Malananta","Maranant'a"],
 "Rock-carved_triad_buddha_in_Seosan": ["Seosan Buddha Triad"],
 "Gilt-bronze_Incense_Burner_of_Baekje": ["Baekje Gilt-bronze Incense Burner","Great Gilt-bronze Incense Burner of Baekje"],
-"Seven-Branched_Sword": ["Chiljido"],
+"Seven-Branched_Sword": ["Chiljido","Seven-Pronged Sword","Shichishito"],
 "Seong_of_Baekje": ["King Seong","Seongmyeong"],
 "Wani_(scholar)": ["Wani","Wangin"],
 "Naje_alliance": ["Silla–Baekje alliance","Naje Alliance"],

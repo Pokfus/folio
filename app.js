@@ -3533,6 +3533,9 @@
     "jp-928": ["Water"], // Water buffalo horn.
     "art-093": ["Ancient_Rome"], // The museum location in modern Rome.
     "Servant_statue": ["Somatosensory_system"],
+    "Seven-Branched_Sword": ["Nara_(city)"],
+    "ko-154": ["Nara_(city)"], // Part of the museum name. The shrine is in Tenri.
+    "cnh-070": ["Mold"], // Clay moulds for casting bronze.
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
     "Sterol": ["Alcohol_(drug)"],
