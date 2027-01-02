@@ -378,14 +378,16 @@
   ).split(" "));
 
   // Keep the catalogue and review keys unchanged. In a sentence, a range
-  // introduced by "from" needs "to" between its endpoints. Sometimes the
-  // day and month of the first date already appear in the question.
-  function ww2FromDate(source, question) {
-    return source.id.startsWith("ww2-") && /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question);
+  // introduced by "from" needs "to" between its endpoints, one introduced by
+  // "between" needs "and". Sometimes the day and month of the first date
+  // already appear in the question.
+  function dateRangeWord(question) {
+    return /\bbetween <span class="blank">/.test(question) ? " and " :
+      /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question) ? " to " : "";
   }
 
-  function ww2Range(text) {
-    return text.replace(/\s*–\s*/, " to ");
+  function dateRange(text, word) {
+    return word ? text.replace(/\s*–\s*/, word) : text;
   }
 
   function reviewedText(text, title, mark, blank) {
@@ -552,7 +554,7 @@
         return "How old was " + term + " at the time of death" + when + "?<br>" + blank;
       }
       if (/\(age $/.test(row.before || "")) {
-        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
+        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(dateRange(event.answer, " to ")));
         return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
       }
     }
@@ -1517,7 +1519,7 @@
     const source = CARD_BY_ID[parent];
     const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
     const answer = row.kind ? factText(row.answer) :
-      historyDateAnswer(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
+      historyDateAnswer(dateRange(row.answer, dateRangeWord(question)));
     return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
@@ -47373,7 +47375,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   // Dates have no spelling near misses. A single digit can change the event.
   function worldDateKey(s) {
-    return eraText(historyDateText(s).trim().toUpperCase().replace(/\bTO\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
+    return eraText(historyDateText(s).trim().toUpperCase().replace(/\b(?:TO|AND)\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
       .replace(_SY_DASH, "-").replace(/\s+/g, "");
   }
 
@@ -47381,8 +47383,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Similar precision matters: a lone range among three years gives itself away.
   function worldDateChoices(card, rng) {
     const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
-    const useRange = ww2FromDate(card.derivativeSource, card.question);
-    const pattern = shape(useRange ? card.derivative.answer : card.answer);
+    const rangeWord = dateRangeWord(card.question);
+    const pattern = shape(card.derivative.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
     for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
@@ -47402,7 +47404,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (others.length === 3) break;
       others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
     }
-    const choices = others.map(r => ({ ...r, answer: historyDateAnswer(useRange ? ww2Range(r.answer) : r.answer) }));
+    const choices = others.map(r => ({ ...r, answer: historyDateAnswer(dateRange(r.answer, rangeWord)) }));
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
   }
 

@@ -524,6 +524,15 @@ const probe = `
       }
     });
 
+    // The answer stands in mid-sentence: "from X to Y", "between X and Y", no capital on "late".
+    assert.deepEqual(await page.evaluate(() => [["rm-534", "Dated labels"], ["ww2-097", "Date"], ["gr-384", "Date"]].map(([id, label]) => {
+      const { S, CARD_BY_ID, worldDateRows, cardById } = datesTest, rows = worldDateRows(CARD_BY_ID[id]);
+      for (const x of [id, ...rows.map(r => r.id)]) S.cards[x] = { crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+      const a = cardById(rows.find(r => r.label === label).id).answer;
+      for (const x of [id, ...rows.map(r => r.id)]) delete S.cards[x];
+      return a;
+    })), ["140 and 265 CE", "13 August to 12 November 1937", "c. 546 to 540 BCE"]);
+
     // A date question nobody has written is left out of every queue, and its schedule is kept for when it is.
     assert.deepEqual(await page.evaluate(() => {
       const { S, worldDateRows, CARD_BY_ID, cardById, entryCardIds } = datesTest, index = window.DATE_CLUES_INDEX;

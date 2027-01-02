@@ -73,6 +73,7 @@ function faults(card, key, date, text) {
   const day = new RegExp("^\\d{1,2} (?:" + MONTH + ")").test(date), the = /^(?:(?:early|late|mid|mid-)[ -])?(?:\d{1,2}(?:st|nd|rd|th)\b|\d{2,4}s\b)/i.test(date), year = /^(?:c\. )?\d{1,4}(?: BCE| CE)?$/.test(date);
   if (day && /^(?:in|the)$/.test(word)) bad("“" + word + " " + date + "” does not read");
   if (!day && word === "on") bad("“on " + date + "” does not read");
+  if (/^c\./.test(date) && /^(?:about|around|roughly|approximately)$/.test(word)) bad("“" + word + " " + date + "” says about twice");
   if (the && /^(?:in|during|by|from|until|to|of|since|after|before|around)$/.test(word)) bad("write “" + word + " the _____” before " + date);
   if (year && word === "the") bad("“the " + date + "” does not read");
   if (/ago$/.test(date) && word === "in") bad("“in " + date + "” does not read");
