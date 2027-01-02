@@ -1329,10 +1329,10 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-799  Oxytocin in birth and lactation
     bio-800  Embryonic development
     bio-801  Gastrulation
-    bio-802  Differentiation
+    bio-802  Cellular differentiation
     bio-803  Morphogenesis
     bio-804  Metamorphosis
-    bio-805  Parental care and life histories
+    bio-805  Parental care
 
 ## Ecology and the Environment
 
@@ -1340,28 +1340,28 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-806  Ecology
     bio-807  The population
-    bio-808  Population size and density
+    bio-808  Population density
     bio-809  Population growth
     bio-810  Exponential growth
     bio-811  Logistic growth
     bio-812  Carrying capacity
-    bio-813  Limiting factors
-    bio-814  Density-dependent and density-independent factors
+    bio-813  Environmental resistance (limiting factors)
+    bio-814  Density dependence
     bio-815  Life history strategies
     bio-816  Survivorship curves
     bio-817  Age structure
-    bio-818  Estimating population size
+    bio-818  Population size
     bio-819  Mark-release-recapture
     bio-820  Quadrats and transects
     bio-821  Predator-prey cycles
     bio-822  Intraspecific competition
     bio-823  Human population growth
     bio-824  The demographic transition
-    bio-825  Population ecology in conservation
+    bio-825  Population viability analysis
 
 ### Communities and interactions — `bio-communities`
 
-    bio-826  The community
+    bio-826  The ecological community
     bio-827  The habitat
     bio-828  The ecological niche
     bio-829  The competitive exclusion principle
@@ -1382,8 +1382,8 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-844  Ecological succession
     bio-845  Primary and secondary succession
     bio-846  The climax community
-    bio-847  Species richness and evenness
-    bio-848  Measuring biodiversity
+    bio-847  Species richness
+    bio-848  Diversity index
     bio-849  The species-area relationship
     bio-850  Island biogeography
 
@@ -1391,13 +1391,13 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-851  The ecosystem
     bio-852  Energy flow through ecosystems
-    bio-853  Primary productivity
-    bio-854  Gross and net primary production
+    bio-853  Primary production
+    bio-854  Net primary production
     bio-855  Ecological efficiency
     bio-856  The pyramid of numbers
     bio-857  The pyramid of biomass
     bio-858  The pyramid of energy
-    bio-859  Decomposers and detritivores
+    bio-859  Decomposers
     bio-860  Nutrient cycling
     bio-861  The carbon cycle
     bio-862  The nitrogen cycle
@@ -1405,20 +1405,20 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-864  The water cycle
     bio-865  The sulphur cycle
     bio-866  Ecosystem services
-    bio-867  Agriculture as an ecosystem
+    bio-867  Agroecosystems
     bio-868  Eutrophication
     bio-869  Bioaccumulation
     bio-870  Biomagnification
-    bio-871  Ecosystem stability and resilience
-    bio-872  Disturbance
+    bio-871  Ecological resilience
+    bio-872  Ecological disturbance
     bio-873  Restoration ecology
-    bio-874  Modelling ecosystems
-    bio-875  The ecosystem concept and its critics
+    bio-874  Ecosystem models
+    bio-875  The ecosystem concept
 
 ### Biomes and biogeography — `bio-biomes`
 
     bio-876  Biomes
-    bio-877  Climate and the distribution of life
+    bio-877  Climate envelope
     bio-878  Tropical rainforest
     bio-879  Savanna
     bio-880  Desert
@@ -1429,21 +1429,21 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-885  Mediterranean scrub
     bio-886  Mountain ecosystems
     bio-887  Freshwater ecosystems
-    bio-888  Rivers and streams
+    bio-888  River ecosystems
     bio-889  Wetlands
     bio-890  Estuaries
     bio-891  Marine ecosystems
     bio-892  Coral reefs
     bio-893  The deep sea
-    bio-894  Biogeography
+    bio-894  Biogeographic realms
     bio-895  Wallace's line
 
 ### Conservation and global change — `bio-conservation`
 
     bio-896  Conservation biology
     bio-897  Extinction
-    bio-898  The current extinction crisis
-    bio-899  Habitat loss and fragmentation
+    bio-898  The Holocene extinction
+    bio-899  Habitat fragmentation
     bio-900  Invasive species
     bio-901  Overexploitation
     bio-902  Pollution

@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T04:26Z",
+ "generated": "2027-01-02T01:32Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12214,
-  "redirect-broader": 1170,
-  "redirect-variant": 646,
-  "section-redirect": 334,
-  "none": 1946,
+  "ok": 12287,
+  "redirect-broader": 1182,
+  "redirect-variant": 651,
+  "section-redirect": 337,
+  "none": 1953,
   "disambig-resolved": 118,
   "disambiguation": 119,
   "list-page": 12,
@@ -131798,6 +131798,778 @@
    "answer": "Nippur",
    "title": "Nippur",
    "url": "https://en.wikipedia.org/wiki/Nippur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-801": {
+   "answer": "gastrulation",
+   "title": "Gastrulation",
+   "url": "https://en.wikipedia.org/wiki/Gastrulation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-802": {
+   "answer": "cellular differentiation",
+   "title": "Cellular differentiation",
+   "url": "https://en.wikipedia.org/wiki/Cellular_differentiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-803": {
+   "answer": "morphogenesis",
+   "title": "Morphogenesis",
+   "url": "https://en.wikipedia.org/wiki/Morphogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-804": {
+   "answer": "metamorphosis",
+   "title": "Metamorphosis",
+   "url": "https://en.wikipedia.org/wiki/Metamorphosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-805": {
+   "answer": "parental care",
+   "title": "Parental care",
+   "url": "https://en.wikipedia.org/wiki/Parental_care",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-806": {
+   "answer": "ecology",
+   "title": "Ecology",
+   "url": "https://en.wikipedia.org/wiki/Ecology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-807": {
+   "answer": "population",
+   "title": "Population (biology)",
+   "url": "https://en.wikipedia.org/wiki/Population_(biology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-808": {
+   "answer": "population density",
+   "title": "Population density",
+   "url": "https://en.wikipedia.org/wiki/Population_density",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-809": {
+   "answer": "population growth",
+   "title": "Population growth",
+   "url": "https://en.wikipedia.org/wiki/Population_growth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-810": {
+   "answer": "exponential growth",
+   "title": "Exponential growth",
+   "url": "https://en.wikipedia.org/wiki/Exponential_growth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-811": {
+   "answer": "logistic growth",
+   "title": "Logistic function",
+   "url": "https://en.wikipedia.org/wiki/Logistic_function",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Logistic growth"
+  },
+  "bio-812": {
+   "answer": "carrying capacity",
+   "title": "Carrying capacity",
+   "url": "https://en.wikipedia.org/wiki/Carrying_capacity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-813": {
+   "answer": "environmental resistance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Antimicrobial resistance",
+    "Environmental economics",
+    "Conservation biology",
+    "Herbicide",
+    "Synthetic biology"
+   ]
+  },
+  "bio-814": {
+   "answer": "density dependence",
+   "title": "Density dependence",
+   "url": "https://en.wikipedia.org/wiki/Density_dependence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-815": {
+   "answer": "life history strategy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Life history theory",
+    "Life",
+    "History of RNA biology",
+    "Synthetic biology",
+    "R/K selection theory"
+   ]
+  },
+  "bio-816": {
+   "answer": "survivorship curve",
+   "title": "Survivorship curve",
+   "url": "https://en.wikipedia.org/wiki/Survivorship_curve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-817": {
+   "answer": "age structure",
+   "title": "Population pyramid",
+   "url": "https://en.wikipedia.org/wiki/Population_pyramid",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Age structure"
+  },
+  "bio-818": {
+   "answer": "population size",
+   "title": "Population size",
+   "url": "https://en.wikipedia.org/wiki/Population_size",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-819": {
+   "answer": "mark-release-recapture",
+   "title": "Mark and recapture",
+   "url": "https://en.wikipedia.org/wiki/Mark_and_recapture",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mark-release-recapture"
+  },
+  "bio-820": {
+   "answer": "quadrat",
+   "title": "Quadrat",
+   "url": "https://en.wikipedia.org/wiki/Quadrat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-821": {
+   "answer": "predator–prey cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lotka–Volterra equations",
+    "Predation",
+    "Apex predator",
+    "Ambush predator",
+    "Predator–prey reversal"
+   ]
+  },
+  "bio-822": {
+   "answer": "intraspecific competition",
+   "title": "Intraspecific competition",
+   "url": "https://en.wikipedia.org/wiki/Intraspecific_competition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-823": {
+   "answer": "human population growth",
+   "title": "Population growth",
+   "url": "https://en.wikipedia.org/wiki/Population_growth",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Human population growth"
+  },
+  "bio-824": {
+   "answer": "demographic transition",
+   "title": "Demographic transition",
+   "url": "https://en.wikipedia.org/wiki/Demographic_transition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-825": {
+   "answer": "population viability analysis",
+   "title": "Population viability analysis",
+   "url": "https://en.wikipedia.org/wiki/Population_viability_analysis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-826": {
+   "answer": "ecological community",
+   "title": "Community (ecology)",
+   "url": "https://en.wikipedia.org/wiki/Community_(ecology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ecological community"
+  },
+  "bio-827": {
+   "answer": "habitat",
+   "title": "Habitat",
+   "url": "https://en.wikipedia.org/wiki/Habitat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-828": {
+   "answer": "ecological niche",
+   "title": "Ecological niche",
+   "url": "https://en.wikipedia.org/wiki/Ecological_niche",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-829": {
+   "answer": "competitive exclusion principle",
+   "title": "Competitive exclusion principle",
+   "url": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-830": {
+   "answer": "resource partitioning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Resource partitioning",
+   "target": "Ecological niche#Resource partitioning"
+  },
+  "bio-831": {
+   "answer": "interspecific competition",
+   "title": "Interspecific competition",
+   "url": "https://en.wikipedia.org/wiki/Interspecific_competition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-832": {
+   "answer": "predation",
+   "title": "Predation",
+   "url": "https://en.wikipedia.org/wiki/Predation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-833": {
+   "answer": "herbivory",
+   "title": "Herbivore",
+   "url": "https://en.wikipedia.org/wiki/Herbivore",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Herbivory"
+  },
+  "bio-834": {
+   "answer": "parasitism",
+   "title": "Parasitism",
+   "url": "https://en.wikipedia.org/wiki/Parasitism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-835": {
+   "answer": "mutualism",
+   "title": "Mutualism (biology)",
+   "url": "https://en.wikipedia.org/wiki/Mutualism_(biology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-836": {
+   "answer": "commensalism",
+   "title": "Commensalism",
+   "url": "https://en.wikipedia.org/wiki/Commensalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-837": {
+   "answer": "symbiosis",
+   "title": "Symbiosis",
+   "url": "https://en.wikipedia.org/wiki/Symbiosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-838": {
+   "answer": "keystone species",
+   "title": "Keystone species",
+   "url": "https://en.wikipedia.org/wiki/Keystone_species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-839": {
+   "answer": "ecosystem engineer",
+   "title": "Ecosystem engineer",
+   "url": "https://en.wikipedia.org/wiki/Ecosystem_engineer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-840": {
+   "answer": "food chain",
+   "title": "Food chain",
+   "url": "https://en.wikipedia.org/wiki/Food_chain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-841": {
+   "answer": "food web",
+   "title": "Food web",
+   "url": "https://en.wikipedia.org/wiki/Food_web",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-842": {
+   "answer": "trophic level",
+   "title": "Trophic level",
+   "url": "https://en.wikipedia.org/wiki/Trophic_level",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-843": {
+   "answer": "trophic cascade",
+   "title": "Trophic cascade",
+   "url": "https://en.wikipedia.org/wiki/Trophic_cascade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-844": {
+   "answer": "ecological succession",
+   "title": "Ecological succession",
+   "url": "https://en.wikipedia.org/wiki/Ecological_succession",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-845": {
+   "answer": "primary and secondary succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Secondary succession",
+    "Ecological succession",
+    "Secondary forest",
+    "Connell–Slatyer model of ecological succession",
+    "Pioneer species"
+   ]
+  },
+  "bio-846": {
+   "answer": "climax community",
+   "title": "Climax community",
+   "url": "https://en.wikipedia.org/wiki/Climax_community",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-847": {
+   "answer": "species richness",
+   "title": "Species richness",
+   "url": "https://en.wikipedia.org/wiki/Species_richness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-848": {
+   "answer": "diversity index",
+   "title": "Diversity index",
+   "url": "https://en.wikipedia.org/wiki/Diversity_index",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-849": {
+   "answer": "species–area relationship",
+   "title": "Species–area relationship",
+   "url": "https://en.wikipedia.org/wiki/Species%E2%80%93area_relationship",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-850": {
+   "answer": "island biogeography",
+   "title": "Insular biogeography",
+   "url": "https://en.wikipedia.org/wiki/Insular_biogeography",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Island biogeography"
+  },
+  "bio-851": {
+   "answer": "ecosystem",
+   "title": "Ecosystem",
+   "url": "https://en.wikipedia.org/wiki/Ecosystem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-852": {
+   "answer": "energy flow",
+   "title": "Energy flow (ecology)",
+   "url": "https://en.wikipedia.org/wiki/Energy_flow_(ecology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-853": {
+   "answer": "primary production",
+   "title": "Primary production",
+   "url": "https://en.wikipedia.org/wiki/Primary_production",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-854": {
+   "answer": "net primary production",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Net primary production",
+   "target": "Primary production#GPP and NPP"
+  },
+  "bio-855": {
+   "answer": "ecological efficiency",
+   "title": "Ecological efficiency",
+   "url": "https://en.wikipedia.org/wiki/Ecological_efficiency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-856": {
+   "answer": "pyramid of numbers",
+   "title": "Ecological pyramid",
+   "url": "https://en.wikipedia.org/wiki/Ecological_pyramid",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pyramid of numbers"
+  },
+  "bio-857": {
+   "answer": "pyramid of biomass",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Pyramid of biomass",
+   "target": "Ecological pyramid#Pyramid of biomass"
+  },
+  "bio-858": {
+   "answer": "pyramid of energy",
+   "title": "Ecological pyramid",
+   "url": "https://en.wikipedia.org/wiki/Ecological_pyramid",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pyramid of energy"
+  },
+  "bio-859": {
+   "answer": "decomposer",
+   "title": "Decomposer",
+   "url": "https://en.wikipedia.org/wiki/Decomposer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-860": {
+   "answer": "nutrient cycle",
+   "title": "Nutrient cycle",
+   "url": "https://en.wikipedia.org/wiki/Nutrient_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-861": {
+   "answer": "carbon cycle",
+   "title": "Carbon cycle",
+   "url": "https://en.wikipedia.org/wiki/Carbon_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-862": {
+   "answer": "nitrogen cycle",
+   "title": "Nitrogen cycle",
+   "url": "https://en.wikipedia.org/wiki/Nitrogen_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-863": {
+   "answer": "phosphorus cycle",
+   "title": "Phosphorus cycle",
+   "url": "https://en.wikipedia.org/wiki/Phosphorus_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-864": {
+   "answer": "water cycle",
+   "title": "Water cycle",
+   "url": "https://en.wikipedia.org/wiki/Water_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-865": {
+   "answer": "sulphur cycle",
+   "title": "Sulfur cycle",
+   "url": "https://en.wikipedia.org/wiki/Sulfur_cycle",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Sulphur cycle"
+  },
+  "bio-866": {
+   "answer": "ecosystem services",
+   "title": "Ecosystem service",
+   "url": "https://en.wikipedia.org/wiki/Ecosystem_service",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Ecosystem services"
+  },
+  "bio-867": {
+   "answer": "agroecosystem",
+   "title": "Agroecosystem",
+   "url": "https://en.wikipedia.org/wiki/Agroecosystem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-868": {
+   "answer": "eutrophication",
+   "title": "Eutrophication",
+   "url": "https://en.wikipedia.org/wiki/Eutrophication",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-869": {
+   "answer": "bioaccumulation",
+   "title": "Bioaccumulation",
+   "url": "https://en.wikipedia.org/wiki/Bioaccumulation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-870": {
+   "answer": "biomagnification",
+   "title": "Biomagnification",
+   "url": "https://en.wikipedia.org/wiki/Biomagnification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-871": {
+   "answer": "ecological resilience",
+   "title": "Ecological resilience",
+   "url": "https://en.wikipedia.org/wiki/Ecological_resilience",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-872": {
+   "answer": "ecological disturbance",
+   "title": "Disturbance (ecology)",
+   "url": "https://en.wikipedia.org/wiki/Disturbance_(ecology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ecological disturbance"
+  },
+  "bio-873": {
+   "answer": "restoration ecology",
+   "title": "Ecological restoration",
+   "url": "https://en.wikipedia.org/wiki/Ecological_restoration",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Restoration ecology"
+  },
+  "bio-874": {
+   "answer": "ecosystem model",
+   "title": "Ecosystem model",
+   "url": "https://en.wikipedia.org/wiki/Ecosystem_model",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-875": {
+   "answer": "ecosystem concept",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ecosystem engineer",
+    "Biology",
+    "Aquatic ecosystem",
+    "Species",
+    "Conservation biology"
+   ]
+  },
+  "bio-876": {
+   "answer": "biome",
+   "title": "Biome",
+   "url": "https://en.wikipedia.org/wiki/Biome",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-877": {
+   "answer": "climate envelope",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Species distribution modelling",
+    "Outline of biology",
+    "Human climate niche",
+    "Climate change and invasive species",
+    "Species distribution"
+   ]
+  },
+  "bio-878": {
+   "answer": "tropical rainforest",
+   "title": "Tropical rainforest",
+   "url": "https://en.wikipedia.org/wiki/Tropical_rainforest",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-879": {
+   "answer": "savanna",
+   "title": "Savanna",
+   "url": "https://en.wikipedia.org/wiki/Savanna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-880": {
+   "answer": "desert",
+   "title": "Desert",
+   "url": "https://en.wikipedia.org/wiki/Desert",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-881": {
+   "answer": "temperate grassland",
+   "title": "Temperate grasslands, savannas, and shrublands",
+   "url": "https://en.wikipedia.org/wiki/Temperate_grasslands,_savannas,_and_shrublands",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Temperate grassland"
+  },
+  "bio-882": {
+   "answer": "temperate forest",
+   "title": "Temperate forest",
+   "url": "https://en.wikipedia.org/wiki/Temperate_forest",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-883": {
+   "answer": "boreal forest",
+   "title": "Taiga",
+   "url": "https://en.wikipedia.org/wiki/Taiga",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Boreal forest"
+  },
+  "bio-884": {
+   "answer": "tundra",
+   "title": "Tundra",
+   "url": "https://en.wikipedia.org/wiki/Tundra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-885": {
+   "answer": "Mediterranean scrub",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mediterranean forests, woodlands, and scrub",
+    "Coastal sage scrub",
+    "Mediterranean Sea",
+    "California chaparral and woodlands",
+    "Chaparral"
+   ]
+  },
+  "bio-886": {
+   "answer": "mountain ecosystem",
+   "title": "Montane ecosystem",
+   "url": "https://en.wikipedia.org/wiki/Montane_ecosystem",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mountain ecosystem"
+  },
+  "bio-887": {
+   "answer": "freshwater ecosystem",
+   "title": "Freshwater ecosystem",
+   "url": "https://en.wikipedia.org/wiki/Freshwater_ecosystem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-888": {
+   "answer": "river ecosystem",
+   "title": "River ecosystem",
+   "url": "https://en.wikipedia.org/wiki/River_ecosystem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-889": {
+   "answer": "wetland",
+   "title": "Wetland",
+   "url": "https://en.wikipedia.org/wiki/Wetland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-890": {
+   "answer": "estuary",
+   "title": "Estuary",
+   "url": "https://en.wikipedia.org/wiki/Estuary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-891": {
+   "answer": "marine ecosystem",
+   "title": "Marine ecosystem",
+   "url": "https://en.wikipedia.org/wiki/Marine_ecosystem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-892": {
+   "answer": "coral reef",
+   "title": "Coral reef",
+   "url": "https://en.wikipedia.org/wiki/Coral_reef",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-893": {
+   "answer": "deep sea",
+   "title": "Deep sea",
+   "url": "https://en.wikipedia.org/wiki/Deep_sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-894": {
+   "answer": "biogeographic realm",
+   "title": "Biogeographic realm",
+   "url": "https://en.wikipedia.org/wiki/Biogeographic_realm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-895": {
+   "answer": "Wallace Line",
+   "title": "Wallace Line",
+   "url": "https://en.wikipedia.org/wiki/Wallace_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-896": {
+   "answer": "conservation biology",
+   "title": "Conservation biology",
+   "url": "https://en.wikipedia.org/wiki/Conservation_biology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-897": {
+   "answer": "extinction",
+   "title": "Extinction",
+   "url": "https://en.wikipedia.org/wiki/Extinction",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Extinction (biology)"
+  },
+  "bio-898": {
+   "answer": "Holocene extinction",
+   "title": "Holocene extinction",
+   "url": "https://en.wikipedia.org/wiki/Holocene_extinction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-899": {
+   "answer": "habitat fragmentation",
+   "title": "Habitat fragmentation",
+   "url": "https://en.wikipedia.org/wiki/Habitat_fragmentation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-900": {
+   "answer": "invasive species",
+   "title": "Invasive species",
+   "url": "https://en.wikipedia.org/wiki/Invasive_species",
    "via": "glossary",
    "status": "ok"
   }
