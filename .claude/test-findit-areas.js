@@ -5,7 +5,7 @@
 
    One game on a phone. Its rounds are swapped for place rounds of our own before each is shown, and each is played with a real tap and the Guess button. The tap of the report is the first.
    Then seven water cards, whose windows must be filled in gold.
-   Re-run after touching `paintWaterArea` / `rimPath` / `fit`, `OWN_WATER` / `SEA_PARTS`, `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` in build-area-outlines.js, or gw-915's locator. */
+   Re-run after touching `paintWaterArea` / `rimPath` / `fit`, `OWN_WATER` / `SEA_PARTS`, `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` / `landmasses` in build-area-outlines.js, or gw-915's locator. */
 "use strict";
 const path = require("path");
 const { chromium } = require("playwright");
@@ -21,6 +21,8 @@ const ROUNDS = [
   ["gw-915", [30, 23], false, "Tap inside it", "a tap in Egypt"],
   ["gw-912", [19.5, -26.5], true, "Tap inside it", "the south-west Kalahari, far from its point"],
   ["gw-304", [49.3, -13.5], true, "Tap inside it", "the north of Madagascar"],
+  ["gw-309", [-4.3, 57.3], true, "Tap inside it", "the Scottish Highlands (2027-01-02: the outline was England alone)"],
+  ["gw-303", [116.5, 5.5], true, "Tap inside it", "Sabah, the Malaysian north of Borneo (the outline was Kalimantan alone)"],
   ["gw-807", [35.5, 31.5], true, "Tap within 150 km", "the Dead Sea, smaller than the circle: the point rule"],
 ];
 (async () => {

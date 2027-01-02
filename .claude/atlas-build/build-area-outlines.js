@@ -14,7 +14,10 @@
 
    WHERE EACH OUTLINE COMES FROM, first match wins:
      · an island (and Natural Earth's island points): the ring of the Atlas's OWN coast (topology.bin, OpenStreetMap land polygons) that contains the
-       row's point, or the nearest within ISLAND_SNAP_KM — so the shading meets the coast the window draws;
+       row's point, or the nearest within ISLAND_SNAP_KM — so the shading meets the coast the window draws. An island several countries (or the United
+       Kingdom's nations) share is one ring for each in topology.bin: `wholeIsland` joins them along their borders (2027-01-02, on a report: Great Britain
+       was England alone, Ireland the Republic, New Guinea its eastern half, Borneo Kalimantan, Hispaniola the Dominican Republic, Cyprus the south). A point the coast has no islet for
+       (Tiber Island, Pharos) then finds a continent, which is refused below, where it used to shade all of Italy or Egypt;
      · a lake of the gazetteer (`geom` l<n>): its faces in water.bin (HydroLAKES); a lake of places.js: the water.bin lake face containing its point;
      · `reg:<NE id>` (islands groups, ranges, deserts, plains…): Natural Earth's region polygon of that id; `sea:<NE id>`: its marine polygon;
      · a places.js row: Natural Earth's region or marine polygon with the row's Wikidata id; else OpenStreetMap's polygon whose `wikidata` tag is the
@@ -141,6 +144,28 @@ function topoRings(T, face, force) {
   return out;
 }
 
+/* The whole landmass a country's ring belongs to: from a start ring, every country ring (adm0 — the states and nations of adm1 lie over the same ground) that shares an arc with it, and so on, then the
+   arcs only ONE of them uses, stitched end to end: the coast, with no border in it. Null when no country ring shares an arc with the start or the stitching does not close. */
+function landmasses(T) {
+  const rings = [], users = new Map();
+  T.faces.forEach((f) => { const e = T.header.entities[f.entity]; if (!e || !/^adm0:/.test(e.id)) return; for (const refs of f.rings) { const i = rings.push(refs) - 1; for (const a of refs) { const k = Math.abs(a); if (!users.has(k)) users.set(k, new Set()); users.get(k).add(i); } } });
+  const end = (ref, last) => { const a = Math.abs(ref) - 1, i = (ref > 0) === last ? T.arcOffset[a + 1] - 1 : T.arcOffset[a]; return T.lon[i] + "," + T.lat[i]; };
+  return (startArcs) => {
+    const got = new Set(), stack = []; for (const a of startArcs) for (const i of users.get(Math.abs(a)) || []) if (!got.has(i)) { got.add(i); stack.push(i); }
+    while (stack.length) for (const a of rings[stack.pop()]) for (const i of users.get(Math.abs(a))) if (!got.has(i)) { got.add(i); stack.push(i); }
+    if (!got.size) return null;   // one ring is an answer too: Great Britain's, where the point fell in England's
+    const n = new Map(); for (const i of got) for (const a of rings[i]) n.set(Math.abs(a), (n.get(Math.abs(a)) || 0) + 1);
+    const from = new Map(); let left = 0; for (const i of got) for (const a of rings[i]) if (n.get(Math.abs(a)) === 1) { const k = end(a, false); if (!from.has(k)) from.set(k, []); from.get(k).push(a); left++; }
+    const out = [];
+    for (const k0 of from.keys()) while (from.get(k0).length) {
+      const refs = []; let k = k0;
+      do { const l = from.get(k); if (!l || !l.length) return null; const a = l.pop(); left--; refs.push(a); k = end(a, true); } while (k !== k0);
+      out.push(refs);
+    }
+    return left ? null : topoRings(T, { rings: out });
+  };
+}
+
 /* ---------- the places wanted ---------- */
 function wanted(reg) {
   const g = { window: {} };
@@ -207,18 +232,24 @@ function build() {
   const core = F.readFile(path.join(DATA, "topology.bin"));
   const water = F.readFile(path.join(DATA, "water.bin"));
   // every land ring of the Atlas's own coast, with its box (the islands' source)
-  const land = []; core.faces.forEach((f) => { for (const ring of topoRings(core, f)) land.push({ ring, b: bbox(ring) }); });
+  const land = []; core.faces.forEach((f) => { for (const refs of f.rings) for (const ring of topoRings(core, { rings: [refs] })) land.push({ ring, refs, b: bbox(ring) }); });
+  const wholeIsland = landmasses(core);
   const lakeFaces = new Map(); water.faces.forEach((f, i) => { if (!lakeFaces.has(f.entity)) lakeFaces.set(f.entity, []); lakeFaces.get(f.entity).push(i); });
   const lakeRings = []; water.faces.forEach((f) => { const e = water.header.entities[f.entity]; if (e && e.kind === "lake") for (const ring of topoRings(water, f)) lakeRings.push({ ring, b: bbox(ring), e: e.name ? f.entity : f }); });   // the nameless lakes share ONE entity: each is its own face
   const osm = fs.existsSync(OSM_CACHE) ? JSON.parse(fs.readFileSync(OSM_CACHE, "utf8")) : { note: "", rows: {} };
   const places = {}, from = {}, missing = [];
+  const whole = (L) => {   // the largest ring of the landmass is its coast; the others are holes (a lake between two countries)
+    const rs = wholeIsland(L.refs); if (!rs || !rs.length) return [L.ring];
+    const size = (g) => { const b = bbox(g); return (b[2] - b[0]) * (b[3] - b[1]); };
+    return [rs.sort((a, b) => size(b) - size(a))[0]];
+  };
   const islandRing = (pt) => {
     let hit = null;
-    for (const L of land) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) { const a = (L.b[2] - L.b[0]) * (L.b[3] - L.b[1]); if (!hit || a < hit.a) hit = { ring: L.ring, a }; }
-    if (hit) return [hit.ring];
+    for (const L of land) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) { const a = (L.b[2] - L.b[0]) * (L.b[3] - L.b[1]); if (!hit || a < hit.a) hit = { L, a }; }
+    if (hit) return whole(hit.L);
     let best = null; const pad = ISLAND_SNAP_KM / 80;
-    for (const L of land) { if (pt[0] < L.b[0] - pad || pt[0] > L.b[2] + pad || pt[1] < L.b[1] - pad || pt[1] > L.b[3] + pad) continue; const d = nearKm(pt, L.ring); if (d <= ISLAND_SNAP_KM && (!best || d < best.d)) best = { ring: L.ring, d }; }
-    return best ? [best.ring] : null;
+    for (const L of land) { if (pt[0] < L.b[0] - pad || pt[0] > L.b[2] + pad || pt[1] < L.b[1] - pad || pt[1] > L.b[3] + pad) continue; const d = nearKm(pt, L.ring); if (d <= ISLAND_SNAP_KM && (!best || d < best.d)) best = { L, d }; }
+    return best ? whole(best.L) : null;
   };
   const lakeAt = (pt) => { for (const L of lakeRings) if (pt[0] >= L.b[0] && pt[0] <= L.b[2] && pt[1] >= L.b[1] && pt[1] <= L.b[3] && inside(pt, L.ring)) return lakeRings.filter((x) => x.e === L.e).map((x) => x.ring); return null; };
   const toFetch = [];
