@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-02T03:44Z",
+ "generated": "2027-01-02T03:57Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12670,
-  "redirect-broader": 1215,
-  "redirect-variant": 673,
-  "section-redirect": 350,
-  "none": 2052,
+  "ok": 12713,
+  "redirect-broader": 1220,
+  "redirect-variant": 683,
+  "section-redirect": 351,
+  "none": 2091,
   "disambig-resolved": 122,
-  "disambiguation": 119,
+  "disambiguation": 121,
   "list-page": 12,
   "undefined": 2,
   "search-match": 16,
@@ -136989,6 +136989,963 @@
     "Philia",
     "Aristotle"
    ]
+  },
+  "pal-141": {
+   "answer": "Green River Formation",
+   "title": "Green River Formation",
+   "url": "https://en.wikipedia.org/wiki/Green_River_Formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-142": {
+   "answer": "Monte Bolca",
+   "title": "Monte Bolca",
+   "url": "https://en.wikipedia.org/wiki/Monte_Bolca",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-143": {
+   "answer": "Ashfall Fossil Beds",
+   "title": "Ashfall Fossil Beds",
+   "url": "https://en.wikipedia.org/wiki/Ashfall_Fossil_Beds",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-144": {
+   "answer": "Rancho La Brea",
+   "title": "Rancho La Brea",
+   "url": "https://en.wikipedia.org/wiki/Rancho_La_Brea",
+   "via": "answer",
+   "status": "ok"
+  },
+  "pal-148": {
+   "answer": "Karoo Basin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-149": {
+   "answer": "Dinosaur Provincial Park",
+   "title": "Dinosaur Provincial Park",
+   "url": "https://en.wikipedia.org/wiki/Dinosaur_Provincial_Park",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-150": {
+   "answer": "Las Hoyas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-151": {
+   "answer": "ichnology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-152": {
+   "answer": "ichnotaxa",
+   "title": "Ichnotaxon",
+   "url": "https://en.wikipedia.org/wiki/Ichnotaxon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ichnotaxa"
+  },
+  "pal-153": {
+   "answer": "trackways",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-154": {
+   "answer": "trackway speed estimation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Wakinyantanka",
+    "Tyrannosaurus",
+    "Reptile",
+    "Study of animal locomotion",
+    "Trace fossil"
+   ]
+  },
+  "pal-155": {
+   "answer": "burrows",
+   "title": "Burrow",
+   "url": "https://en.wikipedia.org/wiki/Burrow",
+   "via": "variant",
+   "status": "ok"
+  },
+  "pal-157": {
+   "answer": "bioturbation",
+   "title": "Bioturbation",
+   "url": "https://en.wikipedia.org/wiki/Bioturbation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-158": {
+   "answer": "ichnofacies",
+   "title": "Ichnofacies",
+   "url": "https://en.wikipedia.org/wiki/Ichnofacies",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-159": {
+   "answer": "coprolites",
+   "title": "Coprolite",
+   "url": "https://en.wikipedia.org/wiki/Coprolite",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Coprolites"
+  },
+  "pal-160": {
+   "answer": "gastroliths",
+   "title": "Gastrolith",
+   "url": "https://en.wikipedia.org/wiki/Gastrolith",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gastroliths"
+  },
+  "pal-161": {
+   "answer": "tooth marks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2026 in archosaur paleontology",
+    "Tyrannosaurus",
+    "Dinosaur diet and feeding",
+    "Feeding ecology of Tyrannosaurus",
+    "Lignophagia"
+   ]
+  },
+  "pal-164": {
+   "answer": "root traces",
+   "title": "Rhizolith",
+   "url": "https://en.wikipedia.org/wiki/Rhizolith",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-165": {
+   "answer": "microbially induced sedimentary structures",
+   "title": "Microbially induced sedimentary structure",
+   "url": "https://en.wikipedia.org/wiki/Microbially_induced_sedimentary_structure",
+   "via": "variant",
+   "status": "ok"
+  },
+  "pal-166": {
+   "answer": "Treptichnus pedum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-167": {
+   "answer": "Cruziana and Rusophycus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Rusophycus",
+    "Cruziana",
+    "Deep Spring Formation",
+    "Cambrian explosion",
+    "Trace fossil"
+   ]
+  },
+  "pal-168": {
+   "answer": "Climactichnites",
+   "title": "Climactichnites",
+   "url": "https://en.wikipedia.org/wiki/Climactichnites",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-169": {
+   "answer": "megatracksites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bull Canyon Dinosaur Tracks Overlook",
+    "Dinosaur Stomping Grounds",
+    "Camarasaurus",
+    "Süntel Formation",
+    "List of organisms named after famous people (born 1975–present)"
+   ]
+  },
+  "pal-170": {
+   "answer": "regurgitalites",
+   "title": "Regurgitalite",
+   "url": "https://en.wikipedia.org/wiki/Regurgitalite",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Regurgitalites"
+  },
+  "pal-156": {
+   "answer": "borings",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Boring",
+   "suggestions": [
+    "Boring, Maryland",
+    "Boring, Oregon",
+    "Boring, Tennessee",
+    "Boring (earth)",
+    "Boring (manufacturing)",
+    "David Boring"
+   ]
+  },
+  "pal-162": {
+   "answer": "fossil eggs",
+   "title": "Egg fossil",
+   "url": "https://en.wikipedia.org/wiki/Egg_fossil",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Fossil eggs"
+  },
+  "pal-163": {
+   "answer": "fossil nests",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cuckoo",
+    "Dinosaur egg",
+    "Meiolania",
+    "Bird nest",
+    "Nest"
+   ]
+  },
+  "pal-171": {
+   "answer": "fossil prospecting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prospecting",
+    "Hydrocarbon exploration",
+    "List of human evolution fossils",
+    "Fossil trade",
+    "Prospect Park (Brooklyn)"
+   ]
+  },
+  "pal-172": {
+   "answer": "sedimentary rock",
+   "title": "Sedimentary rock",
+   "url": "https://en.wikipedia.org/wiki/Sedimentary_rock",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-173": {
+   "answer": "badlands",
+   "title": "Badlands",
+   "url": "https://en.wikipedia.org/wiki/Badlands",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-174": {
+   "answer": "geological map",
+   "title": "Geological map",
+   "url": "https://en.wikipedia.org/wiki/Geological_map",
+   "via": "answer",
+   "status": "ok"
+  },
+  "pal-175": {
+   "answer": "field jacket",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Field jacket",
+   "suggestions": [
+    "M-1941 field jacket",
+    "M-1951 field jacket",
+    "M-1965 field jacket"
+   ]
+  },
+  "pal-176": {
+   "answer": "quarry map",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Holy Trinity Church, Headington Quarry",
+    "Dinorwic quarry",
+    "Handöls quarry",
+    "Quenast quarry",
+    "Dinosaur National Monument"
+   ]
+  },
+  "pal-177": {
+   "answer": "screen-washing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Screen printing",
+    "Plasma display",
+    "Greenwashing",
+    "Squeegee",
+    "The Washing Machine"
+   ]
+  },
+  "pal-178": {
+   "answer": "fossil preparation",
+   "title": "Fossil preparation",
+   "url": "https://en.wikipedia.org/wiki/Fossil_preparation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-179": {
+   "answer": "air scribe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Circuit Scribe",
+    "Spider-Man: Brand New Day",
+    "VideoScribe",
+    "Nur Khan",
+    "Alexander Armatas"
+   ]
+  },
+  "pal-180": {
+   "answer": "acid preparation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tartaric acid",
+    "Terephthalic acid",
+    "Phosphorous acid",
+    "Octatriacontanoic acid",
+    "ATC code A09"
+   ]
+  },
+  "pal-181": {
+   "answer": "consolidants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Polyvinyl acetate",
+    "Hydroxypropyl cellulose",
+    "Acrylic resin",
+    "Marble",
+    "Maintenance"
+   ]
+  },
+  "pal-182": {
+   "answer": "fossil casts",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fossil",
+    "Fossil fuel",
+    "Schiele Museum of Natural History",
+    "Fossil Butte National Monument",
+    "Kuckaraukia"
+   ]
+  },
+  "pal-183": {
+   "answer": "mounted skeletons",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stegosaurus",
+    "National Natural History Museum of China",
+    "Giant human skeletons",
+    "Dinosauria (museum)",
+    "Feeding ecology of Tyrannosaurus"
+   ]
+  },
+  "pal-184": {
+   "answer": "specimen numbers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-185": {
+   "answer": "pyrite decay",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Marcasite",
+    "Gyrosteus",
+    "Byne's disease",
+    "Peloneustes",
+    "Pliosaurus"
+   ]
+  },
+  "pal-186": {
+   "answer": "fossil collecting law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fossil collecting",
+    "Fossil",
+    "Fossil Group",
+    "Fossil trade",
+    "Moroccan fossil trade"
+   ]
+  },
+  "pal-187": {
+   "answer": "commercial fossil trade",
+   "title": "Fossil trade",
+   "url": "https://en.wikipedia.org/wiki/Fossil_trade",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-188": {
+   "answer": "Sue",
+   "title": "Sue (dinosaur)",
+   "url": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-189": {
+   "answer": "fossil repatriation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bolortsetseg Minjin",
+    "Moroccan fossil trade",
+    "Fossil trade",
+    "Kabwe 1",
+    "History of paleontology in the United States"
+   ]
+  },
+  "pal-190": {
+   "answer": "citizen science",
+   "title": "Citizen science",
+   "url": "https://en.wikipedia.org/wiki/Citizen_science",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-191": {
+   "answer": "computed tomography",
+   "title": "CT scan",
+   "url": "https://en.wikipedia.org/wiki/CT_scan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Computed tomography"
+  },
+  "pal-192": {
+   "answer": "synchrotron imaging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Synchrotron",
+    "Tomography",
+    "Synchrotron light source",
+    "Australian Synchrotron",
+    "Phase-contrast X-ray imaging"
+   ]
+  },
+  "pal-193": {
+   "answer": "scanning electron microscopy",
+   "title": "Scanning electron microscope",
+   "url": "https://en.wikipedia.org/wiki/Scanning_electron_microscope",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Scanning electron microscopy"
+  },
+  "pal-194": {
+   "answer": "thin sections",
+   "title": "Thin section",
+   "url": "https://en.wikipedia.org/wiki/Thin_section",
+   "via": "variant",
+   "status": "ok"
+  },
+  "pal-196": {
+   "answer": "lines of arrested growth",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-197": {
+   "answer": "stable isotope analysis",
+   "title": "Isotope analysis",
+   "url": "https://en.wikipedia.org/wiki/Isotope_analysis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-198": {
+   "answer": "clumped isotope thermometry",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clumped isotopes",
+    "Hydrogen isotope biogeochemistry",
+    "Magnesite",
+    "Maniraptora",
+    "Reference materials for stable isotope analysis"
+   ]
+  },
+  "pal-199": {
+   "answer": "geometric morphometrics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Geometric morphometrics",
+   "target": "Morphometrics#Landmark-based geometric morphometrics"
+  },
+  "pal-200": {
+   "answer": "finite element analysis",
+   "title": "Finite element method",
+   "url": "https://en.wikipedia.org/wiki/Finite_element_method",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Finite element analysis"
+  },
+  "pal-201": {
+   "answer": "biomechanical modelling",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Biomechanics and Modeling in Mechanobiology",
+    "Biomechanics",
+    "Biomechanics (journal)",
+    "Simulation",
+    "Sports biomechanics"
+   ]
+  },
+  "pal-203": {
+   "answer": "photogrammetry",
+   "title": "Photogrammetry",
+   "url": "https://en.wikipedia.org/wiki/Photogrammetry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-204": {
+   "answer": "melanosomes",
+   "title": "Melanosome",
+   "url": "https://en.wikipedia.org/wiki/Melanosome",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Melanosomes"
+  },
+  "pal-205": {
+   "answer": "collagen fingerprinting",
+   "title": "ZooMS",
+   "url": "https://en.wikipedia.org/wiki/ZooMS",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-206": {
+   "answer": "ancient DNA authentication",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ancient DNA",
+    "DNA profiling",
+    "Authentication (law)",
+    "Genetic history of the Middle East",
+    "Archaeogenetics"
+   ]
+  },
+  "pal-208": {
+   "answer": "phylogenetic comparative methods",
+   "title": "Phylogenetic comparative methods",
+   "url": "https://en.wikipedia.org/wiki/Phylogenetic_comparative_methods",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-209": {
+   "answer": "muscle scars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Adductor muscles (bivalve)",
+    "Scar",
+    "Kirengellida",
+    "Pallial line",
+    "Orthida"
+   ]
+  },
+  "pal-210": {
+   "answer": "species description",
+   "title": "Species description",
+   "url": "https://en.wikipedia.org/wiki/Species_description",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-211": {
+   "answer": "Jack Hills zircons",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jack Hills",
+    "Hadean zircon",
+    "Zircon",
+    "Hadean",
+    "Prebiotic atmosphere"
+   ]
+  },
+  "pal-212": {
+   "answer": "Nuvvuagittuq Greenstone Belt",
+   "title": "Nuvvuagittuq Greenstone Belt",
+   "url": "https://en.wikipedia.org/wiki/Nuvvuagittuq_Greenstone_Belt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-213": {
+   "answer": "Isua greenstone belt",
+   "title": "Isua Greenstone Belt",
+   "url": "https://en.wikipedia.org/wiki/Isua_Greenstone_Belt",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Isua greenstone belt"
+  },
+  "pal-214": {
+   "answer": "earliest evidence of life",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Earliest known life forms",
+    "Abiogenesis",
+    "Timeline of life",
+    "History of life",
+    "Life"
+   ]
+  },
+  "pal-215": {
+   "answer": "stromatolites",
+   "title": "Stromatolite",
+   "url": "https://en.wikipedia.org/wiki/Stromatolite",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Stromatolites"
+  },
+  "pal-216": {
+   "answer": "Strelley Pool stromatolites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stromatolite",
+    "Marble Bar, Western Australia",
+    "Earliest known life forms",
+    "Paleoarchean",
+    "Microbialite"
+   ]
+  },
+  "pal-217": {
+   "answer": "Apex chert controversy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Evolution of bacteria",
+    "Earliest known life forms",
+    "Permian–Triassic extinction event",
+    "Early modern human",
+    "Desulfovibrio magneticus"
+   ]
+  },
+  "pal-218": {
+   "answer": "microfossil",
+   "title": "Microfossil",
+   "url": "https://en.wikipedia.org/wiki/Microfossil",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-219": {
+   "answer": "biosignature",
+   "title": "Biosignature",
+   "url": "https://en.wikipedia.org/wiki/Biosignature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-220": {
+   "answer": "carbon isotope fractionation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Carbon-13",
+    "Fractionation of carbon isotopes in oxygenic photosynthesis",
+    "Isotope fractionation",
+    "Hydrogen isotope biogeochemistry",
+    "Equilibrium fractionation"
+   ]
+  },
+  "pal-224": {
+   "answer": "Gunflint chert",
+   "title": "Gunflint chert",
+   "url": "https://en.wikipedia.org/wiki/Gunflint_chert",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-221": {
+   "answer": "cyanobacteria",
+   "title": "Cyanobacteria",
+   "url": "https://en.wikipedia.org/wiki/Cyanobacteria",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-222": {
+   "answer": "Great Oxidation Event",
+   "title": "Great Oxidation Event",
+   "url": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-223": {
+   "answer": "banded iron formation",
+   "title": "Banded iron formation",
+   "url": "https://en.wikipedia.org/wiki/Banded_iron_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-225": {
+   "answer": "Shark Bay stromatolites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-226": {
+   "answer": "last universal common ancestor",
+   "title": "Last universal common ancestor",
+   "url": "https://en.wikipedia.org/wiki/Last_universal_common_ancestor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-227": {
+   "answer": "alkaline hydrothermal vent hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lost City Hydrothermal Field",
+    "Hydrothermal vent",
+    "Iron–sulfur world hypothesis",
+    "Hydrothermal vent microbial communities",
+    "Hot spring"
+   ]
+  },
+  "pal-228": {
+   "answer": "thrombolite",
+   "title": "Thrombolite",
+   "url": "https://en.wikipedia.org/wiki/Thrombolite",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-229": {
+   "answer": "Lomagundi–Jatuli event",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Great Oxidation Event",
+    "Lomagundi-Jatuli Carbon Isotope Excursion",
+    "Rhyacian",
+    "Boring Billion",
+    "Δ13C"
+   ]
+  },
+  "pal-230": {
+   "answer": "decline of stromatolites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stromatolite",
+    "Siderian",
+    "Timeline of Earth",
+    "Fossil",
+    "Lynn J. Rothschild"
+   ]
+  },
+  "pal-231": {
+   "answer": "eukaryogenesis",
+   "title": "Eukaryogenesis",
+   "url": "https://en.wikipedia.org/wiki/Eukaryogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-232": {
+   "answer": "acritarch",
+   "title": "Acritarch",
+   "url": "https://en.wikipedia.org/wiki/Acritarch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-233": {
+   "answer": "Grypania",
+   "title": "Grypania",
+   "url": "https://en.wikipedia.org/wiki/Grypania",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-234": {
+   "answer": "Francevillian fossils",
+   "title": "Francevillian biota",
+   "url": "https://en.wikipedia.org/wiki/Francevillian_biota",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-235": {
+   "answer": "boring billion",
+   "title": "Boring Billion",
+   "url": "https://en.wikipedia.org/wiki/Boring_Billion",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Boring billion"
+  },
+  "pal-236": {
+   "answer": "Bangiomorpha",
+   "title": "Bangiomorpha",
+   "url": "https://en.wikipedia.org/wiki/Bangiomorpha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-237": {
+   "answer": "multicellularity",
+   "title": "Multicellular organism",
+   "url": "https://en.wikipedia.org/wiki/Multicellular_organism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Multicellularity"
+  },
+  "pal-238": {
+   "answer": "vase-shaped microfossils",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Protist",
+    "Tonian",
+    "Melanocyrillium",
+    "Chuar Group",
+    "2026 in paleontology"
+   ]
+  },
+  "pal-239": {
+   "answer": "Snowball Earth",
+   "title": "Snowball Earth",
+   "url": "https://en.wikipedia.org/wiki/Snowball_Earth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-240": {
+   "answer": "Cryogenian",
+   "title": "Cryogenian",
+   "url": "https://en.wikipedia.org/wiki/Cryogenian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-241": {
+   "answer": "sponge biomarkers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-242": {
+   "answer": "Doushantuo Formation",
+   "title": "Doushantuo Formation",
+   "url": "https://en.wikipedia.org/wiki/Doushantuo_Formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-243": {
+   "answer": "Neoproterozoic Oxygenation Event",
+   "title": "Neoproterozoic oxygenation event",
+   "url": "https://en.wikipedia.org/wiki/Neoproterozoic_oxygenation_event",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Neoproterozoic Oxygenation Event"
+  },
+  "pal-244": {
+   "answer": "protosteroids",
+   "title": "Protosteroid",
+   "url": "https://en.wikipedia.org/wiki/Protosteroid",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-245": {
+   "answer": "Tonian",
+   "title": "Tonian",
+   "url": "https://en.wikipedia.org/wiki/Tonian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-246": {
+   "answer": "Ediacaran Period",
+   "title": "Ediacaran",
+   "url": "https://en.wikipedia.org/wiki/Ediacaran",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Ediacaran Period"
   }
  }
 }

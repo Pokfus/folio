@@ -535,8 +535,8 @@ have reached it first.
     pal-202  The femur and body-mass estimates
     pal-203  Photogrammetry and digital fossils
     pal-204  Melanosomes and fossil colour
-    pal-205  Palaeoproteomics
-    pal-206  Ancient DNA
+    pal-205  Collagen fingerprinting in palaeoproteomics
+    pal-206  Authenticating ancient DNA
     pal-207  Endocasts and fossil brains
     pal-208  Phylogenetic comparative methods
     pal-209  Muscle scars and soft-tissue reconstruction
@@ -547,7 +547,7 @@ have reached it first.
 ### The earliest life — `pal-origins`
 
     pal-211  The Jack Hills zircons
-    pal-212  The oldest rocks
+    pal-212  The oldest rocks and the Nuvvuagittuq Greenstone Belt
     pal-213  The Isua greenstone belt
     pal-214  The earliest evidence of life
     pal-215  Stromatolites
@@ -574,7 +574,7 @@ have reached it first.
     pal-233  Grypania
     pal-234  The Francevillian fossils
     pal-235  The boring billion
-    pal-236  Bangiomorpha and the oldest known sex
+    pal-236  Bangiomorpha and early evidence for sexual reproduction
     pal-237  The first multicellular life
     pal-238  Vase-shaped microfossils
     pal-239  Snowball Earth
