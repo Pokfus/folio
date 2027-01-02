@@ -27,7 +27,7 @@ const ROUNDS = [
   ["gw-807", [35.5, 31.5], true, "Tap within 150 km", "the Dead Sea, smaller than the circle: the point rule"],
 ];
 const goldShare = (page) => page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 190 && d[i] - d[i + 2] > 90 && d[i + 1] > 130) n++; return n / (d.length / 4); });
-const LAND = [["gru-908", 0.2], ["gin-907", 0.05], ["gjp-915", 0.08], ["gjp-937", 0.01], ["gjp-938", 0.01], ["gw-329", 0.08], ["gw-330", 0.08]];   // a small plain opens at the closest zoom a locator allows; a dot has no gold at all
+const LAND = [["gru-908", 0.2], ["gin-907", 0.05], ["gjp-915", 0.08], ["gjp-937", 0.01], ["gjp-938", 0.01], ["gw-329", 0.08], ["gw-330", 0.08], ["geo-819", 0.08], ["gin-920", 0.15], ["gin-913", 0.05], ["gin-805", 0.2], ["gin-838", 0.01]];   // a small plain opens at the closest zoom a locator allows; a dot has no gold at all
 (async () => {
   const srv = await WE.serve(path.resolve(__dirname, ".."), 5647), browser = await WE.launch(chromium, LAUNCH), errors = [];
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2, reducedMotion: "reduce" });

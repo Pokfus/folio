@@ -22,7 +22,7 @@
      · `reg:<NE id>` (islands groups, ranges, deserts, plains…): Natural Earth's region polygon of that id; `sea:<NE id>`: its marine polygon;
      · a places.js row: Natural Earth's region or marine polygon with the row's Wikidata id; else OpenStreetMap's polygon whose `wikidata` tag is the
        row's item, found through Nominatim (`--fetch` asks and caches the answers in area-outlines-osm.json; the build reads only the cache).
-     · OWN_LAND below (2027-01-02): two islands by their point, and the plains build-plains.js derives (the East European, Indo-Gangetic, Kantō, Nōbi and Ishikari Plains);
+     · OWN_LAND below (2027-01-02): two islands by their point, and the plains, uplands and basins build-plains.js derives (its PLAINS);
      · ECO below (2027-01-01): a desert no source above outlines, as the union of RESOLVE's ecoregions of that desert.
    A geography question's locator (`ask`) whose card names no area place is joined to the registry BY NAME (2027-01-01: World Geography's and Russia's
    deserts, plains, islands and lakes were dots, and Find it scored a desert within 150 km of its dot).
@@ -45,7 +45,7 @@ const argv = process.argv.slice(2), install = argv.includes("--install"), fetchO
 const AREA = new Set(["sea", "ocean", "strait", "gulf", "lake", "island", "island-group", "range", "region"]);
 const WATER = new Set(["sea", "ocean", "strait", "gulf", "lake"]);
 const ISLAND_SNAP_KM = 6;
-const BUDGET = 800000;
+const BUDGET = 900000;
 const ASK_KINDS = new Set(["lake", "island", "island-group", "region"]), ASK_KM = 500;   // the kinds an unplaced question is joined to by name, and how far the row's label point may lie from the card's (Cuba's is 402 km, a homonym's is not near)
 /* card → the RESOLVE 2017 ecoregions whose union is its outline. The Arabian Desert: the ecoregions RESOLVE itself names a desert on the peninsula — 809 Arabian desert, 810 Arabian sand desert, 811 Arabian-Persian Gulf
    coastal plain desert, 831 North Arabian desert, 840 South Arabian plains and plateau desert. The Red Sea coast, the western highlands and the fog coast are ecoregions of their own and stay out. */
@@ -63,6 +63,8 @@ const OWN_WATER = {
   "gw-801": ["ocean", "Q98"], "gw-803": ["ocean", "Q97"], "ww2-541": ["ocean", "Q97"], "gw-806": ["ocean", "Q1239"], "gw-810": ["ocean", "Q788"], "gw-821": ["ocean", "Q7354"],
   "gjp-810": ["sea", "Q41602"], "gru-815": ["sea", "Q41602"], "gjp-811": ["sea", "Q45341"], "gru-804": ["sea", "Q166"], "gw-816": ["sea", "Q166"], "gru-805": ["sea", "Q545"], "gw-828": ["sea", "Q545"], "gru-811": ["sea", "Q44133"],
   "gru-814": ["sea", "Q45823"], "gru-818": ["sea", "Q33629"], "gru-819": ["gulf", "Q14686"], "gru-831": ["sea", "Q7988"], "gru-832": ["sea", "Q159252"], "gru-835": ["strait", "Q110802"], "gru-839": ["gulf", "Q745945"],
+  "gin-805": ["sea", "Q38684"], "gin-806": ["sea", "Q58705"], "gin-835": ["sea", "Q47632"], "gin-820": ["gulf", "Q622811"], "gin-833": ["gulf", "Q654010"], "gin-834": ["gulf", "Q844917"],
+  "gin-816": ["lake", "Q325391"], "gin-817": ["lake", "Q2047322"], "gin-831": ["lake", "Q2995601"], "gin-832": ["lake", "Q2641899"], "gin-836": ["lake", "Q744741"], "gin-837": ["lake", "Q708366"], "gin-838": ["lake", "Q1141317"], "gin-839": ["lake", "Q5575508"],
   "gw-805": ["sea", "Q4918"], "gw-814": ["sea", "Q23406"], "gw-817": ["strait", "Q36124"], "gw-819": ["sea", "Q1247"], "gw-824": ["sea", "Q1693"], "gw-826": ["gulf", "Q34675"], "me-147": ["gulf", "Q34675"], "gw-831": ["strait", "Q48359"],
   "gw-825": ["strait", "Q35958"], "gw-844": ["gulf", "Q12630"], "gw-848": ["sea", "Q37660"],
 };   // a third item is the name OpenStreetMap knows it by
@@ -72,6 +74,9 @@ const OWN_LAND = {
   "gw-329": { id: "area:tierra-del-fuego", kind: "island" }, "gw-330": { id: "area:severny-island", kind: "island" },
   "gru-908": { id: "area:east-european-plain", plain: "east-european" }, "gin-907": { id: "area:indo-gangetic-plain", plain: "indo-gangetic" },
   "gjp-915": { id: "pl:q1124865", plain: "kanto" }, "gjp-937": { id: "area:nobi-plain", plain: "nobi" }, "gjp-938": { id: "area:ishikari-plain", plain: "ishikari" },
+  "geo-819": { id: "pl:q597281", plain: "everglades" }, "gc-920": { id: "pl:q284780", plain: "turpan" }, "gru-922": { id: "area:valdai-hills", plain: "valdai" },
+  "gin-915": { id: "area:shillong-plateau", plain: "shillong" }, "gin-920": { id: "area:malwa-plateau", plain: "malwa" },
+  "gin-913": { id: "area:rann-of-kutch", qid: "Q4026866" }, "gc-939": { id: "area:badain-jaran", qid: "Q939033" },   // OpenStreetMap's own polygon
 };
 /* A bay OpenStreetMap has only as a point: its LIMITS, a coarse ring that runs over the land round it and crosses the water only at its mouths — the window cuts it to the water, so the shore is the Atlas's
    own. Osaka Bay lies between the Akashi Strait (Awaji's north tip) and the Kitan Strait (Awaji – Tomogashima – Kada). */
@@ -190,7 +195,7 @@ function wanted(reg) {
   for (const c of loadCards().cards) {
     if (!c.locator) continue;
     if (ECO[c.id]) { cards[c.id] = ECO[c.id].id; continue; }
-    if (OWN_LAND[c.id]) { const o = OWN_LAND[c.id]; cards[c.id] = o.id; ids.add(o.id); own.set(o.id, { id: o.id, kind: o.kind || "region", plain: o.plain, name: c.locator.name, at: c.locator.at }); continue; }
+    if (OWN_LAND[c.id]) { const o = OWN_LAND[c.id]; cards[c.id] = o.id; ids.add(o.id); own.set(o.id, { id: o.id, kind: o.kind || "region", plain: o.plain, qid: o.qid, name: c.locator.name, at: c.locator.at }); continue; }
     if (OWN_WATER[c.id]) { const [kind, qid, osmName] = OWN_WATER[c.id], id = rowOfQ.get(qid) || "water:" + qid; cards[c.id] = id; ids.add(id); if (!reg.rows.has(id) && !own.has(id)) own.set(id, { id, kind, qid, name: c.locator.name, aliases: osmName ? [osmName] : [], at: c.locator.at }); continue; }
     const rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean); if (!rows.some((q) => AREA.has(q.kind)) && c.locator.ask && !c.locator.kind && c.locator.at) { const hit = askRow(c.locator); if (hit) { cards[c.id] = hit.id; ids.add(hit.id); continue; } }
     if (!rows.length) continue;
