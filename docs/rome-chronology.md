@@ -802,7 +802,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the legionary: service fixed at 16 years / 12,000 sesterces after 20 years | 13 BCE / 5 CE (both Cassius Dio; 25 years or more in practice) | `rm-646` |
 | the sacramentum: two Upper Rhine legions (the Fourth and Twenty-second) refuse it to Galba / go over to Vitellius | 1 January / 3 January 69 CE | `rm-648` |
 | legionary pay: first paid (tradition) / the mutineers' rate / Domitian's fourth instalment / Severus's rise | 406 BCE / 14 CE / 84 CE (after the Chatti victory of 83) / 197 CE | `rm-649` |
-| military diplomas: earliest known (fleet) / the Malpas diploma / auxiliaries' children excluded / last auxiliary / last of all (praetorian) | 52 CE / 19 January 103 CE / c. 140 CE / 203 CE / 306 CE | `rm-650` |
+| military diplomas, earliest known fleet grant / Malpas grant / ordinary grant to existing children ends for auxiliaries / later auxiliary example / latest known grant | 11 December 52 CE / 19 January 103 CE / late 140 CE / 206 CE / 306 CE (Greene, n. 47, supersedes the former 203 CE cutoff, and Eck 2025, nn. 10, 16, 71 and 75, dates the other grants) | `rm-650` |
 | the vigiles: founded / at the arrest of Sejanus / doubled | 6 CE / 31 CE / 205 CE | `rm-654` |
 | the Roman navy: first large fleet / Aegates Islands / Actium | 261 BCE / 241 BCE / 31 BCE | `rm-655` |
 | the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
@@ -1754,7 +1754,7 @@ rm-646: 13; 5
 rm-647: 9
 rm-648: 216; 69
 rm-649: 406; 84
-rm-650: 52; 140; 203
+rm-650: 11 December 52; 140; 206; 306
 rm-651: 69–70; 212
 rm-652: 89
 rm-653: 41; 69; 85

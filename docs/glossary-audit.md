@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2535 · ongoing.** 20,171 terms, 696 complete, 355 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2536 · ongoing.** 20,171 terms, 699 complete, 352 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Rock-carved Buddha Triad in Seosan, Roman military diploma and Roof-end Tile with Human Face Motif. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Russian cruiser Aurora, Russian icons and SS Exodus. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1759,3 +1759,11 @@ The no-browser job on PR run 53251668645 failed the same date, difficulty, quest
 **2 January 2027 · 1.2535 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through #1356 at 6a4039f7a.** Integrated #1358, #1355, #1357, #1359 and #1356. Compared every card and glossary row against both parents, including the 14 changed geography cards, the 300 new cards and the 234 additional terms. The 14 geography changes come from main and explain the place test’s comparison against the pre-merge head. Retained all manual Wikipedia decisions. The rebuilt report links 14,897 of 17,541 cards. Rebuilt both question indexes and the Atlas credits. The register has 20,171 entries in 527 batches, zero drift and the same 1,245 reviews. Resume object-014 at the Seosan triad.
 
 PR run 53253280203 shared 31 failing checks with unchanged main run 53244172949. On the PR the Atlas gesture test also exceeded its limit for the full map and both India views. Main passed that gate but failed check-whoisthis. The renderer and frame test were identical across these revisions. The cause of the timing difference is open. The combined deck has 1,648 uncited rows in the reader, 2,743 by inference alone and the same 47 false flags.
+
+**2 January 2027 · 1.2536 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Seosan, military diplomas and the Smile of Silla.** The Seosan relief dates to the late sixth or early seventh century. The state inventory and the Academy differ on its scriptural source. The card now marks the cliff at Yonghyeon-ri using Q7354163 and the official heritage map. The Gyeongju tile’s seventh-century estimate depends on a proposed findspot. The temple completion date belongs to the building. Suppressed links to the Buyeo state and to fungi on the respective cards.
+
+Eck dates the earliest known fleet diploma to 11 December 52 CE. Distinguish the changed grant late in 140 from the dating of the individual texts. Greene’s note 47 identifies a later auxiliary diploma from 206, superseding 203 in the chronology and card. The latest known diplomas date to 306. Keep the Malpas example separate from the tablet pictured at Carnuntum.
+
+Checked nine open glossary references, the three illustrations, links, citations, map controls, scrolling and keyboard navigation on desktop and phone. All ten rows have explicit and inferred support. Ten date questions cover the rows. The isolated word ‘Late’ belongs with the date.
+
+The 20,171 terms in 527 batches include 699 complete, 352 in research, 194 blocked and 18,926 screened only. Objects have 585 complete, 232 in research and 247 screened only. The 479 outstanding reassessments include 127 blocked. In object-014, 9 are complete, 30 in research and 2 screened only. Resume object-014 at Russian cruiser Aurora, Russian icons and SS Exodus.

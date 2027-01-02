@@ -3516,6 +3516,8 @@
     "ww2-795": ["Thought"], // How prisoners described themselves.
     Overseer_shabti: ["Overseer"], // A funerary figure in Egypt. The linked occupation concerns US plantations.
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
+    "ko-151": ["Buyeo"], // Modern Buyeo, the site of Sabi, distinct from the northern kingdom.
+    "ko-213": ["Mold"], // A tool for shaping clay.
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
     "SS_Exodus": ["State_of_Palestine"],
     "Servant_statue": ["Somatosensory_system"],

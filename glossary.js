@@ -24867,7 +24867,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muryeong_of_Baekje": "462–523",
 "Tomb_of_King_Muryeong": "525–529",
 "Marananta": "fl. 384",
-"Rock-carved_triad_buddha_in_Seosan": "c. 600 CE",
+"Rock-carved_triad_buddha_in_Seosan": "Late 6th to early 7th century CE",
 "Mireuksa": "7th century CE",
 "Seong_of_Baekje": "r. 523–554 CE",
 "Naje_alliance": "433–553 CE",
@@ -29972,7 +29972,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Human_Development_Index": "First published in 1990",
 "Okun's_law": "First reported in 1962",
 "Phillips_curve": "Original study published in 1958",
-"The_Market_for_Lemons": "Paper published in 1970"
+"The_Market_for_Lemons": "Paper published in 1970",
+"Roman_military_diploma": "Surviving examples, 11 December 52 to 306 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
