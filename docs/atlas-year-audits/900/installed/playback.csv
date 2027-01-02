@@ -1,0 +1,7 @@
+build,scene,mode,rep,action,year,vp,canvas,frame,gl,history,live,view,marks,requests,relief,stage_end,stage_learnt,rate,asturias,start_year,samples
+installed,,map,,100 years/s,48,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,38,"[15,40,6]",0,1,False,2,2,88.29961727720065,,-300,20
+installed,,map,,1 year/s,-299,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,23,"[15,40,6]",0,1,False,2,2,,,,0
+installed,,map,,historical,900,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,32,"[15,40,6]",0,1,False,2,2,,True,,0
+original,,map,,100 years/s,51,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,40,"[15,40,6]",0,1,False,2,2,86.08169839719893,,-300,20
+original,,map,,1 year/s,-299,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,23,"[15,40,6]",0,1,False,2,2,,,,0
+original,,map,,historical,900,"[480,360]","[480,302]","[480,302]","ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",True,31,"[15,40,6]",0,1,False,2,2,,False,,0
