@@ -48,7 +48,7 @@ window.CHANGELOG = [
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
       "One question is removed from <b>What share?</b>.",
       "Date questions are now written by hand, one for each date on a card, in place of garbled automatic ones.",
-      "14 cards, mostly in the history collections, are corrected: five that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
+      "41 cards, mostly in the history collections, are corrected: five that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
     ],
   },
   {
