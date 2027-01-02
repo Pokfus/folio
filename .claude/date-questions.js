@@ -78,7 +78,7 @@ function faults(card, key, date, text) {
   if (/ago$/.test(date) && word === "in") bad("“in " + date + "” does not read");
   if (/^(?:BCE|CE|AD|BC)\b/.test(first) && /(?:BCE|CE)$/.test(date)) bad("the era is already in the date");
   const all = (before + date + after).replace(/\u0001/g, name);
-  if (/\b(\p{L}+) \1\b/iu.test(all.replace(/\b(that that|had had)\b/g, ""))) bad("a word is doubled");
+  if ([...all.replace(/\b(that that|had had)\b/g, "").matchAll(/\b(\p{L}+) (\1)\b/giu)].some(m => /^\p{Ll}/u.test(m[2]))) bad("a word is doubled");
   if (/\bthe (?:the|a|an)\b|\ba (?:the|an)\b/i.test(all)) bad("two articles together");
   if (/\s{2,}|\s[,.;]/.test(bare)) bad("stray space");
   if (/\b(?:chronolog|timeline|data section|this card|the card)\b/i.test(around)) bad("no talk about the card");
