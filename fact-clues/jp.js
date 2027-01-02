@@ -545,5 +545,8 @@ Object.assign(window.FOLIO_FACT_CLUES = window.FOLIO_FACT_CLUES || {}, {
 "jp-987": {"Market size":"The industry that makes [anime] was worth _ in a recent year, and more than half of that income came from viewers outside Japan."},
 "jp-988": {"Birth":"The animator @ was born at _, into a family whose factory made parts for military aircraft, and he still remembers an air raid that set his town on fire.","Spirited Away":"The director @ was aged _ when he released the film that became the highest-grossing in Japanese history and won an Academy Award he would not travel to collect."},
 "jp-989": {"Market size":"In a record year for the trade, the sales of [manga] in Japan came to _, and most of that money was spent on digital editions and not on print."},
-"jp-990": {"Pritzker Prizes":"The standing of @ in the modern world can be judged from the Pritzker Prize, which had been won by _ once Yamamoto Riken had received it."}
+"jp-990": {"Pritzker Prizes":"The standing of @ in the modern world can be judged from the Pritzker Prize, which had been won by _ once Yamamoto Riken had received it."},
+"jp-993": {"Dutch exports":0,"Japan Heritage":"The group known as the _ of Japan includes Seto and Bizen, two centres recognised for their part in the history of @."},
+"jp-994": {"Foil inlay":"The practice of inlaying gold and silver foil into @ is recorded during the _ in the history of Japan.","Wajima":"A piece of @ made at Wajima may receive _, with each layer applied by hand and left to harden for about a day."},
+"jp-995": {"Court dress":"The government prescribed formal court dress based on French uniforms on the _, a change in the history of the [kimono] in Japan."}
 });

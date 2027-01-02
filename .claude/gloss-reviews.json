@@ -16223,9 +16223,9 @@
     ]
   },
   "Falernian_wine": {
-    "reviewedOn": "2026-12-29",
+    "reviewedOn": "2027-01-02",
     "digest": "45cc26794e3820857bd3",
-    "cardDigest": "71a216d69db398d0745d",
+    "cardDigest": "fa0f26cb121778251bf3",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -16244,7 +16244,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Read White and Gimadeev on the 102 BCE inscribed amphora and district, Pliny 14.8 on changing ranks and slopes, Catullus 27, and Athenaeus 1.48 on Galen’s drinking window. The attestation does not date the beginning of cultivation. Checked Petronius and Pliny’s table on rm-862 and removed the export cutoff based only on an abstract. The Met’s CC0 photograph of public domain amphora 53.70 illustrates the wine trade, with Cosa production and no attribution of contents. Kept the card locator in the Campanian district between Mount Massicus and the Volturnus and verified framing, zoom, home and relief. Suppressed Spartan Amyclae for the Italian gulf. No fixed site for the wine.",
+    "notes": "Read White and Gimadeev on the 102 BCE inscribed amphora and district, Pliny 14.8 on changing ranks and slopes, Catullus 27, and Athenaeus 1.48 on Galen’s drinking window. The attestation does not date the beginning of cultivation. Checked Petronius and Pliny’s table on rm-862 and removed the export cutoff based only on an abstract. The Met’s CC0 photograph of public domain amphora 53.70 illustrates the wine trade, with Cosa production and no attribution of contents. Kept the card locator in the Campanian district between Mount Massicus and the Volturnus and verified framing, zoom, home and relief. Suppressed Spartan Amyclae for the Italian gulf. No fixed site for the wine. Rechecked Yonge’s translation of Athenaeus 1.48, p. 43, for the practice question. Clarified the recommended age for drinking in the Galen row of rm-862. Both the explicit citation and inference now identify source 3. No change to the heading, illustration or location.",
     "issues": [],
     "history": [
       {
@@ -16270,6 +16270,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "White gives northern Campania and the 102 BCE label. Pliny’s flame test and Galen’s drinking window in Athenaeus are attributed. Compared rm-862 and rm-150. Met public domain jar illustrates transport without assigning its contents. No map for wine.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-29",
+        "digest": "45cc26794e3820857bd3",
+        "cardDigest": "71a216d69db398d0745d",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Read White and Gimadeev on the 102 BCE inscribed amphora and district, Pliny 14.8 on changing ranks and slopes, Catullus 27, and Athenaeus 1.48 on Galen’s drinking window. The attestation does not date the beginning of cultivation. Checked Petronius and Pliny’s table on rm-862 and removed the export cutoff based only on an abstract. The Met’s CC0 photograph of public domain amphora 53.70 illustrates the wine trade, with Cosa production and no attribution of contents. Kept the card locator in the Campanian district between Mount Massicus and the Volturnus and verified framing, zoom, home and relief. Suppressed Spartan Amyclae for the Italian gulf. No fixed site for the wine.",
         "issues": []
       }
     ]
