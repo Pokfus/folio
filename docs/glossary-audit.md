@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2503 · ongoing.** 20,074 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,830 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2505 · ongoing.** 20,264 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
+
+The 400 cited rows yield 198 date questions and 262 fact questions, including separate questions on ages and places. Seventy-two cards link to Wikipedia. Of the 24 illustrated cards, 23 share a picture with their glossary entry and Joan of Arc retains her earlier glossary image. After a second search, 76 cards still need a verified illustration. The 30 stale reviews and the removed Shōsōin medicines review predate this batch.
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
 

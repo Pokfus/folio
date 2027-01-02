@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-02T12:44Z",
+ "generated": "2027-01-02T15:45Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12835,
-  "redirect-broader": 1233,
-  "redirect-variant": 688,
-  "section-redirect": 364,
-  "none": 2137,
-  "disambig-resolved": 122,
+  "ok": 12894,
+  "redirect-broader": 1238,
+  "redirect-variant": 694,
+  "section-redirect": 367,
+  "none": 2162,
+  "disambig-resolved": 124,
   "disambiguation": 122,
   "list-page": 12,
   "undefined": 2,
@@ -139686,6 +139686,896 @@
    "url": "https://en.wikipedia.org/wiki/Economic_depression",
    "via": "answer",
    "status": "ok"
+  },
+  "fr-101": {
+   "answer": "Hugh Capet",
+   "title": "Hugh Capet",
+   "url": "https://en.wikipedia.org/wiki/Hugh_Capet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-102": {
+   "answer": "Capetian dynasty",
+   "title": "Capetian dynasty",
+   "url": "https://en.wikipedia.org/wiki/Capetian_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-103": {
+   "answer": "royal demesne",
+   "title": "Crown lands of France",
+   "url": "https://en.wikipedia.org/wiki/Crown_lands_of_France",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-104": {
+   "answer": "territorial principalities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of French dukedoms",
+    "Departments of the First French Empire",
+    "Kleinstaaterei",
+    "Territorial evolution of the Ottoman Empire",
+    "Principality of Seborga"
+   ]
+  },
+  "fr-105": {
+   "answer": "Capetian miracle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Capetian miracle",
+   "target": "Capetian dynasty#Capetian miracle"
+  },
+  "fr-106": {
+   "answer": "sacre at Reims",
+   "title": "Coronation of the French monarch",
+   "url": "https://en.wikipedia.org/wiki/Coronation_of_the_French_monarch",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-107": {
+   "answer": "royal touch",
+   "title": "Royal touch",
+   "url": "https://en.wikipedia.org/wiki/Royal_touch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-108": {
+   "answer": "Robert the Pious",
+   "title": "Robert II of France",
+   "url": "https://en.wikipedia.org/wiki/Robert_II_of_France",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Robert the Pious"
+  },
+  "fr-109": {
+   "answer": "Philip I",
+   "title": "Philip I of France",
+   "url": "https://en.wikipedia.org/wiki/Philip_I_of_France",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Philip I"
+  },
+  "fr-110": {
+   "answer": "Louis VI",
+   "title": "Louis VI of France",
+   "url": "https://en.wikipedia.org/wiki/Louis_VI_of_France",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Louis VI"
+  },
+  "fr-111": {
+   "answer": "Suger",
+   "title": "Suger",
+   "url": "https://en.wikipedia.org/wiki/Suger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-112": {
+   "answer": "Louis VII",
+   "title": "Louis VII of France",
+   "url": "https://en.wikipedia.org/wiki/Louis_VII_of_France",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Louis VII"
+  },
+  "fr-113": {
+   "answer": "Second Crusade",
+   "title": "Second Crusade",
+   "url": "https://en.wikipedia.org/wiki/Second_Crusade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-114": {
+   "answer": "Eleanor of Aquitaine",
+   "title": "Eleanor of Aquitaine",
+   "url": "https://en.wikipedia.org/wiki/Eleanor_of_Aquitaine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-115": {
+   "answer": "Angevin Empire",
+   "title": "Angevin Empire",
+   "url": "https://en.wikipedia.org/wiki/Angevin_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-116": {
+   "answer": "Philip Augustus",
+   "title": "Philip II of France",
+   "url": "https://en.wikipedia.org/wiki/Philip_II_of_France",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Philip Augustus"
+  },
+  "fr-117": {
+   "answer": "Battle of Bouvines",
+   "title": "Battle of Bouvines",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bouvines",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-118": {
+   "answer": "French conquest of Normandy",
+   "title": "Invasion of Normandy by Philip II of France",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Normandy_by_Philip_II_of_France",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "French conquest of Normandy"
+  },
+  "fr-119": {
+   "answer": "Albigensian Crusade",
+   "title": "Albigensian Crusade",
+   "url": "https://en.wikipedia.org/wiki/Albigensian_Crusade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-120": {
+   "answer": "Treaty of Paris of 1229",
+   "title": "Treaty of Paris (1229)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1229)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-121": {
+   "answer": "Church in medieval France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "Catholic Church in France",
+    "Gnostic Church of France",
+    "Medieval French literature",
+    "Religion in France"
+   ]
+  },
+  "fr-122": {
+   "answer": "Cluny Abbey",
+   "title": "Cluny Abbey",
+   "url": "https://en.wikipedia.org/wiki/Cluny_Abbey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-123": {
+   "answer": "Cluniac reform",
+   "title": "Cluniac Reforms",
+   "url": "https://en.wikipedia.org/wiki/Cluniac_Reforms",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Cluniac reform"
+  },
+  "fr-124": {
+   "answer": "Cistercians",
+   "title": "Cistercians",
+   "url": "https://en.wikipedia.org/wiki/Cistercians",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-125": {
+   "answer": "Bernard of Clairvaux",
+   "title": "Bernard of Clairvaux",
+   "url": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-126": {
+   "answer": "Camino de Santiago",
+   "title": "Camino de Santiago",
+   "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-127": {
+   "answer": "veneration of relics",
+   "title": "Relic",
+   "url": "https://en.wikipedia.org/wiki/Relic",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Veneration of relics"
+  },
+  "fr-128": {
+   "answer": "Romanesque architecture",
+   "title": "Romanesque architecture",
+   "url": "https://en.wikipedia.org/wiki/Romanesque_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-129": {
+   "answer": "Gothic architecture",
+   "title": "Gothic architecture",
+   "url": "https://en.wikipedia.org/wiki/Gothic_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-130": {
+   "answer": "Basilica of Saint-Denis",
+   "title": "Basilica of Saint-Denis",
+   "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-131": {
+   "answer": "Chartres Cathedral",
+   "title": "Chartres Cathedral",
+   "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-132": {
+   "answer": "Notre-Dame de Paris",
+   "title": "Notre-Dame de Paris",
+   "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-133": {
+   "answer": "master masons",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Master mason",
+   "target": "Freemasonry#degrees"
+  },
+  "fr-134": {
+   "answer": "stained glass",
+   "title": "Stained glass",
+   "url": "https://en.wikipedia.org/wiki/Stained_glass",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-135": {
+   "answer": "University of Paris",
+   "title": "University of Paris",
+   "url": "https://en.wikipedia.org/wiki/University_of_Paris",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-136": {
+   "answer": "Scholasticism",
+   "title": "Scholasticism",
+   "url": "https://en.wikipedia.org/wiki/Scholasticism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-137": {
+   "answer": "Peter Abelard",
+   "title": "Peter Abelard",
+   "url": "https://en.wikipedia.org/wiki/Peter_Abelard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-138": {
+   "answer": "mendicant orders",
+   "title": "Mendicant orders",
+   "url": "https://en.wikipedia.org/wiki/Mendicant_orders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-139": {
+   "answer": "medieval Inquisition",
+   "title": "Medieval Inquisition",
+   "url": "https://en.wikipedia.org/wiki/Medieval_Inquisition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-140": {
+   "answer": "Gallicanism",
+   "title": "Gallicanism",
+   "url": "https://en.wikipedia.org/wiki/Gallicanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-141": {
+   "answer": "three orders",
+   "title": "Estates of the realm",
+   "url": "https://en.wikipedia.org/wiki/Estates_of_the_realm",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-142": {
+   "answer": "seigneurie",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-143": {
+   "answer": "medieval French peasantry",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "Economic history of France",
+    "France",
+    "France in the early modern period",
+    "French peasants"
+   ]
+  },
+  "fr-144": {
+   "answer": "serfdom",
+   "title": "Serfdom",
+   "url": "https://en.wikipedia.org/wiki/Serfdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-145": {
+   "answer": "medieval land clearance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Medieval demography",
+    "Common land in Switzerland",
+    "High Middle Ages",
+    "England in the Late Middle Ages",
+    "England in the Middle Ages"
+   ]
+  },
+  "fr-146": {
+   "answer": "medieval village",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "Cosmeston Medieval Village",
+    "Les Plus Beaux Villages de France",
+    "Middle Ages",
+    "Medieval demography"
+   ]
+  },
+  "fr-147": {
+   "answer": "medieval urban growth",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "Medieval demography",
+    "Medieval commune",
+    "Middle Ages",
+    "Economic history of France"
+   ]
+  },
+  "fr-148": {
+   "answer": "medieval commune",
+   "title": "Medieval commune",
+   "url": "https://en.wikipedia.org/wiki/Medieval_commune",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-149": {
+   "answer": "Champagne fairs",
+   "title": "Champagne fairs",
+   "url": "https://en.wikipedia.org/wiki/Champagne_fairs",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-150": {
+   "answer": "monetisation of medieval France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of Palestine",
+    "History of military logistics",
+    "Ashdon Hoard",
+    "Economic history of India",
+    "RuneScape"
+   ]
+  },
+  "fr-151": {
+   "answer": "guild",
+   "title": "Guild",
+   "url": "https://en.wikipedia.org/wiki/Guild",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-152": {
+   "answer": "chivalry",
+   "title": "Chivalry",
+   "url": "https://en.wikipedia.org/wiki/Chivalry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-153": {
+   "answer": "medieval tournament",
+   "title": "Tournament (medieval)",
+   "url": "https://en.wikipedia.org/wiki/Tournament_(medieval)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Medieval tournament"
+  },
+  "fr-154": {
+   "answer": "courtly love",
+   "title": "Courtly love",
+   "url": "https://en.wikipedia.org/wiki/Courtly_love",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-155": {
+   "answer": "troubadours",
+   "title": "Troubadour",
+   "url": "https://en.wikipedia.org/wiki/Troubadour",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Troubadours"
+  },
+  "fr-156": {
+   "answer": "langue d’oïl and langue d’oc",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Langues d'oïl",
+    "French language",
+    "Occitan language",
+    "Languages of France",
+    "History of French"
+   ]
+  },
+  "fr-157": {
+   "answer": "Old French literature",
+   "title": "Medieval French literature",
+   "url": "https://en.wikipedia.org/wiki/Medieval_French_literature",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-158": {
+   "answer": "Song of Roland",
+   "title": "Song of Roland",
+   "url": "https://en.wikipedia.org/wiki/Song_of_Roland",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "The Song of Roland"
+  },
+  "fr-159": {
+   "answer": "Jewish communities of medieval France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of the Jews in France",
+    "Judeo-French",
+    "France in the Middle Ages",
+    "History of European Jews in the Middle Ages",
+    "History of the Jews in Alsace"
+   ]
+  },
+  "fr-160": {
+   "answer": "medieval expulsions of Jews from France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of the Jews in France",
+    "Expulsion of Jews from Spain",
+    "Expulsions and exoduses of Jews",
+    "Edict of Expulsion",
+    "Judeo-French"
+   ]
+  },
+  "fr-161": {
+   "answer": "Louis IX",
+   "title": "Louis IX of France",
+   "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Louis IX"
+  },
+  "fr-162": {
+   "answer": "justice of Saint Louis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Louis IX of France",
+    "Order of Saint Louis",
+    "French Crown Jewels",
+    "Louis XIV",
+    "Louis VIII of France"
+   ]
+  },
+  "fr-163": {
+   "answer": "crusades of Louis IX",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Louis IX of France",
+    "Seventh Crusade",
+    "Eighth Crusade",
+    "Louis VIII of France",
+    "List of Crusades"
+   ]
+  },
+  "fr-164": {
+   "answer": "Capetian royal administration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "France",
+    "House of Bourbon",
+    "First Hundred Years' War",
+    "Philip IV of France"
+   ]
+  },
+  "fr-165": {
+   "answer": "bailli and sénéchal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Augustin-Joseph de Mailly",
+    "Gardes du Corps du Roi (France)",
+    "Bailiwick",
+    "Lieutenant-General (France)",
+    "Seneschal"
+   ]
+  },
+  "fr-166": {
+   "answer": "Parlement of Paris",
+   "title": "Parlement of Paris",
+   "url": "https://en.wikipedia.org/wiki/Parlement_of_Paris",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-167": {
+   "answer": "Capetian royal finance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "France in the Middle Ages",
+    "France",
+    "Philip III of France",
+    "English claims to the French throne",
+    "Paris"
+   ]
+  },
+  "fr-168": {
+   "answer": "Philip IV of France",
+   "title": "Philip IV of France",
+   "url": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-169": {
+   "answer": "conflict between Philip IV and Boniface VIII",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pope Boniface VIII",
+    "Philip IV of France",
+    "Avignon Papacy",
+    "House of Capet",
+    "Crusades after the fall of Acre, 1291–1399"
+   ]
+  },
+  "fr-170": {
+   "answer": "Avignon papacy",
+   "title": "Avignon Papacy",
+   "url": "https://en.wikipedia.org/wiki/Avignon_Papacy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-171": {
+   "answer": "suppression of the Knights Templar",
+   "title": "Trials of the Knights Templar",
+   "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-172": {
+   "answer": "Estates General",
+   "title": "Estates General (France)",
+   "url": "https://en.wikipedia.org/wiki/Estates_General_(France)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-173": {
+   "answer": "apanage",
+   "title": "Appanage",
+   "url": "https://en.wikipedia.org/wiki/Appanage",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Apanage"
+  },
+  "fr-174": {
+   "answer": "medieval French royal coinage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economic history of France",
+    "Medieval European Coinage",
+    "Philip IV of France",
+    "French franc",
+    "French livre"
+   ]
+  },
+  "fr-175": {
+   "answer": "Valois succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "House of Valois",
+    "Charles IV of France",
+    "Philip VI of France",
+    "Succession to the French throne",
+    "English claims to the French throne"
+   ]
+  },
+  "fr-176": {
+   "answer": "House of Valois",
+   "title": "House of Valois",
+   "url": "https://en.wikipedia.org/wiki/House_of_Valois",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-177": {
+   "answer": "Salic law of succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Salic law",
+    "Order of succession",
+    "Law of succession",
+    "John I of France",
+    "Primogeniture"
+   ]
+  },
+  "fr-178": {
+   "answer": "medieval kingdom of France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kingdom of France",
+    "France in the Middle Ages",
+    "France in the early modern period",
+    "Fundamental laws of the Kingdom of France",
+    "List of French monarchs"
+   ]
+  },
+  "fr-179": {
+   "answer": "king’s two bodies",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-180": {
+   "answer": "Capetian state",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Capetian dynasty",
+    "Flag of France",
+    "France in the Middle Ages",
+    "France",
+    "Capetian House of Anjou"
+   ]
+  },
+  "fr-181": {
+   "answer": "Hundred Years' War",
+   "title": "Hundred Years' War",
+   "url": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-182": {
+   "answer": "Edward III’s claim to the French throne",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "English claims to the French throne",
+    "Edward III",
+    "Succession to the French throne",
+    "Succession to the British throne",
+    "Edward IV"
+   ]
+  },
+  "fr-183": {
+   "answer": "Gascony",
+   "title": "Gascony",
+   "url": "https://en.wikipedia.org/wiki/Gascony",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-184": {
+   "answer": "Battle of Crécy",
+   "title": "Battle of Crécy",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-185": {
+   "answer": "Black Death in France",
+   "title": "Black Death in France",
+   "url": "https://en.wikipedia.org/wiki/Black_Death_in_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-186": {
+   "answer": "Battle of Poitiers",
+   "title": "Battle of Poitiers",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-187": {
+   "answer": "Jacquerie",
+   "title": "Jacquerie",
+   "url": "https://en.wikipedia.org/wiki/Jacquerie",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-188": {
+   "answer": "Étienne Marcel",
+   "title": "Étienne Marcel",
+   "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Marcel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-189": {
+   "answer": "Treaty of Brétigny",
+   "title": "Treaty of Brétigny",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Br%C3%A9tigny",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-190": {
+   "answer": "Charles V of France",
+   "title": "Charles V of France",
+   "url": "https://en.wikipedia.org/wiki/Charles_V_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-191": {
+   "answer": "Bertrand du Guesclin",
+   "title": "Bertrand du Guesclin",
+   "url": "https://en.wikipedia.org/wiki/Bertrand_du_Guesclin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-192": {
+   "answer": "Charles VI of France",
+   "title": "Charles VI of France",
+   "url": "https://en.wikipedia.org/wiki/Charles_VI_of_France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-193": {
+   "answer": "Armagnacs and Burgundians",
+   "title": "Armagnac–Burgundian Civil War",
+   "url": "https://en.wikipedia.org/wiki/Armagnac%E2%80%93Burgundian_Civil_War",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-194": {
+   "answer": "Battle of Agincourt",
+   "title": "Battle of Agincourt",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-195": {
+   "answer": "Treaty of Troyes",
+   "title": "Treaty of Troyes",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Troyes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-196": {
+   "answer": "Burgundian state",
+   "title": "Burgundian State",
+   "url": "https://en.wikipedia.org/wiki/Burgundian_State",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-197": {
+   "answer": "kingdom of Bourges",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Kingdom of Bourges",
+   "target": "Charles VII of France#King of Bourges"
+  },
+  "fr-198": {
+   "answer": "Joan of Arc",
+   "title": "Joan of Arc",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-199": {
+   "answer": "Siege of Orléans",
+   "title": "Siege of Orléans (1428–1429)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-200": {
+   "answer": "coronation of Charles VII",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joan of Arc at the Coronation of Charles VII",
+    "Charles VII of France",
+    "Charles VI of France",
+    "The Coronation of Edward VII",
+    "Coronation of Louis XVI"
+   ]
   }
  }
 }
