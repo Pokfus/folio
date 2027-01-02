@@ -3113,6 +3113,7 @@
     "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-149": ["Equator"], // Saturn’s equator.
+    "astro-152": ["Prometheus", "Pandora"], // The two moons beside Saturn’s F ring.
     "astro-163": ["Burakumin"], // Eta here names a ring of Uranus.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-131": ["Vikings"], // The two Viking landers.

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2544 · ongoing.** 20,265 terms, 720 complete, 331 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2545 · ongoing.** 20,265 terms, 723 complete, 328 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
@@ -209,7 +209,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Shendyt, Shepherd moon and Shu brocade. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Shuriken, Shōsōin medicines and Sibylline Books. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1843,3 +1843,11 @@ The glossary page test caught two lost links in the first Saturn revision. Resto
 The 20,171 terms in 527 batches include 720 complete, 331 in research, 194 blocked and 18,926 screened only. Objects have 606 complete, 211 in research and 247 screened only. The 458 outstanding reassessments include 127 blocked. In object-014, 30 are complete, 9 in research and 2 screened only. Resume object-014 at Shendyt, Shepherd moon and Shu brocade.
 
 **2 January 2027 · 1.2544 · Integration of #1360.** Checked the French cards and changed glossary records against 43e32be0d and the branch against 94abc6450. The 100 cards bring the total to 17,641, with 14,969 Wikipedia links. The title lookup missed the dedicated Yeonga Buddha article on a repeat search. Kept the existing destination for ko-202 and checked rm-390 and eg-941. No review or batch assignment changed. The 20,265 entries occupy 532 batches. The 1,245 reviews still include 458 outstanding reassessments. The reader leaves 1,644 rows uncited and the older inference check leaves 2,757. Resume at Shendyt.
+
+**2 January 2027 · 1.2545 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Shendyt, Shepherd moon and Shu brocade.** The shendyt is visible on the 4th Dynasty Khafre in Cairo (CG 15). The photograph shows General Tjahapimu, 360–343 BCE. The Voyager 2 image of the shepherd moons dates to 21 January 1986. The satellite class has no common origin date. The new card question uses the Uranian pair because the degree to which Prometheus and Pandora confine Saturn’s F ring is disputed.
+
+The Chengdu area was a centre for patterned silk by the 2nd century BCE. The loom models suggest a technique but lack surviving finished cloth. Keep the 157–88 BCE tomb range from the excavation study distinct from the period of production and avoid assigning all distant finds to Chengdu. The Astana dragon image’s path through a modern illustration is unclear. Omit it until a verifiable view is available. The broader Sichuan Textiles destination remains unchanged.
+
+Checked 13 open glossary references, the paired cards, all four dated and factual rows through both citation paths, Chengdu framing, keyboard navigation, images, links and scrolling on desktop and phone.
+
+The 20,265 terms in 532 batches include 723 complete, 328 in research, 194 blocked and 19,020 screened only. Objects have 609 complete, 208 in research and 249 screened only. The 455 outstanding reassessments include 127 blocked. In object-014, 33 are complete, 6 in research and 2 screened only. Resume object-014 at Shuriken, Shōsōin medicines and Sibylline Books.

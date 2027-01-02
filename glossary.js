@@ -30168,7 +30168,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Burgundian_State": "Valois dukes, 1363 – 1477",
 "Kingdom_of_Bourges": "Rival courts from 1422",
 "Siege_of_Orléans": "12 October 1428 – 8 May 1429",
-"Coronation_of_Charles_VII": "17 July 1429"
+"Coronation_of_Charles_VII": "17 July 1429",
+"Shendyt": "By the 4th Dynasty, c. 2500 BCE",
+"Shu_brocade": "By the 2nd century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
