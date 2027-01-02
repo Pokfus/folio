@@ -5,7 +5,7 @@
 
    One game on a phone. Its rounds are swapped for place rounds of our own before each is shown, and each is played with a real tap and the Guess button. The tap of the report is the first.
    Then seven water cards, whose windows must be filled in gold.
-   Re-run after touching `paintWaterArea` / `rimPath` / `fit`, `OWN_WATER` / `SEA_PARTS`, `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` / `landmasses` in build-area-outlines.js, or gw-915's locator. */
+   Re-run after touching `paintWaterArea` / `rimPath` / `fit`, `OWN_WATER` / `SEA_PARTS`, `fi2LandRings`, `fi2WaterRings` or `commit` in atlas/atlas-windows.js, `ECO` / `askRow` / `landmasses` / `OWN_LAND` in build-area-outlines.js, or gw-915's locator. */
 "use strict";
 const path = require("path");
 const { chromium } = require("playwright");
@@ -23,8 +23,11 @@ const ROUNDS = [
   ["gw-304", [49.3, -13.5], true, "Tap inside it", "the north of Madagascar"],
   ["gw-309", [-4.3, 57.3], true, "Tap inside it", "the Scottish Highlands (2027-01-02: the outline was England alone)"],
   ["gw-303", [116.5, 5.5], true, "Tap inside it", "Sabah, the Malaysian north of Borneo (the outline was Kalimantan alone)"],
+  ["gru-908", [50, 55], true, "Tap inside it", "the middle Volga, on the East European Plain (2027-01-02: a dot)"],
   ["gw-807", [35.5, 31.5], true, "Tap within 150 km", "the Dead Sea, smaller than the circle: the point rule"],
 ];
+const goldShare = (page) => page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 190 && d[i] - d[i + 2] > 90 && d[i + 1] > 130) n++; return n / (d.length / 4); });
+const LAND = [["gru-908", 0.2], ["gin-907", 0.05], ["gjp-915", 0.08], ["gjp-937", 0.01], ["gjp-938", 0.01], ["gw-329", 0.08], ["gw-330", 0.08]];   // a small plain opens at the closest zoom a locator allows; a dot has no gold at all
 (async () => {
   const srv = await WE.serve(path.resolve(__dirname, ".."), 5647), browser = await WE.launch(chromium, LAUNCH), errors = [];
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2, reducedMotion: "reduce" });
@@ -46,14 +49,24 @@ const ROUNDS = [
     await settle(); if (SHOTS) { await page.waitForTimeout(1000); await page.screenshot({ path: path.join(SHOTS, "findit-" + i + ".png") }); }
     if (i + 1 < ROUNDS.length) { await swap(i + 1); await page.click("#mgNext"); await page.waitForTimeout(400); await settle(); }
   }
+  /* A PLAIN OR AN ISLAND WITH NO REGISTRY ROW IS SHADED TOO, and its window opens on it (2027-01-02, OWN_LAND / build-plains.js) */
+  const p2 = await ctx.newPage(); p2.on("pageerror", (e) => errors.push(String(e)));
+  const land = (async () => {
+  for (const [id, least] of LAND) {
+    await p2.goto(srv.base + "?x=" + id + "#card/" + id); await p2.waitForFunction(() => { const h = document.querySelector(".map-card"); return h && h._folioMap && !h.classList.contains("mc-loading"); }, null, { timeout: 60000 });
+    await p2.locator(".map-card").first().scrollIntoViewIfNeeded();
+    let g = 0; for (let k = 0; k < 40 && g < least; k++) { await p2.waitForTimeout(300); g = await goldShare(p2); }
+    check(CARDS.get(id).locator.name + ": shaded in gold on its card", g >= least, (g * 100).toFixed(1) + " % of the window");
+  }
+  })();
   /* A WATER CARD'S WINDOW IS GOLD, LIKE A STATE (2027-01-01): the lake, the bay, the strait, the whole ocean are filled, where each was a dot or the water's blue; its own zoom (which framed a dot) gives way to its outline */
   for (const [id, least] of [["gw-836", 0.05], ["gw-803", 0.1], ["gw-821", 0.05], ["gjp-804", 0.08], ["gjp-819", 0.001], ["gw-817", 0.1], ["ww2-541", 0.2]]) {
     await page.goto(srv.base + "?x=" + id + "#card/" + id); await page.waitForFunction(() => { const h = document.querySelector(".map-card"); return h && h._folioMap && !h.classList.contains("mc-loading"); }, null, { timeout: 60000 });
     await page.locator(".map-card").first().scrollIntoViewIfNeeded();
-    const gold = () => page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 190 && d[i] - d[i + 2] > 90 && d[i + 1] > 130) n++; return n / (d.length / 4); });
-    let g = 0; for (let k = 0; k < 40 && g < least; k++) { await page.waitForTimeout(300); g = await gold(); }
+    let g = 0; for (let k = 0; k < 40 && g < least; k++) { await page.waitForTimeout(300); g = await goldShare(page); }
     check(CARDS.get(id).locator.name + ": filled in gold on its card", g >= least, (g * 100).toFixed(1) + " % of the window");
   }
+  await land;
   check("no page errors", !errors.length, errors.slice(0, 2).join(" | "));
   await browser.close(); srv.close(); console.log("\n" + pass + " ok, " + fail + " failed"); process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
