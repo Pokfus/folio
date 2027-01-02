@@ -29973,7 +29973,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Okun's_law": "First reported in 1962",
 "Phillips_curve": "Original study published in 1958",
 "The_Market_for_Lemons": "Paper published in 1970",
-"Roman_military_diploma": "Surviving examples, 11 December 52 to 306 CE"
+"Roman_military_diploma": "Surviving examples, 11 December 52 to 306 CE",
+"Russian_cruiser_Aurora": "Launched 24 May 1900",
+"SS_Exodus": "Entered service in 1928"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35701,7 +35703,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vergangenheitsbewältigung": ["coming to terms with the past"],
 "Inner_German_border": ["inner German border"],
 "Sétif_and_Guelma_massacre": ["Sétif massacre"],
-"SS_Exodus": ["Exodus 1947"],
+"SS_Exodus": ["Exodus 1947","President Warfield","SS President Warfield"],
 "G.I._Bill": ["GI Bill","G.I. Bill","Servicemen's Readjustment Act of 1944"],
 "The_World_at_War": ["World at War"],
 "Memory_law": ["memory laws"],
@@ -57585,7 +57587,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Russian_Orthodox_Church": ["institution","religion","christianity","russia"],
 "Byzantine_commonwealth": ["concept","history","religion","byzantium"],
 "Divine_Liturgy": ["practice","religion","christianity","liturgy"],
-"Russian_icons": ["object","art","religion","russia"],
+"Russian_icons": ["object","art","religion","russia","painting"],
 "Merchant_guild_(Russian_Empire)": ["institution","history","society","economics","russia"],
 "Meshchane": ["institution","history","society","russia"],
 "Raznochintsy": ["people","history","society","russia"],

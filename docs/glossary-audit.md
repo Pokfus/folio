@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2536 · ongoing.** 20,171 terms, 699 complete, 352 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2537 · ongoing.** 20,171 terms, 702 complete, 349 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Russian cruiser Aurora, Russian icons and SS Exodus. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Salaminia, Sanshin and Sarcophagus of the Spouses. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1767,3 +1767,11 @@ Eck dates the earliest known fleet diploma to 11 December 52 CE. Distinguish the
 Checked nine open glossary references, the three illustrations, links, citations, map controls, scrolling and keyboard navigation on desktop and phone. All ten rows have explicit and inferred support. Ten date questions cover the rows. The isolated word ‘Late’ belongs with the date.
 
 The 20,171 terms in 527 batches include 699 complete, 352 in research, 194 blocked and 18,926 screened only. Objects have 585 complete, 232 in research and 247 screened only. The 479 outstanding reassessments include 127 blocked. In object-014, 9 are complete, 30 in research and 2 screened only. Resume object-014 at Russian cruiser Aurora, Russian icons and SS Exodus.
+
+**2 January 2027 · 1.2537 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Aurora, Russian icons and Exodus.** The launch of Aurora on 24 May 1900 and its blank shot on 7 November 1917 use the Gregorian equivalents. The cruiser took its berth on 17 November 1948. The Central Naval Museum distinguishes the onboard museum in 1950 from its branch established on 5 July 1956, resolving the earlier 1948 and 1957 conflict. Leave Russian icons as a living tradition. The Vladimir image’s Byzantine origin, arrival tradition, transfer in 1155 and Moscow reception on 26 August 1395 are distinct events.
+
+The President Warfield entered service in 1928. The Exodus voyage left Sète on 11 July 1947. British forces boarded on 18 July. The September photograph documents one stage of forced disembarkation. The ship burned on 26 August 1952. Replaced the photograph with incomplete US rights information on both surfaces. The public domain Coast Guard photograph predates the change of name. Removed the obsolete two-row prompt from the earlier question bank.
+
+Checked 15 open glossary references, both screen sizes, images, links, keyboard controls, Petrograd framing, all twelve date questions and both citation paths. PR run 53301491676 recorded 1,648 uncited reader rows after the merge. At db8ede0df the count fell to 1,647 and inference alone left 2,742. All 27,729 active date questions there passed the full study and mobile suite, with five hidden.
+
+The 20,171 terms in 527 batches include 702 complete, 349 in research, 194 blocked and 18,926 screened only. Objects have 588 complete, 229 in research and 247 screened only. The 476 outstanding reassessments include 127 blocked. In object-014, 12 are complete, 27 in research and 2 screened only. Resume object-014 at Salaminia, Sanshin and Sarcophagus of the Spouses.

@@ -913,7 +913,6 @@
     "ww2-984": ["East Germany tightened controls along the @ {on:Sealed} and reopened crossings {on:Opened} in the same announcement that led to the opening of the Berlin Wall."],
     "ww2-985": ["George Kennan sent the Long Telegram {on:Long Telegram} and published his article under the name X {in:X article} before American officials proposed a more militarised policy of @ {on:NSC-68} in NSC-68."],
     "ww2-986": ["The @ began {on:Began} after demonstrations in French Algeria, and settler militias in Guelma continued killing Algerians {in:Ended} as colonial authorities suppressed the unrest."],
-    "ww2-987": ["British forces intercepted the @ {on:Intercepted} off the coast of Palestine and forced its Jewish passengers ashore in Germany {in:Forced ashore} after they refused to disembark in France."],
     "ww2-988": ["States adopted the @ {on:Signed} to protect civilians in wartime, and the treaty entered into force {on:In force} after the first governments ratified it."],
     "ww2-989": ["The United Nations General Assembly adopted the @ {on:Adopted} and the treaty came into force {on:In force} after the required number of countries had ratified it."],
     "ww2-990": ["Representatives of 23 countries signed the @ {on:Signed} and the World Trade Organization began work {on:Superseded} under a new framework for international trade."],

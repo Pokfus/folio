@@ -3519,7 +3519,9 @@
     "ko-151": ["Buyeo"], // Modern Buyeo, the site of Sabi, distinct from the northern kingdom.
     "ko-213": ["Mold"], // A tool for shaping clay.
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
-    "SS_Exodus": ["State_of_Palestine"],
+    "ru-840": ["Root", "Leaf", "Council"], // Figurative roots, gold leaf and a church council.
+    "SS_Exodus": ["State_of_Palestine", "Great_Britain"],
+    "ww2-987": ["State_of_Palestine", "Great_Britain", "Water"], // Mandate Palestine, the administering power and territorial waters.
     "Servant_statue": ["Somatosensory_system"],
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
