@@ -35,21 +35,23 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2500", released: "2027-01-02T04:51Z" };
+window.FOLIO_VERSION = { v: "1.2504", released: "2027-01-02T12:45Z" };
 
 window.CHANGELOG = [
   {
     d: "2027-01-02",
     t: "Biology and Astronomy reach 1,000 cards each",
     items: [
-      "<b>Biology</b> and <b>Astronomy</b> gain 200 cards each, <b>Philosophy</b> and <b>Economics</b> 100 each, with 2,438 follow-up questions, 530 new glossary entries and 41 revised definitions.",
+      "<b>Biology</b>, <b>Astronomy</b> and <b>Philosophy</b> gain 200 cards each, <b>Palaeontology</b> and <b>Economics</b> 100 each, with 3,239 follow-ups, 668 new glossary entries and 73 revisions.",
       "Follow-up questions about a card’s details are now written by hand, each a full sentence with clues, in place of automatic ones.",
       "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
       "One question is removed from <b>What share?</b>.",
       "Date questions are now written by hand, one for each date on a card, in place of garbled automatic ones.",
       "47 cards, mostly in the history collections, are corrected: some that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
-      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks."
+      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks.",
+      "Islands shared by several countries, such as <b>Great Britain</b>, Ireland and Borneo, are now highlighted whole on card maps and in Find it.",
+      "28 more plains, plateaus, islands, seas and lakes, such as the <b>East European Plain</b>, are now highlighted areas on their maps instead of dots."
     ],
   },
   {
