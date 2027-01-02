@@ -1,0 +1,416 @@
+{
+ "d-day-Asturias-map-878": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 878,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Asturias-map-879": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 879,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Asturias-map-909": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 909,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Asturias-full-878": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 878,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Asturias-full-879": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 879,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Asturias-full-909": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 909,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-map-878": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 878,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-map-879": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 879,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-map-909": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 909,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-map-910": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 910,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-full-878": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 878,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-full-879": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 879,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-full-909": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 909,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Asturias-full-910": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 910,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Burgundy-map-910": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 910,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Burgundy-map-911": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 911,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Burgundy-full-910": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 910,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Burgundy-full-911": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 911,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Burgundy-map-910": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 910,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Burgundy-map-911": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 911,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Burgundy-full-910": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 910,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Burgundy-full-911": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 911,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Duero-map-878": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 878,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-map-879": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 879,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-map-909": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 909,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-map-910": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 910,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-full-878": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 878,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-full-879": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 879,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-full-909": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 909,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "d-day-Duero-full-910": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 0.68,
+  "year": 910,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Duero-map-878": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 878,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-map-879": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 879,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-map-909": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 909,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-map-910": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 910,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-full-878": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 878,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-full-879": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 879,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-full-909": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 909,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "p-day-Duero-full-910": {
+  "x": -6.5,
+  "y": 41.25,
+  "k": 1.292,
+  "year": 910,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-wh523-hub-899": {
+  "card": "wh-523",
+  "year": 899,
+  "phone": false,
+  "dark": false
+ },
+ "d-day-wh523-hub-900": {
+  "card": "wh-523",
+  "year": 900,
+  "phone": false,
+  "dark": false
+ },
+ "d-day-wh523-hub-901": {
+  "card": "wh-523",
+  "year": 901,
+  "phone": false,
+  "dark": false
+ },
+ "d-day-wh523-hub-999": {
+  "card": "wh-523",
+  "year": 999,
+  "phone": false,
+  "dark": false
+ },
+ "d-day-wh523-hub-1000": {
+  "card": "wh-523",
+  "year": 1000,
+  "phone": false,
+  "dark": false
+ },
+ "d-day-wh523-hub-1001": {
+  "card": "wh-523",
+  "year": 1001,
+  "phone": false,
+  "dark": false
+ },
+ "p-day-wh523-hub-899": {
+  "card": "wh-523",
+  "year": 899,
+  "phone": true,
+  "dark": false
+ },
+ "p-day-wh523-hub-900": {
+  "card": "wh-523",
+  "year": 900,
+  "phone": true,
+  "dark": false
+ },
+ "p-day-wh523-hub-901": {
+  "card": "wh-523",
+  "year": 901,
+  "phone": true,
+  "dark": false
+ },
+ "p-day-wh523-hub-999": {
+  "card": "wh-523",
+  "year": 999,
+  "phone": true,
+  "dark": false
+ },
+ "p-day-wh523-hub-1000": {
+  "card": "wh-523",
+  "year": 1000,
+  "phone": true,
+  "dark": false
+ },
+ "p-day-wh523-hub-1001": {
+  "card": "wh-523",
+  "year": 1001,
+  "phone": true,
+  "dark": false
+ }
+}

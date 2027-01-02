@@ -1,0 +1,10 @@
+step,id,failure,source,recovered
+capture,d-night-Korea-map-899,TimeoutError: page.waitForFunction: Timeout 18000ms exceeded.,fail/d-night-Korea-map-899-1798679095059.json,True
+capture,d-day-Balkans-map-903,TimeoutError: page.waitForFunction: Timeout 18000ms exceeded.,fail/d-day-Balkans-map-903-1798678301353.json,True
+capture,d-day-Norway-map-899,TimeoutError: page.waitForFunction: Timeout 18000ms exceeded.,fail/d-day-Norway-map-899-1798675802588.json,True
+capture,d-day-Greenland-map-899,TimeoutError: page.waitForFunction: Timeout 18000ms exceeded.,fail/d-day-Greenland-map-899-1798677958405.json,True
+start,browser1,Chromium launch denied in ordinary sandbox,logs/browser1,True
+start,phone,history response timeout before phone batch,logs/phone,True
+start,hub,cold probe returned null before spec was available,logs/hub,True
+cold,hub-first-false.json,"hub not ready, 0 states",out/hub-first-false.json,True
+cold,hub-first-true.json,"hub not ready, 0 states",out/hub-first-true.json,True

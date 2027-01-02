@@ -1,0 +1,313 @@
+build,line,section,status,assertion,detail
+original,4,rules,ok,"the old rule on CI's frames FAILS: 7 frames over 100 ms of 1172 = 0.60 % (limit 0.50 %), worst 150.1 ms",
+original,5,rules,ok,"the new rule on the same frames PASSES: during the drag 0 of 1150 over 100 ms (0.00 %), worst 50.0 ms; release: first frame ≤ 150.1 ms, worst 150.1 ms (limit 300)",
+original,6,rules,ok,"a synthetic 150 ms stall in ONE drag frame is counted (1 over 100 ms, 0.09 %) and is within the 0.5 % allowance, as before the split",
+original,7,rules,ok,six 150 ms stalls DURING the drag FAIL the new rule (6 of 1150 = 0.52 %),
+original,8,rules,ok,"one 210 ms stall DURING the drag FAILS the new rule (over the 200 ms cap, worst 210.1 ms)",
+original,9,rules,ok,a release whose first full frame takes 310 ms FAILS the release rule (limit 300 ms),
+original,10,rules,ok,a later release frame over 300 ms FAILS the release rule,
+original,11,rules,ok,no release recorded FAILS (the mark must be there),
+original,107,gate,ok,"drag: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (200 ms, deleted in Phase 5)",v2 33.3 ms vs v1 200.0 ms (17 %); per-repeat p95 median v2 33.4
+original,108,gate,ok,"wheel: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (333.2 ms, deleted in Phase 5)",v2 16.7 ms vs v1 333.2 ms (5 %); per-repeat p95 median v2 16.8
+original,109,gate,ok,"pinch: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (350 ms, deleted in Phase 5)",v2 33.4 ms vs v1 350.0 ms (10 %); per-repeat p95 median v2 50.1
+original,110,gate,ok,"drag: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)","4 over 100 (0.34 %), worst 150.0 ms over 1178 frames (per repeat 50.1 / 99.9 / 150.0)"
+original,111,gate,ok,drag: the first full frame after release ≤ 300 ms and no release frame over 300 ms (relief off),"first frames 16.6 / 16.7 / 16.7 ms, worst release frame 133.4 ms (133.4 / 133.4 / 116.7); the release frames over 100 ms, counted in the old pooled rule: 5 of 1208 frames"
+original,112,gate,ok,"pinch: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)","0 over 100 (0.00 %), worst 83.4 ms over 400 frames (per repeat 83.3 / 83.4 / 83.4)"
+original,113,gate,ok,pinch: v2 first full-screen frame after release ≤ 300 ms (relief off),"183.4 ms (183.4 / 83.3 / 133.3 / 133.3 / 99.9 / 116.7) — that frame: LOD 1, 132904 triangles + 40494 segments, 14579 lake triangles, 240 draw calls"
+original,114,gate,ok,"globe: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,115,gate,ok,globe: triangles ≤ 107000,85358
+original,116,gate,ok,globe: segments ≤ 25000,19917
+original,117,gate,ok,globe: river segments ≤ 3400,2670
+original,118,gate,ok,globe: lake-shore segments ≤ 3800,2968
+original,119,gate,ok,globe: lake-fill triangles ≤ 3300,2703
+original,120,gate,ok,"Europe: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,121,gate,ok,Europe: triangles ≤ 334000,266506
+original,122,gate,ok,Europe: segments ≤ 127000,101049
+original,123,gate,ok,Europe: river segments ≤ 27700,22172
+original,124,gate,ok,Europe: lake-shore segments ≤ 69900,58067
+original,125,gate,ok,Europe: lake-fill triangles ≤ 63600,58956
+original,126,gate,ok,"Aegean: tiles, water and relief settled","1 drawn, 0 pending, water 2/1"
+original,127,gate,ok,Aegean: triangles ≤ 65000,51482
+original,128,gate,ok,Aegean: segments ≤ 29000,22750
+original,129,gate,ok,Aegean: river segments ≤ 5500,4390
+original,130,gate,ok,Aegean: lake-shore segments ≤ 3000,1851
+original,131,gate,ok,Aegean: lake-fill triangles ≤ 2700,1758
+original,132,gate,ok,"Aegean at the cap: tiles, water and relief settled","1 drawn, 0 pending, water 1/1"
+original,133,gate,ok,Aegean at the cap: triangles ≤ 51000,40760
+original,134,gate,ok,Aegean at the cap: segments ≤ 23000,18297
+original,135,gate,ok,Aegean at the cap: river segments ≤ 4100,3268
+original,136,gate,ok,Aegean at the cap: lake-shore segments ≤ 2200,296
+original,137,gate,ok,Aegean at the cap: lake-fill triangles ≤ 2000,273
+original,138,gate,ok,"Mediterranean, 1 CE: tiles, water and relief settled","0 drawn, 0 pending, water -3/0"
+original,139,gate,ok,"Mediterranean, 1 CE: triangles ≤ 90000",47714
+original,140,gate,ok,"Mediterranean, 1 CE: segments ≤ 60000",24046
+original,141,gate,ok,"Mediterranean, 1 CE: river segments ≤ 13000",4957
+original,142,gate,ok,"Mediterranean, 1 CE: lake-shore segments ≤ 30000",10292
+original,143,gate,ok,"Mediterranean, 1 CE: lake-fill triangles ≤ 27000",9943
+original,144,gate,ok,"Mediterranean, 1 CE: historical fill triangles ≤ 13000","10811 in 36 faces; level 1, history settled true, 1262 meshes resident, 2 wanted, 2 pending, 16 faces on screen"
+original,145,gate,ok,"Mediterranean, 1 CE: historical border segments ≤ 1600",1249
+original,146,gate,ok,"Europe, 1500: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,147,gate,ok,"Europe, 1500: triangles ≤ 167000",133253
+original,148,gate,ok,"Europe, 1500: segments ≤ 127000",96933
+original,149,gate,ok,"Europe, 1500: river segments ≤ 27700",22172
+original,150,gate,ok,"Europe, 1500: lake-shore segments ≤ 69900",59662
+original,151,gate,ok,"Europe, 1500: lake-fill triangles ≤ 63600",60298
+original,152,gate,ok,"Europe, 1500: historical fill triangles ≤ 36000","30405 in 30 faces; level 2, history settled true, 1287 meshes resident, 0 wanted, 0 pending, 15 faces on screen"
+original,153,gate,ok,"Europe, 1500: historical border segments ≤ 1400",1162
+original,154,gate,ok,"Europe, 1900: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,155,gate,ok,"Europe, 1900: triangles ≤ 167000",133253
+original,156,gate,ok,"Europe, 1900: segments ≤ 127000",96933
+original,157,gate,ok,"Europe, 1900: river segments ≤ 27700",22172
+original,158,gate,ok,"Europe, 1900: lake-shore segments ≤ 69900",59662
+original,159,gate,ok,"Europe, 1900: lake-fill triangles ≤ 63600",60298
+original,160,gate,ok,"Europe, 1900: historical fill triangles ≤ 565000","451181 in 82 faces; level 2, history settled true, 959 meshes resident, 0 wanted, 0 pending, 27 faces on screen"
+original,161,gate,ok,"Europe, 1900: historical border segments ≤ 9900",7892
+original,162,gate,ok,"Steppe, 450 CE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,163,gate,ok,"Steppe, 450 CE: triangles ≤ 80000",62570
+original,164,gate,ok,"Steppe, 450 CE: segments ≤ 35000",27286
+original,165,gate,ok,"Steppe, 450 CE: river segments ≤ 9400",7438
+original,166,gate,ok,"Steppe, 450 CE: lake-shore segments ≤ 14600",13219
+original,167,gate,ok,"Steppe, 450 CE: lake-fill triangles ≤ 13500",12689
+original,168,gate,ok,"Steppe, 450 CE: presence (peoples and cultures) fill triangles ≤ 2100",1607 in 1 faces
+original,169,gate,ok,"Steppe, 450 CE: 1 presence face(s) drawn",1
+original,170,gate,ok,"Steppe, 450 CE: historical fill triangles ≤ 18100","14454 in 39 faces; level 1, history settled true, 899 meshes resident, 0 wanted, 0 pending, 21 faces on screen"
+original,171,gate,ok,"Steppe, 450 CE: historical border segments ≤ 2200",1753
+original,172,gate,ok,"Black Sea, 450 BCE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,173,gate,ok,"Black Sea, 450 BCE: triangles ≤ 209000",166496
+original,174,gate,ok,"Black Sea, 450 BCE: segments ≤ 111000",86832
+original,175,gate,ok,"Black Sea, 450 BCE: river segments ≤ 44900",35876
+original,176,gate,ok,"Black Sea, 450 BCE: lake-shore segments ≤ 98500",77851
+original,177,gate,ok,"Black Sea, 450 BCE: lake-fill triangles ≤ 92100",83498
+original,178,gate,ok,"Black Sea, 450 BCE: presence (peoples and cultures) fill triangles ≤ 2700",2091 in 1 faces
+original,179,gate,ok,"Black Sea, 450 BCE: 1 presence face(s) drawn",1
+original,180,gate,ok,"Black Sea, 450 BCE: historical fill triangles ≤ 33700","27551 in 19 faces; level 2, history settled true, 868 meshes resident, 0 wanted, 0 pending, 7 faces on screen"
+original,181,gate,ok,"Black Sea, 450 BCE: historical border segments ≤ 800",650
+original,182,gate,ok,"Steppe, 660 CE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,183,gate,ok,"Steppe, 660 CE: triangles ≤ 80000",63270
+original,184,gate,ok,"Steppe, 660 CE: segments ≤ 35000",27727
+original,185,gate,ok,"Steppe, 660 CE: river segments ≤ 9300",7410
+original,186,gate,ok,"Steppe, 660 CE: lake-shore segments ≤ 14800",13383
+original,187,gate,ok,"Steppe, 660 CE: lake-fill triangles ≤ 13700",12840
+original,188,gate,ok,"Steppe, 660 CE: presence (peoples and cultures) fill triangles ≤ 2100",1627 in 3 faces
+original,189,gate,ok,"Steppe, 660 CE: 3 presence face(s) drawn",3
+original,190,gate,ok,"Steppe, 660 CE: historical fill triangles ≤ 29300","23237 in 54 faces; level 1, history settled true, 747 meshes resident, 0 wanted, 0 pending, 36 faces on screen"
+original,191,gate,ok,"Steppe, 660 CE: historical border segments ≤ 3500",2742
+original,192,gate,ok,"Western Europe, June 1944 (no front line): tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,193,gate,ok,"Western Europe, June 1944 (no front line): triangles ≤ 167000",133253
+original,194,gate,ok,"Western Europe, June 1944 (no front line): segments ≤ 127000",96933
+original,195,gate,ok,"Western Europe, June 1944 (no front line): river segments ≤ 27700",22172
+original,196,gate,ok,"Western Europe, June 1944 (no front line): lake-shore segments ≤ 69900",58997
+original,197,gate,ok,"Western Europe, June 1944 (no front line): lake-fill triangles ≤ 63600",59871
+original,198,gate,ok,"Western Europe, June 1944 (no front line): historical fill triangles ≤ 111000","91401 in 10 faces; level 2, history settled true, 266 meshes resident, 0 wanted, 0 pending, 2 faces on screen"
+original,199,gate,ok,"Western Europe, June 1944 (no front line): historical border segments ≤ 1950",1530
+original,200,gate,ok,"Mediterranean, 216 BCE (no war tint): tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+original,201,gate,ok,"Mediterranean, 216 BCE (no war tint): triangles ≤ 90000",47714
+original,202,gate,ok,"Mediterranean, 216 BCE (no war tint): segments ≤ 60000",24046
+original,203,gate,ok,"Mediterranean, 216 BCE (no war tint): river segments ≤ 13000",4957
+original,204,gate,ok,"Mediterranean, 216 BCE (no war tint): lake-shore segments ≤ 30000",10292
+original,205,gate,ok,"Mediterranean, 216 BCE (no war tint): lake-fill triangles ≤ 27000",9943
+original,206,gate,ok,"Mediterranean, 216 BCE (no war tint): historical fill triangles ≤ 7900","7055 in 27 faces; level 1, history settled true, 260 meshes resident, 0 wanted, 0 pending, 17 faces on screen"
+original,207,gate,ok,"Mediterranean, 216 BCE (no war tint): historical border segments ≤ 1300",1263
+original,208,gate,FAIL,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (1558) — at most 0.50 % over 100 ms,"8 over 100 (0.51 %); drag 2 of 1158, worst 116.6 ms; pinch 6 of 400, worst 166.7 ms"
+original,209,gate,ok,Full Atlas: no drag frame and no pinch frame over 200 ms during the gestures,"drag worst 116.6 ms, pinch worst 166.7 ms"
+original,210,gate,ok,Full Atlas: the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms,"first 16.6 / 16.6 / 16.7 ms, worst 166.6 ms"
+original,211,gate,ok,Full Atlas: the marks' own pass costs under 4 ms at p95 on this runner (software canvas; reported per view above),"p95 1.50 ms, mean 0.72 ms"
+original,212,gate,ok,globe: marks drawn in the Full Atlas ≤ 1300,670 drawn of 672 laid out
+original,213,gate,ok,Europe: marks drawn in the Full Atlas ≤ 220,118 drawn of 297 laid out
+original,214,gate,ok,Aegean: marks drawn in the Full Atlas ≤ 80,25 drawn of 55 laid out
+original,215,gate,ok,Aegean at the cap: marks drawn in the Full Atlas ≤ 3,1 drawn of 1 laid out
+original,216,gate,ok,"Mediterranean, 1 CE: marks drawn in the Full Atlas ≤ 600",303 drawn of 328 laid out
+original,217,gate,ok,"Europe, 1500: marks drawn in the Full Atlas ≤ 150",73 drawn of 219 laid out
+original,218,gate,ok,"Europe, 1900: marks drawn in the Full Atlas ≤ 150",74 drawn of 219 laid out
+original,219,gate,ok,"Steppe, 450 CE: marks drawn in the Full Atlas ≤ 300",141 drawn of 321 laid out
+original,220,gate,ok,"Black Sea, 450 BCE: marks drawn in the Full Atlas ≤ 260",106 drawn of 227 laid out
+original,221,gate,ok,"Steppe, 660 CE: marks drawn in the Full Atlas ≤ 300",123 drawn of 316 laid out
+original,222,gate,ok,"Western Europe, June 1944 (no front line): marks drawn in the Full Atlas ≤ 140",79 drawn of 224 laid out
+original,223,gate,ok,"Mediterranean, 216 BCE (no war tint): marks drawn in the Full Atlas ≤ 600",283 drawn of 306 laid out
+original,224,gate,ok,"India, Map (every state line of admin1.bin): the file's layer is drawn at the still (33486 admin-1 segments, 0 faces marked; 69560 land triangles, 17266 segments; view map)","{""segs"":33486,""faces"":0,""triangles"":69560,""segments"":17266,""keep"":[],""ready"":true,""failed"":false,""study"":""map""}"
+original,225,gate,FAIL,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (1515) — at most 0.50 % over 100 ms, none over 200 ms","9 over 100 (0.59 %); drag p90 16.7 worst 166.7, pinch p90 50.0 worst 183.3"
+original,226,gate,ok,"India, Map (every state line of admin1.bin): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms","first 16.6 / 16.7 / 16.7 ms, worst 200.0 ms"
+original,227,gate,ok,"India, Personal (Uttar Pradesh discovered): the file's layer is drawn at the still (4166 admin-1 segments, 1 faces marked; 69560 land triangles, 17266 segments; view personal)","{""segs"":4166,""faces"":1,""triangles"":69560,""segments"":17266,""keep"":[""adm1:ind:in-up""],""ready"":true,""failed"":false,""study"":""personal""}"
+original,228,gate,ok,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (1524) — at most 0.50 % over 100 ms, none over 200 ms","3 over 100 (0.20 %); drag p90 16.7 worst 66.8, pinch p90 50.0 worst 133.4"
+original,229,gate,ok,"India, Personal (Uttar Pradesh discovered): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms","first 16.7 / 16.7 / 16.6 ms, worst 133.4 ms"
+original,230,gate,ok,"drag, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 33.3 ms on vs 33.3 ms off (per-repeat p95s on 33.4 / 33.4 / 33.4, off 33.4 / 33.4 / 33.4); v2 worst 166.6 ms (reported, not gated)"
+original,231,gate,ok,"wheel, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 16.8 ms on vs 16.7 ms off (per-repeat p95s on 33.3 / 49.9 / 66.6, off 16.8 / 16.8 / 33.2); v2 worst 183.3 ms (reported, not gated)"
+original,232,gate,ok,"pinch, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 33.4 ms on vs 33.4 ms off (per-repeat p95s on 50.1 / 66.6 / 66.7, off 33.4 / 50.1 / 66.7); v2 worst 183.3 ms (reported, not gated)"
+original,233,gate,ok,the frame is the 796 × 647 px every budget here was read on (within 8 px),796 × 647
+original,234,gate,ok,"v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)",v2 65 MB of 98 (66 %)
+original,235,gate,ok,"relief first-use cost measured (fetch + compose + upload per patch; reported, not gated)","5 patches, worst 1152 ms"
+original,236,gate,ok,v2 relief loaded (L0 and the view's L1 patches),5 textures
+original,237,gate,ok,"globe, relief on: tiles and relief settled",
+original,238,gate,ok,"Europe, relief on: tiles and relief settled",
+original,239,gate,ok,"Aegean, relief on: tiles and relief settled",
+original,240,gate,ok,"Aegean at the cap, relief on: tiles and relief settled",
+original,241,gate,ok,"Mediterranean, 1 CE, relief on: tiles and relief settled",
+original,242,gate,ok,"Europe, 1500, relief on: tiles and relief settled",
+original,243,gate,ok,"Europe, 1900, relief on: tiles and relief settled",
+original,244,gate,ok,"Steppe, 450 CE, relief on: tiles and relief settled",
+original,245,gate,ok,"Black Sea, 450 BCE, relief on: tiles and relief settled",
+original,246,gate,ok,"Steppe, 660 CE, relief on: tiles and relief settled",
+original,247,gate,ok,"Western Europe, June 1944 (no front line), relief on: tiles and relief settled",
+original,248,gate,ok,"Mediterranean, 216 BCE (no war tint), relief on: tiles and relief settled",
+original,249,gate,ok,v2 pinch reached the globe (zoom rose during the spread),zoom 1 → 3.50
+original,250,gate,ok,v2 names the face under a tap (ID pass),Niger
+original,251,gate,ok,"scrub: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (150 ms, deleted in Phase 5)",v2 16.7 ms vs v1 150.0 ms (11 %); worst v2 200.0
+original,252,gate,ok,a year change costs at most 5 ms on the main thread at p95,2.30 ms over 174 changes
+original,253,gate,ok,"the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95","2.50 ms over 426 changes; frames p90 16.7 ms, worst 116.7 over 709; heap 65 MB"
+original,254,gate,ok,no page errors on #map,
+installed,4,rules,ok,"the old rule on CI's frames FAILS: 7 frames over 100 ms of 1172 = 0.60 % (limit 0.50 %), worst 150.1 ms",
+installed,5,rules,ok,"the new rule on the same frames PASSES: during the drag 0 of 1150 over 100 ms (0.00 %), worst 50.0 ms; release: first frame ≤ 150.1 ms, worst 150.1 ms (limit 300)",
+installed,6,rules,ok,"a synthetic 150 ms stall in ONE drag frame is counted (1 over 100 ms, 0.09 %) and is within the 0.5 % allowance, as before the split",
+installed,7,rules,ok,six 150 ms stalls DURING the drag FAIL the new rule (6 of 1150 = 0.52 %),
+installed,8,rules,ok,"one 210 ms stall DURING the drag FAILS the new rule (over the 200 ms cap, worst 210.1 ms)",
+installed,9,rules,ok,a release whose first full frame takes 310 ms FAILS the release rule (limit 300 ms),
+installed,10,rules,ok,a later release frame over 300 ms FAILS the release rule,
+installed,11,rules,ok,no release recorded FAILS (the mark must be there),
+installed,107,gate,ok,"drag: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (200 ms, deleted in Phase 5)",v2 33.3 ms vs v1 200.0 ms (17 %); per-repeat p95 median v2 33.4
+installed,108,gate,ok,"wheel: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (333.2 ms, deleted in Phase 5)",v2 16.8 ms vs v1 333.2 ms (5 %); per-repeat p95 median v2 33.4
+installed,109,gate,ok,"pinch: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (350 ms, deleted in Phase 5)",v2 33.4 ms vs v1 350.0 ms (10 %); per-repeat p95 median v2 66.7
+installed,110,gate,ok,"drag: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)","1 over 100 (0.08 %), worst 116.7 ms over 1182 frames (per repeat 66.7 / 116.7 / 83.4)"
+installed,111,gate,ok,drag: the first full frame after release ≤ 300 ms and no release frame over 300 ms (relief off),"first frames 16.7 / 16.6 / 16.7 ms, worst release frame 133.3 ms (116.6 / 133.3 / 116.7); the release frames over 100 ms, counted in the old pooled rule: 3 of 1243 frames"
+installed,112,gate,ok,"pinch: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)","0 over 100 (0.00 %), worst 100.0 ms over 403 frames (per repeat 83.4 / 100.0 / 83.4)"
+installed,113,gate,ok,pinch: v2 first full-screen frame after release ≤ 300 ms (relief off),"200.1 ms (116.6 / 83.3 / 116.7 / 166.6 / 200.1 / 150.0) — that frame: LOD 1, 135990 triangles + 39826 segments, 14261 lake triangles, 238 draw calls"
+installed,114,gate,ok,"globe: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,115,gate,ok,globe: triangles ≤ 107000,85358
+installed,116,gate,ok,globe: segments ≤ 25000,19917
+installed,117,gate,ok,globe: river segments ≤ 3400,2670
+installed,118,gate,ok,globe: lake-shore segments ≤ 3800,2968
+installed,119,gate,ok,globe: lake-fill triangles ≤ 3300,2703
+installed,120,gate,ok,"Europe: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,121,gate,ok,Europe: triangles ≤ 334000,266506
+installed,122,gate,ok,Europe: segments ≤ 127000,101049
+installed,123,gate,ok,Europe: river segments ≤ 27700,22172
+installed,124,gate,ok,Europe: lake-shore segments ≤ 69900,58067
+installed,125,gate,ok,Europe: lake-fill triangles ≤ 63600,58956
+installed,126,gate,ok,"Aegean: tiles, water and relief settled","1 drawn, 0 pending, water 1/1"
+installed,127,gate,ok,Aegean: triangles ≤ 65000,51482
+installed,128,gate,ok,Aegean: segments ≤ 29000,22750
+installed,129,gate,ok,Aegean: river segments ≤ 5500,4390
+installed,130,gate,ok,Aegean: lake-shore segments ≤ 3000,1851
+installed,131,gate,ok,Aegean: lake-fill triangles ≤ 2700,1758
+installed,132,gate,ok,"Aegean at the cap: tiles, water and relief settled","1 drawn, 0 pending, water 1/1"
+installed,133,gate,ok,Aegean at the cap: triangles ≤ 51000,40760
+installed,134,gate,ok,Aegean at the cap: segments ≤ 23000,18297
+installed,135,gate,ok,Aegean at the cap: river segments ≤ 4100,3268
+installed,136,gate,ok,Aegean at the cap: lake-shore segments ≤ 2200,296
+installed,137,gate,ok,Aegean at the cap: lake-fill triangles ≤ 2000,273
+installed,138,gate,ok,"Mediterranean, 1 CE: tiles, water and relief settled","0 drawn, 0 pending, water -4/0"
+installed,139,gate,ok,"Mediterranean, 1 CE: triangles ≤ 90000",47714
+installed,140,gate,ok,"Mediterranean, 1 CE: segments ≤ 60000",24046
+installed,141,gate,ok,"Mediterranean, 1 CE: river segments ≤ 13000",4957
+installed,142,gate,ok,"Mediterranean, 1 CE: lake-shore segments ≤ 30000",10292
+installed,143,gate,ok,"Mediterranean, 1 CE: lake-fill triangles ≤ 27000",9943
+installed,144,gate,ok,"Mediterranean, 1 CE: historical fill triangles ≤ 13000","10811 in 36 faces; level 1, history settled true, 1306 meshes resident, 2 wanted, 2 pending, 16 faces on screen"
+installed,145,gate,ok,"Mediterranean, 1 CE: historical border segments ≤ 1600",1249
+installed,146,gate,ok,"Europe, 1500: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,147,gate,ok,"Europe, 1500: triangles ≤ 167000",133253
+installed,148,gate,ok,"Europe, 1500: segments ≤ 127000",96933
+installed,149,gate,ok,"Europe, 1500: river segments ≤ 27700",22172
+installed,150,gate,ok,"Europe, 1500: lake-shore segments ≤ 69900",59662
+installed,151,gate,ok,"Europe, 1500: lake-fill triangles ≤ 63600",60298
+installed,152,gate,ok,"Europe, 1500: historical fill triangles ≤ 36000","30405 in 30 faces; level 2, history settled true, 1331 meshes resident, 0 wanted, 0 pending, 15 faces on screen"
+installed,153,gate,ok,"Europe, 1500: historical border segments ≤ 1400",1162
+installed,154,gate,ok,"Europe, 1900: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,155,gate,ok,"Europe, 1900: triangles ≤ 167000",133253
+installed,156,gate,ok,"Europe, 1900: segments ≤ 127000",96933
+installed,157,gate,ok,"Europe, 1900: river segments ≤ 27700",22172
+installed,158,gate,ok,"Europe, 1900: lake-shore segments ≤ 69900",59662
+installed,159,gate,ok,"Europe, 1900: lake-fill triangles ≤ 63600",60298
+installed,160,gate,ok,"Europe, 1900: historical fill triangles ≤ 565000","451181 in 82 faces; level 2, history settled true, 636 meshes resident, 0 wanted, 0 pending, 27 faces on screen"
+installed,161,gate,ok,"Europe, 1900: historical border segments ≤ 9900",7892
+installed,162,gate,ok,"Steppe, 450 CE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,163,gate,ok,"Steppe, 450 CE: triangles ≤ 80000",62570
+installed,164,gate,ok,"Steppe, 450 CE: segments ≤ 35000",27286
+installed,165,gate,ok,"Steppe, 450 CE: river segments ≤ 9400",7438
+installed,166,gate,ok,"Steppe, 450 CE: lake-shore segments ≤ 14600",13219
+installed,167,gate,ok,"Steppe, 450 CE: lake-fill triangles ≤ 13500",12689
+installed,168,gate,ok,"Steppe, 450 CE: presence (peoples and cultures) fill triangles ≤ 2100",1607 in 1 faces
+installed,169,gate,ok,"Steppe, 450 CE: 1 presence face(s) drawn",1
+installed,170,gate,ok,"Steppe, 450 CE: historical fill triangles ≤ 18100","14454 in 39 faces; level 1, history settled true, 586 meshes resident, 0 wanted, 0 pending, 21 faces on screen"
+installed,171,gate,ok,"Steppe, 450 CE: historical border segments ≤ 2200",1753
+installed,172,gate,ok,"Black Sea, 450 BCE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,173,gate,ok,"Black Sea, 450 BCE: triangles ≤ 209000",166496
+installed,174,gate,ok,"Black Sea, 450 BCE: segments ≤ 111000",86832
+installed,175,gate,ok,"Black Sea, 450 BCE: river segments ≤ 44900",35876
+installed,176,gate,ok,"Black Sea, 450 BCE: lake-shore segments ≤ 98500",77851
+installed,177,gate,ok,"Black Sea, 450 BCE: lake-fill triangles ≤ 92100",83498
+installed,178,gate,ok,"Black Sea, 450 BCE: presence (peoples and cultures) fill triangles ≤ 2700",2091 in 1 faces
+installed,179,gate,ok,"Black Sea, 450 BCE: 1 presence face(s) drawn",1
+installed,180,gate,ok,"Black Sea, 450 BCE: historical fill triangles ≤ 33700","27551 in 19 faces; level 2, history settled true, 611 meshes resident, 0 wanted, 0 pending, 7 faces on screen"
+installed,181,gate,ok,"Black Sea, 450 BCE: historical border segments ≤ 800",650
+installed,182,gate,ok,"Steppe, 660 CE: tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,183,gate,ok,"Steppe, 660 CE: triangles ≤ 80000",63270
+installed,184,gate,ok,"Steppe, 660 CE: segments ≤ 35000",27727
+installed,185,gate,ok,"Steppe, 660 CE: river segments ≤ 9300",7410
+installed,186,gate,ok,"Steppe, 660 CE: lake-shore segments ≤ 14800",13383
+installed,187,gate,ok,"Steppe, 660 CE: lake-fill triangles ≤ 13700",12840
+installed,188,gate,ok,"Steppe, 660 CE: presence (peoples and cultures) fill triangles ≤ 2100",1627 in 3 faces
+installed,189,gate,ok,"Steppe, 660 CE: 3 presence face(s) drawn",3
+installed,190,gate,ok,"Steppe, 660 CE: historical fill triangles ≤ 29300","23237 in 54 faces; level 1, history settled true, 413 meshes resident, 0 wanted, 0 pending, 36 faces on screen"
+installed,191,gate,ok,"Steppe, 660 CE: historical border segments ≤ 3500",2742
+installed,192,gate,ok,"Western Europe, June 1944 (no front line): tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,193,gate,ok,"Western Europe, June 1944 (no front line): triangles ≤ 167000",133253
+installed,194,gate,ok,"Western Europe, June 1944 (no front line): segments ≤ 127000",96933
+installed,195,gate,ok,"Western Europe, June 1944 (no front line): river segments ≤ 27700",22172
+installed,196,gate,ok,"Western Europe, June 1944 (no front line): lake-shore segments ≤ 69900",58997
+installed,197,gate,ok,"Western Europe, June 1944 (no front line): lake-fill triangles ≤ 63600",59871
+installed,198,gate,ok,"Western Europe, June 1944 (no front line): historical fill triangles ≤ 111000","91401 in 10 faces; level 2, history settled true, 271 meshes resident, 0 wanted, 0 pending, 2 faces on screen"
+installed,199,gate,ok,"Western Europe, June 1944 (no front line): historical border segments ≤ 1950",1530
+installed,200,gate,ok,"Mediterranean, 216 BCE (no war tint): tiles, water and relief settled","0 drawn, 0 pending, water 0/0"
+installed,201,gate,ok,"Mediterranean, 216 BCE (no war tint): triangles ≤ 90000",47714
+installed,202,gate,ok,"Mediterranean, 216 BCE (no war tint): segments ≤ 60000",24046
+installed,203,gate,ok,"Mediterranean, 216 BCE (no war tint): river segments ≤ 13000",4957
+installed,204,gate,ok,"Mediterranean, 216 BCE (no war tint): lake-shore segments ≤ 30000",10292
+installed,205,gate,ok,"Mediterranean, 216 BCE (no war tint): lake-fill triangles ≤ 27000",9943
+installed,206,gate,ok,"Mediterranean, 216 BCE (no war tint): historical fill triangles ≤ 7900","7055 in 27 faces; level 1, history settled true, 298 meshes resident, 0 wanted, 0 pending, 17 faces on screen"
+installed,207,gate,ok,"Mediterranean, 216 BCE (no war tint): historical border segments ≤ 1300",1263
+installed,208,gate,ok,Full Atlas (757 marks at the widest view): the gesture frames of the drag and the pinch together (1567) — at most 0.50 % over 100 ms,"2 over 100 (0.13 %); drag 0 of 1166, worst 83.4 ms; pinch 2 of 401, worst 116.7 ms"
+installed,209,gate,ok,Full Atlas: no drag frame and no pinch frame over 200 ms during the gestures,"drag worst 83.4 ms, pinch worst 116.7 ms"
+installed,210,gate,ok,Full Atlas: the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms,"first 16.6 / 16.6 / 16.6 ms, worst 116.8 ms"
+installed,211,gate,ok,Full Atlas: the marks' own pass costs under 4 ms at p95 on this runner (software canvas; reported per view above),"p95 1.60 ms, mean 0.72 ms"
+installed,212,gate,ok,globe: marks drawn in the Full Atlas ≤ 1300,670 drawn of 672 laid out
+installed,213,gate,ok,Europe: marks drawn in the Full Atlas ≤ 220,118 drawn of 297 laid out
+installed,214,gate,ok,Aegean: marks drawn in the Full Atlas ≤ 80,25 drawn of 55 laid out
+installed,215,gate,ok,Aegean at the cap: marks drawn in the Full Atlas ≤ 3,1 drawn of 1 laid out
+installed,216,gate,ok,"Mediterranean, 1 CE: marks drawn in the Full Atlas ≤ 600",303 drawn of 328 laid out
+installed,217,gate,ok,"Europe, 1500: marks drawn in the Full Atlas ≤ 150",73 drawn of 219 laid out
+installed,218,gate,ok,"Europe, 1900: marks drawn in the Full Atlas ≤ 150",74 drawn of 219 laid out
+installed,219,gate,ok,"Steppe, 450 CE: marks drawn in the Full Atlas ≤ 300",141 drawn of 321 laid out
+installed,220,gate,ok,"Black Sea, 450 BCE: marks drawn in the Full Atlas ≤ 260",106 drawn of 227 laid out
+installed,221,gate,ok,"Steppe, 660 CE: marks drawn in the Full Atlas ≤ 300",123 drawn of 316 laid out
+installed,222,gate,ok,"Western Europe, June 1944 (no front line): marks drawn in the Full Atlas ≤ 140",79 drawn of 224 laid out
+installed,223,gate,ok,"Mediterranean, 216 BCE (no war tint): marks drawn in the Full Atlas ≤ 600",283 drawn of 306 laid out
+installed,224,gate,ok,"India, Map (every state line of admin1.bin): the file's layer is drawn at the still (33486 admin-1 segments, 0 faces marked; 69560 land triangles, 17266 segments; view map)","{""segs"":33486,""faces"":0,""triangles"":69560,""segments"":17266,""keep"":[],""ready"":true,""failed"":false,""study"":""map""}"
+installed,225,gate,FAIL,"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (1527) — at most 0.50 % over 100 ms, none over 200 ms","9 over 100 (0.59 %); drag p90 16.7 worst 200.0, pinch p90 50.0 worst 183.4"
+installed,226,gate,ok,"India, Map (every state line of admin1.bin): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms","first 16.6 / 16.6 / 16.6 ms, worst 200.0 ms"
+installed,227,gate,ok,"India, Personal (Uttar Pradesh discovered): the file's layer is drawn at the still (4166 admin-1 segments, 1 faces marked; 69560 land triangles, 17266 segments; view personal)","{""segs"":4166,""faces"":1,""triangles"":69560,""segments"":17266,""keep"":[""adm1:ind:in-up""],""ready"":true,""failed"":false,""study"":""personal""}"
+installed,228,gate,ok,"India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (1528) — at most 0.50 % over 100 ms, none over 200 ms","5 over 100 (0.33 %); drag p90 16.7 worst 150.0, pinch p90 50.0 worst 116.7"
+installed,229,gate,ok,"India, Personal (Uttar Pradesh discovered): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms","first 16.7 / 16.7 / 16.6 ms, worst 150.0 ms"
+installed,230,gate,ok,"drag, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 33.3 ms on vs 33.3 ms off (per-repeat p95s on 33.4 / 33.4 / 50.0, off 33.4 / 33.4 / 49.9); v2 worst 150.1 ms (reported, not gated)"
+installed,231,gate,ok,"wheel, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 16.8 ms on vs 16.8 ms off (per-repeat p95s on 33.4 / 33.4 / 50.0, off 33.3 / 33.4 / 33.4); v2 worst 216.7 ms (reported, not gated)"
+installed,232,gate,ok,"pinch, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90","v2 33.4 ms on vs 33.4 ms off (per-repeat p95s on 50.1 / 66.6 / 66.7, off 66.6 / 66.7 / 66.7); v2 worst 216.7 ms (reported, not gated)"
+installed,233,gate,ok,the frame is the 796 × 647 px every budget here was read on (within 8 px),796 × 647
+installed,234,gate,ok,"v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)",v2 65 MB of 98 (66 %)
+installed,235,gate,ok,"relief first-use cost measured (fetch + compose + upload per patch; reported, not gated)","5 patches, worst 1352 ms"
+installed,236,gate,ok,v2 relief loaded (L0 and the view's L1 patches),5 textures
+installed,237,gate,ok,"globe, relief on: tiles and relief settled",
+installed,238,gate,ok,"Europe, relief on: tiles and relief settled",
+installed,239,gate,ok,"Aegean, relief on: tiles and relief settled",
+installed,240,gate,ok,"Aegean at the cap, relief on: tiles and relief settled",
+installed,241,gate,ok,"Mediterranean, 1 CE, relief on: tiles and relief settled",
+installed,242,gate,ok,"Europe, 1500, relief on: tiles and relief settled",
+installed,243,gate,ok,"Europe, 1900, relief on: tiles and relief settled",
+installed,244,gate,ok,"Steppe, 450 CE, relief on: tiles and relief settled",
+installed,245,gate,ok,"Black Sea, 450 BCE, relief on: tiles and relief settled",
+installed,246,gate,ok,"Steppe, 660 CE, relief on: tiles and relief settled",
+installed,247,gate,ok,"Western Europe, June 1944 (no front line), relief on: tiles and relief settled",
+installed,248,gate,ok,"Mediterranean, 216 BCE (no war tint), relief on: tiles and relief settled",
+installed,249,gate,ok,v2 pinch reached the globe (zoom rose during the spread),zoom 1 → 3.50
+installed,250,gate,ok,v2 names the face under a tap (ID pass),Niger
+installed,251,gate,ok,"scrub: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (150 ms, deleted in Phase 5)",v2 16.8 ms vs v1 150.0 ms (11 %); worst v2 183.3
+installed,252,gate,ok,a year change costs at most 5 ms on the main thread at p95,2.70 ms over 174 changes
+installed,253,gate,ok,"the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95","2.20 ms over 426 changes; frames p90 33.3 ms, worst 150.1 over 734; heap 65 MB"
+installed,254,gate,ok,no page errors on #map,

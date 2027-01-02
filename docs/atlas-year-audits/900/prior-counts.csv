@@ -1,0 +1,53 @@
+audit,control,count,different
+1000,annual vs active-seat definition,971,486
+1100,annual,63,0
+1000,evidence files,164,0
+1100,evidence files,136,0
+1200,evidence files,138,0
+1300,evidence files,111,0
+1400,evidence files,65,0
+1500,evidence files,3,0
+1600,evidence files,37,0
+1700,evidence files,15,0
+1800,evidence files,6,0
+1900,evidence files,1,0
+1100,links,75,
+1100,distinct cards,72,
+1100,donors,289,
+1100,distinct donor fid,23,
+1100,distinct donor entity,25,
+1100,faces,183,
+1100,shape changes,6,
+1100,schedules,25,
+1100,linked,13,
+1100,unlinked,12,
+1000,frames,1508,
+1000,unique frame hashes,1505,
+1000,titles,3434,
+1000,pointer,479,
+1000,centre,288,
+1000,title,72,
+1000,clear,119,
+1000,legacy-taps,600,
+1000,perf-checks,312,
+1000,original ok,156,
+1000,installed ok,156,
+1000,entering,0,
+1000,leaving,0,
+1100,entering,3,
+1100,leaving,0,
+1200,entering,24,
+1200,leaving,0,
+1300,entering,31,
+1300,leaving,0,
+1400,entering,0,
+1400,leaving,0,
+1500,entering,0,
+1500,leaving,0,
+1600,entering,71,
+1600,leaving,3,
+1700,entering,30,
+1700,leaving,3,
+1800,entering,45,
+1800,leaving,4,
+1000,annual same header definition,971,0

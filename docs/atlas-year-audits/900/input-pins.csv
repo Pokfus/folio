@@ -1,0 +1,4 @@
+id,name,version,url,sha256,bytes,licence,licenceUrl,attribution,saved,parsed
+cliopatria,Cliopatria — a historical geographic dataset (Seshat: Global History Databank),v0.2.0,https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/v0.2.0/cliopatria.geojson.zip,d01ae3a20d358cc5d54f69d9d725d390767d9c8759ac89ad6f90c58d106f3370,44231317,CC-BY-4.0,https://creativecommons.org/licenses/by/4.0/,"Cliopatria v0.2.0, Seshat: Global History Databank (Ed Chalstrey, James Bennett et al.), https://github.com/Seshat-Global-History-Databank/cliopatria, doi:10.5281/zenodo.20274630, CC BY 4.0.",2026-12-30 23:51:28.469053+00:00,
+member,cliopatria_polities_only.geojson,,,5df3b5868cfab8f76030853fa2346ed3cd71171ad807b6f72d783ee2dce6839e,165608072,,,,,True
+member,__MACOSX/._cliopatria_polities_only.geojson,,,86eab3351c6ffa816b65f266ec628da9dc899b3febaf2633df1b4d5e3d69b077,163,,,,,False

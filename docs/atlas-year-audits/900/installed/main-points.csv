@@ -1,0 +1,8 @@
+sample,n,any,native_gain,grid_gain,native_loss,grid_loss,native_replacement,grid_replacement,grid_edge_replacement,grid_edge_gain
+probes,5970,1034,1029,1029,4,4,1,1,,
+islands,4435,107,,,105,105,2,2,,
+witness,7095,1470,1063,984,,,,,93,33
+iberia,4484,2004,2004,2004,,,,,,
+prior,91022,3372,3081,3081,169,169,122,122,,
+long1100,44100,517,446,446,9,9,62,62,,
+prior-titles,119,,,,,,,,,

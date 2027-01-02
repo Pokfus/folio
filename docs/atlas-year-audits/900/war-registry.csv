@@ -1,0 +1,6 @@
+key,source,links,intervals
+british_raj,"{""label"":""British Raj"",""cliopatria"":[""British Raj""],""years"":[1937,1945]}","[""ww2-001""]","[[1937,1937,4528],[1938,1938,4534],[1939,1939,4543],[1940,1942,4552],[1943,1944,4574],[1945,1945,4588]]"
+south_africa,"{""label"":""Union of South Africa"",""cliopatria"":[""South Africa""],""years"":[1937,1945]}","[""ww2-001""]","[[1937,1945,4532]]"
+yugoslavia,"{""label"":""Kingdom of Yugoslavia"",""cliopatria"":[""Yugoslavia""],""years"":[1937,1945]}","[""ww2-001""]","[[1937,1937,4533],[1938,1938,4542],[1939,1940,4551],[1945,1945,4598]]"
+aetolian_league,"{""label"":""Aetolian League"",""cliopatria"":[""Aetolian League""],""years"":[-284,-189]}","[""wh-349""]","[[-284,-282,247],[-281,-280,254],[-279,-278,262],[-277,-273,269],[-272,-272,281],[-271,-231,254],[-230,-226,333],[-225,-211,347],[-210,-209,388],[-208,-207,395],[-206,-203,405],[-202,-198,347],[-197,-189,433]]"
+athenian_coalition,"{""label"":""Athenian Coalition"",""cliopatria"":[""Athenian Coalition""],""years"":[-323,-319]}","[""gr-755""]","[[-323,-319,208]]"

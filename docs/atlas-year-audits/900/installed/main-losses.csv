@@ -1,0 +1,475 @@
+sample,index,year,point,point_id,lon,lat,local_native,local_grid,local_native_edge,local_grid_edge,main_native,main_grid,main_native_edge,main_grid_edge,row,origin
+probes,1062,899,Krk,P309,14.57542,45.02744,pol:byzantium,pol:byzantium,,,,,,,,
+probes,1063,900,Krk,P309,14.57542,45.02744,pol:byzantium,pol:byzantium,,,,,,,,
+probes,1064,901,Krk,P309,14.57542,45.02744,pol:byzantium,pol:byzantium,,,,,,,,
+probes,2919,899,Taranto,pl:q13498,17.2431,40.4711,pol:byzantium,pol:byzantium,,,,,,,,
+probes,5124,899,Aghlabid Dynasty,part-3289.1,17.316679815465346,40.5820255279541,pol:byzantium,pol:byzantium,,,contested:aghlabids+byzantium,contested:aghlabids+byzantium,,,,
+islands,21,865,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,172,865,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,201,866,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,202,869,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,447,866,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,448,869,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,481,866,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,482,869,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,515,870,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,516,874,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,731,870,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,732,874,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,757,870,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,758,874,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,774,875,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,876,875,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,889,875,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,917,876,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,918,877,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1121,876,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1122,877,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1147,876,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1148,877,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1177,878,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1178,879,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1381,878,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1382,879,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1407,878,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1408,879,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1437,880,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1438,881,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1641,880,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1642,881,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1665,880,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1666,881,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1695,882,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1696,883,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1899,882,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1900,883,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,1923,882,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1924,883,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,1953,884,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,1954,885,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2155,884,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2156,885,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2181,884,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2182,885,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2198,886,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2299,886,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2312,886,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2327,887,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2428,887,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2441,887,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2469,888,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2470,891,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2671,888,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2672,891,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2697,888,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2698,891,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2727,892,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2728,895,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2929,892,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2930,895,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,2955,892,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2956,895,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,2985,896,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,2986,897,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3187,896,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3188,897,,,49.16975,38.98575,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3213,896,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3214,897,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3230,898,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3343,898,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3358,899,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3448,899,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3470,899,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3502,900,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3503,901,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3504,910,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,3769,900,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3770,901,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3771,910,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3823,900,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3824,901,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3825,910,,,8.61,54.50625,pol:scandinavian_kingdoms,pol:scandinavian_kingdoms,,,,,,,,
+islands,3987,911,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,3988,921,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,4191,922,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,4192,925,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,4251,926,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4252,928,,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4359,926,,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4360,928,,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4385,926,,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4386,928,,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4393,926,,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4394,928,,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4395,926,,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4396,928,,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4397,926,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,4398,928,,,56.46025,27.0615,pol:abbasid,pol:abbasid,,,,,,,,
+islands,4413,926,,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4414,928,,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4419,926,,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4420,928,,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,,
+islands,4423,926,,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+islands,4424,928,,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+prior,12654,950,950..959,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,18,1000/islands
+prior,12655,959,950..959,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,19,1000/islands
+prior,12726,950,950..959,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,90,1000/islands
+prior,12727,959,950..959,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,91,1000/islands
+prior,12768,950,950..959,,17.0175,42.9475,pol:byzantium,pol:byzantium,,,,,,,132,1000/islands
+prior,12769,959,950..959,,17.0175,42.9475,pol:byzantium,pol:byzantium,,,,,,,133,1000/islands
+prior,12770,950,950..959,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,134,1000/islands
+prior,12771,959,950..959,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,135,1000/islands
+prior,12792,950,950..959,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,156,1000/islands
+prior,12793,959,950..959,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,157,1000/islands
+prior,12802,950,950..959,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,166,1000/islands
+prior,12803,959,950..959,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,167,1000/islands
+prior,12808,950,950..959,,16.872,43.32475,pol:byzantium,pol:byzantium,,,,,,,172,1000/islands
+prior,12809,959,950..959,,16.872,43.32475,pol:byzantium,pol:byzantium,,,,,,,173,1000/islands
+prior,12822,950,950..959,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,186,1000/islands
+prior,12823,959,950..959,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,187,1000/islands
+prior,12826,950,950..959,,17.078,43.12325,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,190,1000/islands
+prior,12827,959,950..959,,17.078,43.12325,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,191,1000/islands
+prior,12830,950,950..959,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,194,1000/islands
+prior,12831,959,950..959,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,195,1000/islands
+prior,12834,950,950..959,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,198,1000/islands
+prior,12835,959,950..959,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,199,1000/islands
+prior,12855,960,960..960,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,219,1000/islands
+prior,12891,960,960..960,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,255,1000/islands
+prior,12913,960,960..960,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,277,1000/islands
+prior,12922,960,960..960,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,286,1000/islands
+prior,12927,960,960..960,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,291,1000/islands
+prior,12930,960,960..960,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,294,1000/islands
+prior,12938,960,960..960,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,302,1000/islands
+prior,12941,960,960..960,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,305,1000/islands
+prior,12943,960,960..960,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,307,1000/islands
+prior,12958,961,961..961,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,322,1000/islands
+prior,12959,961,961..961,,121.733,31.63075,pol:song,pol:song,,,,,,,323,1000/islands
+prior,12996,961,961..961,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,360,1000/islands
+prior,13018,961,961..961,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,382,1000/islands
+prior,13027,961,961..961,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,391,1000/islands
+prior,13032,961,961..961,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,396,1000/islands
+prior,13035,961,961..961,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,399,1000/islands
+prior,13043,961,961..961,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,407,1000/islands
+prior,13046,961,961..961,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,410,1000/islands
+prior,13048,961,961..961,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,412,1000/islands
+prior,13072,962,962..969,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,436,1000/islands
+prior,13073,969,962..969,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,437,1000/islands
+prior,13074,962,962..969,,121.733,31.63075,pol:song,pol:song,,,,,,,438,1000/islands
+prior,13075,969,962..969,,121.733,31.63075,pol:song,pol:song,,,,,,,439,1000/islands
+prior,13148,962,962..969,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,512,1000/islands
+prior,13149,969,962..969,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,513,1000/islands
+prior,13192,962,962..969,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,556,1000/islands
+prior,13193,969,962..969,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,557,1000/islands
+prior,13210,962,962..969,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,574,1000/islands
+prior,13211,969,962..969,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,575,1000/islands
+prior,13220,962,962..969,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,584,1000/islands
+prior,13221,969,962..969,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,585,1000/islands
+prior,13226,962,962..969,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,590,1000/islands
+prior,13227,969,962..969,,16.787,43.336,pol:byzantium,pol:byzantium,,,,,,,591,1000/islands
+prior,13242,962,962..969,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,606,1000/islands
+prior,13243,969,962..969,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,607,1000/islands
+prior,13248,962,962..969,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,612,1000/islands
+prior,13249,969,962..969,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,613,1000/islands
+prior,13252,962,962..969,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,616,1000/islands
+prior,13253,969,962..969,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,617,1000/islands
+prior,13282,970,970..979,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,646,1000/islands
+prior,13283,979,970..979,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,647,1000/islands
+prior,13284,970,970..979,,121.733,31.63075,pol:song,pol:song,,,,,,,648,1000/islands
+prior,13358,970,970..979,,107.847,21.34425,pol:dai_viet,pol:dai_viet,,,,,,,722,1000/islands
+prior,13402,970,970..979,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,766,1000/islands
+prior,13403,979,970..979,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,767,1000/islands
+prior,13420,970,970..979,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,784,1000/islands
+prior,13421,979,970..979,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,785,1000/islands
+prior,13430,970,970..979,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,794,1000/islands
+prior,13431,979,970..979,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,795,1000/islands
+prior,13436,970,970..979,,16.75825,43.32975,pol:byzantium,pol:byzantium,,,,,,,800,1000/islands
+prior,13437,979,970..979,,16.75825,43.32975,pol:byzantium,pol:byzantium,,,,,,,801,1000/islands
+prior,13450,970,970..979,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,814,1000/islands
+prior,13451,979,970..979,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,815,1000/islands
+prior,13456,970,970..979,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,820,1000/islands
+prior,13457,979,970..979,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,821,1000/islands
+prior,13460,970,970..979,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,824,1000/islands
+prior,13461,979,970..979,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,825,1000/islands
+prior,13488,980,980..989,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,852,1000/islands
+prior,13489,989,980..989,,14.617,45.04425,pol:byzantium,pol:byzantium,,,,,,,853,1000/islands
+prior,13638,980,980..989,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,1002,1000/islands
+prior,13639,989,980..989,,16.37725,43.33825,pol:byzantium,pol:byzantium,,,,,,,1003,1000/islands
+prior,13660,980,980..989,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,1024,1000/islands
+prior,13661,989,980..989,,15.311,43.81425,pol:byzantium,pol:byzantium,,,,,,,1025,1000/islands
+prior,13668,980,980..989,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,1032,1000/islands
+prior,13669,989,980..989,,14.6935,44.841,pol:byzantium,pol:byzantium,,,,,,,1033,1000/islands
+prior,13678,980,980..989,,16.75825,43.32975,pol:byzantium,pol:byzantium,,,,,,,1042,1000/islands
+prior,13679,989,980..989,,16.75825,43.32975,pol:byzantium,pol:byzantium,,,,,,,1043,1000/islands
+prior,13692,980,980..989,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,1056,1000/islands
+prior,13693,989,980..989,,15.13775,43.905,pol:byzantium,pol:byzantium,,,,,,,1057,1000/islands
+prior,13696,980,980..989,,17.1425,43.1385,pol:byzantium,pol:byzantium,,,,,,,1060,1000/islands
+prior,13697,989,980..989,,17.1425,43.1385,pol:byzantium,pol:byzantium,,,,,,,1061,1000/islands
+prior,13700,980,980..989,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,1064,1000/islands
+prior,13701,989,980..989,,15.16825,44.095,pol:byzantium,pol:byzantium,,,,,,,1065,1000/islands
+prior,13706,980,980..989,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,1070,1000/islands
+prior,13707,989,980..989,,15.25825,44.01425,pol:byzantium,pol:byzantium,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,1071,1000/islands
+prior,15230,1018,1018..1027,,14.6935,44.841,pol:venice,pol:venice,,,,,,,2594,1000/islands
+prior,15231,1027,1018..1027,,14.6935,44.841,pol:venice,pol:venice,,,,,,,2595,1000/islands
+prior,15256,1018,1018..1027,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,2620,1000/islands
+prior,15257,1027,1018..1027,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,2621,1000/islands
+prior,15260,1018,1018..1027,,15.16825,44.095,pol:venice,pol:venice,,,,,,,2624,1000/islands
+prior,15261,1027,1018..1027,,15.16825,44.095,pol:venice,pol:venice,,,,,,,2625,1000/islands
+prior,15478,1028,1028..1033,,14.6935,44.841,pol:venice,pol:venice,,,,,,,2842,1000/islands
+prior,15479,1033,1028..1033,,14.6935,44.841,pol:venice,pol:venice,,,,,,,2843,1000/islands
+prior,15504,1028,1028..1033,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,2868,1000/islands
+prior,15505,1033,1028..1033,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,2869,1000/islands
+prior,15508,1028,1028..1033,,15.16825,44.095,pol:venice,pol:venice,,,,,,,2872,1000/islands
+prior,15509,1033,1028..1033,,15.16825,44.095,pol:venice,pol:venice,,,,,,,2873,1000/islands
+prior,15714,1034,1034..1039,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3078,1000/islands
+prior,15715,1039,1034..1039,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3079,1000/islands
+prior,15740,1034,1034..1039,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3104,1000/islands
+prior,15741,1039,1034..1039,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3105,1000/islands
+prior,15744,1034,1034..1039,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3108,1000/islands
+prior,15745,1039,1034..1039,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3109,1000/islands
+prior,15956,1040,1040..1045,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3320,1000/islands
+prior,15957,1045,1040..1045,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3321,1000/islands
+prior,15988,1040,1040..1045,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3352,1000/islands
+prior,15989,1045,1040..1045,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3353,1000/islands
+prior,15992,1040,1040..1045,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3356,1000/islands
+prior,15993,1045,1040..1045,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3357,1000/islands
+prior,16204,1046,1046..1055,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3568,1000/islands
+prior,16205,1055,1046..1055,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3569,1000/islands
+prior,16236,1046,1046..1055,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3600,1000/islands
+prior,16237,1055,1046..1055,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3601,1000/islands
+prior,16240,1046,1046..1055,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,3604,1000/islands
+prior,16241,1055,1046..1055,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,3605,1000/islands
+prior,16242,1046,1046..1055,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3606,1000/islands
+prior,16243,1055,1046..1055,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3607,1000/islands
+prior,16422,1056,1056..1065,,17.0175,42.9475,pol:venice,pol:venice,,,,,,,3786,1000/islands
+prior,16423,1065,1056..1065,,17.0175,42.9475,pol:venice,pol:venice,,,,,,,3787,1000/islands
+prior,16448,1056,1056..1065,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3812,1000/islands
+prior,16449,1065,1056..1065,,14.6935,44.841,pol:venice,pol:venice,,,,,,,3813,1000/islands
+prior,16484,1056,1056..1065,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3848,1000/islands
+prior,16485,1065,1056..1065,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,3849,1000/islands
+prior,16488,1056,1056..1065,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,3852,1000/islands
+prior,16489,1065,1056..1065,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,3853,1000/islands
+prior,16490,1056,1056..1065,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3854,1000/islands
+prior,16491,1065,1056..1065,,15.16825,44.095,pol:venice,pol:venice,,,,,,,3855,1000/islands
+prior,16496,1056,1056..1065,,17.5175,42.735,pol:venice,pol:venice,,,,,,,3860,1000/islands
+prior,16497,1065,1056..1065,,17.5175,42.735,pol:venice,pol:venice,,,,,,,3861,1000/islands
+prior,16678,1066,1066..1067,,17.0175,42.9475,pol:venice,pol:venice,,,,,,,4042,1000/islands
+prior,16679,1067,1066..1067,,17.0175,42.9475,pol:venice,pol:venice,,,,,,,4043,1000/islands
+prior,16706,1066,1066..1067,,14.6935,44.841,pol:venice,pol:venice,,,,,,,4070,1000/islands
+prior,16707,1067,1066..1067,,14.6935,44.841,pol:venice,pol:venice,,,,,,,4071,1000/islands
+prior,16754,1066,1066..1067,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,4118,1000/islands
+prior,16755,1067,1066..1067,,17.1325,43.12675,pol:venice,pol:venice,,,,,,,4119,1000/islands
+prior,16758,1066,1066..1067,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,4122,1000/islands
+prior,16759,1067,1066..1067,,49.16975,38.98575,pol:seljuk,pol:seljuk,,,,,,,4123,1000/islands
+prior,16760,1066,1066..1067,,15.16825,44.095,pol:venice,pol:venice,,,,,,,4124,1000/islands
+prior,16761,1067,1066..1067,,15.16825,44.095,pol:venice,pol:venice,,,,,,,4125,1000/islands
+prior,16766,1066,1066..1067,,17.5175,42.735,pol:venice,pol:venice,,,,,,,4130,1000/islands
+prior,16767,1067,1066..1067,,17.5175,42.735,pol:venice,pol:venice,,,,,,,4131,1000/islands
+prior,31772,1299,6012.0 x 6047.0,,18.83024562,30.1472168,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,3699,1300/prior
+prior,31774,1301,6012.0 x 6047.0,,18.83024562,30.1472168,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,3701,1300/prior
+prior,41083,1398,6488.0 & 6711.0,,18.83024561843623,30.147216796875,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,13025,1400/prior
+prior,41087,1402,6488.0 & 6711.0,,18.83024561843623,30.147216796875,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,13029,1400/prior
+prior,49319,1298,6012.0 x 6047.0,,18.83024562,30.1472168,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,2466,1300/outer-query
+prior,49320,1302,6012.0 x 6047.0,,18.83024562,30.1472168,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,2467,1300/outer-query
+prior,53197,1406,6488.0 & 6711.0,,18.83024561843623,30.147216796875,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,6344,1400/outer-query
+prior,53198,1407,6488.0 & 6711.0,,18.83024561843623,30.147216796875,pol:mamluk_egypt,pol:mamluk_egypt,,,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,,,6345,1400/outer-query
+prior,66776,1199,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,1941,1200/probe-query
+prior,66778,1201,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,1943,1200/probe-query
+prior,67166,1199,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,2331,1200/probe-query
+prior,67168,1201,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,2333,1200/probe-query
+prior,70152,1221,Durres (AL),,19.45469,41.32355,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,82,1200/band-query
+prior,70153,1222,Durres (AL),,19.45469,41.32355,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,83,1200/band-query
+prior,70651,1202,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,581,1200/band-query
+prior,70652,1203,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,582,1200/band-query
+prior,70653,1204,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,583,1200/band-query
+prior,70654,1205,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,584,1200/band-query
+prior,70655,1206,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,585,1200/band-query
+prior,70656,1221,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,586,1200/band-query
+prior,70657,1222,Minsk (BY),,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,587,1200/band-query
+prior,72972,1221,Corfu (GR),,19.92016,39.62441,contested:byzantium+venice,contested:byzantium+venice,,,contested:byzantium+despotate_of_epirus+venice,contested:byzantium+despotate_of_epirus+venice,,,2902,1200/band-query
+prior,72973,1222,Corfu (GR),,19.92016,39.62441,contested:byzantium+venice,contested:byzantium+venice,,,contested:byzantium+despotate_of_epirus+venice,contested:byzantium+despotate_of_epirus+venice,,,2903,1200/band-query
+prior,74911,1202,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4841,1200/band-query
+prior,74912,1203,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4842,1200/band-query
+prior,74913,1204,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4843,1200/band-query
+prior,74914,1205,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4844,1200/band-query
+prior,74915,1206,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4845,1200/band-query
+prior,74916,1221,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4846,1200/band-query
+prior,74917,1222,Vilnius (LT),,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,4847,1200/band-query
+prior,76027,1202,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5957,1200/band-query
+prior,76028,1203,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5958,1200/band-query
+prior,76029,1204,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5959,1200/band-query
+prior,76030,1205,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5960,1200/band-query
+prior,76031,1206,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5961,1200/band-query
+prior,76032,1221,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5962,1200/band-query
+prior,76033,1222,Smolensk (RU),,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,5963,1200/band-query
+prior,76099,1202,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6029,1200/band-query
+prior,76100,1203,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6030,1200/band-query
+prior,76101,1204,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6031,1200/band-query
+prior,76102,1205,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6032,1200/band-query
+prior,76103,1206,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6033,1200/band-query
+prior,76104,1221,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6034,1200/band-query
+prior,76105,1222,Mozhaisk (RU),,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,6035,1200/band-query
+prior,77174,1191,Halych (UA),,24.72748,49.12374,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,7104,1200/band-query
+prior,77834,1191,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7764,1200/band-query
+prior,77835,1192,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7765,1200/band-query
+prior,77836,1193,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7766,1200/band-query
+prior,77837,1194,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7767,1200/band-query
+prior,77838,1198,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7768,1200/band-query
+prior,77839,1202,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7769,1200/band-query
+prior,77840,1203,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7770,1200/band-query
+prior,77841,1204,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7771,1200/band-query
+prior,77842,1205,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7772,1200/band-query
+prior,77843,1206,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7773,1200/band-query
+prior,77844,1221,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7774,1200/band-query
+prior,77845,1222,Curzola,,16.9,42.95,pol:venice,pol:venice,,,,,,,7775,1200/band-query
+prior,79394,1191,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9324,1200/band-query
+prior,79395,1192,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9325,1200/band-query
+prior,79396,1193,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9326,1200/band-query
+prior,79397,1194,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9327,1200/band-query
+prior,79398,1198,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9328,1200/band-query
+prior,79399,1202,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9329,1200/band-query
+prior,79400,1203,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9330,1200/band-query
+prior,79401,1204,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9331,1200/band-query
+prior,79402,1205,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9332,1200/band-query
+prior,79403,1206,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9333,1200/band-query
+prior,79404,1221,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9334,1200/band-query
+prior,79405,1222,Hvar,,16.75,43.15,pol:venice,pol:venice,,,,,,,9335,1200/band-query
+prior,81252,1221,Durrës,,19.44583,41.31333,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,11182,1200/band-query
+prior,81253,1222,Durrës,,19.44583,41.31333,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,11183,1200/band-query
+prior,81919,1202,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11849,1200/band-query
+prior,81920,1203,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11850,1200/band-query
+prior,81921,1204,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11851,1200/band-query
+prior,81922,1205,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11852,1200/band-query
+prior,81923,1206,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11853,1200/band-query
+prior,81924,1221,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11854,1200/band-query
+prior,81925,1222,registry Vilnius city:1159150809,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,11855,1200/band-query
+prior,83606,1191,ru-083 Galicia–Volhynia,,24.7286,49.1247,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,13536,1200/band-query
+prior,84175,1202,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14105,1200/band-query
+prior,84176,1203,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14106,1200/band-query
+prior,84177,1204,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14107,1200/band-query
+prior,84178,1205,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14108,1200/band-query
+prior,84179,1206,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14109,1200/band-query
+prior,84180,1221,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14110,1200/band-query
+prior,84181,1222,ru-399 1812 Battle of Smolensk,,32.0453,54.7828,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,14111,1200/band-query
+prior,86095,1202,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16025,1200/band-query
+prior,86096,1203,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16026,1200/band-query
+prior,86097,1204,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16027,1200/band-query
+prior,86098,1205,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16028,1200/band-query
+prior,86099,1206,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16029,1200/band-query
+prior,86100,1221,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16030,1200/band-query
+prior,86101,1222,components 4376.2,,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,16031,1200/band-query
+prior,87499,1202,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17429,1200/band-query
+prior,87500,1203,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17430,1200/band-query
+prior,87501,1204,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17431,1200/band-query
+prior,87502,1205,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17432,1200/band-query
+prior,87503,1206,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17433,1200/band-query
+prior,87504,1221,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17434,1200/band-query
+prior,87505,1222,components 5121.0,,26.88840336746467,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,17435,1200/band-query
+prior,87907,1202,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17837,1200/band-query
+prior,87908,1203,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17838,1200/band-query
+prior,87909,1204,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17839,1200/band-query
+prior,87910,1205,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17840,1200/band-query
+prior,87911,1206,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17841,1200/band-query
+prior,87912,1221,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17842,1200/band-query
+prior,87913,1222,components 5153.0,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,17843,1200/band-query
+prior,88286,1191,components 5178.0,,26.115676341590735,48.95197868347168,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,18216,1200/band-query
+prior,88464,1221,components 5181.8,,24.515707097315456,38.90032768249512,pol:byzantium,pol:byzantium,,,contested:byzantium+latin_empire,contested:byzantium+latin_empire,,,18394,1200/band-query
+prior,88465,1222,components 5181.8,,24.515707097315456,38.90032768249512,pol:byzantium,pol:byzantium,,,contested:byzantium+latin_empire,contested:byzantium+latin_empire,,,18395,1200/band-query
+prior,89239,1202,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19169,1200/band-query
+prior,89240,1203,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19170,1200/band-query
+prior,89241,1204,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19171,1200/band-query
+prior,89242,1205,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19172,1200/band-query
+prior,89243,1206,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19173,1200/band-query
+prior,89244,1221,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19174,1200/band-query
+prior,89245,1222,intersections 13,,26.79400669096107,54.341726303100586,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,19175,1200/band-query
+prior,89275,1202,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19205,1200/band-query
+prior,89276,1203,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19206,1200/band-query
+prior,89277,1204,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19207,1200/band-query
+prior,89278,1205,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19208,1200/band-query
+prior,89279,1206,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19209,1200/band-query
+prior,89280,1221,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19210,1200/band-query
+prior,89281,1222,intersections 16,,32.14749482123487,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,19211,1200/band-query
+prior,89282,1191,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,19212,1200/band-query
+prior,89287,1202,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19217,1200/band-query
+prior,89288,1203,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19218,1200/band-query
+prior,89289,1204,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19219,1200/band-query
+prior,89290,1205,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19220,1200/band-query
+prior,89291,1206,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19221,1200/band-query
+prior,89292,1221,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19222,1200/band-query
+prior,89293,1222,intersections 17,,24.718062023931402,47.86186599731445,pol:rus,pol:rus,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,19223,1200/band-query
+prior,89294,1191,intersections 18,,24.565980866018347,49.250043869018555,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,19224,1200/band-query
+prior,89318,1191,intersections 20,,22.949087525850608,50.2793083190918,pol:rus,pol:rus,,,contested:kingdom_of_hungary+rus,contested:kingdom_of_hungary+rus,,,19248,1200/band-query
+prior,89736,1221,Durrës AL 42,,19.45469,41.32355,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,19666,1200/band-query
+prior,89737,1222,Durrës AL 42,,19.45469,41.32355,pol:venice,pol:venice,,,contested:despotate_of_epirus+venice,contested:despotate_of_epirus+venice,,,19667,1200/band-query
+prior,90228,1221,Corfu GR ESYE22,,19.92016,39.62441,contested:byzantium+venice,contested:byzantium+venice,,,contested:byzantium+despotate_of_epirus+venice,contested:byzantium+despotate_of_epirus+venice,,,20158,1200/band-query
+prior,90229,1222,Corfu GR ESYE22,,19.92016,39.62441,contested:byzantium+venice,contested:byzantium+venice,,,contested:byzantium+despotate_of_epirus+venice,contested:byzantium+despotate_of_epirus+venice,,,20159,1200/band-query
+long1100,2940,1065,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2941,1093,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2942,1094,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2943,1095,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2944,1096,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2945,1098,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2958,1111,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2959,1126,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,2960,1127,Hvar,,16.44278,43.1725,pol:venice,pol:venice,,,,,,,,
+long1100,10224,1111,Vilnius,,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,10225,1126,Vilnius,,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,10226,1127,Vilnius,,25.2798,54.68916,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,10484,1098,Vladimir,,40.39976,56.13854,pol:rus,pol:rus,,,contested:principality_of_ryazan+rus,contested:principality_of_ryazan+rus,,,,
+long1100,10626,1065,Mozhaisk,,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10644,1111,Mozhaisk,,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10645,1126,Mozhaisk,,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10646,1127,Mozhaisk,,36.02722,55.50194,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10689,1065,Smolensk,,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10707,1111,Smolensk,,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10708,1126,Smolensk,,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10709,1127,Smolensk,,32.05088,54.77826,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,10875,1111,Minsk,,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,10876,1126,Minsk,,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,10877,1127,Minsk,,27.56653,53.90019,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,13231,1093,Polonnaruwa,,81.00274,7.93965,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13252,1093,Anuradhapura,,80.41306,8.31223,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13294,1093,Dambadeniya,,80.15,7.367,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13315,1093,Yapahuwa,,80.310746,7.816784,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13336,1093,Kurunegala,,80.3683,7.4839,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13357,1093,Jaffna,,80.00742,9.66845,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13378,1093,Kotte,,79.90708,6.88297,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13399,1093,Gampola,,80.5696,7.1643,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13420,1093,Kandy,,80.6336,7.2906,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13441,1093,Colombo,,79.84868,6.93548,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13462,1093,Trincomalee,,81.2289,8.5778,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,13483,1093,Galle,,80.2103,6.0461,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,20202,1065,Kievan Rus',,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,20220,1111,Kievan Rus',,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,20221,1126,Kievan Rus',,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,20222,1127,Kievan Rus',,31.935989636998155,54.54529571533203,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,20561,1094,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+long1100,20562,1095,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+long1100,20563,1096,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+long1100,20564,1098,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_croatia,pol:kingdom_of_croatia,,,,
+long1100,20577,1111,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,,
+long1100,20578,1126,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,,
+long1100,20579,1127,Republic of Venice,,17.439290962271784,43.04908752441406,pol:venice,pol:venice,,,pol:kingdom_of_hungary,pol:kingdom_of_hungary,,,,
+long1100,22261,1093,Kingdom of Polonnaruwa,,80.64939250152821,7.807313442230225,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,22596,1065,Principality of Smolensk,,33.72128987418722,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,22614,1111,Principality of Smolensk,,33.72128987418722,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,22615,1126,Principality of Smolensk,,33.72128987418722,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,22616,1127,Principality of Smolensk,,33.72128987418722,55.361860275268555,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,26398,1093,Jaffna,,80.0167,9.6647,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,27998,1098,"Bogolyubovo, Vladimir Oblast",,40.5308,56.1947,pol:rus,pol:rus,,,contested:principality_of_ryazan+rus,contested:principality_of_ryazan+rus,,,,
+long1100,29001,1065,Ostashkov,,33.1,57.15,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,29019,1111,Ostashkov,,33.1,57.15,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,29020,1126,Ostashkov,,33.1,57.15,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,29021,1127,Ostashkov,,33.1,57.15,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,38700,1111,Minsk,,27.565,53.902,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,38701,1126,Minsk,,27.565,53.902,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,38702,1127,Minsk,,27.565,53.902,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,38826,1111,Vilnius,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,38827,1126,Vilnius,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,38828,1127,Vilnius,,25.317,54.683,pol:rus,pol:rus,,,nested:principality_of_minsk+rus,nested:principality_of_minsk+rus,,,,
+long1100,42441,1065,Smolensk,,32.047,54.783,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,42459,1111,Smolensk,,32.047,54.783,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,42460,1126,Smolensk,,32.047,54.783,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,42461,1127,Smolensk,,32.047,54.783,pol:rus,pol:rus,,,nested:principality_of_smolensk+rus,nested:principality_of_smolensk+rus,,,,
+long1100,42589,1093,Anuradhapura,,80.383,8.35,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,
+long1100,42992,1098,Vladimir,,40.41,56.13,pol:rus,pol:rus,,,contested:principality_of_ryazan+rus,contested:principality_of_ryazan+rus,,,,
+long1100,43870,1093,Sri Lanka,,80.842,7.118,pol:chola,pol:chola,,,nested:kingdom_of_polonnaruwa+chola,nested:kingdom_of_polonnaruwa+chola,,,,

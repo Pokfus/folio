@@ -1,0 +1,125 @@
+key,id,label,description,classes,starts,ends,article
+Q1000124,Q1000124,Gansu Uyghur Kingdom,"kingdom established around c.848, by the Uyghur","[""Q417175""]","[""+0848-00-00T00:00:00Z@9""]","[""+1036-00-00T00:00:00Z@9""]",Ganzhou Uyghur Kingdom
+Q1045322,Q1045322,Kingdom of Nanzhao,"ancient kingdom situated in southeast Asian (including current day Yunnanm Guizhou, Sichuan provinces of China, Tibet, Vietnam, Cambodia) (738–902)","[""Q3024240""]","[""+0738-00-00T00:00:00Z@9""]","[""+0902-00-00T00:00:00Z@9""]",Nanzhao
+Q105092,Q105092,Kingdom of Mercia,one of the kingdoms of the Anglo-Saxon Heptarchy,"[""Q3024240"",""Q1151405""]","[""+0527-00-00T00:00:00Z@9""]","[""+0918-01-01T00:00:00Z@9""]",Mercia
+Q1051600,Q1051600,Duchy of Naples,Italian state (661–1137),"[""Q154547""]",[],"[""+1137-00-00T00:00:00Z@9""]",Duchy of Naples
+Q105313,Q105313,Kingdom of Wessex,Anglo-Saxon kingdom in the south of Great Britain,"[""Q3024240"",""Q417175""]","[""+0519-00-00T00:00:00Z@9""]","[""+0927-00-00T00:00:00Z@9""]",Wessex
+Q1065299,Q1065299,Principality of Salerno,Principality in Modern Day Italy from the 9th century to 11th,"[""Q208500""]","[""+0851-00-00T00:00:00Z@9""]","[""+1076-00-00T00:00:00Z@9""]",Principality of Salerno
+Q107299,Q107299,Kingdom of Northumbria,kingdom of the Angles (653–954),"[""Q3024240""]","[""+0653-00-00T00:00:00Z@9""]","[""+0954-01-01T00:00:00Z@9""]",Northumbria
+Q1108445,Q1108445,Kievan Rus',former federation of East Slavic tribes,"[""Q3024240"",""Q4389937"",""Q43702""]","[""+0882-00-00T00:00:00Z@9""]","[""+1240-00-00T00:00:00Z@9""]",Kievan Rus'
+Q111471,Q111471,Dál Riata,Gaelic overkingdom that included parts of western Scotland and northeastern Ulster in Ireland,"[""Q3024240""]","[""+0498-00-00T00:00:00Z@9""]","[""+0843-00-00T00:00:00Z@9""]",Dál Riata
+Q112039853,Q112039853,Foreign relations of the Byzantine Empire,military and diplomacy subjects of the Byzantine empire,"[""Q610018""]",[],[],Foreign relations of the Byzantine Empire
+Q11739,Q11739,Lahore,"capital of the Punjab province, Pakistan","[""Q515"",""Q1549591"",""Q902814"",""Q174844"",""Q11271835""]",[],[],Lahore
+Q118780154,Q118780154,Emirate of Sicily,Islamic principality that ruled the island of Sicily from 948 to 1091,"[""Q3024240""]","[""+0827-00-00T00:00:00Z@9""]","[""+1091-00-00T00:00:00Z@9""]",Emirate of Sicily
+Q1194765,Q1194765,Kamarupa,kingdom based around Assam (350-1140),"[""Q3024240""]","[""+0350-00-00T00:00:00Z@9""]","[""+1140-00-00T00:00:00Z@9""]",Kamarupa
+Q1235737,Q1235737,County of Aragon,countship (802-1035),"[""Q3024240"",""Q58001476"",""Q7695""]","[""+0802-00-00T00:00:00Z@9""]","[""+1035-00-00T00:00:00Z@9""]",County of Aragon
+Q1241847,Q1241847,Judicate of Arborea,historical kingdom of Sardinia,"[""Q3024240"",""Q742313""]","[""+0800-00-00T00:00:00Z@7""]","[""+1420-01-01T00:00:00Z@9""]",Judicate of Arborea
+Q124661,Q124661,Strathclyde,former local government region of Scotland,"[""Q2138167""]","[""+1975-05-16T00:00:00Z@11""]","[""+1996-00-00T00:00:00Z@9""]",Strathclyde
+Q12536,Q12536,Abbasid Caliphate,third Islamic caliphate (750–1517),"[""Q131401"",""Q7275"",""Q3024240"",""Q4204060"",""Q7275"",""Q6256""]","[""+0750-01-01T00:00:00Z@9""]","[""+1258-02-10T00:00:00Z@11""]",Abbasid Caliphate
+Q12567,Q12567,Vikings,"Norse people, farmers, merchants, explorers, raiders and pirates","[""Q11514315"",""Q11042"",""Q1292119"",""Q4204501""]","[""+0745-00-00T00:00:00Z@9""]",[],Vikings
+Q1280122,Q1280122,Principality of Capua,medieval State,"[""Q3024240"",""Q208500""]","[""+0900-00-00T00:00:00Z@9""]","[""+1156-00-00T00:00:00Z@9""]",Principality of Capua
+Q1297894,Q1297894,County of Ribagorza,medieval county,"[""Q3024240"",""Q58001476"",""Q353344""]","[""+0900-00-00T00:00:00Z@7""]","[""+1598-00-00T00:00:00Z@9""]",County of Ribagorza
+Q1311990,Q1311990,Grand Principality of Serbia,Medieval principality in Southeastern Europe,"[""Q208500""]","[""+1084-00-00T00:00:00Z@9""]","[""+1217-00-00T00:00:00Z@9""]",Grand Principality of Serbia
+Q13131807,Q13131807,Kingdom of Morgannwg,kingdom in south Wales,"[""Q3024240""]","[""+0580-00-00T00:00:00Z@8""]","[""+1093-00-00T00:00:00Z@9""]",Kingdom of Morgannwg
+Q133032,Q133032,Hungarians,ethnic group native to Central Europe,"[""Q41710"",""Q33829""]","[""-4000-00-00T00:00:00Z@6""]",[],Hungarians
+Q1332305,Q1332305,Lavo Kingdom,kingdom in central Thailand (until 1388),"[""Q3024240"",""Q1250464""]","[""+0700-00-00T00:00:00Z@7""]","[""+1388-01-01T00:00:00Z@9""]",Lavo Kingdom
+Q1337854,Q1337854,Emirate of Córdoba,independent emirate in the Iberian Peninsula (756–929),"[""Q189898"",""Q3024240""]","[""+0756-00-00T00:00:00Z@9""]","[""+0929-00-00T00:00:00Z@9""]",Umayyad state of Córdoba
+Q13522657,Q13522657,Roussillon,former province of France,"[""Q209495""]","[""+1659-01-01T00:00:00Z@9""]","[""+1790-02-09T00:00:00Z@11""]",Roussillon
+Q138803,Q138803,Qarmatians,religious group,"[""Q111252415"",""Q13414953""]","[""+0800-00-00T00:00:00Z@7""]",[],Qarmatians
+Q139377,Q139377,Kingdom of Aksum,trading nation in the area of Eritrea and Northern Ethiopia,"[""Q3024240"",""Q1250464"",""Q11514315"",""Q1309121""]","[""-0400-00-00T00:00:00Z@7""]","[""+0960-00-00T00:00:00Z@9""]",Kingdom of Aksum
+Q146246,Q146246,Francia,Frankish Kingdom from 481 to 843,"[""Q5402094"",""Q3024240""]","[""+0481-00-00T00:00:00Z@9""]","[""+0843-00-00T00:00:00Z@9""]",Francia
+Q1469742,Q1469742,Sunda Kingdom,former kingdom in Indonesia,"[""Q3024240""]","[""+0669-00-00T00:00:00Z@9""]","[""+1579-00-00T00:00:00Z@9""]",Sunda Kingdom
+Q1514510,Q1514510,County of Urgell,Medieval Catalonian county (785–1413),"[""Q58001476"",""Q3024240""]","[""+0785-01-01T00:00:00Z@9""]","[""+1413-01-01T00:00:00Z@9""]",County of Urgell
+Q153080,Q153080,East Francia,country in Western Europe from 843 to 962; predecessor to the Kingdom of Germany,"[""Q3624078"",""Q3024240""]","[""+0843-00-00T00:00:00Z@9""]","[""+0962-00-00T00:00:00Z@9""]",East Francia
+Q1541642,Q1541642,County of Besalú,historical state,"[""Q58001476"",""Q3024240""]","[""+0988-01-01T00:00:00Z@9""]","[""+1111-01-01T00:00:00Z@9""]",County of Besalú
+Q1541787,Q1541787,County of Pallars,countship,"[""Q3024240"",""Q58001476""]","[""+0870-01-01T00:00:00Z@9""]","[""+1011-01-01T00:00:00Z@9""]",County of Pallars
+Q154816,Q154816,Kingdom of the Iberians,"medieval Georgian principality and kingdom, succeeding the Principality of Iberia","[""Q1250464"",""Q3024240""]","[""+0888-00-00T00:00:00Z@9""]","[""+1008-00-00T00:00:00Z@9""]",Kingdom of the Iberians
+Q15487,Q15487,Berga,"municipality in Catalonia, Catalonia","[""Q33146843""]",[],[],Berga
+Q156108,Q156108,Obotrites,"ethnic group, Independent confederation of Polabian Slavic tribes","[""Q4204501""]",[],[],Obotrites
+Q1627675,Q1627675,Pyu city-states,group of city-states in present-day Myanmar,"[""Q8432"",""Q2472587"",""Q3024240""]","[""-0200-00-00T00:00:00Z@7""]","[""+1050-00-00T00:00:00Z@9""]",Pyu city-states
+Q170174,Q170174,Papal States,territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870,"[""Q3024240"",""Q3624078"",""Q10551526"",""Q4592997"",""Q107230986""]","[""+0754-00-00T00:00:00Z@9""]","[""+1870-09-20T00:00:00Z@11""]",Papal States
+Q1709337,Q1709337,Emirate of Nekor,emirate centered in the Rif area of present-day Morocco (710-1019),"[""Q189898"",""Q3024240""]","[""+0710-00-00T00:00:00Z@9""]","[""+1019-00-00T00:00:00Z@9""]",Emirate of Nekor
+Q172579,Q172579,Kingdom of Italy,kingdom in Southern Europe from 1861 to 1946,"[""Q3624078"",""Q3024240"",""Q20181813""]","[""+1861-03-17T00:00:00Z@11""]","[""+1946-06-18T00:00:00Z@11""]",Kingdom of Italy
+Q173282,Q173282,Khazars,historical semi-nomadic Turkic ethnic group,"[""Q4204501""]","[""+0618-00-00T00:00:00Z@9""]","[""+1048-01-01T00:00:00Z@9""]",Khazars
+Q1761381,Q1761381,Giudicato of Logudoro,historical state of Sardinia,"[""Q742313"",""Q3024240"",""Q253836""]","[""+0800-00-00T00:00:00Z@7""]","[""+1259-01-01T00:00:00Z@9""]",Judicate of Logudoro
+Q185488,Q185488,Volga Bulgaria,600s–1200s Bulgar state on the Volga River,"[""Q3024240"",""Q3624078"",""Q2067184""]","[""+0601-00-00T00:00:00Z@7""]","[""+1240-00-00T00:00:00Z@9""]",Volga Bulgaria
+Q187897,Q187897,Tolteca,"pre-columbian civilization in Tula, Hidalgo, Mexico","[""Q103817""]","[""+0650-00-00T00:00:00Z@8""]","[""+1168-00-00T00:00:00Z@9""]",Toltec
+Q187985,Q187985,Tibetan people,East Asian ethnic group native to Tibet,"[""Q41710"",""Q858804""]",[],[],Tibetans
+Q193152,Q193152,Great Moravia,9th-century Slavic state,"[""Q3024240"",""Q3624078"",""Q208500""]","[""+0833-00-00T00:00:00Z@9""]","[""+0907-01-01T00:00:00Z@9""]",Great Moravia
+Q193292,Q193292,Heian period,"last major division of classical Japanese history (794 to 1185), named after the capital city of Heian-kyō, or modern Kyōto","[""Q11514315""]","[""+0794-00-00T00:00:00Z@9""]","[""+1185-00-00T00:00:00Z@9""]",Heian period
+Q1990528,Q1990528,Alid dynasties of northern Iran,Iranian dynasty,"[""Q164950""]","[""+0864-00-00T00:00:00Z@9""]","[""+0928-00-00T00:00:00Z@9""]",Alid dynasties of northern Iran
+Q1991742,Q1991742,Kingdom of Alba,medieval kingdom in Scotland,"[""Q3024240""]","[""+0900-00-00T00:00:00Z@7""]","[""+1286-00-00T00:00:00Z@9""]",Kingdom of Alba
+Q201705,Q201705,Khmer Empire,802–1431 empire in Southeast Asia,"[""Q48349"",""Q11042"",""Q11514315"",""Q3024240""]","[""+0802-00-00T00:00:00Z@9""]","[""+1431-01-01T00:00:00Z@9""]",Khmer Empire
+Q202266,Q202266,Margaret I of Denmark,"Queen of Denmark, Norway, and Sweden","[""Q5""]",[],[],Margaret I of Denmark
+Q203817,Q203817,First Bulgarian Empire,medieval Bulgar-Slavic and later Bulgarian state that existed in Southeastern Europe between the 7th and 11th centuries AD.,"[""Q48349"",""Q3024240"",""Q2067184""]","[""+0681-00-00T00:00:00Z@9""]","[""+1018-00-00T00:00:00Z@9""]",First Bulgarian Empire
+Q206789,Q206789,Ghana Empire,West African empire based in modern-day Mauritania and Mali (c. 200–c. 1200s),"[""Q3024240""]","[""+0100-00-00T00:00:00Z@9""]","[""+1200-00-00T00:00:00Z@7""]",Ghana Empire
+Q207017,Q207017,Ziyadid dynasty,dynasty,"[""Q164950""]",[],[],Ziyadid dynasty
+Q207600,Q207600,Aghlabids,dynasty,"[""Q164950"",""Q3024240"",""Q189898""]","[""+0800-00-00T00:00:00Z@9""]","[""+0909-03-21T00:00:00Z@11""]",Aghlabid dynasty
+Q2118293,Q2118293,Oghuz Khagan,"legendary khan of the Turkic people, eponymous ancestor of Oghuz Turks","[""Q13002315""]",[],[],Oghuz Khagan
+Q213649,Q213649,Viking Age,the period of European history characterised by Viking raids and trading,"[""Q11514315"",""Q15401633""]","[""+0793-00-00T00:00:00Z@9""]","[""+1066-00-00T00:00:00Z@9""]",Viking Age
+Q2162698,Q2162698,Duchy of Bohemia,historical country,"[""Q3024240"",""Q154547"",""Q26830017""]","[""+0870-00-00T00:00:00Z@9""]","[""+1198-00-00T00:00:00Z@9""]",Duchy of Bohemia
+Q216786,Q216786,Champa,Cham polities on the coast of central and southern Vietnam (2nd century–1832),"[""Q1250464"",""Q48349"",""Q8432"",""Q1620908"",""Q3024240""]","[""+0192-00-00T00:00:00Z@9""]","[""+1832-01-01T00:00:00Z@9""]",Champa
+Q229,Q229,Cyprus,country in the Mediterranean Sea,"[""Q3624078"",""Q112099"",""Q51576574"",""Q11396118"",""Q7275"",""Q6256"",""Q15239622""]","[""+1960-08-16T00:00:00Z@11""]",[],Cyprus
+Q2297073,Q2297073,Giudicato of Cagliari,medieval kingdom in Sardinia,"[""Q742313"",""Q3024240""]","[""+1000-00-00T00:00:00Z@9""]","[""+1258-00-00T00:00:00Z@9""]",Judicate of Cagliari
+Q231392,Q231392,Kingdom of Asturias,former kingdom on the Iberian Peninsula,"[""Q3024240"",""Q417175""]","[""+0718-00-00T00:00:00Z@9""]","[""+0910-00-00T00:00:00Z@9"",""+0924-00-00T00:00:00Z@9""]",Kingdom of Asturias
+Q23148,Q23148,Cornwall,historic county of England and Celtic nation,"[""Q1138494"",""Q3024240""]",[],[],Cornwall
+Q234197,Q234197,Srivijaya,empire based on the island of Sumatra from 650 to around 1025,"[""Q3024240""]","[""+0650-00-00T00:00:00Z@9""]","[""+1377-01-01T00:00:00Z@9""]",Srivijaya
+Q2379418,Q2379418,Classic Veracruz culture,cultural area of the present-day Mexican state of Veracruz,"[""Q465299""]",[],[],Classic Veracruz culture
+Q2456191,Q2456191,Kingdom of Seisyllwg,kingdom in west Britain,"[""Q3024240""]","[""+0680-00-00T00:00:00Z@9""]","[""+0920-00-00T00:00:00Z@9""]",Seisyllwg
+Q2477776,Q2477776,Kimek Khanate,Medieval Turkic state formed by the Kimek and Kipchak people,"[""Q3024240""]","[""+0743-00-00T00:00:00Z@9""]","[""+1220-00-00T00:00:00Z@9""]",Kimak–Kipchak confederation
+Q255931,Q255931,Haripuñjaya,"Mon kingdom in the north of present day Thailand, in the centuries before the Thais moved into the area","[""Q3024240""]","[""+0661-00-00T00:00:00Z@9""]","[""+1292-01-01T00:00:00Z@9""]",Haripuñjaya
+Q2576305,Q2576305,Duchy of Croatia,medieval state in the former Roman province of Dalmatia,"[""Q3024240""]","[""+0700-00-00T00:00:00Z@7""]","[""+0925-00-00T00:00:00Z@9""]",Duchy of Croatia
+Q2594661,Q2594661,Kingdom of Gwent,kingdom in South Wales,"[""Q3024240""]","[""+0430-00-00T00:00:00Z@8""]","[""+0950-00-00T00:00:00Z@8""]",Kingdom of Gwent
+Q2622868,Q2622868,Bagratid Armenia,Armenian state ruled by the Bagratuni dynasty (885–1045),"[""Q3024240"",""Q417175""]","[""+0884-00-00T00:00:00Z@9""]","[""+1045-01-01T00:00:00Z@9""]",Bagratid Armenia
+Q26397,Q26397,Nitra,city in Slovakia,"[""Q515"",""Q6784672""]","[""+0826-00-00T00:00:00Z@9""]",[],Nitra
+Q2662180,Q2662180,Qocho,Uyghur kingdom (832-1132),"[""Q3024240""]",[],"[""+1335-01-01T00:00:00Z@9""]",Qocho
+Q267816,Q267816,Duchy of Benevento,duchy,"[""Q154547""]","[""+0570-00-00T00:00:00Z@8""]","[""+1081-01-01T00:00:00Z@9""]",Duchy of Benevento
+Q2723760,Q2723760,Giudicato of Gallura,medieval kingdom in Sardinia,"[""Q742313"",""Q3024240""]","[""+0800-00-00T00:00:00Z@7""]","[""+1296-01-01T00:00:00Z@9""]",Judicate of Gallura
+Q28322,Q28322,Balhae,ancient kingdom in Asia (698–926),"[""Q3024240""]","[""+0698-00-00T00:00:00Z@9""]","[""+0926-01-01T00:00:00Z@9""]",Parhae
+Q28567,Q28567,Maya civilization,Mesoamerican former civilization,"[""Q8432"",""Q16887380"",""Q28171280"",""Q202390""]","[""-2000-00-00T00:00:00Z@6""]","[""+1521-00-00T00:00:00Z@9""]",Maya civilization
+Q2899771,Q2899771,Principality of Hungary,predecessor of the Kingdom of Hungary,"[""Q3624078"",""Q3024240""]","[""+0895-00-00T00:00:00Z@9""]","[""+1000-00-00T00:00:00Z@9""]",Principality of Hungary
+Q33235,Q33235,Upper Burgundy,former country,"[""Q3024240"",""Q1250464""]","[""+0888-00-00T00:00:00Z@9""]","[""+0933-00-00T00:00:00Z@9""]",Upper Burgundy
+Q33242,Q33242,Lower Burgundy,former country,"[""Q3024240""]","[""+0855-09-19T00:00:00Z@11""]","[""+0933-00-00T00:00:00Z@9""]",Lower Burgundy
+Q339271,Q339271,Danelaw,historical name given to part of England ruled by the Danes,"[""Q4835091""]",[],[],Danelaw
+Q34217,Q34217,Oxford,"city in Oxfordshire, England","[""Q1357964"",""Q1187811"",""Q7897276"",""Q515""]","[""+1000-00-00T00:00:00Z@7""]",[],Oxford
+Q3432153,Q3432153,Sajids,Iranian Muslim dynasty ruling of Azerbaijan and Aran (889–929),"[""Q164950""]","[""+0889-00-00T00:00:00Z@9""]","[""+0929-00-00T00:00:00Z@9""]",Sajid dynasty
+Q402580,Q402580,Mataram kingdom,former Hindu-Buddhist kingdom in Java,"[""Q3024240"",""Q417175""]","[""+0716-00-00T00:00:00Z@9""]","[""+1016-00-00T00:00:00Z@9""]",Mataram kingdom
+Q43100,Q43100,Kashmir,"disputed territory between China, India and Pakistan","[""Q15239622"",""Q5284036""]",[],[],Kashmir
+Q431575,Q431575,Idrisid dynasty,Arab Muslim dynasty that ruled parts of present-day Morocco and parts of western Algeria,"[""Q164950"",""Q3024240""]","[""+0788-00-00T00:00:00Z@9""]","[""+0974-00-00T00:00:00Z@9""]",Idrisid dynasty
+Q449639,Q449639,Alodia,medieval Nubian kingdom,"[""Q3024240"",""Q839954"",""Q6256"",""Q19953632""]","[""+0600-00-00T00:00:00Z@7""]","[""+1504-00-00T00:00:00Z@9""]",Alodia
+Q45310,Q45310,Saffarid dynasty,"Iranian dynasty ruling Sistan, Khorasan and Central Iran (861–1003)","[""Q164950"",""Q39082339""]","[""+0861-00-00T00:00:00Z@9""]","[""+1003-01-01T00:00:00Z@9""]",Saffarid dynasty
+Q46370,Q46370,West Francia,former kingdom (843–987),"[""Q3024240""]","[""+0843-00-00T00:00:00Z@9""]","[""+0987-00-00T00:00:00Z@9""]",West Francia
+Q478805,Q478805,Ancestral Puebloans,ancient Native American culture in Four Corners region of the United States,"[""Q4204501"",""Q465299"",""Q8432""]","[""-1200-00-00T00:00:00Z@7""]","[""+1300-00-00T00:00:00Z@7""]",Ancestral Puebloans
+Q486181,Q486181,Samanid dynasty,Iranian dynasty ruling Khorasan and Transoxiana (819–999),"[""Q164950""]","[""+0819-00-00T00:00:00Z@9""]","[""+0999-00-00T00:00:00Z@9""]",Samanid dynasty
+Q494354,Q494354,Karakhanid Khanate,Turkic dynasty,"[""Q3024240"",""Q26883974"",""Q331644"",""Q8436""]","[""+0840-00-00T00:00:00Z@9""]","[""+1212-01-01T00:00:00Z@9""]",Kara-Khanid Khanate
+Q4948,Q4948,Republic of Venice,"former state (697–1797) controlling, at various times, parts of northeastern Italy, the Balkans, and Mediterranean islands","[""Q3624078"",""Q62825"",""Q3024240""]","[""+0697-00-00T00:00:00Z@9""]","[""+1797-05-12T00:00:00Z@11""]",Republic of Venice
+Q4962,Q4962,,Wikimedia disambiguation page,"[""Q4167410""]",[],[],Georgia
+Q5032034,Q5032034,Chandra dynasty,ancient Indian dynasty of Bengal region,"[""Q164950""]",[],[],Chandra dynasty
+Q5324,Q5324,Gurjara-Pratihara,dynasty that ruled northern India from 6th to 11th century,"[""Q13417114"",""Q3024240"",""Q11514315""]","[""+0800-00-00T00:00:00Z@7""]","[""+1036-01-01T00:00:00Z@9""]",Pratihara dynasty
+Q5519387,Q5519387,Galuh Kingdom,former kingdom in Indonesia,"[""Q3024240""]","[""+0669-00-00T00:00:00Z@9""]","[""+1482-00-00T00:00:00Z@9""]",Galuh Kingdom
+Q5636647,Q5636647,Habbari dynasty,9th century Muslim dynasty in Sindh,"[""Q164950""]",[],[],Habbari Emirate
+Q5724,Q5724,Anuradhapura,"city in North Central Province, Sri Lanka","[""Q4588528"",""Q515"",""Q839954""]",[],[],Anuradhapura
+Q603771,Q603771,Emirate of Crete,Muslim state that existed on the Mediterranean island of Crete from the late 820s to the reconquest of the island by the Byzantine Empire in 961,"[""Q189898"",""Q3024240""]","[""+0820-00-00T00:00:00Z@8""]","[""+0961-00-00T00:00:00Z@9""]",Emirate of Crete
+Q638064,Q638064,Shirvan,historical region in Azerbaijan,"[""Q1620908"",""Q3024240""]","[""+0400-00-00T00:00:00Z@7""]",[],Shirvan
+Q6673921,Q6673921,Lotharingia,Former medieval kingdom and duchy (855-959),"[""Q3024240""]","[""+0855-01-01T00:00:00Z@9""]","[""+0959-01-01T00:00:00Z@9""]",Lotharingia
+Q668412,Q668412,Pala Empire,kingdom In North India,"[""Q3024240""]","[""+0750-00-00T00:00:00Z@9""]","[""+1174-00-00T00:00:00Z@9""]",Pala Empire
+Q6806806,Q6806806,Chola Empire,South Indian kingdom (848 CE–1070 CE),"[""Q48349"",""Q3024240""]","[""+0848-00-00T00:00:00Z@9""]","[""+1279-00-00T00:00:00Z@9""]",Chola Empire
+Q698239,Q698239,Later Baekje,former country,"[""Q3024240""]","[""+0892-00-00T00:00:00Z@9""]","[""+0936-00-00T00:00:00Z@9""]",Later Paekche
+Q7038,Q7038,Girona,"municipality and capital city of the Province of Girona, Catalonia, Spain","[""Q33146843""]",[],[],Girona
+Q715257,Q715257,Later Silla,former Korean kingdom,"[""Q3024240"",""Q3624078""]","[""+0668-00-00T00:00:00Z@9""]","[""+0892-00-00T00:00:00Z@9""]",Unified Silla
+Q726798,Q726798,Tulunids,Independent Egyptian Emirate,"[""Q164950""]","[""+0868-00-00T00:00:00Z@9""]","[""+0905-00-00T00:00:00Z@9""]",Tulunids
+Q769782,Q769782,Kingdom of Powys,medieval kingdom in mid-Wales,"[""Q3024240"",""Q1798550""]","[""+0500-00-00T00:00:00Z@7""]","[""+1160-01-01T00:00:00Z@9""]",Kingdom of Powys
+Q771193,Q771193,Kingdom of Brittany,short-lived vassal-state of the Frankish Empire,"[""Q3624078"",""Q3024240""]","[""+0851-00-00T00:00:00Z@9""]","[""+0939-00-00T00:00:00Z@9""]",Kingdom of Brittany
+Q784963,Q784963,Anglo-Saxon England,historical land roughly corresponding to present-day England,"[""Q3024240""]",[],"[""+1066-00-00T00:00:00Z@9""]",History of Anglo-Saxon England
+Q7903,Q7903,Casablanca,largest city of Morocco,"[""Q515""]",[],[],Casablanca
+Q816814,Q816814,Kingdom of Gwynedd,"kingdom in northwest Wales, 401–1283","[""Q417175"",""Q3024240""]","[""+0401-00-00T00:00:00Z@9""]","[""+1216-00-00T00:00:00Z@9""]",Kingdom of Gwynedd
+Q829356,Q829356,Kingdom of Makuria,Nubian kingdom in present-day Northern Sudan and Southern Egypt,"[""Q3024240"",""Q417175""]","[""+0500-00-00T00:00:00Z@7""]","[""+1518-00-00T00:00:00Z@9""]",Makuria
+Q83142,Q83142,Yenisei Kirghiz,Turkic people who dwelled along the upper Yenisei River in the southern portion of the Minusinsk Depression from the 3rd century BCE to the 13th century CE,"[""Q41710""]",[],[],Yenisei Kyrgyz
+Q844910,Q844910,Pandya dynasty,ancient Tamil dynasty of south India,"[""Q164950"",""Q3024240""]","[""-0300-00-00T00:00:00Z@9""]","[""+1650-00-00T00:00:00Z@9""]",Pandya dynasty
+Q849967,Q849967,Celtic Britons,ancient Celtic people who lived in Great Britain from the Iron Age through the Roman and Sub-Roman periods,"[""Q4204501""]","[""-1200-00-00T00:00:00Z@7""]",[],Celtic Britons
+Q856691,Q856691,Rashtrakuta dynasty,early medieval period Indian dynasty (r. mid-6th to 10th century),"[""Q164950"",""Q3024240"",""Q48349""]","[""+0753-00-00T00:00:00Z@9""]","[""+0982-00-00T00:00:00Z@9""]",Rashtrakuta Empire
+Q888574,Q888574,Pagan kingdom,Burmese kingdom (849–1297),"[""Q3024240""]","[""+0849-12-23T00:00:00Z@11""]","[""+1297-12-17T00:00:00Z@11""]",Pagan Kingdom
+Q914898,Q914898,Kingdom of Khotan,Iranian Saka Buddhist kingdom (56–1006),"[""Q3024240""]","[""+0056-00-00T00:00:00Z@9""]","[""+1006-00-00T00:00:00Z@9""]",Kingdom of Khotan
+Q940123,Q940123,Rustamid dynasty,Ibadi ruling house in Maghreb,"[""Q164950"",""Q1250464"",""Q3024240""]","[""+0767-00-00T00:00:00Z@9"",""+0777-00-00T00:00:00Z@9""]","[""+0909-00-00T00:00:00Z@9""]",Rustamid dynasty
+Q954585,Q954585,Kingdom of Brycheiniog,small kingdom in mid Wales,"[""Q3024240"",""Q417175""]","[""+0450-00-00T00:00:00Z@8""]","[""+1045-00-00T00:00:00Z@8""]",Brycheiniog
+Q9683,Q9683,Tang dynasty,empire in the China proper between 618 and 907 AD,"[""Q50068795"",""Q11042"",""Q1292119"",""Q11514315"",""Q12857432""]","[""+0618-00-00T00:00:00Z@9"",""+0618-00-00T00:00:00Z@9""]","[""+0907-01-01T00:00:00Z@9"",""+0907-00-00T00:00:00Z@9""]",Tang dynasty

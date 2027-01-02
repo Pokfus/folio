@@ -1,0 +1,111 @@
+[
+  {
+    "file": "history-wars.bin",
+    "delta": [
+      "history",
+      "sections"
+    ],
+    "other_history": [
+      "epochs",
+      "sliceOf"
+    ],
+    "orig": {
+      "vertices": 132927,
+      "arcs": 46858,
+      "faces": 649,
+      "entities": 179,
+      "steps": 665
+    },
+    "installed": {
+      "vertices": 132927,
+      "arcs": 46858,
+      "faces": 649,
+      "entities": 179,
+      "steps": 665
+    },
+    "header": [
+      315620,
+      315664
+    ],
+    "sources": [
+      31017,
+      31017
+    ],
+    "body_equal": true
+  },
+  {
+    "file": "history-ww2.bin",
+    "delta": [
+      "history",
+      "sections"
+    ],
+    "other_history": [
+      "epochs",
+      "sliceOf"
+    ],
+    "orig": {
+      "vertices": 186648,
+      "arcs": 67174,
+      "faces": 382,
+      "entities": 23,
+      "steps": 389
+    },
+    "installed": {
+      "vertices": 186648,
+      "arcs": 67174,
+      "faces": 382,
+      "entities": 23,
+      "steps": 389
+    },
+    "header": [
+      402572,
+      402616
+    ],
+    "sources": [
+      31017,
+      31017
+    ],
+    "body_equal": true
+  },
+  {
+    "file": "history.bin",
+    "delta": [
+      "history",
+      "faceClass",
+      "arcClass",
+      "arcEmpty",
+      "faceKm2",
+      "faceAnchor",
+      "counts",
+      "entities",
+      "steps",
+      "sections"
+    ],
+    "other_history": [
+      "epochs"
+    ],
+    "orig": {
+      "vertices": 613590,
+      "arcs": 160578,
+      "faces": 5084,
+      "entities": 791,
+      "steps": 5535
+    },
+    "installed": {
+      "vertices": 613624,
+      "arcs": 160579,
+      "faces": 5085,
+      "entities": 792,
+      "steps": 5536
+    },
+    "header": [
+      1173500,
+      1173800
+    ],
+    "sources": [
+      31017,
+      31017
+    ],
+    "body_equal": false
+  }
+]

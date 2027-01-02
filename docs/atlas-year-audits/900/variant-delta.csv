@@ -1,0 +1,31 @@
+frame,ref,actual,mode,ready,exact,missing,unexpected,pixels,added,lost,added_labels,lost_labels,ids,labels,layout,marks,seat_intervals,seats,stack,selection
+original-d-Asturias-map,original-d-Asturias-map,900,map,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-d-Asturias-full,original-d-Asturias-full,900,full,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-d-Asturias-personal,original-d-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-d-Burgundy-map,original-d-Burgundy-map,900,map,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-d-Burgundy-full,original-d-Burgundy-full,900,full,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-d-Burgundy-personal,original-d-Burgundy-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+package-d-Asturias-map,original-d-Asturias-map,900,map,True,True,[],[],80692,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+package-d-Asturias-full,original-d-Asturias-full,900,full,True,True,[],[],81889,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+package-d-Asturias-personal,original-d-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False
+package-d-Burgundy-map,original-d-Burgundy-map,900,map,True,True,[],[],49665,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""],[""pol:upper_burgundy"",""UPPER BURGUNDY""]]","[[""reg:1159103103"",""JURA MOUNTAINS""]]",True,True,True,False,True,False,False,False
+package-d-Burgundy-full,original-d-Burgundy-full,900,full,True,True,[],[],50964,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""],[""pol:upper_burgundy"",""UPPER BURGUNDY""]]",[],True,True,True,False,True,False,False,False
+package-d-Burgundy-personal,original-d-Burgundy-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False
+reduced-d-Asturias-map,original-d-Asturias-map,900,map,True,True,[],[],80692,"[""pol:kingdom_of_asturias""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+reduced-d-Asturias-full,original-d-Asturias-full,900,full,True,True,[],[],81889,"[""pol:kingdom_of_asturias""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+reduced-d-Asturias-personal,original-d-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False
+original-p-Asturias-map,original-p-Asturias-map,900,map,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-p-Asturias-full,original-p-Asturias-full,900,full,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-p-Asturias-personal,original-p-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-p-Burgundy-map,original-p-Burgundy-map,900,map,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-p-Burgundy-full,original-p-Burgundy-full,900,full,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+original-p-Burgundy-personal,original-p-Burgundy-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,False,False,False,False
+package-p-Asturias-map,original-p-Asturias-map,900,map,True,True,[],[],22761,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+package-p-Asturias-full,original-p-Asturias-full,900,full,True,True,[],[],23977,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+package-p-Asturias-personal,original-p-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False
+package-p-Burgundy-map,original-p-Burgundy-map,900,map,True,True,[],[],5511,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:upper_burgundy"",""UPPER BURGUNDY""]]",[],True,True,True,False,True,False,False,False
+package-p-Burgundy-full,original-p-Burgundy-full,900,full,True,True,[],[],5689,"[""pol:kingdom_of_asturias"",""pol:upper_burgundy""]",[],"[[""pol:upper_burgundy"",""UPPER BURGUNDY""]]",[],True,True,True,False,True,False,False,False
+package-p-Burgundy-personal,original-p-Burgundy-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False
+reduced-p-Asturias-map,original-p-Asturias-map,900,map,True,True,[],[],22847,"[""pol:kingdom_of_asturias""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+reduced-p-Asturias-full,original-p-Asturias-full,900,full,True,True,[],[],23977,"[""pol:kingdom_of_asturias""]",[],"[[""pol:kingdom_of_asturias"",""KINGDOM OF ASTURIAS""]]",[],True,True,True,False,True,False,False,False
+reduced-p-Asturias-personal,original-p-Asturias-personal,900,personal,True,True,[],[],0,[],[],[],[],False,False,False,False,True,False,False,False

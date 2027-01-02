@@ -1,0 +1,15 @@
+# Local audit and concurrent work
+
+The pinned BEFORE is `6f2a3fce93280c954a37b124aa01ccd6067d1b81` on work. All local changes since it are confined to the 900 audit documentation. The [first fetch](worklog.md), [ancestry](ancestry.csv), [snapshot during review](branches.csv), [incoming file list](incoming-files.csv) and [incoming assets](incoming-artifacts.csv) are separate from the final remote check below. No new history was installed.
+
+* At the start the remote refspec tracked main only. Both heads were explicitly fetched. PR #1310 was already in main. There was then no review on work.
+* During the audit [#1311](https://github.com/Pokfus/folio/pull/1311) used work for unrelated material. A push then would have changed that review. The [intervening record](subsequent.csv) captures it open. It subsequently **merged at 01:37:28 UTC** on 31 December 2026 as `44c86d0233ec5f2396c5540805a4461a21887f6b`. This is a separate observation from the earlier snapshot.
+* At 01:38 UTC, remote main at that merge and work at `c502647a22d1356ee0c51bbcbb1e4840f2f7c9f8` shared tree `2058ab08617e59371d25a9f7b3524ab9413b8910`, including version 1.2456. Main had one extra merge commit. The merge base of the local documentation and both remotes remained 6f2a3fce9. Main and remote work carried 26 and 25 commits respectively since it. No unrelated review was imported. No new push was made.
+* New changes on the line include #1312's Pavia town, 806-only Charlemagne pack, credits, three glossary windows and the application and card work in #1313–16 and #1311. The underlying political history was identical at these tips. This is a source comparison. No live result for the intervening releases is represented as an original capture.
+* A later implementation needs to preserve both lines of work, refresh the manifest on the integrated baseline and protect that incoming data separately. Recheck derivative questions, glyph and label settings, map and window routes, Pavia, glossary, packs, credits and additions before attributing changes. No remote integration, release, branch change or PR operation is authorized by the review alone.
+
+## Publication
+
+Publication is deferred. [CI records](ci-runs.csv) and [failed assertions](ci-comparison.csv) concern the actual earlier checkouts. No audit push or PR check exists. [The later run status](concurrent-ci.csv) records a point-in-time read for the other revisions. Do not treat a cancelled, pending or queued run as evidence of passing or failing. No retry or workflow cancellation was requested.
+
+The 01:45:53 UTC fetch again returned the same main and work tips. The 01:46 UTC GitHub check found open #961, #1268 and #1285 on other branches, none for head work. #1311 was already closed and merged. The main run on 44c86d023 was pending. The #1311 PR run was queued. The work push run and the previous main push were cancelled. All are independent of this unpushed documentation. Local evidence remains on work at the pinned base, with no attempt to overwrite the remote commits. Fetch both again and recheck reviews immediately before any separately authorized publication.

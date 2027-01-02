@@ -1,0 +1,469 @@
+{
+ "stage": "original and isolated trials only",
+ "branch": "work",
+ "base": "6f2a3fce93280c954a37b124aa01ccd6067d1b81",
+ "date": "0900-12-31 Gregorian",
+ "julian": "0900-12-26",
+ "weekday": "Friday",
+ "noon_jdn": 2050143,
+ "approval": null,
+ "installed": null,
+ "performance_pair": "reserved",
+ "push": null,
+ "ci": "ci-comparison.csv",
+ "source": {
+  "rows": 1022,
+  "parts": 3713,
+  "focal": {
+   "outside focal years": 867,
+   "retain current scope": 39,
+   "hold gap": 100,
+   "recommend neutral 879–909": 1,
+   "retain presence": 3,
+   "relationship only": 11,
+   "hold neutral trial 900–910": 1
+  },
+  "disposition": "disposition.csv",
+  "notes": "row-notes.csv",
+  "residual_sides": 791,
+  "residual_pieces": 840
+ },
+ "before": [
+  {
+   "year": "899",
+   "raw": "123",
+   "starts": "17",
+   "ends": "35",
+   "bracket": "6",
+   "children": "16",
+   "components": "270",
+   "faces": "33",
+   "entities": "33",
+   "linked": "20",
+   "neutral": "13",
+   "nested": "0",
+   "disputed": "0",
+   "presence": "2",
+   "extents": "0",
+   "fronts": "0",
+   "seats": "11"
+  },
+  {
+   "year": "900",
+   "raw": "120",
+   "starts": "32",
+   "ends": "0",
+   "bracket": "6",
+   "children": "15",
+   "components": "274",
+   "faces": "31",
+   "entities": "31",
+   "linked": "20",
+   "neutral": "11",
+   "nested": "0",
+   "disputed": "0",
+   "presence": "2",
+   "extents": "0",
+   "fronts": "0",
+   "seats": "11"
+  },
+  {
+   "year": "901",
+   "raw": "120",
+   "starts": "0",
+   "ends": "0",
+   "bracket": "6",
+   "children": "15",
+   "components": "274",
+   "faces": "31",
+   "entities": "31",
+   "linked": "20",
+   "neutral": "11",
+   "nested": "0",
+   "disputed": "0",
+   "presence": "2",
+   "extents": "0",
+   "fronts": "0",
+   "seats": "11"
+  }
+ ],
+ "prior": {
+  "total": 91022,
+  "exceptions": 41,
+  "known_changes": "prior-meta.csv",
+  "donors": 289,
+  "replayed_title_targets": 119
+ },
+ "prices": {
+  "original": {
+   "bytes": "12396320",
+   "hash": "ea8fa360614d6c87cbb8b5376281589cfde87377f9c9c25bef5e2efff1cd4a38",
+   "delta": "0",
+   "index": "58337",
+   "index_delta": "0",
+   "source_delta": "0",
+   "remaining": "1662",
+   "project_only": "12396320"
+  },
+  "zero": {
+   "bytes": "409864",
+   "hash": "780622d0a473f165661dca0c53c2b669ee170d490cdb7da58210bf7e4c5fad1a",
+   "delta": "0",
+   "index": "58337",
+   "index_delta": "0",
+   "source_delta": "0",
+   "remaining": "1662",
+   "project_only": "12396320"
+  },
+  "reduced": {
+   "bytes": "412764",
+   "hash": "6f5236fd87605c351cd4465f8a21f352bfdcf95f4d928afa69092ffbf484b016",
+   "delta": "2900",
+   "index": "58365",
+   "index_delta": "28",
+   "source_delta": "0",
+   "remaining": "1634",
+   "project_only": "12399220"
+  },
+  "burgundy": {
+   "bytes": "410340",
+   "hash": "bf7a6aaf862ab7e0d2f82eb3d7f65e412cdb7ae9b41e2f02a7592986ff154514",
+   "delta": "476",
+   "index": "58369",
+   "index_delta": "32",
+   "source_delta": "0",
+   "remaining": "1630",
+   "project_only": "12396796"
+  },
+  "package": {
+   "bytes": "413236",
+   "hash": "d7688eac5782d8d1f418d6077b65d86c7c4e322afda8fcd1ec1b8007c1084576",
+   "delta": "3372",
+   "index": "58397",
+   "index_delta": "60",
+   "source_delta": "0",
+   "remaining": "1602",
+   "project_only": "12399692"
+  },
+  "stress": {
+   "bytes": "544964",
+   "hash": "0415422230063cd88e6260615910f3dbb4ea79a2b519a44f13cf50150a0f6ce5",
+   "delta": "135100",
+   "index": "59930",
+   "index_delta": "1593",
+   "source_delta": "0",
+   "remaining": "69",
+   "project_only": "12531420"
+  }
+ },
+ "proposal": "reduced",
+ "issues": [
+  "Old Dongola off face",
+  "Tang court expiry",
+  "1199 to 1201 direct Personal step bounds",
+  "Search envelopes conceal gaps",
+  "see 900.md and baseline.md for limitations"
+ ],
+ "trials": {
+  "zero": {
+   "face_years": {
+    "renumber": 2022,
+    "change": 64
+   },
+   "fields": [
+    "[\"qid\"]"
+   ],
+   "band": [
+    865,
+    928
+   ]
+  },
+  "reduced": {
+   "face_years": {
+    "renumber": 2022,
+    "change": 64,
+    "add": 31
+   },
+   "fields": [
+    "[\"qid\"]"
+   ],
+   "band": [
+    865,
+    928
+   ]
+  },
+  "burgundy": {
+   "face_years": {
+    "renumber": 2022,
+    "change": 64,
+    "add": 11
+   },
+   "fields": [
+    "[\"qid\"]"
+   ],
+   "band": [
+    865,
+    928
+   ]
+  },
+  "package": {
+   "face_years": {
+    "renumber": 2022,
+    "change": 64,
+    "add": 42
+   },
+   "fields": [
+    "[\"qid\"]"
+   ],
+   "band": [
+    865,
+    928
+   ]
+  },
+  "stress": {
+   "face_years": {
+    "renumber": 1664,
+    "change": 422,
+    "add": 922
+   },
+   "fields": [
+    "[\"fingerprint\",\"area\"]",
+    "[\"fingerprint\",\"parts\",\"area\",\"qid\"]",
+    "[\"fingerprint\",\"parts\",\"area\"]",
+    "[\"fingerprint\"]",
+    "[\"qid\"]"
+   ],
+   "band": [
+    865,
+    928
+   ]
+  }
+ },
+ "probes": {
+  "native": {
+   "observations": 5970,
+   "positions": 1990,
+   "changes": [
+    {
+     "before": "",
+     "trial": "pol:upper_burgundy",
+     "n": 16
+    },
+    {
+     "before": "",
+     "trial": "pol:kingdom_of_asturias",
+     "n": 54
+    }
+   ]
+  },
+  "grid": {
+   "observations": 5970,
+   "positions": 1990,
+   "changes": [
+    {
+     "before": "",
+     "trial": "pol:upper_burgundy",
+     "n": 16
+    },
+    {
+     "before": "",
+     "trial": "pol:kingdom_of_asturias",
+     "n": 54
+    }
+   ]
+  }
+ },
+ "frames": {
+  "expected": 1779,
+  "primary": 1729,
+  "supplemental": 50,
+  "main_cameras": 122,
+  "main_matrix": 1464,
+  "captured": 1779,
+  "id_match": 1779,
+  "stale": 0,
+  "by_mode": {
+   "map": 860,
+   "full": 860,
+   "personal": 47,
+   "hub": 12
+  },
+  "failed_attempts": 9,
+  "unrecovered": 0,
+  "adjacent_pairs": 1180,
+  "dark_pairs": 84,
+  "pixel_and_scene": [
+   {
+    "comparison": "899 to 900",
+    "mode": "all",
+    "pairs": "528",
+    "pixels": "4514850",
+    "equal_png_pixels": "0",
+    "ids": "526",
+    "selected": "0",
+    "stack": "0",
+    "seats": "0",
+    "labels_ids": "106",
+    "labels_text": "106",
+    "labels_position_or_style": "185",
+    "marks_ids": "0",
+    "marks_text": "0",
+    "marks_position_or_style": "0"
+   },
+   {
+    "comparison": "900 to 901",
+    "mode": "all",
+    "pairs": "528",
+    "pixels": "135794",
+    "equal_png_pixels": "2",
+    "ids": "0",
+    "selected": "0",
+    "stack": "0",
+    "seats": "0",
+    "labels_ids": "17",
+    "labels_text": "17",
+    "labels_position_or_style": "20",
+    "marks_ids": "25",
+    "marks_text": "25",
+    "marks_position_or_style": "25"
+   },
+   {
+    "comparison": "999 to 1000",
+    "mode": "all",
+    "pairs": "10",
+    "pixels": "33082",
+    "equal_png_pixels": "0",
+    "ids": "8",
+    "selected": "0",
+    "stack": "0",
+    "seats": "0",
+    "labels_ids": "1",
+    "labels_text": "1",
+    "labels_position_or_style": "4",
+    "marks_ids": "0",
+    "marks_text": "0",
+    "marks_position_or_style": "0"
+   },
+   {
+    "comparison": "1000 to 1001",
+    "mode": "all",
+    "pairs": "10",
+    "pixels": "751",
+    "equal_png_pixels": "2",
+    "ids": "0",
+    "selected": "0",
+    "stack": "0",
+    "seats": "0",
+    "labels_ids": "0",
+    "labels_text": "0",
+    "labels_position_or_style": "0",
+    "marks_ids": "0",
+    "marks_text": "0",
+    "marks_position_or_style": "0"
+   },
+   {
+    "comparison": "all years",
+    "mode": "all",
+    "pairs": "1180",
+    "pixels": "8703666",
+    "equal_png_pixels": "4",
+    "ids": "572",
+    "selected": "0",
+    "stack": "0",
+    "seats": "12",
+    "labels_ids": "140",
+    "labels_text": "140",
+    "labels_position_or_style": "239",
+    "marks_ids": "25",
+    "marks_text": "25",
+    "marks_position_or_style": "25"
+   }
+  ],
+  "rectangles": {
+   "envelopes": 1183,
+   "layout_contacts": 0,
+   "clipped": 0,
+   "absent_visible_anchors": 2180
+  },
+  "focal_saltires": 0,
+  "titles": {
+   "capital": {
+    "total": 812,
+    "result": {
+     "own": 512,
+     "blank": 257,
+     "off globe": 9,
+     "different": 34
+    },
+    "land_mask_false": 85,
+    "clipped": 0
+   },
+   "people": {
+    "total": 346,
+    "result": {
+     "presence": 346
+    },
+    "land_mask_false": 10,
+    "clipped": 0
+   },
+   "polity": {
+    "total": 2866,
+    "result": {
+     "blank": 531,
+     "own": 2241,
+     "different": 94
+    },
+    "land_mask_false": 188,
+    "clipped": 0
+   }
+  }
+ },
+ "selection": {
+  "original": {
+   "cases": 256,
+   "reachable": 256,
+   "titles": 256,
+   "centre_misses": 14,
+   "attempts": 534
+  },
+  "package": {
+   "cases": 14,
+   "reachable": 14,
+   "titles": 14,
+   "centre_misses": 1,
+   "attempts": 29
+  }
+ },
+ "interaction": {
+  "seats": 22,
+  "seat_matches": 20,
+  "routes": 55,
+  "successful_study_routes": 40,
+  "previous_by_kind": {
+   "Genoa": {
+    "False": 4,
+    "True": 4
+   },
+   "Leon": {
+    "True": 116,
+    "False": 3
+   }
+  },
+  "hub": 9,
+  "fresh": 6,
+  "jumps": 28,
+  "layer_checks": 48,
+  "layers_changed_owner": 0,
+  "variant_frames": 30,
+  "matched_variants": 30,
+  "errors": 0,
+  "regional_trial_title_attempts": 14,
+  "successful_regional_titles": 12,
+  "offshore_trial_centres": 2,
+  "clear_legacy": 7,
+  "study_interrupted": 15,
+  "attempts_with_errors": 15
+ },
+ "branch_record": "handover.md",
+ "archive_manifest": "archives.csv"
+}

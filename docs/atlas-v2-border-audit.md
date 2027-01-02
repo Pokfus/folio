@@ -840,6 +840,10 @@ The US, Canada, Angola, Zaire and the Democratic Republic of the Congo use `keep
 
 The earlier Monaco selection has no separate face in 1853–69, 1871–72 and 1915–19 once the French rows are present. Its 1848–1935 source polygon ends at 7.2334° E, west of the capital at 7.407° E in the gazetteer. No replacement boundary was inferred. The checker records narrow gaps and retraced edges with their complete lines and time limits. The postwar Denmark series reuses the known Greenland coastal hairpin.
 
+### 8.74 Kingdom of Asturias at 900 CE
+
+The [900 audit](atlas-year-audits/900.md) checked the whole Cliopatria 3342.0 component in northwestern Iberia. The approved local build covered 879–909. The timeline expansion already gives the same [four fitted rings](atlas-year-audits/900/installed/main-asturias.csv) for 878–909, preceded by six steps starting in 724. Keep the existing series and its Q231392 item. At Oviedo the selection changes from the Visigoths in 723 to Asturias in 724 and ends after 909. The neutral Kingdom of León first appears in 990. This comparison adds no geometry rule or exception.
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's

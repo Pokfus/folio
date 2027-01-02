@@ -1,0 +1,26 @@
+source,as_given,reckoning,noon,gregorian,julian,weekday,finding
+tang3 §§124–126,11/1 乙酉,Guanghua 3,2050112,0900-11-30,0900-11-25,Tuesday,first day
+tang3 §§124–126,11/6 庚寅,Guanghua 3,2050117,0900-12-05,0900-11-30,Sunday,deposition and confinement
+tang1 §1,11/7 辛卯,Guanghua 3,2050118,0900-12-06,0900-12-01,Monday,purported succession order
+tang3 §§124–126,11/10 甲午,Guanghua 3,2050121,0900-12-09,0900-12-04,Thursday,enthronement
+tang3 §§124–126,12/1 乙卯,Guanghua 3,2050142,0900-12-30,0900-12-25,Thursday,first day
+tang3 §§124–126,12/29 癸未,Guanghua 3,2050170,0901-01-27,0901-01-22,Thursday,counterstroke at night
+tang3 §§124–126,1/1 甲申,Tianfu 1,2050171,0901-01-28,0901-01-23,Friday,return
+"X111, T51 §3",1 Muharram 286,AH civil Friday epoch,2049434,0899-01-21,0899-01-17,Wednesday,"computed boundary only, local observation can differ"
+"X111, T51 §3",1 Muharram 287,AH civil Friday epoch,2049789,0900-01-11,0900-01-07,Monday,"computed boundary only, local observation can differ"
+"X111, T51 §3",1 Muharram 288,AH civil Friday epoch,2050143,0900-12-31,0900-12-26,Friday,"computed boundary only, local observation can differ"
+"X111, T51 §3",1 Muharram 289,AH civil Friday epoch,2050498,0901-12-21,0901-12-16,Wednesday,"computed boundary only, local observation can differ"
+"X111, T51 §3",1 Muharram 290,AH civil Friday epoch,2050852,0902-12-10,0902-12-05,Sunday,"computed boundary only, local observation can differ"
+"W9, L4",0899-10-26,"if Julian, not proof of editorial style",2049716,0899-10-30,0899-10-26,Friday,"Alfred, displaced annal"
+"W10, W58",0902-12-13,"if Julian, not proof of editorial style",2050860,0902-12-18,0902-12-13,Monday,"Holme, probable only"
+W55,0899-09-24,"if Julian, not proof of editorial style",2049684,0899-09-28,0899-09-24,Monday,Brenta
+W11,0900-02-04,"if Julian, not proof of editorial style",2049817,0900-02-08,0900-02-04,Monday,East Frankish inauguration
+W12,0900-08-13,"if Julian, not proof of editorial style",2050008,0900-08-18,0900-08-13,Wednesday,Zwentibold
+W1,0900-10-12,"if Julian, not proof of editorial style",2050068,0900-10-17,0900-10-12,Sunday,Pavia
+W60,0917-08-20,"if Julian, not proof of editorial style",2056224,0917-08-25,0917-08-20,Wednesday,Achelous
+W4,0900-10-03,"if Julian, not proof of editorial style",2050059,0900-10-08,0900-10-03,Friday,one reported date only
+W18 opening lines 1–2,"Śaka 822, Vaiśākha, dark 4, Monday","reported conversion, Julian",2049894,0900-04-26,0900-04-21,Monday,weekday agrees
+W18 negative control,21 April 900,test as Gregorian,2049889,0900-04-21,0900-04-16,Wednesday,weekday fails
+"W19 §§7,21,42 and W20 §17",10.4.0.0.0 test,sensitivity 584283,2053083,0909-01-18,0909-01-13,Friday,GMT preferred
+"W19 §§7,21,42 and W20 §17",10.4.0.0.0 test,sensitivity 584285,2053085,0909-01-20,0909-01-15,Sunday,arithmetic sensitivity only
+"W19 §§7,21,42 and W20 §17",10.4.0.0.0 test,sensitivity 584286,2053086,0909-01-21,0909-01-16,Monday,arithmetic sensitivity only

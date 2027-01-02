@@ -1,0 +1,39 @@
+op,phone,term,frame,actual,input,expanded,options
+search,False,899,search-false-899,900,899,false,[]
+search,False,0899,search-false-0899,900,0899,false,[]
+search,False,900,search-false-900,900,900,false,[]
+search,False,0900,search-false-0900,900,0900,false,[]
+search,False,900 BCE,search-false-900 BCE,900,900 BCE,false,[]
+search,False,900 CE,search-false-900 CE,900,900 CE,false,[]
+search,False,900–999,search-false-900–999,900,900–999,false,[]
+search,False,1000,search-false-1000,900,1000,false,[]
+search,False,0999,search-false-0999,900,0999,false,[]
+search,False,"1,000","search-false-1,000",900,"1,000",false,[]
+search,False,hs-900,search-false-hs-900,900,hs-900,false,[]
+search,False,1000 km,search-false-1000 km,900,1000 km,false,[]
+search,False,Kingdom of León,search-false-Kingdom of León,900,Kingdom of León,true,"[[""atlas2-opt-0"",""Kingdom of LeónPolity990 CE – 1201 CE""]]"
+search,False,Asturias,search-false-Asturias,900,Asturias,false,[]
+search,False,Upper Burgundy,search-false-Upper Burgundy,900,Upper Burgundy,false,[]
+search,False,Tang dynasty,search-false-Tang dynasty,900,Tang dynasty,true,"[[""atlas2-opt-0"",""Tang dynastyPolity623 CE – 910 CE""]]"
+search,False,Byzantine Empire,search-false-Byzantine Empire,900,Byzantine Empire,true,"[[""atlas2-opt-0"",""Eastern Roman EmpirePolity395 CE – 1467 CE""]]"
+search,False,Oxford,search-false-Oxford,900,Oxford,true,"[[""atlas2-opt-0"",""OxfordCity""],[""atlas2-opt-1"",""OxfordLakeCanada""]]"
+search,False,Wrocław,search-false-Wrocław,900,Wrocław,true,"[[""atlas2-opt-0"",""WrocławTownPoland""]]"
+search,True,899,search-true-899,900,899,false,[]
+search,True,0899,search-true-0899,900,0899,false,[]
+search,True,900,search-true-900,900,900,false,[]
+search,True,0900,search-true-0900,900,0900,false,[]
+search,True,900 BCE,search-true-900 BCE,900,900 BCE,false,[]
+search,True,900 CE,search-true-900 CE,900,900 CE,false,[]
+search,True,900–999,search-true-900–999,900,900–999,false,[]
+search,True,1000,search-true-1000,900,1000,false,[]
+search,True,0999,search-true-0999,900,0999,false,[]
+search,True,"1,000","search-true-1,000",900,"1,000",false,[]
+search,True,hs-900,search-true-hs-900,900,hs-900,false,[]
+search,True,1000 km,search-true-1000 km,900,1000 km,false,[]
+search,True,Kingdom of León,search-true-Kingdom of León,900,Kingdom of León,true,"[[""atlas2-opt-0"",""Kingdom of LeónPolity990 CE – 1201 CE""]]"
+search,True,Asturias,search-true-Asturias,900,Asturias,false,[]
+search,True,Upper Burgundy,search-true-Upper Burgundy,900,Upper Burgundy,false,[]
+search,True,Tang dynasty,search-true-Tang dynasty,900,Tang dynasty,true,"[[""atlas2-opt-0"",""Tang dynastyPolity623 CE – 910 CE""]]"
+search,True,Byzantine Empire,search-true-Byzantine Empire,900,Byzantine Empire,true,"[[""atlas2-opt-0"",""Eastern Roman EmpirePolity395 CE – 1467 CE""]]"
+search,True,Oxford,search-true-Oxford,900,Oxford,true,"[[""atlas2-opt-0"",""OxfordCity""],[""atlas2-opt-1"",""OxfordLakeCanada""]]"
+search,True,Wrocław,search-true-Wrocław,900,Wrocław,true,"[[""atlas2-opt-0"",""WrocławTownPoland""]]"

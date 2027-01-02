@@ -1,0 +1,434 @@
+{
+ "d-day-World-map-899": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 899,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-map-899": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 899,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-World-full-899": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 899,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-full-899": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 899,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-World-map-900": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-map-900": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-World-full-900": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-full-900": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-World-map-901": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 901,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-map-901": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 901,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-World-full-901": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 16.0,
+  "year": 901,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-World-full-901": {
+  "x": 20.0,
+  "y": 25.0,
+  "k": 30.4,
+  "year": 901,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Europe-map-900": {
+  "x": 12.0,
+  "y": 49.0,
+  "k": 6.0,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Europe-map-900": {
+  "x": 12.0,
+  "y": 49.0,
+  "k": 11.399999999999999,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Europe-full-900": {
+  "x": 12.0,
+  "y": 49.0,
+  "k": 6.0,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Europe-full-900": {
+  "x": 12.0,
+  "y": 49.0,
+  "k": 11.399999999999999,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Burgundy-map-900": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Burgundy-map-900": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Burgundy-full-900": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 1.6,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Burgundy-full-900": {
+  "x": 5.0,
+  "y": 46.0,
+  "k": 3.04,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Wessex-map-900": {
+  "x": -1.6,
+  "y": 51.8,
+  "k": 0.86,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Wessex-map-900": {
+  "x": -1.6,
+  "y": 51.8,
+  "k": 1.634,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Wessex-full-900": {
+  "x": -1.6,
+  "y": 51.8,
+  "k": 0.86,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Wessex-full-900": {
+  "x": -1.6,
+  "y": 51.8,
+  "k": 1.634,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-map-899": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 899,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-map-899": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 899,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-full-899": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 899,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-full-899": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 899,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-map-900": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-map-900": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-full-900": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-full-900": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-map-901": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 901,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-map-901": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 901,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Asturias-full-901": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 1.26,
+  "year": 901,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Asturias-full-901": {
+  "x": -6.0,
+  "y": 42.0,
+  "k": 2.3939999999999997,
+  "year": 901,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Pamplona-map-900": {
+  "x": -1.7,
+  "y": 42.3,
+  "k": 0.85,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Pamplona-map-900": {
+  "x": -1.7,
+  "y": 42.3,
+  "k": 1.615,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Pamplona-full-900": {
+  "x": -1.7,
+  "y": 42.3,
+  "k": 0.85,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Pamplona-full-900": {
+  "x": -1.7,
+  "y": 42.3,
+  "k": 1.615,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Nile-map-900": {
+  "x": 31.0,
+  "y": 28.0,
+  "k": 2.5,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Nile-map-900": {
+  "x": 31.0,
+  "y": 28.0,
+  "k": 4.75,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Nile-full-900": {
+  "x": 31.0,
+  "y": 28.0,
+  "k": 2.5,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Nile-full-900": {
+  "x": 31.0,
+  "y": 28.0,
+  "k": 4.75,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Changan-map-900": {
+  "x": 109.0,
+  "y": 34.3,
+  "k": 1.0,
+  "year": 900,
+  "mode": "map",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Changan-map-900": {
+  "x": 109.0,
+  "y": 34.3,
+  "k": 1.9,
+  "year": 900,
+  "mode": "map",
+  "phone": true,
+  "dark": false
+ },
+ "d-day-Changan-full-900": {
+  "x": 109.0,
+  "y": 34.3,
+  "k": 1.0,
+  "year": 900,
+  "mode": "full",
+  "phone": false,
+  "dark": false
+ },
+ "p-day-Changan-full-900": {
+  "x": 109.0,
+  "y": 34.3,
+  "k": 1.9,
+  "year": 900,
+  "mode": "full",
+  "phone": true,
+  "dark": false
+ }
+}
