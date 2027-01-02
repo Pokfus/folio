@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2538 · ongoing.** 20,171 terms, 705 complete, 346 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2539 · ongoing.** 20,171 terms, 708 complete, 343 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Sari, Sarissa and Saturated fat. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Saturn's hexagon, Saturn (planet) and Scorpion Macehead. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1787,3 +1787,17 @@ Other failures shared by those runs included date citations (1,648 here and 1,68
 The same seven offline checks failed at 1d817b53c in PR run 53305267901. Regenerating the portrait index picked up the two Philosophy additions from main, Marcus Aurelius and Vasubandhu. All 556 previous ids remain. The local builder confirms 558. Both question audits now pass with 24,731 stored date prompts and 43,654 stored facts, and the full comparison with the reader passed. All 27,735 active date questions passed the length and coverage checks. Five are still hidden.
 
 The 20,171 terms in 527 batches include 705 complete, 346 in research, 194 blocked and 18,926 screened only. Objects have 591 complete, 226 in research and 247 screened only. The 473 outstanding reassessments include 127 blocked. In object-014, 15 are complete, 24 in research and 2 screened only. Resume object-014 at Sari, Sarissa and Saturated fat.
+
+**2 January 2027 · 1.2539 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Sari, Sarissa and Saturated fat.** The 1866 textile survey describes one knotted style and a different drape for railway work near Bombay. Neither dates the garment. The paired card now asks about the Nivi drape and shares the photograph of three saris.
+
+Arrian describes the infantry using their pikes to press down grain after crossing the Danube in 335 BCE. Keep this evidence of use distinct from the disputed introduction. Hammond quotes the competing proposal of September 338 to late summer 336 BCE or under Alexander. The evidence for that argument here comes from Hammond’s quotation. Direct access to Markle remains unavailable. Theophrastus compared a tree’s height with a pike’s length. He did not establish the wood used for its shaft. The Pydna account places the battle on the day after the lunar eclipse of 21 June 168 BCE. The photographed tomb guard is a possible example. Removed links to a twentieth-century Balkan campaign and botanical leaves.
+
+Saturated fat stays undated. The chemistry concerns bonds between carbon atoms. The chain can still have a carbonyl group. The trials on cardiovascular events and the evidence on LDL cholesterol answer different questions. Kept the pictured fatty acids distinct from triglycerides.
+
+The twelve reassessments since the merge cite 50 open glossary references. Checked all 33 revised date and detail rows with explicit sources and the older inference path. The earlier full mobile and study run passed at 3a9ff73fc. Rebuilding the portrait list restored the pool check. The missing Home tile remains. Local units still fail on bio-808, bio-886, Zakros and four unrecognised brackets on Egyptian cards. Difficulty retains 47 false flags. The older findings for the Alps pixel and Manitoulin water layer stand.
+
+Run 53306922846 at 3a9ff73fc passed both offline audits and the portrait index. Its four remaining offline failures also occurred in main run 53300380716. The reader left 1,646 rows uncited here against 1,680 there, with a ceiling of 1,553. The difficulty check still flags false values. Discovery needs capacity for 24,206 terms here and 24,204 on main against 24,000. The initial download measured 5,970 KB here and 5,961 KB on main against 5,700 KB. A cancelled browser job supplies no comparison.
+
+At 1.2539 the audits accept 24,733 stored date prompts and 43,650 stored fact prompts. All twelve popups and cards passed on desktop and phone, with 114 glossary citation markers per width. The book check passed 18/18 on an unchanged rerun after a navigation timeout. Examples passed 49/49. Independent checks found zero drift and verified all twelve previous reviews in history and the other 1,233 records unchanged. All 14,897 card links remain in place. The 1,646 uncited rows include no revised rows here. Inference alone leaves 2,741.
+
+The 20,171 terms in 527 batches include 708 complete, 343 in research, 194 blocked and 18,926 screened only. Objects have 594 complete, 223 in research and 247 screened only. The 470 outstanding reassessments include 127 blocked. In object-014, 18 are complete, 21 in research and 2 screened only. Resume object-014 at Saturn's hexagon, Saturn (planet) and Scorpion Macehead.

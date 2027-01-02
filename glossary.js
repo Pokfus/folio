@@ -21925,7 +21925,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lysias": "perhaps c. 445 – 380 BCE; 459/458 BCE in ancient tradition",
 "Macedonian_phalanx": "from 359 BCE",
 "Philippics": "351 – 341 BCE",
-"Sarissa": "4th – 2nd century BCE",
+"Sarissa": "In use by 335 BCE",
 "Third_Sacred_War": "356 – 346 BCE",
 "Shuihudi_Qin_bamboo_texts": "c. 217 BCE",
 "Burning_of_books_and_burying_of_scholars": "213–212 BCE",

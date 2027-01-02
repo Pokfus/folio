@@ -2221,7 +2221,7 @@
     "gr-691": ["Eratosthenes"],
     "gr-694": ["Embassy", "Council"],
     "gr-696": ["Historiē"],
-    "gr-697": ["Metacom"],
+    "gr-697": ["Metacom", "Balkan_campaign_(World_War_II)", "Leaf"],
     "gr-698": ["Council"],
     "gr-700": ["Hegemon_system", "Council"],
     "gr-701": ["Historiē"],
@@ -3522,6 +3522,8 @@
     "ru-840": ["Root", "Leaf", "Council"], // Figurative roots, gold leaf and a church council.
     "SS_Exodus": ["State_of_Palestine", "Great_Britain"],
     "ww2-987": ["State_of_Palestine", "Great_Britain", "Water"], // Mandate Palestine, the administering power and territorial waters.
+    "in-880": ["Bengali_language"], // The origin of a textile.
+    "bio-058": ["Skeleton"], // Carbon atoms in a fatty acid.
     "Sanshin": ["Water"],
     "jp-928": ["Water"], // Water buffalo horn.
     "art-093": ["Ancient_Rome"], // The museum location in modern Rome.

@@ -905,7 +905,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
 | Macedonian phalanx | from 359 BCE, by Philip II (Diodorus 16.3); one view after 338 BCE | Diodorus; Markle 1978 (`gr-696`) |
 | Battle of Pydna | 22 June 168 BCE | Johstono and Taylor 2022 (`gr-696`) |
-| Sarissa | usually from Philip II’s reign (359–336 BCE); one view after 338 BCE | Hammond; Bellshaw; Markle 1978 (`gr-697`) |
+| Sarissa | Philip II reigned from 359 to 336 BCE. The introduction of the infantry pike is disputed. In use on the Danube in 335 BCE and at Pydna on 22 June 168 BCE. | Hammond 1997 on Markle 1978, Bellshaw 2018, Arrian 1.1 and 1.3–4 with Chinnock note 42, Wasson on Pydna (`gr-697`) |
 | Third Sacred War | 356 – 346 BCE | Efstathiou 2017; Harris 1995 (`gr-698`) |
 | Third Sacred War: battle of Neon | 354 BCE | Furman 2017 (`gr-698`) |
 | Third Sacred War: Crocus Field | 352 BCE (353 BCE in Bowden 2003) | Harris 1995 (`gr-698`) |
