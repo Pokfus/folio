@@ -1,0 +1,157 @@
+job,time,text
+164840084791,2027-01-02T01:32:18.5214840Z,"ok    the old rule on CI's frames FAILS: 7 frames over 100 ms of 1172 = 0.60 % (limit 0.50 %), worst 150.1 ms"
+164840084791,2027-01-02T01:32:18.5216220Z,"ok    the new rule on the same frames PASSES: during the drag 0 of 1150 over 100 ms (0.00 %), worst 50.0 ms; release: first frame ≤ 150.1 ms, worst 150.1 ms (limit 300)"
+164840084791,2027-01-02T01:32:18.5220713Z,"ok    a synthetic 150 ms stall in ONE drag frame is counted (1 over 100 ms, 0.09 %) and is within the 0.5 % allowance, as before the split"
+164840084791,2027-01-02T01:32:18.5246253Z,ok    six 150 ms stalls DURING the drag FAIL the new rule (6 of 1150 = 0.52 %)
+164840084791,2027-01-02T01:32:18.5246897Z,"ok    one 210 ms stall DURING the drag FAILS the new rule (over the 200 ms cap, worst 210.1 ms)"
+164840084791,2027-01-02T01:32:18.5249474Z,ok    a release whose first full frame takes 310 ms FAILS the release rule (limit 300 ms)
+164840084791,2027-01-02T01:32:18.5252306Z,ok    a later release frame over 300 ms FAILS the release rule
+164840084791,2027-01-02T01:32:18.5252996Z,ok    no release recorded FAILS (the mark must be there)
+164840084791,2027-01-02T01:41:08.2198782Z,"ok    drag: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (200 ms, deleted in Phase 5)  v2 33.3 ms vs v1 200.0 ms (17 %); per-repeat p95 median v2 33.4"
+164840084791,2027-01-02T01:41:08.2199727Z,"ok    wheel: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (333.2 ms, deleted in Phase 5)  v2 16.7 ms vs v1 333.2 ms (5 %); per-repeat p95 median v2 16.8"
+164840084791,2027-01-02T01:41:08.2200662Z,"ok    pinch: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (350 ms, deleted in Phase 5)  v2 16.8 ms vs v1 350.0 ms (5 %); per-repeat p95 median v2 16.8"
+164840084791,2027-01-02T01:41:08.2201949Z,"ok    drag: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)  1 over 100 (0.09 %), worst 116.8 ms over 1110 frames (per repeat 116.8 / 100.0 / 83.4)"
+164840084791,2027-01-02T01:41:08.2203537Z,"ok    drag: the first full frame after release ≤ 300 ms and no release frame over 300 ms (relief off)  first frames 16.7 / 16.7 / 16.7 ms, worst release frame 83.4 ms (83.4 / 83.2 / 83.2); the release frames over 100 ms, counted in the old pooled rule: 0 of 1163 frames"
+164840084791,2027-01-02T01:41:08.2204914Z,"ok    pinch: DURING the gesture, across 3 repeats at most 0.50 % of frames over 100 ms and none over 200 ms (relief off)  0 over 100 (0.00 %), worst 50.1 ms over 587 frames (per repeat 50.1 / 50.1 / 50.1)"
+164840084791,2027-01-02T01:41:08.2206235Z,"ok    pinch: v2 first full-screen frame after release ≤ 300 ms (relief off)  100.0 ms (100.0 / 83.4 / 99.9 / 83.4 / 100.0 / 83.4) — that frame: LOD 1, 132904 triangles + 40494 segments, 14619 lake triangles, 240 draw calls"
+164840084791,2027-01-02T01:41:08.2207127Z,"ok    globe: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2207589Z,ok    globe: triangles ≤ 107000  85358
+164840084791,2027-01-02T01:41:08.2207950Z,ok    globe: segments ≤ 25000  19917
+164840084791,2027-01-02T01:41:08.2208325Z,ok    globe: river segments ≤ 3400  2670
+164840084791,2027-01-02T01:41:08.2208730Z,ok    globe: lake-shore segments ≤ 3800  2968
+164840084791,2027-01-02T01:41:08.2209133Z,ok    globe: lake-fill triangles ≤ 3300  2703
+164840084791,2027-01-02T01:41:08.2209629Z,"ok    Europe: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2210228Z,ok    Europe: triangles ≤ 334000  266506
+164840084791,2027-01-02T01:41:08.2210611Z,ok    Europe: segments ≤ 127000  101049
+164840084791,2027-01-02T01:41:08.2211094Z,ok    Europe: river segments ≤ 27700  22172
+164840084791,2027-01-02T01:41:08.2211508Z,ok    Europe: lake-shore segments ≤ 69900  58067
+164840084791,2027-01-02T01:41:08.2211931Z,ok    Europe: lake-fill triangles ≤ 63600  58956
+164840084791,2027-01-02T01:41:08.2212445Z,"ok    Aegean: tiles, water and relief settled  1 drawn, 0 pending, water 1/1"
+164840084791,2027-01-02T01:41:08.2212913Z,ok    Aegean: triangles ≤ 65000  51482
+164840084791,2027-01-02T01:41:08.2213284Z,ok    Aegean: segments ≤ 29000  22750
+164840084791,2027-01-02T01:41:08.2213658Z,ok    Aegean: river segments ≤ 5500  4390
+164840084791,2027-01-02T01:41:08.2214064Z,ok    Aegean: lake-shore segments ≤ 3000  1851
+164840084791,2027-01-02T01:41:08.2214469Z,ok    Aegean: lake-fill triangles ≤ 2700  1758
+164840084791,2027-01-02T01:41:08.2215020Z,"ok    Aegean at the cap: tiles, water and relief settled  1 drawn, 0 pending, water 1/1"
+164840084791,2027-01-02T01:41:08.2215535Z,ok    Aegean at the cap: triangles ≤ 51000  40760
+164840084791,2027-01-02T01:41:08.2215947Z,ok    Aegean at the cap: segments ≤ 23000  18297
+164840084791,2027-01-02T01:41:08.2216371Z,ok    Aegean at the cap: river segments ≤ 4100  3268
+164840084791,2027-01-02T01:41:08.2216818Z,ok    Aegean at the cap: lake-shore segments ≤ 2200  296
+164840084791,2027-01-02T01:41:08.2217290Z,ok    Aegean at the cap: lake-fill triangles ≤ 2000  273
+164840084791,2027-01-02T01:41:08.2217870Z,"ok    Mediterranean, 1 CE: tiles, water and relief settled  0 drawn, 0 pending, water -6/0"
+164840084791,2027-01-02T01:41:08.2218403Z,"ok    Mediterranean, 1 CE: triangles ≤ 90000  47714"
+164840084791,2027-01-02T01:41:08.2218829Z,"ok    Mediterranean, 1 CE: segments ≤ 60000  24046"
+164840084791,2027-01-02T01:41:08.2219283Z,"ok    Mediterranean, 1 CE: river segments ≤ 13000  4957"
+164840084791,2027-01-02T01:41:08.2219774Z,"ok    Mediterranean, 1 CE: lake-shore segments ≤ 30000  10292"
+164840084791,2027-01-02T01:41:08.2220267Z,"ok    Mediterranean, 1 CE: lake-fill triangles ≤ 27000  9943"
+164840084791,2027-01-02T01:41:08.2221252Z,"ok    Mediterranean, 1 CE: historical fill triangles ≤ 13000  11246 in 39 faces; level 1, history settled true, 1415 meshes resident, 0 wanted, 0 pending, 18 faces on screen"
+164840084791,2027-01-02T01:41:08.2222036Z,"ok    Mediterranean, 1 CE: historical border segments ≤ 1600  1357"
+164840084791,2027-01-02T01:41:08.2222739Z,"ok    Europe, 1500: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2223234Z,"ok    Europe, 1500: triangles ≤ 167000  133253"
+164840084791,2027-01-02T01:41:08.2223631Z,"ok    Europe, 1500: segments ≤ 127000  96933"
+164840084791,2027-01-02T01:41:08.2224047Z,"ok    Europe, 1500: river segments ≤ 27700  22172"
+164840084791,2027-01-02T01:41:08.2224481Z,"ok    Europe, 1500: lake-shore segments ≤ 69900  59662"
+164840084791,2027-01-02T01:41:08.2224931Z,"ok    Europe, 1500: lake-fill triangles ≤ 63600  60298"
+164840084791,2027-01-02T01:41:08.2225769Z,"ok    Europe, 1500: historical fill triangles ≤ 93000  74353 in 54 faces; level 2, history settled true, 1297 meshes resident, 0 wanted, 0 pending, 20 faces on screen"
+164840084791,2027-01-02T01:41:08.2226506Z,"ok    Europe, 1500: historical border segments ≤ 1950  1548"
+164840084791,2027-01-02T01:41:08.2227065Z,"ok    Europe, 1900: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2227563Z,"ok    Europe, 1900: triangles ≤ 167000  133253"
+164840084791,2027-01-02T01:41:08.2227958Z,"ok    Europe, 1900: segments ≤ 127000  96933"
+164840084791,2027-01-02T01:41:08.2228364Z,"ok    Europe, 1900: river segments ≤ 27700  22172"
+164840084791,2027-01-02T01:41:08.2228893Z,"ok    Europe, 1900: lake-shore segments ≤ 69900  59662"
+164840084791,2027-01-02T01:41:08.2229335Z,"ok    Europe, 1900: lake-fill triangles ≤ 63600  60298"
+164840084791,2027-01-02T01:41:08.2230219Z,"ok    Europe, 1900: historical fill triangles ≤ 565000  434639 in 82 faces; level 2, history settled true, 242 meshes resident, 0 wanted, 0 pending, 27 faces on screen"
+164840084791,2027-01-02T01:41:08.2231133Z,"ok    Europe, 1900: historical border segments ≤ 9900  8346"
+164840084791,2027-01-02T01:41:08.2231696Z,"ok    Steppe, 450 CE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2232215Z,"ok    Steppe, 450 CE: triangles ≤ 80000  62570"
+164840084791,2027-01-02T01:41:08.2232628Z,"ok    Steppe, 450 CE: segments ≤ 35000  27286"
+164840084791,2027-01-02T01:41:08.2233040Z,"ok    Steppe, 450 CE: river segments ≤ 9400  7438"
+164840084791,2027-01-02T01:41:08.2233485Z,"ok    Steppe, 450 CE: lake-shore segments ≤ 14600  13219"
+164840084791,2027-01-02T01:41:08.2233961Z,"ok    Steppe, 450 CE: lake-fill triangles ≤ 13500  12689"
+164840084791,2027-01-02T01:41:08.2234567Z,"ok    Steppe, 450 CE: presence (peoples and cultures) fill triangles ≤ 2100  1607 in 1 faces"
+164840084791,2027-01-02T01:41:08.2235124Z,"ok    Steppe, 450 CE: 1 presence face(s) drawn  1"
+164840084791,2027-01-02T01:41:08.2235953Z,"ok    Steppe, 450 CE: historical fill triangles ≤ 18100  15415 in 43 faces; level 1, history settled true, 124 meshes resident, 0 wanted, 0 pending, 22 faces on screen"
+164840084791,2027-01-02T01:41:08.2236705Z,"ok    Steppe, 450 CE: historical border segments ≤ 2200  1859"
+164840084791,2027-01-02T01:41:08.2237304Z,"ok    Black Sea, 450 BCE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2237830Z,"ok    Black Sea, 450 BCE: triangles ≤ 209000  166496"
+164840084791,2027-01-02T01:41:08.2238258Z,"ok    Black Sea, 450 BCE: segments ≤ 111000  86832"
+164840084791,2027-01-02T01:41:08.2238702Z,"ok    Black Sea, 450 BCE: river segments ≤ 44900  35876"
+164840084791,2027-01-02T01:41:08.2239175Z,"ok    Black Sea, 450 BCE: lake-shore segments ≤ 98500  77851"
+164840084791,2027-01-02T01:41:08.2239650Z,"ok    Black Sea, 450 BCE: lake-fill triangles ≤ 92100  83498"
+164840084791,2027-01-02T01:41:08.2240264Z,"ok    Black Sea, 450 BCE: presence (peoples and cultures) fill triangles ≤ 2700  2091 in 1 faces"
+164840084791,2027-01-02T01:41:08.2240817Z,"ok    Black Sea, 450 BCE: 1 presence face(s) drawn  1"
+164840084791,2027-01-02T01:41:08.2241888Z,"ok    Black Sea, 450 BCE: historical fill triangles ≤ 33700  27768 in 20 faces; level 2, history settled true, 173 meshes resident, 0 wanted, 0 pending, 8 faces on screen"
+164840084791,2027-01-02T01:41:08.2242655Z,"ok    Black Sea, 450 BCE: historical border segments ≤ 800  724"
+164840084791,2027-01-02T01:41:08.2243238Z,"ok    Steppe, 660 CE: tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2243751Z,"ok    Steppe, 660 CE: triangles ≤ 80000  63270"
+164840084791,2027-01-02T01:41:08.2244161Z,"ok    Steppe, 660 CE: segments ≤ 35000  27727"
+164840084791,2027-01-02T01:41:08.2244572Z,"ok    Steppe, 660 CE: river segments ≤ 9300  7410"
+164840084791,2027-01-02T01:41:08.2245015Z,"ok    Steppe, 660 CE: lake-shore segments ≤ 14800  13383"
+164840084791,2027-01-02T01:41:08.2245477Z,"ok    Steppe, 660 CE: lake-fill triangles ≤ 13700  12840"
+164840084791,2027-01-02T01:41:08.2246057Z,"ok    Steppe, 660 CE: presence (peoples and cultures) fill triangles ≤ 2100  1627 in 3 faces"
+164840084791,2027-01-02T01:41:08.2246595Z,"ok    Steppe, 660 CE: 3 presence face(s) drawn  3"
+164840084791,2027-01-02T01:41:08.2247432Z,"ok    Steppe, 660 CE: historical fill triangles ≤ 29300  24123 in 57 faces; level 1, history settled true, 215 meshes resident, 0 wanted, 0 pending, 39 faces on screen"
+164840084791,2027-01-02T01:41:08.2248205Z,"ok    Steppe, 660 CE: historical border segments ≤ 3500  3027"
+164840084791,2027-01-02T01:41:08.2248993Z,"ok    Western Europe, June 1944 (no front line): tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2249682Z,"ok    Western Europe, June 1944 (no front line): triangles ≤ 167000  133253"
+164840084791,2027-01-02T01:41:08.2250265Z,"ok    Western Europe, June 1944 (no front line): segments ≤ 127000  96933"
+164840084791,2027-01-02T01:41:08.2250843Z,"ok    Western Europe, June 1944 (no front line): river segments ≤ 27700  22172"
+164840084791,2027-01-02T01:41:08.2251552Z,"ok    Western Europe, June 1944 (no front line): lake-shore segments ≤ 69900  58997"
+164840084791,2027-01-02T01:41:08.2252163Z,"ok    Western Europe, June 1944 (no front line): lake-fill triangles ≤ 63600  59871"
+164840084791,2027-01-02T01:41:08.2253175Z,"ok    Western Europe, June 1944 (no front line): historical fill triangles ≤ 257000  205158 in 54 faces; level 2, history settled true, 300 meshes resident, 0 wanted, 0 pending, 11 faces on screen"
+164840084791,2027-01-02T01:41:08.2254113Z,"ok    Western Europe, June 1944 (no front line): historical border segments ≤ 6400  5091"
+164840084791,2027-01-02T01:41:08.2254838Z,"ok    Mediterranean, 216 BCE (no war tint): tiles, water and relief settled  0 drawn, 0 pending, water 0/0"
+164840084791,2027-01-02T01:41:08.2255494Z,"ok    Mediterranean, 216 BCE (no war tint): triangles ≤ 90000  47714"
+164840084791,2027-01-02T01:41:08.2256041Z,"ok    Mediterranean, 216 BCE (no war tint): segments ≤ 60000  24046"
+164840084791,2027-01-02T01:41:08.2256622Z,"ok    Mediterranean, 216 BCE (no war tint): river segments ≤ 13000  4957"
+164840084791,2027-01-02T01:41:08.2257192Z,"ok    Mediterranean, 216 BCE (no war tint): lake-shore segments ≤ 30000  10292"
+164840084791,2027-01-02T01:41:08.2257776Z,"ok    Mediterranean, 216 BCE (no war tint): lake-fill triangles ≤ 27000  9943"
+164840084791,2027-01-02T01:41:08.2258750Z,"ok    Mediterranean, 216 BCE (no war tint): historical fill triangles ≤ 7900  7282 in 32 faces; level 1, history settled true, 327 meshes resident, 0 wanted, 0 pending, 20 faces on screen"
+164840084791,2027-01-02T01:41:08.2259638Z,"ok    Mediterranean, 216 BCE (no war tint): historical border segments ≤ 1750  1383"
+164840084791,2027-01-02T01:41:08.2260695Z,"ok    Full Atlas (765 marks at the widest view): the gesture frames of the drag and the pinch together (1698) — at most 0.50 % over 100 ms  0 over 100 (0.00 %); drag 0 of 1113, worst 83.3 ms; pinch 0 of 585, worst 66.8 ms"
+164840084791,2027-01-02T01:41:08.2261971Z,"ok    Full Atlas: no drag frame and no pinch frame over 200 ms during the gestures  drag worst 83.3 ms, pinch worst 66.8 ms"
+164840084791,2027-01-02T01:41:08.2262885Z,"ok    Full Atlas: the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.6 / 16.6 / 16.6 ms, worst 83.4 ms"
+164840084791,2027-01-02T01:41:08.2263863Z,"ok    Full Atlas: the marks' own pass costs under 4 ms at p95 on this runner (software canvas; reported per view above)  p95 1.00 ms, mean 0.43 ms"
+164840084791,2027-01-02T01:41:08.2264614Z,ok    globe: marks drawn in the Full Atlas ≤ 1300  677 drawn of 679 laid out
+164840084791,2027-01-02T01:41:08.2265183Z,ok    Europe: marks drawn in the Full Atlas ≤ 220  118 drawn of 298 laid out
+164840084791,2027-01-02T01:41:08.2265748Z,ok    Aegean: marks drawn in the Full Atlas ≤ 80  26 drawn of 56 laid out
+164840084791,2027-01-02T01:41:08.2266330Z,ok    Aegean at the cap: marks drawn in the Full Atlas ≤ 3  1 drawn of 1 laid out
+164840084791,2027-01-02T01:41:08.2266965Z,"ok    Mediterranean, 1 CE: marks drawn in the Full Atlas ≤ 600  304 drawn of 332 laid out"
+164840084791,2027-01-02T01:41:08.2267579Z,"ok    Europe, 1500: marks drawn in the Full Atlas ≤ 150  73 drawn of 220 laid out"
+164840084791,2027-01-02T01:41:08.2268166Z,"ok    Europe, 1900: marks drawn in the Full Atlas ≤ 150  74 drawn of 220 laid out"
+164840084791,2027-01-02T01:41:08.2268872Z,"ok    Steppe, 450 CE: marks drawn in the Full Atlas ≤ 300  143 drawn of 325 laid out"
+164840084791,2027-01-02T01:41:08.2269498Z,"ok    Black Sea, 450 BCE: marks drawn in the Full Atlas ≤ 260  109 drawn of 231 laid out"
+164840084791,2027-01-02T01:41:08.2270112Z,"ok    Steppe, 660 CE: marks drawn in the Full Atlas ≤ 300  125 drawn of 320 laid out"
+164840084791,2027-01-02T01:41:08.2270805Z,"ok    Western Europe, June 1944 (no front line): marks drawn in the Full Atlas ≤ 140  79 drawn of 225 laid out"
+164840084791,2027-01-02T01:41:08.2271662Z,"ok    Mediterranean, 216 BCE (no war tint): marks drawn in the Full Atlas ≤ 600  284 drawn of 310 laid out"
+164840084791,2027-01-02T01:41:08.2273051Z,"ok    India, Map (every state line of admin1.bin): the file's layer is drawn at the still (33486 admin-1 segments, 0 faces marked; 69560 land triangles, 17266 segments; view map)  {""segs"":33486,""faces"":0,""triangles"":69560,""segments"":17266,""keep"":[],""ready"":true,""failed"":false,""study"":""map""}"
+164840084791,2027-01-02T01:41:08.2274690Z,"ok    India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (1468) — at most 0.50 % over 100 ms, none over 200 ms  0 over 100 (0.00 %); drag p90 16.7 worst 50.1, pinch p90 33.3 worst 100.0"
+164840084791,2027-01-02T01:41:08.2275967Z,"ok    India, Map (every state line of admin1.bin): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.6 / 16.7 / 16.7 ms, worst 116.7 ms"
+164840084791,2027-01-02T01:41:08.2277630Z,"ok    India, Personal (Uttar Pradesh discovered): the file's layer is drawn at the still (4166 admin-1 segments, 1 faces marked; 69560 land triangles, 17266 segments; view personal)  {""segs"":4166,""faces"":1,""triangles"":69560,""segments"":17266,""keep"":[""adm1:ind:in-up""],""ready"":true,""failed"":false,""study"":""personal""}"
+164840084791,2027-01-02T01:41:08.2279392Z,"ok    India, Personal (Uttar Pradesh discovered): the gesture frames of the drag and the pinch together (1698) — at most 0.50 % over 100 ms, none over 200 ms  0 over 100 (0.00 %); drag p90 33.4 worst 99.9, pinch p90 33.3 worst 83.4"
+164840084791,2027-01-02T01:41:08.2280725Z,"ok    India, Personal (Uttar Pradesh discovered): the drag's first full frame after release ≤ 300 ms and no release frame over 300 ms  first 16.7 / 16.7 / 16.7 ms, worst 83.3 ms"
+164840084791,2027-01-02T01:41:08.2282142Z,"ok    drag, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 33.3 ms on vs 33.3 ms off (per-repeat p95s on 33.3 / 33.4 / 33.4, off 16.8 / 33.4 / 33.4); v2 worst 100.0 ms (reported, not gated)"
+164840084791,2027-01-02T01:41:08.2283520Z,"ok    wheel, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 16.7 ms on vs 16.7 ms off (per-repeat p95s on 16.8 / 16.8 / 16.8, off 16.8 / 16.8 / 16.8); v2 worst 116.7 ms (reported, not gated)"
+164840084791,2027-01-02T01:41:08.2284746Z,"ok    pinch, relief on: v2 pooled p90 ≤ 2 × its relief-off pooled p90  v2 16.8 ms on vs 16.8 ms off (per-repeat p95s on 33.3 / 33.4 / 33.4, off 16.8 / 16.8 / 33.4); v2 worst 100.1 ms (reported, not gated)"
+164840084791,2027-01-02T01:41:08.2285649Z,ok    the frame is the 796 × 647 px every budget here was read on (within 8 px)  796 × 647
+164840084791,2027-01-02T01:41:08.2286513Z,"ok    v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)  v2 93 MB of 98 (95 %)"
+164840084791,2027-01-02T01:41:08.2287406Z,"ok    relief first-use cost measured (fetch + compose + upload per patch; reported, not gated)  5 patches, worst 670 ms"
+164840084791,2027-01-02T01:41:08.2288078Z,ok    v2 relief loaded (L0 and the view's L1 patches)  5 textures
+164840084791,2027-01-02T01:41:08.2288523Z,"ok    globe, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2288914Z,"ok    Europe, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2289297Z,"ok    Aegean, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2289830Z,"ok    Aegean at the cap, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2290297Z,"ok    Mediterranean, 1 CE, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2290743Z,"ok    Europe, 1500, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2291273Z,"ok    Europe, 1900, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2291706Z,"ok    Steppe, 450 CE, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2292175Z,"ok    Black Sea, 450 BCE, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2292618Z,"ok    Steppe, 660 CE, relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2293151Z,"ok    Western Europe, June 1944 (no front line), relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2293719Z,"ok    Mediterranean, 216 BCE (no war tint), relief on: tiles and relief settled"
+164840084791,2027-01-02T01:41:08.2294296Z,ok    v2 pinch reached the globe (zoom rose during the spread)  zoom 1 → 3.50
+164840084791,2027-01-02T01:41:08.2294812Z,ok    v2 names the face under a tap (ID pass)  Niger
+164840084791,2027-01-02T01:41:08.2295527Z,"ok    scrub: v2 pooled p90 ≤ 40 % of v1's last pooled p90 (150 ms, deleted in Phase 5)  v2 16.7 ms vs v1 150.0 ms (11 %); worst v2 100.0"
+164840084791,2027-01-02T01:41:08.2296288Z,ok    a year change costs at most 5 ms on the main thread at p95  2.00 ms over 174 changes
+164840084791,2027-01-02T01:41:08.2297268Z,"ok    the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95  1.70 ms over 426 changes; frames p90 16.7 ms, worst 66.8 over 747; heap 93 MB"
+164840084791,2027-01-02T01:41:08.2297963Z,ok    no page errors on #map
