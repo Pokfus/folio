@@ -1,7 +1,11 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2543 · ongoing.** 20,171 terms, 720 complete, 331 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2544 · ongoing.** 20,265 terms, 720 complete, 331 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
+
+France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
+
+The 400 cited rows yield 198 date questions and 262 fact questions, including separate questions on ages and places. Seventy-two cards link to Wikipedia. Of the 24 illustrated cards, 23 share a picture with their glossary entry and Joan of Arc retains her earlier glossary image. After a second search, 76 cards still need a verified illustration. The 30 stale reviews and the removed Shōsōin medicines review predate this batch.
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
 
@@ -1837,3 +1841,5 @@ Checked 14 open glossary references, both readers, the new illustration, Tenri f
 The glossary page test caught two lost links in the first Saturn revision. Restored Titan and Enceladus in the card’s background from NASA’s Saturn Facts and checked both destinations. The tests remain unchanged. The twelve entries since 1.2539 cite 56 open references. All 39 detail and date rows on the eleven paired cards passed explicit and inferred citation checks. Across the collection 1,644 rows lack citations in the reader and inference alone leaves 2,739.
 
 The 20,171 terms in 527 batches include 720 complete, 331 in research, 194 blocked and 18,926 screened only. Objects have 606 complete, 211 in research and 247 screened only. The 458 outstanding reassessments include 127 blocked. In object-014, 30 are complete, 9 in research and 2 screened only. Resume object-014 at Shendyt, Shepherd moon and Shu brocade.
+
+**2 January 2027 · 1.2544 · Integration of #1360.** Checked the French cards and changed glossary records against 43e32be0d and the branch against 94abc6450. The 100 cards bring the total to 17,641, with 14,969 Wikipedia links. The title lookup missed the dedicated Yeonga Buddha article on a repeat search. Kept the existing destination for ko-202 and checked rm-390 and eg-941. No review or batch assignment changed. The 20,265 entries occupy 532 batches. The 1,245 reviews still include 458 outstanding reassessments. The reader leaves 1,644 rows uncited and the older inference check leaves 2,757. Resume at Shendyt.

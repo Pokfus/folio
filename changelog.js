@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2543", released: "2027-01-02T15:40Z" };
+window.FOLIO_VERSION = { v: "1.2544", released: "2027-01-02T16:05Z" };
 
 window.CHANGELOG = [
   {
@@ -51,7 +51,7 @@ window.CHANGELOG = [
       "The <b>Glossary</b> follows an Athenian trireme, an Okinawan lute and an Etruscan couple sculpted in clay.",
       "The <b>Glossary</b> traces the voyages of Aurora and Exodus and shows how Russian icon painters worked.",
       "The <b>Glossary</b> dates the smiles at Seosan and Gyeongju and traces Roman grants of citizenship on bronze.",
-      "<b>Biology</b>, <b>Astronomy</b> and <b>Philosophy</b> gain 200 cards each, <b>Palaeontology</b> and <b>Economics</b> 100 each, with 3,239 follow-ups, 668 new glossary entries and 73 revisions.",
+      "<b>Biology</b>, <b>Astronomy</b> and <b>Philosophy</b> add 200 cards each, <b>France</b>, <b>Palaeontology</b> and <b>Economics</b> 100 each, with 3,699 follow-ups, 762 new terms and 75 revisions.",
       "The <b>Glossary</b> explains why Saturn’s rings are hard to date, how starlight revealed the rings of Uranus and how Egyptian flintworkers made ripples in stone.",
       "The <b>Glossary</b> explains the missing year on Tutankhamun’s stela, why the Riace bronzes may be the same age and how ribosomes join amino acids.",
       "New questions cover Asian trade, Korea’s royal observatory and two flybys in the Kuiper belt, and the Falernian wine card clarifies Galen’s drinking ages.",
