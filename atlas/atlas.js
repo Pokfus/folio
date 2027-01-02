@@ -1452,7 +1452,10 @@
     function restoreAfterLoss() {
       landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset(); fineTiles.reset(); biomeTiles.reset();
       if (biomeStarted && R.setBiomeB0) loadBiomeB0(!!(layers.cover && time.present));
-      time.resident.clear(); time.lru.length = 0; time.wanted.clear();
+      time.resident.clear(); time.lru.length = 0; time.wanted.clear(); time.meshBytes.clear(); time.meshTotal = 0; if (time.restAsked) time.restAsked.clear();
+      /* the history starts again from the worker's `history-meta`, as on its first load: until then nothing is asked of a worker that is rebuilding it, and a
+         forgotten `aliveKey` makes the year upload its tables and ask for its meshes again although the year has not changed (2027-01-02) */
+      time.hist = null; time.aliveKey = null; time.fade = null; adm1.resident.clear(); adm1.ready = false;
       postToWorker({ type: "rebuild" });
       if (layers.relief && reliefIndex) reliefTiles.want(["0"]);
       invalidate();

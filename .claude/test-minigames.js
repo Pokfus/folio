@@ -1286,6 +1286,7 @@ function crosswordForPage(cells) {
       // the Oct 2026 strictness pass, pinned on the user's own examples
       const fits = (k, tag) => F.threadFits({ key: k, tags: tagsOf[k] || [] }, tag);
       check("[ct] Cultures is no longer a category", BROAD.has("culture") && !T.THREAD_DESCRIBES.culture);
+      check("[ct] Institutions is no longer a category", BROAD.has("institution"));
       check("[ct] …Feudalism is tagged law and is a concept, as the rule assumes",
         (tagsOf["Feudalism"] || []).includes("law") && (tagsOf["Feudalism"] || [])[0] === "concept", JSON.stringify(tagsOf["Feudalism"]));
       check("[ct] …and Feudalism may not stand for Laws, while the Napoleonic Code may",

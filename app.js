@@ -56425,11 +56425,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      reader asked to put Ancient Rome in the "Cultures" row is being asked to agree to one reading of a word
      that has several. The same request asked for every category to be read that strictly — see
      THREAD_DESCRIBES below — and this was the one it named outright.
-     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'"). */
+     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'").
+     `institution` FOLLOWED IN JAN 2027, ON REQUEST ("it's too broad"). */
   const THREAD_BROAD = new Set([
     "history", "place", "archaeology", "geography", "science", "prehistory", "concept", "object",
     "era", "person", "nature", "palaeontology", "geology", "evolution", "politics", "technology",
-    "event", "literature", "culture", "practice",
+    "event", "literature", "culture", "practice", "institution",
   ]);
   // At most ONE group per family, because these are the tags that NEST — a region inside a region, a period
   // inside a period. Everything else (a kind, a discipline, a practice) sits beside its neighbours rather
