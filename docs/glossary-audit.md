@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2499 · ongoing.** 19,936 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,692 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2500 · ongoing.** 20,025 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,781 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Palaeontology adds 100 cards from `pal-141` to `pal-246`, skipping the six Dinosaurs cards already at 145–147, 195, 202 and 207. Each new card has four cited follow-up questions and one glossary match. The batch adds 89 entries, revises *Badlands*, *Cyanobacteria*, *Great Oxidation Event*, *Eukaryogenesis* and *Multicellular organism*, and reuses six entries unchanged. All 100 terms remain at screening. Of the 89 new headings, 28 carry dates. Ten use geological names for the age of the deposits, fossils or events.
+
+Thirty cards have verified illustrations. The corresponding terms share 29 of them and *Citizen science* retains its existing illustration. Image research remains open for cards 142, 144, 148, 157–158, 163–164, 166–171, 173–175, 177–189, 191, 196–198, 200–201, 203–206, 208–211, 213–214, 216–217, 219–220, 222–224, 226–227, 229–230, 232–241 and 243–246. Fifty-eight cards link to Wikipedia. After review of titles and redirects, article searches remain open for 148, 150–151, 153–154, 156, 161, 163, 166–167, 169, 171, 175–177, 179–186, 189, 192, 196, 198–199, 201, 206, 209, 211, 214, 216–217, 220, 225, 227, 229–230, 238 and 241.
 
 Each Philosophy card from `phi-101` to `phi-200` has four cited follow-up questions and one glossary match. The batch adds 66 entries and reuses 34, including 19 revised definitions and two updates to references. All 100 terms remain at screening. Of the 66 new headings, 63 carry dates. The Presocratic sources problem, the Socratic problem and justified true belief span multiple periods. The Socratic method uses the existing *Elenchus* entry. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry are outside this batch.
 

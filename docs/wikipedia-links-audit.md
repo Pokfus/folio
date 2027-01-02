@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12670 | the title is the article |
-| `redirect-variant` | 673 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12713 | the title is the article |
+| `redirect-variant` | 683 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1215 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1220 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 350 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 2052 | nothing matched; no link |
+| `section-redirect` | 351 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
+| `none` | 2091 | nothing matched; no link |
 
-**14701 of 17241 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14759 of 17341 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1215)
+## Redirected to a differently named article — check each (1220)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -782,6 +782,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `pal-052` **geological timescale** → [Geologic time scale](https://en.wikipedia.org/wiki/Geologic_time_scale) (from `Geological timescale`)
 - `pal-092` **potassium–argon dating** → [K–Ar dating](https://en.wikipedia.org/wiki/K%E2%80%93Ar_dating) (from `Potassium–argon dating`)
 - `pal-114` **asphalt seeps** → [Tar pit](https://en.wikipedia.org/wiki/Tar_pit) (from `Asphalt seeps`)
+- `pal-152` **ichnotaxa** → [Ichnotaxon](https://en.wikipedia.org/wiki/Ichnotaxon) (from `Ichnotaxa`)
+- `pal-191` **computed tomography** → [CT scan](https://en.wikipedia.org/wiki/CT_scan) (from `Computed tomography`)
+- `pal-200` **finite element analysis** → [Finite element method](https://en.wikipedia.org/wiki/Finite_element_method) (from `Finite element analysis`)
+- `pal-237` **multicellularity** → [Multicellular organism](https://en.wikipedia.org/wiki/Multicellular_organism) (from `Multicellularity`)
+- `pal-246` **Ediacaran Period** → [Ediacaran](https://en.wikipedia.org/wiki/Ediacaran) (from `Ediacaran Period`)
 - `pal-637` **Dinosauria** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Dinosauria`)
 - `pal-645` **non-avian dinosaur** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Non-avian dinosaur`)
 - `pal-661` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
@@ -1408,7 +1413,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (119)
+## Disambiguation pages that could not be settled (121)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1500,6 +1505,8 @@ Pick the right article by hand, or leave the card without a link.
 - `me-074` **polyvalence** — `Polyvalence` is a disambiguation page; its links: `Polyvalence (music)`
 - `me-209` **independent invention** — `Independent invention` is a disambiguation page
 - `me-267` **sanga** — `Sanga` is a disambiguation page; its links: `Sanga District`, `Nasiksthan Sanga`, `Rana Sanga`, `Sanga, Angola`, `Sanga, Bhiwani`, `Sanga, Gabon`
+- `pal-156` **borings** — `Boring` is a disambiguation page; its links: `Boring, Maryland`, `Boring, Oregon`, `Boring, Tennessee`, `Boring (earth)`, `Boring (manufacturing)`, `David Boring`
+- `pal-175` **field jacket** — `Field jacket` is a disambiguation page; its links: `M-1941 field jacket`, `M-1951 field jacket`, `M-1965 field jacket`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1549,7 +1556,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (350)
+## Section redirects — no dedicated page (351)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1776,6 +1783,7 @@ Wikipedia treats these as part of another article. No link.
 - `pal-115` **natural mummification** — `Natural mummification` only redirects into `Mummy#Natural`
 - `pal-116` **subfossil** — `Subfossil` only redirects into `Fossil#Subfossils`
 - `pal-118` **preservation potential** — `Preservation potential` only redirects into `Taphonomy#Taphonomic biases in the fossil record`
+- `pal-199` **geometric morphometrics** — `Geometric morphometrics` only redirects into `Morphometrics#Landmark-based geometric morphometrics`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
 - `pal-666` **ossified tendons** — `Ossified tendons` only redirects into `Tendon#Ossified tendons`
@@ -1904,7 +1912,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2052)
+## No article found (2091)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3486,7 +3494,46 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `pal-120` **fossil record bias** — search suggests `OpenAlex`, `Fossil`, `Taphonomy`, `Survivorship bias`, `Mastodon`
 - `pal-124` **palaeoproteomics**
 - `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
+- `pal-148` **Karoo Basin**
+- `pal-150` **Las Hoyas**
+- `pal-151` **ichnology**
+- `pal-153` **trackways**
+- `pal-154` **trackway speed estimation** — search suggests `Wakinyantanka`, `Tyrannosaurus`, `Reptile`, `Study of animal locomotion`, `Trace fossil`
+- `pal-161` **tooth marks** — search suggests `2026 in archosaur paleontology`, `Tyrannosaurus`, `Dinosaur diet and feeding`, `Feeding ecology of Tyrannosaurus`, `Lignophagia`
+- `pal-163` **fossil nests** — search suggests `Cuckoo`, `Dinosaur egg`, `Meiolania`, `Bird nest`, `Nest`
+- `pal-166` **Treptichnus pedum**
+- `pal-167` **Cruziana and Rusophycus** — search suggests `Rusophycus`, `Cruziana`, `Deep Spring Formation`, `Cambrian explosion`, `Trace fossil`
+- `pal-169` **megatracksites** — search suggests `Bull Canyon Dinosaur Tracks Overlook`, `Dinosaur Stomping Grounds`, `Camarasaurus`, `Süntel Formation`, `List of organisms named after famous people (born 1975–present)`
+- `pal-171` **fossil prospecting** — search suggests `Prospecting`, `Hydrocarbon exploration`, `List of human evolution fossils`, `Fossil trade`, `Prospect Park (Brooklyn)`
+- `pal-176` **quarry map** — search suggests `Holy Trinity Church, Headington Quarry`, `Dinorwic quarry`, `Handöls quarry`, `Quenast quarry`, `Dinosaur National Monument`
+- `pal-177` **screen-washing** — search suggests `Screen printing`, `Plasma display`, `Greenwashing`, `Squeegee`, `The Washing Machine`
+- `pal-179` **air scribe** — search suggests `Circuit Scribe`, `Spider-Man: Brand New Day`, `VideoScribe`, `Nur Khan`, `Alexander Armatas`
+- `pal-180` **acid preparation** — search suggests `Tartaric acid`, `Terephthalic acid`, `Phosphorous acid`, `Octatriacontanoic acid`, `ATC code A09`
+- `pal-181` **consolidants** — search suggests `Polyvinyl acetate`, `Hydroxypropyl cellulose`, `Acrylic resin`, `Marble`, `Maintenance`
+- `pal-182` **fossil casts** — search suggests `Fossil`, `Fossil fuel`, `Schiele Museum of Natural History`, `Fossil Butte National Monument`, `Kuckaraukia`
+- `pal-183` **mounted skeletons** — search suggests `Stegosaurus`, `National Natural History Museum of China`, `Giant human skeletons`, `Dinosauria (museum)`, `Feeding ecology of Tyrannosaurus`
+- `pal-184` **specimen numbers**
+- `pal-185` **pyrite decay** — search suggests `Marcasite`, `Gyrosteus`, `Byne's disease`, `Peloneustes`, `Pliosaurus`
+- `pal-186` **fossil collecting law** — search suggests `Fossil collecting`, `Fossil`, `Fossil Group`, `Fossil trade`, `Moroccan fossil trade`
+- `pal-189` **fossil repatriation** — search suggests `Bolortsetseg Minjin`, `Moroccan fossil trade`, `Fossil trade`, `Kabwe 1`, `History of paleontology in the United States`
+- `pal-192` **synchrotron imaging** — search suggests `Synchrotron`, `Tomography`, `Synchrotron light source`, `Australian Synchrotron`, `Phase-contrast X-ray imaging`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
+- `pal-196` **lines of arrested growth**
+- `pal-198` **clumped isotope thermometry** — search suggests `Clumped isotopes`, `Hydrogen isotope biogeochemistry`, `Magnesite`, `Maniraptora`, `Reference materials for stable isotope analysis`
+- `pal-201` **biomechanical modelling** — search suggests `Biomechanics and Modeling in Mechanobiology`, `Biomechanics`, `Biomechanics (journal)`, `Simulation`, `Sports biomechanics`
+- `pal-206` **ancient DNA authentication** — search suggests `Ancient DNA`, `DNA profiling`, `Authentication (law)`, `Genetic history of the Middle East`, `Archaeogenetics`
+- `pal-209` **muscle scars** — search suggests `Adductor muscles (bivalve)`, `Scar`, `Kirengellida`, `Pallial line`, `Orthida`
+- `pal-211` **Jack Hills zircons** — search suggests `Jack Hills`, `Hadean zircon`, `Zircon`, `Hadean`, `Prebiotic atmosphere`
+- `pal-214` **earliest evidence of life** — search suggests `Earliest known life forms`, `Abiogenesis`, `Timeline of life`, `History of life`, `Life`
+- `pal-216` **Strelley Pool stromatolites** — search suggests `Stromatolite`, `Marble Bar, Western Australia`, `Earliest known life forms`, `Paleoarchean`, `Microbialite`
+- `pal-217` **Apex chert controversy** — search suggests `Evolution of bacteria`, `Earliest known life forms`, `Permian–Triassic extinction event`, `Early modern human`, `Desulfovibrio magneticus`
+- `pal-220` **carbon isotope fractionation** — search suggests `Carbon-13`, `Fractionation of carbon isotopes in oxygenic photosynthesis`, `Isotope fractionation`, `Hydrogen isotope biogeochemistry`, `Equilibrium fractionation`
+- `pal-225` **Shark Bay stromatolites**
+- `pal-227` **alkaline hydrothermal vent hypothesis** — search suggests `Lost City Hydrothermal Field`, `Hydrothermal vent`, `Iron–sulfur world hypothesis`, `Hydrothermal vent microbial communities`, `Hot spring`
+- `pal-229` **Lomagundi–Jatuli event** — search suggests `Great Oxidation Event`, `Lomagundi-Jatuli Carbon Isotope Excursion`, `Rhyacian`, `Boring Billion`, `Δ13C`
+- `pal-230` **decline of stromatolites** — search suggests `Stromatolite`, `Siderian`, `Timeline of Earth`, `Fossil`, `Lynn J. Rothschild`
+- `pal-238` **vase-shaped microfossils** — search suggests `Protist`, `Tonian`, `Melanocyrillium`, `Chuar Group`, `2026 in paleontology`
+- `pal-241` **sponge biomarkers**
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
 - `phi-102` **Milesian school**
 - `phi-111` **flux and the unity of opposites** — search suggests `Unity of opposites`, `Dialectic`, `Heraclitus`, `Divergence theorem`, `Becoming (philosophy)`
