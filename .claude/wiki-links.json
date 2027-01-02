@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-02T03:57Z",
+ "generated": "2027-01-02T12:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12713,
-  "redirect-broader": 1220,
-  "redirect-variant": 683,
-  "section-redirect": 351,
-  "none": 2091,
+  "ok": 12782,
+  "redirect-broader": 1227,
+  "redirect-variant": 686,
+  "section-redirect": 355,
+  "none": 2107,
   "disambig-resolved": 122,
-  "disambiguation": 121,
+  "disambiguation": 122,
   "list-page": 12,
   "undefined": 2,
   "search-match": 16,
@@ -137946,6 +137946,846 @@
    "via": "glossary",
    "status": "redirect-broader",
    "from": "Ediacaran Period"
+  },
+  "phi-201": {
+   "answer": "Politics",
+   "title": "Politics (Aristotle)",
+   "url": "https://en.wikipedia.org/wiki/Politics_(Aristotle)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-202": {
+   "answer": "political animal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Political Animal",
+   "suggestions": [
+    "Political Animals (miniseries)",
+    "Political Animals (rugby)",
+    "Political Animal (radio show)",
+    "Political Animals (video game)"
+   ]
+  },
+  "phi-203": {
+   "answer": "natural slavery",
+   "title": "Natural slavery",
+   "url": "https://en.wikipedia.org/wiki/Natural_slavery",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-204": {
+   "answer": "Poetics",
+   "title": "Poetics (Aristotle)",
+   "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-205": {
+   "answer": "catharsis",
+   "title": "Catharsis",
+   "url": "https://en.wikipedia.org/wiki/Catharsis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-206": {
+   "answer": "Hellenistic philosophy",
+   "title": "Hellenistic philosophy",
+   "url": "https://en.wikipedia.org/wiki/Hellenistic_philosophy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-207": {
+   "answer": "Epicurus",
+   "title": "Epicurus",
+   "url": "https://en.wikipedia.org/wiki/Epicurus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-208": {
+   "answer": "Epicureanism",
+   "title": "Epicureanism",
+   "url": "https://en.wikipedia.org/wiki/Epicureanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-209": {
+   "answer": "atomic swerve",
+   "title": "Clinamen",
+   "url": "https://en.wikipedia.org/wiki/Clinamen",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-210": {
+   "answer": "Epicurean pleasure",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Epicureanism",
+    "Epicurus",
+    "Hedonism",
+    "Hedone",
+    "Ataraxia"
+   ]
+  },
+  "phi-211": {
+   "answer": "Lucretius",
+   "title": "Lucretius",
+   "url": "https://en.wikipedia.org/wiki/Lucretius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-212": {
+   "answer": "Stoicism",
+   "title": "Stoicism",
+   "url": "https://en.wikipedia.org/wiki/Stoicism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-213": {
+   "answer": "Zeno of Citium",
+   "title": "Zeno of Citium",
+   "url": "https://en.wikipedia.org/wiki/Zeno_of_Citium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-214": {
+   "answer": "Stoic physics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stoic physics",
+   "target": "Stoicism#Physics"
+  },
+  "phi-215": {
+   "answer": "Stoic logic",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stoic logic",
+   "target": "Stoicism#Logic"
+  },
+  "phi-216": {
+   "answer": "Stoic passions",
+   "title": "Stoic passions",
+   "url": "https://en.wikipedia.org/wiki/Stoic_passions",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-217": {
+   "answer": "living according to nature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Marx's theory of human nature",
+    "Polemon of Athens",
+    "Beyond Good and Evil",
+    "Diogenes",
+    "Zeno of Citium"
+   ]
+  },
+  "phi-218": {
+   "answer": "Epictetus",
+   "title": "Epictetus",
+   "url": "https://en.wikipedia.org/wiki/Epictetus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-219": {
+   "answer": "Seneca the Younger",
+   "title": "Seneca the Younger",
+   "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-220": {
+   "answer": "Marcus Aurelius",
+   "title": "Marcus Aurelius",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-221": {
+   "answer": "ancient scepticism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Philosophical skepticism",
+    "Pyrrhonism",
+    "Bugonia",
+    "Academic skepticism",
+    "Skepticism"
+   ]
+  },
+  "phi-222": {
+   "answer": "Pyrrhonism",
+   "title": "Pyrrhonism",
+   "url": "https://en.wikipedia.org/wiki/Pyrrhonism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-223": {
+   "answer": "Sextus Empiricus",
+   "title": "Sextus Empiricus",
+   "url": "https://en.wikipedia.org/wiki/Sextus_Empiricus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-224": {
+   "answer": "Academic scepticism",
+   "title": "Academic skepticism",
+   "url": "https://en.wikipedia.org/wiki/Academic_skepticism",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Academic scepticism"
+  },
+  "phi-225": {
+   "answer": "philosophy as a way of life",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pierre Hadot",
+    "Philosophy",
+    "Philosopher",
+    "Donald J. Robertson",
+    "Sage (philosophy)"
+   ]
+  },
+  "phi-226": {
+   "answer": "Indian philosophy",
+   "title": "Indian philosophy",
+   "url": "https://en.wikipedia.org/wiki/Indian_philosophy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-227": {
+   "answer": "Vedas",
+   "title": "Vedas",
+   "url": "https://en.wikipedia.org/wiki/Vedas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-228": {
+   "answer": "Upanishads",
+   "title": "Upanishads",
+   "url": "https://en.wikipedia.org/wiki/Upanishads",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-229": {
+   "answer": "Brahman",
+   "title": "Brahman",
+   "url": "https://en.wikipedia.org/wiki/Brahman",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-230": {
+   "answer": "atman",
+   "title": "Ātman (Hinduism)",
+   "url": "https://en.wikipedia.org/wiki/%C4%80tman_(Hinduism)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-231": {
+   "answer": "karma",
+   "title": "Karma",
+   "url": "https://en.wikipedia.org/wiki/Karma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-232": {
+   "answer": "samsara",
+   "title": "Saṃsāra",
+   "url": "https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-233": {
+   "answer": "moksha",
+   "title": "Moksha",
+   "url": "https://en.wikipedia.org/wiki/Moksha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-234": {
+   "answer": "six darshanas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Darshan (Indian religions)",
+    "Darshana Banik",
+    "Dayananda Saraswati",
+    "Dadupanth",
+    "Tirumalai Krishnamacharya"
+   ]
+  },
+  "phi-235": {
+   "answer": "Samkhya",
+   "title": "Samkhya",
+   "url": "https://en.wikipedia.org/wiki/Samkhya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-236": {
+   "answer": "purusha and prakriti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prakriti",
+    "Hindu cosmology",
+    "Karala Janaka",
+    "Trikona",
+    "Ardhanarishvara"
+   ]
+  },
+  "phi-237": {
+   "answer": "Yoga philosophy",
+   "title": "Yoga (philosophy)",
+   "url": "https://en.wikipedia.org/wiki/Yoga_(philosophy)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Yoga philosophy"
+  },
+  "phi-238": {
+   "answer": "Nyaya",
+   "title": "Nyaya",
+   "url": "https://en.wikipedia.org/wiki/Nyaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-239": {
+   "answer": "inference in Indian philosophy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Indian philosophy",
+    "Hindu philosophy",
+    "Inference",
+    "Rule of inference",
+    "Charvaka"
+   ]
+  },
+  "phi-240": {
+   "answer": "Vaisheshika",
+   "title": "Vaisheshika",
+   "url": "https://en.wikipedia.org/wiki/Vaisheshika",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-241": {
+   "answer": "Indian atomism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Indian atomism",
+   "target": "Atomism#India"
+  },
+  "phi-242": {
+   "answer": "Mimamsa",
+   "title": "Mīmāṃsā",
+   "url": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-243": {
+   "answer": "Vedanta",
+   "title": "Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-244": {
+   "answer": "Advaita Vedanta",
+   "title": "Advaita Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-245": {
+   "answer": "Shankara",
+   "title": "Adi Shankara",
+   "url": "https://en.wikipedia.org/wiki/Adi_Shankara",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-246": {
+   "answer": "maya in Advaita",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Maya (religion)",
+    "Advaita Vedanta",
+    "Vikṣepa",
+    "Brahman",
+    "Vedanta"
+   ]
+  },
+  "phi-247": {
+   "answer": "Vishishtadvaita",
+   "title": "Vishishtadvaita",
+   "url": "https://en.wikipedia.org/wiki/Vishishtadvaita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-248": {
+   "answer": "Ramanuja",
+   "title": "Ramanuja",
+   "url": "https://en.wikipedia.org/wiki/Ramanuja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-249": {
+   "answer": "Dvaita Vedanta",
+   "title": "Dvaita Vedanta",
+   "url": "https://en.wikipedia.org/wiki/Dvaita_Vedanta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-250": {
+   "answer": "Bhagavad Gita",
+   "title": "Bhagavad Gita",
+   "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-251": {
+   "answer": "dharma",
+   "title": "Dharma",
+   "url": "https://en.wikipedia.org/wiki/Dharma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-252": {
+   "answer": "Jain philosophy",
+   "title": "Jain philosophy",
+   "url": "https://en.wikipedia.org/wiki/Jain_philosophy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-253": {
+   "answer": "anekantavada",
+   "title": "Anekantavada",
+   "url": "https://en.wikipedia.org/wiki/Anekantavada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-254": {
+   "answer": "Charvaka",
+   "title": "Charvaka",
+   "url": "https://en.wikipedia.org/wiki/Charvaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-255": {
+   "answer": "pramanas",
+   "title": "Pramana",
+   "url": "https://en.wikipedia.org/wiki/Pramana",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Pramanas"
+  },
+  "phi-256": {
+   "answer": "Buddhist philosophy",
+   "title": "Buddhist philosophy",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_philosophy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-257": {
+   "answer": "Gautama Buddha",
+   "title": "The Buddha",
+   "url": "https://en.wikipedia.org/wiki/The_Buddha",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gautama Buddha"
+  },
+  "phi-258": {
+   "answer": "Four Noble Truths",
+   "title": "Four Noble Truths",
+   "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-259": {
+   "answer": "dukkha",
+   "title": "Duḥkha",
+   "url": "https://en.wikipedia.org/wiki/Du%E1%B8%A5kha",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Dukkha"
+  },
+  "phi-260": {
+   "answer": "Noble Eightfold Path",
+   "title": "Noble Eightfold Path",
+   "url": "https://en.wikipedia.org/wiki/Noble_Eightfold_Path",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-261": {
+   "answer": "anatta",
+   "title": "Anattā",
+   "url": "https://en.wikipedia.org/wiki/Anatt%C4%81",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-262": {
+   "answer": "anicca",
+   "title": "Impermanence (Buddhism)",
+   "url": "https://en.wikipedia.org/wiki/Impermanence_(Buddhism)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Anicca"
+  },
+  "phi-263": {
+   "answer": "dependent origination",
+   "title": "Pratītyasamutpāda",
+   "url": "https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dependent origination"
+  },
+  "phi-264": {
+   "answer": "nirvana",
+   "title": "Nirvana",
+   "url": "https://en.wikipedia.org/wiki/Nirvana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-265": {
+   "answer": "five aggregates",
+   "title": "Skandha",
+   "url": "https://en.wikipedia.org/wiki/Skandha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Five aggregates"
+  },
+  "phi-266": {
+   "answer": "Abhidharma",
+   "title": "Abhidharma",
+   "url": "https://en.wikipedia.org/wiki/Abhidharma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-267": {
+   "answer": "Theravada",
+   "title": "Theravada",
+   "url": "https://en.wikipedia.org/wiki/Theravada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-268": {
+   "answer": "Mahayana",
+   "title": "Mahayana",
+   "url": "https://en.wikipedia.org/wiki/Mahayana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-269": {
+   "answer": "emptiness",
+   "title": "Śūnyatā",
+   "url": "https://en.wikipedia.org/wiki/%C5%9A%C5%ABnyat%C4%81",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-270": {
+   "answer": "Nagarjuna",
+   "title": "Nagarjuna",
+   "url": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-271": {
+   "answer": "Madhyamaka",
+   "title": "Madhyamaka",
+   "url": "https://en.wikipedia.org/wiki/Madhyamaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-272": {
+   "answer": "two truths doctrine",
+   "title": "Two truths doctrine",
+   "url": "https://en.wikipedia.org/wiki/Two_truths_doctrine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-273": {
+   "answer": "tetralemma",
+   "title": "Catuṣkoṭi",
+   "url": "https://en.wikipedia.org/wiki/Catu%E1%B9%A3ko%E1%B9%ADi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-274": {
+   "answer": "Yogacara",
+   "title": "Yogachara",
+   "url": "https://en.wikipedia.org/wiki/Yogachara",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yogacara"
+  },
+  "phi-275": {
+   "answer": "consciousness-only",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "phi-276": {
+   "answer": "Vasubandhu",
+   "title": "Vasubandhu",
+   "url": "https://en.wikipedia.org/wiki/Vasubandhu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-277": {
+   "answer": "Buddhist logic and epistemology",
+   "title": "Buddhist logico-epistemology",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_logico-epistemology",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-278": {
+   "answer": "Dignaga and Dharmakirti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dignāga",
+    "Dharmakirti",
+    "Apoha",
+    "Buddhist logico-epistemology",
+    "Svasaṃvedana"
+   ]
+  },
+  "phi-279": {
+   "answer": "Buddhist ethics",
+   "title": "Buddhist ethics",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_ethics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-280": {
+   "answer": "compassion in Buddhist thought",
+   "title": "Karuṇā",
+   "url": "https://en.wikipedia.org/wiki/Karu%E1%B9%87%C4%81",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-281": {
+   "answer": "Buddhist philosophy of mind",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist philosophy",
+    "Mind in Eastern philosophy",
+    "Philosophy of mind",
+    "Douglas Duckworth",
+    "Luminous mind"
+   ]
+  },
+  "phi-282": {
+   "answer": "Buddhist no-self in modern philosophy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist philosophy",
+    "Self",
+    "Eastern philosophy",
+    "Buddhists",
+    "Self-cultivation"
+   ]
+  },
+  "phi-283": {
+   "answer": "Zen",
+   "title": "Zen",
+   "url": "https://en.wikipedia.org/wiki/Zen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-284": {
+   "answer": "Tibetan Buddhist philosophy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist philosophy",
+    "Kadam (Tibetan Buddhism)",
+    "Tibetan Buddhism",
+    "Douglas Duckworth",
+    "History of Tibetan Buddhism"
+   ]
+  },
+  "phi-285": {
+   "answer": "Buddhist–Hindu debates",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soteriology",
+    "Buddhist logico-epistemology",
+    "Persecution of Buddhists",
+    "Persecution of Hindus",
+    "Hindu code bills"
+   ]
+  },
+  "phi-286": {
+   "answer": "Chinese philosophy",
+   "title": "Chinese philosophy",
+   "url": "https://en.wikipedia.org/wiki/Chinese_philosophy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-287": {
+   "answer": "Hundred Schools of Thought",
+   "title": "Hundred Schools of Thought",
+   "url": "https://en.wikipedia.org/wiki/Hundred_Schools_of_Thought",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-288": {
+   "answer": "Confucius",
+   "title": "Confucius",
+   "url": "https://en.wikipedia.org/wiki/Confucius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-289": {
+   "answer": "Analects",
+   "title": "Analects",
+   "url": "https://en.wikipedia.org/wiki/Analects",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-290": {
+   "answer": "Confucian ren",
+   "title": "Ren (philosophy)",
+   "url": "https://en.wikipedia.org/wiki/Ren_(philosophy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-291": {
+   "answer": "Confucian li",
+   "title": "Li (Confucianism)",
+   "url": "https://en.wikipedia.org/wiki/Li_(Confucianism)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-292": {
+   "answer": "junzi",
+   "title": "Junzi",
+   "url": "https://en.wikipedia.org/wiki/Junzi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-293": {
+   "answer": "Five Relationships",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Five relationships",
+   "target": "Chinese kinship#Kinship and Chinese societies"
+  },
+  "phi-294": {
+   "answer": "rectification of names",
+   "title": "Rectification of names",
+   "url": "https://en.wikipedia.org/wiki/Rectification_of_names",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-295": {
+   "answer": "Mencius",
+   "title": "Mencius",
+   "url": "https://en.wikipedia.org/wiki/Mencius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "phi-296": {
+   "answer": "human nature is good",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Human nature",
+    "Marx's theory of human nature",
+    "Human Nature discography",
+    "Good",
+    "Human Nature (Madonna song)"
+   ]
+  },
+  "phi-297": {
+   "answer": "Xunzi",
+   "title": "Xunzi (philosopher)",
+   "url": "https://en.wikipedia.org/wiki/Xunzi_(philosopher)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "phi-298": {
+   "answer": "human nature is bad",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Human nature",
+    "Xunzi (book)",
+    "Misanthropy",
+    "Human Nature (Michael Jackson song)",
+    "Human Nature (Madonna song)"
+   ]
+  },
+  "phi-299": {
+   "answer": "Daoism",
+   "title": "Taoism",
+   "url": "https://en.wikipedia.org/wiki/Taoism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Daoism"
+  },
+  "phi-300": {
+   "answer": "Laozi",
+   "title": "Laozi",
+   "url": "https://en.wikipedia.org/wiki/Laozi",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

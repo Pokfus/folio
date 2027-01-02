@@ -221,7 +221,7 @@ const probe = `
       }
       // A fact and its date can produce two prompts from the same source row.
       const batches = [
-        ["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901], ["phi-", 101],
+        ["astro-", 701], ["astro-", 801], ["astro-", 901], ["bio-", 801], ["bio-", 901], ["phi-", 101], ["phi-", 201],
         // The six intervening Palaeontology cards came from Dinosaurs.
         ["pal-", 141, 144], ["pal-", 148, 194], ["pal-", 196, 201], ["pal-", 203, 206], ["pal-", 208, 246],
       ];
@@ -231,8 +231,10 @@ const probe = `
         const covered = new Set(questions.map(r => r.citeIndex));
         if (first === 901 || prefix === "phi-" || prefix === "pal-") {
           const card = CARD_BY_ID[id];
-          if ((prefix === "bio-" || prefix === "phi-") && (questions.length !== 4 || questions.some(row => factAsked(card, row).by !== "own"))) {
-            throw Error(id + " needs four authored fact questions");
+          // Marcus Aurelius has a separate prompt for his age at death.
+          const expected = id === "phi-220" ? 5 : 4;
+          if ((prefix === "bio-" || prefix === "phi-") && (questions.length !== expected || questions.some(row => factAsked(card, row).by !== "own"))) {
+            throw Error(id + " needs " + expected + " authored fact questions");
           }
           if (prefix === "pal-" && (questions.length !== 4 || questions.some(row => row.kind && factAsked(card, row).by !== "own"))) {
             throw Error(id + " needs four authored fact or date questions");

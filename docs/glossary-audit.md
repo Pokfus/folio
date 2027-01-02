@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2502 · ongoing.** 20,025 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,781 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2503 · ongoing.** 20,074 terms, 446 complete, 579 in research, 189 blocked, 30 stale, 18,830 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
+
+The 400 cited data rows supply 401 follow-up questions because `phi-220` asks separately about the date of death and age at death. We found dedicated articles for 79 cards. Only `phi-201`, `phi-220`, `phi-257`, `phi-270`, `phi-276` and `phi-288` have verified pictures. The remaining 94 need another search after Commons limited requests and other results failed to show the subject directly. The 30 stale reviews and the old review for the absent `Shōsōin_medicines` entry remain outside the batch.
 
 Palaeontology adds 100 cards from `pal-141` to `pal-246`, skipping the six Dinosaurs cards already at 145–147, 195, 202 and 207. Each new card has four cited follow-up questions and one glossary match. The batch adds 89 entries, revises *Badlands*, *Cyanobacteria*, *Great Oxidation Event*, *Eukaryogenesis* and *Multicellular organism*, and reuses six entries unchanged. All 100 terms remain at screening. Of the 89 new headings, 28 carry dates. Ten use geological names for the age of the deposits, fossils or events.
 
