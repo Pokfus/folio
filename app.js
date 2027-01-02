@@ -780,6 +780,22 @@
     return reserve;
   }
 
+  // A continuation under a birth or death is usually its place, but it can hold
+  // a note instead ("Athenian; the year is disputed", "Executed at Delhi").
+  // Return "in Moscow", "near Kaluga" or "probably in Kyoto", or nothing.
+  function datePlacePhrase(text) {
+    for (const part of text.split(/;\s*/)) {
+      const s = part.replace(/^([A-Z].*), probably$/, "Probably $1")
+        .replace(/, (?:disputed|beheaded|(?:of|after|killed by|murdered by) .+|by tradition|(?:by|placed by) (?:one|church|the) .+|\d{1,2} [A-Z][a-z]+ (?:Old|New) Style|(?:Old|New) Style)$/, "")
+        .replace(/^(?:At|In|Near|On|Off|Probably|Perhaps) /, w => w.toLowerCase()).trim();
+      const [, hedge = "", where] = s.match(/^(probably |perhaps )?(.*)$/);
+      if (/^(?:at|in|near|on|off|outside) /.test(where)) return hedge + where;
+      if (!/^[A-Z]/.test(where) || /^(?:Athenian|(?:Old|New) Style.*|Of an .+|Into .+|Sources disagree|Said to .+|Place of .+|Home state .+|(?:He|His|She|Her) .+|(?:A |Eldest |Younger |Youngest )?(?:younger )?[Ss]on of .+|Family from .+|Ruling house .+|Shipwreck .+|Forced suicide .+|Brought up .+|[A-Z][a-z]+ed (?:by|at|on|out|in|from) .+)$/.test(where)) continue;
+      return hedge + "in " + where;
+    }
+    return "";
+  }
+
   function historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway }) {
     const { label, answer, before, after, hint } = row;
     const clean = s => historyDateText(s.replace(/\s*\([^()]*\)/g, "")).trim();
@@ -792,16 +808,23 @@
     const span = /[–—]|\bto\b/.test(answer);
     const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
     const ancient = /(?:ago|Mya|Gya|BP)$/.test(answer);
-    const era = /centur|millennium|^\d{4}s\b/.test(answer);
+    const era = /centur|millennium|^\d{3,4}s\b/.test(answer);
     const prep = ancient ? "" : era ? "in the " : span ? "during " : day ? "on " : "in ";
     const prefix = before.trim().toLowerCase();
     const when = (/^(?:by|after|before|from|since|until)(?: the)?$/.test(prefix) ? prefix + " " :
       /^(?:perhaps|probably|possibly)$/.test(prefix) ? prefix + " " + prep :
       /^(?:about|around|at least)$/.test(prefix) ? (ancient ? "" : "in ") + prefix + " " : prep) + blank;
     const continuation = plain(clean(row.continuation || ""));
-    const place = continuation && /^(?:Birth|Death|Born|Died|Found)$/.test(label) &&
-      /^(?:[A-Z]|at |in |near |on |outside )/.test(continuation) ?
-      (/^[A-Z]/.test(continuation) ? "in " : "") + continuation : "";
+    const place = /^(?:Birth|Death|Born|Died|Found)$/.test(label) ? datePlacePhrase(continuation) : "";
+    // A person founds a city or writes a book: "Trajan, conquered in …" would
+    // make them the thing conquered. Name the object, or ask about their work.
+    let deed = "";
+    if (person && /^(?:Founded|Conquered)$/.test(label)) {
+      const thing = [before, after.replace(/^, (?!the )/, ""), row.continuation || ""]
+        .map(s => plain(clean(s).replace(/^, /, "")).split(",")[0].trim()).find(s => /^(?:the )?[A-Z]/.test(s));
+      if (thing) deed = "who " + label.toLowerCase() + " " + thing.replace(/^The /, "the ") + " " +
+        (/\bby $/.test(before) ? "by " : prep) + blank;
+    } else if (person && /^(?:Written|Composed|Published)$/.test(label)) deed = "whose work was " + label.toLowerCase() + " " + when;
     const fits = q => {
       if (!q || givesAway(q) || !worldDateFits(q) || /[()[\]]| — | – /.test(q)) return false;
       const text = q.replace(/<[^>]+>/g, "").replace("_____", "").trim();
@@ -845,8 +868,9 @@
       else if (/^(In use|In force|Active|In office|In power)$/.test(label)) modifier = label.toLowerCase();
       else if (label === "UN member") predicate = "joined the United Nations";
       else if (HISTORY_PASSIVE.has(label.toLowerCase().replace(/^first /, "").replace(/ /g, "-"))) {
-        modifier = label.toLowerCase();
-        if (/^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
+        if (deed) notes.push(deed);
+        else modifier = label.toLowerCase();
+        if (modifier && /^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
       }
       if (place && (predicate || modifier)) notes.push((predicate ? relative + predicate : modifier) + " " + place + " " + when);
       if (predicate) notes.push(relative + predicate + " " + when);
@@ -1058,7 +1082,8 @@
       if (/^to /.test(low)) link("went " + low);
       const adjectival = /^(?:unused|failed|revised|proposed|estimated|supposed|earliest|recorded|lost|mixed|united|related|armed|forced|printed|accepted|combined|sacred|hundred|red|first|last|oldest|new|named|classical|surviving|known)$/.test(lowerFirst(first)) && parts.length > 1;
       if ((!adjectival && active.test(lowerFirst(first))) || (person && /^(?:took|joined|reached|led|won|lost|wrote|built|gave|fought|defeated|invaded|crossed|conquered|visited|captured|launched|attacked|succeeded|signed|made|commanded|published|spoke|saw|held|set|formed|drew|declared|issued|proposed|founded|seized)$/.test(lowerFirst(first)) && parts.length > 1)) link(low);
-      if (!adjectival && participle(lowerFirst(first)) && !active.test(lowerFirst(first))) passive(low);
+      if (deed) note(deed);
+      else if (!adjectival && participle(lowerFirst(first)) && !active.test(lowerFirst(first))) passive(low);
       if (/^(?:in use|in force|in office|in power|active|known|dominant|open|independent|ready|extant|extinct|available|legal|first used|best known|first built|first known|first found|in print)$/.test(low)) passive(low);
       const v = {leads:"led", falls:"fell", begins:"began", ends:"ended", dies:"died", opens:"opened", leaves:"left", returns:"returned", wins:"won", arrives:"arrived", surrenders:"surrendered", moves:"moved", closes:"closed", starts:"started", escapes:"escaped", meets:"met", enters:"entered", expands:"expanded", joins:"joined", rises:"rose", resigns:"resigned", takes:"took", rules:"ruled", fails:"failed"}[last];
       if (parts.length > 1 && (v || active.test(last) || participle(last))) {
