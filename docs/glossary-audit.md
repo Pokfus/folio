@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2541 · ongoing.** 20,171 terms, 714 complete, 337 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2542 · ongoing.** 20,171 terms, 717 complete, 334 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Sebek-khu Stele, Senet and Serekh. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Servant statue, Seven-Branched Sword and Shang bronze inscriptions. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1817,3 +1817,11 @@ The downloadable Met scan from the catalogue landing page restored access to Kel
 Checked 12 open glossary references, the paired cards and example, 11 rows through both citation paths, question wording, both reader sizes and all three city or site maps. Suppressed links to Mesopotamian titles and the botanical leaf. The preceding group at 1a03bce0a passed the full 27,738 active History and Science date checks, including study and mobile, with five hidden.
 
 The 20,171 terms in 527 batches include 714 complete, 337 in research, 194 blocked and 18,926 screened only. Objects have 600 complete, 217 in research and 247 screened only. The 464 outstanding reassessments include 127 blocked. In object-014, 24 are complete, 15 in research and 2 screened only. Resume object-014 at Sebek-khu Stele, Senet and Serekh.
+
+**2 January 2027 · 1.2542 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Sebek-khu Stele, senet and serekh.** For Manchester 3306, Peet’s printed page gives 280 by 165 mm alongside 16½ by 10 inches. Those are different sizes even before rounding. Price gives 28 cm in height, while Allen’s catalogue no. 99 gives 44 by 25 cm. Do not reinstate a size question without a museum measurement. The catalogue assigns the stele to c. 1878–1840 BCE, while the Alexandrina list dates Senusret III to c. 1870–1831 BCE. The birth in year 27 of Amenemhat II and Garstang’s discovery in 1901 are separate. The battle location remains uncertain.
+
+The Abu Rawash squares may attest senet around 3100–2900 BCE. The tomb scene of Hesy-Re and the boards from Tell Defenneh have separate dates. Neither the grids at Dendera nor the scene at Petosiris proves continuity into Roman Egypt. The Brooklyn Museum upload says no known restrictions. Replaced it with a documented CC0 photograph of Taia’s box and a separate set of pieces. Keep Hayes’s reading of the signs on the Abydos board tentative. Campagno describes proposed starts of the Naqada phase around 3350 or 3200 BCE. Do not use a phase boundary or the Louvre’s date for Djet as a precise invention date. The falcon has exceptions, notably the two Peribsen monuments.
+
+Checked 14 open glossary references, both readers, illustrations, links, paired cards, the senet example and both citation paths for twelve rows. The preceding group at 0c54a1315 passed all 27,740 active History and Science date checks. The extra calendar prompt gives 51,025 active fact questions with 2,020 intentionally excluded. All 43,653 stored fact prompts passed.
+
+The 20,171 terms in 527 batches include 717 complete, 334 in research, 194 blocked and 18,926 screened only. Objects have 603 complete, 214 in research and 247 screened only. The 461 outstanding reassessments include 127 blocked. In object-014, 27 are complete, 12 in research and 2 screened only. Resume object-014 at Servant statue, Seven-Branched Sword and Shang bronze inscriptions.

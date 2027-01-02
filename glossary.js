@@ -28538,7 +28538,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Huizi_(currency)": "Printing ordered in 1160 · permanent from 1168",
 "Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
 "Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
-"Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
+"Sebek-khu_Stele": "c. 1878–1840 or 1870–1831 BCE",
 "Aguada_Fénix": "c. 1050–700 BCE",
 "Bucephalus": "died 326 BCE",
 "Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
@@ -29980,7 +29980,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sanshin": "In use by the 15th century",
 "Saturn's_hexagon": "Recorded since 1980",
 "Saturn_(planet)": "Formed about 4.5 billion years ago",
-"Sealed_train": "Journey of 9–16 April 1917"
+"Sealed_train": "Journey of 9–16 April 1917",
+"Senet": "Possibly from c. 3100–2900 BCE",
+"Serekh": "From the late 4th millennium BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

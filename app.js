@@ -3525,6 +3525,9 @@
     "in-880": ["Bengali_language"], // The origin of a textile.
     "bio-058": ["Skeleton"], // Carbon atoms in a fatty acid.
     "Sanshin": ["Water"],
+    "eg-208": ["Sobek"], // Part of the soldier’s name.
+    "eg-851": ["Throwing_stick", "Water"], // Gaming sticks and a sign on the board.
+    "eg-073": ["Naqada"], // The archaeological period.
     "Seated_Statue_of_Hatshepsut": ["Royal_titles_in_Mesopotamia"], // Egyptian titles.
     "eg-938": ["Leaf"], // The title leaves the king’s identity open.
     "jp-928": ["Water"], // Water buffalo horn.
