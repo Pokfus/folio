@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12835 | the title is the article |
-| `redirect-variant` | 688 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12894 | the title is the article |
+| `redirect-variant` | 694 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 124 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1233 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1238 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 364 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 367 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 2137 | nothing matched; no link |
+| `none` | 2162 | nothing matched; no link |
 
-**14899 of 17541 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14971 of 17641 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1233)
+## Redirected to a differently named article — check each (1238)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -349,6 +349,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `fr-051` **Saint Martin of Tours** → [Martin of Tours](https://en.wikipedia.org/wiki/Martin_of_Tours) (from `Saint Martin of Tours`)
 - `fr-065` **Frankish kingdom** → [Francia](https://en.wikipedia.org/wiki/Francia) (from `Frankish kingdom`)
 - `fr-071` **wergild** → [Weregild](https://en.wikipedia.org/wiki/Weregild) (from `Wergild`)
+- `fr-108` **Robert the Pious** → [Robert II of France](https://en.wikipedia.org/wiki/Robert_II_of_France) (from `Robert the Pious`)
+- `fr-116` **Philip Augustus** → [Philip II of France](https://en.wikipedia.org/wiki/Philip_II_of_France) (from `Philip Augustus`)
+- `fr-118` **French conquest of Normandy** → [Invasion of Normandy by Philip II of France](https://en.wikipedia.org/wiki/Invasion_of_Normandy_by_Philip_II_of_France) (from `French conquest of Normandy`)
+- `fr-127` **veneration of relics** → [Relic](https://en.wikipedia.org/wiki/Relic) (from `Veneration of relics`)
+- `fr-153` **medieval tournament** → [Tournament (medieval)](https://en.wikipedia.org/wiki/Tournament_(medieval)) (from `Medieval tournament`)
 - `gc-810` **Amur River** → [Amur](https://en.wikipedia.org/wiki/Amur) (from `Amur River`)
 - `geo-517` **St. Paul** → [Paul the Apostle](https://en.wikipedia.org/wiki/Paul_the_Apostle) (from `St. Paul`)
 - `geo-908` **Mammoth Cave** → [Mammoth Cave National Park](https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park) (from `Mammoth Cave`)
@@ -1278,7 +1283,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (122)
+## Settled from a disambiguation page (124)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1303,6 +1308,8 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `eg-961` **Kumma** → [Kumma (Nubia)](https://en.wikipedia.org/wiki/Kumma_(Nubia)) (via the disambiguation page `Kumma`)
 - `fr-032` **Parisii** → [Parisii (Gaul)](https://en.wikipedia.org/wiki/Parisii_(Gaul)) (via the disambiguation page `Parisii`)
 - `fr-099` **Louis V** → [Louis V of France](https://en.wikipedia.org/wiki/Louis_V_of_France) (via the disambiguation page `Louis V`)
+- `fr-109` **Philip I** → [Philip I of France](https://en.wikipedia.org/wiki/Philip_I_of_France) (via the disambiguation page `Philip I`)
+- `fr-110` **Louis VI** → [Louis VI of France](https://en.wikipedia.org/wiki/Louis_VI_of_France) (via the disambiguation page `Louis VI`)
 - `gc-803` **Grand Canal** → [Grand Canal (China)](https://en.wikipedia.org/wiki/Grand_Canal_(China)) (via the disambiguation page `Grand Canal`)
 - `gin-814` **Chambal** → [Chambal River](https://en.wikipedia.org/wiki/Chambal_River) (via the disambiguation page `Chambal`)
 - `gin-822` **Chenab** → [Chenab River](https://en.wikipedia.org/wiki/Chenab_River) (via the disambiguation page `Chenab`)
@@ -1570,7 +1577,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (364)
+## Section redirects — no dedicated page (367)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1728,6 +1735,9 @@ Wikipedia treats these as part of another article. No link.
 - `eg-935` **sunk relief** — `Sunk relief` only redirects into `Relief#Sunk relief`
 - `eg-936` **Meidum Geese** — `Meidum Geese` only redirects into `Nefermaat#Tomb`
 - `fr-009` **Neolithic France** — `Neolithic France` only redirects into `Prehistory of France#The Neolithic`
+- `fr-105` **Capetian miracle** — `Capetian miracle` only redirects into `Capetian dynasty#Capetian miracle`
+- `fr-133` **master masons** — `Master mason` only redirects into `Freemasonry#degrees`
+- `fr-197` **kingdom of Bourges** — `Kingdom of Bourges` only redirects into `Charles VII of France#King of Bourges`
 - `gin-920` **Malwa Plateau** — `Malwa Plateau` only redirects into `Malwa#Geography`
 - `gr-016` **Neopalatial period** — `Neopalatial period` only redirects into `Minoan chronology#Neopalatial period`
 - `gr-075` **decipherment of Linear B** — `Decipherment of Linear B` only redirects into `Linear B#Discovery and decipherment`
@@ -1939,7 +1949,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (2137)
+## No article found (2162)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2662,6 +2672,31 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `fr-082` **Carolingian coup** — search suggests `Carolingian dynasty`, `List of French monarchs`, `French First Republic`, `France`, `French Second Republic`
 - `fr-085` **imperial coronation of Charlemagne** — search suggests `Crown of Charlemagne`, `Charlemagne`, `Crown of Napoleon`, `Imperial Crown of the Holy Roman Empire`, `French Crown Jewels`
 - `fr-095` **Viking raids on Francia** — search suggests `Viking Age`, `Viking raids in the Rhineland`, `Siege of Paris (845)`, `Rudolph of France`, `Viking expansion`
+- `fr-104` **territorial principalities** — search suggests `List of French dukedoms`, `Departments of the First French Empire`, `Kleinstaaterei`, `Territorial evolution of the Ottoman Empire`, `Principality of Seborga`
+- `fr-121` **Church in medieval France** — search suggests `France in the Middle Ages`, `Catholic Church in France`, `Gnostic Church of France`, `Medieval French literature`, `Religion in France`
+- `fr-142` **seigneurie**
+- `fr-143` **medieval French peasantry** — search suggests `France in the Middle Ages`, `Economic history of France`, `France`, `France in the early modern period`, `French peasants`
+- `fr-145` **medieval land clearance** — search suggests `Medieval demography`, `Common land in Switzerland`, `High Middle Ages`, `England in the Late Middle Ages`, `England in the Middle Ages`
+- `fr-146` **medieval village** — search suggests `France in the Middle Ages`, `Cosmeston Medieval Village`, `Les Plus Beaux Villages de France`, `Middle Ages`, `Medieval demography`
+- `fr-147` **medieval urban growth** — search suggests `France in the Middle Ages`, `Medieval demography`, `Medieval commune`, `Middle Ages`, `Economic history of France`
+- `fr-150` **monetisation of medieval France** — search suggests `History of Palestine`, `History of military logistics`, `Ashdon Hoard`, `Economic history of India`, `RuneScape`
+- `fr-156` **langue d’oïl and langue d’oc** — search suggests `Langues d'oïl`, `French language`, `Occitan language`, `Languages of France`, `History of French`
+- `fr-159` **Jewish communities of medieval France** — search suggests `History of the Jews in France`, `Judeo-French`, `France in the Middle Ages`, `History of European Jews in the Middle Ages`, `History of the Jews in Alsace`
+- `fr-160` **medieval expulsions of Jews from France** — search suggests `History of the Jews in France`, `Expulsion of Jews from Spain`, `Expulsions and exoduses of Jews`, `Edict of Expulsion`, `Judeo-French`
+- `fr-162` **justice of Saint Louis** — search suggests `Louis IX of France`, `Order of Saint Louis`, `French Crown Jewels`, `Louis XIV`, `Louis VIII of France`
+- `fr-163` **crusades of Louis IX** — search suggests `Louis IX of France`, `Seventh Crusade`, `Eighth Crusade`, `Louis VIII of France`, `List of Crusades`
+- `fr-164` **Capetian royal administration** — search suggests `France in the Middle Ages`, `France`, `House of Bourbon`, `First Hundred Years' War`, `Philip IV of France`
+- `fr-165` **bailli and sénéchal** — search suggests `Augustin-Joseph de Mailly`, `Gardes du Corps du Roi (France)`, `Bailiwick`, `Lieutenant-General (France)`, `Seneschal`
+- `fr-167` **Capetian royal finance** — search suggests `France in the Middle Ages`, `France`, `Philip III of France`, `English claims to the French throne`, `Paris`
+- `fr-169` **conflict between Philip IV and Boniface VIII** — search suggests `Pope Boniface VIII`, `Philip IV of France`, `Avignon Papacy`, `House of Capet`, `Crusades after the fall of Acre, 1291–1399`
+- `fr-174` **medieval French royal coinage** — search suggests `Economic history of France`, `Medieval European Coinage`, `Philip IV of France`, `French franc`, `French livre`
+- `fr-175` **Valois succession** — search suggests `House of Valois`, `Charles IV of France`, `Philip VI of France`, `Succession to the French throne`, `English claims to the French throne`
+- `fr-177` **Salic law of succession** — search suggests `Salic law`, `Order of succession`, `Law of succession`, `John I of France`, `Primogeniture`
+- `fr-178` **medieval kingdom of France** — search suggests `Kingdom of France`, `France in the Middle Ages`, `France in the early modern period`, `Fundamental laws of the Kingdom of France`, `List of French monarchs`
+- `fr-179` **king’s two bodies**
+- `fr-180` **Capetian state** — search suggests `Capetian dynasty`, `Flag of France`, `France in the Middle Ages`, `France`, `Capetian House of Anjou`
+- `fr-182` **Edward III’s claim to the French throne** — search suggests `English claims to the French throne`, `Edward III`, `Succession to the French throne`, `Succession to the British throne`, `Edward IV`
+- `fr-200` **coronation of Charles VII** — search suggests `Joan of Arc at the Coronation of Charles VII`, `Charles VII of France`, `Charles VI of France`, `The Coronation of Edward VII`, `Coronation of Louis XVI`
 - `gjp-927` **Akiyoshidai**
 - `gjp-928` **Akiyoshidō Cave**
 - `gr-005` **Early Minoan Crete** — search suggests `Minoan civilization`, `Crete`, `Minoan pottery`, `History of Crete`, `Minoan palaces`
