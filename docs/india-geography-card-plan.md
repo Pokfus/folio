@@ -23,29 +23,17 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written so far (2026-11-15): 34 cards** — the states `gin-001`–`gin-018` and their capitals `gin-501`–`gin-508` and
-`gin-511`–`gin-518`; `gin-509` and `gin-510` are deferred (see "As written" below). The cities, water and mountains decks
-are not begun. The next card to write is the lowest `gin-NNN` not in `data.js` — `gin-019` Delhi:
-
-    node .claude/next-cards.js gin- 5
+**Complete on 2 January 2027 — 190 cards.** All five decks are complete. There are 36 cards for
+states and union territories, 34 for capitals and 40 each for Other great cities, Rivers, lakes and seas,
+and Mountains, deserts and caves.
 
 ---
 
-## ⚠ The two shape decks wait for the Atlas, and why
+## The Atlas layer for states and capitals
 
-A map card shades a shape that the Atlas engine already holds: `atlas/data/card-faces.js` joins a layer's key
-to an **admin-1 entity of `topology.bin`** (`.claude/atlas-build/build-card-faces.js`). **`topology.bin` carries
-admin-1 units for four countries only — the United States, China, Russia and the UK's nations** (`ADMIN1` in
-`.claude/atlas-build/build-admin.js`; design decision Q-A7 (a) in `docs/atlas-v2-design.md`). India has none, so
-there is no shape for a state card to shade and no layer for a capital's dot to sit in. Measured 2026-10-30:
-the header's entity table holds 0 entities with an `IN-` code and 0 children of `adm0:ind`.
-
-**The route is decided (2026-10-30): a lazy admin-1 layer, not a rebuild.** 📖 **`docs/atlas-v2-admin1-layer.md`** —
-India's 36 units go into `atlas/data/admin1.bin`, a file in `history.bin`'s format conflated onto the committed core, so
-`topology.bin` and everything pinned to it stay untouched, the states are shaded in card windows AND drawn on the Personal
-Atlas, and a later country is a spec row and a rebuild of that one file. The decks become writable at **step 2** of that
-plan (the engine slot and the card windows); until then no `gin-0NN` or `gin-5NN` card is written, and `add-card.js`
-would refuse the unknown layer anyway.
+Both decks use the 36 units in the Atlas’s `india-states` layer. The Atlas loads them from
+`atlas/data/admin1.bin` for the card windows and the Personal Atlas. See `docs/atlas-v2-admin1-layer.md`
+for the design and build history.
 
 Two routes were measured and set aside, and the design note records both: India's admin-1 inside `topology.bin` (a
 whole-Atlas rebuild per country; the every-country trial grew the first download by about a megabyte and did not pack),
@@ -179,25 +167,23 @@ decks", 📖 `docs/china-geography-card-plan.md` "The physical decks" and 📖
 plateau / plain / desert / salt marsh / hills / cave / rock shelter / crater / valley> marked on the map is
 ___."), no extra `questions`; ten sentences in two blocks of five — what the feature is and how it was made,
 then what people did with it; `undatable: true` unless a date is the feature's own; `difficulty` by how well
-the NAME is known; the source bar by difficulty (`srcTargetFor`); three `why` items; a glossary term per
-answer. Tag 1 `place`, then `geography`, `india`, and the subject. The facts grid is Russia's with **States**
+the NAME is known; the source bar by difficulty (`srcTargetFor`); a glossary term per
+answer. Leave out `why` under the 29 November rule in `docs/card-authoring.md`. Tag 1 `place`, then `geography`, `india`, and the subject. The facts grid is Russia's with **States**
 for *Federal subjects* (the 36 by this collection's names; a neighbouring country named where a feature is
 shared). **A range with no honest spine of fetched summit coordinates gets no locator** and is deferred, as
 Russia deferred seven.
 
-### Rivers: the `rivers.js` names, read on 2026-10-30
+### Rivers: the `rivers.js` names used on 2026-12-31
 
 A river card traces its line only if `locator.rivers` names its EXACT `rivers.js` entries. Read out of the file:
 
-    Ganges        Ganges                 (to 90.4° E — check whether the drawing runs on as the Padma)
-    Brahmaputra   Brahmaputra            (Assam and Bangladesh; Dihang is the Siang in Arunachal, Yarlung the
-                                          Tibetan course, Luhit the Lohit — add only what the sources make the
-                                          Brahmaputra's own course)
+    Ganges        Ganges
+    Brahmaputra   Yarlung, Dihang, Brahmaputra
     Indus         Indus                  Yamuna       Yamuna          Godavari    Godävari (sic)
     Narmada       Narmada                Krishna      Krishna         Kaveri      Cauvery, Kolidam (its lower branch)
     Sutlej        Sutlej                 Mahanadi     Mahäna Nadï (sic)          Chambal     Chambal
-    Tapti         Tapti                  Jhelum       Jhelum          Chenab      Chenab
-    Beas          Beas                   Ravi         Ravi            Kosi        Sapt (the Sapt Koshi — check)
+    Tapti         Tapi                   Jhelum       Jhelum          Chenab      Chenab
+    Beas          Beas                   Ravi         Ravi            Kosi        Sapt (the Sapt Koshi)
     Son           Son                    Ghaghara     Ghäghara (sic)  Gandak      Gandak
     Teesta        Tista                  Tungabhadra  Tungabhadra
 
@@ -254,7 +240,66 @@ before keying the state (`Punjab,_India` is Wikipedia's title for it). Grep befo
 which overwrites in silence. *Bengal*, *Kashmir* and *Hyderabad* (the city against the princely state) want
 the same care.
 
-## As written (Nov 2026): the batch log
+## As written
+
+**2 January 2027 — `gin-901`–`gin-940`.** Mountains, deserts and caves has 15 range traces and
+25 point questions. The Himalayas share the trace used in the world and China decks. The other
+lines join named summits and passes on the ridges they represent. Where a range continues beyond
+the part shown, the line identifies a section of the range. The card notes record the waypoints.
+
+The range coordinates come from the [India and Myanmar gazetteers](https://download.geonames.org/export/dump/)
+of [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)),
+except for the shared Himalayas line and the Khasi Hills. The latter uses Symper Peak, Shillong Peak,
+Rableng Hill and Mawryngkneng from the [Meghalaya extract](https://download.openstreetmap.fr/extracts/asia/india/)
+of [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the Open Database Licence.
+The point locations use Wikipedia and Wikidata, including [Krem Liat Prah](https://www.wikidata.org/wiki/Q6436676).
+The survey figure on that card is for the passages connected by the 2008 expedition. A question mark
+in a facts grid means the sources give no reliable single figure or designation for that feature.
+
+**2 January 2027 — `gin-801`–`gin-840`.** Rivers, lakes and seas has 40 map questions. The
+Brahmaputra trace follows the Yarlung and Dihang into the main channel. The Kaveri includes the
+Kollidam branch, and the Kosi follows the line named `Sapt`. The Hooghly uses a point at its mouth.
+The Sutlej appears both as a river and as the source of the reservoir at Gobind Sagar. The date
+on the reservoir card marks completion of the Bhakra Dam.
+
+Where the water level changes the extent of a lake, the facts give a seasonal range when the
+sources provide one. A `?` marks a measurement the sources do not establish. The card notes
+identify competing estimates of river length. The answers Krishna River and Son River use the
+full names to distinguish their glossary entries from other uses of the same words.
+
+**31 December 2026 — `gin-702`–`gin-740`.** These 39 cards join Ahmedabad to complete Other great
+cities. Each question marks one city. The tables compare census populations in 1991, 2001 and 2011
+on 2011 boundaries, using the Census of India series compiled by City Population. The captions
+identify counts that include adjoining outgrowths. Dhanbad took in neighbouring settlements in 2006.
+Its area of 355 km² comes from *Encyclopaedia Britannica* and covers the enlarged city.
+
+The table captions for Chhatrapati Sambhajinagar and Prayagraj use the census names Aurangabad and
+Allahabad. Amravati in Maharashtra has its own entry, distinct from Amaravati in Andhra Pradesh.
+Kota and Salem link to the articles for the cities in Rajasthan and Tamil Nadu. The sources for
+Amritsar give different founding years in the 1570s, so the card gives the decade.
+
+**31 December 2026 — `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536`.** These 18 cards
+finish The capitals. Prakash M. Apte’s account and reporting by *The Indian Express* document the planning
+of Gandhinagar. Andhra Pradesh’s order of 9 June 2015 defines the capital area of Amaravati. Its table
+follows the dates of the capital project, which began after the 2011 census. The background covers the
+2019–2024 dispute and the 2026 amendment that names Amaravati with effect from 2 June 2024.
+
+Population tables identify counts that include outgrowths. Srinagar and Leh start in 2001 because
+Jammu and Kashmir had no 1991 census. Itanagar gives the number of municipal wards and Kohima labels
+its council area. Srinagar’s question specifies summer and the background names Jammu as the winter seat.
+The city card for Puducherry links to *Pondicherry*. The union territory retains its own article.
+
+**31 December 2026 — `gin-020`–`gin-036`.** These 17 cards finish the first deck. Each table compares 1991,
+2001 and 2011 on present boundaries using the census series published by City Population. The 1991 figures
+for Jammu and Kashmir and Ladakh are estimates. Their areas cover the land India administers. For
+Lakshadweep the cards use the census area of 30 km², also given by the Forest Survey of India.
+
+Sikkim’s date line gives the effective date of the constitutional amendment, 26 April 1975. The background
+explains the observance on 16 May. The district administration dates the merger of Dadra and Nagar
+Haveli with Daman and Diu to 26 January 2020. The Uttarakhand and Himachal Pradesh backgrounds cover the roles of
+Gairsain and Dharamshala. Chandigarh shares the glossary entry used by the two capital cards.
+
+### November 2026
 
 **Sourcing, measured 2026-11-15** (`check-reach.js` plus probes). Most `*.gov.in` / `*.nic.in` hosts time out from the
 sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these answer and carry the decks**:
@@ -280,13 +325,12 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
   prose may give as a separate figure.
 - **Andhra Pradesh's figures are derived** (undivided AP in A-01 less Telangana's own published figures) and the card's
   `notes` says so; **Telangana's are the state government's** (35,003,674; 112,077 km²), never the map's.
-- **Map cards carry no `why`** (`checkWhy` exempts them); the glossary term of each answer is new and written from the
-  card's own sources.
+- **Map cards carry no `why`** (`checkWhy` exempts them). The first batch’s glossary entries use the cards’ own sources.
 
 - **The two Chandigarh capitals** (`gin-516` Punjab, `gin-518` Haryana) ask *"The dot marks ___, capital of the shaded
   state though it lies in a union territory beside it."* and say so again in the background; the two backgrounds are
   written separately from the same open sources (Mihkelson et al. 2024 on the master plan, the Constitution on the 1966
-  act), and the glossary term `Chandigarh` is shared with the union territory's own card, `gin-031`, still to be written.
+  act), and the glossary term `Chandigarh` is shared with the union territory's own card, `gin-031`.
 - **Dispur** (`gin-515`) is a ward of Guwahati, not a census town: its grid gives Guwahati's figures under labelled rows
   and the ward's own size from the ward table of Basumatary and Anand (2018).
 - **The sentences that failed review, and why** (recorded so a later batch does not repeat them): a claim inferred rather
@@ -294,12 +338,7 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
   time it appeared; a date already on the date line was taken out of the prose; and every IGI page was re-searched
   before commit.
 
-**Deferred (written later or never, never renumbered):**
-- **`gin-509` Gandhinagar** — no opened source gives the planned capital's founding and history (the only open study,
-  Purswani et al. 2022, gives one line); five sentences of history cannot be written honestly from it.
-- **`gin-510` Amaravati** — no opened source covers the capital's founding or the 2019–2024 dispute over its status that
-  this plan requires the card to state with dates (the open literature found is stormwater and finance studies). The
-  ancient Buddhist site of the name is told on `gin-010`.
+Gandhinagar and Amaravati were deferred in November for lack of sources. Both were completed in December.
 
 ---
 
@@ -307,7 +346,7 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
 
 ## The states and union territories — `geo-india-states`
 
-Thirty-six cards, by 2011 census population. **Waits for India's admin-1 in the Atlas** (above).
+All 36 cards are complete. Card numbers follow the 2011 census population ranking.
 
   gin-001  Uttar Pradesh
   gin-002  Maharashtra
@@ -348,8 +387,8 @@ Thirty-six cards, by 2011 census population. **Waits for India's admin-1 in the 
 
 ## The capitals — `geo-india-capitals`
 
-Thirty-four cards, each 500 above its unit; `gin-519` (Delhi) and `gin-531` (Chandigarh) are unused. **Waits
-for India's admin-1 in the Atlas** (above).
+All 34 cards are complete. Each is numbered 500 above its unit. The plan leaves `gin-519` (Delhi) and
+`gin-531` (Chandigarh) unused.
 
   gin-501  Lucknow  [Uttar Pradesh]
   gin-502  Mumbai  [Maharashtra]
@@ -388,7 +427,7 @@ for India's admin-1 in the Atlas** (above).
 
 ## Other great cities — `geo-india-cities`
 
-Forty cards, by 2011 census city population; locator map questions, writable now.
+All 40 locator map questions are complete, in the order of the 2011 census list used for the plan.
 
   gin-701  Ahmedabad  [Gujarat]
   gin-702  Surat  [Gujarat]
@@ -433,7 +472,7 @@ Forty cards, by 2011 census city population; locator map questions, writable now
 
 ## Rivers, lakes and seas — `geo-india-water`
 
-Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a waterfall.
+All 40 map questions are complete, with 22 river traces and 18 points.
 
   gin-801  Ganges
   gin-802  Brahmaputra
@@ -443,7 +482,7 @@ Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a 
   gin-806  Arabian Sea
   gin-807  Godavari
   gin-808  Narmada
-  gin-809  Krishna
+  gin-809  Krishna River
   gin-810  Kaveri
   gin-811  Sundarbans
   gin-812  Sutlej
@@ -460,7 +499,7 @@ Forty cards: rivers, seas, gulfs, a strait, lakes, a wetland, a reservoir and a 
   gin-823  Beas
   gin-824  Ravi
   gin-825  Kosi
-  gin-826  Son
+  gin-826  Son River
   gin-827  Ghaghara
   gin-828  Gandak
   gin-829  Teesta

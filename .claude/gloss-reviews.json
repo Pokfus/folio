@@ -28871,7 +28871,7 @@
   "Jupiter_(planet)": {
     "reviewedOn": "2026-12-26",
     "digest": "823feac89a597b04e5f7",
-    "cardDigest": "b009ce3a810e34c32d43",
+    "cardDigest": "82506c507c6ba1d3cd0a",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -28890,7 +28890,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble.",
+    "notes": "Compared the fact sheet ratios with the textbook and NASA’s cloud account. The name belongs to the planet in astro-143 and the god in rm-904. Kept the scoped rule and identified the Cassini portrait separately from Hubble. After the 31 December merge, checked the added references on the Greek counterpart row of rm-904. They still identify Zeus, and astro-143 is unchanged.",
     "issues": []
   },
   "Kamares_ware": {
@@ -43542,12 +43542,12 @@
   "Bhimbetka_rock_shelters": {
     "reviewedOn": "2026-12-26",
     "status": "blocked",
-    "notes": "UNESCO lists five groups. Misra explains superposition. Dubey-Pathak figs. 7 and 15 distinguish the white bird in IIIC-29 and red dancers. Compared Bernard Gagnon’s CC BY-SA 3.0 view of shelter 8, distinct from Zoo Rock. The ASI route only loaded a shell. Q331603 (77°36′50″ E, 22°56′20″ N) falls in the larger core on WHC 103330 and agrees at site scale with the two card foci. The buffer table contains an inconsistent east latitude. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+    "notes": "UNESCO lists five groups. Misra explains superposition. Dubey-Pathak figs. 7 and 15 distinguish the white bird in IIIC-29 and red dancers. Compared Bernard Gagnon’s CC BY-SA 3.0 view of shelter 8, distinct from Zoo Rock. The ASI route only loaded a shell. Q331603 (77°36′50″ E, 22°56′20″ N) falls in the larger core on WHC 103330 and agrees at site scale with the two card foci. The buffer table contains an inconsistent east latitude. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre. On 2 January 2027 the new geography card gin-932 was checked against the entry, wh-110 and in-003. The map card distinguishes evidence of occupation from the uncertain age of the first paintings. The existing dating question remains open.",
     "issues": [
       "Resolve the first paintings range shared across wh-110 and in-003. The Raisen page gives over 30,000 years while UNESCO uses a tentative Mesolithic start. Keep occupation and painting dates distinct."
     ],
-    "digest": "26ee114a7a21f6d62977",
-    "cardDigest": "b2d2d92e98a33409bec5",
+    "digest": "56ed448b532aeaf4cdbd",
+    "cardDigest": "aa70e92a7ee5a6c7360e",
     "action": "improved",
     "description": "improved",
     "facts": "improved",

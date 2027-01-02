@@ -72,7 +72,13 @@ function placeYears(rows, cache, ov, second) {
     return r.years;
   };
   for (const r of rows) { const y = one(r.id, r.kind, r.sub || "", r.qid); if (y && !r.years) out.rows.set(r.id, y); }
-  for (const g of R.readTable(R.GAZETTEER, "ATLAS_GAZETTEER").rows) { if (!/^city:/.test(g.id) || !g.qid || (!(g.qid in dates) && !ov[g.qid])) continue; const y = one(g.id, g.kind, "", g.qid); if (y) out.gaz[g.id] = y; }
+  for (const g of R.readTable(R.GAZETTEER, "ATLAS_GAZETTEER").rows) {
+    if (!/^city:/.test(g.id) || !g.qid) continue;
+    // A city's own card can supply a founding year before its Wikidata dates are cached.
+    if (!(g.qid in dates) && !ov[g.qid] && !sec[g.qid]?.use) continue;
+    const y = one(g.id, g.kind, "", g.qid);
+    if (y) out.gaz[g.id] = y;
+  }
   const idle = Object.keys(ov).filter((q) => !used.has(q)); if (idle.length) throw new Error("place-years.json: no registry row for " + idle.join(", "));
   out.tradition.sort(); out.attested.sort();
   const how = {}; for (const k of Object.keys(out.how).sort()) how[k] = out.how[k]; out.how = how;

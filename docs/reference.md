@@ -5567,14 +5567,21 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
   affected cards in `hasDetailClues`. Astronomy cards 801–1000 and Biology cards 801–900 have an authored question for every
   row, and `test-world-dates.js` checks that none is missing.
-  **Every detail and figure question is a full sentence with a clue** (2027-01-02, on request: the
-  prompt used to be "Nile Delta / Named for · ____"). A row with no authored wording goes to
-  `factSentence` in `derivative-clues.js`. It blanks the fact in the background's own sentence where
-  one states it. Otherwise it gives a clue (the card's own question with the answer filled in, or a
-  sentence of the background, never one that gives the fact away) and a question made from the row's
-  label. Two rows that would ask the same thing are told apart by naming the earlier answer. Every
-  derivative therefore needs the file before it is drawn, in study and in an offline save. Scheduling and progress
-  use the original rows in `app.js` and work before the text loads.
+  **Every fact question is written by hand, and an unwritten one is not asked** (2027-01-02, on request: "all questions should be
+  hand written"). The prompt used to be "Nile Delta / Named for · ____", then a sentence composed from the row's label, which read
+  "What was the climax in the case of the Han–Xiongnu wars". That composer (`factSentence`) is gone. `factAsked` in `app.js` takes the
+  card's own text from `fact-clues/<prefix>.js` (loaded with the collection by `ensureClues`), then the older wording in
+  `REVIEWED_DETAILS`, then, for the boxes of the geography and artwork cards, the one wording its label has in `FIGURE_QUESTIONS`. The
+  eager `fact-clues/index.js` holds how many facts a card has written, and `factWritten` reads it in `unlockedDerivatives`. A text may
+  carry a shorter answer than its row (`factAnswer`), or 0 for a row not worth asking. Written by `.claude/fact-questions.js` only; its
+  `audit` runs in CI. The rules are in `docs/fact-questions.md`.
+  **Every date question is written by hand, and an unwritten one is not asked** (2027-01-02, on request, after a
+  reader sent "Plato, born in Athenian; the year is disputed in ____"). The old generator stitched the row's label
+  into the card's question, and a label is not grammar. The text is in `date-clues/<prefix>.js`, loaded with the
+  collection (`ensureClues`). The eager `date-clues/index.js` holds a bit per row, which `dateWritten` reads in
+  `unlockedDerivatives`, the one gate of reviews, forecasts and counts. `derivativeRows` stays whole and a hidden
+  row keeps its schedule. Both files are written by `.claude/date-questions.js` only; its `audit` runs in CI, and
+  `test-world-dates.js` fails when the index lags the text. The rules are in `docs/date-questions.md`.
   After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
   Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
   profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after

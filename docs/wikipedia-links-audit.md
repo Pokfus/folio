@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12412 | the title is the article |
-| `redirect-variant` | 657 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12545 | the title is the article |
+| `redirect-variant` | 666 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1184 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1191 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 342 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 343 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
 | `none` | 2015 | nothing matched; no link |
 
-**14392 of 16887 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14545 of 17041 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1184)
+## Redirected to a differently named article — check each (1191)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -338,6 +338,13 @@ The answer redirects to an article with another name. Most are the same subject 
 - `geo-929` **Wind Cave** → [Wind Cave National Park](https://en.wikipedia.org/wiki/Wind_Cave_National_Park) (from `Wind Cave`)
 - `geo-931` **Bryce Canyon** → [Bryce Canyon National Park](https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park) (from `Bryce Canyon`)
 - `geo-940` **Mount Katahdin** → [Katahdin](https://en.wikipedia.org/wiki/Katahdin) (from `Mount Katahdin`)
+- `gin-534` **Sri Vijaya Puram** → [Port Blair](https://en.wikipedia.org/wiki/Port_Blair) (from `Sri Vijaya Puram`)
+- `gin-715` **Chhatrapati Sambhajinagar** → [Aurangabad](https://en.wikipedia.org/wiki/Aurangabad) (from `Chhatrapati Sambhajinagar`)
+- `gin-828` **Gandak** → [Gandaki River](https://en.wikipedia.org/wiki/Gandaki_River) (from `Gandak`)
+- `gin-921` **Valley of Flowers** → [Valley of Flowers National Park](https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park) (from `Valley of Flowers`)
+- `gin-929` **Lonar crater** → [Lonar Lake](https://en.wikipedia.org/wiki/Lonar_Lake) (from `Lonar crater`)
+- `gin-936` **Kudremukh** → [Kudremukha](https://en.wikipedia.org/wiki/Kudremukha) (from `Kudremukh`)
+- `gin-939` **Spiti Valley** → [Spiti](https://en.wikipedia.org/wiki/Spiti) (from `Spiti Valley`)
 - `gjp-910` **Mount Okuhotaka** → [Mount Hotaka](https://en.wikipedia.org/wiki/Mount_Hotaka) (from `undefined`)
 - `gr-001` **Aegean Bronze Age** → [Aegean civilization](https://en.wikipedia.org/wiki/Aegean_civilization) (from `Aegean Bronze Age`)
 - `gr-002` **Cycladic civilisation** → [Cycladic culture](https://en.wikipedia.org/wiki/Cycladic_culture) (from `Cycladic civilisation`)
@@ -1229,7 +1236,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (118)
+## Settled from a disambiguation page (122)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1255,6 +1262,10 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `fr-032` **Parisii** → [Parisii (Gaul)](https://en.wikipedia.org/wiki/Parisii_(Gaul)) (via the disambiguation page `Parisii`)
 - `fr-099` **Louis V** → [Louis V of France](https://en.wikipedia.org/wiki/Louis_V_of_France) (via the disambiguation page `Louis V`)
 - `gc-803` **Grand Canal** → [Grand Canal (China)](https://en.wikipedia.org/wiki/Grand_Canal_(China)) (via the disambiguation page `Grand Canal`)
+- `gin-814` **Chambal** → [Chambal River](https://en.wikipedia.org/wiki/Chambal_River) (via the disambiguation page `Chambal`)
+- `gin-822` **Chenab** → [Chenab River](https://en.wikipedia.org/wiki/Chenab_River) (via the disambiguation page `Chenab`)
+- `gin-824` **Ravi** → [Ravi River](https://en.wikipedia.org/wiki/Ravi_River) (via the disambiguation page `Ravi`)
+- `gin-825` **Kosi** → [Kosi River](https://en.wikipedia.org/wiki/Kosi_River) (via the disambiguation page `Kosi`)
 - `gjp-011` **Ibaraki** → [Ibaraki Prefecture](https://en.wikipedia.org/wiki/Ibaraki_Prefecture) (via the disambiguation page `Ibaraki`)
 - `gjp-014` **Miyagi** → [Miyagi Prefecture](https://en.wikipedia.org/wiki/Miyagi_Prefecture) (via the disambiguation page `Miyagi`)
 - `gjp-019` **Tochigi** → [Tochigi Prefecture](https://en.wikipedia.org/wiki/Tochigi_Prefecture) (via the disambiguation page `Tochigi`)
@@ -1514,7 +1525,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (342)
+## Section redirects — no dedicated page (343)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1661,6 +1672,7 @@ Wikipedia treats these as part of another article. No link.
 - `eg-935` **sunk relief** — `Sunk relief` only redirects into `Relief#Sunk relief`
 - `eg-936` **Meidum Geese** — `Meidum Geese` only redirects into `Nefermaat#Tomb`
 - `fr-009` **Neolithic France** — `Neolithic France` only redirects into `Prehistory of France#The Neolithic`
+- `gin-920` **Malwa Plateau** — `Malwa Plateau` only redirects into `Malwa#Geography`
 - `gr-016` **Neopalatial period** — `Neopalatial period` only redirects into `Minoan chronology#Neopalatial period`
 - `gr-075` **decipherment of Linear B** — `Decipherment of Linear B` only redirects into `Linear B#Discovery and decipherment`
 - `gr-092` **Vapheio cups** — `Vapheio cups` only redirects into `Vaphio#The gold cups`

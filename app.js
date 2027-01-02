@@ -339,6 +339,10 @@
   function historyDateText(text) {
     return text.replace(/[()[\]]/g, "");
   }
+  // The answer stands in mid-sentence, so "Early 8th century BCE" loses its capital there.
+  function historyDateAnswer(text) {
+    return historyDateText(text).replace(/^(?:Early|Mid|Late|Spring|Summer|Autumn|Winter)\b/, s => s.toLowerCase());
+  }
 
   // Only accept known passive forms. A suffix alone cannot distinguish
   // "founded" from "reigned", and the distinction changes the fact.
@@ -374,14 +378,16 @@
   ).split(" "));
 
   // Keep the catalogue and review keys unchanged. In a sentence, a range
-  // introduced by "from" needs "to" between its endpoints. Sometimes the
-  // day and month of the first date already appear in the question.
-  function ww2FromDate(source, question) {
-    return source.id.startsWith("ww2-") && /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question);
+  // introduced by "from" needs "to" between its endpoints, one introduced by
+  // "between" needs "and". Sometimes the day and month of the first date
+  // already appear in the question.
+  function dateRangeWord(question) {
+    return /\bbetween <span class="blank">/.test(question) ? " and " :
+      /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question) ? " to " : "";
   }
 
-  function ww2Range(text) {
-    return text.replace(/\s*–\s*/, " to ");
+  function dateRange(text, word) {
+    return word ? text.replace(/\s*–\s*/, word) : text;
   }
 
   function reviewedText(text, title, mark, blank) {
@@ -389,8 +395,50 @@
       if (part === "_") return blank;
       if (part === "@") return mark(title);
       if (part.startsWith("[")) return mark(part.slice(1, -1));
-      return esc(part);
+      return escItalic(part);
     }).join("");
+  }
+
+  // Titles and foreign words keep their italics, as on the cards. No other tag passes.
+  const escItalic = text => esc(text).replace(/&lt;(\/?)i&gt;/g, "<$1i>");
+
+  // Every date question is written by hand (2027-01-02, on request). The text is in
+  // date-clues/<prefix>.js, loaded with the collection. This eager index has one hex
+  // digit per card number, a bit per date row, so scheduling can leave out a question
+  // that nobody has written yet. Its schedule stays saved and resumes with the text.
+  function dateWritten(source, row) {
+    const [, prefix, n] = source.id.match(/^(.+)-(\d+)$/) || [];
+    const bits = parseInt(window.DATE_CLUES_INDEX?.[prefix]?.[+n] || "0", 16);
+    return !!(bits >> worldDateRows(source).indexOf(row) & 1);
+  }
+  function dateCluesBundle(id) {
+    const prefix = cardExtraPrefix(id), name = "dateClues:" + prefix;
+    const dirs = [["date-clues/", window.DATE_CLUES_INDEX], ["fact-clues/", window.FACT_CLUES_INDEX]].filter(d => d[1]?.files.includes(prefix));
+    if (!dirs.length) return null;
+    if (!DATA_BUNDLES[name]) DATA_BUNDLES[name] = { files: dirs.map(d => d[0] + prefix + ".js") };
+    return name;
+  }
+  // The same for the facts beside the dates: fact-clues/<prefix>.js holds the text, and its
+  // eager index how many a card has (`part`, which of them, where some are not asked).
+  function factWritten(source, row) {
+    const [, prefix, n] = source.id.match(/^(.+)-(\d+)$/) || [];
+    const rows = derivativeRows(source).filter(r => r.kind), part = window.FACT_CLUES_INDEX?.part[source.id];
+    return part ? !!(Math.floor(parseInt(part, 16) / 2 ** rows.indexOf(row)) & 1) :
+      parseInt(window.FACT_CLUES_INDEX?.[prefix]?.[+n] || "0", 36) === rows.length;
+  }
+  function factKeyOf(source, row) { return reviewKey(derivativeRows(source).filter(r => r.kind === row.kind), row); }
+  function factClue(source, row) {
+    const own = row.kind === "detail" ? window.FOLIO_FACT_CLUES?.[source.id]?.[factKeyOf(source, row)] : null;
+    return Array.isArray(own) ? { text: own[0], answer: own[1] } : own === 0 ? { off: true } : own ? { text: own } : null;
+  }
+  // The clues every collection shares, and this card's own collection's date questions.
+  function ensureClues(id) {
+    const own = dateCluesBundle(id);
+    return Promise.all([ensureData("derivativeClues"), own ? ensureData(own) : true]).then(r => r.every(Boolean));
+  }
+  function cluesReady(id) {
+    const own = dateCluesBundle(id);
+    return dataReady("derivativeClues") && (!own || dataReady(own));
   }
 
   function reviewKey(rows, row) {
@@ -402,8 +450,12 @@
     return row.label + (n > 1 ? "#" + n : "");
   }
 
+  const ownDateClue = (source, row) => window.FOLIO_DATE_CLUES?.[source.id]?.[reviewKey(worldDateRows(source), row)];
+
   function reviewedDate(source, row, title, blank, mark) {
     const id = source.id;
+    const own = ownDateClue(source, row);
+    if (own) return reviewedText(own, title, mark, blank);
     if (!window.FolioDerivativeClues) return "";
     const { REVIEWED_DATES, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
     const person = WW2_PEOPLE[id];
@@ -517,7 +569,7 @@
         return "How old was " + term + " at the time of death" + when + "?<br>" + blank;
       }
       if (/\(age $/.test(row.before || "")) {
-        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
+        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(dateRange(event.answer, " to ")));
         return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
       }
     }
@@ -782,6 +834,22 @@
     return reserve;
   }
 
+  // A continuation under a birth or death is usually its place, but it can hold
+  // a note instead ("Athenian; the year is disputed", "Executed at Delhi").
+  // Return "in Moscow", "near Kaluga" or "probably in Kyoto", or nothing.
+  function datePlacePhrase(text) {
+    for (const part of text.split(/;\s*/)) {
+      const s = part.replace(/^([A-Z].*), probably$/, "Probably $1")
+        .replace(/, (?:disputed|beheaded|(?:of|after|killed by|murdered by) .+|by tradition|(?:by|placed by) (?:one|church|the) .+|\d{1,2} [A-Z][a-z]+ (?:Old|New) Style|(?:Old|New) Style)$/, "")
+        .replace(/^(?:At|In|Near|On|Off|Probably|Perhaps) /, w => w.toLowerCase()).trim();
+      const [, hedge = "", where] = s.match(/^(probably |perhaps )?(.*)$/);
+      if (/^(?:at|in|near|on|off|outside) /.test(where)) return hedge + where;
+      if (!/^[A-Z]/.test(where) || /^(?:Athenian|(?:Old|New) Style.*|Of an .+|Into .+|Sources disagree|Said to .+|Place of .+|Home state .+|(?:He|His|She|Her) .+|(?:A |Eldest |Younger |Youngest )?(?:younger )?[Ss]on of .+|Family from .+|Ruling house .+|Shipwreck .+|Forced suicide .+|Brought up .+|[A-Z][a-z]+ed (?:by|at|on|out|in|from) .+)$/.test(where)) continue;
+      return hedge + "in " + where;
+    }
+    return "";
+  }
+
   function historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway }) {
     const { label, answer, before, after, hint } = row;
     const clean = s => historyDateText(s.replace(/\s*\([^()]*\)/g, "")).trim();
@@ -794,16 +862,23 @@
     const span = /[–—]|\bto\b/.test(answer);
     const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
     const ancient = /(?:ago|Mya|Gya|BP)$/.test(answer);
-    const era = /centur|millennium|^\d{4}s\b/.test(answer);
+    const era = /centur|millennium|^\d{3,4}s\b/.test(answer);
     const prep = ancient ? "" : era ? "in the " : span ? "during " : day ? "on " : "in ";
     const prefix = before.trim().toLowerCase();
     const when = (/^(?:by|after|before|from|since|until)(?: the)?$/.test(prefix) ? prefix + " " :
       /^(?:perhaps|probably|possibly)$/.test(prefix) ? prefix + " " + prep :
       /^(?:about|around|at least)$/.test(prefix) ? (ancient ? "" : "in ") + prefix + " " : prep) + blank;
     const continuation = plain(clean(row.continuation || ""));
-    const place = continuation && /^(?:Birth|Death|Born|Died|Found)$/.test(label) &&
-      /^(?:[A-Z]|at |in |near |on |outside )/.test(continuation) ?
-      (/^[A-Z]/.test(continuation) ? "in " : "") + continuation : "";
+    const place = /^(?:Birth|Death|Born|Died|Found)$/.test(label) ? datePlacePhrase(continuation) : "";
+    // A person founds a city or writes a book: "Trajan, conquered in …" would
+    // make them the thing conquered. Name the object, or ask about their work.
+    let deed = "";
+    if (person && /^(?:Founded|Conquered)$/.test(label)) {
+      const thing = [before, after.replace(/^, (?!the )/, ""), row.continuation || ""]
+        .map(s => plain(clean(s).replace(/^, /, "")).split(",")[0].trim()).find(s => /^(?:the )?[A-Z]/.test(s));
+      if (thing) deed = "who " + label.toLowerCase() + " " + thing.replace(/^The /, "the ") + " " +
+        (/\bby $/.test(before) ? "by " : prep) + blank;
+    } else if (person && /^(?:Written|Composed|Published)$/.test(label)) deed = "whose work was " + label.toLowerCase() + " " + when;
     const fits = q => {
       if (!q || givesAway(q) || !worldDateFits(q) || /[()[\]]| — | – /.test(q)) return false;
       const text = q.replace(/<[^>]+>/g, "").replace("_____", "").trim();
@@ -812,7 +887,8 @@
     };
 
     const reviewed = reviewedDate(source, row, title, blank, dateTerm);
-    if (reviewed && fits(reviewed)) return reviewed;
+    // The endings that betray a cut-off extract are good ones in a sentence written by hand.
+    if (reviewed && (ownDateClue(source, row) ? !givesAway(reviewed) && worldDateFits(reviewed) : fits(reviewed))) return reviewed;
     const dowEvent = WALL_STREET_CARDS.has(source.id) ? DOW_EXTREMES[row.label] || "crash" : "";
     const clue = window.FolioDerivativeClues?.historyDateClue(source.id, row, term, blank, plain, dowEvent);
     if (clue && fits(clue)) return clue;
@@ -847,8 +923,9 @@
       else if (/^(In use|In force|Active|In office|In power)$/.test(label)) modifier = label.toLowerCase();
       else if (label === "UN member") predicate = "joined the United Nations";
       else if (HISTORY_PASSIVE.has(label.toLowerCase().replace(/^first /, "").replace(/ /g, "-"))) {
-        modifier = label.toLowerCase();
-        if (/^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
+        if (deed) notes.push(deed);
+        else modifier = label.toLowerCase();
+        if (modifier && /^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
       }
       if (place && (predicate || modifier)) notes.push((predicate ? relative + predicate : modifier) + " " + place + " " + when);
       if (predicate) notes.push(relative + predicate + " " + when);
@@ -1060,7 +1137,8 @@
       if (/^to /.test(low)) link("went " + low);
       const adjectival = /^(?:unused|failed|revised|proposed|estimated|supposed|earliest|recorded|lost|mixed|united|related|armed|forced|printed|accepted|combined|sacred|hundred|red|first|last|oldest|new|named|classical|surviving|known)$/.test(lowerFirst(first)) && parts.length > 1;
       if ((!adjectival && active.test(lowerFirst(first))) || (person && /^(?:took|joined|reached|led|won|lost|wrote|built|gave|fought|defeated|invaded|crossed|conquered|visited|captured|launched|attacked|succeeded|signed|made|commanded|published|spoke|saw|held|set|formed|drew|declared|issued|proposed|founded|seized)$/.test(lowerFirst(first)) && parts.length > 1)) link(low);
-      if (!adjectival && participle(lowerFirst(first)) && !active.test(lowerFirst(first))) passive(low);
+      if (deed) note(deed);
+      else if (!adjectival && participle(lowerFirst(first)) && !active.test(lowerFirst(first))) passive(low);
       if (/^(?:in use|in force|in office|in power|active|known|dominant|open|independent|ready|extant|extinct|available|legal|first used|best known|first built|first known|first found|in print)$/.test(low)) passive(low);
       const v = {leads:"led", falls:"fell", begins:"began", ends:"ended", dies:"died", opens:"opened", leaves:"left", returns:"returned", wins:"won", arrives:"arrived", surrenders:"surrendered", moves:"moved", closes:"closed", starts:"started", escapes:"escaped", meets:"met", enters:"entered", expands:"expanded", joins:"joined", rises:"rose", resigns:"resigned", takes:"took", rules:"ruled", fails:"failed"}[last];
       if (parts.length > 1 && (v || active.test(last) || participle(last))) {
@@ -1195,7 +1273,7 @@
       .replace(/\b([A-Z]|No|Sec|dept|pres|trad|trans|d)\.(?= |$)/g, "$1");
     // The usual name of this plot gives away the day and month.
     const name = source.id === "ww2-363" ? "plot against Hitler" : expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
-    const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
+    const dateTerm = text => '<span class="date-term">' + escItalic(text) + '</span>';
     const blank = '<span class="blank">_____</span>';
     const plain = s => esc(expand(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
       .replace(/\bU\.S\./g, "US").replace(/\bS\. (?=America|Levant)/g, "South ")
@@ -1383,58 +1461,52 @@
   function factText(text) {
     return unitizeText(String(text).replace(/&KN\{([^}]+)\}/g, "$1"), unitSystem() === "imperial");
   }
-  function factQuestion(source, row) {
+  // Who wrote this row's question, and the question. "own" is the card's text in fact-clues/, "reviewed" and "fixed" are older ones,
+  // "label" is the wording its box has on every card, "off" is a row not worth asking, "none" one nobody has written (factWritten hides it).
+  function factAsked(source, row) {
     const blank = '<span class="blank">_____</span>';
     const marked = name => '<span class="date-term fact-term">' + esc(name) + '</span>';
-    const subject = stripHtml(source.answer);
-    const flags = derivativeCollection(source.id).id === "flags";
-    const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
+    const subject = stripHtml(source.answer), label = row.label, clue = factClue(source, row);
+    if (clue) return clue.off ? { by: "off", html: "" } : { by: "own", html: reviewedText(factText(clue.text), subject, marked, blank) };
     const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
-    // Some capitals share the country's name, and a battle's name often
-    // contains its location. Use the original map or clues in those cases.
-    let term = marked(subject);
-    const answer = factText(row.answer);
+    const term = marked(subject), answer = factText(row.answer);
     if (row.kind === "detail" && hasDetailClues(source)) {
       const reviewed = reviewedDetail(source, row, subject, blank, marked);
-      if (reviewed) return reviewed;
+      if (reviewed) return { by: "reviewed", html: reviewed };
     }
     if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
       const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
-      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
-        event + " the " + term + ". At what level did it close?<br>" + blank;
+      return { by: "fixed", html: "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank };
     }
     if (source.id === "ww2-043") {
-      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
-      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+      if (label === "Party founded") return { by: "fixed", html: "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + "." };
+      if (label === "Programme") return { by: "fixed", html: "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920." };
     }
-    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
-    let hide = null, place = "", map = "";
+    if (row.capital) return { by: "fixed", html: esc(row.capital) + " became the capital of " + term + " in " + blank + "." };
+    if (row.kind === "design") return { by: "label", html: "The flag of " + term + " can be described like this: " + before + blank + after.replace(/\.$/, "") + "." };
+    const words = row.kind === "figure" && window.FolioDerivativeClues?.FIGURE_QUESTIONS[label];
+    if (!words) return { by: "none", html: term + "<br>" + esc(row.caption || label) + " · " + before + blank + after };
+    // Some capitals share the country's name. The map, or the name with that word taken out, asks without telling.
+    let map = "", name = subject, place = "";
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
         const spec = cardMapSpec(source);
         if (spec) { map = cardMapHTML(spec); place = spec.dot ? "the marked city" : "the shaded territory"; }
-        else hide = hidden;
+        else name = subject.replace(hidden, "…");
       }
     }
-    const compose = window.FolioDerivativeClues?.factSentence;
-    if (!compose) return term + "<br>" + esc(label) + " · " + before + blank + after;   // never drawn: the study page waits for the file
-    const ask = besides => map + compose({
-      title: subject, question: factText(source.question || ""), abstract: factText(source.abstract || ""), label, kind: row.kind, year: row.year || "",
-      before: factText(row.before || ""), answer, after: factText(row.after || ""), context: factText(row.context || ""),
-      person: /class="dt-k">(?:Birth|Born|Death|Died)</.test(source.answerDate || ""), geo: /^geo/.test(derivativeCollection(source.id).id),
-      flag: flags, artwork: !!source.artwork, hide, subject: place,
-      plain: derivativeRows(source).some(r => r.kind && r.id !== row.id && r.answer === row.answer),   // two rows with one answer would blank the same sentence
-      besides,
-    }, marked, blank, esc);
-    // Two rows of one label can come out as the same question: the later one names the earlier one's answer.
-    const siblings = derivativeRows(source).filter(r => r.kind && r.label === row.label);
-    const earlier = siblings.slice(0, siblings.findIndex(r => r.id === row.id)).map(r => [factQuestion(source, r), factText(r.answer)]);
-    const named = [];
-    let prompt = ask("");
-    for (let twin; (twin = earlier.find(e => e[0] === prompt && !named.includes(e[1])));) { named.push(twin[1]); prompt = ask(named.join("; ")); }
-    return prompt;
+    // A box that holds no fact, or whose fact is the whole name on the card, is not asked.
+    if (!place && !/\p{L}/u.test(name) || /^(?:Unknown|no agreed estimate|Prefecture)$/i.test(answer)) return { by: "off", html: "" };
+    const article = !place && window.FolioDerivativeClues.withThe(subject) ? "the " : "";
+    let text = (Array.isArray(words) ? words[row.year ? 1 : 0] : words).replace("{year}", row.year || "");
+    text = place ? text.replace("@", "[" + place + "]") : text.replace("@", article + "[" + name + "]");
+    text = text.replace(/^(\[?)(\p{Ll})/u, (m, a, b) => a + b.toUpperCase());
+    return { by: "label", html: map + reviewedText(text, subject, marked, blank) + (text.endsWith("?") ? "<br>" + blank : "") };
   }
+  function factQuestion(source, row) { return factAsked(source, row).html; }
+  function factAnswer(source, row) { return factText(factClue(source, row)?.answer || row.answer); }
 
   // The setting belongs to the source deck, including in a pooled review or
   // a resumed session. Keep the saved dataQuestions key for older profiles.
@@ -1445,7 +1517,8 @@
   // Previously learned questions remain in the review alongside the first unfinished one.
   function unlockedDerivatives(id) {
     if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
-    const rows = derivativeRows(CARD_BY_ID[id]);
+    const source = CARD_BY_ID[id];
+    const rows = derivativeRows(source).filter(r => r.kind ? factWritten(source, r) : dateWritten(source, r));
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
   }
@@ -1454,8 +1527,8 @@
     if (!row) return null;
     const source = CARD_BY_ID[parent];
     const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
-    const answer = row.kind ? factText(row.answer) :
-      historyDateText(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
+    const answer = row.kind ? factAnswer(source, row) :
+      historyDateAnswer(dateRange(row.answer, dateRangeWord(question)));
     return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
   }
 
@@ -41153,6 +41226,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
     if (ids.some(id => derivativeRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
+      for (const p of new Set(ids.map(cardExtraPrefix))) for (const f of DATA_BUNDLES[dateCluesBundle(p + "-1")]?.files || []) extras.push(offlineUrl(f));
     }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
@@ -47414,7 +47488,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   // Dates have no spelling near misses. A single digit can change the event.
   function worldDateKey(s) {
-    return eraText(historyDateText(s).trim().toUpperCase().replace(/\bTO\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
+    return eraText(historyDateText(s).trim().toUpperCase().replace(/\b(?:TO|AND)\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
       .replace(_SY_DASH, "-").replace(/\s+/g, "");
   }
 
@@ -47422,8 +47496,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Similar precision matters: a lone range among three years gives itself away.
   function worldDateChoices(card, rng) {
     const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
-    const useRange = ww2FromDate(card.derivativeSource, card.question);
-    const pattern = shape(useRange ? card.derivative.answer : card.answer);
+    const rangeWord = dateRangeWord(card.question);
+    const pattern = shape(card.derivative.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
     for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
@@ -47443,7 +47517,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (others.length === 3) break;
       others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
     }
-    const choices = others.map(r => ({ ...r, answer: historyDateText(useRange ? ww2Range(r.answer) : r.answer) }));
+    const choices = others.map(r => ({ ...r, answer: historyDateAnswer(dateRange(r.answer, rangeWord)) }));
     return choices.length ? seededShuffle([card, ...choices], rng) : null;
   }
 
@@ -48057,10 +48131,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const parent = derivativeSource(id);
       if (parent !== id) {
         const needsClues = true;   // every derivative question is worded by derivative-clues.js
-        if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
+        if (!cardExtraLoaded(id) || (needsClues && !cluesReady(id))) {
           root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
           // Do not show a guessed sentence if the authored clues failed to load.
-          Promise.all([ensureCardExtra(id), needsClues ? ensureData("derivativeClues") : true]).then(([, ok]) => {
+          Promise.all([ensureCardExtra(id), needsClues ? ensureClues(id) : true]).then(([, ok]) => {
             if (!root.isConnected || current?.name !== "study" || queue[0] !== id) return;
             if (ok) return renderCard();
             root.innerHTML = '<div class="data-loading dl-fail" role="alert">This question could not load.' +

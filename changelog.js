@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2493", released: "2027-01-02T03:16Z" };
+window.FOLIO_VERSION = { v: "1.2497", released: "2027-01-02T03:22Z" };
 
 window.CHANGELOG = [
   {
@@ -43,10 +43,13 @@ window.CHANGELOG = [
     t: "Astronomy and ecology cards, fuller questions and historical borders",
     items: [
       "<b>Astronomy</b> gains 200 cards and 838 follow-up questions, <b>Biology</b> gains 100 cards, and the glossary gains 279 entries and 15 revised definitions.",
-      "Follow-up questions about a card’s details are now full sentences, most with a clue, instead of a name and a label.",
+      "Follow-up questions about a card’s details are now written by hand, each a full sentence with clues, in place of automatic ones.",
       "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
       "One question is removed from <b>What share?</b>.",
+      "Date questions are now written by hand, one for each date on a card, in place of garbled automatic ones.",
+      "47 cards, mostly in the history collections, are corrected: some that disagreed with a neighbouring card on a date or figure, and small slips of wording.",
+      "<b>Rivers, lakes and seas</b> and <b>Mountains, deserts and caves</b> add 80 map cards and 66 glossary entries to complete all five India geography decks."
     ],
   },
   {
@@ -100,7 +103,8 @@ window.CHANGELOG = [
       "125 more <b>India</b> cards now have a picture.",
       "Seven <b>Russia</b> cards gain a picture.",
       "Rechecked the first 300 <b>Russia</b> cards against their sources, correcting facts and dates and adding a table to every one.",
-      "Rewrote and rechecked the first 300 <b>Japan</b> cards, from the Old Stone Age to the Muromachi age, correcting facts and dates and adding tables, pictures and maps."
+      "Rewrote and rechecked the first 300 <b>Japan</b> cards, from the Old Stone Age to the Muromachi age, correcting facts and dates and adding tables, pictures and maps.",
+      "74 new map cards and 68 new glossary entries complete <b>The states and union territories</b>, <b>The capitals</b> and <b>Other great cities</b> in India’s Geography collection."
     ]
   },
   {
