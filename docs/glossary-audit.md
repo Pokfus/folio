@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2492 · ongoing.** 19,554 terms, 449 complete, 579 in research, 189 blocked, 27 stale, 18,310 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2493 · ongoing.** 19,647 terms, 449 complete, 579 in research, 189 blocked, 27 stale, 18,403 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-901`–`astro-1000` complete the plan. Each matches one glossary entry. The 93 new entries join screening. Five definitions carry over unchanged, and the entries for Galileo Galilei and Isaac Newton have revised text and sources. All 400 data rows have citations and authored prompts, with 68 date questions and 370 detail questions including places and ages.
+
+Sixty cards link to dedicated articles. Eight share verified illustrations with the glossary (919, 922, 927, 929, 947, 953, 955 and 960). The other 92 remain open for image research after a search limited by Commons rate limits.
 
 Astronomy cards `astro-801`–`astro-900` each match one glossary entry. The 99 new definitions join screening. The existing *James Webb Space Telescope* entry retains its review after a comparison with `astro-888`. The two dates, mirror segments and sunshield layers agree. Its object tag describes the telescope and the card’s technology tag groups it with other instruments. The Harvard Plate Stacks home page is the collection cited for *Photographic plate*.
 

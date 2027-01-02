@@ -476,8 +476,8 @@
     "ww2-704": { "probably (age 44)": "44" },
     "ww2-872": { "for Series E": "the bonds issued for Series E" },
   };
-  // Astronomy and Biology cards 801–900 have an authored question for every data row.
-  const SCIENCE_DETAIL_CLUES = /^(?:astro|bio)-(?:8(?!00)\d\d|900)$/;
+  // Astronomy cards 801–1000 and Biology cards 801–900 have an authored question for every data row.
+  const SCIENCE_DETAIL_CLUES = /^(?:(?:astro|bio)-(?:8(?!00)\d\d|900)|astro-(?:9(?!00)\d\d|1000))$/;
   function hasDetailClues(source) {
     return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") || SCIENCE_DETAIL_CLUES.test(source?.id) ||
       source?.answerDate?.includes('class="dt-k">Domain</span>');
