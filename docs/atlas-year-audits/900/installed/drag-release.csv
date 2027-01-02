@@ -1,0 +1,5 @@
+order,log,before,during,after,last,longitude,first_changed_ms,read_after_gate_ms,last_read_ms,history
+1,logs/drag-installed1,10,10,11,11,-15.381835305221784,703.7,705.7,2920.1,0
+2,logs/drag-original1,10,10,11,11,-15.381835305221784,745.8,748.7,2959.9,0
+3,logs/drag-original2,10,10,11,11,-15.381835305221784,734.5,736.7,2985.7,0
+4,logs/drag-installed2,10,10,11,11,-15.381835305221784,689.4,703.3,2911,0
