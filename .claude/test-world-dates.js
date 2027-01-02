@@ -218,7 +218,7 @@ const probe = `
         }
       }
       // A fact and its date can produce two prompts from the same source row.
-      for (const [prefix, first] of [["astro-", 701], ["bio-", 801]]) for (let n = first; n < first + 100; n++) {
+      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["bio-", 801]]) for (let n = first; n < first + 100; n++) {
         const id = prefix + n;
         const covered = new Set(rows(id).map(r => r.citeIndex));
         for (let i = 0; i < 4; i++) {

@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T01:32Z",
+ "generated": "2027-01-02T02:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12287,
-  "redirect-broader": 1182,
-  "redirect-variant": 651,
-  "section-redirect": 337,
-  "none": 1953,
+  "ok": 12352,
+  "redirect-broader": 1184,
+  "redirect-variant": 657,
+  "section-redirect": 342,
+  "none": 1975,
   "disambig-resolved": 118,
   "disambiguation": 119,
   "list-page": 12,
@@ -132570,6 +132570,873 @@
    "answer": "invasive species",
    "title": "Invasive species",
    "url": "https://en.wikipedia.org/wiki/Invasive_species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-801": {
+   "answer": "Kirchhoff’s laws of spectroscopy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astronomical spectroscopy",
+    "Spectroscopy",
+    "Astrophysics",
+    "History of spectroscopy",
+    "Anders Jonas Ångström"
+   ]
+  },
+  "astro-802": {
+   "answer": "hydrogen spectrum",
+   "status": "ok",
+   "title": "Hydrogen spectral series",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_spectral_series",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-803": {
+   "answer": "excitation and ionisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Rydberg atom",
+    "Collisional excitation",
+    "Interstellar medium",
+    "Gamma ray",
+    "Wolf–Rayet star"
+   ]
+  },
+  "astro-804": {
+   "answer": "relativistic Doppler effect",
+   "title": "Relativistic Doppler effect",
+   "url": "https://en.wikipedia.org/wiki/Relativistic_Doppler_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-805": {
+   "answer": "spectral line broadening",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Spectral line broadening",
+   "target": "Spectral line#Line broadening and shift"
+  },
+  "astro-806": {
+   "answer": "Zeeman effect",
+   "title": "Zeeman effect",
+   "url": "https://en.wikipedia.org/wiki/Zeeman_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-807": {
+   "answer": "synchrotron radiation",
+   "title": "Synchrotron radiation",
+   "url": "https://en.wikipedia.org/wiki/Synchrotron_radiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-808": {
+   "answer": "bremsstrahlung",
+   "title": "Bremsstrahlung",
+   "url": "https://en.wikipedia.org/wiki/Bremsstrahlung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-809": {
+   "answer": "thermal and non-thermal emission",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Black-body radiation",
+    "Thermography",
+    "Asymptotic giant branch",
+    "Solar radio emission",
+    "Doppler broadening"
+   ]
+  },
+  "astro-810": {
+   "answer": "polarisation of light",
+   "status": "ok",
+   "title": "Polarization (waves)",
+   "url": "https://en.wikipedia.org/wiki/Polarization_(waves)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-811": {
+   "answer": "scattering of light",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Compton scattering",
+    "Sunset",
+    "Starlight",
+    "Backscatter",
+    "Light"
+   ]
+  },
+  "astro-812": {
+   "answer": "opacity",
+   "title": "Opacity",
+   "url": "https://en.wikipedia.org/wiki/Opacity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-813": {
+   "answer": "radiative transfer",
+   "title": "Radiative transfer",
+   "url": "https://en.wikipedia.org/wiki/Radiative_transfer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-814": {
+   "answer": "astronomical spectroscopy",
+   "title": "Astronomical spectroscopy",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_spectroscopy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-815": {
+   "answer": "spectral line identification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "OSIRIS-REx",
+    "Spectral imaging",
+    "V1309 Scorpii",
+    "List of astronomy acronyms",
+    "Hyperspectral imaging"
+   ]
+  },
+  "astro-816": {
+   "answer": "gravity",
+   "title": "Gravity",
+   "url": "https://en.wikipedia.org/wiki/Gravity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-817": {
+   "answer": "Newton’s law of universal gravitation",
+   "title": "Newton's law of universal gravitation",
+   "url": "https://en.wikipedia.org/wiki/Newton's_law_of_universal_gravitation",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Newton’s law of universal gravitation"
+  },
+  "astro-818": {
+   "answer": "Kepler’s first law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kepler's laws of planetary motion",
+    "Newton's laws of motion",
+    "Johannes Kepler",
+    "Astronomy",
+    "Mysterium Cosmographicum"
+   ]
+  },
+  "astro-819": {
+   "answer": "Kepler’s second law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kepler's laws of planetary motion",
+    "Newton's laws of motion",
+    "Mysterium Cosmographicum",
+    "Astronomy",
+    "Johannes Kepler"
+   ]
+  },
+  "astro-820": {
+   "answer": "Kepler’s third law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Kepler’s third law",
+   "target": "Kepler's laws of planetary motion#Third law"
+  },
+  "astro-821": {
+   "answer": "orbital elements",
+   "title": "Orbital elements",
+   "url": "https://en.wikipedia.org/wiki/Orbital_elements",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-822": {
+   "answer": "two-body problem",
+   "title": "Two-body problem",
+   "url": "https://en.wikipedia.org/wiki/Two-body_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-823": {
+   "answer": "three-body problem",
+   "title": "Three-body problem",
+   "url": "https://en.wikipedia.org/wiki/Three-body_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-824": {
+   "answer": "Lagrange points",
+   "title": "Lagrange point",
+   "url": "https://en.wikipedia.org/wiki/Lagrange_point",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Lagrange points"
+  },
+  "astro-825": {
+   "answer": "escape velocity",
+   "title": "Escape velocity",
+   "url": "https://en.wikipedia.org/wiki/Escape_velocity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-826": {
+   "answer": "orbital energy",
+   "title": "Specific orbital energy",
+   "url": "https://en.wikipedia.org/wiki/Specific_orbital_energy",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Orbital energy"
+  },
+  "astro-827": {
+   "answer": "tidal forces",
+   "title": "Tidal force",
+   "url": "https://en.wikipedia.org/wiki/Tidal_force",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Tidal forces"
+  },
+  "astro-828": {
+   "answer": "orbital perturbation",
+   "status": "ok",
+   "title": "Perturbation (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Perturbation_(astronomy)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-829": {
+   "answer": "orbital resonance",
+   "title": "Orbital resonance",
+   "url": "https://en.wikipedia.org/wiki/Orbital_resonance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-830": {
+   "answer": "stability of the Solar System",
+   "title": "Stability of the Solar System",
+   "url": "https://en.wikipedia.org/wiki/Stability_of_the_Solar_System",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-831": {
+   "answer": "orbital chaos",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mercury (planet)",
+    "19521 Chaos",
+    "Earth's orbit",
+    "Orbital mechanics",
+    "History of astronomy"
+   ]
+  },
+  "astro-832": {
+   "answer": "centre of mass",
+   "status": "ok",
+   "title": "Center of mass",
+   "url": "https://en.wikipedia.org/wiki/Center_of_mass",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-833": {
+   "answer": "orbital decay",
+   "title": "Orbital decay",
+   "url": "https://en.wikipedia.org/wiki/Orbital_decay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-834": {
+   "answer": "general relativity",
+   "title": "General relativity",
+   "url": "https://en.wikipedia.org/wiki/General_relativity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-835": {
+   "answer": "perihelion precession of Mercury",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Perihelion precession of Mercury",
+   "target": "Tests of general relativity#Perihelion precession of Mercury"
+  },
+  "astro-836": {
+   "answer": "gravitational time dilation",
+   "title": "Gravitational time dilation",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_time_dilation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-837": {
+   "answer": "strong gravitational lensing",
+   "title": "Strong gravitational lensing",
+   "url": "https://en.wikipedia.org/wiki/Strong_gravitational_lensing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-838": {
+   "answer": "frame dragging",
+   "title": "Frame-dragging",
+   "url": "https://en.wikipedia.org/wiki/Frame-dragging",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Frame dragging"
+  },
+  "astro-839": {
+   "answer": "Shapiro time delay",
+   "title": "Shapiro time delay",
+   "url": "https://en.wikipedia.org/wiki/Shapiro_time_delay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-840": {
+   "answer": "Newtonian limit",
+   "title": "Newtonian limit",
+   "url": "https://en.wikipedia.org/wiki/Newtonian_limit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-841": {
+   "answer": "telescope",
+   "title": "Telescope",
+   "url": "https://en.wikipedia.org/wiki/Telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-842": {
+   "answer": "refracting telescope",
+   "title": "Refracting telescope",
+   "url": "https://en.wikipedia.org/wiki/Refracting_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-843": {
+   "answer": "reflecting telescope",
+   "title": "Reflecting telescope",
+   "url": "https://en.wikipedia.org/wiki/Reflecting_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-844": {
+   "answer": "telescope aperture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Five-hundred-meter Aperture Spherical Telescope",
+    "Mullard Radio Astronomy Observatory",
+    "Aperture synthesis",
+    "Extremely large telescope",
+    "Radio astronomy"
+   ]
+  },
+  "astro-845": {
+   "answer": "angular magnification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Angular magnification",
+   "target": "Magnification#Angular magnification"
+  },
+  "astro-846": {
+   "answer": "angular resolution",
+   "title": "Angular resolution",
+   "url": "https://en.wikipedia.org/wiki/Angular_resolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-847": {
+   "answer": "diffraction limit",
+   "status": "ok",
+   "title": "Diffraction-limited system",
+   "url": "https://en.wikipedia.org/wiki/Diffraction-limited_system",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-848": {
+   "answer": "astronomical seeing",
+   "title": "Astronomical seeing",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_seeing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-849": {
+   "answer": "adaptive optics",
+   "title": "Adaptive optics",
+   "url": "https://en.wikipedia.org/wiki/Adaptive_optics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-850": {
+   "answer": "segmented mirror",
+   "title": "Segmented mirror",
+   "url": "https://en.wikipedia.org/wiki/Segmented_mirror",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-851": {
+   "answer": "telescope mount",
+   "title": "Telescope mount",
+   "url": "https://en.wikipedia.org/wiki/Telescope_mount",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-852": {
+   "answer": "eyepiece",
+   "title": "Eyepiece",
+   "url": "https://en.wikipedia.org/wiki/Eyepiece",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-853": {
+   "answer": "photographic plate",
+   "title": "Photographic plate",
+   "url": "https://en.wikipedia.org/wiki/Photographic_plate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-854": {
+   "answer": "charge-coupled device",
+   "title": "Charge-coupled device",
+   "url": "https://en.wikipedia.org/wiki/Charge-coupled_device",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-855": {
+   "answer": "quantum efficiency",
+   "title": "Quantum efficiency",
+   "url": "https://en.wikipedia.org/wiki/Quantum_efficiency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-856": {
+   "answer": "signal-to-noise ratio",
+   "title": "Signal-to-noise ratio",
+   "url": "https://en.wikipedia.org/wiki/Signal-to-noise_ratio",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-857": {
+   "answer": "image stacking",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Image stacking",
+   "target": "Speckle imaging#Shift-and-add method"
+  },
+  "astro-858": {
+   "answer": "astronomical filter",
+   "title": "Astronomical filter",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_filter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-859": {
+   "answer": "spectrograph",
+   "status": "ok",
+   "title": "Optical spectrometer",
+   "url": "https://en.wikipedia.org/wiki/Optical_spectrometer",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-860": {
+   "answer": "astronomical interferometry",
+   "status": "ok",
+   "title": "Astronomical interferometer",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_interferometer",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-861": {
+   "answer": "very long baseline interferometry",
+   "title": "Very-long-baseline interferometry",
+   "url": "https://en.wikipedia.org/wiki/Very-long-baseline_interferometry",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Very long baseline interferometry"
+  },
+  "astro-862": {
+   "answer": "observatory site",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Haleakalā Observatory",
+    "Arecibo Observatory",
+    "Space telescope",
+    "Maragheh observatory",
+    "Paris Observatory"
+   ]
+  },
+  "astro-863": {
+   "answer": "extremely large telescopes",
+   "status": "ok",
+   "title": "Extremely large telescope",
+   "url": "https://en.wikipedia.org/wiki/Extremely_large_telescope",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-864": {
+   "answer": "robotic telescope",
+   "title": "Robotic telescope",
+   "url": "https://en.wikipedia.org/wiki/Robotic_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-865": {
+   "answer": "telescope selection",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hubble Space Telescope",
+    "James Webb Space Telescope",
+    "Nancy Grace Roman",
+    "Vera C. Rubin Observatory",
+    "Thirty Meter Telescope"
+   ]
+  },
+  "astro-866": {
+   "answer": "multiwavelength astronomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of astronomy acronyms",
+    "Milky Way",
+    "Multiwavelength Atlas of Galaxies",
+    "Jeyhan Kartaltepe",
+    "Stellar classification"
+   ]
+  },
+  "astro-867": {
+   "answer": "radio astronomy",
+   "title": "Radio astronomy",
+   "url": "https://en.wikipedia.org/wiki/Radio_astronomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-868": {
+   "answer": "radio telescope",
+   "title": "Radio telescope",
+   "url": "https://en.wikipedia.org/wiki/Radio_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-869": {
+   "answer": "radio telescope array",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Radio telescope",
+    "Radio astronomy",
+    "National Radio Astronomy Observatory",
+    "Very Large Array",
+    "Low-Frequency Array"
+   ]
+  },
+  "astro-870": {
+   "answer": "microwave astronomy",
+   "status": "none",
+   "title": null,
+   "url": null,
+   "via": null,
+   "manual": true
+  },
+  "astro-871": {
+   "answer": "infrared astronomy",
+   "title": "Infrared astronomy",
+   "url": "https://en.wikipedia.org/wiki/Infrared_astronomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-872": {
+   "answer": "infrared atmospheric windows",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "L band (infrared)",
+    "Infrared window",
+    "Atmospheric window",
+    "Infrared astronomy",
+    "H band (infrared)"
+   ]
+  },
+  "astro-873": {
+   "answer": "ultraviolet astronomy",
+   "title": "Ultraviolet astronomy",
+   "url": "https://en.wikipedia.org/wiki/Ultraviolet_astronomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-874": {
+   "answer": "X-ray astronomy",
+   "title": "X-ray astronomy",
+   "url": "https://en.wikipedia.org/wiki/X-ray_astronomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-875": {
+   "answer": "grazing-incidence optics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Angle of incidence (optics)",
+    "Wolter telescope",
+    "X-ray optics",
+    "Air mass (astronomy)",
+    "X-ray telescope"
+   ]
+  },
+  "astro-876": {
+   "answer": "gamma-ray astronomy",
+   "title": "Gamma-ray astronomy",
+   "url": "https://en.wikipedia.org/wiki/Gamma-ray_astronomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-877": {
+   "answer": "air shower detection",
+   "status": "ok",
+   "title": "Air shower (physics)",
+   "url": "https://en.wikipedia.org/wiki/Air_shower_(physics)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-878": {
+   "answer": "atmospheric windows",
+   "title": "Atmospheric window",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_window",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Atmospheric windows"
+  },
+  "astro-879": {
+   "answer": "spectral energy distribution",
+   "title": "Spectral energy distribution",
+   "url": "https://en.wikipedia.org/wiki/Spectral_energy_distribution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-880": {
+   "answer": "multiwavelength composite",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of astronomy acronyms",
+    "Multiwavelength Atlas of Galaxies",
+    "Pillars of Creation",
+    "Andromeda Galaxy",
+    "List of nearest stars by spectral type"
+   ]
+  },
+  "astro-881": {
+   "answer": "false colour",
+   "title": "False color",
+   "url": "https://en.wikipedia.org/wiki/False_color",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "False colour"
+  },
+  "astro-882": {
+   "answer": "astronomical image calibration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of astronomy",
+    "Astronomy",
+    "Astrophotography",
+    "Observatory",
+    "Glossary of astronomy"
+   ]
+  },
+  "astro-883": {
+   "answer": "astronomical image processing",
+   "status": "none",
+   "title": null,
+   "url": null,
+   "via": null,
+   "manual": true
+  },
+  "astro-884": {
+   "answer": "astronomical colour key",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of astronomy",
+    "Astronomy",
+    "Indian Astronomical Observatory",
+    "Star",
+    "Archaeoastronomy"
+   ]
+  },
+  "astro-885": {
+   "answer": "scotopic vision",
+   "title": "Scotopic vision",
+   "url": "https://en.wikipedia.org/wiki/Scotopic_vision",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-886": {
+   "answer": "space observatory",
+   "status": "ok",
+   "title": "Space telescope",
+   "url": "https://en.wikipedia.org/wiki/Space_telescope",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-887": {
+   "answer": "Hubble Space Telescope",
+   "title": "Hubble Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-888": {
+   "answer": "James Webb Space Telescope",
+   "title": "James Webb Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-889": {
+   "answer": "Chandra X-ray Observatory",
+   "title": "Chandra X-ray Observatory",
+   "url": "https://en.wikipedia.org/wiki/Chandra_X-ray_Observatory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-890": {
+   "answer": "Spitzer Space Telescope",
+   "title": "Spitzer Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-891": {
+   "answer": "Gaia spacecraft",
+   "status": "ok",
+   "title": "Gaia (spacecraft)",
+   "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-892": {
+   "answer": "Planck satellite",
+   "status": "ok",
+   "title": "Planck (spacecraft)",
+   "url": "https://en.wikipedia.org/wiki/Planck_(spacecraft)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-893": {
+   "answer": "planetary flyby",
+   "title": "Planetary flyby",
+   "url": "https://en.wikipedia.org/wiki/Planetary_flyby",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-894": {
+   "answer": "planetary orbiter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Orbit",
+    "BepiColombo",
+    "Kepler's laws of planetary motion",
+    "Glossary of astronomy",
+    "Mercury (planet)"
+   ]
+  },
+  "astro-895": {
+   "answer": "planetary rover",
+   "status": "ok",
+   "title": "Rover (space exploration)",
+   "url": "https://en.wikipedia.org/wiki/Rover_(space_exploration)",
+   "via": "manual",
+   "manual": true
+  },
+  "astro-896": {
+   "answer": "sample-return mission",
+   "title": "Sample-return mission",
+   "url": "https://en.wikipedia.org/wiki/Sample-return_mission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-897": {
+   "answer": "Voyager 2",
+   "title": "Voyager 2",
+   "url": "https://en.wikipedia.org/wiki/Voyager_2",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-898": {
+   "answer": "Cassini–Huygens",
+   "title": "Cassini–Huygens",
+   "url": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-899": {
+   "answer": "Apollo lunar landings",
+   "status": "none",
+   "title": null,
+   "url": null,
+   "via": null,
+   "manual": true
+  },
+  "astro-900": {
+   "answer": "Parker Solar Probe",
+   "title": "Parker Solar Probe",
+   "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
    "via": "glossary",
    "status": "ok"
   }

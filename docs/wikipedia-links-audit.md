@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12287 | the title is the article |
-| `redirect-variant` | 651 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12352 | the title is the article |
+| `redirect-variant` | 657 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1182 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1184 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 337 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 342 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1953 | nothing matched; no link |
+| `none` | 1975 | nothing matched; no link |
 
-**14259 of 16687 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14332 of 16787 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1182)
+## Redirected to a differently named article — check each (1184)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -95,6 +95,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-662` **two-point correlation function** → [Correlation function (astronomy)](https://en.wikipedia.org/wiki/Correlation_function_(astronomy)) (from `Two-point correlation function`)
 - `astro-666` **galaxy formation** → [Galaxy formation and evolution](https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution) (from `Galaxy formation`)
 - `astro-694` **comoving distance** → [Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances) (from `Comoving distance`)
+- `astro-838` **frame dragging** → [Frame-dragging](https://en.wikipedia.org/wiki/Frame-dragging) (from `Frame dragging`)
+- `astro-861` **very long baseline interferometry** → [Very-long-baseline interferometry](https://en.wikipedia.org/wiki/Very-long-baseline_interferometry) (from `Very long baseline interferometry`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -1512,7 +1514,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (337)
+## Section redirects — no dedicated page (342)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1581,6 +1583,11 @@ Wikipedia treats these as part of another article. No link.
 - `astro-765` **stelliferous era** — `Stelliferous era` only redirects into `Future of an expanding universe#The Stelliferous Era`
 - `astro-773` **monopole problem** — `Monopole problem` only redirects into `Cosmic inflation#Magnetic-monopole problem`
 - `astro-786` **S8 tension** — `S8 tension` only redirects into `Lambda-CDM model#S8 tension`
+- `astro-805` **spectral line broadening** — `Spectral line broadening` only redirects into `Spectral line#Line broadening and shift`
+- `astro-820` **Kepler’s third law** — `Kepler’s third law` only redirects into `Kepler's laws of planetary motion#Third law`
+- `astro-835` **perihelion precession of Mercury** — `Perihelion precession of Mercury` only redirects into `Tests of general relativity#Perihelion precession of Mercury`
+- `astro-845` **angular magnification** — `Angular magnification` only redirects into `Magnification#Angular magnification`
+- `astro-857` **image stacking** — `Image stacking` only redirects into `Speckle imaging#Shift-and-add method`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1854,7 +1861,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1953)
+## No article found (1975)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2061,6 +2068,28 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-787` **growth rate of structure** — search suggests `Void (astronomy)`, `Meter-size barrier`, `Outline of astrophysics`, `Sun`, `List of unsolved problems in astronomy`
 - `astro-789` **historical inference in cosmology** — search suggests `Inhomogeneous cosmology`, `Universe`, `Copernican principle`, `Dark matter`, `Kalam cosmological argument`
 - `astro-790` **multi-probe cosmology** — search suggests `Outline of astronomy`, `Wilkinson Microwave Anisotropy Probe`, `Lambda-CDM model`, `Astronomy`, `Physical cosmology`
+- `astro-801` **Kirchhoff’s laws of spectroscopy** — search suggests `Astronomical spectroscopy`, `Spectroscopy`, `Astrophysics`, `History of spectroscopy`, `Anders Jonas Ångström`
+- `astro-803` **excitation and ionisation** — search suggests `Rydberg atom`, `Collisional excitation`, `Interstellar medium`, `Gamma ray`, `Wolf–Rayet star`
+- `astro-809` **thermal and non-thermal emission** — search suggests `Black-body radiation`, `Thermography`, `Asymptotic giant branch`, `Solar radio emission`, `Doppler broadening`
+- `astro-811` **scattering of light** — search suggests `Compton scattering`, `Sunset`, `Starlight`, `Backscatter`, `Light`
+- `astro-815` **spectral line identification** — search suggests `OSIRIS-REx`, `Spectral imaging`, `V1309 Scorpii`, `List of astronomy acronyms`, `Hyperspectral imaging`
+- `astro-818` **Kepler’s first law** — search suggests `Kepler's laws of planetary motion`, `Newton's laws of motion`, `Johannes Kepler`, `Astronomy`, `Mysterium Cosmographicum`
+- `astro-819` **Kepler’s second law** — search suggests `Kepler's laws of planetary motion`, `Newton's laws of motion`, `Mysterium Cosmographicum`, `Astronomy`, `Johannes Kepler`
+- `astro-831` **orbital chaos** — search suggests `Mercury (planet)`, `19521 Chaos`, `Earth's orbit`, `Orbital mechanics`, `History of astronomy`
+- `astro-844` **telescope aperture** — search suggests `Five-hundred-meter Aperture Spherical Telescope`, `Mullard Radio Astronomy Observatory`, `Aperture synthesis`, `Extremely large telescope`, `Radio astronomy`
+- `astro-862` **observatory site** — search suggests `Haleakalā Observatory`, `Arecibo Observatory`, `Space telescope`, `Maragheh observatory`, `Paris Observatory`
+- `astro-865` **telescope selection** — search suggests `Hubble Space Telescope`, `James Webb Space Telescope`, `Nancy Grace Roman`, `Vera C. Rubin Observatory`, `Thirty Meter Telescope`
+- `astro-866` **multiwavelength astronomy** — search suggests `List of astronomy acronyms`, `Milky Way`, `Multiwavelength Atlas of Galaxies`, `Jeyhan Kartaltepe`, `Stellar classification`
+- `astro-869` **radio telescope array** — search suggests `Radio telescope`, `Radio astronomy`, `National Radio Astronomy Observatory`, `Very Large Array`, `Low-Frequency Array`
+- `astro-870` **microwave astronomy**
+- `astro-872` **infrared atmospheric windows** — search suggests `L band (infrared)`, `Infrared window`, `Atmospheric window`, `Infrared astronomy`, `H band (infrared)`
+- `astro-875` **grazing-incidence optics** — search suggests `Angle of incidence (optics)`, `Wolter telescope`, `X-ray optics`, `Air mass (astronomy)`, `X-ray telescope`
+- `astro-880` **multiwavelength composite** — search suggests `List of astronomy acronyms`, `Multiwavelength Atlas of Galaxies`, `Pillars of Creation`, `Andromeda Galaxy`, `List of nearest stars by spectral type`
+- `astro-882` **astronomical image calibration** — search suggests `History of astronomy`, `Astronomy`, `Astrophotography`, `Observatory`, `Glossary of astronomy`
+- `astro-883` **astronomical image processing**
+- `astro-884` **astronomical colour key** — search suggests `History of astronomy`, `Astronomy`, `Indian Astronomical Observatory`, `Star`, `Archaeoastronomy`
+- `astro-894` **planetary orbiter** — search suggests `Orbit`, `BepiColombo`, `Kepler's laws of planetary motion`, `Glossary of astronomy`, `Mercury (planet)`
+- `astro-899` **Apollo lunar landings**
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
