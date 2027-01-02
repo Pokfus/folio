@@ -5565,7 +5565,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Flag cards use the design description and flag events only. Language decks have no derivatives.
   Study loads the authored date clues and detail questions from `derivative-clues.js` on
   demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
-  affected cards in `hasDetailClues`. Biology `bio-801`–`bio-900` has an authored question for every
+  affected cards in `hasDetailClues`. Astronomy and Biology cards 801–900 have an authored question for every
   row, and `test-world-dates.js` checks that none is missing.
   **Every detail and figure question is a full sentence with a clue** (2027-01-02, on request: the
   prompt used to be "Nile Delta / Named for · ____"). A row with no authored wording goes to

@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2491 · ongoing.** 19,455 terms, 449 complete, 579 in research, 189 blocked, 27 stale, 18,211 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2492 · ongoing.** 19,554 terms, 449 complete, 579 in research, 189 blocked, 27 stale, 18,310 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-801`–`astro-900` each match one glossary entry. The 99 new definitions join screening. The existing *James Webb Space Telescope* entry retains its review after a comparison with `astro-888`. The two dates, mirror segments and sunshield layers agree. Its object tag describes the telescope and the card’s technology tag groups it with other instruments. The Harvard Plate Stacks home page is the collection cited for *Photographic plate*.
+
+Nineteen headings date discoveries, publications, instruments or missions. The others cover physical effects, methods and classes of objects with no single defining date. All 400 data rows have explicit citations and an individual question. The card and glossary links omit unrelated senses such as the god Apollo and pulses as food.
+
+The cards and their entries share 61 verified illustrations. After a second search, 39 still lack a suitable verified image. The open numbers are 803–805, 808–809, 811–813, 815, 818–822, 825–826, 828, 830–836, 839–840, 846–848, 851, 855–856, 875, 878–879 and 882–885.
 
 Ancient Mesopotamia cards `me-201`–`me-300` each match one glossary entry. The batch adds 83 terms to screening, revises eight descriptions and retains the others. The revised entries are *City-state*, *Kish*, *Kunga*, *Lost-wax casting*, *Nippur*, *Standard of Ur*, *Sumerian city-state* and *Temenos*. Of the 83 new headings, 50 carry dates. The others name offices, practices and ideas without a single defining date. *Standard of Ur* and *Royal Cemetery at Ur* now pair with new cards, so their earlier reviews are stale and need reopening. All 100 cards were read a second time, claim by claim, against their sources, and the faults found were corrected.
 

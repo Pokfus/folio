@@ -476,10 +476,10 @@
     "ww2-704": { "probably (age 44)": "44" },
     "ww2-872": { "for Series E": "the bonds issued for Series E" },
   };
-  // Biology cards with a question authored for every data row.
-  const BIO_DETAIL_CLUES = /^bio-(?:8(?!00)\d\d|900)$/;
+  // Astronomy and Biology cards 801–900 have an authored question for every data row.
+  const SCIENCE_DETAIL_CLUES = /^(?:astro|bio)-(?:8(?!00)\d\d|900)$/;
   function hasDetailClues(source) {
-    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") || BIO_DETAIL_CLUES.test(source?.id) ||
+    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") || SCIENCE_DETAIL_CLUES.test(source?.id) ||
       source?.answerDate?.includes('class="dt-k">Domain</span>');
   }
   function normaliseDetails(source, rows) {
@@ -3223,6 +3223,54 @@
     "astro-789": ["Evolution"],
     "astro-791": ["Sense"],
     "astro-796": ["Leaf"],
+    // Radio pulses, particle cascades and spacecraft names have unrelated glossary senses.
+    "astro-808": ["Germany", "Qiman_al-Arus"],
+    "astro-816": ["Leaf"],
+    "astro-819": ["Conservation_(psychology)"],
+    "astro-820": ["Root"],
+    "astro-821": ["Geological_epoch"],
+    "astro-822": ["Leaf", "Battle_of_Midway"],
+    "astro-824": ["Joint"],
+    "astro-825": ["Leaf", "Root"],
+    "astro-830": ["Historiē"],
+    "astro-833": ["Pulse_(legume)"],
+    "astro-834": ["Pulse_(legume)"],
+    "astro-836": ["Pulse_(legume)"],
+    "astro-837": ["Albert_Einstein"],
+    "astro-838": ["Pulse_(legume)"],
+    "astro-839": ["Leaf"],
+    "astro-851": ["Compass"],
+    "astro-853": ["Emulsion", "Attention"],
+    "astro-856": ["Root"],
+    "astro-858": ["Wheel"],
+    "astro-861": ["Event_horizon"],
+    "astro-864": ["USS_Monitor"],
+    "astro-865": ["Leaf"],
+    "astro-867": ["Pulse_(legume)"],
+    "astro-872": ["Sofia"],
+    "astro-873": ["Evolution"],
+    "astro-876": ["Enrico_Fermi", "Cascade_Range"],
+    "astro-877": ["Cascade_Range"],
+    "astro-880": ["Isaac_Newton", "Attention"],
+    "astro-883": ["Leaf"],
+    "astro-885": ["Discrimination"],
+    "astro-896": ["Osiris"],
+    "astro-898": ["Joint"],
+    "astro-899": ["Apollo", "Pulse_(legume)"],
+    "Air_shower_detection": ["Cascade_Range"],
+    "Apollo_lunar_landings": ["Apollo"],
+    "Astronomical_filter": ["Wheel"],
+    "Cassini–Huygens": ["Joint"],
+    "Gamma-ray_astronomy": ["Enrico_Fermi"],
+    "Lagrange_points": ["Joint"],
+    "Photographic_plate": ["Emulsion"],
+    "Radio_astronomy": ["Pulse_(legume)"],
+    "Robotic_telescope": ["USS_Monitor"],
+    "Scotopic_vision": ["Discrimination"],
+    "Stability_of_the_Solar_System": ["Historiē"],
+    "Strong_gravitational_lensing": ["Albert_Einstein"],
+    "Telescope_mount": ["Compass"],
+    "Voyager_2": ["Uranus_(mythology)"],
     "Accelerated_expansion_of_the_universe": ["Scale_(zoology)"],
     "Acoustic_peaks": ["Scale_(zoology)"],
     "Big_Bang": ["Evolution"],
