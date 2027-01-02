@@ -5,6 +5,9 @@ this audit; this file is the only thing it wrote. It is the work list for later 
 `docs/greece-full-audit.md` (same sections, same finding format). It complements `docs/wh-refinement-audit.md` (the rules and the
 Oct 2026 ledger) and `docs/wh-chronology.md`, and does not repeat their reasoning.
 
+**Worked off, December 2026.** Every batch below has since been through the combined audit, card by card; the results are in
+`wh-001-100.md` to `wh-901-1000.md` in this folder. Read this file as the state of 20 December 2026, not as a list of open work.
+
 **What the Greece audit's "Fixed since" taught this one.** Its dead and withdrawn links were real; its server errors and "no answer"
 links stayed *unconfirmed* on a second day, so they are listed here, not counted as faults. Its landing-page citations resolved and were
 left alone, so they are listed as a decision (§6), not as faults. Its picture-width finding was settled by accepting any standard Commons

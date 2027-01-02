@@ -1388,16 +1388,6 @@
     const flags = derivativeCollection(source.id).id === "flags";
     const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
     const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
-    if (flags) {
-      const term = marked("Flag of " + subject);
-      if (row.kind === "design") return term + "<br>" + before + blank + after;
-      if (!before && !after && /^(?:Adopted|First adopted|First hoisted|First raised|First flown|First used|Restored|Approved|Confirmed|Designed|Readopted)$/.test(label)) {
-        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on" : "in";
-        return "The flag of " + marked(subject) + " was " + label.toLowerCase() + " " + when + " " + blank + ".";
-      }
-      return term + "<br>" + esc(label) + " · " + before + blank + after;
-    }
-
     // Some capitals share the country's name, and a battle's name often
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
@@ -1415,47 +1405,33 @@
       if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
       if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
     }
+    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
+    let hide = null, place = "", map = "";
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
-        const map = cardMapSpec(source);
-        if (map) {
-          const place = map.dot ? "the marked city" : "the shaded territory";
-          return cardMapHTML(map) + marked(place) + "<br>" + esc(label) + " · " + blank;
-        }
-        const title = subject.replace(hidden, "…");
-        const clue = stripHtml(source.question).replace(hidden, "…");
-        term = clue.includes("_____") ? esc(clue).replace("_____", () => marked(title)) : marked(title);
+        const spec = cardMapSpec(source);
+        if (spec) { map = cardMapHTML(spec); place = spec.dot ? "the marked city" : "the shaded territory"; }
+        else hide = hidden;
       }
     }
-    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
-    const year = row.year ? " in " + row.year : "";
-    if (row.kind === "figure") {
-      if (/^(Capital|Largest city|Highest point|Population|Area|Surface area|Length|Height|Maximum depth|Average depth|Elevation)$/.test(label)) {
-        return "The " + label.toLowerCase() + " of " + term + year + (year ? " was " : " is ") + blank + ".";
-      }
-      if (label === "Artist") return "The artist who created " + term + " was " + blank + ".";
-      if (label === "Range") return "The mountain range that includes " + term + " is the " + blank + ".";
-      if (/^(Country|State|Province)$/.test(label)) return term + " is in " + blank + ".";
-      if (label === "Material") return term + " was made from " + blank + ".";
-      if (label === "Location" && source.artwork) return term + " is held at " + blank + ".";
-      if (label === "Prefecture") return term + " is in the prefecture of " + blank + ".";
-    }
-    if (row.kind === "detail" && !row.context && !before && !after) {
-      if (label === "System" && answer.toLowerCase() === subject.toLowerCase() + " system") {
-        return "The " + term + " belongs to the " + blank + ".";
-      }
-      if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Capital|Main export)$/.test(label)) {
-        return "The " + label.toLowerCase() + " of " + term + " is " + blank + ".";
-      }
-      if (/^(?:Carved|Painted|Sculpted|Built|Founded|Published|Signed|Adopted)$/.test(label) &&
-          row.answer.match(WORLD_DATE_RX)?.[0] === row.answer) {
-        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on " : /ago$/.test(row.answer) ? "" : "in ";
-        return term + " was " + label.toLowerCase() + " " + when + blank + ".";
-      }
-    }
-    const cue = row.context ? label + " · " + row.context : label + year;
-    return term + "<br>" + esc(factText(cue)) + " · " + before + blank + after;
+    const compose = window.FolioDerivativeClues?.factSentence;
+    if (!compose) return term + "<br>" + esc(label) + " · " + before + blank + after;   // never drawn: the study page waits for the file
+    const ask = besides => map + compose({
+      title: subject, question: factText(source.question || ""), abstract: factText(source.abstract || ""), label, kind: row.kind, year: row.year || "",
+      before: factText(row.before || ""), answer, after: factText(row.after || ""), context: factText(row.context || ""),
+      person: /class="dt-k">(?:Birth|Born|Death|Died)</.test(source.answerDate || ""), geo: /^geo/.test(derivativeCollection(source.id).id),
+      flag: flags, artwork: !!source.artwork, hide, subject: place,
+      plain: derivativeRows(source).some(r => r.kind && r.id !== row.id && r.answer === row.answer),   // two rows with one answer would blank the same sentence
+      besides,
+    }, marked, blank, esc);
+    // Two rows of one label can come out as the same question: the later one names the earlier one's answer.
+    const siblings = derivativeRows(source).filter(r => r.kind && r.label === row.label);
+    const earlier = siblings.slice(0, siblings.findIndex(r => r.id === row.id)).map(r => [factQuestion(source, r), factText(r.answer)]);
+    const named = [];
+    let prompt = ask("");
+    for (let twin; (twin = earlier.find(e => e[0] === prompt && !named.includes(e[1])));) { named.push(twin[1]); prompt = ask(named.join("; ")); }
+    return prompt;
   }
 
   // The setting belongs to the source deck, including in a pooled review or
@@ -2461,7 +2437,20 @@
     "wh-849": ["Plantations_in_the_American_South"], "wh-852": ["Historiē", "State_of_Palestine"], "wh-853": ["Botany"], "wh-854": ["Heka_(god)"],
     "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"],
     "wh-873": ["Apis_(deity)"], "wh-876": ["Tide"], "wh-879": ["Via_Sacra"], "wh-886": ["Georgetown,_Guyana"],
-    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"]
+    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"],
+    "wh-906": ["Montu", "Root"], "wh-908": ["Hyakushō_ikki"], "wh-911": ["Mixed_government"], "wh-914": ["Marriage_bar"], "wh-916": ["Eastern_Front_(World_War_I)", "Historiē", "Marco_Polo"],
+    "wh-920": ["Historiē"], "wh-922": ["Historiē", "Tide"], "wh-924": ["Montu", "Saving"], "wh-925": ["Roman_censor", "Plant"], "wh-927": ["Jingwei", "Marco_Polo"],
+    "wh-933": ["Tide", "Armour"], "wh-935": ["Tin", "Plant"],
+    "wh-938": ["Eastern_Front_(World_War_I)"], "wh-939": ["Leaf"], "wh-940": ["Roman_censor"], "wh-943": ["State_of_Palestine"], "wh-945": ["Hanseatic_League"],
+    "wh-946": ["The_Holocaust", "Root"], "wh-947": ["Dog", "Fruit"], "wh-951": ["Root"], "wh-952": ["Roman_censor"], "wh-953": ["Fruit"],
+    "wh-954": ["Republic_of_China_(1912–1949)"], "wh-957": ["Leaf"],
+    "wh-902": ["Plant"], "wh-909": ["Plant"], "wh-918": ["Firm_(economics)"], "wh-923": ["Leaf"],
+    "wh-960": ["Roman_censor", "Utility"], "wh-962": ["Talent_(measurement)"], "wh-966": ["Root"], "wh-968": ["Historiē", "Chōnin", "Firm_(economics)", "Roman_censor"], "wh-969": ["Roman_censor"],
+    "wh-975": ["Round_Table_Conferences_(India)", "Eurasia", "Madurai"],
+    "wh-986": ["Roman_censor"], "wh-988": ["Kohl_(cosmetics)"], "wh-989": ["Root", "Leaf"], "wh-990": ["Leaf"],
+    "wh-976": ["State_of_Palestine"], "wh-977": ["Ancient_Egypt"], "wh-994": ["Somatosensory_system", "Congo_River"],
+    "wh-979": ["Congo_River"], "wh-980": ["Supreme_Council_for_the_Direction_of_the_War", "Ancient_Egypt"],
+    "wh-996": ["Leaf"], "wh-997": ["Ancient_Egypt"], "wh-998": ["Somatosensory_system"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -2772,8 +2761,153 @@
     "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
     "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
+  /* …and Russia's ru-001 to ru-100 (2026-12-25, docs/full-audits/ru-001-100.md): a later prince who shares the name of Igor, Oleg, Sviatoslav
+     or Yaroslav, the Slovene of Lake Ilmen, townsmen who are not Japan's chōnin, an elder brother, and everyday words. */
+  const GLOSS_OFF_CARD_RU = {
+    "ru-005": ["State_of_Palestine"], "ru-013": ["Achaemenid_army"], "ru-015": ["Chōnin"], "ru-017": ["Rashid"], "ru-023": ["Slovenia"],
+    "ru-024": ["Starets"], "ru-025": ["Greek_altar"], "ru-027": ["Water"], "ru-029": ["Chōnin", "Water"], "ru-030": ["Water"],
+    "ru-031": ["Academy"], "ru-032": ["Chōnin"], "ru-039": ["Slovenia"], "ru-040": ["Chōnin"], "ru-046": ["Chōnin", "Siege_of_Kiev_(1240)"],
+    "ru-055": ["Water"], "ru-056": ["Starets"], "ru-057": ["Sviatoslav_I", "Council", "Igor_of_Kiev"], "ru-058": ["Water"],
+    "ru-059": ["Greek_altar"], "ru-061": ["Cell_(biology)"], "ru-062": ["Water"], "ru-064": ["Hadrian"], "ru-066": ["Starets", "Council"],
+    "ru-070": ["Starets", "Igor_of_Kiev", "Sviatoslav_I"],
+    "ru-071": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I", "Yaroslav_the_Wise", "Council"], "ru-072": ["American_bison", "Warren_Hastings"],
+    "ru-075": ["Oleg_the_Wise", "Sviatoslav_I"], "ru-076": ["Chōnin"], "ru-077": ["Chōnin", "Council"], "ru-079": ["Yaroslav_the_Wise"],
+    "ru-081": ["Chōnin"], "ru-082": ["Starets"], "ru-083": ["Yaroslav_the_Wise"], "ru-084": ["Chōnin"],
+    "ru-085": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I"], "ru-086": ["Yaroslav_the_Wise", "Igor_of_Kiev"],
+    "ru-089": ["Battle_of_Dyrrhachium"], "ru-093": ["Rashid"], "ru-094": ["Yaroslav_the_Wise"], "ru-096": ["Rashid", "Historiē"],
+    "ru-097": ["Yaroslav_the_Wise", "Chōnin"], "ru-098": ["Rashid"], "ru-100": ["Chōnin"],
+    /* ru-101 to ru-200 (2026-12-31, docs/full-audits/ru-101-200.md): later princes named Oleg or Yaroslav, the last tsar's brother Mikhail
+       for a prince of Tver, the Prophet for Khan Ulugh Muhammad, church councils, monks' cells, and everyday verbs (leaves, thought, firm). */
+    "ru-102": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-103": ["Firm_(economics)"], "ru-105": ["Root"], "ru-106": ["Yaroslav_the_Wise"],
+    "ru-107": ["Yaroslav_the_Wise"], "ru-111": ["Republic_of_Karelia", "Leaf"], "ru-112": ["Firm_(economics)", "Yaroslav_the_Wise", "Chōnin"],
+    "ru-114": ["Grand_Duke_Michael_Alexandrovich_of_Russia", "Joint", "Water"], "ru-115": ["Heart"], "ru-116": ["Root", "Thought"], "ru-119": ["Thought"],
+    "ru-120": ["Water", "Council"], "ru-121": ["Muhammad"], "ru-123": ["Muhammad"], "ru-124": ["Muhammad"], "ru-125": ["Muhammad", "Council"],
+    "ru-127": ["Firm_(economics)", "Oleg_the_Wise", "Sviatoslav_I", "Thought"], "ru-128": ["Starets"], "ru-131": ["Council"], "ru-132": ["Leaf", "Thought", "Council"],
+    "ru-133": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-135": ["Chōnin"], "ru-138": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-140": ["Oleg_the_Wise"],
+    "ru-141": ["Igor_of_Kiev"], "ru-142": ["Chōnin", "Water", "Oleg_the_Wise"], "ru-143": ["Water", "Oleg_the_Wise"], "ru-144": ["Greek_altar"],
+    "ru-145": ["Ancient_Egypt"], "ru-146": ["Thought"], "ru-147": ["Muhammad"], "ru-149": ["Muhammad"], "ru-151": ["Latins", "Anger", "Council"], "ru-152": ["Council"],
+    "ru-153": ["Council"], "ru-154": ["Thought"], "ru-156": ["Thought", "Council"], "ru-157": ["Trinity_(nuclear_test)", "Council"],
+    "ru-158": ["Landed_gentry_in_China", "Council"], "ru-160": ["Tree", "Thought", "Council"], "ru-163": ["Chōnin"], "ru-164": ["Starets"],
+    "ru-165": ["Yaroslav_the_Wise"], "ru-170": ["Roman_emperor"], "ru-173": ["Landed_gentry_in_China"], "ru-174": ["Heart", "Wooden_wall_oracle", "Thought"],
+    "ru-179": ["Council"], "ru-180": ["Council"], "ru-181": ["Cell_(biology)", "Council"], "ru-182": ["Cell_(biology)", "Council"], "ru-184": ["Thought"],
+    "ru-186": ["Yaroslav_the_Wise"], "ru-187": ["Leaf", "Persuasion"], "ru-188": ["Cell_(biology)", "Council"], "ru-189": ["Firm_(economics)"], "ru-190": ["Attention"],
+    "ru-191": ["Starets", "Jerome", "Council"], "ru-192": ["Starets", "Iron", "Council"], "ru-194": ["Roman_emperor"], "ru-195": ["Roman_emperor"],
+    "ru-196": ["Council", "Chōnin", "Water"], "ru-197": ["Council"], "ru-198": ["Council", "Starets"], "ru-199": ["Council", "Starets", "Thought"],
+    "ru-200": ["Joint", "Jerusalem"],
+    /* ru-201 to ru-300 (2026-12-31, docs/full-audits/ru-201-300.md): Poland–Lithuania is not the Commonwealth of Nations, Sigismund
+       Augustus not the Roman emperor, elder brothers, church and state councils, a Maya river, a St Anthony of the north. */
+    "ru-201": ["Thought", "Impressment"], "ru-202": ["Chōnin", "Water"], "ru-203": ["Indirect_rule"], "ru-204": ["Embassy"],
+    "ru-206": ["Greek_altar"], "ru-207": ["Augustus", "Commonwealth_of_Nations"], "ru-208": ["Sōhei", "Augustus"],
+    "ru-209": ["Commonwealth_of_Nations"], "ru-210": ["Commonwealth_of_Nations", "Augustus"], "ru-211": ["Chōnin"],
+    "ru-212": ["Landed_gentry_in_China"], "ru-213": ["Augustus", "Chōnin", "Thought", "Jerome", "Impossible_object"], "ru-214": ["Council"],
+    "ru-215": ["Landed_gentry_in_China", "Thought", "Jerome"], "ru-216": ["Augustus"], "ru-217": ["Wooden_wall_oracle", "Leaf"],
+    "ru-218": ["Landed_gentry_in_China"], "ru-219": ["Starets", "Taste", "Anthony_the_Great", "Blood", "Jerome"], "ru-220": ["Augustus", "Expert"],
+    "ru-222": ["Joint"], "ru-225": ["Leaf", "Byzantium"], "ru-227": ["Starets"], "ru-229": ["Council"], "ru-230": ["Prince_Nagaya", "Thought"],
+    "ru-233": ["Council"], "ru-234": ["Commonwealth_of_Nations"], "ru-235": ["Republic_of_Karelia"],
+    "ru-236": ["Turkey", "Landed_gentry_in_China", "Chōnin", "Heart"], "ru-238": ["Landed_gentry_in_China"], "ru-239": ["Republic_of_Karelia"],
+    "ru-240": ["Wood"], "ru-241": ["Council"], "ru-242": ["Commonwealth_of_Nations"], "ru-243": ["Thought"], "ru-244": ["Chōnin", "Council"],
+    "ru-245": ["Starets", "Chōnin", "Council"], "ru-246": ["Commonwealth_of_Nations"],
+    "ru-247": ["Landed_gentry_in_China", "Chōnin", "Historiē", "Turkey"], "ru-248": ["Chōnin"], "ru-249": ["Commonwealth_of_Nations", "Chōnin"],
+    "ru-251": ["Blood"], "ru-252": ["Commonwealth_of_Nations"], "ru-253": ["Joint"], "ru-254": ["Commonwealth_of_Nations"], "ru-255": ["Council"],
+    "ru-256": ["Chōnin"], "ru-257": ["Chōnin", "Landed_gentry_in_China"], "ru-258": ["Landed_gentry_in_China"], "ru-259": ["Commonwealth_of_Nations"],
+    "ru-260": ["Council", "Jerusalem"], "ru-261": ["Council", "Greek_altar"], "ru-262": ["Firm_(economics)", "Council", "Leaf"],
+    "ru-264": ["Chōnin", "Council"], "ru-265": ["Council"], "ru-266": ["Commonwealth_of_Nations", "Anger"], "ru-267": ["Council", "Chōnin", "Turkey"],
+    "ru-268": ["Commonwealth_of_Nations", "Chōnin"], "ru-269": ["Commonwealth_of_Nations"], "ru-271": ["Council"], "ru-272": ["Turkey", "Root"],
+    "ru-273": ["Maya_civilisation", "Root"], "ru-275": ["Starets", "Thought", "Council"], "ru-276": ["Turkey", "Council", "Sangmin"],
+    "ru-277": ["Firm_(economics)"], "ru-278": ["Anger", "Joint"], "ru-279": ["Water"], "ru-280": ["Joint", "Personal_rule", "Starets"],
+    "ru-282": ["Turkey"], "ru-283": ["Embassy", "Expert", "Augustus"], "ru-285": ["Chōnin", "Anger"], "ru-286": ["Augustus", "Republic_of_Karelia"],
+    "ru-287": ["Augustus"], "ru-289": ["Council"], "ru-290": ["Water"], "ru-291": ["Water"], "ru-292": ["Augustus"],
+    "ru-294": ["Vizier_(Ancient_Egypt)", "Water"], "ru-295": ["Republic_of_Karelia"], "ru-296": ["Republic_of_Karelia"],
+    "ru-297": ["Sangmin", "Lieutenant_general_(United_States)", "Procurator_(ancient_Rome)"], "ru-298": ["Alexander_Pushkin", "Leo_Tolstoy"],
+    "ru-299": ["Council", "Procurator_(ancient_Rome)", "State_Council_of_Joseon"], "ru-300": ["Council"],
+    /* ru-301 to ru-400 (2027-01-01, docs/full-audits/ru-301-400.md) */
+    "ru-301": ["Council"], "ru-302": ["Chōnin", "Thought"], "ru-304": ["Common_name", "Disgust", "Sabyeong", "Sangmin"], "ru-306": ["Plant"],
+    "ru-307": ["Chōnin", "Thought"], "ru-310": ["Academy"], "ru-311": ["Thought"], "ru-312": ["Historiē"],
+    "ru-313": ["Mahmud_of_Ghazni", "Treaty_of_Saint_Petersburg_(1875)"], "ru-315": ["Firm_(economics)", "Thought"],
+    "ru-317": ["Academy", "Collegium_(ancient_Rome)"], "ru-320": ["Academy"], "ru-322": ["Fyodor_Ushakov"],
+    "ru-323": ["Augustus", "Free_City_of_Danzig"], "ru-325": ["Cell_(biology)"], "ru-328": ["Root"],
+    "ru-329": ["Academy", "Alexander_Nevsky", "Christianity"], "ru-330": ["Academy", "Sangmin"], "ru-332": ["Selo"], "ru-336": ["Frankfurt"],
+    "ru-337": ["Halle_(Saale)", "Historiē", "Leaf"], "ru-341": ["Roman_censor"], "ru-342": ["Thought"], "ru-344": ["Chōnin", "Leaf"],
+    "ru-346": ["Cell_(biology)"], "ru-347": ["Joint"], "ru-349": ["Dnieper"], "ru-350": ["Confederation"], "ru-351": ["Selo"],
+    "ru-352": ["Firm_(economics)"], "ru-357": ["Vizier_(Ancient_Egypt)"], "ru-359": ["Corcyra", "Ionians", "Joint", "Sangmin"],
+    "ru-360": ["Commonwealth_of_Nations", "Free_City_of_Danzig"], "ru-361": ["Commonwealth_of_Nations", "Joint", "Council"],
+    "ru-362": ["Chōnin", "Commonwealth_of_Nations", "Siege_of_Warsaw_(1939)", "Tide"], "ru-363": ["Commonwealth_of_Nations", "Roman_legion"],
+    "ru-366": ["Council"], "ru-367": ["Chōnin"], "ru-369": ["Chōnin", "Council"], "ru-371": ["Heraclius", "Firm_(economics)"],
+    "ru-372": ["Thought", "Water"], "ru-374": ["Roman_censor", "Spasskaya_Tower"], "ru-376": ["Firm_(economics)", "Muses", "Thought"],
+    "ru-377": ["Thought", "Roman_censor"], "ru-380": ["Starets", "Thought"], "ru-381": ["Roman_censor", "State_Council_of_Joseon"],
+    "ru-383": ["Digest_(Roman_law)", "State_Council_of_Joseon", "State_Duma_(Russian_Empire)"],
+    "ru-384": ["Procurator_(ancient_Rome)", "War_of_1812"], "ru-385": ["Operation_Bagration"], "ru-387": ["Operation_Bagration"],
+    "ru-388": ["Operation_Bagration"], "ru-389": ["Ionians", "Tyranny"], "ru-391": ["Operation_Bagration"], "ru-392": ["Council"],
+    "ru-393": ["Operation_Bagration", "Vizier_(Ancient_Egypt)"], "ru-394": ["Council"], "ru-399": ["Operation_Bagration", "Thought"],
+    "ru-400": ["Operation_Bagration"],
+  };
+  /* …and Japan's jp-001 to jp-400 (2026-12-31, docs/full-audits/jp-001-100.md to jp-301-400.md): surnames and cities that share a name with a province, a prince or a
+     site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
+  const GLOSS_OFF_CARD_JP = {
+    "jp-003": ["Irish_elk"], "jp-006": ["Taste"], "jp-008": ["Wood"], "jp-011": ["Wood"], "jp-014": ["Thought"], "jp-016": ["Thought"],
+    "jp-017": ["Thought"], "jp-022": ["Thought", "Firm_(economics)"], "jp-024": ["Somatosensory_system"], "jp-029": ["Musashino,_Tokyo", "Sound"],
+    "jp-031": ["Historiē"], "jp-032": ["Ear", "Joint"], "jp-033": ["Yamaguchi_(city)"], "jp-034": ["Takatsuki"], "jp-035": ["Iwakura_Tomomi"],
+    "jp-036": ["Mold", "Iwakura_Tomomi"], "jp-038": ["Thought"], "jp-040": ["Tell_(archaeology)"], "jp-041": ["Historiē"],
+    "jp-042": ["Historiē", "Tell_(archaeology)"], "jp-043": ["Tell_(archaeology)"], "jp-050": ["Thought"],
+    "jp-051": ["Thought", "Tell_(archaeology)"], "jp-052": ["Spoke", "Thought"], "jp-053": ["Thought"], "jp-056": ["Tell_(archaeology)"],
+    "jp-057": ["Thought", "Burakumin", "Historiē"], "jp-058": ["Tell_(archaeology)"], "jp-059": ["Thought"], "jp-062": ["Tell_(archaeology)"],
+    "jp-064": ["Ishikawa_Prefecture"], "jp-065": ["Blood", "Tell_(archaeology)", "Spoke"], "jp-068": ["Human_eye"],
+    "jp-069": ["Talent_(measurement)"], "jp-071": ["Historiē"], "jp-073": ["Ise_Grand_Shrine", "Tell_(archaeology)"], "jp-076": ["Pain"],
+    "jp-077": ["Koku"], "jp-082": ["Ōtsu"], "jp-086": ["Leaf"], "jp-088": ["Greek_altar"], "jp-090": ["Thought"], "jp-092": ["Root"],
+    "jp-094": ["Thought"], "jp-097": ["Heart", "Greek_altar"], "jp-098": ["Heart", "Tree", "Tell_(archaeology)"], "jp-099": ["Historiē"],
+    "jp-100": ["Historiē"],
+    "jp-101": ["Sound"], "jp-102": ["Starets", "Historiē", "Tell_(archaeology)"], "jp-104": ["Heart", "Sangmin"], "jp-105": ["Spoke"],
+    "jp-114": ["Saga_(city)"], "jp-115": ["United_States_House_of_Representatives", "Great_power"], "jp-117": ["Starets", "Gautama_Buddha"],
+    "jp-121": ["Council"], "jp-123": ["Shinden_kaihatsu", "Middle_Ages"], "jp-124": ["Council"], "jp-128": ["Wood", "Water", "Expert"],
+    "jp-129": ["Thought", "Compass"], "jp-130": ["Embassy"], "jp-131": ["Embassy"], "jp-132": ["Tell_(archaeology)", "Embassy"],
+    "jp-133": ["Embassy", "Saga_(city)"], "jp-134": ["Gautama_Buddha"], "jp-135": ["Embassy", "Gautama_Buddha"], "jp-136": ["Gautama_Buddha"],
+    "jp-137": ["Thought"], "jp-138": ["Spoke"], "jp-139": ["Gautama_Buddha", "Firm_(economics)", "Root", "Thought"], "jp-142": ["Sound", "Spoke"],
+    "jp-143": ["Sound", "Thought", "Spoke"], "jp-144": ["Tell_(archaeology)"], "jp-145": ["Thought"], "jp-146": ["Tell_(archaeology)", "Great_power"],
+    "jp-147": ["Leaf", "Heart"], "jp-148": ["Ise_Grand_Shrine", "Sound", "Thought"], "jp-149": ["Memory", "Thought"],
+    "jp-150": ["Tell_(archaeology)"], "jp-152": ["Tell_(archaeology)", "Thought"], "jp-153": ["Gautama_Buddha"], "jp-154": ["Root", "Sound"],
+    "jp-155": ["Thought", "Tell_(archaeology)"], "jp-156": ["Tell_(archaeology)"], "jp-157": ["Taste"], "jp-158": ["Thought", "Heart"],
+    "jp-159": ["Taste", "Ise_Grand_Shrine"], "jp-161": ["Thought", "Tell_(archaeology)"], "jp-162": ["Shinden_kaihatsu"],
+    "jp-163": ["Gautama_Buddha", "Thought"], "jp-165": ["Tell_(archaeology)"], "jp-168": ["Leaf"], "jp-171": ["Tell_(archaeology)", "Suzuka,_Mie"],
+    "jp-172": ["Saga_(city)", "Tell_(archaeology)"], "jp-173": ["Spoke"], "jp-174": ["Thought", "Heart"], "jp-175": ["Saga_(city)"],
+    "jp-177": ["Japanese_tea_ceremony", "Council"], "jp-179": ["Firm_(economics)"], "jp-180": ["Saga_(city)"],
+    "jp-181": ["Ise_Grand_Shrine", "Chiba_(city)"], "jp-183": ["Ajatashatru"], "jp-187": ["Numa_Pompilius", "Kanazawa", "Akita_(city)"],
+    "jp-188": ["Tree"], "jp-189": ["Thought", "Gautama_Buddha"], "jp-190": ["Gautama_Buddha", "Leaf", "Greek_altar", "Thought"],
+    "jp-191": ["Starets", "Emperor_Shirakawa"], "jp-198": ["Somatosensory_system"], "jp-199": ["Sound"], "jp-200": ["Starets", "Tell_(archaeology)"],
+    "jp-201": ["Mongol_conquests", "Balance_of_power_(international_relations)"], "jp-203": ["Tell_(archaeology)"], "jp-208": ["Starets", "Kugyō"],
+    "jp-209": ["Mongol_conquests"], "jp-210": ["Council", "Joint"], "jp-211": ["Tell_(archaeology)", "Council", "Anger", "Love"],
+    "jp-212": ["Council", "Japanese_tea_ceremony"], "jp-214": ["Council", "Language"], "jp-216": ["Mongol_conquests", "Spoke"],
+    "jp-218": ["Firm_(economics)", "Sense"], "jp-219": ["Gautama_Buddha", "Sangmin", "Thought"], "jp-220": ["Gautama_Buddha"],
+    "jp-221": ["Gautama_Buddha"], "jp-222": ["Gautama_Buddha"], "jp-223": ["Japanese_tea_ceremony", "Gautama_Buddha"], "jp-224": ["Gautama_Buddha"],
+    "jp-227": ["Pilgrims_(Plymouth_Colony)"], "jp-229": ["Blood"], "jp-230": ["Gautama_Buddha"], "jp-231": ["Gautama_Buddha", "Thought", "Ring_shout"],
+    "jp-233": ["Tell_(archaeology)", "Love", "Leaf", "Attachment_in_children"], "jp-234": ["Council", "Nagasaki"],
+    "jp-237": ["Mongol_conquests", "Council", "Embassy"], "jp-238": ["Seogyeong", "Water"], "jp-239": ["Embassy", "Sound"], "jp-241": ["Thought"],
+    "jp-243": ["Gautama_Buddha", "Memory"], "jp-244": ["Kamikaze"], "jp-245": ["Mongol_conquests", "Tell_(archaeology)", "Spoke"],
+    "jp-248": ["Thought"], "jp-250": ["Natsume_Sōseki"], "jp-252": ["Memory"], "jp-254": ["Root"],
+    "jp-259": ["Sense", "Silver", "Taste", "Warring_States_period"], "jp-260": ["Flower"], "jp-261": ["Starets"], "jp-262": ["Leaf"],
+    "jp-263": ["Yuan_dynasty"], "jp-265": ["Starets", "Flower"], "jp-266": ["Leaf", "Greek_altar"], "jp-267": ["Council"],
+    "jp-271": ["Gautama_Buddha"], "jp-272": ["Gautama_Buddha"], "jp-273": ["Council"], "jp-278": ["Warring_States_period"],
+    "jp-280": ["Warring_States_period"], "jp-284": ["Matsuyama"], "jp-285": ["Heart"], "jp-286": ["Gautama_Buddha", "Expert"],
+    "jp-287": ["Sense", "Taste", "Expert"], "jp-289": ["Tell_(archaeology)", "Joint", "Root"], "jp-290": ["Japanese_tea_ceremony", "Flower"],
+    "jp-291": ["Thought", "Language"], "jp-293": ["Tell_(archaeology)"], "jp-294": ["Thought", "Sound", "Taste", "Heart", "Sabi_(Korea)", "Pain"],
+    "jp-295": ["Root"], "jp-296": ["Natsume_Sōseki", "Human_eye"], "jp-298": ["Heart"], "jp-299": ["Thought"], "jp-300": ["Leaf"],
+    "jp-301": ["Sound", "Love"], "jp-302": ["Sangmin", "Thought"], "jp-303": ["Gautama_Buddha", "Thought"],
+    "jp-304": ["Gautama_Buddha", "Root", "Leaf"], "jp-305": ["Heart", "Pilgrims_(Plymouth_Colony)"],
+    "jp-306": ["Firm_(economics)", "Pilgrims_(Plymouth_Colony)", "Thought"], "jp-307": ["Sangmin"], "jp-308": ["Sound", "Akashi,_Hyōgo"],
+    "jp-313": ["Sense"], "jp-320": ["Suzuki_Harunobu", "Noda,_Chiba"], "jp-321": ["Starets"], "jp-323": ["Tell_(archaeology)", "Thought"],
+    "jp-324": ["Tell_(archaeology)"], "jp-328": ["Historiē", "Starets"], "jp-329": ["Heart", "Historiē"], "jp-332": ["Equites"],
+    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
+    "jp-349": ["Equites", "Thought"], "jp-350": ["Sound", "Thought"], "jp-351": ["Gautama_Buddha", "Classical_Japanese"],
+    "jp-354": ["Suzuki_Harunobu", "Classical_Japanese"], "jp-355": ["Tell_(archaeology)", "Classical_Japanese"],
+    "jp-356": ["Suzuki_Harunobu", "Metacom"], "jp-358": ["Starets"], "jp-360": ["Thought"], "jp-361": ["Spoke"], "jp-363": ["Indirect_rule"],
+    "jp-364": ["Truth"], "jp-365": ["Kusunoki_Masashige"], "jp-366": ["Classical_Japanese"], "jp-368": ["Classical_Japanese"],
+    "jp-369": ["Gautama_Buddha"], "jp-370": ["Heart"], "jp-371": ["Leaf"], "jp-373": ["Iwakura_Tomomi"], "jp-377": ["Tell_(archaeology)"],
+    "jp-386": ["Historiē"], "jp-387": ["Fujiwara_no_Nobutaka", "Historiē", "Spoke"], "jp-388": ["Classical_Japanese"], "jp-391": ["Gautama_Buddha"],
+    "jp-394": ["Memory"], "jp-395": ["Thought", "Leaf", "Tree"], "jp-397": ["Memory"], "jp-399": ["Greek_altar"], "jp-400": ["Thought"]
+  };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
-     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet). */
+     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,
+     the sage Nara → the Japanese city, the Manus of the Puranas → the hand); in-201 to in-300 (2026-12-31, docs/full-audits/in-201-300.md); in-301 to in-400 (2026-12-31,
+     docs/full-audits/in-301-400.md: the Turkish slaves of Central Asia → modern Turkey, the tanka coin → the Japanese poem, Rama Raya → the god). */
   const GLOSS_OFF_CARD_IN = {
     "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
     "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
@@ -2782,6 +2916,65 @@
     "in-070": ["Council"], "in-073": ["Greek_altar"], "in-075": ["Taste"], "in-076": ["Taste"], "in-083": ["Princely_state"],
     "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
     "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
+    "in-101": ["Leaf"], "in-102": ["Historiē", "Yangban"], "in-103": ["Council", "Heart"], "in-105": ["Do_no_harm"], "in-106": ["Root"],
+    "in-107": ["Somatosensory_system"], "in-108": ["Root", "Ājīvika"], "in-109": ["Earth"], "in-111": ["Battle_of_the_Hydaspes"],
+    "in-113": ["Battle_of_the_Hydaspes"], "in-115": ["Heart"], "in-116": ["Wooden_wall_oracle"], "in-119": ["Somatosensory_system"],
+    "in-121": ["Leaf"], "in-122": ["Wooden_wall_oracle"], "in-124": ["Firm_(economics)"], "in-132": ["Thought"], "in-133": ["Thought"],
+    "in-138": ["Council"], "in-145": ["Thought", "Ājīvika"], "in-149": ["Ājīvika"], "in-151": ["Beat_Generation"], "in-153": ["Maya_civilisation"], "in-154": ["Four_gateways"],
+    "in-155": ["Demetrius_I_Poliorcetes", "Thought"], "in-157": ["Love", "Thought"], "in-162": ["Thought", "Council", "God"],
+    "in-163": ["Council", "Parshvanatha"], "in-166": ["Leaf"], "in-168": ["Yajna"], "in-170": ["Firm_(economics)"], "in-171": ["Joint"],
+    "in-174": ["Eudoxus_of_Cnidus"], "in-175": ["Common_name", "Council", "Joint"], "in-177": ["Thought"], "in-181": ["Chōnin"],
+    "in-182": ["Council"], "in-184": ["Thought", "Chanakya"], "in-186": ["Nara_(city)"], "in-187": ["Cell_(biology)"], "in-189": ["Nymph"],
+    "in-192": ["Thought"], "in-193": ["I_Ching"], "in-194": ["Manus_(anatomy)"], "in-196": ["Mountain_fortress"], "in-197": ["Thought", "Leaf"],
+    "in-199": ["Leaf"],
+    "in-201": ["Merchant_guild_(Russian_Empire)", "Heart", "Turkey"], "in-202": ["Krishna", "Indra"], "in-203": ["Firm_(economics)"],
+    "in-204": ["Thought"], "in-205": ["Cell_(biology)", "Thought"], "in-206": ["Cell_(biology)", "Turkey"], "in-207": ["Krishna", "Indra", "Ganges"],
+    "in-208": ["Tree"], "in-209": ["Muhammad"], "in-210": ["Muhammad"], "in-213": ["Mountain_fortress"], "in-217": ["Harsha", "Thought"],
+    "in-218": ["Turkey"], "in-219": ["Ganges", "Firm_(economics)", "Tree"], "in-224": ["Srivijaya"], "in-225": ["Turkey"],
+    "in-226": ["Princely_state"], "in-228": ["Historiē", "Muhammad"], "in-229": ["Muhammad"], "in-230": ["Obshchina"], "in-231": ["Root"],
+    "in-233": ["Vedic_Sanskrit"], "in-234": ["Maurya_Empire", "Khusrau_Mirza"], "in-235": ["Firm_(economics)"], "in-236": ["Thought"],
+    "in-237": ["Srivijaya", "Indra", "Krishna"], "in-238": ["Krishna", "Ganges"], "in-240": ["Indra", "Sabha"], "in-241": ["Maurya_Empire"],
+    "in-242": ["Krishna"], "in-243": ["Rama", "Chalukya_dynasty"], "in-244": ["Chalukya_dynasty", "Ganesha", "Balban"], "in-245": ["Ganesha"],
+    "in-246": ["Heart", "Ganesha"], "in-248": ["Soma_(drink)"], "in-251": ["Thought"], "in-252": ["Vedic_Sanskrit"], "in-253": ["Ganesha"],
+    "in-254": ["Ganges"], "in-255": ["Rama"], "in-264": ["Raga"], "in-268": ["Heart"], "in-270": ["Ant"], "in-276": ["Mahinda_(Buddhist_monk)"],
+    "in-284": ["Vedic_Sanskrit"], "in-285": ["Sawonjeon"], "in-286": ["East_Asia"], "in-287": ["Chōnin"],
+    "in-288": ["Merchant_guild_(Russian_Empire)"], "in-289": ["Mahinda_(Buddhist_monk)"], "in-290": ["East_Asia"], "in-292": ["Love"],
+    "in-296": ["Yamuna"], "in-297": ["Tirtha_(Hinduism)"], "in-298": ["Princely_state", "Love", "Firm_(economics)"], "in-299": ["Heart"],
+    "in-300": ["Joint"],
+    "in-301": ["Turkey"], "in-302": ["Turkey", "Muhammad"], "in-303": ["Common_name", "Turkey"], "in-304": ["Muhammad"],
+    "in-306": ["Turkey", "Waka_(poetry)"], "in-307": ["Turkey", "Historiē"], "in-308": ["Turkey", "Meshwesh"], "in-309": ["Turkey", "Muhammad"],
+    "in-310": ["Muhammad", "Khusrau_Mirza"], "in-311": ["Khusrau_Mirza"], "in-312": ["Indirect_rule"], "in-313": ["Sarai_(city)", "Waka_(poetry)"],
+    "in-314": ["Somatosensory_system"], "in-315": ["Devi"], "in-316": ["Khusrau_Mirza", "Muhammad", "Historiē"],
+    "in-317": ["Khusrau_Mirza", "Indirect_rule", "Rama"], "in-318": ["Khusrau_Mirza"], "in-319": ["Muhammad"], "in-320": ["Thought", "Desert"],
+    "in-321": ["Waka_(poetry)"], "in-322": ["Muhammad"], "in-324": ["Muhammad"], "in-325": ["Thought"],
+    "in-328": ["Turkey", "Muhammad", "Khusrau_Mirza", "Leaf", "Language"], "in-329": ["Khusrau_Mirza", "Language"],
+    "in-330": ["Yangban", "Muhammad_al-Bukhari"], "in-331": ["Muryeong_of_Baekje"], "in-332": ["Plebeian", "Khusrau_Mirza", "Council"],
+    "in-333": ["Muhammad"], "in-334": ["Muhammad", "Historiē", "Shahjahanabad", "Chōnin"], "in-337": ["Beat_Generation"],
+    "in-338": ["Historiē", "Muhammad"], "in-339": ["Princely_state", "Ganesha", "Muhammad"], "in-340": ["Bahadur_Shah_Zafar"],
+    "in-341": ["Krishna", "Historiē", "Rama"], "in-344": ["Thought"], "in-346": ["Heart"], "in-349": ["Root"], "in-350": ["China"],
+    "in-351": ["Turkey"], "in-352": ["Krishna", "Thought"], "in-353": ["Thought", "Language"], "in-355": ["Turkey", "Rama"],
+    "in-358": ["Krishna", "Heart"], "in-359": ["Nizam_of_Hyderabad", "Rama", "Krishna", "Firm_(economics)"], "in-360": ["Rama"], "in-361": ["Rama"],
+    "in-364": ["Language"], "in-365": ["Princely_state", "Raja", "Siege_of_Seringapatam_(1799)"], "in-366": ["Tree", "Heart", "Krishna", "Muhammad"],
+    "in-367": ["Muhammad"], "in-368": ["Language"], "in-370": ["Root", "Taste", "Nizam_of_Hyderabad"], "in-371": ["Nizam_of_Hyderabad"],
+    "in-372": ["Muhammad"], "in-373": ["Muhammad"], "in-375": ["Sheep", "Muhammad"], "in-376": ["Thought"], "in-377": ["Nizam_of_Hyderabad"],
+    "in-379": ["Taste", "Muhammad"], "in-380": ["Taste", "Ra", "Language"], "in-382": ["Bahadur_Shah_Zafar"], "in-383": ["Mandan"],
+    "in-385": ["Firm_(economics)", "Durga"], "in-387": ["Krishna"], "in-391": ["Chōnin"], "in-392": ["Firm_(economics)"], "in-395": ["Chōnin"],
+    "in-396": ["Albuquerque"], "in-398": ["German_World_War_II_fortresses"], "in-399": ["Ancient_Egypt", "Historiē"],
+    "in-401": ["Chōnin"], "in-402": ["Uzbekistan"], "in-405": ["Language"], "in-406": ["Obshchina"], "in-408": ["Historiē"], "in-409": ["Heart"],
+    "in-410": ["Sarai_(city)"], "in-411": ["Waka_(poetry)"], "in-412": ["Leaf"], "in-413": ["Cell_(biology)", "Muhammad"], "in-414": ["Chōnin"],
+    "in-415": ["Heart"], "in-416": ["Leaf", "Turkey"], "in-418": ["Chōnin"], "in-420": ["Firm_(economics)", "Sayyid_dynasty", "Rama", "Historiē"],
+    "in-421": ["Sleep", "Amber"], "in-425": ["Uzbekistan", "Language"], "in-426": ["Intelligence", "Obshchina"], "in-427": ["Obshchina"],
+    "in-429": ["Cell_(biology)"], "in-432": ["Thought"], "in-435": ["Muhammad", "Obshchina", "Historiē", "Thought", "Taste"], "in-436": ["Language"],
+    "in-437": ["Historiē", "Prithviraj_Chauhan"], "in-438": ["Muhammad", "Rama"], "in-439": ["Francis_Xavier"], "in-440": ["Thought"],
+    "in-441": ["Prenomen_(Ancient_Egypt)", "Expert"], "in-443": ["Historiē", "Great_power"], "in-444": ["Persuasion", "Murshid_Quli_Khan"],
+    "in-445": ["Turkey"], "in-449": ["Thought"], "in-453": ["Taste"], "in-454": ["Muhammad", "Dara_(Gaya)"],
+    "in-456": ["Obshchina", "Thought", "Dara_(Gaya)"], "in-457": ["Dara_(Gaya)"], "in-459": ["Dara_(Gaya)"], "in-462": ["Great_power"],
+    "in-463": ["Thought", "Tree", "Vedic_Sanskrit"], "in-464": ["Convoy"], "in-466": ["Ageing"], "in-469": ["Bahadur_Shah_Zafar"],
+    "in-473": ["Japanese_silk"], "in-474": ["Bahadur_Shah_Zafar"], "in-475": ["Firm_(economics)"], "in-476": ["Muhammad", "Bahadur_Shah_Zafar"],
+    "in-477": ["Thought", "Bahadur_Shah_Zafar"], "in-478": ["Muhammad", "Sayyid_dynasty", "Bahadur_Shah_Zafar"], "in-479": ["Muhammad"],
+    "in-480": ["Muhammad"], "in-481": ["Beat_Generation"], "in-482": ["Leaf"], "in-485": ["Love"], "in-489": ["Obshchina"], "in-491": ["Jang_(food)"],
+    "in-492": ["Muhammad", "Root"], "in-497": ["Bahadur_Shah_Zafar"], "in-498": ["Chōnin", "Historiē"], "in-499": ["Anger", "Rumi"],
+    "in-500": ["Timur"]
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
@@ -3202,7 +3395,7 @@
   });
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || GLOSS_OFF_CARD_RU[id] || GLOSS_OFF_CARD_JP[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
@@ -37475,7 +37668,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <div class="gt-body">
           ${o.eyebrow ? `<span class="gt-eyebrow">${o.eyebrow}</span>` : ""}
           <span class="gt-title">${o.title}</span>
-          ${o.done ? `<span class="gt-result" aria-hidden="true">${o.won ? "Perfect" : "Played"}</span>` : ""}
           ${o.sub ? `<span class="gt-sub">${o.sub}</span>` : ""}
         </div>
         </span>
@@ -40853,7 +41045,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
-    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
+    if (ids.some(id => derivativeRows(CARD_BY_ID[id]).length)) {
       extras.push(offlineUrl("derivative-clues.js"));
     }
     const st = { done: 0, total: 0, bytes: 0 };
@@ -47758,7 +47950,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // answer. Wait on a cold first draw so the prompt never changes mid-recall.
       const parent = derivativeSource(id);
       if (parent !== id) {
-        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
+        const needsClues = true;   // every derivative question is worded by derivative-clues.js
         if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
           root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
           // Do not show a guessed sentence if the authored clues failed to load.
@@ -51667,7 +51859,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            draws and names its river, and one whose term does not, does not — visibly, on the card. */
         const al = (window.GLOSSARY_ALIASES || {})[t.replace(/\s+/g, "_")] || (window.GLOSSARY_ALIASES || {})[t];
         if (Array.isArray(al)) al.forEach((a) => { const v = String(a || "").trim(); if (v) termName.set(v.toLowerCase(), t); });
-        locRiverNames(c).forEach((v) => termName.set(v, t));
+        // a BATTLE fought along a river (in-049, ww2-342) is not the river's name: the line carries the locator's own name
+        const rivT = (c.tags || []).includes("battle") && c.locator && c.locator.name ? c.locator.name : t;
+        locRiverNames(c).forEach((v) => termName.set(v, rivT));
       }
       const l = cardLocator(c);
       /* A REGION AND A RANGE ARE LEFT OFF EVERY OTHER CARD'S MAP (Aug 2026, on request: "Regions and
@@ -55799,7 +55993,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* A FOREIGN WORD KEPT IN ITALIC (2026-12-04, on request, ko-018: "haenyeo (should be italicised)"): a term whose heading is a word
      of another language, italic in the prose, gets the same italic heading as a work. Declared, as GLOSS_WORK_KEYS is. */
   const GLOSS_FOREIGN_KEYS = new Set(["Haenyeo"]);
-  const GLOSS_WORK_KEYS = new Set(["A_Defence_of_Common_Sense", "On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem", "Aegyptiaca", "Aeneid", "Aetia_(Callimachus)", "Against_Apion", "Ajax_(play)", "An_Essay_Concerning_Human_Understanding", "Anabasis", "Analects", "Andromache_(play)", "Antigone", "Apology_(Plato)", "Argonautica", "Arthashastra", "Atharvaveda", "Bacchae", "Bamboo_Annals", "Baopuzi", "Bencao_Gangmu", "Birds_(play)", "Book_of_Documents", "Book_of_Han", "Book_of_Rites", "Book_of_the_Dead", "Caesars_Commentaries", "Chuci", "Classic_of_Mountains_and_Seas", "Classic_of_Poetry", "Clouds_(play)", "Commentariolum_Petitionis", "Common_Sense_(pamphlet)", "Complaints_of_Khakheperraseneb", "Constitution_of_the_Athenians", "Cypria", "De_Ceremoniis", "De_Officiis", "De_agri_cultura", "De_rerum_natura", "Diamond_Sutra", "Diary_of_a_Madman_(Lu_Xun)", "Discourses_on_Salt_and_Iron", "Dispute_Between_a_Man_and_His_Ba", "Doctrine_of_the_Mean", "Dongjing_Meng_Hua_Lu", "Dream_Pool_Essays", "Dream_of_the_Red_Chamber", "Encyclopédie", "Enuma_Elish", "Epic_Cycle", "Epic_of_Gilgamesh", "Epistulae_Morales_ad_Lucilium", "Epistulae_ad_Atticum", "Essays_in_Positive_Economics", "Euclid's_Elements", "Fan_Shengzhi_shu", "Frogs_(play)", "Garakguk-gi", "Georgics", "Gongyang_Zhuan", "Great_Cloud_Sutra", "Great_Hymn_to_the_Aten", "Great_Learning", "Guilty_Men", "Guliang_Zhuan", "Hellenica", "Hippocratic_Corpus", "Hippolytus", "Historia_Augusta", "Histories_(Herodotus)", "History_of_Animals", "Homeric_Hymn_to_Demeter", "Hou_Han_shu", "How_the_Other_Half_Lives", "Huainanzi", "Huangdi_Neijing", "I_quattro_libri_dell'architettura", "Iliad", "Illustrated_Chronicle_of_Ivan_the_Terrible", "Incidents_in_the_Life_of_a_Slave_Girl", "Institutio_Oratoria", "Instruction_of_Vladimir_Monomakh", "Instructions_of_Amenemhat", "Jewang_ungi", "Jin_Ping_Mei", "Journey_to_the_West", "Kagerō_Nikki", "Kangxi_Dictionary", "Kaogongji", "Kojiki", "Kokin_Wakashū", "Konjaku_Monogatarishū", "Lantingji_Xu", "Letter_of_Aristeas", "Letters_on_the_Equality_of_the_Sexes", "Li_Sao", "Liber_Spectaculorum", "Lienü_zhuan", "Liezi", "Life_of_Constantine", "Loyalist_Teaching", "Lysistrata", "Lüshi_Chunqiu", "Man'yōshū", "Medea_(play)", "Meditations", "Mein_Kampf", "Melian_Dialogue", "Memorabilia", "Mencius_(book)", "Mengliang_lu", "Metamorphoses", "Micrographia", "Milinda_Panha", "Mustard_Seed_Garden_Manual_of_Painting", "Narrative_of_the_Life_of_Frederick_Douglass", "Nicomachean_Ethics", "Nihon_Shoki", "Nineteen_Old_Poems", "Nostoi", "Notes_on_Muscovite_Affairs", "Odyssey", "Oedipus_Tyrannus", "Oedipus_at_Colonus", "Ogura_Hyakunin_Isshu", "On_the_Origin_of_Species", "Oresteia", "Persians_(play)", "Pharsalia", "Philippicae", "Philippics", "Philoctetes", "Pinakes", "Platform_Sutra", "Politics_(Aristotle)", "Primary_Chronicle", "Prometheus_Bound", "Prophecy_of_Neferti", "Qieyun", "Qimin_Yaoshu", "Quanxue_pian", "Quotations_from_Chairman_Mao_Tse-tung", "Recipes_from_the_Garden_of_Contentment", "Republic_(Plato)", "Res_Gestae_Divi_Augusti", "Rhetorica_ad_Herennium", "Rigveda", "Romance_of_the_Three_Kingdoms", "Romance_of_the_Western_Chamber", "Sakuteiki", "Samguk_sagi", "Samguk_yusa", "Sanguozhi", "Satyricon", "Sermon_on_Law_and_Grace", "Sevastopol_Sketches", "Seven_Against_Thebes", "Shiji", "Shitong", "Shuowen_Jiezi", "Siku_Quanshu", "Silent_Spring", "Songs_of_the_Five_Sons", "Soushen_ji", "Spring_and_Autumn_Annals", "Story_of_Sinuhe", "Story_of_Wenamun", "Strange_Defeat", "Strange_Tales_from_a_Chinese_Studio", "Strategemata", "Suda", "Taijitu_shuo", "Tale_of_Two_Brothers", "Tale_of_the_Shipwrecked_Sailor", "Teaching_for_King_Merykara", "Ten_Wings", "The_1619_Project", "The_American_Crisis", "The_Anarchical_Society", "The_Art_of_War", "The_City_of_God", "The_Classic_of_Tea", "The_Communist_Manifesto", "The_Eloquent_Peasant", "The_Federalist_Papers", "The_Golden_Ass", "The_Impending_Crisis_of_the_South", "The_Nine_Chapters_on_the_Mathematical_Art", "The_Peach_Blossom_Spring", "The_Peony_Pavilion", "The_Pillow_Book", "The_Principles_of_Psychology", "The_Quarrel_of_Apophis_and_Seqenenre", "The_Satire_of_the_Trades", "The_State_and_Revolution", "The_Tale_of_Genji", "The_Tale_of_Igor's_Campaign", "The_Tale_of_the_Heike", "The_Travels_of_Marco_Polo", "The_Twelve_Caesars", "The_World_at_War", "Theogony", "Three_Character_Classic", "Three_Hundred_Tang_Poems", "Tianzhu_shiyi", "Tosa_Nikki", "Tribute_of_Yu", "Tristia", "Trojan_Women", "Uncle_Tom's_Cabin", "Verbal_Behavior", "Water_Margin", "Wen_Xuan", "Wenxin_Diaolong", "What_Is_to_Be_Done?", "Women_of_Aetna", "Works_and_Days", "Wujing_Zongyao", "Yajurveda", "Yiwenzhi", "Yongle_Encyclopedia", "Yuanye", "Zhanguo_Ce", "Zhongyuan_Yinyun", "Zhoubi_Suanjing", "Zizhi_Tongjian", "Zuo_Zhuan", "Ōjōyōshū"]);
+  const GLOSS_WORK_KEYS = new Set(["A_Defence_of_Common_Sense", "On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem", "Aegyptiaca", "Aeneid", "Aetia_(Callimachus)", "Against_Apion", "Ajax_(play)", "An_Essay_Concerning_Human_Understanding", "Anabasis", "Analects", "Andromache_(play)", "Antigone", "Apology_(Plato)", "Argonautica", "Arthashastra", "Atharvaveda", "Bacchae", "Bamboo_Annals", "Baopuzi", "Bencao_Gangmu", "Birds_(play)", "Book_of_Documents", "Book_of_Han", "Book_of_Rites", "Book_of_the_Later_Han", "Book_of_the_Dead", "Caesars_Commentaries", "Chuci", "Classic_of_Mountains_and_Seas", "Classic_of_Poetry", "Clouds_(play)", "Commentariolum_Petitionis", "Common_Sense_(pamphlet)", "Complaints_of_Khakheperraseneb", "Constitution_of_the_Athenians", "Cypria", "De_Ceremoniis", "De_Officiis", "De_agri_cultura", "De_rerum_natura", "Diamond_Sutra", "Diary_of_a_Madman_(Lu_Xun)", "Discourses_on_Salt_and_Iron", "Dispute_Between_a_Man_and_His_Ba", "Doctrine_of_the_Mean", "Dongjing_Meng_Hua_Lu", "Dream_Pool_Essays", "Dream_of_the_Red_Chamber", "Encyclopédie", "Enuma_Elish", "Epic_Cycle", "Epic_of_Gilgamesh", "Epistulae_Morales_ad_Lucilium", "Epistulae_ad_Atticum", "Essays_in_Positive_Economics", "Euclid's_Elements", "Fan_Shengzhi_shu", "Frogs_(play)", "Garakguk-gi", "Georgics", "Gongyang_Zhuan", "Great_Cloud_Sutra", "Great_Hymn_to_the_Aten", "Great_Learning", "Guilty_Men", "Guliang_Zhuan", "Hellenica", "Hippocratic_Corpus", "Hippolytus", "Historia_Augusta", "Histories_(Herodotus)", "History_of_Animals", "Homeric_Hymn_to_Demeter", "How_the_Other_Half_Lives", "Huainanzi", "Huangdi_Neijing", "I_quattro_libri_dell'architettura", "Iliad", "Illustrated_Chronicle_of_Ivan_the_Terrible", "Incidents_in_the_Life_of_a_Slave_Girl", "Institutio_Oratoria", "Instruction_of_Vladimir_Monomakh", "Instructions_of_Amenemhat", "Jewang_ungi", "Jin_Ping_Mei", "Journey_to_the_West", "Kagerō_Nikki", "Kangxi_Dictionary", "Kaogongji", "Kojiki", "Kokin_Wakashū", "Konjaku_Monogatarishū", "Lantingji_Xu", "Letter_of_Aristeas", "Letters_on_the_Equality_of_the_Sexes", "Li_Sao", "Liber_Spectaculorum", "Lienü_zhuan", "Liezi", "Life_of_Constantine", "Loyalist_Teaching", "Lysistrata", "Lüshi_Chunqiu", "Man'yōshū", "Medea_(play)", "Meditations", "Mein_Kampf", "Melian_Dialogue", "Memorabilia", "Mencius_(book)", "Mengliang_lu", "Metamorphoses", "Micrographia", "Milinda_Panha", "Mustard_Seed_Garden_Manual_of_Painting", "Narrative_of_the_Life_of_Frederick_Douglass", "Nicomachean_Ethics", "Nihon_Shoki", "Nineteen_Old_Poems", "Nostoi", "Notes_on_Muscovite_Affairs", "Odyssey", "Oedipus_Tyrannus", "Oedipus_at_Colonus", "Ogura_Hyakunin_Isshu", "On_the_Origin_of_Species", "Oresteia", "Persians_(play)", "Pharsalia", "Philippicae", "Philippics", "Philoctetes", "Pinakes", "Platform_Sutra", "Politics_(Aristotle)", "Primary_Chronicle", "Prometheus_Bound", "Prophecy_of_Neferti", "Qieyun", "Qimin_Yaoshu", "Quanxue_pian", "Quotations_from_Chairman_Mao_Tse-tung", "Recipes_from_the_Garden_of_Contentment", "Republic_(Plato)", "Res_Gestae_Divi_Augusti", "Rhetorica_ad_Herennium", "Rigveda", "Romance_of_the_Three_Kingdoms", "Romance_of_the_Western_Chamber", "Sakuteiki", "Samguk_sagi", "Samguk_yusa", "Sanguozhi", "Satyricon", "Sermon_on_Law_and_Grace", "Sevastopol_Sketches", "Seven_Against_Thebes", "Shiji", "Shitong", "Shuowen_Jiezi", "Siku_Quanshu", "Silent_Spring", "Songs_of_the_Five_Sons", "Soushen_ji", "Spring_and_Autumn_Annals", "Story_of_Sinuhe", "Story_of_Wenamun", "Strange_Defeat", "Strange_Tales_from_a_Chinese_Studio", "Strategemata", "Suda", "Taijitu_shuo", "Tale_of_Two_Brothers", "Tale_of_the_Shipwrecked_Sailor", "Teaching_for_King_Merykara", "Ten_Wings", "The_1619_Project", "The_American_Crisis", "The_Anarchical_Society", "The_Art_of_War", "The_City_of_God", "The_Classic_of_Tea", "The_Communist_Manifesto", "The_Eloquent_Peasant", "The_Federalist_Papers", "The_Golden_Ass", "The_Impending_Crisis_of_the_South", "The_Nine_Chapters_on_the_Mathematical_Art", "The_Peach_Blossom_Spring", "The_Peony_Pavilion", "The_Pillow_Book", "The_Principles_of_Psychology", "The_Quarrel_of_Apophis_and_Seqenenre", "The_Satire_of_the_Trades", "The_State_and_Revolution", "The_Tale_of_Genji", "The_Tale_of_Igor's_Campaign", "The_Tale_of_the_Heike", "The_Travels_of_Marco_Polo", "The_Twelve_Caesars", "The_World_at_War", "Theogony", "Three_Character_Classic", "Three_Hundred_Tang_Poems", "Tianzhu_shiyi", "Tosa_Nikki", "Tribute_of_Yu", "Tristia", "Trojan_Women", "Uncle_Tom's_Cabin", "Verbal_Behavior", "Water_Margin", "Wen_Xuan", "Wenxin_Diaolong", "What_Is_to_Be_Done?", "Women_of_Aetna", "Works_and_Days", "Wujing_Zongyao", "Yajurveda", "Yiwenzhi", "Yongle_Encyclopedia", "Yuanye", "Zhanguo_Ce", "Zhongyuan_Yinyun", "Zhoubi_Suanjing", "Zizhi_Tongjian", "Zuo_Zhuan", "Ōjōyōshū"]);
   const WORK_CARD_IDS = new Set(["gr-130", "gr-131", "gr-141", "gr-142", "wh-183", "wh-193", "cnh-028", "cnh-029", "wh-215", "wh-241", "cnh-056", "cnh-059", "cnh-060", "cnh-067", "wh-385", "wh-403", "gr-439", "gr-441", "bio-093", "ww2-047", "ko-049", "ko-087", "ko-089", "jp-042", "jp-098", "jp-099", "cnh-126", "cnh-127", "cnh-143", "cnh-144", "cnh-185", "cnh-187", "gr-550", "gr-592", "gr-593", "gr-594", "gr-596", "gr-597", "gr-598", "gr-599", "gr-601", "gr-602", "gr-603", "gr-604", "gr-608", "gr-609", "gr-610", "gr-611", "gr-620", "gr-621", "gr-630", "gr-631", "gr-633", "gr-679", "gr-684", "gr-685", "gr-686", "gr-693", "cnh-235", "cnh-241", "rm-351", "wh-543", "ww2-120", "cnh-260", "gr-786", "rm-396", "wh-751", "wh-794", "rm-476", "ru-038", "ru-047", "ru-062", "ru-073", "ru-086", "gr-808", "gr-810", "gr-814", "gr-818", "gr-907", "gr-953", "gr-954", "cnh-290", "cnh-291", "rm-520", "rm-616", "rm-693", "wh-823", "rm-703", "cnh-342", "eg-055", "cnh-433", "cnh-435", "cnh-458", "cnh-495", "cnh-499", "eg-159", "eg-160", "eg-161", "eg-162", "eg-171", "eg-178", "eg-179", "eg-181", "rm-860", "rm-890", "rm-941", "rm-942", "rm-944", "rm-945", "rm-950", "rm-951", "rm-954", "rm-955", "rm-961", "rm-962", "rm-965", "rm-967", "rm-968", "cnh-513", "cnh-552", "cnh-672", "cnh-736", "cnh-754", "cnh-763", "gga-134", "cnh-802", "cnh-827", "cnh-831", "cnh-841", "cnh-851", "cnh-853", "cnh-859", "cnh-866", "cnh-878", "cnh-890", "cnh-896", "cnh-898", "cnh-911", "cnh-912", "cnh-913", "cnh-914", "cnh-918", "cnh-919", "cnh-920", "cnh-925", "cnh-926", "cnh-927", "cnh-929", "cnh-930", "cnh-931", "cnh-932", "cnh-933", "cnh-934", "cnh-935", "cnh-939", "cnh-944", "cnh-947", "cnh-965", "cnh-976", "cnh-986", "cnh-987", "cnh-995", "cnh-998", "cnh-999", "ko-047", "ww2-200", "us-171", "ps-054", "ps-085", "us-229", "us-248", "us-300", "ru-225", "ko-197", "eg-227", "eg-201", "eg-202", "eg-237", "eg-300", "us-475", "us-432", "us-516", "us-523", "ec-045", "jp-101", "jp-139", "jp-146", "jp-150", "jp-152", "jp-153", "jp-155", "jp-171", "jp-174", "jp-175", "jp-199", "in-043", "in-071", "in-072", "eg-377", "eg-380", "ru-440", "us-725", "us-964", "ru-506"]);
   function workAnswerHTML(c) { const a = String((c && c.answer) || ""); return c && WORK_CARD_IDS.has(c.id) && !/<i[ >]/.test(a) ? "<i>" + a + "</i>" : a; }
   const CHRONO_WORKS = {
@@ -56231,11 +56425,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      reader asked to put Ancient Rome in the "Cultures" row is being asked to agree to one reading of a word
      that has several. The same request asked for every category to be read that strictly — see
      THREAD_DESCRIBES below — and this was the one it named outright.
-     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'"). */
+     `practice` FOLLOWED IN NOV 2026, ON REQUEST ("remove the category 'practices'").
+     `institution` FOLLOWED IN JAN 2027, ON REQUEST ("it's too broad"). */
   const THREAD_BROAD = new Set([
     "history", "place", "archaeology", "geography", "science", "prehistory", "concept", "object",
     "era", "person", "nature", "palaeontology", "geology", "evolution", "politics", "technology",
-    "event", "literature", "culture", "practice",
+    "event", "literature", "culture", "practice", "institution",
   ]);
   // At most ONE group per family, because these are the tags that NEST — a region inside a region, a period
   // inside a period. Everything else (a kind, a discipline, a practice) sits beside its neighbours rather

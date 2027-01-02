@@ -1,15 +1,15 @@
 {
- "generated": "2027-01-02T01:35Z",
+ "generated": "2027-01-02T01:40Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12190,
-  "redirect-broader": 1170,
-  "redirect-variant": 667,
-  "section-redirect": 327,
-  "none": 1861,
-  "disambig-resolved": 123,
-  "disambiguation": 124,
-  "list-page": 11,
+  "ok": 12313,
+  "redirect-broader": 1173,
+  "redirect-variant": 654,
+  "section-redirect": 334,
+  "none": 1946,
+  "disambig-resolved": 122,
+  "disambiguation": 119,
+  "list-page": 12,
   "undefined": 2,
   "search-match": 16,
   "no-article": 9,
@@ -17533,10 +17533,11 @@
   },
   "ru-009": {
    "answer": "Olbia",
-   "title": "Olbia",
-   "url": "https://en.wikipedia.org/wiki/Olbia",
+   "title": "Pontic Olbia",
+   "url": "https://en.wikipedia.org/wiki/Pontic_Olbia",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-010": {
    "answer": "Bosporan Kingdom",
@@ -19288,12 +19289,11 @@
   },
   "jp-012": {
    "answer": "shell midden",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Shell midden",
-   "target": "Midden#Shells"
+   "title": "Midden",
+   "url": "https://en.wikipedia.org/wiki/Midden",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-013": {
    "answer": "arboriculture",
@@ -19339,11 +19339,18 @@
    "status": "ok"
   },
   "jp-019": {
-   "answer": "secondary burial",
-   "title": "Secondary burial",
-   "url": "https://en.wikipedia.org/wiki/Secondary_burial",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Jōmon burial",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kiusu Earthwork Burial Circles",
+    "Jōmon Venus",
+    "Jōmon people",
+    "Jōmon period",
+    "Tsukumo Shell Mound"
+   ]
   },
   "jp-020": {
    "answer": "Late Jōmon",
@@ -19414,17 +19421,17 @@
    ]
   },
   "jp-026": {
-   "answer": "Kamegaoka",
+   "answer": "Kamegaoka culture",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Kamegaoka Stone Age Site",
     "Magatama",
+    "Kamegaoka Stone Age Site",
     "Dogū",
-    "Aomori Prefecture",
-    "Jōmon Prehistoric Sites in Northern Japan"
+    "Jōmon period",
+    "Jōmon people"
    ]
   },
   "jp-027": {
@@ -19476,18 +19483,11 @@
    "from": "Wet-rice agriculture"
   },
   "jp-033": {
-   "answer": "Mumun pottery culture",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Mumun pottery period",
-    "Jeulmun pottery period",
-    "Prehistoric Korea",
-    "Yayoi period",
-    "Korean pottery and porcelain"
-   ]
+   "answer": "Yayoi people",
+   "title": "Yayoi people",
+   "url": "https://en.wikipedia.org/wiki/Yayoi_people",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-034": {
    "answer": "Yayoi pottery",
@@ -19526,11 +19526,11 @@
   },
   "jp-038": {
    "answer": "Yoshinogari",
-   "title": "Yoshinogari, Saga",
-   "url": "https://en.wikipedia.org/wiki/Yoshinogari,_Saga",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Yoshinogari"
+   "title": "Yoshinogari site",
+   "url": "https://en.wikipedia.org/wiki/Yoshinogari_site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-039": {
    "answer": "Yayoi chiefdom",
@@ -19569,12 +19569,11 @@
    "from": "Wa (Japan)"
   },
   "jp-042": {
-   "answer": "Hou Han shu",
+   "answer": "Book of the Later Han",
    "title": "Book of the Later Han",
    "url": "https://en.wikipedia.org/wiki/Book_of_the_Later_Han",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Hou Han shu"
+   "status": "ok"
   },
   "jp-043": {
    "answer": "Wajinden",
@@ -19706,18 +19705,11 @@
    "from": "Inariyama sword"
   },
   "jp-058": {
-   "answer": "Kofun aristocracy",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Kofun",
-    "Kofun period",
-    "Japan",
-    "Tatara clan (Japan)",
-    "Hata clan"
-   ]
+   "answer": "kabane",
+   "title": "Kabane",
+   "url": "https://en.wikipedia.org/wiki/Kabane",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-059": {
    "answer": "Terminal Kofun period",
@@ -19748,11 +19740,12 @@
    "status": "ok"
   },
   "jp-062": {
-   "answer": "Asukadera",
-   "title": "Asuka-dera",
-   "url": "https://en.wikipedia.org/wiki/Asuka-dera",
-   "via": "search",
-   "status": "ok"
+   "answer": "introduction of Buddhism to Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   },
   "jp-063": {
    "answer": "Mononobe clan",
@@ -19790,20 +19783,18 @@
    "status": "ok"
   },
   "jp-068": {
-   "answer": "kenzuishi",
-   "title": "Japanese missions to Imperial China",
-   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Imperial_China",
+   "answer": "Japanese missions to Sui China",
+   "title": "Japanese missions to Sui China",
+   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Sui_China",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kenzuishi"
+   "status": "ok"
   },
   "jp-069": {
-   "answer": "Suiko",
+   "answer": "Empress Suiko",
    "title": "Empress Suiko",
    "url": "https://en.wikipedia.org/wiki/Empress_Suiko",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Suiko"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-070": {
    "answer": "Taika Reform",
@@ -19820,15 +19811,11 @@
    "status": "ok"
   },
   "jp-072": {
-   "answer": "Tenji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Tenji",
-   "suggestions": [
-    "Emperor Tenji"
-   ]
+   "answer": "Emperor Tenji",
+   "title": "Emperor Tenji",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Tenji",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-073": {
    "answer": "Jinshin War",
@@ -19838,19 +19825,19 @@
    "status": "ok"
   },
   "jp-074": {
-   "answer": "Tenmu",
+   "answer": "Emperor Tenmu",
    "title": "Emperor Tenmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Tenmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Tenmu"
-  },
-  "jp-075": {
-   "answer": "ritsuryō",
-   "title": "Ritsuryō",
-   "url": "https://en.wikipedia.org/wiki/Ritsury%C5%8D",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-075": {
+   "answer": "ritsuryō system",
+   "title": "Ritsuryō",
+   "url": "https://en.wikipedia.org/wiki/Ritsury%C5%8D",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-076": {
    "answer": "Taihō Code",
@@ -19894,48 +19881,40 @@
   },
   "jp-081": {
    "answer": "Hakusukinoe",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Battle of Baekgang",
-    "Kaneda Castle",
-    "Naval history of Japan",
-    "Hakata Bay",
-    "List of Historic Sites of Japan (Fukuoka Prefecture)"
-   ]
+   "title": "Battle of Baekgang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Baekgang",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-082": {
-   "answer": "Jito",
-   "title": "Jitō",
-   "url": "https://en.wikipedia.org/wiki/Jit%C5%8D",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Jito"
+   "answer": "Empress Jitō",
+   "title": "Empress Jitō",
+   "url": "https://en.wikipedia.org/wiki/Empress_Jit%C5%8D",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-083": {
    "answer": "sojo",
-   "title": "Sojo",
-   "url": "https://en.wikipedia.org/wiki/Sojo",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-084": {
-   "answer": "Kuratsukuri no Tori",
+   "answer": "Tori Busshi",
    "title": "Tori Busshi",
    "url": "https://en.wikipedia.org/wiki/Tori_Busshi",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kuratsukuri no Tori"
+   "status": "ok"
   },
   "jp-085": {
-   "answer": "kentoshi",
+   "answer": "Japanese missions to Tang China",
    "title": "Japanese missions to Tang China",
    "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kentōshi"
+   "status": "ok"
   },
   "jp-086": {
    "answer": "Nara period",
@@ -19959,12 +19938,11 @@
    "status": "ok"
   },
   "jp-089": {
-   "answer": "Shomu",
+   "answer": "Emperor Shōmu",
    "title": "Emperor Shōmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Sh%C5%8Dmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shomu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-090": {
    "answer": "Todai-ji",
@@ -19974,11 +19952,12 @@
    "status": "ok"
   },
   "jp-091": {
-   "answer": "Vairocana",
-   "title": "Vairocana",
-   "url": "https://en.wikipedia.org/wiki/Vairocana",
+   "answer": "Great Buddha of Nara",
+   "title": "Tōdai-ji",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-broader",
+   "from": "Great Buddha of Nara"
   },
   "jp-092": {
    "answer": "Kegon",
@@ -19991,19 +19970,11 @@
   },
   "jp-093": {
    "answer": "kokubunji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kokubunji",
-   "suggestions": [
-    "Kokubunji, Tokyo",
-    "Kokubunji, Kagawa",
-    "Kokubunji, Tochigi",
-    "87271 Kokubunji",
-    "Seibu Kokubunji Line",
-    "Kokubunji Station"
-   ]
+   "title": "Provincial temple",
+   "url": "https://en.wikipedia.org/wiki/Provincial_temple",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-094": {
    "answer": "Gyoki",
@@ -20028,17 +19999,17 @@
    "status": "ok"
   },
   "jp-097": {
-   "answer": "Shosoin medicines",
+   "answer": "Shōsōin treasures",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Kampo",
-    "Japanese units of measurement",
-    "List of National Treasures of Japan (temples)",
-    "Kombu",
-    "Korean influence on Japanese culture"
+    "Shōsōin",
+    "National Treasure (Japan)",
+    "List of national treasures of Japan (crafts: swords)",
+    "List of national treasures of Japan (temples)",
+    "Treasure house"
    ]
   },
   "jp-098": {
@@ -20056,15 +20027,12 @@
    "status": "ok"
   },
   "jp-100": {
-   "answer": "Jinmu",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Jinmu",
-   "suggestions": [
-    "Jinmu Cape"
-   ]
+   "answer": "Emperor Jinmu",
+   "title": "Emperor Jimmu",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Jimmu",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Emperor Jinmu"
   },
   "cnh-042": {
    "answer": "Peiligang culture",
@@ -30951,8 +30919,8 @@
   },
   "ru-013": {
    "answer": "Avars",
-   "title": null,
-   "url": null,
+   "title": "Pannonian Avars",
+   "url": "https://en.wikipedia.org/wiki/Pannonian_Avars",
    "via": null,
    "status": "disambiguation",
    "from": "Avar",
@@ -30963,7 +30931,8 @@
     "Avar Khanate",
     "Pannonian Avars",
     "Avar Khaganate"
-   ]
+   ],
+   "manual": true
   },
   "ru-014": {
    "answer": "Bulgars",
@@ -30984,26 +30953,29 @@
    "title": "Khazars",
    "url": "https://en.wikipedia.org/wiki/Khazars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-017": {
-   "answer": "Khazar Correspondence",
-   "title": "Khazar Correspondence",
-   "url": "https://en.wikipedia.org/wiki/Khazar_Correspondence",
+   "answer": "Khazar conversion to Judaism",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-018": {
    "answer": "Itil",
-   "title": null,
-   "url": null,
+   "title": "Atil",
+   "url": "https://en.wikipedia.org/wiki/Atil",
    "via": null,
    "status": "disambiguation",
    "from": "Itil",
    "suggestions": [
     "ITIL",
     "Itil (river)"
-   ]
+   ],
+   "manual": true
   },
   "ru-019": {
    "answer": "Magyars",
@@ -31021,52 +30993,58 @@
    "status": "ok"
   },
   "ru-021": {
-   "answer": "Proto-Slavic",
-   "title": "Proto-Slavic language",
-   "url": "https://en.wikipedia.org/wiki/Proto-Slavic_language",
+   "answer": "Slavs",
+   "title": "Slavs",
+   "url": "https://en.wikipedia.org/wiki/Slavs",
    "via": "glossary",
    "status": "redirect-variant",
-   "from": "Proto-Slavic"
+   "from": "Proto-Slavic",
+   "manual": true
   },
   "ru-022": {
-   "answer": "Sclaveni",
-   "title": "Sclaveni",
-   "url": "https://en.wikipedia.org/wiki/Sclaveni",
+   "answer": "Slavic migrations",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-023": {
    "answer": "East Slavs",
    "title": "East Slavs",
    "url": "https://en.wikipedia.org/wiki/East_Slavs",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-024": {
    "answer": "Vyatichi",
    "title": "Vyatichi",
    "url": "https://en.wikipedia.org/wiki/Vyatichi",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-025": {
    "answer": "Slavic paganism",
    "title": "Slavic paganism",
    "url": "https://en.wikipedia.org/wiki/Slavic_paganism",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-026": {
    "answer": "Perun",
    "title": "Perun",
    "url": "https://en.wikipedia.org/wiki/Perun",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-027": {
    "answer": "Merya",
-   "title": null,
-   "url": null,
+   "title": "Merya people",
+   "url": "https://en.wikipedia.org/wiki/Merya_people",
    "via": null,
    "status": "disambiguation",
    "from": "Merya",
@@ -31074,28 +31052,32 @@
     "Merya people",
     "Merya language",
     "Merya (Tanzanian ward)"
-   ]
+   ],
+   "manual": true
   },
   "ru-028": {
    "answer": "Balts",
    "title": "Balts",
    "url": "https://en.wikipedia.org/wiki/Balts",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-029": {
    "answer": "Varangians",
    "title": "Varangians",
    "url": "https://en.wikipedia.org/wiki/Varangians",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-030": {
    "answer": "Rus' people",
    "title": "Rus' people",
    "url": "https://en.wikipedia.org/wiki/Rus'_people",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-031": {
    "answer": "Normanist controversy",
@@ -31185,7 +31167,7 @@
    "status": "ok"
   },
   "ru-043": {
-   "answer": "Rus'–Byzantine Treaty",
+   "answer": "Rus'–Byzantine treaties",
    "title": null,
    "url": null,
    "via": null,
@@ -31195,35 +31177,38 @@
     "Rus'–Byzantine Treaty (907)",
     "Rus'–Byzantine Treaty (911)",
     "Rus'–Byzantine Treaty (945)"
-   ]
+   ],
+   "manual": true
   },
   "ru-044": {
-   "answer": "Greek fire",
-   "title": "Greek fire",
-   "url": "https://en.wikipedia.org/wiki/Greek_fire",
+   "answer": "Rus'–Byzantine wars",
+   "title": "List of Rus'–Byzantine Wars",
+   "url": "https://en.wikipedia.org/wiki/List_of_Rus'%E2%80%93Byzantine_Wars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-045": {
-   "answer": "Igor of Kiev",
+   "answer": "Igor of Kyiv",
    "title": "Igor of Kiev",
    "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev",
    "via": "glossary",
    "status": "ok"
   },
   "ru-046": {
-   "answer": "Olga of Kiev",
+   "answer": "Olga of Kyiv",
    "title": "Olga of Kiev",
    "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev",
    "via": "glossary",
    "status": "ok"
   },
   "ru-047": {
-   "answer": "De Ceremoniis",
-   "title": "De Ceremoniis",
-   "url": "https://en.wikipedia.org/wiki/De_Ceremoniis",
+   "answer": "baptism of Olga",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-048": {
    "answer": "Sviatoslav I",
@@ -31233,18 +31218,20 @@
    "status": "ok"
   },
   "ru-049": {
-   "answer": "Sarkel",
-   "title": "Sarkel",
-   "url": "https://en.wikipedia.org/wiki/Sarkel",
+   "answer": "fall of Khazaria",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-050": {
-   "answer": "Pereyaslavets",
-   "title": "Pereyaslavets",
-   "url": "https://en.wikipedia.org/wiki/Pereyaslavets",
+   "answer": "Sviatoslav's invasion of Bulgaria",
+   "title": "Sviatoslav's invasion of Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Sviatoslav's_invasion_of_Bulgaria",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-051": {
    "answer": "Vladimir the Great",
@@ -31254,11 +31241,12 @@
    "status": "ok"
   },
   "ru-052": {
-   "answer": "Dazhbog",
-   "title": "Dazhbog",
-   "url": "https://en.wikipedia.org/wiki/Dazhbog",
+   "answer": "Vladimir's pagan reform",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-053": {
    "answer": "Christianisation of Kievan Rus'",
@@ -31269,11 +31257,12 @@
    "from": "Christianisation of Kievan Rus'"
   },
   "ru-054": {
-   "answer": "Anna Porphyrogenita",
-   "title": "Anna Porphyrogenita",
-   "url": "https://en.wikipedia.org/wiki/Anna_Porphyrogenita",
+   "answer": "choice of faiths",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-055": {
    "answer": "Church of the Tithes",
@@ -31325,11 +31314,12 @@
    "status": "ok"
   },
   "ru-062": {
-   "answer": "Sermon on Law and Grace",
-   "title": "Sermon on Law and Grace",
-   "url": "https://en.wikipedia.org/wiki/Sermon_on_Law_and_Grace",
+   "answer": "Hilarion of Kyiv",
+   "title": "Hilarion of Kiev",
+   "url": "https://en.wikipedia.org/wiki/Hilarion_of_Kiev",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-063": {
    "answer": "Old East Slavic",
@@ -31358,35 +31348,40 @@
    "title": "Druzhina",
    "url": "https://en.wikipedia.org/wiki/Druzhina",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-067": {
-   "answer": "detinets",
-   "title": "Detinets",
-   "url": "https://en.wikipedia.org/wiki/Detinets",
+   "answer": "towns of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-068": {
-   "answer": "Saqaliba",
-   "title": "Saqaliba",
-   "url": "https://en.wikipedia.org/wiki/Saqaliba",
+   "answer": "slave trade in Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-069": {
    "answer": "grivna",
    "title": "Grivna",
    "url": "https://en.wikipedia.org/wiki/Grivna",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-070": {
    "answer": "rota system",
    "title": "Rota system",
    "url": "https://en.wikipedia.org/wiki/Rota_system",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-071": {
    "answer": "Council of Liubech",
@@ -31415,7 +31410,8 @@
     "Social security system in Russia",
     "Gytha of Wessex",
     "Coat of arms of Russia"
-   ]
+   ],
+   "manual": true
   },
   "ru-074": {
    "answer": "Cumans",
@@ -31425,7 +31421,7 @@
    "status": "ok"
   },
   "ru-075": {
-   "answer": "Mstislav I of Kiev",
+   "answer": "Mstislav I of Kyiv",
    "title": "Mstislav I of Kiev",
    "url": "https://en.wikipedia.org/wiki/Mstislav_I_of_Kiev",
    "via": "glossary",
@@ -31446,11 +31442,12 @@
    "status": "ok"
   },
   "ru-078": {
-   "answer": "Yugra",
-   "title": "Yugra",
-   "url": "https://en.wikipedia.org/wiki/Yugra",
+   "answer": "Novgorod Land",
+   "title": "Novgorod Land",
+   "url": "https://en.wikipedia.org/wiki/Novgorod_Land",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-079": {
    "answer": "Vladimir-Suzdal",
@@ -31468,8 +31465,8 @@
   },
   "ru-081": {
    "answer": "sack of Kyiv",
-   "title": null,
-   "url": null,
+   "title": "Sack of Kiev (1169)",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Kiev_(1169)",
    "via": null,
    "status": "none",
    "suggestions": [
@@ -31478,7 +31475,8 @@
     "Timeline of Kyiv",
     "Siege of Kiev (1240)",
     "Kyiv Pechersk Lavra"
-   ]
+   ],
+   "manual": true
   },
   "ru-083": {
    "answer": "Galicia–Volhynia",
@@ -31503,11 +31501,12 @@
    "status": "ok"
   },
   "ru-087": {
-   "answer": "cross-in-square",
-   "title": "Cross-in-square",
-   "url": "https://en.wikipedia.org/wiki/Cross-in-square",
+   "answer": "architecture of Kievan Rus'",
+   "title": "Architecture in Kievan Rus'",
+   "url": "https://en.wikipedia.org/wiki/Architecture_in_Kievan_Rus'",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-088": {
    "answer": "Church of the Intercession on the Nerl",
@@ -31524,11 +31523,12 @@
    "status": "ok"
   },
   "ru-090": {
-   "answer": "All-Russian nation",
-   "title": "All-Russian nation",
-   "url": "https://en.wikipedia.org/wiki/All-Russian_nation",
+   "answer": "legacy of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-082": {
    "answer": "Vsevolod the Big Nest",
@@ -31596,10 +31596,11 @@
   },
   "ru-098": {
    "answer": "siege of Kyiv",
-   "title": "Siege of Kyiv (1658)",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Kyiv_(1658)",
+   "title": "Siege of Kiev (1240)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
    "via": "search",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-099": {
    "answer": "Mongol invasion of Europe",
@@ -58409,18 +58410,12 @@
    "from": "Yarlyk"
   },
   "ru-103": {
-   "answer": "vykhod",
+   "answer": "Mongol tribute",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nataliya Medvedeva (singer)",
-    "Sudebnik of 1497",
-    "Landed Army",
-    "Golden Horde",
-    "Battle of Kozelsk"
-   ]
+   "manual": true
   },
   "ru-104": {
    "answer": "Mongol census",
@@ -58446,12 +58441,11 @@
   },
   "ru-106": {
    "answer": "Tatar yoke",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Tatar yoke",
-   "target": "Mongol invasion of Kievan Rus'#Legacy"
+   "title": "Tatar yoke",
+   "url": "https://en.wikipedia.org/wiki/Tatar_yoke",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-107": {
    "answer": "Alexander Nevsky",
@@ -58475,11 +58469,12 @@
    "status": "ok"
   },
   "ru-110": {
-   "answer": "Livonian Order",
-   "title": "Livonian Order",
-   "url": "https://en.wikipedia.org/wiki/Livonian_Order",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Teutonic Order",
+   "title": "Teutonic Order",
+   "url": "https://en.wikipedia.org/wiki/Teutonic_Order",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-111": {
    "answer": "Swedish–Novgorodian Wars",
@@ -58575,18 +58570,20 @@
    "status": "ok"
   },
   "ru-123": {
-   "answer": "Battle of the Terek River",
-   "title": "Battle of the Terek River",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Terek_River",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tokhtamysh–Timur war",
+   "title": "Tokhtamysh–Timur war",
+   "url": "https://en.wikipedia.org/wiki/Tokhtamysh%E2%80%93Timur_war",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-124": {
-   "answer": "Edigu",
-   "title": "Edigu",
-   "url": "https://en.wikipedia.org/wiki/Edigu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "breakup of the Golden Horde",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-125": {
    "answer": "Khanate of Kazan",
@@ -58632,20 +58629,20 @@
    "from": "Ivan Kalita"
   },
   "ru-131": {
-   "answer": "Metropolis of Kiev and all Rus'",
-   "title": "Metropolis of Kiev and all Rus'",
-   "url": "https://en.wikipedia.org/wiki/Metropolis_of_Kiev_and_all_Rus'",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-132": {
-   "answer": "Metropolitan Peter",
+   "answer": "move of the metropolitan see to Moscow",
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "Metropolitan Peter",
-   "suggestions": []
+   "status": "none",
+   "manual": true
+  },
+  "ru-132": {
+   "answer": "Metropolitan Peter",
+   "title": "Peter of Moscow",
+   "url": "https://en.wikipedia.org/wiki/Peter_of_Moscow",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-133": {
    "answer": "Metropolitan Alexius",
@@ -58664,17 +58661,11 @@
   },
   "ru-135": {
    "answer": "Tver uprising",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Tver Uprising of 1327",
-    "Principality of Tver",
-    "Aleksandr of Tver",
-    "Mikhail of Tver",
-    "Ivan I of Moscow"
-   ]
+   "title": "Tver Uprising of 1327",
+   "url": "https://en.wikipedia.org/wiki/Tver_Uprising_of_1327",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-136": {
    "answer": "Simeon the Proud",
@@ -58699,11 +58690,12 @@
    "status": "ok"
   },
   "ru-139": {
-   "answer": "Moscow Kremlin Wall",
-   "title": "Moscow Kremlin Wall",
-   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Wall",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "white-stone Kremlin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-140": {
    "answer": "Battle of the Vozha River",
@@ -58734,18 +58726,20 @@
    "status": "ok"
   },
   "ru-144": {
-   "answer": "Trinity Lavra of St Sergius",
+   "answer": "Trinity Lavra of Saint Sergius",
    "title": "Trinity Lavra of St. Sergius",
    "url": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-145": {
-   "answer": "Northern Thebaid",
-   "title": "Northern Thebaid",
-   "url": "https://en.wikipedia.org/wiki/Northern_Thebaid",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "monastic colonisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-146": {
    "answer": "Vasily I",
@@ -58792,11 +58786,12 @@
    "status": "ok"
   },
   "ru-152": {
-   "answer": "Isidore of Kiev",
+   "answer": "Isidore of Kyiv",
    "title": "Isidore of Kiev",
    "url": "https://en.wikipedia.org/wiki/Isidore_of_Kiev",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-153": {
    "answer": "autocephaly",
@@ -58915,17 +58910,11 @@
   },
   "ru-169": {
    "answer": "sovereign of all Rus'",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Sovereign of all Russia",
-    "Tsar of all Russia",
-    "Ivan III of Russia",
-    "List of Russian monarchs",
-    "Great Russia"
-   ]
+   "title": "Sovereign of all Russia",
+   "url": "https://en.wikipedia.org/wiki/Sovereign_of_all_Russia",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-170": {
    "answer": "double-headed eagle",
@@ -58963,11 +58952,11 @@
   },
   "ru-174": {
    "answer": "Moscow Kremlin",
-   "title": "Kremlin",
-   "url": "https://en.wikipedia.org/wiki/Kremlin",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Moscow Kremlin"
+   "title": "Moscow Kremlin",
+   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-175": {
    "answer": "Dormition Cathedral",
@@ -58991,20 +58980,20 @@
    "status": "ok"
   },
   "ru-178": {
-   "answer": "Mengli Giray",
-   "title": "Meñli I Giray",
-   "url": "https://en.wikipedia.org/wiki/Me%C3%B1li_I_Giray",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Mengli Giray"
+   "answer": "Crimean Khanate",
+   "title": "Crimean Khanate",
+   "url": "https://en.wikipedia.org/wiki/Crimean_Khanate",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-179": {
    "answer": "Judaisers",
-   "title": "Judaizers",
-   "url": "https://en.wikipedia.org/wiki/Judaizers",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Judaisers"
+   "title": "Heresy of the Judaizers",
+   "url": "https://en.wikipedia.org/wiki/Heresy_of_the_Judaizers",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-180": {
    "answer": "Joseph of Volokolamsk",
@@ -59031,11 +59020,11 @@
   },
   "ru-183": {
    "answer": "Third Rome",
-   "title": "Succession of the Roman Empire",
-   "url": "https://en.wikipedia.org/wiki/Succession_of_the_Roman_Empire",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Third Rome"
+   "title": "Moscow, third Rome",
+   "url": "https://en.wikipedia.org/wiki/Moscow,_third_Rome",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-184": {
    "answer": "Vasily III",
@@ -59082,12 +59071,12 @@
    "status": "ok"
   },
   "ru-190": {
-   "answer": "Rerum Moscoviticarum Commentarii",
-   "title": "Notes on Muscovite Affairs",
-   "url": "https://en.wikipedia.org/wiki/Notes_on_Muscovite_Affairs",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Rerum Moscoviticarum Commentarii"
+   "answer": "Sigismund von Herberstein",
+   "title": "Sigismund von Herberstein",
+   "url": "https://en.wikipedia.org/wiki/Sigismund_von_Herberstein",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-191": {
    "answer": "Ivan the Terrible",
@@ -59140,17 +59129,11 @@
   },
   "ru-196": {
    "answer": "Moscow uprising of 1547",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Moscow Uprising",
-    "Moscow",
-    "Fire of Moscow (1547)",
-    "Tsardom of Russia",
-    "List of Russian monarchs"
-   ]
+   "title": "Fire of Moscow (1547)",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1547)",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-197": {
    "answer": "Chosen Council",
@@ -62141,11 +62124,12 @@
    "status": "ok"
   },
   "ru-218": {
-   "answer": "zemshchina",
-   "title": "Zemshchina",
-   "url": "https://en.wikipedia.org/wiki/Zemshchina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "abolition of the oprichnina",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-219": {
    "answer": "Ivan Ivanovich",
@@ -62163,11 +62147,12 @@
    "status": "ok"
   },
   "ru-241": {
-   "answer": "Seven Boyars",
-   "title": "Seven Boyars",
-   "url": "https://en.wikipedia.org/wiki/Seven_Boyars",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Polish occupation of Moscow",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-242": {
    "answer": "Władysław IV Vasa",
@@ -62185,26 +62170,28 @@
    "from": "Patriarch Hermogenes"
   },
   "ru-244": {
-   "answer": "Prokopy Lyapunov",
-   "title": "Prokopy Petrovich Lyapunov",
-   "url": "https://en.wikipedia.org/wiki/Prokopy_Petrovich_Lyapunov",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Prokopy Lyapunov"
+   "answer": "First Militia",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-245": {
-   "answer": "Kuzma Minin",
-   "title": "Kuzma Minin",
-   "url": "https://en.wikipedia.org/wiki/Kuzma_Minin",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Minin and Pozharsky",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-246": {
-   "answer": "Dmitry Pozharsky",
-   "title": "Dmitry Pozharsky",
-   "url": "https://en.wikipedia.org/wiki/Dmitry_Pozharsky",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "liberation of Moscow in 1612",
+   "title": "Battle of Moscow (1612)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow_(1612)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-247": {
    "answer": "Zemsky Sobor",
@@ -62214,11 +62201,12 @@
    "status": "ok"
   },
   "ru-248": {
-   "answer": "Ipatiev Monastery",
-   "title": "Ipatiev Monastery",
-   "url": "https://en.wikipedia.org/wiki/Ipatiev_Monastery",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "election of Michael Romanov",
+   "title": "Zemsky Sobor of 1613",
+   "url": "https://en.wikipedia.org/wiki/Zemsky_Sobor_of_1613",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-249": {
    "answer": "Truce of Deulino",
@@ -62229,10 +62217,11 @@
   },
   "ru-250": {
    "answer": "pustosh",
-   "title": "Pustosh",
-   "url": "https://en.wikipedia.org/wiki/Pustosh",
-   "via": "glossary",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-221": {
    "answer": "Richard Chancellor",
@@ -62293,12 +62282,12 @@
    "status": "ok"
   },
   "ru-229": {
-   "answer": "Patriarch Job",
-   "title": "Patriarch Job of Moscow",
-   "url": "https://en.wikipedia.org/wiki/Patriarch_Job_of_Moscow",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Patriarch Job"
+   "answer": "founding of the Moscow Patriarchate",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-230": {
    "answer": "Dmitry of Uglich",
@@ -62442,31 +62431,27 @@
   },
   "ru-279": {
    "answer": "Crimean campaigns",
-   "title": "Crimean campaign",
-   "url": "https://en.wikipedia.org/wiki/Crimean_campaign",
-   "via": "variant",
-   "status": "ok"
+   "title": "Crimean campaigns (1687–1689)",
+   "url": "https://en.wikipedia.org/wiki/Crimean_campaigns_(1687%E2%80%931689)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-280": {
-   "answer": "Fyodor Shaklovity",
-   "title": "Fyodor Shaklovity",
-   "url": "https://en.wikipedia.org/wiki/Fyodor_Shaklovity",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-201": {
-   "answer": "Decree on Service",
+   "answer": "Peter's seizure of power",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": [
-    "Orders, decorations, and medals of Russia",
-    "FSB Border Service of Russia",
-    "Federal Security Service",
-    "Decree",
-    "Special Communications Service of Russia"
-   ]
+   "manual": true
+  },
+  "ru-201": {
+   "answer": "military reforms of Ivan IV",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-202": {
    "answer": "siege of Kazan",
@@ -62477,11 +62462,12 @@
    "from": "Siege of Kazan (1552)"
   },
   "ru-203": {
-   "answer": "Sviyazhsk",
-   "title": "Sviyazhsk",
-   "url": "https://en.wikipedia.org/wiki/Sviyazhsk",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of the Khanate of Kazan",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-204": {
    "answer": "Astrakhan Khanate",
@@ -62512,11 +62498,12 @@
    "status": "ok"
   },
   "ru-208": {
-   "answer": "Duchy of Courland and Semigallia",
-   "title": "Duchy of Courland and Semigallia",
-   "url": "https://en.wikipedia.org/wiki/Duchy_of_Courland_and_Semigallia",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Livonian Order",
+   "title": "Livonian Order",
+   "url": "https://en.wikipedia.org/wiki/Livonian_Order",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-209": {
    "answer": "Truce of Yam-Zapolsky",
@@ -62586,15 +62573,12 @@
    "status": "ok"
   },
   "ru-258": {
-   "answer": "urochnye leta",
+   "answer": "enserfment of the Russian peasants",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": [
-    "Fixed years",
-    "Forbidden years"
-   ]
+   "manual": true
   },
   "ru-259": {
    "answer": "Copper Riot",
@@ -62612,11 +62596,12 @@
    "from": "Patriarch Nikon"
   },
   "ru-261": {
-   "answer": "Great Moscow Synod",
-   "title": "Great Moscow Synod",
-   "url": "https://en.wikipedia.org/wiki/Great_Moscow_Synod",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nikonian reforms",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-262": {
    "answer": "Raskol",
@@ -62743,18 +62728,20 @@
    "status": "ok"
   },
   "ru-289": {
-   "answer": "Peter and Paul Fortress",
-   "title": "Peter and Paul Fortress",
-   "url": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "founding of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-290": {
-   "answer": "Vasilyevsky Island",
-   "title": "Vasilyevsky Island",
-   "url": "https://en.wikipedia.org/wiki/Vasilyevsky_Island",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "building of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-291": {
    "answer": "Imperial Russian Navy",
@@ -66612,9 +66599,9 @@
    ]
   },
   "ru-347": {
-   "answer": "Denis Diderot",
-   "title": "Denis Diderot",
-   "url": "https://en.wikipedia.org/wiki/Denis_Diderot",
+   "answer": "philosophes",
+   "title": "Philosophes",
+   "url": "https://en.wikipedia.org/wiki/Philosophes",
    "via": "glossary",
    "status": "ok"
   },
@@ -66641,17 +66628,17 @@
    "from": "Russo-Turkish War of 1768–1774"
   },
   "ru-301": {
-   "answer": "Spiritual Regulation",
+   "answer": "abolition of the Moscow Patriarchate",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Central Spiritual Board of Buddhists of the USSR",
-    "Russian Empire",
-    "United Russia",
-    "Catherine the Great",
-    "French invasion of Russia"
+    "2018 Moscow–Constantinople schism",
+    "Joining of the Archdiocese of Russian Orthodox Churches in Western Europe to the Moscow Patriarchate",
+    "Metropolis of Kiev (Patriarchate of Moscow)",
+    "Moscow Synodal Choir",
+    "Ukrainian Autocephalous Orthodox Church"
    ]
   },
   "ru-302": {
@@ -66683,52 +66670,59 @@
    ]
   },
   "ru-304": {
-   "answer": "Decree on Single Inheritance",
+   "answer": "Petrine nobility",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Pomeshchik",
-    "Inheritance tax",
-    "Majorat",
     "Tsarist Russia",
-    "Votchina"
+    "Russian Empire",
+    "Feodor III of Russia",
+    "Peter II of Russia",
+    "Primacy of Peter"
    ]
   },
   "ru-305": {
-   "answer": "possessional peasants",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Serfdom in Russia",
-    "Tambov Rebellion",
-    "Russian Empire",
-    "State peasant",
-    "Economy of Tsarist Russia"
-   ]
-  },
-  "ru-306": {
-   "answer": "Nikita Demidov",
-   "title": "Nikita Demidov",
-   "url": "https://en.wikipedia.org/wiki/Nikita_Demidov",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-307": {
-   "answer": "Petrine assemblies",
+   "answer": "Petrine industry",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Tsarist Russia",
-    "Russian Empire",
+    "Economy of Tsarist Russia",
     "Peter the Great",
-    "Primacy of Peter",
-    "Saint Petersburg"
+    "Saint Petersburg",
+    "Women in Russia"
+   ]
+  },
+  "ru-306": {
+   "answer": "Ural ironworks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ural (region)",
+    "Yekaterinburg",
+    "Ironworks",
+    "Izhevsk",
+    "Sverdlovsk Oblast"
+   ]
+  },
+  "ru-307": {
+   "answer": "Petrine cultural reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reforms of Russian orthography",
+    "Tsarist Russia",
+    "Russian Empire",
+    "Government reform of Peter the Great",
+    "Economy of Tsarist Russia"
    ]
   },
   "ru-308": {
@@ -66755,12 +66749,12 @@
    "status": "ok"
   },
   "ru-311": {
-   "answer": "Tsarevich Alexei",
+   "answer": "Tsarevich Alexei Petrovich",
    "title": "Alexei Petrovich, Tsarevich of Russia",
    "url": "https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia",
    "via": "answer",
    "status": "redirect-broader",
-   "from": "Tsarevich Alexei"
+   "from": "Tsarevich Alexei Petrovich"
   },
   "ru-312": {
    "answer": "law of succession of 1722",
@@ -66785,25 +66779,32 @@
    "from": "Russo-Persian War of 1722–1723"
   },
   "ru-314": {
-   "answer": "household census of 1710",
+   "answer": "cost of the Petrine reforms",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Slavery in Russia",
-    "Abatsky District",
-    "Corrales, New Mexico",
-    "Pushkin, Saint Petersburg",
-    "Staraya Russa"
+    "Economy of Tsarist Russia",
+    "Russian Empire",
+    "History of Russia",
+    "Military history of Tsarist Russia",
+    "Jesuits"
    ]
   },
   "ru-315": {
-   "answer": "Bronze Horseman",
-   "title": "Bronze Horseman",
-   "url": "https://en.wikipedia.org/wiki/Bronze_Horseman",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "image of Peter the Great",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peter the Great",
+    "The Moor of Peter the Great",
+    "Summer Palace of Peter the Great",
+    "Flag of Russia",
+    "Russian nobility"
+   ]
   },
   "ru-316": {
    "answer": "era of palace revolutions",
@@ -66850,7 +66851,7 @@
    "status": "ok"
   },
   "ru-321": {
-   "answer": "konditsii",
+   "answer": "Conditions of 1730",
    "title": "Conditions (Russia)",
    "url": "https://en.wikipedia.org/wiki/Conditions_(Russia)",
    "via": "manual",
@@ -66986,9 +66987,9 @@
    "from": "Freemasonry in Russia"
   },
   "ru-377": {
-   "answer": "Second Partition of Poland",
-   "title": "Second Partition of Poland",
-   "url": "https://en.wikipedia.org/wiki/Second_Partition_of_Poland",
+   "answer": "French Revolution",
+   "title": "French Revolution",
+   "url": "https://en.wikipedia.org/wiki/French_Revolution",
    "via": "glossary",
    "status": "ok"
   },
@@ -67008,12 +67009,13 @@
    "status": "ok"
   },
   "ru-380": {
-   "answer": "Mikhailovsky Castle",
-   "title": "Saint Michael's Castle",
-   "url": "https://en.wikipedia.org/wiki/Saint_Michael's_Castle",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Mikhailovsky Castle"
+   "answer": "assassination of Paul I",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assassination of Paul I",
+   "target": "Paul I of Russia#Assassination"
   },
   "ru-381": {
    "answer": "Alexander I",
@@ -67213,11 +67215,18 @@
    "status": "ok"
   },
   "ru-356": {
-   "answer": "Sevastopol",
-   "title": "Sevastopol",
-   "url": "https://en.wikipedia.org/wiki/Sevastopol",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "founding of Sevastopol and Odesa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Odesa",
+    "Russian rescue ship Kommuna",
+    "2014 Russian annexation of Crimea",
+    "2014 pro-Russian unrest in Ukraine",
+    "Russia–NATO relations"
+   ]
   },
   "ru-357": {
    "answer": "Russo-Turkish War of 1787–1792",
@@ -67357,11 +67366,18 @@
    "from": "Russo-Turkish War of 1806–1812"
   },
   "ru-394": {
-   "answer": "Bessarabia Governorate",
-   "title": "Bessarabia Governorate",
-   "url": "https://en.wikipedia.org/wiki/Bessarabia_Governorate",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of Bessarabia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bessarabia Governorate",
+    "Bessarabian question",
+    "Russian invasion",
+    "Bessarabia",
+    "Union of Bessarabia with Romania"
+   ]
   },
   "ru-395": {
    "answer": "Russo-Persian War of 1804–1813",
@@ -70524,12 +70540,11 @@
    "status": "ok"
   },
   "jp-113": {
-   "answer": "Kanmu",
+   "answer": "Emperor Kanmu",
    "title": "Emperor Kanmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Kanmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Kanmu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-114": {
    "answer": "Kurodo-dokoro",
@@ -70574,7 +70589,7 @@
    ]
   },
   "jp-119": {
-   "answer": "insei",
+   "answer": "cloistered rule",
    "title": "Cloistered rule",
    "url": "https://en.wikipedia.org/wiki/Cloistered_rule",
    "via": "manual",
@@ -70582,7 +70597,7 @@
    "manual": true
   },
   "jp-120": {
-   "answer": "Shirakawa",
+   "answer": "Emperor Shirakawa",
    "title": "Emperor Shirakawa",
    "url": "https://en.wikipedia.org/wiki/Emperor_Shirakawa",
    "via": "manual",
@@ -70643,18 +70658,11 @@
    ]
   },
   "jp-127": {
-   "answer": "nenju gyoji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Buddhism in Japan",
-    "Takamikura",
-    "Tenpō Reforms",
-    "International Research Center for Japanese Studies",
-    "Ishi (chair)"
-   ]
+   "answer": "Engishiki",
+   "title": "Engishiki",
+   "url": "https://en.wikipedia.org/wiki/Engishiki",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-128": {
    "answer": "Onmyodo",
@@ -70685,12 +70693,11 @@
    "status": "ok"
   },
   "jp-131": {
-   "answer": "kentoshi",
-   "title": "Japanese missions to Tang China",
-   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China",
+   "answer": "Ennin",
+   "title": "Ennin",
+   "url": "https://en.wikipedia.org/wiki/Ennin",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kentōshi"
+   "status": "ok"
   },
   "jp-132": {
    "answer": "kokufu bunka",
@@ -70714,12 +70721,11 @@
    "status": "ok"
   },
   "jp-134": {
-   "answer": "Shingon",
+   "answer": "Shingon Buddhism",
    "title": "Shingon Buddhism",
    "url": "https://en.wikipedia.org/wiki/Shingon_Buddhism",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shingon"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-135": {
    "answer": "Saicho",
@@ -70750,9 +70756,9 @@
    "status": "ok"
   },
   "jp-139": {
-   "answer": "Ojoyoshu",
-   "title": "Ōjōyōshū",
-   "url": "https://en.wikipedia.org/wiki/%C5%8Cj%C5%8Dy%C5%8Dsh%C5%AB",
+   "answer": "Pure Land Buddhism",
+   "title": "Pure Land Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism",
    "via": "glossary",
    "status": "ok"
   },
@@ -71160,12 +71166,11 @@
    "status": "ok"
   },
   "jp-200": {
-   "answer": "Go-Shirakawa",
+   "answer": "Emperor Go-Shirakawa",
    "title": "Emperor Go-Shirakawa",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Shirakawa",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Shirakawa"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-191": {
    "answer": "Hogen Rebellion",
@@ -82237,7 +82242,7 @@
    "status": "ok"
   },
   "jp-281": {
-   "answer": "gekokujo",
+   "answer": "gekokujō",
    "title": "Gekokujō",
    "url": "https://en.wikipedia.org/wiki/Gekokuj%C5%8D",
    "via": "glossary",
@@ -82266,24 +82271,23 @@
    "manual": true
   },
   "jp-285": {
-   "answer": "Go-Kashiwabara",
+   "answer": "Emperor Go-Kashiwabara",
    "title": "Emperor Go-Kashiwabara",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Kashiwabara",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Kashiwabara"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-286": {
-   "answer": "doboshu",
+   "answer": "dōbōshū",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Taikomochi",
-    "Hon'ami Kōetsu",
     "Nōami",
     "Maeda Toshiie",
+    "Hon'ami Kōetsu",
     "Shingei"
    ]
   },
@@ -82296,12 +82300,11 @@
   },
   "jp-288": {
    "answer": "Gozan",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Gozan",
-   "suggestions": []
+   "title": "Five Mountain System",
+   "url": "https://en.wikipedia.org/wiki/Five_Mountain_System",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-289": {
    "answer": "Noh",
@@ -82340,14 +82343,14 @@
    "status": "ok"
   },
   "jp-204": {
-   "answer": "shogun",
+   "answer": "shōgun",
    "title": "Shogun",
    "url": "https://en.wikipedia.org/wiki/Shogun",
    "via": "glossary",
    "status": "ok"
   },
   "jp-205": {
-   "answer": "jito",
+   "answer": "jitō",
    "title": "Jitō",
    "url": "https://en.wikipedia.org/wiki/Jit%C5%8D",
    "via": "glossary",
@@ -82375,7 +82378,7 @@
    "status": "ok"
   },
   "jp-209": {
-   "answer": "Hojo clan",
+   "answer": "Hōjō clan",
    "title": "Hōjō clan",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_clan",
    "via": "glossary",
@@ -82389,14 +82392,14 @@
    "status": "ok"
   },
   "jp-211": {
-   "answer": "Hojo Masako",
+   "answer": "Hōjō Masako",
    "title": "Hōjō Masako",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Masako",
    "via": "glossary",
    "status": "ok"
   },
   "jp-212": {
-   "answer": "Jokyu War",
+   "answer": "Jōkyū War",
    "title": "Jōkyū War",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Dky%C5%AB_War",
    "via": "glossary",
@@ -82417,7 +82420,7 @@
    "status": "ok"
   },
   "jp-215": {
-   "answer": "shitaji chubun",
+   "answer": "shitaji chūbun",
    "title": null,
    "url": null,
    "via": null,
@@ -82428,16 +82431,17 @@
    ]
   },
   "jp-216": {
-   "answer": "soryo",
+   "answer": "sōryō",
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "Soryo",
+   "status": "none",
    "suggestions": [
     "Fuyumi Soryo",
+    "Soryo",
+    "Tomoko Soryo",
     "Sōryō, Hiroshima",
-    "Soryo, Republic of Karelia"
+    "List of cities in Japan"
    ]
   },
   "jp-217": {
@@ -82458,14 +82462,14 @@
    "target": "Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism"
   },
   "jp-219": {
-   "answer": "Honen",
+   "answer": "Hōnen",
    "title": "Hōnen",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dnen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-220": {
-   "answer": "Jodo-shu",
+   "answer": "Jōdo-shū",
    "title": "Jōdo-shū",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Ddo-sh%C5%AB",
    "via": "glossary",
@@ -82480,28 +82484,28 @@
    "from": "Great Buddha of Kamakura"
   },
   "jp-232": {
-   "answer": "Shin Kokin Wakashu",
+   "answer": "Shin Kokin Wakashū",
    "title": "Shin Kokin Wakashū",
    "url": "https://en.wikipedia.org/wiki/Shin_Kokin_Wakash%C5%AB",
    "via": "glossary",
    "status": "ok"
   },
   "jp-233": {
-   "answer": "Hojoki",
+   "answer": "Hōjōki",
    "title": "Hōjōki",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8Dki",
    "via": "glossary",
    "status": "ok"
   },
   "jp-234": {
-   "answer": "tokuso",
+   "answer": "tokusō",
    "title": "Tokusō",
    "url": "https://en.wikipedia.org/wiki/Tokus%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-235": {
-   "answer": "Genko War",
+   "answer": "Genkō War",
    "title": "Genkō War",
    "url": "https://en.wikipedia.org/wiki/Genk%C5%8D_War",
    "via": "glossary",
@@ -82515,7 +82519,7 @@
    "status": "ok"
   },
   "jp-237": {
-   "answer": "Hojo Tokimune",
+   "answer": "Hōjō Tokimune",
    "title": "Hōjō Tokimune",
    "url": "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Tokimune",
    "via": "glossary",
@@ -82536,7 +82540,7 @@
    "status": "ok"
   },
   "jp-240": {
-   "answer": "Genko Borui",
+   "answer": "Genkō Bōrui",
    "title": "Genkō Bōrui",
    "url": "https://en.wikipedia.org/wiki/Genk%C5%8D_B%C5%8Drui",
    "via": "glossary",
@@ -82550,12 +82554,11 @@
    "status": "ok"
   },
   "jp-252": {
-   "answer": "Go-Daigo",
+   "answer": "Emperor Go-Daigo",
    "title": "Emperor Go-Daigo",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Daigo",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Daigo"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-253": {
    "answer": "Ashikaga Takauji",
@@ -82565,7 +82568,7 @@
    "status": "ok"
   },
   "jp-254": {
-   "answer": "Nanboku-cho period",
+   "answer": "Nanboku-chō period",
    "title": "Nanboku-chō period",
    "url": "https://en.wikipedia.org/wiki/Nanboku-ch%C5%8D_period",
    "via": "glossary",
@@ -82614,12 +82617,11 @@
    "status": "ok"
   },
   "jp-261": {
-   "answer": "Go-Kameyama",
+   "answer": "Emperor Go-Kameyama",
    "title": "Emperor Go-Kameyama",
    "url": "https://en.wikipedia.org/wiki/Emperor_Go-Kameyama",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Go-Kameyama"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-262": {
    "answer": "Kinkaku-ji",
@@ -82658,7 +82660,7 @@
    "status": "ok"
   },
   "jp-267": {
-   "answer": "shugo daimyo",
+   "answer": "shugo daimyō",
    "title": null,
    "url": null,
    "via": null,
@@ -82667,30 +82669,22 @@
    "target": "Daimyo#Shugo-daimyō"
   },
   "jp-268": {
-   "answer": "Kanto kubo",
+   "answer": "Kantō kubō",
    "title": "Kantō kubō",
    "url": "https://en.wikipedia.org/wiki/Kant%C5%8D_kub%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-269": {
-   "answer": "wako",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Wako",
-   "suggestions": [
-    "Amos Wako",
-    "Haruo Wakō",
-    "Naoki Wako",
-    "WAKO (AM)",
-    "Wako (retailer)",
-    "Wako Matsumoto"
-   ]
+   "answer": "wakō",
+   "title": "Wokou",
+   "url": "https://en.wikipedia.org/wiki/Wokou",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-270": {
-   "answer": "Oei Invasion",
+   "answer": "Ōei Invasion",
    "title": "Ōei Invasion",
    "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion",
    "via": "glossary",
@@ -82704,7 +82698,7 @@
    "status": "ok"
   },
   "jp-222": {
-   "answer": "Jodo Shinshu",
+   "answer": "Jōdo Shinshū",
    "title": "Jōdo Shinshū",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Ddo_Shinsh%C5%AB",
    "via": "glossary",
@@ -82732,21 +82726,21 @@
    "status": "ok"
   },
   "jp-226": {
-   "answer": "Dogen",
+   "answer": "Dōgen",
    "title": "Dōgen",
    "url": "https://en.wikipedia.org/wiki/D%C5%8Dgen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-227": {
-   "answer": "Soto",
+   "answer": "Sōtō",
    "title": "Sōtō",
    "url": "https://en.wikipedia.org/wiki/S%C5%8Dt%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-228": {
-   "answer": "Kencho-ji",
+   "answer": "Kenchō-ji",
    "title": "Kenchō-ji",
    "url": "https://en.wikipedia.org/wiki/Kench%C5%8D-ji",
    "via": "glossary",
@@ -82781,7 +82775,7 @@
    ]
   },
   "jp-242": {
-   "answer": "Battle of Koan",
+   "answer": "Battle of Kōan",
    "title": "Battle of Kōan",
    "url": "https://en.wikipedia.org/wiki/Battle_of_K%C5%8Dan",
    "via": "glossary",
@@ -82804,7 +82798,7 @@
    "status": "ok"
   },
   "jp-245": {
-   "answer": "Moko Shurai Ekotoba",
+   "answer": "Mōko Shūrai Ekotoba",
    "title": "Mōko Shūrai Ekotoba",
    "url": "https://en.wikipedia.org/wiki/M%C5%8Dko_Sh%C5%ABrai_Ekotoba",
    "via": "glossary",
@@ -82826,7 +82820,7 @@
    "status": "ok"
   },
   "jp-248": {
-   "answer": "Hachiman Gudokun",
+   "answer": "Hachiman Gudōkun",
    "title": null,
    "url": null,
    "via": null,
@@ -82835,12 +82829,12 @@
     "Mongol invasions of Japan",
     "Empress Jingū",
     "Azumi-no-isora",
-    "Ushi-oni",
-    "History of Shinto"
+    "History of Shinto",
+    "Ushi-oni"
    ]
   },
   "jp-249": {
-   "answer": "Takashima Kozaki Site",
+   "answer": "Takashima Kōzaki Site",
    "title": "Takashima Kōzaki Site",
    "url": "https://en.wikipedia.org/wiki/Takashima_K%C5%8Dzaki_Site",
    "via": "glossary",
@@ -82871,7 +82865,7 @@
    ]
   },
   "jp-272": {
-   "answer": "Ikko-ikki",
+   "answer": "Ikkō-ikki",
    "title": "Ikkō-ikki",
    "url": "https://en.wikipedia.org/wiki/Ikk%C5%8D-ikki",
    "via": "glossary",
@@ -82885,7 +82879,7 @@
    "status": "ok"
   },
   "jp-274": {
-   "answer": "Hine-no-sho",
+   "answer": "Hine-no-shō",
    "title": "Hine-no-shō",
    "url": "https://en.wikipedia.org/wiki/Hine-no-sh%C5%8D",
    "via": "glossary",
@@ -82906,16 +82900,16 @@
    "status": "ok"
   },
   "jp-277": {
-   "answer": "Eiraku Tsuho",
+   "answer": "Eiraku Tsūhō",
    "title": null,
    "url": null,
    "via": null,
    "status": "section-redirect",
-   "from": "Eiraku Tsuho",
+   "from": "Eiraku Tsūhō",
    "target": "Yongle Tongbao#In Japan"
   },
   "jp-278": {
-   "answer": "Onin War",
+   "answer": "Ōnin War",
    "title": "Ōnin War",
    "url": "https://en.wikipedia.org/wiki/%C5%8Cnin_War",
    "via": "glossary",
@@ -82929,26 +82923,25 @@
    "status": "ok"
   },
   "jp-280": {
-   "answer": "Meio incident",
+   "answer": "Meiō incident",
    "title": "Meiō incident",
    "url": "https://en.wikipedia.org/wiki/Mei%C5%8D_incident",
    "via": "glossary",
    "status": "ok"
   },
   "jp-291": {
-   "answer": "kyogen",
+   "answer": "kyōgen",
    "title": "Kyōgen",
    "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dgen",
    "via": "glossary",
    "status": "ok"
   },
   "jp-292": {
-   "answer": "chanoyu",
+   "answer": "Japanese tea ceremony",
    "title": "Japanese tea ceremony",
    "url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Chanoyu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-293": {
    "answer": "wabi-cha",
@@ -82972,37 +82965,36 @@
    "status": "ok"
   },
   "jp-296": {
-   "answer": "karesansui",
+   "answer": "Japanese rock garden",
    "title": "Japanese dry garden",
    "url": "https://en.wikipedia.org/wiki/Japanese_dry_garden",
-   "via": "answer",
+   "via": "glossary",
    "status": "redirect-broader",
-   "from": "Karesansui"
+   "from": "Japanese rock garden"
   },
   "jp-297": {
-   "answer": "Ryoan-ji",
+   "answer": "Ryōan-ji",
    "title": "Ryōan-ji",
    "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji",
    "via": "glossary",
    "status": "ok"
   },
   "jp-298": {
-   "answer": "suibokuga",
+   "answer": "ink wash painting",
    "title": "Ink wash painting",
    "url": "https://en.wikipedia.org/wiki/Ink_wash_painting",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Suibokuga"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-299": {
-   "answer": "Sesshu Toyo",
+   "answer": "Sesshū Tōyō",
    "title": "Sesshū Tōyō",
    "url": "https://en.wikipedia.org/wiki/Sessh%C5%AB_T%C5%8Dy%C5%8D",
    "via": "glossary",
    "status": "ok"
   },
   "jp-300": {
-   "answer": "Kano school",
+   "answer": "Kanō school",
    "title": "Kanō school",
    "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
    "via": "glossary",
@@ -90558,17 +90550,12 @@
    ]
   },
   "in-284": {
-   "answer": "Uttiramerur inscriptions",
+   "answer": "Uttaramerur inscriptions",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Uthiramerur",
-    "Democracy in India",
-    "Tulabhara",
-    "List of Monuments of National Importance in Chennai circle"
-   ]
+   "suggestions": []
   },
   "in-285": {
    "answer": "Devadana",
@@ -91261,7 +91248,7 @@
    "status": "ok"
   },
   "in-333": {
-   "answer": "Timur's invasion of India",
+   "answer": "Timur’s invasion of India",
    "title": null,
    "url": null,
    "via": null,
@@ -91270,22 +91257,22 @@
     "Mongol invasions of India",
     "Timurid conquests and invasions",
     "Muslim conquests in the Indian subcontinent",
-    "Sack of Delhi (1398)",
-    "History of India"
+    "Delhi",
+    "Timur"
    ]
   },
   "in-334": {
-   "answer": "Timur's sack of Delhi",
+   "answer": "Timur’s sack of Delhi",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Sack of Delhi (1398)",
-    "Timur",
     "Sack of Delhi (1757)",
     "Delhi",
-    "History of Delhi"
+    "History of Delhi",
+    "Timur"
    ]
   },
   "in-335": {
@@ -91463,7 +91450,7 @@
    "status": "ok"
   },
   "in-356": {
-   "answer": "Niccolo de' Conti",
+   "answer": "Niccolo de’ Conti",
    "title": "Niccolò de' Conti",
    "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_de'_Conti",
    "via": "glossary",
@@ -93359,11 +93346,11 @@
   },
   "in-471": {
    "answer": "Umara",
-   "title": "Emir",
-   "url": "https://en.wikipedia.org/wiki/Emir",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Umara"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "in-472": {
    "answer": "Jagirdari crisis",
@@ -93576,11 +93563,11 @@
   },
   "in-498": {
    "answer": "Successor states",
-   "title": "Successor state",
-   "url": "https://en.wikipedia.org/wiki/Successor_state",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Successor states"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "in-499": {
    "answer": "Lucknow",
@@ -97454,11 +97441,12 @@
    "status": "ok"
   },
   "jp-317": {
-   "answer": "jokamachi",
+   "answer": "castle town",
    "title": "Jōkamachi",
    "url": "https://en.wikipedia.org/wiki/J%C5%8Dkamachi",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-318": {
    "answer": "gun'yaku",
@@ -97687,10 +97675,11 @@
   },
   "jp-387": {
    "answer": "Kiyosu conference",
-   "title": "The Kiyosu Conference",
-   "url": "https://en.wikipedia.org/wiki/The_Kiyosu_Conference",
-   "via": "search",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-388": {
    "answer": "Kyushu campaign",
@@ -97956,11 +97945,11 @@
   },
   "jp-350": {
    "answer": "Kunitomo",
-   "title": "Kunitomo Ikkansai",
-   "url": "https://en.wikipedia.org/wiki/Kunitomo_Ikkansai",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Kunitomo"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-361": {
    "answer": "Luís Fróis",
@@ -130127,6 +130116,1690 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "me-101": {
+   "answer": "settlement pattern",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-102": {
+   "answer": "State Board of Antiquities and Heritage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-103": {
+   "answer": "sanctions against Iraq",
+   "title": "International sanctions against Iraq",
+   "url": "https://en.wikipedia.org/wiki/International_sanctions_against_Iraq",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sanctions against Iraq"
+  },
+  "me-104": {
+   "answer": "looting of the Iraq Museum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-105": {
+   "answer": "antiquities trade",
+   "title": "Antiquities trade",
+   "url": "https://en.wikipedia.org/wiki/Antiquities_trade",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-106": {
+   "answer": "archaeological looting in Iraq",
+   "title": "Archaeological looting in Iraq",
+   "url": "https://en.wikipedia.org/wiki/Archaeological_looting_in_Iraq",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-107": {
+   "answer": "destruction of Nimrud",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-108": {
+   "answer": "repatriation of antiquities",
+   "title": "Repatriation (cultural property)",
+   "url": "https://en.wikipedia.org/wiki/Repatriation_(cultural_property)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-109": {
+   "answer": "digital reconstruction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-110": {
+   "answer": "unexcavated sites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-131": {
+   "answer": "Neolithic demographic transition",
+   "title": "Neolithic demographic transition",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_demographic_transition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-132": {
+   "answer": "Tell el-Oueili",
+   "title": "Tell el-'Oueili",
+   "url": "https://en.wikipedia.org/wiki/Tell_el-'Oueili",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-133": {
+   "answer": "alluviation",
+   "title": "Aggradation",
+   "url": "https://en.wikipedia.org/wiki/Aggradation",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Alluviation"
+  },
+  "me-134": {
+   "answer": "Choga Mami Transitional",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-135": {
+   "answer": "Neolithic package",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Neolithic package"
+  },
+  "me-136": {
+   "answer": "Ubaid period",
+   "title": "Ubaid period",
+   "url": "https://en.wikipedia.org/wiki/Ubaid_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-137": {
+   "answer": "Eridu",
+   "title": "Eridu",
+   "url": "https://en.wikipedia.org/wiki/Eridu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-138": {
+   "answer": "E-abzu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-139": {
+   "answer": "Ubaid pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-140": {
+   "answer": "Tell al-Ubaid",
+   "title": "Tell al-'Ubaid",
+   "url": "https://en.wikipedia.org/wiki/Tell_al-'Ubaid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-111": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-112": {
+   "answer": "Neolithic Revolution",
+   "title": "Neolithic Revolution",
+   "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-113": {
+   "answer": "domestication of cereals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-114": {
+   "answer": "domestication of animals",
+   "title": "Domestication of vertebrates",
+   "url": "https://en.wikipedia.org/wiki/Domestication_of_vertebrates",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Domestication of animals"
+  },
+  "me-115": {
+   "answer": "Göbekli Tepe",
+   "title": "Göbekli Tepe",
+   "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-116": {
+   "answer": "T-shaped pillars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-117": {
+   "answer": "Çayönü",
+   "title": "Çayönü",
+   "url": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-118": {
+   "answer": "Jarmo",
+   "title": "Jarmo",
+   "url": "https://en.wikipedia.org/wiki/Jarmo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-119": {
+   "answer": "Hassuna culture",
+   "title": "Hassuna culture",
+   "url": "https://en.wikipedia.org/wiki/Hassuna_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-120": {
+   "answer": "Samarra culture",
+   "title": "Samarra culture",
+   "url": "https://en.wikipedia.org/wiki/Samarra_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-121": {
+   "answer": "Choga Mami",
+   "title": "Choga Mami",
+   "url": "https://en.wikipedia.org/wiki/Choga_Mami",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-122": {
+   "answer": "Halaf culture",
+   "title": "Halaf culture",
+   "url": "https://en.wikipedia.org/wiki/Halaf_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-123": {
+   "answer": "Halaf pottery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-124": {
+   "answer": "Tell Arpachiyah",
+   "title": "Tell Arpachiyah",
+   "url": "https://en.wikipedia.org/wiki/Tell_Arpachiyah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-125": {
+   "answer": "exchange networks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-126": {
+   "answer": "obsidian",
+   "title": "Obsidian",
+   "url": "https://en.wikipedia.org/wiki/Obsidian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-127": {
+   "answer": "sedentism",
+   "title": "Sedentism",
+   "url": "https://en.wikipedia.org/wiki/Sedentism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-128": {
+   "answer": "Neolithic household",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-129": {
+   "answer": "intramural burial",
+   "title": "Intramural burial",
+   "url": "https://en.wikipedia.org/wiki/Intramural_burial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-130": {
+   "answer": "female figurines",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-151": {
+   "answer": "ophidian figurines",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Ophidian figurines",
+   "target": "Ubaid period#Figurines"
+  },
+  "me-152": {
+   "answer": "Late Chalcolithic",
+   "title": "Chalcolithic",
+   "url": "https://en.wikipedia.org/wiki/Chalcolithic",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Late Chalcolithic"
+  },
+  "me-153": {
+   "answer": "radiocarbon dating",
+   "title": "Radiocarbon dating",
+   "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-154": {
+   "answer": "social complexity",
+   "title": "Social complexity",
+   "url": "https://en.wikipedia.org/wiki/Social_complexity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-155": {
+   "answer": "archaeological culture",
+   "title": "Archaeological culture",
+   "url": "https://en.wikipedia.org/wiki/Archaeological_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-141": {
+   "answer": "tripartite house",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prehistory of Mesopotamia",
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "Ubaid period",
+    "Uruk"
+   ]
+  },
+  "me-142": {
+   "answer": "natural levee",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Natural levee",
+   "target": "Levee#Natural levee"
+  },
+  "me-143": {
+   "answer": "chiefdom",
+   "title": "Chiefdom",
+   "url": "https://en.wikipedia.org/wiki/Chiefdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-144": {
+   "answer": "social inequality",
+   "title": "Social inequality",
+   "url": "https://en.wikipedia.org/wiki/Social_inequality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-145": {
+   "answer": "Tepe Gawra",
+   "title": "Tepe Gawra",
+   "url": "https://en.wikipedia.org/wiki/Tepe_Gawra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-146": {
+   "answer": "Ubaid expansion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ubaid period",
+    "History of Mesopotamia",
+    "Late Neolithic",
+    "Sumer",
+    "Prehistory of Mesopotamia"
+   ]
+  },
+  "me-147": {
+   "answer": "Persian Gulf",
+   "title": "Persian Gulf",
+   "url": "https://en.wikipedia.org/wiki/Persian_Gulf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-148": {
+   "answer": "reed boat",
+   "title": "Reed boat",
+   "url": "https://en.wikipedia.org/wiki/Reed_boat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-149": {
+   "answer": "Eridu cemetery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eridu",
+    "Ubaid period",
+    "Sumer",
+    "Prehistory of Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-150": {
+   "answer": "artificial cranial deformation",
+   "title": "Artificial cranial deformation",
+   "url": "https://en.wikipedia.org/wiki/Artificial_cranial_deformation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-156": {
+   "answer": "Uruk period",
+   "title": "Uruk period",
+   "url": "https://en.wikipedia.org/wiki/Uruk_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-157": {
+   "answer": "Uruk",
+   "title": "Uruk",
+   "url": "https://en.wikipedia.org/wiki/Uruk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-158": {
+   "answer": "primate city",
+   "title": "Primate city",
+   "url": "https://en.wikipedia.org/wiki/Primate_city",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-159": {
+   "answer": "Eanna",
+   "title": "Eanna",
+   "url": "https://en.wikipedia.org/wiki/Eanna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-160": {
+   "answer": "monumental architecture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "Architecture",
+    "Upper Mesopotamia",
+    "Vestibule (architecture)"
+   ]
+  },
+  "me-161": {
+   "answer": "clay cone mosaic",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-162": {
+   "answer": "White Temple",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-163": {
+   "answer": "potter's wheel",
+   "title": "Potter's wheel",
+   "url": "https://en.wikipedia.org/wiki/Potter's_wheel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-164": {
+   "answer": "bevelled-rim bowl",
+   "title": "Beveled rim bowl",
+   "url": "https://en.wikipedia.org/wiki/Beveled_rim_bowl",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-165": {
+   "answer": "bread mould",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "History of beer",
+    "Cottage cheese",
+    "Easter egg",
+    "Ancient Israelite cuisine"
+   ]
+  },
+  "me-166": {
+   "answer": "ration system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Proto-cuneiform",
+    "History of Mesopotamia",
+    "Military rations",
+    "Beveled rim bowl",
+    "Jemdet Nasr period"
+   ]
+  },
+  "me-167": {
+   "answer": "clay sealing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "Jemdet Nasr period",
+    "History of Mesopotamia",
+    "Indo-Mesopotamia relations",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-168": {
+   "answer": "clay tokens",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clay tablet",
+    "Uruk period",
+    "Prehistory of Mesopotamia",
+    "Proto-cuneiform",
+    "Bulla (seal)"
+   ]
+  },
+  "me-169": {
+   "answer": "token theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of ancient numeral systems",
+    "Uruk period",
+    "Egypt–Mesopotamia relations",
+    "Ubaid period",
+    "Bulla (seal)"
+   ]
+  },
+  "me-170": {
+   "answer": "clay bulla",
+   "title": "Bulla (seal)",
+   "url": "https://en.wikipedia.org/wiki/Bulla_(seal)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-171": {
+   "answer": "stamp seal",
+   "title": "Stamp seal",
+   "url": "https://en.wikipedia.org/wiki/Stamp_seal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-172": {
+   "answer": "cylinder seal",
+   "title": "Cylinder seal",
+   "url": "https://en.wikipedia.org/wiki/Cylinder_seal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-173": {
+   "answer": "priest-king of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-174": {
+   "answer": "logogram",
+   "title": "Logogram",
+   "url": "https://en.wikipedia.org/wiki/Logogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-175": {
+   "answer": "Uruk IV tablets",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-176": {
+   "answer": "Kushim",
+   "title": "Kushim (Uruk period)",
+   "url": "https://en.wikipedia.org/wiki/Kushim_(Uruk_period)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-177": {
+   "answer": "lexical lists",
+   "title": "Lexical lists",
+   "url": "https://en.wikipedia.org/wiki/Lexical_lists",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-178": {
+   "answer": "Uruk expansion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-179": {
+   "answer": "Hacinebi",
+   "title": "Hacınebi Tepe",
+   "url": "https://en.wikipedia.org/wiki/Hac%C4%B1nebi_Tepe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-180": {
+   "answer": "Habuba Kabira",
+   "title": "Habuba Kabira",
+   "url": "https://en.wikipedia.org/wiki/Habuba_Kabira",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-181": {
+   "answer": "world-systems theory",
+   "title": "World-systems theory",
+   "url": "https://en.wikipedia.org/wiki/World-systems_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-182": {
+   "answer": "Uruk collapse",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-183": {
+   "answer": "Jemdet Nasr period",
+   "title": "Jemdet Nasr period",
+   "url": "https://en.wikipedia.org/wiki/Jemdet_Nasr_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-184": {
+   "answer": "state formation",
+   "title": "State formation",
+   "url": "https://en.wikipedia.org/wiki/State_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-185": {
+   "answer": "Urban Revolution",
+   "title": "Urban revolution",
+   "url": "https://en.wikipedia.org/wiki/Urban_revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-186": {
+   "answer": "Tell Brak",
+   "title": "Tell Brak",
+   "url": "https://en.wikipedia.org/wiki/Tell_Brak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-187": {
+   "answer": "urbanism",
+   "title": "Urbanism",
+   "url": "https://en.wikipedia.org/wiki/Urbanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-188": {
+   "answer": "water transport",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-189": {
+   "answer": "water management",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Water management",
+   "target": "Water resources#Water resource management"
+  },
+  "me-190": {
+   "answer": "hydraulic hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-191": {
+   "answer": "small-scale irrigation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-192": {
+   "answer": "agricultural surplus",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "me-193": {
+   "answer": "craft specialisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-194": {
+   "answer": "social stratification",
+   "title": "Social stratification",
+   "url": "https://en.wikipedia.org/wiki/Social_stratification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-195": {
+   "answer": "great organisations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-196": {
+   "answer": "temple household",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none"
+  },
+  "me-197": {
+   "answer": "urban planning",
+   "title": "Urban planning",
+   "url": "https://en.wikipedia.org/wiki/Urban_planning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-198": {
+   "answer": "city walls",
+   "title": "Defensive wall",
+   "url": "https://en.wikipedia.org/wiki/Defensive_wall",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "City walls"
+  },
+  "me-199": {
+   "answer": "hinterland",
+   "title": "Hinterland",
+   "url": "https://en.wikipedia.org/wiki/Hinterland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-200": {
+   "answer": "population density",
+   "title": "Population density",
+   "url": "https://en.wikipedia.org/wiki/Population_density",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-201": {
+   "answer": "granary",
+   "title": "Granary",
+   "url": "https://en.wikipedia.org/wiki/Granary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-202": {
+   "answer": "infectious disease",
+   "title": "Infection",
+   "url": "https://en.wikipedia.org/wiki/Infection",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Infectious disease"
+  },
+  "me-203": {
+   "answer": "central place theory",
+   "title": "Central place theory",
+   "url": "https://en.wikipedia.org/wiki/Central_place_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-204": {
+   "answer": "peer polity interaction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Arameans",
+    "History of writing",
+    "History of money",
+    "History of Pakistan",
+    "Philistia"
+   ]
+  },
+  "me-205": {
+   "answer": "bureaucracy",
+   "title": "Bureaucracy",
+   "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-206": {
+   "answer": "primary state",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Uruk period",
+    "4th millennium BC",
+    "Israel",
+    "Music of Mesopotamia"
+   ]
+  },
+  "me-207": {
+   "answer": "Egypt–Mesopotamia relations",
+   "title": "Egypt–Mesopotamia relations",
+   "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-208": {
+   "answer": "Indus Valley Civilisation",
+   "title": "Indus Valley Civilisation",
+   "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-209": {
+   "answer": "independent invention",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Independent invention",
+   "suggestions": []
+  },
+  "me-210": {
+   "answer": "sociocultural evolution",
+   "title": "Sociocultural evolution",
+   "url": "https://en.wikipedia.org/wiki/Sociocultural_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-211": {
+   "answer": "Sumer",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-212": {
+   "answer": "Sumerian origins",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Sumer",
+    "Sumerian problem",
+    "Sumerian cuisine",
+    "History of Sumer"
+   ]
+  },
+  "me-213": {
+   "answer": "Sumerian problem",
+   "title": "Sumerian problem",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-214": {
+   "answer": "emesal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Emesal",
+   "target": "Sumerian language#Dialects"
+  },
+  "me-215": {
+   "answer": "agglutination",
+   "title": "Agglutination",
+   "url": "https://en.wikipedia.org/wiki/Agglutination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-216": {
+   "answer": "Sprachbund",
+   "title": "Sprachbund",
+   "url": "https://en.wikipedia.org/wiki/Sprachbund",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-217": {
+   "answer": "bilingualism",
+   "title": "Multilingualism",
+   "url": "https://en.wikipedia.org/wiki/Multilingualism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bilingualism"
+  },
+  "me-218": {
+   "answer": "language death",
+   "title": "Language death",
+   "url": "https://en.wikipedia.org/wiki/Language_death",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-219": {
+   "answer": "classical language",
+   "title": "Classical language",
+   "url": "https://en.wikipedia.org/wiki/Classical_language",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-220": {
+   "answer": "Sumerian identity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumer",
+    "Gutian rule in Mesopotamia",
+    "History of Sumer",
+    "Third Dynasty of Ur",
+    "Early Dynastic Period (Mesopotamia)"
+   ]
+  },
+  "me-221": {
+   "answer": "Kengir",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "me-222": {
+   "answer": "black-headed people",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Indo-Mesopotamia relations",
+    "History of Mesopotamia",
+    "Sumer",
+    "Music of Mesopotamia"
+   ]
+  },
+  "me-223": {
+   "answer": "ethnicity",
+   "title": "Ethnicity",
+   "url": "https://en.wikipedia.org/wiki/Ethnicity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-224": {
+   "answer": "Anunnaki",
+   "title": "Anunnaki",
+   "url": "https://en.wikipedia.org/wiki/Anunnaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-225": {
+   "answer": "Sumerian kingship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "Gutian rule in Mesopotamia",
+    "Third Dynasty of Ur"
+   ]
+  },
+  "me-226": {
+   "answer": "city quarters",
+   "title": "Quarter (urban subdivision)",
+   "url": "https://en.wikipedia.org/wiki/Quarter_(urban_subdivision)",
+   "via": "variant",
+   "status": "redirect-broader",
+   "from": "City quarter"
+  },
+  "me-227": {
+   "answer": "Sumerian art",
+   "title": "Art of Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Art_of_Mesopotamia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sumerian art"
+  },
+  "me-228": {
+   "answer": "Sumerian sculpture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumer",
+    "Sumerian problem",
+    "Mesopotamia",
+    "Tell Asmar Hoard",
+    "Third Dynasty of Ur"
+   ]
+  },
+  "me-229": {
+   "answer": "votive statue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Early Dynastic Period (Mesopotamia)",
+    "Art of Mesopotamia",
+    "Mesopotamia",
+    "Akkadian Empire",
+    "Gudea"
+   ]
+  },
+  "me-230": {
+   "answer": "Sumerian music",
+   "title": "Music of Mesopotamia",
+   "url": "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sumerian music"
+  },
+  "me-231": {
+   "answer": "kaunakes",
+   "title": "Kaunakes",
+   "url": "https://en.wikipedia.org/wiki/Kaunakes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-232": {
+   "answer": "household archaeology",
+   "title": "Household archaeology",
+   "url": "https://en.wikipedia.org/wiki/Household_archaeology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-233": {
+   "answer": "Sumerogram",
+   "title": "Sumerogram",
+   "url": "https://en.wikipedia.org/wiki/Sumerogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-234": {
+   "answer": "Sumerian literature",
+   "title": "Sumerian literature",
+   "url": "https://en.wikipedia.org/wiki/Sumerian_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-235": {
+   "answer": "Shinar",
+   "title": "Shinar",
+   "url": "https://en.wikipedia.org/wiki/Shinar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-236": {
+   "answer": "Early Dynastic period",
+   "title": "Early Dynastic Period (Mesopotamia)",
+   "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-237": {
+   "answer": "Early Dynastic III",
+   "title": "Early Dynastic Period (Mesopotamia)",
+   "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Early Dynastic III"
+  },
+  "me-238": {
+   "answer": "Sumerian city-state",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "Sumerian city-state",
+   "target": "List of cities of the ancient Near East"
+  },
+  "me-239": {
+   "answer": "Kish",
+   "title": "Kish (Sumer)",
+   "url": "https://en.wikipedia.org/wiki/Kish_(Sumer)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-240": {
+   "answer": "First Dynasty of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "First Dynasty of Uruk",
+   "target": "Uruk#First dynasty of Uruk"
+  },
+  "me-241": {
+   "answer": "First Dynasty of Ur",
+   "title": "First Dynasty of Ur",
+   "url": "https://en.wikipedia.org/wiki/First_Dynasty_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-242": {
+   "answer": "Royal Cemetery of Ur",
+   "title": "Royal Cemetery at Ur",
+   "url": "https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Royal Cemetery of Ur"
+  },
+  "me-243": {
+   "answer": "retainer sacrifice",
+   "title": "Human sacrifice",
+   "url": "https://en.wikipedia.org/wiki/Human_sacrifice",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Retainer sacrifice"
+  },
+  "me-244": {
+   "answer": "Puabi",
+   "title": "Puabi",
+   "url": "https://en.wikipedia.org/wiki/Puabi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-245": {
+   "answer": "Standard of Ur",
+   "title": "Standard of Ur",
+   "url": "https://en.wikipedia.org/wiki/Standard_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-246": {
+   "answer": "Royal Game of Ur",
+   "title": "Royal Game of Ur",
+   "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-247": {
+   "answer": "Lagash",
+   "title": "Lagash",
+   "url": "https://en.wikipedia.org/wiki/Lagash",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-248": {
+   "answer": "Stele of the Vultures",
+   "title": "Stele of the Vultures",
+   "url": "https://en.wikipedia.org/wiki/Stele_of_the_Vultures",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-249": {
+   "answer": "Umma–Lagash war",
+   "title": "Umma–Lagash war",
+   "url": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-250": {
+   "answer": "Eannatum",
+   "title": "Eannatum",
+   "url": "https://en.wikipedia.org/wiki/Eannatum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-251": {
+   "answer": "Entemena",
+   "title": "Entemena",
+   "url": "https://en.wikipedia.org/wiki/Entemena",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-252": {
+   "answer": "Urukagina",
+   "title": "Urukagina",
+   "url": "https://en.wikipedia.org/wiki/Urukagina",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-253": {
+   "answer": "Reforms of Urukagina",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Urukagina",
+    "Early Dynastic Period (Mesopotamia)",
+    "Sumer",
+    "Code of Hammurabi",
+    "Ningirsu"
+   ]
+  },
+  "me-254": {
+   "answer": "Lugalzagesi",
+   "title": "Lugal-zage-si",
+   "url": "https://en.wikipedia.org/wiki/Lugal-zage-si",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-255": {
+   "answer": "Sumerian warfare",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Warfare in Sumer",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "History of Sumer",
+    "Gutian rule in Mesopotamia"
+   ]
+  },
+  "me-256": {
+   "answer": "socketed axe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dilmun",
+    "Chagar Bazar",
+    "Bani Surmah",
+    "Luristan bronze",
+    "Ancient history"
+   ]
+  },
+  "me-257": {
+   "answer": "kunga",
+   "title": "Kunga (equid)",
+   "url": "https://en.wikipedia.org/wiki/Kunga_(equid)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-258": {
+   "answer": "Walls of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Uruk period",
+    "Uruk",
+    "Early Dynastic Period (Mesopotamia)",
+    "Architecture of Mesopotamia",
+    "Sumer"
+   ]
+  },
+  "me-259": {
+   "answer": "Temple Oval",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Architecture of Mesopotamia",
+    "Ziggurat",
+    "Khafajah",
+    "Prehistory of Mesopotamia",
+    "Nippur"
+   ]
+  },
+  "me-260": {
+   "answer": "Tell Asmar Hoard",
+   "title": "Tell Asmar Hoard",
+   "url": "https://en.wikipedia.org/wiki/Tell_Asmar_Hoard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-261": {
+   "answer": "lost-wax casting",
+   "title": "Lost-wax casting",
+   "url": "https://en.wikipedia.org/wiki/Lost-wax_casting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-262": {
+   "answer": "Sumerian economy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of Sumer",
+    "Sumer",
+    "List of Mesopotamian dynasties",
+    "Art of Mesopotamia",
+    "Mesopotamia"
+   ]
+  },
+  "me-263": {
+   "answer": "Instructions of Shuruppak",
+   "title": "Instructions of Shuruppak",
+   "url": "https://en.wikipedia.org/wiki/Instructions_of_Shuruppak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-264": {
+   "answer": "Abu Salabikh",
+   "title": "Abu Salabikh",
+   "url": "https://en.wikipedia.org/wiki/Abu_Salabikh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-265": {
+   "answer": "Battle of Uruk",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Battle of Uruk",
+   "target": "Sargon of Akkad#Nippur inscription"
+  },
+  "me-266": {
+   "answer": "city-state",
+   "title": "City-state",
+   "url": "https://en.wikipedia.org/wiki/City-state",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-267": {
+   "answer": "sanga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Sanga",
+   "suggestions": [
+    "Sanga District",
+    "Nasiksthan Sanga",
+    "Rana Sanga",
+    "Sanga, Angola",
+    "Sanga, Bhiwani",
+    "Sanga, Gabon"
+   ]
+  },
+  "me-268": {
+   "answer": "lugal",
+   "title": "Lugal",
+   "url": "https://en.wikipedia.org/wiki/Lugal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-269": {
+   "answer": "royal titles",
+   "title": "Akkadian royal titulary",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_royal_titulary",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-270": {
+   "answer": "ensi",
+   "title": "Ensi (Sumerian)",
+   "url": "https://en.wikipedia.org/wiki/Ensi_(Sumerian)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-271": {
+   "answer": "Enmebaragesi",
+   "title": "Enmebaragesi",
+   "url": "https://en.wikipedia.org/wiki/Enmebaragesi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-272": {
+   "answer": "antediluvian kings",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Noah",
+    "Dumuzid",
+    "Epic of Gilgamesh",
+    "Alulim"
+   ]
+  },
+  "me-273": {
+   "answer": "theocracy",
+   "title": "Theocracy",
+   "url": "https://en.wikipedia.org/wiki/Theocracy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-274": {
+   "answer": "political legitimacy",
+   "title": "Political legitimacy",
+   "url": "https://en.wikipedia.org/wiki/Political_legitimacy",
+   "via": "answer",
+   "status": "ok"
+  },
+  "me-275": {
+   "answer": "sacred marriage",
+   "title": "Hieros gamos",
+   "url": "https://en.wikipedia.org/wiki/Hieros_gamos",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sacred marriage"
+  },
+  "me-276": {
+   "answer": "royal ideology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Indo-Mesopotamia relations",
+    "Early Dynastic Period (Mesopotamia)",
+    "Akkadian royal titulary",
+    "Akkadian Empire",
+    "Uruk period"
+   ]
+  },
+  "me-277": {
+   "answer": "Ur-Nanshe",
+   "title": "Ur-Nanshe",
+   "url": "https://en.wikipedia.org/wiki/Ur-Nanshe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-278": {
+   "answer": "royal justice",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "me-279": {
+   "answer": "shepherd king",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Shepherd",
+    "Psalm 23",
+    "Sumerian King List",
+    "Dumuzid"
+   ]
+  },
+  "me-280": {
+   "answer": "royal household",
+   "title": "Royal household",
+   "url": "https://en.wikipedia.org/wiki/Royal_household",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-281": {
+   "answer": "e-gal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dur-Kurigalzu",
+    "Mesopotamian campaign",
+    "Architecture of Mesopotamia",
+    "History of Sumer",
+    "Gugalanna"
+   ]
+  },
+  "me-282": {
+   "answer": "palace economy",
+   "title": "Palace economy",
+   "url": "https://en.wikipedia.org/wiki/Palace_economy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-283": {
+   "answer": "city assembly",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prehistory of Mesopotamia",
+    "Arab conquest of Mesopotamia",
+    "Uruk period",
+    "Ancient Mesopotamian religion",
+    "City"
+   ]
+  },
+  "me-284": {
+   "answer": "primitive democracy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-285": {
+   "answer": "city elders",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mesopotamia",
+    "Early Dynastic Period (Mesopotamia)",
+    "Geography of Mesopotamia",
+    "Prehistory of Mesopotamia",
+    "Arab conquest of Mesopotamia"
+   ]
+  },
+  "me-286": {
+   "answer": "customary law",
+   "title": "Customary law",
+   "url": "https://en.wikipedia.org/wiki/Customary_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-287": {
+   "answer": "royal edict",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-288": {
+   "answer": "amargi",
+   "title": "Ama-gi",
+   "url": "https://en.wikipedia.org/wiki/Ama-gi",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Amargi"
+  },
+  "me-289": {
+   "answer": "misharum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "me-290": {
+   "answer": "Kengir League",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ancient City Seals",
+    "Kesh (Sumer)",
+    "Konar Sandal",
+    "List of conflicts in Asia"
+   ]
+  },
+  "me-291": {
+   "answer": "Ebla–Abarsal treaty",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Treaty between Ebla and Abarsal",
+    "Abarsal",
+    "Early Dynastic Period (Mesopotamia)",
+    "Ebla",
+    "Code of Hammurabi"
+   ]
+  },
+  "me-292": {
+   "answer": "King of Kish",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sumerian King List",
+    "Kish tablet",
+    "Early Dynastic Period (Mesopotamia)",
+    "Kish (Sumer)",
+    "Sargon of Akkad"
+   ]
+  },
+  "me-293": {
+   "answer": "King of Sumer and Akkad",
+   "title": "King of Sumer and Akkad",
+   "url": "https://en.wikipedia.org/wiki/King_of_Sumer_and_Akkad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-294": {
+   "answer": "Tummal Inscription",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Tummal Inscription",
+   "target": "Tummal#Tummal Inscription"
+  },
+  "me-295": {
+   "answer": "political fragmentation",
+   "title": "Political fragmentation",
+   "url": "https://en.wikipedia.org/wiki/Political_fragmentation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-296": {
+   "answer": "Inanna and Enki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Inanna and Enki",
+   "target": "Enki#Enki and Inanna"
+  },
+  "me-297": {
+   "answer": "Warka",
+   "title": "Uruk",
+   "url": "https://en.wikipedia.org/wiki/Uruk",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "me-298": {
+   "answer": "Ur",
+   "title": "Ur",
+   "url": "https://en.wikipedia.org/wiki/Ur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-299": {
+   "answer": "temenos",
+   "title": "Temenos",
+   "url": "https://en.wikipedia.org/wiki/Temenos",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "me-300": {
+   "answer": "Nippur",
+   "title": "Nippur",
+   "url": "https://en.wikipedia.org/wiki/Nippur",
+   "via": "glossary",
+   "status": "ok"
   },
   "gin-020": {
    "answer": "Jammu and Kashmir",

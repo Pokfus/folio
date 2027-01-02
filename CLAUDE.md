@@ -257,7 +257,7 @@ have not this session.
 
 | collection or deck | id | prefix | plan | decks / leaves | state |
 |---|---|---|---|---|---|
-| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete |
+| World History | `col-8` | `wh-` | `docs/world-history-card-plan.md` | 8 / 39 | complete; all 1000 through the combined audit with a second reading, Dec 2026 (records: `docs/full-audits/wh-001-100.md` … `wh-901-1000.md`) |
 
 📖 `docs/wh-refinement-audit.md` — READ BEFORE TOUCHING ANY `wh-` CARD (the Oct 2026 refinement: Greece's rules plus deep time, batches, ledger; `node .claude/wh-audit.js`). 📖 `docs/wh-chronology.md` — READ BEFORE WRITING A DATE ON A `wh-` CARD.
 
@@ -299,7 +299,7 @@ have not this session.
 | Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`200` written, next is `ec-201` |
 | Korea | `korea` | `ko-` | `docs/korea-card-plan.md` | 9 / 43 | live |
 | France | `france` | `fr-` | `docs/france-card-plan.md` | 9 / 43 | live: `fr-001`–`100` written, next is `fr-101` |
-| Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | live, `me-001`–`me-100` written, next is `me-101` |
+| Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | live, `me-001`–`me-300` written, next is `me-301` |
 | Visual Art | `art` | `art-` | `docs/art-card-plan.md` | 9 / 39 | 30 cards, contiguous — next is `art-031`; not a history collection (artwork-card format) |
 | Geography | `geo-us` | `geo-` | `docs/geography-card-plan.md` | 5 / 5 | complete: map decks, plus water (`geo-801`–`840`) and mountains (`geo-901`–`940`), map questions on a locator (`locator.ask`, `cardLocatorFront`) |
 | World Geography | `geo-world` | `gw-` | `docs/world-geography-card-plan.md` | 5 / 5 | complete but 3 deferred: map decks, plus water (`gw-801`–`850`), mountains (`gw-901`–`950`) and the largest islands (`gw-301`–`330`, 2026-11-19), map questions on a locator |

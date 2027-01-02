@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12190 | the title is the article |
-| `redirect-variant` | 667 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 123 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12313 | the title is the article |
+| `redirect-variant` | 654 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1170 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 327 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 124 | only a disambiguation page; no link could be chosen |
-| `none` | 1861 | nothing matched; no link |
+| `redirect-broader` | 1173 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 334 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
+| `none` | 1946 | nothing matched; no link |
 
-**14176 of 16501 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14283 of 16701 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1170)
+## Redirected to a differently named article — check each (1173)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -468,7 +468,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `in-431` **Abu'l-Fazl** → [Abul Fazl](https://en.wikipedia.org/wiki/Abul_Fazl) (from `Abu'l-Fazl`)
 - `in-444` **Jahangirnama** → [Tuzk-e-Jahangiri](https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri) (from `Jahangirnama`)
 - `in-466` **Maratha War of Independence** → [Deccan wars](https://en.wikipedia.org/wiki/Deccan_wars) (from `Maratha War of Independence`)
-- `in-471` **Umara** → [Emir](https://en.wikipedia.org/wiki/Emir) (from `Umara`)
 - `in-473` **Mughal economy** → [Economy of the Mughal Empire](https://en.wikipedia.org/wiki/Economy_of_the_Mughal_Empire) (from `Mughal economy`)
 - `in-485` **Baji Rao I** → [Bajirao I](https://en.wikipedia.org/wiki/Bajirao_I) (from `Baji Rao I`)
 - `in-486` **Maratha Confederacy** → [Maratha Empire](https://en.wikipedia.org/wiki/Maratha_Empire) (from `Maratha Confederacy`)
@@ -539,22 +538,17 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-023` **Final Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Final Jōmon`)
 - `jp-027` **Koropokkuru** → [Korpokkur](https://en.wikipedia.org/wiki/Korpokkur) (from `Koropokkuru`)
 - `jp-032` **wet-rice agriculture** → [Paddy field](https://en.wikipedia.org/wiki/Paddy_field) (from `Wet-rice agriculture`)
-- `jp-042` **Hou Han shu** → [Book of the Later Han](https://en.wikipedia.org/wiki/Book_of_the_Later_Han) (from `Hou Han shu`)
 - `jp-051` **Yamato polity** → [Yamato Kingship](https://en.wikipedia.org/wiki/Yamato_Kingship) (from `Yamato polity`)
 - `jp-054` **Baekje** → [Paekche](https://en.wikipedia.org/wiki/Paekche) (from `Baekje`)
-- `jp-068` **kenzuishi** → [Japanese missions to Imperial China](https://en.wikipedia.org/wiki/Japanese_missions_to_Imperial_China) (from `Kenzuishi`)
 - `jp-080` **tennō** → [Emperor of Japan](https://en.wikipedia.org/wiki/Emperor_of_Japan) (from `Tennō`)
-- `jp-084` **Kuratsukuri no Tori** → [Tori Busshi](https://en.wikipedia.org/wiki/Tori_Busshi) (from `Kuratsukuri no Tori`)
-- `jp-085` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
+- `jp-091` **Great Buddha of Nara** → [Tōdai-ji](https://en.wikipedia.org/wiki/T%C5%8Ddai-ji) (from `Great Buddha of Nara`)
 - `jp-095` **Ganjin** → [Jianzhen](https://en.wikipedia.org/wiki/Jianzhen) (from `Ganjin`)
-- `jp-131` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
+- `jp-100` **Emperor Jinmu** → [Emperor Jimmu](https://en.wikipedia.org/wiki/Emperor_Jimmu) (from `Emperor Jinmu`)
 - `jp-151` **nikki bungaku** → [Poetic diary](https://en.wikipedia.org/wiki/Poetic_diary) (from `Nikki bungaku`)
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
 - `jp-231` **Great Buddha of Kamakura** → [Kōtoku-in](https://en.wikipedia.org/wiki/K%C5%8Dtoku-in) (from `Great Buddha of Kamakura`)
 - `jp-250` **Issan Ichinei** → [Yishan Yining](https://en.wikipedia.org/wiki/Yishan_Yining) (from `Issan Ichinei`)
-- `jp-292` **chanoyu** → [Japanese tea ceremony](https://en.wikipedia.org/wiki/Japanese_tea_ceremony) (from `Chanoyu`)
-- `jp-296` **karesansui** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Karesansui`)
-- `jp-298` **suibokuga** → [Ink wash painting](https://en.wikipedia.org/wiki/Ink_wash_painting) (from `Suibokuga`)
+- `jp-296` **Japanese rock garden** → [Japanese dry garden](https://en.wikipedia.org/wiki/Japanese_dry_garden) (from `Japanese rock garden`)
 - `jp-305` **Ise Grand Shrine** → [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine) (from `Ise Grand Shrine`)
 - `jp-341` **Iwami Ginzan** → [Iwami Ginzan Silver Mine](https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine) (from `Iwami Ginzan`)
 - `jp-364` **Twenty-Six Martyrs of Japan** → [26 Martyrs of Japan](https://en.wikipedia.org/wiki/26_Martyrs_of_Japan) (from `Twenty-Six Martyrs of Japan`)
@@ -735,6 +729,21 @@ The answer redirects to an article with another name. Most are the same subject 
 - `me-064` **survival bias** → [Survivorship bias](https://en.wikipedia.org/wiki/Survivorship_bias) (from `Survival bias`)
 - `me-068` **Mesopotamian chronology** → [Chronology of the ancient Near East](https://en.wikipedia.org/wiki/Chronology_of_the_ancient_Near_East) (from `Mesopotamian chronology`)
 - `me-078` **Assyriologist** → [Assyriology](https://en.wikipedia.org/wiki/Assyriology) (from `Assyriologist`)
+- `me-114` **domestication of animals** → [Domestication of vertebrates](https://en.wikipedia.org/wiki/Domestication_of_vertebrates) (from `Domestication of animals`)
+- `me-133` **alluviation** → [Aggradation](https://en.wikipedia.org/wiki/Aggradation) (from `Alluviation`)
+- `me-135` **Neolithic package** → [Neolithic Revolution](https://en.wikipedia.org/wiki/Neolithic_Revolution) (from `Neolithic package`)
+- `me-152` **Late Chalcolithic** → [Chalcolithic](https://en.wikipedia.org/wiki/Chalcolithic) (from `Late Chalcolithic`)
+- `me-198` **city walls** → [Defensive wall](https://en.wikipedia.org/wiki/Defensive_wall) (from `City walls`)
+- `me-202` **infectious disease** → [Infection](https://en.wikipedia.org/wiki/Infection) (from `Infectious disease`)
+- `me-217` **bilingualism** → [Multilingualism](https://en.wikipedia.org/wiki/Multilingualism) (from `Bilingualism`)
+- `me-226` **city quarters** → [Quarter (urban subdivision)](https://en.wikipedia.org/wiki/Quarter_(urban_subdivision)) (from `City quarter`)
+- `me-227` **Sumerian art** → [Art of Mesopotamia](https://en.wikipedia.org/wiki/Art_of_Mesopotamia) (from `Sumerian art`)
+- `me-230` **Sumerian music** → [Music of Mesopotamia](https://en.wikipedia.org/wiki/Music_of_Mesopotamia) (from `Sumerian music`)
+- `me-237` **Early Dynastic III** → [Early Dynastic Period (Mesopotamia)](https://en.wikipedia.org/wiki/Early_Dynastic_Period_(Mesopotamia)) (from `Early Dynastic III`)
+- `me-242` **Royal Cemetery of Ur** → [Royal Cemetery at Ur](https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur) (from `Royal Cemetery of Ur`)
+- `me-243` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
+- `me-275` **sacred marriage** → [Hieros gamos](https://en.wikipedia.org/wiki/Hieros_gamos) (from `Sacred marriage`)
+- `me-288` **amargi** → [Ama-gi](https://en.wikipedia.org/wiki/Ama-gi) (from `Amargi`)
 - `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -955,15 +964,10 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ru-130` **Ivan Kalita** → [Ivan I of Moscow](https://en.wikipedia.org/wiki/Ivan_I_of_Moscow) (from `Ivan Kalita`)
 - `ru-133` **Metropolitan Alexius** → [Alexius, Metropolitan of Kiev](https://en.wikipedia.org/wiki/Alexius,_Metropolitan_of_Kiev) (from `Metropolitan Alexius`)
 - `ru-136` **Simeon the Proud** → [Simeon of Moscow](https://en.wikipedia.org/wiki/Simeon_of_Moscow) (from `Simeon the Proud`)
-- `ru-174` **Moscow Kremlin** → [Kremlin](https://en.wikipedia.org/wiki/Kremlin) (from `Moscow Kremlin`)
-- `ru-178` **Mengli Giray** → [Meñli I Giray](https://en.wikipedia.org/wiki/Me%C3%B1li_I_Giray) (from `Mengli Giray`)
-- `ru-179` **Judaisers** → [Judaizers](https://en.wikipedia.org/wiki/Judaizers) (from `Judaisers`)
 - `ru-180` **Joseph of Volokolamsk** → [Joseph Volotsky](https://en.wikipedia.org/wiki/Joseph_Volotsky) (from `Joseph of Volokolamsk`)
 - `ru-181` **Nil Sorsky** → [Nilus of Sora](https://en.wikipedia.org/wiki/Nilus_of_Sora) (from `Nil Sorsky`)
-- `ru-183` **Third Rome** → [Succession of the Roman Empire](https://en.wikipedia.org/wiki/Succession_of_the_Roman_Empire) (from `Third Rome`)
 - `ru-184` **Vasily III** → [Vasili III of Russia](https://en.wikipedia.org/wiki/Vasili_III_of_Russia) (from `Vasily III`)
 - `ru-186` **Grand Principality of Ryazan** → [Principality of Ryazan](https://en.wikipedia.org/wiki/Principality_of_Ryazan) (from `Grand Principality of Ryazan`)
-- `ru-190` **Rerum Moscoviticarum Commentarii** → [Notes on Muscovite Affairs](https://en.wikipedia.org/wiki/Notes_on_Muscovite_Affairs) (from `Rerum Moscoviticarum Commentarii`)
 - `ru-214` **Metropolitan Philip** → [Philip II, Metropolitan of Moscow](https://en.wikipedia.org/wiki/Philip_II,_Metropolitan_of_Moscow) (from `Metropolitan Philip`)
 - `ru-235` **Vasily IV** → [Vasili IV of Russia](https://en.wikipedia.org/wiki/Vasili_IV_of_Russia) (from `Vasily IV`)
 - `ru-236` **Bolotnikov rebellion** → [Ivan Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) (from `Bolotnikov rebellion`)
@@ -973,13 +977,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ru-262` **Raskol** → [Schism of the Russian Church](https://en.wikipedia.org/wiki/Schism_of_the_Russian_Church) (from `Raskol`)
 - `ru-272` **Stepan Razin** → [Stenka Razin](https://en.wikipedia.org/wiki/Stenka_Razin) (from `Stepan Razin`)
 - `ru-294` **Pruth River Campaign** → [Russo-Turkish War (1710–1713)](https://en.wikipedia.org/wiki/Russo-Turkish_War_(1710%E2%80%931713)) (from `Pruth River Campaign`)
-- `ru-311` **Tsarevich Alexei** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei`)
+- `ru-311` **Tsarevich Alexei Petrovich** → [Alexei Petrovich, Tsarevich of Russia](https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia) (from `Tsarevich Alexei Petrovich`)
 - `ru-353` **annexation of the Crimean Khanate** → [1783 Russian annexation of Crimea](https://en.wikipedia.org/wiki/1783_Russian_annexation_of_Crimea) (from `Annexation of the Crimean Khanate`)
 - `ru-354` **New Russia** → [Novorossiya](https://en.wikipedia.org/wiki/Novorossiya) (from `New Russia`)
 - `ru-368` **Charter to the Nobility** → [Charter to the Gentry](https://en.wikipedia.org/wiki/Charter_to_the_Gentry) (from `Charter to the Nobility`)
 - `ru-372` **Russian America** → [Russian colonization of North America](https://en.wikipedia.org/wiki/Russian_colonization_of_North_America) (from `Russian America`)
 - `ru-376` **Freemasonry in Russia** → [History of Freemasonry in Russia](https://en.wikipedia.org/wiki/History_of_Freemasonry_in_Russia) (from `Freemasonry in Russia`)
-- `ru-380` **Mikhailovsky Castle** → [Saint Michael's Castle](https://en.wikipedia.org/wiki/Saint_Michael's_Castle) (from `Mikhailovsky Castle`)
 - `ru-414` **Alexey Arakcheyev** → [Aleksey Arakcheyev](https://en.wikipedia.org/wiki/Aleksey_Arakcheyev) (from `Alexey Arakcheyev`)
 - `ru-422` **Official Nationality** → [Orthodoxy, Autocracy, and Nationality](https://en.wikipedia.org/wiki/Orthodoxy,_Autocracy,_and_Nationality) (from `Official Nationality`)
 - `ru-442` **Great Reforms** → [Government reforms of Alexander II of Russia](https://en.wikipedia.org/wiki/Government_reforms_of_Alexander_II_of_Russia) (from `Great Reforms`)
@@ -1215,7 +1218,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (123)
+## Settled from a disambiguation page (122)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1286,7 +1289,6 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gw-710` **Philipsburg** → [Philipsburg, Sint Maarten](https://en.wikipedia.org/wiki/Philipsburg,_Sint_Maarten) (via the disambiguation page `Philipsburg`)
 - `in-229` **Battles of Tarain** → [Second Battle of Tarain](https://en.wikipedia.org/wiki/Second_Battle_of_Tarain) (via the disambiguation page `Battle of Tarain`)
 - `in-929` **Tamil** → [Tamil language](https://en.wikipedia.org/wiki/Tamil_language) (via the disambiguation page `Tamil`)
-- `jp-038` **Yoshinogari** → [Yoshinogari, Saga](https://en.wikipedia.org/wiki/Yoshinogari,_Saga) (via the disambiguation page `Yoshinogari`)
 - `jp-348` **tanegashima** → [Tanegashima (gun)](https://en.wikipedia.org/wiki/Tanegashima_(gun)) (via the disambiguation page `Tanegashima`)
 - `ko-116` **Mohe** → [Mohe people](https://en.wikipedia.org/wiki/Mohe_people) (via the disambiguation page `Mohe`)
 - `ko-239` **Sinmun** → [Sinmun of Silla](https://en.wikipedia.org/wiki/Sinmun_of_Silla) (via the disambiguation page `Sinmun`)
@@ -1364,7 +1366,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (124)
+## Disambiguation pages that could not be settled (119)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1443,13 +1445,7 @@ Pick the right article by hand, or leave the card without a link.
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
-- `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
-- `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
-- `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
-- `jp-216` **soryo** — `Soryo` is a disambiguation page; its links: `Fuyumi Soryo`, `Sōryō, Hiroshima`, `Soryo, Republic of Karelia`
-- `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
-- `jp-288` **Gozan** — `Gozan` is a disambiguation page
 - `jp-413` **han** — `Han` is a disambiguation page; its links: `Hán`, `Hän`, `BYD Han`, `Chen Han`, `Han, Eskişehir`, `Han, Iran`
 - `jp-574` **Imperial Diet** — `Imperial Diet` is a disambiguation page; its links: `Imperial Diet (Austria)`, `Imperial Diet (Holy Roman Empire)`
 - `ko-018` **Jeju** — `Jeju` is a disambiguation page; its links: `Jeju Island`, `Jeju people`, `Jeju City`, `Jeju Province`, `Jeju dog`, `Jeju language`
@@ -1460,6 +1456,8 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-733` **38th parallel** — `38th parallel` is a disambiguation page; its links: `38th parallel north`, `38th parallel south`, `38th parallel structures`, `38th Parallel (band)`
 - `ko-965` **minyo** — `Minyo` is a disambiguation page; its links: `Min'yō`
 - `me-074` **polyvalence** — `Polyvalence` is a disambiguation page; its links: `Polyvalence (music)`
+- `me-209` **independent invention** — `Independent invention` is a disambiguation page
+- `me-267` **sanga** — `Sanga` is a disambiguation page; its links: `Sanga District`, `Nasiksthan Sanga`, `Rana Sanga`, `Sanga, Angola`, `Sanga, Bhiwani`, `Sanga, Gabon`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1477,8 +1475,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ru-013` **Avars** — `Avar` is a disambiguation page; its links: `Avar()`, `Avars (Caucasus)`, `Avar language`, `Avar Khanate`, `Pannonian Avars`, `Avar Khaganate`
 - `ru-018` **Itil** — `Itil` is a disambiguation page; its links: `ITIL`, `Itil (river)`
 - `ru-027` **Merya** — `Merya` is a disambiguation page; its links: `Merya people`, `Merya language`, `Merya (Tanzanian ward)`
-- `ru-043` **Rus'–Byzantine Treaty** — `Rus'–Byzantine Treaty` is a disambiguation page; its links: `Rus'–Byzantine Treaty (907)`, `Rus'–Byzantine Treaty (911)`, `Rus'–Byzantine Treaty (945)`
-- `ru-132` **Metropolitan Peter** — `Metropolitan Peter` is a disambiguation page
+- `ru-043` **Rus'–Byzantine treaties** — `Rus'–Byzantine Treaty` is a disambiguation page; its links: `Rus'–Byzantine Treaty (907)`, `Rus'–Byzantine Treaty (911)`, `Rus'–Byzantine Treaty (945)`
 - `ru-794` **Chuvash** — `Chuvash` is a disambiguation page; its links: `Chuvash language`, `Chuvash people`, `Chuvash Autonomous Soviet Socialist Republic`, `Chuvash Autonomous Oblast`
 - `ru-881` **Yuri's Day** — `Yuri's Day` is a disambiguation page; its links: `Yuri's Day in Autumn`, `Yuri's Day in Spring`, `Yuri's Day (film)`
 - `ru-903` **byt** — `Byt` is a disambiguation page
@@ -1493,7 +1490,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (11)
+## Index pages — no dedicated article (12)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
@@ -1504,12 +1501,13 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `ko-903` **Korean given names** — only an index page matched: `List of Korean given names`
 - `ko-949` **World Heritage Sites in South Korea** — only an index page matched: `List of World Heritage Sites in South Korea`
 - `ko-998` **Korean festivals** — only an index page matched: `List of Korean traditional festivals`
+- `me-238` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `rm-001` **Ancient Italy** — only an index page matched: `List of ancient peoples of Italy`
 - `rm-811` **prefect of Egypt** — only an index page matched: `List of governors of Roman Egypt`
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (327)
+## Section redirects — no dedicated page (334)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1683,13 +1681,12 @@ Wikipedia treats these as part of another article. No link.
 - `in-308` **Chihalgani** — `Chihalgani` only redirects into `Mamluk dynasty (Delhi)#Sultans`
 - `in-679` **Mountbatten Plan** — `Mountbatten Plan` only redirects into `Partition of India#Mountbatten Plan`
 - `in-800` **First Buddhist council** — `First Buddhist council` only redirects into `Buddhist councils#First Buddhist council`
-- `jp-012` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `jp-092` **Kegon** — `Kegon` only redirects into `Huayan#Japanese Kegon`
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
 - `jp-218` **Kamakura Buddhism** — `Kamakura Buddhism` only redirects into `Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism`
 - `jp-243` **shinkoku** — `Shinkoku` only redirects into `History of Shinto#Shinto-Buddhist doctrine and Shinkoku thought`
-- `jp-267` **shugo daimyo** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
-- `jp-277` **Eiraku Tsuho** — `Eiraku Tsuho` only redirects into `Yongle Tongbao#In Japan`
+- `jp-267` **shugo daimyō** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
+- `jp-277` **Eiraku Tsūhō** — `Eiraku Tsūhō` only redirects into `Yongle Tongbao#In Japan`
 - `jp-455` **mabiki** — `Mabiki` only redirects into `Infanticide#Japan`
 - `jp-517` **Kansei Reforms** — `Kansei Reforms` only redirects into `Emperor Kōkaku#Kansei Reforms`
 - `jp-582` **Gakusei** — `Gakusei` only redirects into `History of education in Japan#Meiji period`
@@ -1712,6 +1709,14 @@ Wikipedia treats these as part of another article. No link.
 - `me-081` **critical edition** — `Critical edition` only redirects into `Textual criticism#Critical edition`
 - `me-087` **lexical ambiguity** — `Lexical ambiguity` only redirects into `Ambiguity#Lexical ambiguity`
 - `me-099` **occupation layers** — `Occupation layers` only redirects into `Glossary of archaeology#occupation earth`
+- `me-142` **natural levee** — `Natural levee` only redirects into `Levee#Natural levee`
+- `me-151` **ophidian figurines** — `Ophidian figurines` only redirects into `Ubaid period#Figurines`
+- `me-189` **water management** — `Water management` only redirects into `Water resources#Water resource management`
+- `me-214` **emesal** — `Emesal` only redirects into `Sumerian language#Dialects`
+- `me-240` **First Dynasty of Uruk** — `First Dynasty of Uruk` only redirects into `Uruk#First dynasty of Uruk`
+- `me-265` **Battle of Uruk** — `Battle of Uruk` only redirects into `Sargon of Akkad#Nippur inscription`
+- `me-294` **Tummal Inscription** — `Tummal Inscription` only redirects into `Tummal#Tummal Inscription`
+- `me-296` **Inanna and Enki** — `Inanna and Enki` only redirects into `Enki#Enki and Inanna`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
 - `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
@@ -1799,10 +1804,10 @@ Wikipedia treats these as part of another article. No link.
 - `rm-920` **prodigium** — `Prodigium` only redirects into `Glossary of ancient Roman religion#prodigium`
 - `rm-930` **superstitio** — `Superstitio` only redirects into `Glossary of ancient Roman religion#superstitio`
 - `rm-938` **Roman satire** — `Satura` only redirects into `Satire#Term`
-- `ru-106` **Tatar yoke** — `Tatar yoke` only redirects into `Mongol invasion of Kievan Rus'#Legacy`
 - `ru-158` **Boyar Duma** — `Boyar Duma` only redirects into `Duma#Boyar duma`
 - `ru-212` **oprichnik** — `Oprichnik` only redirects into `Oprichnina#Organization`
 - `ru-308` **civil script** — `Civil script` only redirects into `Reforms of Russian orthography#18th-century changes`
+- `ru-380` **assassination of Paul I** — `Assassination of Paul I` only redirects into `Paul I of Russia#Assassination`
 - `ru-514` **Potemkin mutiny** — `Potemkin mutiny` only redirects into `Russian battleship Potemkin#Mutiny`
 - `ru-588` **military specialists** — `Military specialist` only redirects into `Military history of the Soviet Union#Tsarist and revolutionary background`
 - `ru-647` **assassination of Sergei Kirov** — `Assassination of Sergei Kirov` only redirects into `Sergei Kirov#Assassination`
@@ -1841,7 +1846,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1861)
+## No article found (1946)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2654,7 +2659,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-267` **Tamil bhakti** — search suggests `Bhakti movement`, `Tamils`, `Tamil Nadu`, `Bhakti`, `Bhakti yoga`
 - `in-277` **Chola expedition to the Ganges** — search suggests `Chola Expedition of the Ganges`, `Chola Empire`, `Rajendra I`, `Chola dynasty`, `Arinjaya Chola`
 - `in-282` **Chola administration** — search suggests `Chola Empire`, `Chola dynasty`, `Chola art and architecture`, `Rajendra I`, `Rajaraja I`
-- `in-284` **Uttiramerur inscriptions** — search suggests `Uthiramerur`, `Democracy in India`, `Tulabhara`, `List of Monuments of National Importance in Chennai circle`
+- `in-284` **Uttaramerur inscriptions**
 - `in-285` **Devadana** — search suggests `Chola Empire`, `Boothi Vikramakesari`, `Chikmagalur district`, `Rajendra I`, `Samse`
 - `in-286` **Meykkirti**
 - `in-294` **Ma'bar** — search suggests `Madurai Sultanate`, `Coromandel Coast`, `India–North Korea relations`, `India–South Korea relations`, `Muslim conquests in the Indian subcontinent`
@@ -2663,8 +2668,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-321` **Token currency of Muhammad bin Tughlaq** — search suggests `Tughlaq dynasty`, `Muhammad bin Tughluq`, `History of the taka`, `Madurai Sultanate`, `Coinage of India`
 - `in-324` **Administration of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Muslim period in the Indian subcontinent`, `Mamluk dynasty (Delhi)`, `Golconda Sultanate`, `Gujarat Sultanate`
 - `in-325` **Army of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Malwa Sultanate`, `Mongol invasion of India (1306)`, `Jaunpur Sultanate`, `Gujarat Sultanate`
-- `in-333` **Timur's invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Sack of Delhi (1398)`, `History of India`
-- `in-334` **Timur's sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Timur`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`
+- `in-333` **Timur’s invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Delhi`, `Timur`
+- `in-334` **Timur’s sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`, `Timur`
 - `in-347` **Vittala Temple** — search suggests `Vithoba`, `Vishnu`, `Sri Lakshmi Narasimha Temple, Thalassery`, `Hampi`, `Vaishnava Nambi and Thirukurungudivalli Nachiar temple`
 - `in-349` **Nayankara system** — search suggests `Nayaka dynasties`, `Harihara I`, `Vijayanagara Army`, `Balija`
 - `in-350` **Amaranayaka** — search suggests `Vijayanagara Army`, `Philadelphia`, `Pennsylvania`
@@ -2690,9 +2695,11 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-463` **Coronation of Shivaji** — search suggests `Shivaji`, `Raja Shivaji (film)`, `Bhonsle (clan)`, `Gaga Bhatt`, `Bhonsle dynasty`
 - `in-468` **Execution of Guru Tegh Bahadur** — search suggests `Guru Tegh Bahadur`, `Guru Gobind Singh`, `Anandpur Sahib`, `Banda Singh Bahadur`, `Mata Gujri`
 - `in-470` **Satnami revolt** — search suggests `Satnampanth`, `Guru Balakdas`, `Sadh`, `Aurangzeb`, `Akhara`
+- `in-471` **Umara**
 - `in-474` **Death of Aurangzeb** — search suggests `Aurangzeb`, `Deccan wars`, `Execution of Sambhaji`, `Bahadur Shah I`, `Guru Tegh Bahadur`
 - `in-476` **Later Mughals** — search suggests `Mughal Empire`, `Mughal–Portuguese conflicts`, `Nader Shah's invasion of India`, `Mughal dynasty`, `List of battles involving the Mughal Empire`
 - `in-480` **Nader Shah's sack of Delhi** — search suggests `Nader Shah's invasion of India`, `Ahmad Shah Durrani`, `Muhammad Shah`, `Campaigns of Nader Shah`, `Nader Shah's Central Asian campaign`
+- `in-498` **Successor states**
 - `in-514` **Dual government** — search suggests `Government of India`, `Government of India Act 1919`, `Pitt's India Act`, `Overseas Citizenship of India`, `Tibetan dual system of government`
 - `in-573` **Indian Army in the First World War** — search suggests `Indian Army during World War I`, `Indian Army during World War II`, `India in World War II`, `Indian War of Independence`, `Indian Army`
 - `in-574` **Indian Army in the Second World War** — search suggests `India in World War II`, `Indian Army during World War I`, `Indian Army during World War II`, `British Indian Army`, `Indian Army`
@@ -2709,31 +2716,30 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`
 - `jp-011` **Jōmon subsistence** — search suggests `Jōmon period`, `Zoku-Jōmon period`, `Ainu people`, `Satsumon culture`, `Road transport in Japan`
+- `jp-019` **Jōmon burial** — search suggests `Kiusu Earthwork Burial Circles`, `Jōmon Venus`, `Jōmon people`, `Jōmon period`, `Tsukumo Shell Mound`
 - `jp-021` **Epi-Jōmon** — search suggests `Zoku-Jōmon period`, `Jōmon people`, `Jōmon period`, `Ainu people`, `Origins of the Ainu`
 - `jp-022` **Noguni shell middens** — search suggests `Chatan, Okinawa`
 - `jp-024` **Funadomari** — search suggests `Rebun Island`, `Genetic and anthropometric studies on Japanese people`, `Rebun, Hokkaido`, `Jōmon people`, `Origins of the Ainu`
 - `jp-025` **Jōmon ancestry** — search suggests `Jōmon people`, `Jōmon period`, `Genetic and anthropometric studies on Japanese people`, `Ryukyuans`, `Yayoi people`
-- `jp-026` **Kamegaoka** — search suggests `Kamegaoka Stone Age Site`, `Magatama`, `Dogū`, `Aomori Prefecture`, `Jōmon Prehistoric Sites in Northern Japan`
+- `jp-026` **Kamegaoka culture** — search suggests `Magatama`, `Kamegaoka Stone Age Site`, `Dogū`, `Jōmon period`, `Jōmon people`
 - `jp-029` **Tachikawa Loam** — search suggests `Musashino Plateau`, `Nerima`
-- `jp-033` **Mumun pottery culture** — search suggests `Mumun pottery period`, `Jeulmun pottery period`, `Prehistoric Korea`, `Yayoi period`, `Korean pottery and porcelain`
 - `jp-035` **Yayoi metalwork** — search suggests `Japanese art`, `Chinese influence on Japanese culture`, `Early Japanese iron-working techniques`, `Japanese sword`, `Empire of Japan`
 - `jp-039` **Yayoi chiefdom** — search suggests `Origins of the Yamato Kingship`, `Himiko`, `Yamatai`, `Emperor Seimu`, `Civil War of Wa`
 - `jp-040` **Yayoi warfare** — search suggests `History of religion in Japan`, `Japan`, `History of Japan`, `Japanese art`, `Himiko`
 - `jp-046` **Yamatai debate** — search suggests `Yamatai`, `Japan`, `Himiko`, `Origins of the Yamato Kingship`, `Capital punishment in Japan`
 - `jp-049` **Daisenryō Kofun** — search suggests `Mozu Kofun Group`, `Kofun period`, `History of Japan`, `Japanese architecture`, `Ryōgūzan Kofun`
 - `jp-053` **horse-rider theory** — search suggests `Jinba ittai`, `Horse symbolism`, `Mounted archery`, `Horse stance`, `Mongolian horse`
-- `jp-058` **Kofun aristocracy** — search suggests `Kofun`, `Kofun period`, `Japan`, `Tatara clan (Japan)`, `Hata clan`
 - `jp-059` **Terminal Kofun period** — search suggests `Japanese art`, `Ebetsu Kofun Cluster`, `Itami`, `Hayama, Kanagawa`, `Kanda, Fukuoka`
+- `jp-062` **introduction of Buddhism to Japan**
 - `jp-077` **kokugunri system** — search suggests `Hizen Province`, `Ritsuryō`
-- `jp-081` **Hakusukinoe** — search suggests `Battle of Baekgang`, `Kaneda Castle`, `Naval history of Japan`, `Hakata Bay`, `List of Historic Sites of Japan (Fukuoka Prefecture)`
-- `jp-097` **Shosoin medicines** — search suggests `Kampo`, `Japanese units of measurement`, `List of National Treasures of Japan (temples)`, `Kombu`, `Korean influence on Japanese culture`
+- `jp-083` **sojo**
+- `jp-097` **Shōsōin treasures** — search suggests `Shōsōin`, `National Treasure (Japan)`, `List of national treasures of Japan (crafts: swords)`, `List of national treasures of Japan (temples)`, `Treasure house`
 - `jp-103` **soyocho** — search suggests `Land Tax Reform`, `Zu Yong Diao`, `Fukushima (city)`, `Ministry of Popular Affairs`, `Corvée`
 - `jp-104` **Konden Einen Shizai Ho** — search suggests `Shōen`
 - `jp-118` **Fujiwara no Shoshi** — search suggests `Empress Shōshi`, `Fujiwara no Michinaga`, `Fujiwara no Teishi`, `Fujiwara no Hiroko`, `Fujiwara no Kenshi (994–1027)`
 - `jp-124` **Kiroku Shoen Kenkeijo**
 - `jp-125` **zuryo** — search suggests `Kokushi (official)`
 - `jp-126` **kebiishi** — search suggests `Emperor Saga`, `Emakimono`, `Taira no Masakado`, `In a Grove`, `Hasebe Nobutsura`
-- `jp-127` **nenju gyoji** — search suggests `Buddhism in Japan`, `Takamikura`, `Tenpō Reforms`, `International Research Center for Japanese Studies`, `Ishi (chair)`
 - `jp-129` **katatagae** — search suggests `Konjin`, `Japanese folklore`, `Onmyōdō`, `Guardians of the directions`, `The Lives of John Lennon`
 - `jp-132` **kokufu bunka** — search suggests `Shinden-zukuri`, `Japanese literature`, `Japanese clothing`, `Japanese architecture`, `Heian period`
 - `jp-141` **nyobo** — search suggests `Nyōbō kotoba`, `List of legendary creatures (U)`, `Japanese cuisine`, `Folktales from Japan`, `Kitsune`
@@ -2742,12 +2748,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-179` **bushidan** — search suggests `Orient (manga)`, `Hōjō Tokimasa`, `Revenge of the Soga Brothers`, `Taira no Yoshifumi`, `Kikuchi clan`
 - `jp-182` **hokumen no bushi** — search suggests `Saitō Dōsan`, `Cloistered rule`, `Minamoto clan`, `Minamoto no Yoshiie`, `Kyushin-ryū`
 - `jp-184` **Johei-Tengyo Rebellion** — search suggests `Tengyō`, `Jōhei`, `Tengyō no Ran`, `Emperor Suzaku`, `Taira no Masakado`
-- `jp-215` **shitaji chubun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
+- `jp-215` **shitaji chūbun** — search suggests `Jisha-ryō`, `Nanboku-chō period`
+- `jp-216` **sōryō** — search suggests `Fuyumi Soryo`, `Soryo`, `Tomoko Soryo`, `Sōryō, Hiroshima`, `List of cities in Japan`
 - `jp-217` **ichigobun**
 - `jp-241` **Southern Route Army** — search suggests `Eighth Route Army`, `Route Army`, `New Fourth Army`, `Eighteenth Army (Japan)`, `New Fourth Army Incident`
 - `jp-246` **ikoku keigo banyaku**
-- `jp-248` **Hachiman Gudokun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `Ushi-oni`, `History of Shinto`
-- `jp-286` **doboshu** — search suggests `Taikomochi`, `Hon'ami Kōetsu`, `Nōami`, `Maeda Toshiie`, `Shingei`
+- `jp-248` **Hachiman Gudōkun** — search suggests `Mongol invasions of Japan`, `Empress Jingū`, `Azumi-no-isora`, `History of Shinto`, `Ushi-oni`
+- `jp-286` **dōbōshū** — search suggests `Taikomochi`, `Nōami`, `Maeda Toshiie`, `Hon'ami Kōetsu`, `Shingei`
 - `jp-312` **sengoku daimyo** — search suggests `Sengoku period`, `Daimyo`, `List of daimyo from the Sengoku period`, `Takeda Shingen`, `Jidaigeki`
 - `jp-313` **kenka ryoseibai** — search suggests `Law of Japan`, `Furuichi clan`
 - `jp-314` **bunkokuho** — search suggests `Law of Japan`
@@ -2756,11 +2763,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-337` **soson** — search suggests `Pyongdok Line`, `Lee So-sun`, `Kōka ikki`, `Unnyul Line`, `Isleño Spanish`
 - `jp-339` **hitojichi** — search suggests `Hostage justice`, `Criminal justice system of Japan`, `Japan Booksellers' Award`, `Daiyō kangoku`, `Carlos Ghosn`
 - `jp-340` **Ikuno silver mine** — search suggests `List of mines in Japan`, `Ikuno`, `Sado mine`, `Ikuno Station (Hyōgo)`, `Tada Silver and Copper Mine`
+- `jp-350` **Kunitomo**
 - `jp-354` **Kirishitan daimyo** — search suggests `Kirishitan`, `History of the Catholic Church in Japan`, `Christianity in Japan`, `Shimabara Rebellion`, `Catholic Church in Japan`
 - `jp-360` **Nanbanjin** — search suggests `Prostitution in Japan`, `Gnecchi-Soldo Organtino`, `Gaijin`, `Cyril Pedrosa`, `Taiyō Matsumoto`
 - `jp-362` **Portuguese slave trade in Japan** — search suggests `Slavery in Japan`, `Slavery in Portugal`, `Indian Ocean slave trade`, `Prostitution in Japan`, `Black Sea slave trade`
 - `jp-380` **erizeni-rei**
 - `jp-381` **Rakuichi-rakuza** — search suggests `Law of Japan`, `Jōkamachi`, `Dōjima Rice Exchange`, `Oda Nobunaga`, `Azuchi–Momoyama period`
+- `jp-387` **Kiyosu conference**
 - `jp-390` **Taiko kenchi** — search suggests `Azuchi–Momoyama period`, `List of cultural properties of Japan – historical materials (Kagoshima)`, `Oda Nobunaga`
 - `jp-392` **heino bunri** — search suggests `Kumazawa Banzan`
 - `jp-395` **kinpeki shohekiga**
@@ -3253,6 +3262,71 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-094` **division of finds** — search suggests `Mesopotamia`, `Prehistory of Mesopotamia`, `Cavalry Division (India)`, `Architecture of Mesopotamia`, `Murder in Mesopotamia`
 - `me-095` **German excavations at Babylon** — search suggests `Babylon`, `Ishtar Gate`, `List of kings of Babylon`, `Early Dynastic Period (Mesopotamia)`, `Art of Mesopotamia`
 - `me-096` **excavations at Ur** — search suggests `Ur`, `Ziggurat of Ur`, `Lyres of Ur`, `Early Dynastic Period (Mesopotamia)`, `Royal Cemetery at Ur`
+- `me-101` **settlement pattern**
+- `me-102` **State Board of Antiquities and Heritage**
+- `me-104` **looting of the Iraq Museum**
+- `me-107` **destruction of Nimrud**
+- `me-109` **digital reconstruction**
+- `me-110` **unexcavated sites**
+- `me-113` **domestication of cereals**
+- `me-116` **T-shaped pillars**
+- `me-123` **Halaf pottery**
+- `me-125` **exchange networks**
+- `me-128` **Neolithic household**
+- `me-130` **female figurines**
+- `me-134` **Choga Mami Transitional**
+- `me-138` **E-abzu**
+- `me-139` **Ubaid pottery**
+- `me-141` **tripartite house** — search suggests `Prehistory of Mesopotamia`, `Architecture of Mesopotamia`, `Uruk period`, `Ubaid period`, `Uruk`
+- `me-146` **Ubaid expansion** — search suggests `Ubaid period`, `History of Mesopotamia`, `Late Neolithic`, `Sumer`, `Prehistory of Mesopotamia`
+- `me-149` **Eridu cemetery** — search suggests `Eridu`, `Ubaid period`, `Sumer`, `Prehistory of Mesopotamia`, `Early Dynastic Period (Mesopotamia)`
+- `me-160` **monumental architecture** — search suggests `Architecture of Mesopotamia`, `Uruk period`, `Architecture`, `Upper Mesopotamia`, `Vestibule (architecture)`
+- `me-161` **clay cone mosaic**
+- `me-162` **White Temple**
+- `me-165` **bread mould** — search suggests `Uruk period`, `History of beer`, `Cottage cheese`, `Easter egg`, `Ancient Israelite cuisine`
+- `me-166` **ration system** — search suggests `Proto-cuneiform`, `History of Mesopotamia`, `Military rations`, `Beveled rim bowl`, `Jemdet Nasr period`
+- `me-167` **clay sealing** — search suggests `Uruk period`, `Jemdet Nasr period`, `History of Mesopotamia`, `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`
+- `me-168` **clay tokens** — search suggests `Clay tablet`, `Uruk period`, `Prehistory of Mesopotamia`, `Proto-cuneiform`, `Bulla (seal)`
+- `me-169` **token theory** — search suggests `History of ancient numeral systems`, `Uruk period`, `Egypt–Mesopotamia relations`, `Ubaid period`, `Bulla (seal)`
+- `me-173` **priest-king of Uruk**
+- `me-175` **Uruk IV tablets**
+- `me-178` **Uruk expansion**
+- `me-182` **Uruk collapse**
+- `me-188` **water transport**
+- `me-190` **hydraulic hypothesis**
+- `me-191` **small-scale irrigation**
+- `me-192` **agricultural surplus**
+- `me-193` **craft specialisation**
+- `me-195` **great organisations**
+- `me-196` **temple household**
+- `me-204` **peer polity interaction** — search suggests `Arameans`, `History of writing`, `History of money`, `History of Pakistan`, `Philistia`
+- `me-206` **primary state** — search suggests `Architecture of Mesopotamia`, `Uruk period`, `4th millennium BC`, `Israel`, `Music of Mesopotamia`
+- `me-212` **Sumerian origins** — search suggests `Mesopotamia`, `Sumer`, `Sumerian problem`, `Sumerian cuisine`, `History of Sumer`
+- `me-220` **Sumerian identity** — search suggests `Sumer`, `Gutian rule in Mesopotamia`, `History of Sumer`, `Third Dynasty of Ur`, `Early Dynastic Period (Mesopotamia)`
+- `me-221` **Kengir**
+- `me-222` **black-headed people** — search suggests `Mesopotamia`, `Indo-Mesopotamia relations`, `History of Mesopotamia`, `Sumer`, `Music of Mesopotamia`
+- `me-225` **Sumerian kingship** — search suggests `Sumerian King List`, `Sumer`, `List of Mesopotamian dynasties`, `Gutian rule in Mesopotamia`, `Third Dynasty of Ur`
+- `me-228` **Sumerian sculpture** — search suggests `Sumer`, `Sumerian problem`, `Mesopotamia`, `Tell Asmar Hoard`, `Third Dynasty of Ur`
+- `me-229` **votive statue** — search suggests `Early Dynastic Period (Mesopotamia)`, `Art of Mesopotamia`, `Mesopotamia`, `Akkadian Empire`, `Gudea`
+- `me-253` **Reforms of Urukagina** — search suggests `Urukagina`, `Early Dynastic Period (Mesopotamia)`, `Sumer`, `Code of Hammurabi`, `Ningirsu`
+- `me-255` **Sumerian warfare** — search suggests `Warfare in Sumer`, `Sumer`, `List of Mesopotamian dynasties`, `History of Sumer`, `Gutian rule in Mesopotamia`
+- `me-256` **socketed axe** — search suggests `Dilmun`, `Chagar Bazar`, `Bani Surmah`, `Luristan bronze`, `Ancient history`
+- `me-258` **Walls of Uruk** — search suggests `Uruk period`, `Uruk`, `Early Dynastic Period (Mesopotamia)`, `Architecture of Mesopotamia`, `Sumer`
+- `me-259` **Temple Oval** — search suggests `Architecture of Mesopotamia`, `Ziggurat`, `Khafajah`, `Prehistory of Mesopotamia`, `Nippur`
+- `me-262` **Sumerian economy** — search suggests `Economy of Sumer`, `Sumer`, `List of Mesopotamian dynasties`, `Art of Mesopotamia`, `Mesopotamia`
+- `me-272` **antediluvian kings** — search suggests `Sumerian King List`, `Noah`, `Dumuzid`, `Epic of Gilgamesh`, `Alulim`
+- `me-276` **royal ideology** — search suggests `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`, `Akkadian royal titulary`, `Akkadian Empire`, `Uruk period`
+- `me-278` **royal justice**
+- `me-279` **shepherd king** — search suggests `Mesopotamia`, `Shepherd`, `Psalm 23`, `Sumerian King List`, `Dumuzid`
+- `me-281` **e-gal** — search suggests `Dur-Kurigalzu`, `Mesopotamian campaign`, `Architecture of Mesopotamia`, `History of Sumer`, `Gugalanna`
+- `me-283` **city assembly** — search suggests `Prehistory of Mesopotamia`, `Arab conquest of Mesopotamia`, `Uruk period`, `Ancient Mesopotamian religion`, `City`
+- `me-284` **primitive democracy**
+- `me-285` **city elders** — search suggests `Mesopotamia`, `Early Dynastic Period (Mesopotamia)`, `Geography of Mesopotamia`, `Prehistory of Mesopotamia`, `Arab conquest of Mesopotamia`
+- `me-287` **royal edict**
+- `me-289` **misharum**
+- `me-290` **Kengir League** — search suggests `Ancient City Seals`, `Kesh (Sumer)`, `Konar Sandal`, `List of conflicts in Asia`
+- `me-291` **Ebla–Abarsal treaty** — search suggests `Treaty between Ebla and Abarsal`, `Abarsal`, `Early Dynastic Period (Mesopotamia)`, `Ebla`, `Code of Hammurabi`
+- `me-292` **King of Kish** — search suggests `Sumerian King List`, `Kish tablet`, `Early Dynastic Period (Mesopotamia)`, `Kish (Sumer)`, `Sargon of Akkad`
 - `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
 - `pal-013` **actualism**
 - `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`
@@ -3553,25 +3627,39 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-997` **fabri tignarii**
 - `ru-073` **Instruction of Vladimir Monomakh** — search suggests `Vladimir II Monomakh`, `Nicholas II`, `Social security system in Russia`, `Gytha of Wessex`, `Coat of arms of Russia`
 - `ru-081` **sack of Kyiv** — search suggests `Kyiv`, `Battle of Kyiv`, `Timeline of Kyiv`, `Siege of Kiev (1240)`, `Kyiv Pechersk Lavra`
-- `ru-103` **vykhod** — search suggests `Nataliya Medvedeva (singer)`, `Sudebnik of 1497`, `Landed Army`, `Golden Horde`, `Battle of Kozelsk`
+- `ru-103` **Mongol tribute**
 - `ru-104` **Mongol census** — search suggests `Mongol invasion of Kievan Rus'`, `2010 Russian census`, `Mongols`, `Mongol Empire`, `2021 Russian census`
 - `ru-118` **Diocese of Sarai** — search suggests `Sarai (city)`, `Krutitsy`, `Turkic Christians`, `Juvenal Poyarkov`, `Ivan I of Moscow`
-- `ru-135` **Tver uprising** — search suggests `Tver Uprising of 1327`, `Principality of Tver`, `Aleksandr of Tver`, `Mikhail of Tver`, `Ivan I of Moscow`
-- `ru-169` **sovereign of all Rus'** — search suggests `Sovereign of all Russia`, `Tsar of all Russia`, `Ivan III of Russia`, `List of Russian monarchs`, `Great Russia`
+- `ru-124` **breakup of the Golden Horde**
+- `ru-131` **move of the metropolitan see to Moscow**
+- `ru-139` **white-stone Kremlin**
+- `ru-145` **monastic colonisation**
 - `ru-172` **pomestie** — search suggests `Ivan III of Russia`, `Novgorod Republic`, `Matvei Bashkin`, `Boyar scions`
 - `ru-193` **boyar rule** — search suggests `Boyar`, `Good tsar, bad boyars`, `Seven Boyars`, `Tsardom of Russia`, `Feodor I of Russia`
 - `ru-194` **coronation of Ivan IV** — search suggests `Feodor I of Russia`, `Ivan the Terrible`, `Ivan III of Russia`, `Tsar of all Russia`, `Coronation of the Russian monarch`
-- `ru-196` **Moscow uprising of 1547** — search suggests `Moscow Uprising`, `Moscow`, `Fire of Moscow (1547)`, `Tsardom of Russia`, `List of Russian monarchs`
-- `ru-201` **Decree on Service** — search suggests `Orders, decorations, and medals of Russia`, `FSB Border Service of Russia`, `Federal Security Service`, `Decree`, `Special Communications Service of Russia`
-- `ru-258` **urochnye leta** — search suggests `Fixed years`, `Forbidden years`
-- `ru-301` **Spiritual Regulation** — search suggests `Central Spiritual Board of Buddhists of the USSR`, `Russian Empire`, `United Russia`, `Catherine the Great`, `French invasion of Russia`
+- `ru-201` **military reforms of Ivan IV**
+- `ru-203` **annexation of the Khanate of Kazan**
+- `ru-218` **abolition of the oprichnina**
+- `ru-229` **founding of the Moscow Patriarchate**
+- `ru-241` **Polish occupation of Moscow**
+- `ru-244` **First Militia**
+- `ru-245` **Minin and Pozharsky**
+- `ru-250` **pustosh**
+- `ru-258` **enserfment of the Russian peasants**
+- `ru-261` **Nikonian reforms**
+- `ru-280` **Peter's seizure of power**
+- `ru-289` **founding of Saint Petersburg**
+- `ru-290` **building of Saint Petersburg**
+- `ru-301` **abolition of the Moscow Patriarchate** — search suggests `2018 Moscow–Constantinople schism`, `Joining of the Archdiocese of Russian Orthodox Churches in Western Europe to the Moscow Patriarchate`, `Metropolis of Kiev (Patriarchate of Moscow)`, `Moscow Synodal Choir`, `Ukrainian Autocephalous Orthodox Church`
 - `ru-302` **soul tax** — search suggests `The Russian Tax Debate of 1870–1871`, `Dead Souls`, `Poll tax`, `Matryoshka doll`, `Russian Empire`
 - `ru-303` **recruit levy** — search suggests `Levy`, `Iraq Levies`, `Clifford J. Levy`, `Russian Empire`, `Tsarist Russia`
-- `ru-304` **Decree on Single Inheritance** — search suggests `Pomeshchik`, `Inheritance tax`, `Majorat`, `Tsarist Russia`, `Votchina`
-- `ru-305` **possessional peasants** — search suggests `Serfdom in Russia`, `Tambov Rebellion`, `Russian Empire`, `State peasant`, `Economy of Tsarist Russia`
-- `ru-307` **Petrine assemblies** — search suggests `Tsarist Russia`, `Russian Empire`, `Peter the Great`, `Primacy of Peter`, `Saint Petersburg`
+- `ru-304` **Petrine nobility** — search suggests `Tsarist Russia`, `Russian Empire`, `Feodor III of Russia`, `Peter II of Russia`, `Primacy of Peter`
+- `ru-305` **Petrine industry** — search suggests `Tsarist Russia`, `Economy of Tsarist Russia`, `Peter the Great`, `Saint Petersburg`, `Women in Russia`
+- `ru-306` **Ural ironworks** — search suggests `Ural (region)`, `Yekaterinburg`, `Ironworks`, `Izhevsk`, `Sverdlovsk Oblast`
+- `ru-307` **Petrine cultural reforms** — search suggests `Reforms of Russian orthography`, `Tsarist Russia`, `Russian Empire`, `Government reform of Peter the Great`, `Economy of Tsarist Russia`
 - `ru-312` **law of succession of 1722** — search suggests `Peter Petrovich, Tsarevich of Russia`, `1722`, `List of heirs to the Russian throne`, `Emperor of Russia`, `Peter the Great: His Law on the Imperial Succession`
-- `ru-314` **household census of 1710** — search suggests `Slavery in Russia`, `Abatsky District`, `Corrales, New Mexico`, `Pushkin, Saint Petersburg`, `Staraya Russa`
+- `ru-314` **cost of the Petrine reforms** — search suggests `Economy of Tsarist Russia`, `Russian Empire`, `History of Russia`, `Military history of Tsarist Russia`, `Jesuits`
+- `ru-315` **image of Peter the Great** — search suggests `Peter the Great`, `The Moor of Peter the Great`, `Summer Palace of Peter the Great`, `Flag of Russia`, `Russian nobility`
 - `ru-316` **era of palace revolutions** — search suggests `History of Russia (1721–1796)`, `Winter Palace`, `Russian Revolution`, `Great Gatchina Palace`, `Outline of the Russian Revolution`
 - `ru-322` **Bironovshchina** — search suggests `History of Russia (1721–1796)`, `Ernst Johann von Biron`
 - `ru-327` **coup of 1741** — search suggests `Ivan VI of Russia`, `1741 in Russia`, `Catherine Antonovna of Brunswick`, `Russo-Swedish War (1741–1743)`, `1741`
@@ -3581,8 +3669,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-342` **coronation of Catherine II** — search suggests `Catherine the Great`, `Coronation of the Russian monarch`, `Peter II of Russia`, `Imperial Crown of Russia`, `Coronation of Bokassa I and Catherine`
 - `ru-344` **Legislative Commission** — search suggests `2026 Russian legislative election`, `Russian legislative elections`, `1912 Russian legislative election`, `Nakaz`, `1990 Russian Supreme Soviet election`
 - `ru-346` **secularisation of church lands** — search suggests `Peter III of Russia`, `Catherine the Great`, `Metropolis of Moscow and all Rus'`, `Secularization`, `Palmarian Catholic Church`
+- `ru-356` **founding of Sevastopol and Odesa** — search suggests `Odesa`, `Russian rescue ship Kommuna`, `2014 Russian annexation of Crimea`, `2014 pro-Russian unrest in Ukraine`, `Russia–NATO relations`
 - `ru-367` **provincial reform of 1775** — search suggests `Governorate (Russia)`, `1775`, `Catherine the Great`, `Yemelyan Pugachev`, `Baltic Governorates`
 - `ru-369` **Charter to the Towns** — search suggests `Russia`, `Magadan`, `Federal subjects of Russia`, `Russo-Ukrainian war`, `Anadyr (town)`
+- `ru-394` **annexation of Bessarabia** — search suggests `Bessarabia Governorate`, `Bessarabian question`, `Russian invasion`, `Bessarabia`, `Union of Bessarabia with Romania`
 - `ru-412` **Semyonovsky Regiment mutiny** — search suggests `Semyonovsky Life Guards Regiment`, `Preobrazhensky Life Guards Regiment`, `Russian Naval Infantry`, `Russian Imperial Guard`, `Russian Revolution of 1905`
 - `ru-424` **cast-iron statute** — search suggests `Russia`, `Brass knuckles`, `History of metallurgy in the Urals`, `Royal Mail`, `Russia under Vladimir Putin`
 - `ru-445` **redemption payments** — search suggests `Emancipation reform of 1861`, `Economy of Tsarist Russia`, `Russian Empire`, `Bond (finance)`, `Redemptioner`

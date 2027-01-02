@@ -215,11 +215,11 @@ function build() {
    sibling at it and an `also` entry of the same name as the capital's square (atlas-windows.js `capitalCard` / `capitalName`). */
 function waterCards() {
   const R = require(path.join(ROOT, ".claude", "places-registry.js")), reg = R.loadRegistry();
-  const WATER = new Set(["river", "lake", "sea", "ocean", "strait", "gulf"]), NAME = /\b(lake|lagoon|loch|lough|bay|gulf|strait|channel|sea|river)\b/i;
+  const WATER = new Set(["river", "lake", "sea", "ocean", "strait", "gulf"]), NAME = /\b(lake|lagoon|loch|lough|bay|gulf|straits?|channel|sea|ocean|river)\b/i;
   const registry = [], declared = [], byName = [], peak = [], nameWater = [], capital = [];
   const byId = new Map((loadCards().cards || loadCards()).map((c) => [c.id, c]));
   const FW = (() => { const g = { window: {} }; new Function("window", fs.readFileSync(path.join(ROOT, "atlas", "data", "findit-waters.js"), "utf8"))(g.window); return g.window.ATLAS_FINDIT_WATERS.waters; })();
-  const EDGE = /^(lake|lagoon|loch|lough|bay|gulf|strait|sea|river)\b|\b(lake|lagoon|loch|lough|bay|gulf|strait|sea|river)$/i;
+  const EDGE = /^(lake|lagoon|loch|lough|bay|gulf|strait|sea|river)\b|\b(lake|lagoon|loch|lough|bay|gulf|straits?|sea|ocean|river)$/i;
   for (const c of (loadCards().cards || loadCards())) {
     if (!c.locator) continue;
     const kind = c.locator.kind || "point", rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean);
@@ -235,7 +235,7 @@ function waterCards() {
       if (WATER.has(pick.kind)) registry.push(c.id);
       else if (/^(mountain|hill|peak)$/.test(pick.kind)) peak.push(c.id);
       else if (named && named.kind === "capital") capital.push(c.id);   // only a locator NAMED as the capital (its name or an alias): not the Forum, the pomerium or Arpinum, whose first place is Rome
-    } else if (kind === "river" || kind === "sea") declared.push(c.id);
+    } else if (kind === "river" || kind === "sea") { declared.push(c.id); if (kind === "sea") nameWater.push(c.id); }
     else if (kind === "point" && NAME.test(c.locator.name || "")) { byName.push(c.id); if (EDGE.test(String(c.locator.name).split(",")[0].trim())) nameWater.push(c.id); }
   }
   const sort = (l) => l.slice().sort();

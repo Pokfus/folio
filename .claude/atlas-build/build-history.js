@@ -502,12 +502,20 @@ function prepareRow(s, r) {
       }
       const P = r.f.properties, c = fx.check;
       const sha = crypto.createHash("sha256").update(JSON.stringify(g.coordinates)).digest("hex");
-      if (fx.rows[P.FromYear + ".." + P.ToYear] !== sha || !["only", "except", "all"].includes(fx.parts))
+      if (fx.rows[P.FromYear + ".." + P.ToYear] !== sha || !["only", "except", "all", "omit"].includes(fx.parts))
         throw new Error(fx.id + ": stale source geometry or unknown component rule");
       const hits = polys.filter((p) => ringHoldsDeg(p[0], c.point) && !p.slice(1).some((h) => ringHoldsDeg(h, c.point)));
       if (hits.length !== 1 || hits[0].some((ring) => ringEdgeM(ring, c.point) < c.minInsideM))
         throw new Error(fx.id + ": expected one polygon enclosing " + c.name + " with the specified margin");
-      if (fx.parts !== "all") polys = polys.filter((p) => (p === hits[0]) === (fx.parts === "only"));
+      if (fx.parts === "omit") {
+        // The indices refer to the pinned source row, before any filtering.
+        // Keep the checked home territory and remove only complete components.
+        const omit = new Set(fx.indices);
+        if (polys.length !== g.coordinates.length || !omit.size || omit.size !== fx.indices.length ||
+            [...omit].some((i) => !Number.isInteger(i) || !polys[i] || polys[i] === hits[0]))
+          throw new Error(fx.id + ": invalid component selection");
+        polys = polys.filter((_, i) => !omit.has(i));
+      } else if (fx.parts !== "all") polys = polys.filter((p) => (p === hits[0]) === (fx.parts === "only"));
       if (!polys.length || fx.over.some((k) => !spec.polities[k])) throw new Error(fx.id + ": empty selection or unknown neighbour");
       r.over = fx.over;
       fx.used++;
@@ -541,7 +549,9 @@ function prepareRow(s, r) {
       }
       r.over = [...new Set(over)]; r.adds = adds.map((fx) => fx.id);
     }
-    const fx = GEOM_FIXES.find((x) => !x.add && !x.parts && x.series === s.key && x.name === r.name);
+    // a ring fix may carry `years` (2027-01-01, the Roman Kingdom's two outlines): the drawn step must lie inside them; split a longer row with exceptYears + rowsAt
+    const fx = GEOM_FIXES.find((x) => !x.add && !x.parts && x.series === s.key && x.name === r.name && (!x.years || (r.from <= x.years[1] && r.to >= x.years[0])));
+    if (fx && fx.years && (r.from < fx.years[0] || r.to > fx.years[1])) throw new Error(`geometry-fixes.json: ${fx.id}: the step ${r.from}..${r.to} straddles the fix's years`);
     if (fx) {
       if (polys.length !== 1 || polys[0].length !== 1) throw new Error(`geometry-fixes.json: ${fx.series}: the row ${r.from}..${r.to} is not one ring (stale fix)`);
       const src = polys[0][0].slice(); if (src.length > 1 && src[0][0] === src[src.length - 1][0] && src[0][1] === src[src.length - 1][1]) src.pop();
@@ -776,7 +786,9 @@ if (MEASURE) {
 }
 
 /* ================= 3. the global registries: arcs, vertices, faces across epochs ================= */
-const log = new SnapLog("build-history", TOLERANCE_SNAP);
+// The full timeline exceeds three million snaps. A single JSON string with
+// all of them exceeds V8's limit. Keep the largest, every violation and totals.
+const log = new SnapLog("build-history", TOLERANCE_SNAP, { keep: 1000 });
 const ARCS = [];               // { key, kind, source, flags, own: [[x,y]…] | null, core: { arc, from, to }, va: [x,y], vb: [x,y] }
 const arcByKey = new Map();
 const FACES = [];              // { key, entity, cls, rings: [[signed global ref]…] }
@@ -816,12 +828,19 @@ function ringScalesOf(r) {
 }
 /* ================= 4. one epoch ================= */
 /* does ANY Cliopatria row alive in [y0, y1] hold most of these points (degrees)? — the island rule's "somebody's" test; every row of the source, drawn or not */
-let clioBoxes = null;
+let clioBoxes = null, activeBoxes = null;
 function clioHolds(pts, y0, y1) {
   if (!clioBoxes) clioBoxes = GJ.features.map((f) => { let x0 = Infinity, x1 = -Infinity, a0 = Infinity, a1 = -Infinity; const g = f.geometry; const polys = !g ? [] : g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : []; for (const p of polys) for (const q of p[0]) { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < a0) a0 = q[1]; if (q[1] > a1) a1 = q[1]; } return [x0, a0, x1, a1, polys]; });
-  for (let i = 0; i < GJ.features.length; i++) {
-    const P = GJ.features[i].properties; if (P.FromYear > y1 || P.ToYear < y0) continue;
-    const b = clioBoxes[i]; let n = 0;
+  // Every island in an epoch asks about the same source interval.
+  if (!activeBoxes || activeBoxes.y0 !== y0 || activeBoxes.y1 !== y1) {
+    const boxes = clioBoxes.filter((_, i) => {
+      const p = GJ.features[i].properties;
+      return p.FromYear <= y1 && p.ToYear >= y0;
+    });
+    activeBoxes = { y0, y1, boxes };
+  }
+  for (const b of activeBoxes.boxes) {
+    let n = 0;
     for (const q of pts) { if (q[0] < b[0] || q[0] > b[2] || q[1] < b[1] || q[1] > b[3]) continue; for (const poly of b[4]) if (ringHoldsDeg(poly[0], q) && !poly.slice(1).some((h) => ringHoldsDeg(h, q))) { n++; break; } }
     if (n > 0 && n * 2 >= pts.length) return true;
   }
@@ -854,8 +873,9 @@ function conflate(alive, label) {
   // notch that exists to hold Rome and leaving a spike of the wedge below it. Its vertices keep D1 and D3 (the coast and the present-day borders are not what the fix disputes); the overlap with the neighbour is the fix's `over` to decide
   const noD2 = new Set(); for (const L of lines) if (L.row.fix) for (const v of L.v) noD2.add(v);
   /* ---- d1: coast junctions ---- */
+  const front = alive.length && alive.every((r) => r.series.kind === "front");
   const snapTo = (v, px, py, kind, src0) => {
-    const src = alive.length && alive.every((r) => r.series.kind === "front") ? FRONT_SNAP : src0;
+    const src = front ? FRONT_SNAP : src0;
     const from = deg(VX[v], VY[v]), to = deg(px, py);
     log.snap({ source: src, kind, from, to, metres: metresU(VX[v], VY[v], px, py) });
     const k2 = pkey(px, py); const w = vkey.get(k2);
@@ -887,14 +907,22 @@ function conflate(alive, label) {
     const i1 = segV[n.k], i0 = i1 - 1;
     if (Math.abs(px - core.lon[i0]) <= DUP_U && Math.abs(py - core.lat[i0]) <= DUP_U) { px = core.lon[i0]; py = core.lat[i0]; t = 0; }
     else if (Math.abs(px - core.lon[i1]) <= DUP_U && Math.abs(py - core.lat[i1]) <= DUP_U) { px = core.lon[i1]; py = core.lat[i1]; t = 1; }
+    // nearest() uses a planar distance. At Ellesmere Island a candidate under
+    // 15 km ends up 15,002.65 m away on the globe. Check the final quantised
+    // position before moving the vertex or giving it a coast reference.
+    if (metresU(VX[v], VY[v], px, py) > log.tolerance(front ? FRONT_SNAP : SRC.clio)) continue;
     const w = snapTo(v, px, py, "d1-vertex-to-coast", SRC.clio);
     if (w !== v) moved.set(v, w);
     VON[w] = { coast: { k: n.k, t } }; stat.d1++;
   }
   for (const L of lines) L.v = L.v.map((v) => moved.get(v) ?? v);
   /* ---- d3: present-day border junctions (a vertex not on the coast) ---- */
-  const near3 = new Map();
-  for (const L of lines) for (const v of L.v) if (!PRES && !near3.has(v) && !VON[v]) { const n = nearest(VX[v], VY[v], D3_M, bordIdx, bordSeg); if (n) near3.set(v, n); }
+  // Some long shared lines turn into dead ends when snapped to a modern
+  // border, joining the US to Canada or Angola to the Congo. Protect the
+  // vertices on both sides. Coast and historical neighbour snaps still apply.
+  const near3 = new Map(), keepSource = new Set();
+  for (const L of lines) if (spec.polities[L.row.series.key]?.keepSourceBorder) for (const v of L.v) keepSource.add(v);
+  for (const L of lines) for (const v of L.v) if (!PRES && !keepSource.has(v) && !near3.has(v) && !VON[v]) { const n = nearest(VX[v], VY[v], D3_M, bordIdx, bordSeg); if (n) near3.set(v, n); }
   const bordPos = (n) => { const arc = bordA[n.k], c = cumOf(arc), s = core.arcOffset[arc], i = bordV[n.k]; return c[i - 1 - s] + (c[i - s] - c[i - 1 - s]) * n.t; };
   const snap3 = new Set();
   for (const L of lines) for (let i = 0; i < L.v.length; i++) {
@@ -1273,8 +1301,30 @@ function conflate(alive, label) {
   if (mixed) { const at = []; for (const c of cycles) if (c.mixed && at.length < 3) { const g = geomOf(c.halves[0][0]); at.push({ at: deg(g[0][0], g[0][1]), halves: c.halves.length, coastHalves: c.halves.filter(([a]) => arcs[a].kind === KIND.COAST).length }); } log.event("mixed-cycle", { epoch: label, count: mixed, at }); }
   const landCycles = cycles.filter((c) => c.land), outers = landCycles.filter((c) => c.outer), holes = landCycles.filter((c) => !c.outer);
   const cycleVerts = (c) => { const out = []; for (const [a, d] of c.halves) { const g = geomOf(a); if (d > 0) for (let i = 0; i < g.length - 1; i++) out.push(g[i]); else for (let i = g.length - 1; i > 0; i--) out.push(g[i]); } return out; };
-  const unwrapRing = (pts) => { const n = pts.length, X = new Float64Array(n), Y = new Float64Array(n); let cum = pts[0][0]; X[0] = cum; Y[0] = pts[0][1]; for (let i = 1; i < n; i++) { let dx = pts[i][0] - pts[i - 1][0]; if (dx > X180) dx -= 2 * X180; else if (dx < -X180) dx += 2 * X180; cum += dx; X[i] = cum; Y[i] = pts[i][1]; } return { X, Y, n }; };
-  const pointIn = (ring, px, py) => { const { X, Y, n } = ring; for (const qx of [px, px + 2 * X180, px - 2 * X180]) { let c = false; for (let i = 0, j = n - 1; i < n; j = i++) if ((Y[i] > py) !== (Y[j] > py) && qx < (X[j] - X[i]) * (py - Y[i]) / (Y[j] - Y[i]) + X[i]) c = !c; if (c) return true; } return false; };
+  // At worldwide coverage a piece can have hundreds of candidate owners. Bound the
+  // actual snapped rings, including all three longitude copies tested below.
+  const unwrapRing = (pts) => {
+    const n = pts.length, X = new Float64Array(n), Y = new Float64Array(n);
+    let x0 = X[0] = pts[0][0], x1 = x0, y0 = Y[0] = pts[0][1], y1 = y0;
+    for (let i = 1; i < n; i++) {
+      let dx = pts[i][0] - pts[i - 1][0];
+      if (dx > X180) dx -= 2 * X180; else if (dx < -X180) dx += 2 * X180;
+      X[i] = X[i - 1] + dx; Y[i] = pts[i][1];
+      x0 = Math.min(x0, X[i]); x1 = Math.max(x1, X[i]);
+      y0 = Math.min(y0, Y[i]); y1 = Math.max(y1, Y[i]);
+    }
+    return { X, Y, n, x0, x1, y0, y1 };
+  };
+  const pointIn = ({ X, Y, n, x0, x1, y0, y1 }, px, py) => {
+    if (py < y0 || py > y1) return false;
+    for (const qx of [px, px + 2 * X180, px - 2 * X180]) {
+      if (qx < x0 || qx > x1) continue;
+      let c = false;
+      for (let i = 0, j = n - 1; i < n; j = i++) if ((Y[i] > py) !== (Y[j] > py) && qx < (X[j] - X[i]) * (py - Y[i]) / (Y[j] - Y[i]) + X[i]) c = !c;
+      if (c) return true;
+    }
+    return false;
+  };
   for (const c of landCycles) { c.pts = cycleVerts(c); c.ring = unwrapRing(c.pts); }
   // sample points of a cycle: left of the middle segment of up to eight of its half-arcs, spread round the cycle, each at the
   // largest offset (3.4 km down to 28 m) that is still inside — one sample 28 m inland of the coast fell outside the polygon's
@@ -1293,7 +1343,7 @@ function conflate(alive, label) {
   for (const h of holes) {
     const s = sampleOf(h, 1)[0] || [h.pts[0][0], h.pts[0][1]];
     let best = null;
-    for (const o of outers) { if (best && o.km2 >= best.km2) continue; if (o.halves.some((x) => h.halves.some((y) => y[0] === x[0]))) continue; if (pointIn(o.ring, s[0], s[1])) best = o; }
+    for (const o of outers) { if (best && o.km2 >= best.km2) continue; if (pointIn(o.ring, s[0], s[1]) && !o.halves.some((x) => h.halves.some((y) => y[0] === x[0]))) best = o; }
     if (best) (best.holes || (best.holes = [])).push(h); else log.event("hole-without-outer", { epoch: label, km2: Math.round(h.km2) });
   }
   const pieces = outers;
@@ -1303,13 +1353,25 @@ function conflate(alive, label) {
   // a row holds a point by the NON-ZERO rule over its rings, holes (odd nesting depth) counting against: Cliopatria draws some
   // polygons as figure-eights (Carthage's Sicily at 301 BCE), whose even-odd interior leaves one lobe outside its own polity
   for (const [, l] of rowRings) for (const ring of l) { let depth = 0; for (const o of l) if (o !== ring && pointIn(o, ring.X[0], ring.Y[0])) depth++; ring.sign = ring.add ? 1 : depth % 2 ? -1 : 1; }   // an `add` ring (geometry-fixes.json) always counts for its row: a derived ring that shares nearly all its edge with the row (Cao Cao's land beside Han's, 197–206) has no vertex clearly outside it, so its first vertex could test as nested (the year audit of 200 CE)
-  const windIn = (ring, px, py) => { const { X, Y, n } = ring; for (const qx of [px, px + 2 * X180, px - 2 * X180]) { let w = 0; for (let i = 0, j = n - 1; i < n; j = i++) { if (Y[i] <= py) { if (Y[j] > py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) > 0) w++; } else if (Y[j] <= py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) < 0) w--; } if (w) return true; } return false; };
+  const windIn = ({ X, Y, n, x0, x1, y0, y1 }, px, py) => {
+    if (py < y0 || py > y1) return false;
+    for (const qx of [px, px + 2 * X180, px - 2 * X180]) {
+      if (qx < x0 || qx > x1) continue;
+      let w = 0;
+      for (let i = 0, j = n - 1; i < n; j = i++) {
+        if (Y[i] <= py) { if (Y[j] > py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) > 0) w++; }
+        else if (Y[j] <= py && (X[j] - X[i]) * (py - Y[i]) - (qx - X[i]) * (Y[j] - Y[i]) < 0) w--;
+      }
+      if (w) return true;
+    }
+    return false;
+  };
   const rowContains = (r, px, py) => { let n = 0; for (const ring of rowRings.get(r) || []) if (windIn(ring, px, py)) n += ring.sign; return n > 0; };
   // interior samples on a grid over the piece's box (inside the ring, outside its holes): the edge samples lie within 3 km of
   // the boundary, and a boundary that is a coast may sit 15 km from where the source drew it, so a coastal piece's edge samples
   // fell outside its own polity's raw ring (measured: Carthage's western Sicily at 300 BCE, 2 votes of 8, owned by nobody)
   const gridOf = (p, N) => {
-    const { X, Y, n } = p.ring; let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity; for (let i = 0; i < n; i++) { if (X[i] < x0) x0 = X[i]; if (X[i] > x1) x1 = X[i]; if (Y[i] < y0) y0 = Y[i]; if (Y[i] > y1) y1 = Y[i]; }
+    const { x0, x1, y0, y1 } = p.ring;
     const out = []; const k = Math.ceil(Math.sqrt(N));
     for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) { let px = Math.round(x0 + (x1 - x0) * (i + 0.5) / k); const py = Math.round(y0 + (y1 - y0) * (j + 0.5) / k); if (px >= X180) px -= 2 * X180; if (px < -X180) px += 2 * X180; if (pointIn(p.ring, px, py) && !(p.holes || []).some((h) => pointIn(h.ring, px, py))) out.push([px, py]); }
     return out;
@@ -1322,7 +1384,21 @@ function conflate(alive, label) {
     // 3 km from the boundary, which at the globe zoom is inside the coast tolerance and reads as sea
     if (grid.length >= 4) { let mx = 0, my = 0; for (const q of grid) { mx += q[0]; my += q[1]; } mx /= grid.length; my /= grid.length; let best = null, bd = Infinity; for (const q of grid) { const d = (q[0] - mx) * (q[0] - mx) + (q[1] - my) * (q[1] - my); if (d < bd) { bd = d; best = q; } } p.anchor = best; } else p.anchor = edgeSamples[0] || null;
     if (!samples.length) { p.owners = []; log.event("piece-without-sample", { epoch: label, km2: Math.round(p.km2) }); continue; }
-    p.owners = alive.filter((r) => { let n = 0; for (const q of samples) if (rowContains(r, q[0], q[1])) n++; return n * 2 >= samples.length && n > 0; });
+    // Reject distant states once per piece, before testing all its samples.
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of samples) {
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x);
+      y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    }
+    const overlaps = (b) => b.y0 <= y1 && b.y1 >= y0 &&
+      ((b.x0 <= x1 && b.x1 >= x0) || (b.x0 <= x1 + 2 * X180 && b.x1 >= x0 + 2 * X180) ||
+       (b.x0 <= x1 - 2 * X180 && b.x1 >= x0 - 2 * X180));
+    p.owners = alive.filter((r) => {
+      if (!rowRings.get(r)?.some(overlaps)) return false;
+      let n = 0;
+      for (const q of samples) if (rowContains(r, q[0], q[1])) n++;
+      return n * 2 >= samples.length;
+    });
     // a geometry fix's `over`: where the fixed row and the named row both claim a piece, the piece is the fixed row's (geometry-fixes.json; the Roman Kingdom over the Etruscans, 750–551 BCE)
     if (p.owners.length > 1) for (const r of p.owners) { if (!r.over || !r.over.length) continue; const drop = p.owners.filter((o) => o !== r && r.over.includes(o.series.key)); if (drop.length) { p.owners = p.owners.filter((o) => !drop.includes(o)); stat.fixPrevails = (stat.fixPrevails || 0) + 1; stat.fixPrevailsKm2 = (stat.fixPrevailsKm2 || 0) + p.km2; log.event("geometry-fix-prevails", { epoch: label, series: r.series.key, over: drop.map((o) => o.series.key), km2: +p.km2.toFixed(2) }); } }
   }
@@ -1431,14 +1507,20 @@ function conflate(alive, label) {
     }
   }
   /* ---- faces: per owner set ---- */
-  const dropArc = new Uint8Array(nA);
+  const dropArc = new Uint8Array(nA), opened = [];
   const leftKey = new Array(nA), rightKey = new Array(nA);
   for (let a = 0; a < nA; a++) { const l = sideOf(a, 1), r = sideOf(a, -1); leftKey[a] = l >= 0 && pieces[l].owners.length ? ownerKey(pieces[l]) : ""; rightKey[a] = r >= 0 && pieces[r].owners.length ? ownerKey(pieces[r]) : ""; }
   for (let a = 0; a < nA; a++) {
     if (arcs[a].kind === KIND.COAST) continue;
     if (cycleOf[halfKey(a, 1)] === cycleOf[halfKey(a, -1)]) { dropArc[a] = 1; continue; }   // dangling into one piece
     if (leftKey[a] === rightKey[a]) { dropArc[a] = 1; continue; }                            // the same owners both sides (or none)
-    if (!leftKey[a] || !rightKey[a]) { ARCS[arcs[a].global].flags |= FLAG.OPEN; }
+    if (!leftKey[a] || !rightKey[a]) {
+      // An existing arc can become one-sided many epochs after its first
+      // appearance. Cache the flag change as well as newly registered arcs.
+      const id = arcs[a].global;
+      if (!(ARCS[id].flags & FLAG.OPEN)) opened.push(id);
+      ARCS[id].flags |= FLAG.OPEN;
+    }
   }
   const byOwner = new Map();
   pieces.forEach((p, i) => {
@@ -1494,7 +1576,7 @@ function conflate(alive, label) {
     void k;
   }
   for (let a = 0; a < nA; a++) { if (dropArc[a] || arcs[a].kind === KIND.COAST) continue; const l = leftKey[a], r = rightKey[a]; if (!l || !r) continue; for (const x of l.split("+")) for (const y of r.split("+")) if (x !== y) { stat.touches.set(x + "|" + y, 1); stat.touches.set(y + "|" + x, 1); } }
-  return { result, vertices: VX.length, arcs: nA, pieces: pieces.length, contested: result.filter((r) => ENT[r.entity].kind === "contested").length, nested, unmapped: pieces.filter((p) => !p.owners.length).length };
+  return { result, opened, vertices: VX.length, arcs: nA, pieces: pieces.length, contested: result.filter((r) => ENT[r.entity].kind === "contested").length, nested, unmapped: pieces.filter((p) => !p.owners.length).length };
 }
 
 /* ================= 5. every epoch ================= */
@@ -1503,7 +1585,7 @@ function conflate(alive, label) {
    the same functions in the same order) */
 const CACHE_DIR = (() => {
   const h = crypto.createHash("sha256");
-  h.update(JSON.stringify({ buildId, clio: clioSrc.sha256, spec: crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"))).update(fs.readFileSync(path.join(HERE, "war-series.json"))).update(fs.readFileSync(path.join(HERE, "unlinked-series.json"))).digest("hex"), years: [Y0, Y1], PEOPLES, D1_M, D1_SURE_M, RING_SNAP_FRAC, SMALL_RING_M, D2_M, D2_SURE_M, D3_M, SEA_M, RUN_FACTOR, RUN_MIN_M, SLIVER_KM2, SLIVER_WIDTH_M, LOD_M, DUP_U, NEST_SHARE, NEST_RATIO, TOLERANCE_M, MAX_CHORD_M, fixes: GEOM_FIXES_SHA, island: [ISLAND_NEAR_M, ISLAND_MIN_KM2, ISLAND_MAX_KM2], v: 10 }));
+  h.update(JSON.stringify({ cacheVersion: 2, buildId, clio: clioSrc.sha256, spec: crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, ".claude", "polity-spec.json"))).update(fs.readFileSync(path.join(HERE, "war-series.json"))).update(fs.readFileSync(path.join(HERE, "unlinked-series.json"))).digest("hex"), years: [Y0, Y1], PEOPLES, D1_M, D1_SURE_M, RING_SNAP_FRAC, SMALL_RING_M, D2_M, D2_SURE_M, D3_M, SEA_M, RUN_FACTOR, RUN_MIN_M, SLIVER_KM2, SLIVER_WIDTH_M, LOD_M, DUP_U, NEST_SHARE, NEST_RATIO, TOLERANCE_M, MAX_CHORD_M, fixes: GEOM_FIXES_SHA, island: [ISLAND_NEAR_M, ISLAND_MIN_KM2, ISLAND_MAX_KM2], v: 10 }));
   return path.join(OUT, "history-cache", h.digest("hex").slice(0, 16));
 })();
 if (USE_CACHE) { fs.mkdirSync(CACHE_DIR, { recursive: true }); say(`epoch cache: ${path.relative(HERE, CACHE_DIR)} (${fs.readdirSync(CACHE_DIR).length} epochs cached)`); }
@@ -1516,6 +1598,7 @@ function conflateCached(e, dir) {
   if (file && fs.existsSync(file)) {
     const c = JSON.parse(fs.readFileSync(file, "utf8"));
     if (c.arcsBefore !== ARCS.length || c.facesBefore !== FACES.length || c.entsBefore !== ENT.length) throw new Error(`epoch cache out of order at ${e.from}..${e.to}: delete ${path.relative(HERE, CACHE_DIR)} and rebuild`);
+    for (const id of c.opened) ARCS[id].flags |= FLAG.OPEN;
     for (const a of c.newArcs) { arcByKey.set(a.key, ARCS.length); ARCS.push(a); }
     for (const en of c.newEnts) { entIndex.set(isSeriesKind(en.kind) ? en.key : en.id, ENT.length); ENT.push(en); }
     for (const f of c.newFaces) { faceByKey.set(f.key, FACES.length); FACES.push(f); }
@@ -1534,7 +1617,7 @@ function conflateCached(e, dir) {
     const dLog = { n: log1.n - log0.n, over: log1.over - log0.over, max: log1.max, bySource: {}, byKind: {}, events: log.events.slice(ev0) };
     for (const k of Object.keys(log1.bySource)) { const d = log1.bySource[k] - (log0.bySource[k] || 0); if (d) dLog.bySource[k] = d; }
     for (const k of Object.keys(log1.byKind)) { const d = log1.byKind[k] - (log0.byKind[k] || 0); if (d) dLog.byKind[k] = d; }
-    const rec = { from: e.from, to: e.to, arcsBefore: arcs0, facesBefore: faces0, entsBefore: ents0, newArcs: ARCS.slice(arcs0), newEnts: ENT.slice(ents0), newFaces: FACES.slice(faces0), result: r.result, stat: dStat, touches: [...stat.touches.keys()].filter((k) => !touch0.has(k)), near: [...stat.near].filter((k) => !near0.has(k)), pieceDist: (stat.pieceDist || []).slice(pd0), log: dLog, summary: { arcs: r.arcs, pieces: r.pieces, contested: r.contested, nested: r.nested, unmapped: r.unmapped } };
+    const rec = { from: e.from, to: e.to, opened: r.opened.filter((id) => id < arcs0), arcsBefore: arcs0, facesBefore: faces0, entsBefore: ents0, newArcs: ARCS.slice(arcs0), newEnts: ENT.slice(ents0), newFaces: FACES.slice(faces0), result: r.result, stat: dStat, touches: [...stat.touches.keys()].filter((k) => !touch0.has(k)), near: [...stat.near].filter((k) => !near0.has(k)), pieceDist: (stat.pieceDist || []).slice(pd0), log: dLog, summary: { arcs: r.arcs, pieces: r.pieces, contested: r.contested, nested: r.nested, unmapped: r.unmapped } };
     const tmp = file + ".tmp"; fs.writeFileSync(tmp, JSON.stringify(rec)); fs.renameSync(tmp, file);
   }
   return r;

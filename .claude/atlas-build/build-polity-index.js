@@ -96,7 +96,9 @@ function build(opts) {
   const log = opts.log || console.log;
   const F = require("./lib/format.js");
   const H = F.read(fs.readFileSync(HISTORY), { headerOnly: true }).header;
-  const sources = (H.sources || []).filter((s) => USED.includes(s.id));
+  // The search table contains names and dates only. Geometry corrections stay
+  // in history.bin's source header and on the generated credits page.
+  const sources = (H.sources || []).filter((s) => USED.includes(s.id)).map(({ adaptations, ...source }) => source);
   if (sources.length !== USED.length) throw new Error("history.bin's header lacks a source this file claims: " + USED.join(", "));
   const ix = indexOf(H), body = render(ix, sources);
   log(`polity-index: ${ix.counts.polities} polities in ${ix.counts.ranges} year ranges, ${ix.counts.capitals} period capitals, ${Buffer.byteLength(body, "utf8")} bytes`);

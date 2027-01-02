@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2468 · ongoing.** 19,225 terms, 461 complete, 590 in research, 194 blocked, 17,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2491 · ongoing.** 19,468 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,224 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 India geography cards `gin-801`–`gin-840` add 32 entries to screening. The Ganges, Brahmaputra, Indus, Yamuna, Bay of Bengal, Arabian Sea, Hooghly River and Beas reuse existing entries. The Beas appears under its ancient name, *Hyphasis*. The Krishna and Son rivers have dedicated entries at `Krishna_River` and `Sone_River`.
 
@@ -9,6 +9,14 @@ India geography cards `gin-702`–`gin-740` add 34 city entries to screening. Su
 India capital cards `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536` add 18 city entries to screening. The name *Puducherry* still identifies the union territory in the glossary. *Pondicherry* and *Puducherry city* identify the capital. The city card links to its own article.
 
 India geography cards `gin-020`–`gin-036` add 16 terms to screening. Each of the 17 answers has a single glossary match. The union territory card for Chandigarh shares the entry used by the capital cards for Punjab and Haryana. The entries for Jammu and Kashmir and Puducherry identify the union territories.
+
+Ancient Mesopotamia cards `me-201`–`me-300` each match one glossary entry. The batch adds 83 terms to screening, revises eight descriptions and retains the others. The revised entries are *City-state*, *Kish*, *Kunga*, *Lost-wax casting*, *Nippur*, *Standard of Ur*, *Sumerian city-state* and *Temenos*. Of the 83 new headings, 50 carry dates. The others name offices, practices and ideas without a single defining date. *Standard of Ur* and *Royal Cemetery at Ur* now pair with new cards, so their earlier reviews are stale and need reopening. All 100 cards were read a second time, claim by claim, against their sources, and the faults found were corrected.
+
+55 of the cards `me-201`–`me-300` carry a picture whose licence and subject were checked. These cards still need one: `me-201`, `me-202`, `me-203`, `me-204`, `me-206`, `me-209`, `me-210`, `me-212`, `me-213`, `me-214`, `me-215`, `me-216`, `me-217`, `me-218`, `me-220`, `me-222`, `me-223`, `me-226`, `me-232`, `me-233`, `me-235`, `me-238`, `me-239`, `me-243`, `me-260`, `me-263`, `me-264`, `me-266`, `me-267`, `me-268`, `me-269`, `me-271`, `me-273`, `me-274`, `me-279`, `me-280`, `me-281`, `me-283`, `me-284`, `me-285`, `me-286`, `me-287`, `me-288`, `me-289`, `me-295`. `me-251`, `me-252`, `me-254` and `me-271` are rulers whose reigns are known only as a single approximate date, so they have no timeline.
+
+Ancient Mesopotamia cards `me-101`–`me-200` each match one glossary entry. The batch adds 77 terms to screening, revises nine descriptions and retains 14 others. The revised entries are *Neolithic Revolution*, *Cereal domestication*, *Animal domestication*, *Eridu*, *Archaeological culture*, *Chiefdom*, *State formation*, *Reed boat* and *Persian Gulf*. Of the 77 new headings, 26 carry dates. The others name methods, institutions, objects and ideas without a single defining date. The pairings with *Choga Mami*, *Cylinder seal*, *Göbekli Tepe* and *Obsidian* were compared with their existing reviews.
+
+49 of the cards `me-101`–`me-200` carry a picture whose licence and subject were checked. Wikimedia Commons limited searches during the batch, so these cards still need one: `me-101`, `me-102`, `me-103`, `me-104`, `me-105`, `me-107`, `me-108`, `me-109`, `me-110`, `me-131`, `me-132`, `me-134`, `me-138`, `me-140`, `me-114`, `me-116`, `me-119`, `me-121`, `me-129`, `me-151`, `me-153`, `me-154`, `me-141`, `me-142`, `me-143`, `me-144`, `me-145`, `me-146`, `me-148`, `me-149`, `me-157`, `me-160`, `me-162`, `me-169`, `me-175`, `me-178`, `me-179`, `me-180`, `me-184`, `me-185`, `me-187`, `me-188`, `me-189`, `me-190`, `me-191`, `me-194`, `me-195`, `me-197`, `me-198`, `me-199`, `me-200`.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
@@ -224,6 +232,26 @@ The word standard is **100–120 rendered words inclusive**. The former five-sen
 The first ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
 
 ## Review log
+
+### Russia 301–400 · 1.2480
+
+The combined audit of `ru-301`–`ru-400` rewrote 99 paired entries to three to five sentences and 100–120 words, each with at least three works; `ru-377` uses *French Revolution*, which is unchanged. Twelve slugs are new, 11 of them for cards whose answer changed, and *Recruit levy*, whose name was an alias of *Conscription in the Russian Empire*; the entries of the old answers stay. *Bronze Horseman* loses a popup map that marked the centre of the city. The register was regenerated after its list of changes had been inspected: only entries paired with these cards or with their old answers. *Shōsōin medicines*, retired earlier, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-301-400.md`.
+
+### Russia 201–300 · 1.2475
+
+The combined audit of `ru-201`–`ru-300` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. Fifteen slugs are new, 14 of them for cards whose answer changed; the entries of the old answers stay. The register was regenerated after its list of changes had been inspected: entries paired with these cards, those of India 201–300, whose card digests had moved on `main`, and a few whose alias or card had changed. *Shōsōin medicines*, retired on `main`, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-201-300.md`.
+
+### Japan 101–200 · 1.2474
+
+The combined audit of `jp-101`–`jp-200` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. *Engishiki* and *Ennin* are new slugs, and none is retired. Eleven headings stay blank, for the reasons given in the report. The register was regenerated after its list of changes had been inspected: only entries paired with these cards, and five whose card or alias had moved. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/jp-101-200.md`.
+
+### Japan 001–100 · 1.2471
+
+The combined audit of `jp-001`–`jp-100` rewrote 98 paired entries to three to five sentences and 100–120 words, each with at least three works. Ten slugs are new (*Book of the Later Han*, *Great Buddha of Nara*, *Introduction of Buddhism to Japan*, the *Japanese missions* to Sui and to Tang China, *Jōmon burial*, *Kabane*, *Shōsōin treasures*, *Tori Busshi*, *Yayoi people*) and six are retired, because their cards now answer to those names. The register was regenerated after its list of changes had been inspected. All of the entries stay screened only, because no individual entry review was done; the older reviews of the rewritten entries are stale for that reason. The card records are in `docs/full-audits/jp-001-100.md`.
+
+### World History 901–1000 · 1.2468
+
+The combined audit of `wh-901`–`wh-1000` rewrote 74 paired entries to three to five sentences and 100–120 words, each with at least three works, and gave a date to those that could carry one. The register was regenerated after its list of changes had been inspected: only entries paired with these cards. All of them stay screened only, because no individual entry review was done. The stale review of *Jupiter (planet)* was there on main before. The card records are in `docs/full-audits/wh-901-1000.md`.
 
 ### History cards · 1.2248
 
@@ -973,3 +1001,35 @@ Both reader sweeps opened 1,245 entries with 613 headings and 8,395 markers each
 The 1.2417 sweep matched 1,245 reviewed entries, 613 heading dates and 8,404 footnote markers at each width. All ten headings with a shared era on a century range now sort from the same first year as the book rule. Confirmed 665 open references across the 162 additional approvals. The seven latest restorations changed only the intended six cards. No new animal assignments. The Biology merge left the dormant portrait pool stale. Reran its builder, inspected the six added portraits and verified the 513-card index. The old Home tile assertion still fails (25/26), also seen in 52445011713.
 
 Glossary page 53/53, images 50/50, sources 77/77, book glossary 18/18 and places 154/154. Style, documentation, questions, card standards, splits, migration, Wikipedia and plans passed. Date citations 9/10, with 1,792 uncited rows here against 1,799 on unchanged main `8bc7e8759`. Biology added the same 60 rows on each branch. The six revised cards add none. Units 50/52 with Zakros and seven unrecognised brackets. The register has 712 open reassessments, including 126 blocked. Cilium is next in object-006. Reopen the Charioteer only with the missing full texts, and keep both cave survey holds.
+
+### Russia `ru-101`–`ru-200` · 31 December 2026
+
+The combined audit of the second hundred Russia cards rewrote or added the 100 entries that go with them. Each has 100–120 words, every sentence cited and at least three works. They are screened only, and the popups were not opened one by one. Double-headed eagle, complete on main, was rewritten with `ru-170` and is open again. Trinity (Andrei Rublev) now has its third work and its date, and stays open for a look at the popup.
+
+### Russia `ru-001`–`ru-100` · 31 December 2026
+
+The combined audit of the first hundred Russia cards rewrote or added the 88 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Animal style and Grivna gained their third work and are complete again. Staraya Ladoga now gives its settlement by 753 CE. Izborsk keeps its pin through a reviewed row. Windows that rested on a card's old locator are gone for Cross-in-square, Detinets, Pereyaslavets and Yugra. The stale review of Jupiter (planet) was already on main.
+
+### India `in-101`–`in-200` · 31 December 2026
+
+The combined audit of the second hundred India cards rewrote 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Eight that had been signed off earlier are reopened as `research` until their popups are seen again: Allahabad Pillar, Didarganj Yakshi, Gupta coinage, Indo-Greek coinage, Iron pillar of Delhi, Kumhrar, Lion Capital of Ashoka and Pillars of Ashoka. Lumbini and Nalanda gain the pins of their cards. *Ajivika* and *Ājīvika* are two entries for one sect and should be merged. The stale review of Jupiter (planet) was already on main.
+
+### India `in-201`–`in-300` · 31 December 2026
+
+The combined audit of the third hundred India cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Chola bronzes had been signed off earlier and is reopened as `research` until its popup is seen again. The Gommateshwara statue entry is unchanged, but its card now gives c. 981 – 983 CE. The slug of the Pandyan Civil War still carries the years 1308–1323, which the entry no longer uses. The stale reviews of the Japanese entries and of Jupiter (planet) were already on main.
+
+### India `in-301`–`in-400` · 31 December 2026
+
+The combined audit of the fourth hundred India cards rewrote or added the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Hampi was already reopened as `research` and stays so. Portuguese India is a new entry, split from the Portuguese Empire; it has no map, since the borders available show the whole empire. The aliases Deva Raya and Goa Velha were taken off entries they did not fit.
+
+### Japan `jp-201`–`jp-300` · 31 December 2026
+
+The combined audit of the third hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Mōko Shūrai Ekotoba, Takashima Kōzaki Site and Yongle Tongbao now have the works and dates they lacked, and stay open until their popups are seen again. Wokou, Tōdai-ji and Great Buddha of Nara were corrected with them. The other stale reviews of Japanese entries were already on main.
+
+### India `in-401`–`in-500` · 1 January 2027
+
+The combined audit of the fifth hundred India cards rewrote or added the 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. None had been signed off before, so no review was reopened. Jaipur (founded in 1727) and Khyber Pass were corrected with them. The 25 stale reviews the check lists (mostly Japanese entries, with Hampi and Jupiter) were already on main.
+
+### Japan `jp-301`–`jp-400` · 1 January 2027
+
+The combined audit of the fourth hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Red seal ships had been signed off earlier and is reopened as `research` until its popup is seen again. Yari, Tanegashima and Tōsei gusoku were already open, and now have the works they lacked. Yi Sun-sin is shared with a Korea card and was rewritten with both in mind. The alias "Ise" was taken off Ise Grand Shrine, because it also names a province, a city and a family. The other stale reviews were already on main.

@@ -11,6 +11,11 @@ unchanged** — read its "The rules" section; they are not restated. What is mec
 `greece-audit.js` run with a World History config; what only a reader can judge is read by eye and recorded
 in the ledger at the foot of this file, batch by batch.
 
+**Status, December 2026: finished.** After this pass of October 2026, all 1,000 cards went through the combined audit
+(`docs/combined-audit.md`), a hundred at a time, each with a fresh second reading. The records are
+`docs/full-audits/wh-001-100.md` to `docs/full-audits/wh-901-1000.md`; what is still open stands in their sections “Still
+open”. Where this file and those records differ, the records are newer. `docs/wh-chronology.md` stays the authority on dates.
+
 ## The rules
 
 ### The Greece rules, as applied here
