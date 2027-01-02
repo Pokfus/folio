@@ -2398,7 +2398,7 @@
 ["Bohai_Sea","geography","geography-004","4257a0584ad6cd7fba3c",88,3,2,"-PW-A",["gc-813"],["fewSources","short"]]
 ["Bohemia","geography","geography-013","9bc32c9726dc9534feff",106,3,2,"-PW--",[],["fewSources"]]
 ["Bohr_effect","biology","biology-019","649983ea10d817cad2c0",106,4,4,"I----",["bio-709"],[]]
-["Boise","city","city-011","34f9a5195cd47ec6bea6",110,3,3,"IPW--",["geo-512"],[]]
+["Boise","city","city-011","6cfe6c8149c39529ccd1",113,3,4,"IPW--",["geo-512"],[]]
 ["Bojagi","object","object-024","9b55375e91c3482bbab0",110,4,3,"I---A",["ko-940"],[]]
 ["Boko_Haram","history","history-003","8159af009db5ac52edf3",108,3,2,"----A",[],["fewSources"]]
 ["Bolan_Pass","geography","geography-013","a5abfc54f501d2c5f264",104,3,3,"-PW-A",[],[]]

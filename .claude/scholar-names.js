@@ -73,8 +73,10 @@ function glossPeople() {
   return PEOPLE;
 }
 
+let ALLOW = null;
 function allowList() {
-  try { return JSON.parse(fs.readFileSync(path.join(__dirname, "scholar-allow.json"), "utf8")); } catch (e) { return {}; }
+  if (!ALLOW) try { ALLOW = JSON.parse(fs.readFileSync(path.join(__dirname, "scholar-allow.json"), "utf8")); } catch (e) { ALLOW = {}; }
+  return ALLOW;
 }
 const plain = (s) => String(s || "").replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ");
 

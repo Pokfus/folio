@@ -907,32 +907,32 @@
     "me-132": ["@, near the city of Larsa, preserves the oldest known farming village of southern Mesopotamia, and its first phase, now called Ubaid 0, began {First phase} on one chronology.","The houses of @ were abandoned during the {Turned workshops}, at the very end of the Ubaid period, and pottery workshops took over the mound beside the plain of Larsa."],
     "me-133": ["Because of @, settlements older than the first known farming villages of southern Mesopotamia, which are dated on one chronology from {Known villages}, may still lie buried deep under river silt."],
     "me-134": ["Painted pottery of the @ style linked the Samarra tradition with the earliest Ubaid wares during {Period}, when Samarra influence reached far beyond central Mesopotamia into the southern plain."],
-    "me-135": ["One argument against a single @ is that herding ran ahead of full farming, since sheep and goats became far more common around {Herds multiply} while many people still ate wild plants.","Pots were a late addition to the @ in Upper Mesopotamia, where the first ceramic containers came into use during {Pottery arrives}, long after people had begun to farm and herd."],
-    "me-136": ["Farming villages spread over the southern Mesopotamian plain in the @, which lasted during {Period} and gave way to the Uruk period, when the first great cities appeared.","Communities in northern Mesopotamia adopted southern pottery styles rather late, so there the @ is reckoned to start only around {Begins in north}, long after its beginning on the southern plain."],
+    "me-135": ["One argument against a single @ is that herding ran ahead of full farming, since sheep and goats became far more common in {Herds multiply} while many people still ate wild plants.","Pots were a late addition to the @ in Upper Mesopotamia, where the first ceramic containers came into use during {Pottery arrives}, long after people had begun to farm and herd."],
+    "me-136": ["Farming villages spread over the southern Mesopotamian plain in the @, which lasted during {Period} and gave way to the Uruk period, when the first great cities appeared.","Communities in northern Mesopotamia adopted southern pottery styles rather late, so there the @ is reckoned to start only in {Begins in north}, long after its beginning on the southern plain."],
     "me-137": ["People first settled at @, beside the marshes near Ur, during {First settled}, and the place grew into a sacred town that later generations remembered as the first city in the world.","The houses, cemetery and long series of temples at @, the sacred town of the god Enki, were uncovered from {Main excavation} by Iraqi archaeologists working at the mound of Abu Shahrayn."],
     "me-138": ["A deep trench beneath the ziggurat of the @ at Eridu passed through many building levels, and the oldest belong to the first settlement of the place during {Earliest remains}, before writing.","Long after the Third Dynasty of Ur had raised a ziggurat in the @, a king of Larsa who reigned during {Larsa repairs} claimed that he had restored the holy places of Eridu."],
     "me-139": ["Dark-painted @ was made across Mesopotamia during {Period made}, and it is found from northern Syria to the Gulf coast, where it arrived by boat from the area around Ur and Eridu."],
     "me-140": ["Archaeologists first explored @, a low mound west of Ur, in {First explored}, and the painted pottery they found there later gave a name to an entire prehistoric period of Mesopotamia."],
-    "me-111": ["The @ in Upper Mesopotamia covers {Lasted}, from the age of the first great stone buildings to the end of the painted Halaf pottery tradition.","Halfway through the @, the people of Upper Mesopotamia took up pottery around {Pottery adopted}, although at first they made and used only a small number of pots."],
-    "me-112": ["In Southwest Asia the @ unfolded during {Lasted}, while villagers at places such as Çayönü slowly moved from wild foods to crops and herds.","As part of the @, communities in the Zagros Mountains were managing and breeding their own goats by about {Goats herded by}, according to bones from the village of Ganj Dareh."],
+    "me-111": ["The @ in Upper Mesopotamia covers {Lasted}, from the age of the first great stone buildings to the end of the painted Halaf pottery tradition.","Halfway through the @, the people of Upper Mesopotamia took up pottery in {Pottery adopted}, although at first they made and used only a small number of pots."],
+    "me-112": ["In Southwest Asia the @ unfolded during {Lasted}, while villagers at places such as Çayönü slowly moved from wild foods to crops and herds.","As part of the @, communities in the Zagros Mountains were managing and breeding their own goats by {Goats herded by}, according to bones from the village of Ganj Dareh."],
     "me-113": ["The @ was a slow process, but in the villages of Southwest Asia the evidence for fully domesticated plants begins during {First signs}, as shared storage came to an end."],
-    "me-114": ["An early step in the @ came in the Zagros Mountains around {Goats managed}, when the people of Ganj Dareh were managing goats that still looked like wild ones.","The @ was slow for the biggest species, and at Çayönü cattle became permanently smaller than their wild ancestors only around {Smaller cattle}, after centuries of management."],
+    "me-114": ["An early step in the @ came in the Zagros Mountains in {Goats managed}, when the people of Ganj Dareh were managing goats that still looked like wild ones.","The @ was slow for the biggest species, and at Çayönü cattle became permanently smaller than their wild ancestors only in {Smaller cattle}, after centuries of management."],
     "me-115": ["Hunter-gatherers gathered, feasted and built great stone rings at @ during {In use}, in the age before pottery and long before the first towns of Mesopotamia."],
     "me-116": ["At Göbekli Tepe the @ stood in great round buildings during {In use}, when the people of the region still lived by hunting game and gathering wild plants."],
     "me-117": ["The village of @ was lived in during {Lived in}, and its layers follow one community from round huts and wild foods to rectangular houses, crops and herds."],
-    "me-118": ["The farming village of @ was certainly established in the Zagros foothills by {Settled by}, when its people still cooked and ate without any pottery vessels.","After many generations of farming, the villagers seem to have left @ around {Abandoned}, by which time handmade pottery had become common in their mud-walled homes."],
+    "me-118": ["The farming village of @ was certainly established in the Zagros foothills by {Settled by}, when its people still cooked and ate without any pottery vessels.","After many generations of farming, the villagers seem to have left @ during {Abandoned}, by which time handmade pottery had become common in their mud-walled homes."],
     "me-119": ["The @ flourished during {Flourished}, when villagers on the rainy northern plains were growing grain without irrigation and firing red-painted pottery in kilns."],
-    "me-120": ["The @ took shape in central Mesopotamia around {Arose}, among farmers who settled in country too dry to rely on rain and learned to water their fields.","Fine painted bowls of the @ were first unearthed in {First found}, when archaeologists were exploring the ruins of a much later city on the Tigris."],
-    "me-121": ["Villagers at @ dug channels around {Canals dug} to bring river water down from the foothills, leaving some of the earliest irrigation canals yet identified in Mesopotamia."],
+    "me-120": ["The @ took shape in central Mesopotamia in {Arose}, among farmers who settled in country too dry to rely on rain and learned to water their fields.","Fine painted bowls of the @ were first unearthed in {First found}, when archaeologists were exploring the ruins of a much later city on the Tigris."],
+    "me-121": ["Villagers at @ dug channels in {Canals dug} to bring river water down from the foothills, leaving some of the earliest irrigation canals yet identified in Mesopotamia."],
     "me-122": ["The @ flourished during {Dates} among the small farming villages of northern Mesopotamia, whose people lived in round tholoi and shared one remarkable style of painted pottery."],
-    "me-123": ["Potters in the villages of northern Mesopotamia began to make @ around {First made}, using a fine clay, better kilns and a lustrous paint to cover bowls with patterns."],
-    "me-124": ["@ was a farming village, best known for its Halaf levels, during {Occupied}, when round tholoi and fine painted bowls were made on a low mound close to Nineveh.","The Burnt House at @ was set on fire around {Burnt House} with its painted plates, stamp seals and obsidian necklace inside, in what may have been a deliberate ritual."],
+    "me-123": ["Potters in the villages of northern Mesopotamia began to make @ in {First made}, using a fine clay, better kilns and a lustrous paint to cover bowls with patterns."],
+    "me-124": ["@ was a farming village, best known for its Halaf levels, during {Occupied}, when round tholoi and fine painted bowls were made on a low mound close to Nineveh.","The Burnt House at @ was set on fire in {Burnt House} with its painted plates, stamp seals and obsidian necklace inside, in what may have been a deliberate ritual."],
     "me-125": ["During {Obsidian spreads}, @ linking the villages of the Zagros foothills with the volcanoes of eastern Anatolia grew until obsidian reached almost every settlement of the region."],
-    "me-126": ["At Shimshara, a village beside a mountain pass in what is now Iraqi Kurdistan, @ was already used for most stone tools around {At Shimshara}, although it had to be brought from Anatolia."],
+    "me-126": ["At Shimshara, a village beside a mountain pass in what is now Iraqi Kurdistan, @ was already used for most stone tools in {At Shimshara}, although it had to be brought from Anatolia."],
     "me-127": ["In the Zagros hills east of Mesopotamia, @ spread during {Zagros villages}, when people exchanged seasonal camps for mudbrick villages such as Bestansur that were lived in all year."],
     "me-128": ["At Sabi Abyad in northern Syria a @ might live in a small round house from {Round homes} onwards, while rectangular buildings came to serve mainly as shared stores."],
     "me-129": ["At Bestansur in the foothills of Iraqi Kurdistan, @ during {At Bestansur} placed the remains of dozens of villagers beneath the floors of a single room in one large building."],
-    "me-130": ["The @ of Sabi Abyad in northern Syria were shaped from sun-dried clay around {Sabi Abyad set} and lay inside the village’s houses when these burned down in a great fire."],
+    "me-130": ["The @ of Sabi Abyad in northern Syria were shaped from sun-dried clay in {Sabi Abyad set} and lay inside the village’s houses when these burned down in a great fire."],
     "me-151": ["Families at Ur and Eridu placed a few @ in graves during {Buried with dead}, in the last part of the Ubaid period, although older ones had been used only inside the villages."],
     "me-152": ["Tell Brak and other northern towns swelled during the @, which lasted during {Period} and joined the age of Ubaid villages to the age of the first great cities."],
     "me-153": ["The first ages worked out by @ were published in {Published}, and the method has since allowed villages older than any written record to be placed in time."],
@@ -955,50 +955,50 @@
     "me-160": ["The @ put up at Uruk during {At Uruk} enlarged the plan of an ordinary house into huge mud-brick halls, a task for skilled builders and crowds of labourers."],
     "me-161": ["Around {Used from} Mesopotamian builders began to decorate important walls with the @, whose painted ends formed zigzags, diamonds and stripes like those of woven mats and textiles."],
     "me-162": ["Builders at Uruk raised the @ during {Built} on a tall terrace that earlier generations had already enlarged many times, and then coated the whole building with whitewash."],
-    "me-163": ["Specialists in Mesopotamia began to join and smooth coils of clay on the @ around {In Mesopotamia}, many centuries before stone parts of such turning devices are known there."],
+    "me-163": ["Specialists in Mesopotamia began to join and smooth coils of clay on the @ in {In Mesopotamia}, many centuries before stone parts of such turning devices are known there."],
     "me-164": ["Workers without special training pressed the @ out of coarse clay in huge numbers during {In use}, and its broken pieces now help archaeologists to recognise settlements of the Uruk period."],
     "me-165": ["Archaeologists working near the Egyptian pyramids found two ancient bakeries in {Giza bakeries found}, where rows of hollows in the floor had held one @ after another while the loaves baked."],
     "me-166": ["Scribes in Mesopotamia wrote the thousands of surviving lists that show the @ at work during {Ration lists}, naming people or their jobs beside a monthly share of grain."],
-    "me-167": ["Villagers at Tell Sabi Abyad in northern Syria left hundreds of examples of the @ behind around {Tell Sabi Abyad find}, when fire swept through the storerooms where baskets and jars had been kept."],
-    "me-168": ["People in a few early farming villages of the Near East were already shaping @ around {First appear}, thousands of years before anyone sealed such little objects inside hollow balls of clay."],
+    "me-167": ["Villagers at Tell Sabi Abyad in northern Syria left hundreds of examples of the @ behind in {Tell Sabi Abyad find}, when fire swept through the storerooms where baskets and jars had been kept."],
+    "me-168": ["People in a few early farming villages of the Near East were already shaping @ in {First appear}, thousands of years before anyone sealed such little objects inside hollow balls of clay."],
     "me-169": ["In a book published in {Major study}, Denise Schmandt-Besserat set out the @ at length and argued that small clay counters from ancient villages had gradually turned into the first written signs."],
-    "me-170": ["Officials at Uruk began to seal small counting tokens inside the hollow @ around {First made}, at about the same time as numbers were first pressed into flat clay tablets."],
-    "me-171": ["Villagers in northern Iraq pressed the first @ into clay during {First known}, and the practice soon spread to their neighbours in Syria, Anatolia and Iran.","The @ had closed jars and doors for many centuries when a new engraved form that could be rolled over clay came into use around {Joined by} in Iran and Mesopotamia."],
+    "me-170": ["Officials at Uruk began to seal small counting tokens inside the hollow @ in {First made}, at about the same time as numbers were first pressed into flat clay tablets."],
+    "me-171": ["Villagers in northern Iraq pressed the first @ into clay during {First known}, and the practice soon spread to their neighbours in Syria, Anatolia and Iran.","The @ had closed jars and doors for many centuries when a new engraved form that could be rolled over clay came into use in {Joined by} in Iran and Mesopotamia."],
     "me-172": ["Officials, merchants and rulers across Mesopotamia and Iran rolled the engraved @ over clay jars, doors and tablets during {In use}, and Assyrian offices late in that span often preferred stamps."],
-    "me-173": ["A marble cylinder seal on which the @ feeds plants to animals was carved around {Uruk seal}, close to the time when his image vanished from Mesopotamian art."],
-    "me-174": ["The @ appears beside numbers on clay accounts from the city of Uruk that date to around {In accounts by}, among the oldest written records known from Mesopotamia."],
+    "me-173": ["A marble cylinder seal on which the @ feeds plants to animals was carved in {Uruk seal}, close to the time when his image vanished from Mesopotamian art."],
+    "me-174": ["The @ appears beside numbers on clay accounts from the city of Uruk that date to {In accounts by}, among the oldest written records known from Mesopotamia."],
     "me-175": ["The @ from the Eanna precinct, most of them brief accounts of goods and animals, are usually dated to the years {Written}, before the more regular script of the Uruk III group."],
     "me-176": ["The @ accounts, with their large quantities of barley and malt for a brewery at Uruk, were written during {Tablets from}, when the script was still used almost entirely for bookkeeping."],
-    "me-177": ["One of the @, the catalogue of titles and professions, was already being copied by scribes in the city of Uruk around {Already at Uruk}, when writing itself was new.","Scribes at Fara were still copying @ from Uruk around {Copied at Fara}, although many of the words and sign forms in them had disappeared from everyday use."],
+    "me-177": ["One of the @, the catalogue of titles and professions, was already being copied by scribes in the city of Uruk in {Already at Uruk}, when writing itself was new.","Scribes at Fara were still copying @ from Uruk in {Copied at Fara}, although many of the words and sign forms in them had disappeared from everyday use."],
     "me-178": ["In the course of the @, groups from southern Mesopotamia founded one settlement after another beside the middle Euphrates during {On the Euphrates}, among them Sheikh Hassan and Habuba Kabira."],
     "me-179": ["Before any southern colonists arrived, the people of @ built storerooms and a tall stone enclosure wall during {Local phase}, and they already traded for shells and obsidian.","Potters, seal users and builders with southern Mesopotamian habits lived in one corner of @ during {Uruk contact}, while their Anatolian neighbours kept to their own traditions."],
     "me-180": ["Around {Founded} settlers from southern Mesopotamia chose a thinly peopled stretch of the middle Euphrates for @, a town which they laid out with regular plots and drains.","The walled colony of @ was deserted during {Abandoned}, at about the same time as other southern settlements on the middle Euphrates in Syria."],
     "me-181": ["Modern capitalism was the first subject of @, which Immanuel Wallerstein set out in {Set out in} by dividing the trading world into a core, a periphery and a zone between."],
-    "me-182": ["Southern settlements along the Syrian Euphrates emptied and long-distance contacts were cut when the @ came around {Date}, although tablets show that officials in the south kept up their accounts."],
+    "me-182": ["Southern settlements along the Syrian Euphrates emptied and long-distance contacts were cut when the @ came in {Date}, although tablets show that officials in the south kept up their accounts."],
     "me-183": ["Signs for several southern cities were cut on shared seals in the @, which ran during {Period} and led into the age of the Early Dynastic city-states."],
-    "me-184": ["Temple stores, sealed goods and thousands of tablets suggest that @ in southern Mesopotamia had produced a working government around {In place by}, most likely with its centre at the city of Uruk."],
+    "me-184": ["Temple stores, sealed goods and thousands of tablets suggest that @ in southern Mesopotamia had produced a working government in {In place by}, most likely with its centre at the city of Uruk."],
     "me-185": ["Monumental buildings, writing and full-time craft workers stand among the features of the @ that V. Gordon Childe set out in {List published} to separate early cities from villages."],
     "me-186": ["The mound and outer town of @ together covered about 130 hectares during {Early peak}, before settlers from southern Mesopotamia arrived and its Eye Temple was rebuilt in their style."],
-    "me-187": ["One city dwarfed all its neighbours around {Uruk at 200 ha}, when Uruk filled some 200 hectares and gave southern Mesopotamian @ its first giant, with crowded lanes and great public buildings."],
+    "me-187": ["One city dwarfed all its neighbours in {Uruk at 200 ha}, when Uruk filled some 200 hectares and gave southern Mesopotamian @ its first giant, with crowded lanes and great public buildings."],
     "me-188": ["Fees for hiring ships and penalties for careless boatmen appear in rules on @ that belong to the reign of Hammurabi of Babylon, who held power during {Laws on boats} and gathered his laws together."],
     "me-189": ["Scribes in the city-state of Lagash were recording @ by {Early records by}, with special words for the canals and other parts of a network that watered the fields."],
     "me-190": ["Canals and dams became the root of despotic power in the @, which Karl August Wittfogel set out in {Published in} in a book that ranged from Mesopotamia to China."],
     "me-191": ["A sample dated to {Eridu channel} from a channel at Eridu, dug where it left an old course of the Euphrates, shows how early @ may have watered fields in southern Mesopotamia."],
-    "me-192": ["Burnt lentils and grain from a storeroom at Gurga Chiya, destroyed by fire around {Gurga Chiya}, show how a village household kept an @ long before the great cities."],
+    "me-192": ["Burnt lentils and grain from a storeroom at Gurga Chiya, destroyed by fire in {Gurga Chiya}, show how a village household kept an @ long before the great cities."],
     "me-193": ["During {Brak workshops} the growth of @ at Tell Brak could be seen in one quarter, where light shelters were replaced by a workshop and then a massive industrial building.","By {Weavers at Ur} @ had reached a huge scale in southern Mesopotamia, where thousands of women around Ur worked in a single industry, the weaving of cloth."],
     "me-194": ["At Ur @ followed people into the ground during {Royal graves, Ur}, when a few rulers were buried with sacrificed servants while most of the dead received modest goods.","Under {Ranks in law} written law made @ plain, because the price of an injury depended on whether the victim was a free man, a lesser person or a slave."],
     "me-195": ["Kings of the Third Dynasty of Ur ruled during {Kings on top}, by which time the older of the two @, the temple, had become little more than a branch of royal power.","From {Dues contracted} the @ of Mesopotamia handed much of the gathering of crops to merchants, who paid silver for the right to collect what farmers owed."],
     "me-196": ["Tablets written at Girsu during {Bawa’s estate} describe the fields, staff and rations of the goddess Bawa’s @, one of the best known from any Sumerian city."],
-    "me-197": ["Settlers from the south founded Habuba Kabira around {Planned town}, and its regular plots, ranked streets and drains are the earliest full example of @ known from the Mesopotamian world.","A clay tablet of about {Map of Nippur} carries a map of Nippur with its walls, temples and canals, useful evidence for anyone studying @ in ancient Mesopotamia."],
+    "me-197": ["Settlers from the south founded Habuba Kabira in {Planned town}, and its regular plots, ranked streets and drains are the earliest full example of @ known from the Mesopotamian world.","A clay tablet of {Map of Nippur} carries a map of Nippur with its walls, temples and canals, useful evidence for anyone studying @ in ancient Mesopotamia."],
     "me-198": ["Around {Early example} settlers from the south founded Habuba Kabira on the Syrian Euphrates, a town with one of the earliest known examples of @ in Mesopotamia and its neighbours.","During {Wall of Lagash} a ruler named Ur-Nanshe governed Lagash and claimed credit for its new defences, at a time when royal inscriptions named @ among the main works of a king."],
-    "me-199": ["Tell Brak may have fed all its people from a @ reaching only about 5 kilometres from the city during {Tell Brak’s need}, before it grew too large for nearby fields.","Crops kept in a large building at Tell Brak around {Local grain} came from the city’s own @, although rainfall there was low and wetter farmland lay farther north."],
+    "me-199": ["Tell Brak may have fed all its people from a @ reaching only about 5 kilometres from the city during {Tell Brak’s need}, before it grew too large for nearby fields.","Crops kept in a large building at Tell Brak in {Local grain} came from the city’s own @, although rainfall there was low and wetter farmland lay farther north."],
     "me-200": ["Tell Brak covered about 130 hectares during {Tell Brak’s peak}, and scholars who assume a @ of 100 to 150 people per hectare reckon that thousands of residents filled it."],
     "me-201": ["Clerks at Umma recorded barley and measuring vessels issued by the director of the @ during {Ur’s records}, when the kings of the Third Dynasty of Ur controlled the southern cities."],
-    "me-202": ["King Zimri-Lim of Mari wrote to his queen around {Mari letter} that nobody should share a sick woman’s cup, seat or bed, a famous early order against the spread of @ in a palace."],
+    "me-202": ["King Zimri-Lim of Mari wrote to his queen in {Mari letter} that nobody should share a sick woman’s cup, seat or bed, a famous early order against the spread of @ in a palace."],
     "me-203": ["Walter Christaller’s study of the towns of southern Germany laid out @ in {Published}, and archaeologists later compared its hexagons with the ancient mounds mapped around Uruk."],
     "me-204": ["By {Cities in Syria}, writing and monumental buildings had taken hold in Syria, where powerful families copied the burials of rival courts in a pattern that fits @ rather than rule by one centre."],
     "me-205": ["During {Kingdom of Ur}, the @ of the Third Dynasty of Ur filled its archives with dated receipts and accounts, which survive today in tens of thousands on clay."],
-    "me-206": ["A @ is thought to have emerged at the city of Uruk around {Uruk}, in a place of great temples and administrative buildings that had no older government to copy."],
+    "me-206": ["A @ is thought to have emerged at the city of Uruk in {Uruk}, in a place of great temples and administrative buildings that had no older government to copy."],
     "me-207": ["During {Early seals}, Egyptians at Abydos took over and altered the Mesopotamian cylinder seal, which gives the history of @ one of its clearest and oldest pieces of evidence.","In the {Amarna letters}, @ were conducted in Akkadian, when the rulers of Babylon and of the Nile exchanged letters about costly presents and the marriage of princesses."],
     "me-208": ["Between {Great cities}, the planned towns of the @ flourished far to the east of Sumer and sent beads and seals by sea towards the cities of southern Mesopotamia."],
     "me-209": ["Mesopotamia has the oldest known script, from {First writing}, but the later signs of China and Mesoamerica are so unlike it that scholars see @ and not borrowing."],
@@ -1008,45 +1008,45 @@
     "me-213": ["The royal title King of Sumer and Akkad gave the Sumerians their modern name in {People named}, an early step in the @, although rivals went on denying that their language was real."],
     "me-214": ["In a Babylonian hymn of {Early texts}, the deity Ninshubur calms the hearts of the gods with phrases in @, using the same words that lamentation priests sang in the temples."],
     "me-215": ["Babylonian teachers listed Sumerian verb forms beside Akkadian ones in tables made during {Early grammars}, and so recorded, piece by piece, the @ that made Sumerian so unlike their own language."],
-    "me-216": ["At Abu Salabikh around {Early contact} scribes with Semitic names wrote Sumerian literature, and such contact is what may have turned the languages of Mesopotamia into a @ with shared grammar."],
-    "me-217": ["Scribes with Semitic names who wrote Sumerian literature at Abu Salabikh around {Early evidence} give some of the earliest clear evidence for @ between the Sumerian and Akkadian languages of Mesopotamia."],
+    "me-216": ["At Abu Salabikh in {Early contact} scribes with Semitic names wrote Sumerian literature, and such contact is what may have turned the languages of Mesopotamia into a @ with shared grammar."],
+    "me-217": ["Scribes with Semitic names who wrote Sumerian literature at Abu Salabikh in {Early evidence} give some of the earliest clear evidence for @ between the Sumerian and Akkadian languages of Mesopotamia."],
     "me-218": ["Everyday speech in Sumerian seems to have faded during {Sumerian fades}, as people in the south turned to Akkadian, although this ancient case of @ is hard to date exactly."],
     "me-219": ["Pupils at Nippur who spoke Akkadian at home copied Sumerian word lists, proverbs and hymns during {School use}, when their schools treated Sumerian as a @ and not as everyday speech."],
     "me-220": ["King Shulgi of Ur, whose reign is dated to {Shulgi’s reign}, calls himself a son of Sumer in a praise poem, a claim to @ that is known to us from later copies."],
-    "me-221": ["Clerks at Shuruppak listed workmen sent from Uruk, Nippur, Umma and other cities around {Shuruppak lists}, and their tablets give the first secure use of the name @ for a group of Sumerian cities."],
+    "me-221": ["Clerks at Shuruppak listed workmen sent from Uruk, Nippur, Umma and other cities during {Shuruppak lists}, and their tablets give the first secure use of the name @ for a group of Sumerian cities."],
     "me-222": ["A hymn praises a king of Ur, in power {King Shulgi}, as herdsman and shepherd of the @, making his subjects a flock whom he guards on behalf of the gods."],
     "me-223": ["A hymn to a king of Ur, in power {Shulgi’s claim}, makes him a son of Sumer by origin, though he seems to have learned Sumerian, a puzzle for anyone judging @ by language."],
-    "me-224": ["A ruler of Lagash prayed to the @ in hymns composed around {Gudea’s hymns} for his new temple of Ningirsu, and these are among the earliest texts to name the group."],
-    "me-225": ["A carved monument at Girsu, set up around {Eannatum’s stele}, shows @ at work, since the ruler of Lagash who beat Umma claims on it to be the son of a god."],
+    "me-224": ["A ruler of Lagash prayed to the @ in hymns composed during {Gudea’s hymns} for his new temple of Ningirsu, and these are among the earliest texts to name the group."],
+    "me-225": ["A carved monument at Girsu, set up in {Eannatum’s stele}, shows @ at work, since the ruler of Lagash who beat Umma claims on it to be the son of a god."],
     "me-226": ["Inner walls already marked off the @ of a great Sumerian town by {Lagash districts}, when a district once filled with houses had been taken over by kilns and furnaces."],
     "me-227": ["Temple, palace and tomb were the main homes of @ throughout {Main period}, a long span that runs from the vase of Uruk to the statues of Gudea."],
-    "me-228": ["Carvers at the temples of Inanna opened the story of @ around {Uruk carvings}, when they gave a woman’s face soft cheeks and deep eyes meant for inlay."],
+    "me-228": ["Carvers at the temples of Inanna opened the story of @ during {Uruk carvings}, when they gave a woman’s face soft cheeks and deep eyes meant for inlay."],
     "me-229": ["Temples of Sumer and the Diyala region gained many a @ in {Main period}, and about 550 of these stone people with clasped hands have survived from those centuries."],
     "me-230": ["Eleven stringed instruments buried with the royal dead of Ur in {Lyres of Ur} are the best solid evidence for @, since nothing like them survives from any other Sumerian city."],
     "me-231": ["Late in the age of the rival Sumerian city-states, during {Widespread}, the tufted @ became the usual dress of male worshippers carved in stone for the temples."],
     "me-232": ["A journal issue published in {Name introduced} gave @ its name, and studies of Early Dynastic houses in Mesopotamia using similar ideas appeared around the same time."],
     "me-233": ["Scribes who spoke Semitic languages were already using the @ beside spellings by sound by {In use by}, when cuneiform was being adapted for cities such as Ebla in Syria."],
-    "me-234": ["In the south of Mesopotamia scribes wrote down the first clear examples of @ around {Earliest works}, among them a father’s advice to his son and a hymn to a temple.","Pupils learning to be scribes at Nippur wrote out during {Most copies made} the bulk of the tablets from which @ is known today, in a language few then spoke."],
+    "me-234": ["In the south of Mesopotamia scribes wrote down the first clear examples of @ in {Earliest works}, among them a father’s advice to his son and a hymn to a temple.","Pupils learning to be scribes at Nippur wrote out during {Most copies made} the bulk of the tablets from which @ is known today, in a language few then spoke."],
     "me-235": ["Envoys from a land called Sngr brought gifts to Egypt in {In Egypt’s texts}, and that name is widely accepted as an early relative of the biblical @.","The Hebrew Bible’s word @ kept no clear memory of the Sumerians, and in {Language named} a French scholar had to rename their lost language from an old royal title."],
     "me-236": ["Southern Mesopotamia was divided among many rival city-states during {Dates}, the span that archaeologists call the @, until the conquests of Sargon of Akkad brought their independence to an end."],
     "me-237": ["Sumer’s city-states left their fullest written record during {Dates}, in the phase named @, when archives and royal inscriptions begin to tell us about rulers and wars."],
     "me-238": ["Rivals such as Ur, Umma and Lagash shared southern Mesopotamia during {Heyday}, when the @ was the normal form of government, before Sargon of Akkad conquered them all."],
     "me-239": ["With a vast new northern quarter and a large brick palace, @ covered about 230 hectares during {At its largest}, a size that few cities of Mesopotamia could match."],
     "me-240": ["If real kings stand behind the legends of Gilgamesh and Enmerkar, historians would place their @ in {Supposed era}, though no inscription of Gilgamesh himself has ever been found."],
-    "me-241": ["A king of the @ rebuilt a small temple of the goddess Ninhursag at Tell al-Ubaid around {Temple restored}, giving its front a row of copper bulls and inlaid friezes."],
+    "me-241": ["A king of the @ rebuilt a small temple of the goddess Ninhursag at Tell al-Ubaid in {Temple restored}, giving its front a row of copper bulls and inlaid friezes."],
     "me-242": ["Rulers and their attendants were laid in the first great tombs of the @ during {Royal tombs}, long before the last of its roughly two thousand ordinary graves was dug."],
     "me-243": ["Six of the royal tombs cut at Ur during {At Ur} held more than 20 extra bodies each, which makes this cemetery the clearest case of @ in all Mesopotamia."],
     "me-244": ["Dressed in gold leaves and a cloak of thousands of beads, @ was laid in a vaulted chamber at Ur during {Buried}, when rulers of the city took attendants with them to the grave."],
     "me-245": ["Shell figures on a ground of blue stone make @, put together in {Made}, among the earliest surviving pictures of a Sumerian army with chariots and prisoners."],
     "me-246": ["Mourners laid inlaid boards for @ in rich tombs during {Boards at Ur}, and people went on playing the same race for more than two thousand years afterwards."],
     "me-247": ["During {Greatest extent} the city of @ spread over more ground than almost any other in Sumer, with crowded quarters standing apart from one another among the watercourses of the marshy south."],
-    "me-248": ["Masons at Girsu carved @ around {Carved}, covering both faces of a tall slab with a battle, a god with his net and a long text about the quarrel with Umma."],
+    "me-248": ["Masons at Girsu carved @ in {Carved}, covering both faces of a tall slab with a battle, a god with his net and a long text about the quarrel with Umma."],
     "me-249": ["Scribes of one side recorded the @, a quarrel that dragged on through {Fought}, as the just defence of fields and canals belonging to the god Ningirsu."],
     "me-250": ["With spearmen massed behind him, @ of Lagash overcame his neighbours in {Ruled}, and he had his triumph over Umma carved in stone for the temple of the god Ningirsu."],
     "me-251": ["Around {Ruled}, while rival cities in Sumer fought over fields and water, [Entemena] of Lagash set down the history of his city’s border war with Umma on clay cones."],
-    "me-252": ["Shrines at Lagash were burned and stripped of silver when Umma attacked around {Ruled}, and the lament that describes it declares that the sin was not the fault of [Urukagina], king of Girsu."],
-    "me-253": ["Widows and orphans at Lagash were promised protection from the powerful around {Announced}, when the @ were set down on clay cones in the name of the god Ningirsu."],
-    "me-254": ["Lagash fell to its old enemy Umma around {Ruled}, and the attacker, @, went on to rule from Uruk over most of Sumer before Sargon of Akkad defeated him."],
+    "me-252": ["Shrines at Lagash were burned and stripped of silver when Umma attacked in {Ruled}, and the lament that describes it declares that the sin was not the fault of [Urukagina], king of Girsu."],
+    "me-253": ["Widows and orphans at Lagash were promised protection from the powerful in {Announced}, when the @ were set down on clay cones in the name of the god Ningirsu."],
+    "me-254": ["Lagash fell to its old enemy Umma in {Ruled}, and the attacker, @, went on to rule from Uruk over most of Sumer before Sargon of Akkad defeated him."],
     "me-255": ["Rival cities fought over fields and canals throughout {When}, and by the end of that age [Sumerian warfare] relied on temple workers who marched out with spears, axes and large shields."],
     "me-256": ["In the period {In graves at Ur}, smiths in the cities of Sumer cast the [socketed axe] in copper or bronze, and examples were buried with the dead in the cemetery at Ur."],
     "me-257": ["Rulers paid high prices for the [kunga] in the years {When bred}, because it could pull a heavy war wagon faster than a donkey and could still be trained for the harness."],
@@ -1083,12 +1083,12 @@
     "me-288": ["Entemena of Lagash proclaimed @ in {Early example}, cancelling barley loans that carried interest and boasting that he had returned the child to the mother and the mother to the child."],
     "me-289": ["Ammi-saduqa of Babylon proclaimed a @ in {Famous edict}, in the first year of his reign, and three damaged tablets preserve parts of this cancellation of debts."],
     "me-290": ["Soldiers from six Sumerian cities were counted and fed at Shuruppak during {Active}, and the tablets recording them are the chief evidence for the @ and its shared defence."],
-    "me-291": ["A defeated kingdom accepted the @ around {Agreed}, and its clauses on fortresses, envoys, trade and killings make it the oldest diplomatic agreement known between two states."],
+    "me-291": ["A defeated kingdom accepted the @ in {Agreed}, and its clauses on fortresses, envoys, trade and killings make it the oldest diplomatic agreement known between two states."],
     "me-292": ["Mesilim bore the title @ during {Mesilim’s time}, when he measured the border between Lagash and Umma and set up a stone to mark it for both cities."],
     "me-293": ["Ur-Nammu of Ur is the earliest ruler known to have called himself @, a title he used during {First used} on buildings at Nippur and Larsa."],
     "me-294": ["Scribes at Nippur and elsewhere copied the @ during {Copies made}, preserving its tale of early kings who repaired the temples of Enlil and Ninlil after each fall into ruins."],
     "me-295": ["Lagash, Umma and other southern cities fought over land and counted their years separately during {Rival cities}, an age of @ that ended when Akkad brought them under one king."],
-    "me-296": ["Scribes copied @ on clay around {Copies date from}, a tale in which beer loosens a god’s grip on kingship, crafts and music and his daughter carries them off to Uruk."],
+    "me-296": ["Scribes copied @ on clay during {Copies date from}, a tale in which beer loosens a god’s grip on kingship, crafts and music and his daughter carries them off to Uruk."],
     "me-297": ["Astronomers at @ were still pressing wedge signs into clay around {Last dated text}, when they made the latest cuneiform tablet that anyone has been able to date."],
     "me-298": ["The kings of @ governed the cities of Sumer and Akkad during {Ruled the south}, until invaders from Elam took their capital and led the last of them away as a prisoner."],
     "me-299": ["A great wall was built around the @ of the moon god at Ur during {Ur-Nammu’s wall}, in the reign of the king who was also raising the ziggurat inside it."],
@@ -2371,7 +2371,7 @@
       if (label === "Recorded in") return "The Chinese Song shu recorded the " + term + " in the " + blank + ", naming five rulers who sent envoys from the Japanese archipelago to the southern court.";
     }
     if (id === "wh-311") {
-      if (label === "Archaic period") return "The Archaic period of " + term + " spanned roughly " + blank + ", when cities that governed themselves shared a language, gods and sacrifices with their neighbours.";
+      if (label === "Archaic period") return "The Archaic period of " + term + " spanned " + blank + ", when cities that governed themselves shared a language, gods and sacrifices with their neighbours.";
       if (label === "Classical period") return "The Classical period of " + term + " spanned " + blank + ", encompassing the democracy of Athens and ending with the death of Alexander the Great.";
       if (label === "Hellenistic") return "In the Hellenistic period of " + term + ", dated to " + blank + ", cities continued to exist under royal dynasties such as the Ptolemies and Seleucids.";
     }
@@ -2760,245 +2760,128 @@
     return "";
   }
 
-  /* EVERY FACT IS ASKED IN FULL SENTENCES WITH CLUES (2027-01-02, on request: "derivative questions are still not formulated the same way as normal card questions (i.e. full sentences
-     with clues, rather than a minimal term …)"). A data row is a label and a fragment ("Named for · the Greek letter delta"), which used to be shown as it stood. Where no question is
-     authored for the row (REVIEWED_DETAILS), it is composed here, in this order:
-       1. the sentence of the card's own background that states the fact, with the fact blanked;
-       2. the card's own question with its answer filled in, as the clue, then a question made out of the label ("What was the Nile Delta named for?").
-     A clue that would give the answer away is left out. Everything is plain text until `html` marks the term and the blank. */
-  const PREP = /\b(?:for|by|to|in|from|with|as|at|after|on|of|into|near|against|over|under|through|before|between|upon|until)$/i;
-  const IRREGULAR = new Set("found built begun born held made known written taken drawn sent set cut won lost burnt split spread sold sung told fought struck sunk seen led left put given hidden paid met worn woven shown grown overthrown laid bought kept chosen shot rebuilt thrown broken stolen sworn spoken cast brought caught read hung dug fed understood bred torn driven forgotten beaten rewritten undone".split(" "));
-  const ACTIVE = new Set("died began ended arose rose fell ruled reigned lived fled became left returned joined married retired came went emerged appeared collapsed started ceased moved resigned declined survived lasted grew flourished surrendered broke escaped arrived disappeared erupted failed succeeded burned".split(" "));
-  const PERSON_ACTIVE = new Set("wrote won lost took served worked studied taught trained fought travelled visited gave made built founded painted composed led conquered commanded governed sailed invaded campaigned preached discovered published saw met sent said held".split(" "));
-  const BOTH = new Set("won lost fought built founded published held made led sent met painted composed conquered discovered trained".split(" "));
-  const VERBS3 = new Set("covers holds shows means offers controls contains includes feeds drains joins links lasts begins ends opens runs reports lies rests depends leads flows belongs stands sits measures uses needs requires produces removes carries differs applies acts explains describes tells survives allows prevents gives makes takes turns follows comes goes works serves separates compares affects adds".split(" "));
-  const ADVERBS = new Set("first last probably finally also newly later officially once now twice best widely still formally long mostly mainly usually often partly never largely again".split(" "));
-  // the nouns a thing has, so "the outcome of the war"; any other is asked "in the case of" it
-  const HAS = new Set(("outcome result results meaning origin origins source sources cause causes purpose aim aims goal size extent length height width depth area weight mass volume population growth capital capitals name names title titles " +
-    "rank role roles function functions members membership leader leaders founder founders author authors contents subject subjects setting shape form forms structure parts material materials region regions territory homeland heartland centre centres seat site sites " +
-    "location mouth route course end start beginning casualties losses deaths dead toll commander commanders strength father mother parents husband wife wives children son sons daughter successor predecessor heir teacher pupil pupils rival rivals allies enemies partner owner builder architect " +
-    "language languages script text texts copies version versions edition evidence example examples types kinds type kind stages steps phases effect effects consequence consequences aftermath legacy importance symbol symbols emblem emblems colour colours cult temple temples tomb burial " +
-    "method methods process mechanism basis measure limit limits range scope duration age date period peak number share cost price value tax budget reign accession office offices duties duty powers power status surface temperature composition output product products input exports industry crops climate " +
-    "theme themes topic topics plot hero setting style technique decoration feature features motif find finds discovery discoverer discoverers achievement achievements works work book books deed deeds career fate death birth burial reburial festival rite rites ritual offerings god gods goddess consort " +
-    "target trigger signal substrate pattern patterns model test focus claim idea ideas argument goal question criticism application applications use uses advantage risk risks boundary boundaries borders neighbours basin outflow outlet inflow tributaries islands peaks summit divisions provinces districts headquarters army fleet " +
-    "motto religion faith flag design symbolism population density elevation volume charter constitution currency cities city layout plan walls gates harbours harbour base garrison").split(" "));
-  const PEOPLE = /^(?:(?:\w+ )?(?:father|mother|parents?|founders?|authors?|commanders?|leaders?|husband|wife|successors?|predecessor|builders?|owners?|teachers?|partner|rivals?|consort|son|sons|daughter|brother|sister|opponents?|king|queen|regent|general|architects?|artists?|sculptor|patron|inventors?|discoverers?|first holder|holder|heir|killer|victor|loser|winner))$/i;
-  const PLACE = new Set(["location", "place", "setting", "where", "lies", "position", "found at", "findspot"]);
-  const MONTH = "January|February|March|April|May|June|July|August|September|October|November|December";
-  const DATE = "(?:(?:c\\. |about |around |probably |perhaps |possibly |late |early |mid-|autumn |spring |summer |winter )*(?:\\d{1,2}(?:\\s?[–-]\\s?\\d{1,2})? )?(?:(?:" + MONTH + ") )?\\d{1,4}(?:/\\d{1,4})?(?:\\s?[–-]\\s?(?:c\\. )?\\d{1,4})?(?: ?(?:BCE|CE|BC|AD))?|(?:late |early |mid-)?\\d{1,2}(?:st|nd|rd|th)(?:\\s?[–-]\\s?\\d{1,2}(?:st|nd|rd|th))? century(?: (?:BCE|CE))?)";
-  const DATE_ONLY = new RegExp("^" + DATE + "$"), HAS_YEAR = /\d{3,4}|\d (?:BCE|CE)|century/;
-  const rxq = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const flat = h => String(h || "").replace(/<sup[^>]*>[\s\S]*?<\/sup>/g, "").replace(/<(?:br|\/p|\/div)[^>]*>/g, " ").replace(/<[^>]*>/g, "")
-    .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-  const upper = s => s.replace(/^([“‘"(]*)(\p{Ll})/u, (m, a, b) => a + b.toUpperCase());
-  const sentencesOf = text => text.split(/(?<!\b[A-Z]|\bSt|\bMt|\bDr|\bMr|\bc|\bca|\bGen|\bMrs|\bJr|\bvs|\bno|\bNo)(?<=[.?!][’”]?) +(?=[“‘A-Z\d])/).map(s => s.trim()).filter(Boolean);
-  const when = d => (/^(?:by|in|on|from|before|after|probably|perhaps|possibly|until|between|since|during|at|as|late in|early in)\b/i.test(d) ? d[0].toLowerCase() + d.slice(1) :
-    /^(?:c\. |about |around )/.test(d) ? d.replace(/^(?:c\. |about |around )/, "around ") : /^\d{1,2}(?:\s?[–-]\s?\d{1,2})? (?!BCE|CE|BC\b|AD\b)[A-Z]/.test(d) ? "on " + d : /century/.test(d) ? "in the " + d : "in " + d);
-  const STOP = new Set("the a an of and or in on at to by for from with as its his her their was were is are that this which who it he she they about into over under than then but not one two three".split(" "));
-  const wordsOf = s => (s.toLowerCase().match(/[\p{L}\d]+/gu) || []).filter(w => w.length > 2 && !STOP.has(w)).map(w => w.length > 5 ? w.slice(0, 5) : w);
+  /* THE BOXES OF THE GEOGRAPHY AND ARTWORK CARDS, one wording a label, written by hand (2027-01-02). `@` is the card's name, with its article where it
+     has one, `_` the fact. A pair is the wording without a year and with one. A box with no entry here is not asked: write its line. */
+  // The names that take "the": by their last word, by their first, or one by one.
+  const TAKES_THE = /(?:River|Sea|Ocean|Strait|Mountains|Desert|Canal|Falls|Plateau|Basin|Empire|Kingdom|Islands|Gulf|Plain|Plains|Range|Depression|Alps|Peninsula|Delta|Channel|Caliphate|Confederacy|Khanate|Republic|States|Hills|Uplands|Highlands|dynasty|Horde|Lowland|Steppe|Archipelago|Canyon|Gorge|crater|Fault)$|^(?:Strait|Gulf|Bay|Sea|Kingdom|Isle|Republic|Valley|Gates|Cape of|Mausoleum|Bust|Mask|Stele|Hall|Palette|Venus|Tomb|Standard|Book) of /;
+  const NO_THE = new Set(["Bryce Canyon", "Tiger Leaping Gorge"]);
+  const TAKES_THE_TOO = new Set([
+    "Philippines", "Democratic Republic of the Congo", "Netherlands", "United Arab Emirates", "Gambia", "Comoros", "Maldives", "Bahamas", "Seychelles",
+    "Lion-man of Hohlenstein-Stadel", "Vogelherd horse", "Vogelherd mammoth", "Vogelherd bison", "Hohle Fels waterbird", "Brno II figurine", "Jewish Autonomous Oblast",
+    "Chukotka Autonomous Okrug", "Nenets Autonomous Okrug", "Spotted Horses of Pech Merle", "Polychrome Ceiling of Altamira", "Fawn with Birds", "Swimming Reindeer",
+    "Shigir Idol", "Vulture Stone", "Zoo Rock", "Cueva de las Manos", "'Ain Ghazal statue", "Jericho Skull", "Praroditeljka", "Seated Woman of Çatalhöyük",
+    "Great God of Sefar", "Thinker of Cernavodă", "Sierra Nevada", "Great Salt Lake", "Rio Grande", "Chesapeake Bay", "Grand Teton", "Everglades",
+    "Red River of the North", "Badlands", "Ozarks", "Yangtze", "Mekong", "Yarlung Tsangpo", "Himalayas", "Three Gorges", "South China Karst", "Tian Shan", "Qinling",
+    "Stone Forest", "Greater Khingan", "Northern Dvina", "Rybinsk Reservoir", "Kungur Ice Cave", "Lena Pillars", "Sikhote-Alin", "Krasnoyarsk Stolby", "Curonian Spit",
+    "Central Russian Upland", "Manpupuner rock formations", "Nile", "Danube", "Ganges", "Rhine", "Euphrates", "Bosporus", "Volga", "Zambezi", "Sahara", "Andes",
+    "Pyrenees", "Matterhorn", "Namib", "Hindu Kush", "Altiplano", "Drakensberg", "Tigris", "Eleusis Amphora", "Lady of Auxerre", "Chigi vase", "New York Kouros",
+    "François Vase", "Sophilos Dinos", "Peplos Kore", "Anavysos Kouros", "Siphnian Treasury frieze", "Andokides Painter's bilingual amphora",
+    "Sarcophagus of the Spouses", "Euphronios Krater", "Apollo of Veii", "Apadana tribute-bearers relief", "Kritios Boy", "Berlin Foundry Cup", "Tyrannicides",
+    "Bull-Leaping Fresco", "Vaphio Cups", "Abu Simbel colossi", "Lion Gate", "Houmuwu ding", "Banpo human-face fish basin", "Varna Grave 43 sceptre",
+    "Gebel el-Arak Knife", "Newgrange entrance stone", "Uruk Vase", "Battlefield Palette", "Narmer Palette", "Kneeling bull holding a spouted vessel",
+    "Umataka flame pot", "Sanxingdui Bronze Standing Figure", "Lanzón", "Tello Obelisk", "Ashurnasirpal II Winged Genius Relief", "Black Obelisk of Shalmaneser III",
+    "Dipylon Amphora", "Khorsabad Lamassu", "Harp Player of Keros", "Tell Asmar Worshipper", "Ram in a Thicket", "Bull-Headed Lyre of Ur", "Great Sphinx of Giza",
+    "Seated Scribe", "Dancing Girl", "Victory Stele of Naram-Sin", "Priest-King", "Code of Hammurabi", "Snake Goddess", "Spring Fresco", "Nebra Sky Disc",
+    "Lioness Devouring a Boy", "Xiongnu", "Soviet Union", "South Island", "North Island", "Kanmon Straits", "Tottori Sand Dunes"
+  ]);
+  const withThe = name => (TAKES_THE.test(name) && !/Falls$/.test(name) && !NO_THE.has(name)) || TAKES_THE_TOO.has(name);
+  const FIGURE_QUESTIONS = {
+    "Population": ["The number of people who live in @ is _.", "In {year} the number of people who lived in @ was _."],
+    "Area": "The whole area of @ comes to _.",
+    "Capital": "The government of @ has its seat in the capital, _.",
+    "Largest city": "The city with more people than any other in @ is _.",
+    "Population growth": "By what percentage did the population of @ change, and over which years?",
+    "Rank in the country": "Where does @ stand among the cities of its country when they are ranked by population?",
+    "Country": "In which country is @?",
+    "Prefecture": "In which prefecture of Japan is @?",
+    "State": "In which state is @?",
+    "Length": "Measured from end to end, the length of @ is _.",
+    "Known for": "What is @ best known for?",
+    "Location": "In which museum, or at which site, can @ be seen?",
+    "Countries": "Which countries contain or touch @?",
+    "Federal subject": "In which federal subject of Russia is @?",
+    "Material": "What material was used for @?",
+    "Protected as": "Under what protected status, or as part of which park, is the land of @ cared for?",
+    "Surface area": "The water of @ covers a surface of _.",
+    "Mouth": "Into which water, or at which place, does @ end its course?",
+    "Elevation": "How high above sea level does @ rise?",
+    "Artist": "Who is named as the artist of @?",
+    "Source": "Where is the source of @?",
+    "Drainage basin": "How large is the area whose water drains into @?",
+    "Maximum depth": "At its deepest, @ goes down to _.",
+    "Height": "Measured from bottom to top, the height of @ is _.",
+    "Highest point": "What is the highest point of @, and how high is it?",
+    "Rank in Russia": "Where does @ stand among the cities of Russia when they are ranked by population?",
+    "Range": "Which range, or group of landforms, includes @?",
+    "Kind": "What kind of administrative division is @?",
+    "Prefectures": "Which prefectures of Japan contain or touch @?",
+    "Outflow": "By which river or channel does water leave @?",
+    "Rank in prefecture": "Where does @ stand among the cities of its prefecture when they are ranked by population?",
+    "Province": "In which province or region of China is @?",
+    "Average depth": "On average, the water of @ is _ deep.",
+    "States": "Which states contain or touch @?",
+    "Peak population": "How many people are thought to have lived in @ when it had the most?",
+    "Area as drawn": "How large an area does @ cover as the map draws it?",
+    "Lies in": "Which larger territory or body of water contains @?",
+    "Federal subjects": "Which federal subjects of Russia contain or touch @?",
+    "Rank in China": "Where does @ stand among the cities of China when they are ranked by population?",
+    "Provinces": "Which provinces or regions of China contain or touch @?",
+    "Depth": "What depth is given for @?",
+    "Capitals": "From which capitals or royal seats was @ ruled?",
+    "Rank in state": "Where does @ stand among the cities of its state when they are ranked by population?",
+    "Union territory": "In which union territory of India is @?",
+    "Rank in territory": "Where does @ stand among the cities of its union territory when they are ranked by population?",
+    "With outgrowths": "Counted together with the settlements that have grown up around it, the city of @ had a population of _.",
+    "Municipal wards": "Into how many wards is the city of @ divided for its local government?",
+    "Council area": "The area governed by the municipal council of @ comes to _.",
+    "Capital area": "The area marked out for the capital at @ comes to _.",
+    "Shared capital until 2024": "Which city did the state governed from @ share as a capital until 2024?",
+    "Minimum width": "At the narrowest point, the width of @ is _.",
+    "Connects": "Which two bodies of water does @ connect?",
+    "River": "On which river is @?",
+    "Opens to": "Into which larger waters does @ open?",
+    "Surveyed length": "How much of @ has been surveyed, measured along its passages or course?",
+    "Crest width": "Measured along the crest, the width of @ is _.",
+    "Prominence": "How far does @ rise above the lowest ground that joins it to a higher peak?",
+    "Shores": "Which territories form the shores of @?",
+    "Attributed to": "To which artist or workshop is @ attributed?",
+    "Size": "What are the measurements of @?",
+    "Region": "In which region of China is @?",
+    "Deepest point": "What is the deepest point of @ called?",
+    "Culture": "Which culture or people produced @?",
+    "Lowest point": "Where is the lowest point of @, and how low does it lie?",
+    "Mean elevation": "On average, the surface of @ stands _ above the sea.",
+    "Bordered by": "Which lands border @?",
+    "Painter": "Which painter is credited with @?",
+    "Width": "From side to side, @ measures _.",
+    "Diameter": "Measured straight across, @ has a diameter of _.",
+    "Technique": "What technique was used for @?",
+    "Weight": "How much does @ weigh?",
+    "Opening width": "How wide is the opening of @?",
+    "Sculptor": "Which sculptor, or sculptors, are credited with @?",
+    "Capital of": "Which two states share @ as their capital?",
+    "Seat": "In which ward is the seat of government of @?",
+    "Torso": "How high is the surviving torso of @?",
+    "Engraved figure": "How high is the figure engraved on @?",
+    "Findspot": "At which ancient site was @ found?",
+    "Opening height": "How high is the opening of @?",
+    "From": "In which city does @ begin in the north?",
+    "To": "In which cities does @ end in the south?",
+    "Average temperature": "What is the average temperature of @ over a year?",
+    "Rock": "What kind of rock forms @?",
+    "Form": "In what form of sculpture was @ carved?",
+    "Potter": "Which potter made the vase known as @?",
+    "Lid": "What are the measurements of the lid of @?",
+    "Setting": "Which wall, and in whose tomb, carries @?",
+    "Find": "In which grave was @ found?",
+    "Rank in India": "Where does @ stand among the cities of India when they are ranked by population?",
+    "Part of": "Of which larger city does @ form a part?",
+    "Guwahati population": ["How many people live in Guwahati, the city that includes @?", "How many people lived in Guwahati, the city that includes @, in {year}?"],
+    "Guwahati area": "What is the area of Guwahati, the city that includes @?",
+    "Ruler": "By what title was the ruler of @ known?",
+    "First viceroyalties": "Which were the first two viceroyalties set up to govern the lands of @ in the Americas?",
+    "Royal centres": "Which cities were royal centres of @?",
+  };
 
-  /* q: { title, question, abstract, label, before, answer, after, context, year, person, flag, hide, subject } — plain text but for question and abstract (authored HTML). */
-  function factSentence(q, mark, blank, esc) {
-    const TERM = "\u0001", GAP = "\u0002", CAP = "\u0003";   // the term, the blank, the term at the start of a sentence
-    const answer = q.answer.trim(), core = answer.replace(/^(?:the|a|an) /i, "").replace(/[,;:]+$/, "");
-    const leak = new RegExp("(?<![\\p{L}\\d])" + rxq(core) + "(?![\\p{L}\\d])", "iu");
-    const termRx = new RegExp("(?<![\\p{L}\\d])" + rxq(q.title) + "(?![\\p{L}\\d])", "giu");
-    const html = text => {
-      let out = text.replace(/\s+([.,;?])/g, "$1").replace(/\s+/g, " ").trim();
-      if (q.hide) out = out.replace(q.hide, "…");
-      const shown = q.hide ? q.title.replace(q.hide, "…") : q.title;
-      let first = true;   // the term is marked once
-      return esc(out).replace(new RegExp("[" + TERM + CAP + "]", "g"), c => { const w = c === CAP ? upper(shown) : shown, f = first; first = false; return f ? mark(w) : esc(w); })
-        .replace(new RegExp(GAP, "g"), () => blank);
-    };
-    const abs = flat(q.abstract), rawQ = String(q.question || ""), openQ = flat(rawQ.replace(/<span class="blank">[\s\S]*?<\/span>/g, GAP));
-    // the article the card's own sentence gives the term: "the Nile Delta", "a hoplite", "Cleopatra"
-    const art = q.subject || /^[A-Z]{2,}\d*$/.test(q.title) ? "" : (openQ.match(new RegExp("\\b(the|an?) (?:so-called )?" + GAP, "i")) || abs.match(new RegExp("^(The|An?) " + rxq(q.title) + "(?![\\p{L}\\d])", "iu")) || ["", ""])[1].toLowerCase();
-    const T = q.flag ? "the flag of " + TERM : q.subject || (art ? art + " " : "") + TERM, TC = q.flag ? "The flag of " + TERM : q.subject ? upper(q.subject) : art ? upper(art) + " " + TERM : CAP;
-    function direct0() { return new RegExp(GAP + "[^.]{0,80}?\\b(?:is|was|has|had)\\b").test(openQ); }
-    const many = !direct0() && art === "the" && /[^suis]s$/.test(q.title) && !/ of | in | for /.test(q.title) || new RegExp(GAP + "(?:,[^,]{3,80},)? (?:were|are|have)\\b").test(openQ);
-    const lead = openQ + " " + (sentencesOf(abs)[0] || "");
-    const direct = openQ.match(new RegExp(GAP + "[^.]{0,80}?\\b(is|are|has|have|means|was|were|had)\\b"));
-    const now = direct ? /^(?:is|are|has|have|means)$/.test(direct[1]) : (lead.match(/\b(?:is|are|has|have|means|marks|lies|can)\b/g) || []).length > (lead.match(/\b(?:was|were|had|became|\w+ed)\b/g) || []).length;
-    const be = (plural) => now ? (plural ? "are" : "is") : (plural ? "were" : "was"), did = now ? (many ? "do" : "does") : "did";
-
-    /* ---- the clue ---- */
-    const gives = (text, loose) => {
-      const t = text.toLowerCase(); if (leak.test(text)) return true;
-      if ((answer.match(/\d{3,}/g) || []).some(n => new RegExp("\\b" + n + "\\b").test(text))) return true;
-      const a = wordsOf(core).filter(w => !wordsOf(q.title).includes(w)), have = new Set(wordsOf(t));
-      return a.length > 0 && a.filter(w => have.has(w)).length / a.length >= (loose ? 0.75 : 0.5);
-    };
-    const clue = (() => {
-      if (q.subject) return "";
-      const own = openQ.replace(new RegExp(GAP, "g"), TERM), c = [];
-      if (!q.flag && openQ.includes(GAP) && !/on the map|is shaded|flag is shown|flag shown|shown (?:here|above)|pictured/i.test(openQ)) c.push(own);
-      const first = sentencesOf(abs).find(s => termRx.test(s) | (termRx.lastIndex = 0)); if (first && first.split(" ").length <= 45) c.push(first.replace(termRx, TERM));
-      for (const s of sentencesOf(abs)) { termRx.lastIndex = 0; if (s !== first && termRx.test(s) && s.split(" ").length <= 35 && !/^(?:It|He|She|They|This|That|These|Those|But|Yet|So|Its|His|Her|Their|Another|Both)\b/.test(s)) c.push(s.replace(termRx, TERM)); }
-      // the sentence after the first, its pronoun turned back into the name
-      const second = sentencesOf(abs)[1];
-      if (!q.flag && first && first === sentencesOf(abs)[0] && /^(?:It|He|She) (?:is|was|has|had|became|lies|began|stood|ruled|served|wrote|made|led|won|took|runs|covers|marks|forms|helps|can|may|did|\w+ed)\b/.test(second || "") && second.split(" ").length <= 35)
-        c.push(second.replace(/^(?:It|He|She)\b/, (art ? upper(art) + " " : "") + TERM));
-      for (const loose of [false, true]) for (let s of c) {
-        s = s.trim(); if (!/[.?!][’”]?$/.test(s)) s += ".";
-        if (q.flag && (!/\bflag\b/i.test(s) || /\bthem\b/.test(s))) continue;
-        if (q.hide ? true : !gives(s.replace(new RegExp(TERM, "g"), ""), loose)) return s[0] === TERM ? CAP + s.slice(1) : s;
-      }
-      return "";
-    })();
-
-    /* ---- the label ---- */
-    const label = q.label.trim(), first = label.split(" ")[0], ws = label.toLowerCase().split(" ");
-    const proper = /[A-Z\d]/.test(first.slice(1)) || /^\p{Lu}\p{L}+[’']s$/u.test(first) && !/^(?:Today|World|King|Queen|Women|Men|Father|Mother)/.test(first) ||
-      /(?:[^dh]ian|ean|ese|nish|lish|tish|wish|kish)$|^(?:Mongol|Greek|French|Dutch|Roman|German|Arab|Viking|Nazi|Soviet|Hindu|Buddhist|Muslim|Christian|Nile|Tang|Song|Ming|Qing|Han|Zhou|Shang|Rome|Athens|Sparta|Manchu|Turkish|Mughal|Ottoman|Maratha|Sikh|Latin|Sanskrit|Czech|US|UN|EU|UK)$/.test(first) ||
-      new RegExp("[\\p{Ll},] " + rxq(first) + "(?![\\p{L}])", "u").test(abs + " " + openQ);
-    const l = proper ? label : label[0].toLowerCase() + label.slice(1);
-    const before = q.before.trim(), after = q.after.replace(/\.$/, ""), ctx = q.context.split(" · ")[0].replace(/\s*\([^)]*\)/g, "").trim();
-    const isPart = w => !/^(?:need|creed|deed|seed|feed|reed|breed|speed|greed|bed|seabed|riverbed|red|dead|shed|watershed|hundred|sacred|used|breed|weed|embed)$/.test(w) && /ed$/.test(w) || IRREGULAR.has(w);
-    const isVerb = w => isPart(w) || ACTIVE.has(w) || PERSON_ACTIVE.has(w);
-    const i0 = ADVERBS.has(ws[0]) && ws.length > 1 ? 1 : 0, prep = PREP.test(label), lastW = ws[ws.length - 1];
-    const active = w => ACTIVE.has(w) || (q.person && PERSON_ACTIVE.has(w)) || (PERSON_ACTIVE.has(w) && !BOTH.has(w));
-    const plural = w => /s$/.test(w) && !/(?:ss|us|is|ics|basis|means|series|news)$/.test(w) || /^(?:people|men|women|children|feet|dead|data|media|phenomena|criteria)$/.test(w);
-    const dateBefore = new RegExp("^(" + DATE + ")(?: \\([^)]*\\))?\\s*[,:;]?$").exec(before), D = dateBefore && HAS_YEAR.test(dateBefore[1]) ? dateBefore[1] : "";
-    const ctxDate = DATE_ONLY.test(ctx) && HAS_YEAR.test(ctx) ? ctx : "", at = D || ctxDate, atW = at ? " " + when(at) : "";
-    const isDate = HAS_YEAR.test(answer) && (DATE_ONLY.test(answer) || answer.split(" ").length < 8 && new RegExp("^(?:\\d|c\\. |" + MONTH + ").*\\b(?:" + MONTH + ")\\b.*\\d{3,4}(?: (?:BCE|CE))?$").test(answer)), body = before || after;
-    // the event a label names, as a clause: "it was crowned", "the school was opened", "the treaty ended"
-    const clause = (() => {
-      if (prep) return "";
-      if (ws.length - i0 === 1 && isVerb(ws[i0])) { const adv = i0 ? ws[0] + " " : ""; return active(ws[i0]) ? [T, adv + ws[i0]] : [T, (many ? "were " : "was ") + adv + ws[i0]]; }
-      if (ws.length > 1 && isVerb(lastW) && !isVerb(ws[0]) && !/^(?:last|first) (?:read|cast)$/.test(l)) {
-        const noun = l.slice(0, l.length - lastW.length).trim(), adv = (noun.match(/ (first|last|finally|officially)$/) || [""])[0], n = adv ? noun.slice(0, -adv.length) : noun, nw = n.toLowerCase().split(" ").pop();
-        if (ADVERBS.has(n.toLowerCase())) return "";
-        const NP = (proper || /^(?:his|her|its|the|all|most|two|three|four|\d)/i.test(n) ? "" : "the ") + n;
-        return active(lastW) && !BOTH.has(lastW) ? [NP, adv.trim() + " " + lastW] : [NP, (plural(nw) ? "were" : "was") + adv + " " + lastW];
-      }
-      if (ws.length > 1 && i0 === 0 && /^(?:became|made|named|called|declared|crowned|elected|created|added|sent|moved|returned|joined|renamed|left|given|ceded|sold|lost|taken|born|settled|admitted|abolished|retaken|begun|signed|banned|freed|opened)$/.test(ws[0])) return active(ws[0]) ? [T, l] : [T, (many ? "were " : "was ") + l];
-      return "";
-    })();
-    const own = clause && clause[0] === T, say = clause ? (own ? TC : upper(clause[0])) + " " + clause[1] : "", inT = clause && !own && !clue ? " in the story of " + T : "";
-    const np = (/^(?:the|its|his|her|their|all|most|other|some|two|three|four)\b/i.test(l) || /^\S+[’']s?\b/.test(l) && proper || proper && !/ \p{Ll}/u.test(label) ? "" : "the ") + l, head = lastW.replace(/[^\p{L}]/gu, "");
-    const tail = (() => {   // ", dated c. 510 BCE" after the gap is a fact to show beside the question
-      const m = after.match(new RegExp("^,? (?:in |on |by |from )?(" + DATE + ")$")); return m && HAS_YEAR.test(m[1]) ? m[1] : "";
-    })();
-    const fragment = (/^[,;:]/.test(after) ? "" : "") + (D ? when(D) + before.slice(before.indexOf(D) + D.length) : before) + (before ? " " : "") + GAP + after;
-
-    const quoted = () => "Which fact about " + T + " goes with the words “" + l + "”" + (D ? " and the date " + D : tail ? " and the date " + tail : "") + "?";
-    let ask = (() => {
-      if (q.kind === "design") return "The flag of " + TERM + " can be described like this: " + before + (before ? " " : "") + GAP + after + ".";
-      // a Russian date in both calendars: the row's answer is the calendar's name, or the date in the other one
-      const cal = answer.match(/^(.*?)\b(New|Old) Style\b/);
-      if (cal) {
-        const what = /^(?:date|fought|battle)$/i.test(label) ? T : /^(?:birth|born|death|died)$/i.test(label) ? "the " + (/^b/i.test(label) ? "birth" : "death") + " of " + T : "“" + label + "” in the account of " + T;
-        const given = (before.match(new RegExp(DATE)) || [at || (HAS_YEAR.test(ctx) ? (ctx.match(new RegExp(DATE)) || [""])[0] : "")])[0];
-        if (!/\d/.test(cal[1].replace(/\(.*?\)/g, ""))) { if (given) return "By which calendar is " + given + " the date of " + what + "?"; }
-        else if (DATE_ONLY.test(cal[1].trim().replace(/[,(]+$/, ""))) return "What is the " + cal[2] + " Style date of " + what + "?";
-      }
-      // ages
-      if (/\(\s*(?:aged?|at)(?: about)?$/i.test(before) || /^aged? /i.test(before) && /^[\d–\- ]+$/.test(answer)) {
-        const d = (before.match(new RegExp("^(" + DATE + ")(?=[ ,(])")) || [])[1], on = d && HAS_YEAR.test(d) ? " " + when(d) : "";
-        if (/^(?:death|died|dies|killed|executed|murdered|assassinated)/i.test(label)) return "How old was " + T + " at death" + on + "?";
-        return own ? say + on + ". How old was " + T + " at the time?" : clause ? "How old was " + T + " when " + clause.join(" ") + on + "?" : "How old was " + T + on + ", at the time of " + (proper ? "“" + label + "”" : np) + "?";
-      }
-      // continuation lines: the first line is the clue, this line is the rest of it
-      if (q.context) {
-        const place = /^\p{Lu}[\p{L}’' -]+(?:,|$)/u.test(answer) && !body;
-        if (/^(?:birth|born)$/i.test(label)) return ctxDate ? (place ? "Where was " : "What is known about the birth of ") + T + (place ? " born" : "") + " " + when(ctxDate) + "?" : "What else is known about the birth of " + T + ", besides this: " + flat(q.context.replace(/ · /g, ", ")) + "?";
-        if (/^(?:death|died|dies)$/i.test(label)) return (place ? "Where did " + T + " die" : "What is known about the death of " + T) + (ctxDate ? " " + when(ctxDate) : ", besides this: " + flat(q.context.replace(/ · /g, ", "))) + "?";
-        const c = flat(q.context.replace(/ · /g, ", "));
-        const told = clause ? say + " " + (ctxDate || new RegExp("^" + DATE).test(c) ? when(c) : ": " + c) : upper(np) + " of " + T + " " + be(plural(head)) + (ctxDate ? " dated " + ctxDate : " " + (/^[A-Z]/.test(c) ? ": " : "") + c);
-        return told.replace(" :", ":") + ". " + (body ? "The record adds: " + fragment + "." : "What else is known about this?");
-      }
-      // the labels that turn up on hundreds of cards
-      if (!after || tail) {
-        const late = tail ? " " + when(tail) : "";
-        if (/^(?:birth|born)$/i.test(label)) return isDate && !body ? "When was " + T + " born?" : !before || D ? (isDate ? "When was " : /^[\p{Lu}]/u.test(answer) ? "Where was " : "") + (isDate || /^[\p{Lu}]/u.test(answer) ? T + " born" + atW + late + "?" : TC + " was born" + atW + " " + GAP + late + ".") : TC + " was born " + fragment + ".";
-        if (/^(?:death|died|dies)$/i.test(label)) return isDate && !body ? "When did " + T + " die?" : (!before || D) && /^\p{Lu}/u.test(answer) ? "Where did " + T + " die" + atW + late + "?" : (!before || D) && !isDate ? "What is known about the death of " + T + atW + late + "?" : TC + " died " + fragment + ".";
-        if (!before && label === "Location" && q.artwork) return TC + " is held at " + GAP + ".";
-        if (!before && PLACE.has(l.toLowerCase())) return "Where " + be(many) + " " + T + late + "?";
-        if (!before && /^found$/i.test(label) && !isDate) return "Where " + (many ? "were " : "was ") + T + " found" + late + "?";
-      }
-      if (q.geo && !body) {
-        if (/^constitution$/i.test(label)) return "What date is given for the constitution in force in " + T + "?";
-        if (/^population growth$/i.test(label)) return "By how much has the population of " + T + " changed, and over which years?";
-        if (/^rank in /i.test(label)) return "How does " + T + " rank by population " + l.slice(5).replace(/^in (?!the |its )/, (m) => /^in (?:prefecture|province|state|country)/.test(l.slice(5)) ? "in its " : m) + "?";
-        if (/^(?:independence|statehood|abolition|unification)$/i.test(label)) return "When did " + T + " gain " + l + "?";
-        if (/^UN member(?:ship)?$/.test(label)) return "When did " + T + " join the United Nations?";
-        if (/^countries$/i.test(label)) return "Which country or countries " + (now ? "does " : "did ") + T + " lie in or touch?";
-        if (/^protected as$/i.test(label)) return "Under what name is " + T + ", or part of it, protected?";
-        if (/^area as drawn$/i.test(label)) return "How large was " + T + " as the map draws it?";
-        if (/^map year$/i.test(label)) return "Which year’s borders does the map of " + T + " show?";
-      }
-      if (/^(?:name )?meaning$|^name means$|^means$/i.test(label) && !body) return "What does the name " + (q.person || art ? "of " + T : "“" + TERM + "”") + " mean?";
-      const nm = label.match(/^(.+) means$/i); if (nm && !body) return "What does the " + nm[1].toLowerCase() + " of " + T + " mean?";
-      // a label with a preposition at its end: "Named for", "Home to", "Rests on"
-      if (prep && !body) {
-        const w0 = ws[i0] || "";
-        if (VERBS3.has(w0)) return "What does " + T + " " + w0.replace(/ies$/, "ie").replace(/([^i])es$/, (m, a) => /[sxz]$|ch$|sh$/.test(a) ? a : a + "e").replace(/([^se])s$/, "$1") + " " + ws.slice(i0 + 1).join(" ") + "?";
-        if (isPart(w0)) { const by = ws[ws.length - 1] === "by"; return (by ? "Who or what " : "What ") + (by ? be(many).replace(/^is$/, "was").replace(/^are$/, "were") + " " + T + " " + l + "?" : (many ? "were " : "was ") + T + " " + l + "?"); }
-        if (active(w0)) return "What is known about how " + T + " " + l + "?";
-        if (/^(?:home|capital|heir|patron|part|close|next|due|common|famous|active|similar|known|best known|now|early|successor|opposed|sacred|source|ancestor)\b/.test(l)) return "What " + be(many) + " " + T + " " + l + "?";
-        if (/^(?:god|goddess|lord|lady|king|queen|ruler|symbols?|head|son|daughter|brother|sister|wife|husband) of$/.test(l)) return "What or whom " + be(many) + " " + T + " the " + l + "?";
-        return quoted();
-      }
-      if (ws.length === 1 && VERBS3.has(ws[0]) && !/^(?:means|uses|lies)$/.test(ws[0]) && !body) return "What does " + T + " " + ws[0].replace(/([^s])s$/, "$1") + "?";
-      if (/^now in$/i.test(label) && !body) return "Where is " + T + " now?";
-      if (/^(?:before|after|in|on|at|under|over|by|from|with|during|since|until|among|near|for|to|behind|inside|outside|against)$/.test(ws[0]) && !body) return isDate ? "What date is given for " + T + " under the heading “" + label + "”?" : "What is recorded about " + T + " " + l + "?";
-      const adv = l.match(/^(.+) (today|now|then|later|earlier)$/); if (adv && !clause && !body) return "What " + (/today|now/.test(adv[2]) ? (plural(adv[1].split(" ").pop()) ? "are" : "is") : be(plural(adv[1].split(" ").pop()))) + " the " + adv[1] + " of " + T + " " + adv[2] + "?";
-      if (q.geo && !body && /^rain and heat$/i.test(label)) return "Which years do the rainfall and temperature figures for " + T + " cover?";
-      // an event
-      if (clause) {
-        if (!body && isDate) return "When " + (/^(?:was|were) /.test(clause[1]) ? clause[1].split(" ")[0] + " " + clause[0] + " " + clause[1].replace(/^\w+ /, "") + inT + "?" : "was it that " + clause.join(" ") + inT + "?");
-        if (/\b(?:called|named|renamed|nicknamed|known)$/.test(l) && !body) return "What " + (many ? "were " : "was ") + clause[0] + " " + clause[1].replace(/^(?:was|were) /, "") + inT + "?";
-        if (body && (D || /^(?:by|in|on|at|from|under|near|to|with|between|after|before|for|about|around|c\.|probably|perhaps|possibly|late|early|mid|until|over|nearly|as)\b/i.test(before) || !before) && !(before && !D && /^[A-Z]/.test(before) && !/^(?:By|In|On|At|From|Under|Near|To|With|Between|After|Before|For|About|Around|Probably|Perhaps|Possibly|Late|Early|Mid|Until|Over|Nearly|As)\b/.test(before)))
-          if (before) return say + inT + " " + (D ? fragment : fragment[0].toLowerCase() + fragment.slice(1)) + ".";
-        if (!body && /^(?:by|in|on|at|from|under|near|to|with|between|after|before|for|until|over|as|when|during|along|inside|across|off|beside|outside)\b/i.test(answer)) return say + inT + " " + GAP + ".";
-        if (!body && /^(?:about |around |nearly |some |over |more than )?[\d,.]+/.test(answer)) return say + inT + ". What figure is given for this?";
-        if (!before && tail) return "What is known about how " + clause.join(" ") + inT + " " + when(tail) + "?";
-        const ld = before.match(new RegExp("^(" + DATE + ")(?=[ ,;(])")); if (ld && HAS_YEAR.test(ld[1])) return say + inT + " " + when(ld[1]) + before.slice(ld[1].length) + (/[(–-]$/.test(before) ? "" : " ") + GAP + after + ".";
-        if (body) return "The record says that " + clause.join(" ") + inT + ": " + fragment + ".";
-        return "What is known about how " + clause.join(" ") + inT + "?";
-      }
-      if (!body) {   // the figure boxes, and the plain measures
-        const of = (w) => "The " + l + " of " + T + (q.year ? " in " + q.year + " was " : " " + w + " ") + GAP + ".";
-        if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Surface area|Maximum depth|Average depth|Elevation|Capital|Main export|Largest city|Highest point)$/.test(label)) return of("is");
-        if (label === "Artist") return "The artist who created " + T + " was " + GAP + ".";
-        if (label === "Range" && q.kind === "figure") return "The mountain range that includes " + T + " is the " + GAP + ".";
-        if (/^(?:Country|State|Province)$/.test(label)) return TC + " is in " + GAP + ".";
-        if (label === "Prefecture") return TC + " is in the prefecture of " + GAP + ".";
-      }
-      // a noun
-      const named = proper && !label.split(" ").slice(1).some(w => /^\p{Ll}/u.test(w) && !/^(?:of|the|and|de|la|le)$/.test(w)) && ws.length < 5 && !/(?:[’']s)\b/.test(first) && !/[A-Z]/.test(first.slice(1));
-      const ofT = (HAS.has(head) || PEOPLE.test(label) || q.kind === "figure" ? " of " : " in the case of ") + T, who = PEOPLE.test(label) && !/^\d/.test(answer);
-      const year = q.year ? " in " + q.year : "";
-      if (named) return body && !D && !tail ? "In the account of " + T + ", “" + label + "” stands for " + fragment + "." : isDate && !body ? "What date goes with “" + label + "” in the account of " + T + "?" : "What is recorded about “" + label + "”" + (at ? " " + when(at) : tail ? " " + when(tail) : "") + " in connection with " + T + "?";
-      const odd = ws.length > 1 && (IRREGULAR.has(ws[0]) || isVerb(ws[0]) && (!/ed$/.test(ws[0]) || PREP.test(ws[1])) || /^(?:unlike|as|like|not|no|how|why|who|what|if|so)$/.test(ws[0]) || ws.slice(1).some(w => /^(?:to|into|for|by|as|from|at|under|after|before)$/.test(w)) && !/^(?:road|right|way|route|threat|reason|name|word|term|claim|link|time|tax|tribute)/.test(l));
-      if (odd && (!body || D && !after || tail && !before)) return isDate && !body ? "What date goes with the words “" + l + "” in the account of " + T + "?" : quoted();
-      if (!body && isDate) return "What date is given for " + np + ofT + "?";
-      if (!body || D && !after || tail && !before) return (who ? "Who " : "What ") + be(plural(head)) + " " + np + ofT + (D ? " " + when(D) : tail ? " " + when(tail) : year) + "?";
-      return "One entry in the account of " + T + ", “" + label + "”, reads: " + before + (before && !/[(–-]$/.test(before) ? " " : "") + GAP + after + ".";
-    })();
-
-    if (q.besides) ask = /\?$/.test(ask) ? ask.slice(0, -1) + (ask.includes(", besides this: ") ? "; " : ", besides this: ") + q.besides + "?" : ask.slice(0, -1) + " (besides this: " + q.besides + ").";
-
-    /* ---- the background's own sentence ---- */
-    if (!q.plain && !q.besides && !q.flag && !q.hide && !q.subject && core.length > 3 && !/^[\d,.–\- ]+$/.test(core) && !gives(q.title)) {
-      const stems = wordsOf(label), near = [...(before + " " + after + " " + q.context).matchAll(/\d{3,4}/g)].map(m => m[0]);
-      const all = new RegExp("(?<![\\p{L}\\d])" + rxq(core) + "(?![\\p{L}\\d])", "giu"); let best = null;
-      for (const s of sentencesOf(abs)) {
-        if ((s.match(all) || []).length !== 1) continue;   // one blank to a question
-        const n = s.split(" ").length; if (n < 9 || n > 45 || /[“‘(][^”’)]*$/.test(s.replace(/[\p{L}]’[\p{L}]/gu, "")) ) continue;
-        const have = new Set(wordsOf(s.replace(all, ""))), has = termRx.test(s); termRx.lastIndex = 0;
-        const score = stems.filter(w => have.has(w)).length * 3 + near.filter(y => s.includes(y)).length * 2 + (core.split(" ").length >= 3 ? 2 : 0) + (has ? 1 : 0);
-        if (score >= 3 && (!best || score > best.score)) best = { s, n, has, score };
-      }
-      if (best) {
-        let s = best.s.replace(all, GAP).replace(termRx, TERM); if (s[0] === TERM) s = CAP + s.slice(1);
-        if (best.has) return html(s);
-        if (clue && (clue + " " + s).split(" ").length <= 60) return html(clue + " " + s);
-      }
-    }
-    return html((clue ? clue + " " : "") + ask) + (ask.endsWith("?") ? "<br>" + blank : "");
-  }
-
-  window.FolioDerivativeClues = { REVIEWED_DATES, WW2_ACTIONS, WW2_PEOPLE, REVIEWED_DETAILS, historyDateClue, factSentence };
+  window.FolioDerivativeClues = { REVIEWED_DATES, WW2_ACTIONS, WW2_PEOPLE, REVIEWED_DETAILS, historyDateClue, FIGURE_QUESTIONS, withThe };
 })();
