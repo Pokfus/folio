@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-02T02:03Z",
+ "generated": "2027-01-02T02:41Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12352,
-  "redirect-broader": 1184,
-  "redirect-variant": 657,
-  "section-redirect": 342,
+  "ok": 12485,
+  "redirect-broader": 1191,
+  "redirect-variant": 666,
+  "section-redirect": 343,
   "none": 1975,
-  "disambig-resolved": 118,
+  "disambig-resolved": 122,
   "disambiguation": 119,
   "list-page": 12,
   "undefined": 2,
@@ -133437,6 +133437,1111 @@
    "answer": "Parker Solar Probe",
    "title": "Parker Solar Probe",
    "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-020": {
+   "answer": "Jammu and Kashmir",
+   "title": "Jammu and Kashmir (union territory)",
+   "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-021": {
+   "answer": "Uttarakhand",
+   "title": "Uttarakhand",
+   "url": "https://en.wikipedia.org/wiki/Uttarakhand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-022": {
+   "answer": "Himachal Pradesh",
+   "title": "Himachal Pradesh",
+   "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-023": {
+   "answer": "Tripura",
+   "title": "Tripura",
+   "url": "https://en.wikipedia.org/wiki/Tripura",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-024": {
+   "answer": "Meghalaya",
+   "title": "Meghalaya",
+   "url": "https://en.wikipedia.org/wiki/Meghalaya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-025": {
+   "answer": "Manipur",
+   "title": "Manipur",
+   "url": "https://en.wikipedia.org/wiki/Manipur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-026": {
+   "answer": "Nagaland",
+   "title": "Nagaland",
+   "url": "https://en.wikipedia.org/wiki/Nagaland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-027": {
+   "answer": "Goa",
+   "title": "Goa",
+   "url": "https://en.wikipedia.org/wiki/Goa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-028": {
+   "answer": "Arunachal Pradesh",
+   "title": "Arunachal Pradesh",
+   "url": "https://en.wikipedia.org/wiki/Arunachal_Pradesh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-029": {
+   "answer": "Puducherry",
+   "title": "Puducherry (union territory)",
+   "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-030": {
+   "answer": "Mizoram",
+   "title": "Mizoram",
+   "url": "https://en.wikipedia.org/wiki/Mizoram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-031": {
+   "answer": "Chandigarh",
+   "title": "Chandigarh",
+   "url": "https://en.wikipedia.org/wiki/Chandigarh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-032": {
+   "answer": "Sikkim",
+   "title": "Sikkim",
+   "url": "https://en.wikipedia.org/wiki/Sikkim",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-033": {
+   "answer": "Dadra and Nagar Haveli and Daman and Diu",
+   "title": "Dadra and Nagar Haveli and Daman and Diu",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-034": {
+   "answer": "Andaman and Nicobar Islands",
+   "title": "Andaman and Nicobar Islands",
+   "url": "https://en.wikipedia.org/wiki/Andaman_and_Nicobar_Islands",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-035": {
+   "answer": "Ladakh",
+   "title": "Ladakh",
+   "url": "https://en.wikipedia.org/wiki/Ladakh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-036": {
+   "answer": "Lakshadweep",
+   "title": "Lakshadweep",
+   "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-509": {
+   "answer": "Gandhinagar",
+   "title": "Gandhinagar",
+   "url": "https://en.wikipedia.org/wiki/Gandhinagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-510": {
+   "answer": "Amaravati",
+   "title": "Amaravati",
+   "url": "https://en.wikipedia.org/wiki/Amaravati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-520": {
+   "answer": "Srinagar",
+   "title": "Srinagar",
+   "url": "https://en.wikipedia.org/wiki/Srinagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-521": {
+   "answer": "Dehradun",
+   "title": "Dehradun",
+   "url": "https://en.wikipedia.org/wiki/Dehradun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-522": {
+   "answer": "Shimla",
+   "title": "Shimla",
+   "url": "https://en.wikipedia.org/wiki/Shimla",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-523": {
+   "answer": "Agartala",
+   "title": "Agartala",
+   "url": "https://en.wikipedia.org/wiki/Agartala",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-524": {
+   "answer": "Shillong",
+   "title": "Shillong",
+   "url": "https://en.wikipedia.org/wiki/Shillong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-525": {
+   "answer": "Imphal",
+   "title": "Imphal",
+   "url": "https://en.wikipedia.org/wiki/Imphal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-526": {
+   "answer": "Kohima",
+   "title": "Kohima",
+   "url": "https://en.wikipedia.org/wiki/Kohima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-527": {
+   "answer": "Panaji",
+   "title": "Panaji",
+   "url": "https://en.wikipedia.org/wiki/Panaji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-528": {
+   "answer": "Itanagar",
+   "title": "Itanagar",
+   "url": "https://en.wikipedia.org/wiki/Itanagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-529": {
+   "answer": "Puducherry",
+   "title": "Pondicherry",
+   "url": "https://en.wikipedia.org/wiki/Pondicherry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-530": {
+   "answer": "Aizawl",
+   "title": "Aizawl",
+   "url": "https://en.wikipedia.org/wiki/Aizawl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-532": {
+   "answer": "Gangtok",
+   "title": "Gangtok",
+   "url": "https://en.wikipedia.org/wiki/Gangtok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-533": {
+   "answer": "Daman",
+   "title": "Daman, India",
+   "url": "https://en.wikipedia.org/wiki/Daman,_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-534": {
+   "answer": "Sri Vijaya Puram",
+   "title": "Port Blair",
+   "url": "https://en.wikipedia.org/wiki/Port_Blair",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sri Vijaya Puram"
+  },
+  "gin-535": {
+   "answer": "Leh",
+   "title": "Leh",
+   "url": "https://en.wikipedia.org/wiki/Leh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-536": {
+   "answer": "Kavaratti",
+   "title": "Kavaratti",
+   "url": "https://en.wikipedia.org/wiki/Kavaratti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-702": {
+   "answer": "Surat",
+   "title": "Surat",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-703": {
+   "answer": "Pune",
+   "title": "Pune",
+   "url": "https://en.wikipedia.org/wiki/Pune",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-704": {
+   "answer": "Kanpur",
+   "title": "Kanpur",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-705": {
+   "answer": "Nagpur",
+   "title": "Nagpur",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-706": {
+   "answer": "Indore",
+   "title": "Indore",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-707": {
+   "answer": "Visakhapatnam",
+   "title": "Visakhapatnam",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-708": {
+   "answer": "Vadodara",
+   "title": "Vadodara",
+   "url": "https://en.wikipedia.org/wiki/Vadodara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-709": {
+   "answer": "Ludhiana",
+   "title": "Ludhiana",
+   "url": "https://en.wikipedia.org/wiki/Ludhiana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-710": {
+   "answer": "Agra",
+   "title": "Agra",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-711": {
+   "answer": "Nashik",
+   "title": "Nashik",
+   "url": "https://en.wikipedia.org/wiki/Nashik",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-712": {
+   "answer": "Meerut",
+   "title": "Meerut",
+   "url": "https://en.wikipedia.org/wiki/Meerut",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-713": {
+   "answer": "Rajkot",
+   "title": "Rajkot",
+   "url": "https://en.wikipedia.org/wiki/Rajkot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-714": {
+   "answer": "Varanasi",
+   "title": "Varanasi",
+   "url": "https://en.wikipedia.org/wiki/Varanasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-715": {
+   "answer": "Chhatrapati Sambhajinagar",
+   "title": "Aurangabad",
+   "url": "https://en.wikipedia.org/wiki/Aurangabad",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chhatrapati Sambhajinagar"
+  },
+  "gin-716": {
+   "answer": "Dhanbad",
+   "title": "Dhanbad",
+   "url": "https://en.wikipedia.org/wiki/Dhanbad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-718": {
+   "answer": "Prayagraj",
+   "title": "Prayagraj",
+   "url": "https://en.wikipedia.org/wiki/Prayagraj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-719": {
+   "answer": "Jabalpur",
+   "title": "Jabalpur",
+   "url": "https://en.wikipedia.org/wiki/Jabalpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-720": {
+   "answer": "Gwalior",
+   "title": "Gwalior",
+   "url": "https://en.wikipedia.org/wiki/Gwalior",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-721": {
+   "answer": "Coimbatore",
+   "title": "Coimbatore",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-722": {
+   "answer": "Vijayawada",
+   "title": "Vijayawada",
+   "url": "https://en.wikipedia.org/wiki/Vijayawada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-723": {
+   "answer": "Jodhpur",
+   "title": "Jodhpur",
+   "url": "https://en.wikipedia.org/wiki/Jodhpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-725": {
+   "answer": "Kota",
+   "title": "Kota, Rajasthan",
+   "url": "https://en.wikipedia.org/wiki/Kota,_Rajasthan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-726": {
+   "answer": "Solapur",
+   "title": "Solapur",
+   "url": "https://en.wikipedia.org/wiki/Solapur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-727": {
+   "answer": "Hubli–Dharwad",
+   "title": "Hubli–Dharwad",
+   "url": "https://en.wikipedia.org/wiki/Hubli%E2%80%93Dharwad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-728": {
+   "answer": "Bareilly",
+   "title": "Bareilly",
+   "url": "https://en.wikipedia.org/wiki/Bareilly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-730": {
+   "answer": "Moradabad",
+   "title": "Moradabad",
+   "url": "https://en.wikipedia.org/wiki/Moradabad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-731": {
+   "answer": "Aligarh",
+   "title": "Aligarh",
+   "url": "https://en.wikipedia.org/wiki/Aligarh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-717": {
+   "answer": "Amritsar",
+   "title": "Amritsar",
+   "url": "https://en.wikipedia.org/wiki/Amritsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-724": {
+   "answer": "Madurai",
+   "title": "Madurai",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-729": {
+   "answer": "Mysore",
+   "title": "Mysore",
+   "url": "https://en.wikipedia.org/wiki/Mysore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-732": {
+   "answer": "Jalandhar",
+   "title": "Jalandhar",
+   "url": "https://en.wikipedia.org/wiki/Jalandhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-733": {
+   "answer": "Tiruchirappalli",
+   "title": "Tiruchirappalli",
+   "url": "https://en.wikipedia.org/wiki/Tiruchirappalli",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-734": {
+   "answer": "Salem",
+   "title": "Salem, Tamil Nadu",
+   "url": "https://en.wikipedia.org/wiki/Salem,_Tamil_Nadu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-735": {
+   "answer": "Saharanpur",
+   "title": "Saharanpur",
+   "url": "https://en.wikipedia.org/wiki/Saharanpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-736": {
+   "answer": "Gorakhpur",
+   "title": "Gorakhpur",
+   "url": "https://en.wikipedia.org/wiki/Gorakhpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-737": {
+   "answer": "Guntur",
+   "title": "Guntur",
+   "url": "https://en.wikipedia.org/wiki/Guntur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-738": {
+   "answer": "Amravati",
+   "title": "Amravati",
+   "url": "https://en.wikipedia.org/wiki/Amravati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-739": {
+   "answer": "Bikaner",
+   "title": "Bikaner",
+   "url": "https://en.wikipedia.org/wiki/Bikaner",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-740": {
+   "answer": "Jamshedpur",
+   "title": "Jamshedpur",
+   "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-801": {
+   "answer": "Ganges",
+   "title": "Ganges",
+   "url": "https://en.wikipedia.org/wiki/Ganges",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-802": {
+   "answer": "Brahmaputra",
+   "title": "Brahmaputra River",
+   "url": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Brahmaputra"
+  },
+  "gin-803": {
+   "answer": "Indus",
+   "title": "Indus River",
+   "url": "https://en.wikipedia.org/wiki/Indus_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Indus"
+  },
+  "gin-804": {
+   "answer": "Yamuna",
+   "title": "Yamuna",
+   "url": "https://en.wikipedia.org/wiki/Yamuna",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-805": {
+   "answer": "Bay of Bengal",
+   "title": "Bay of Bengal",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Bengal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-806": {
+   "answer": "Arabian Sea",
+   "title": "Arabian Sea",
+   "url": "https://en.wikipedia.org/wiki/Arabian_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-807": {
+   "answer": "Godavari",
+   "title": "Godavari River",
+   "url": "https://en.wikipedia.org/wiki/Godavari_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Godavari"
+  },
+  "gin-808": {
+   "answer": "Narmada",
+   "title": "Narmada River",
+   "url": "https://en.wikipedia.org/wiki/Narmada_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Narmada"
+  },
+  "gin-809": {
+   "answer": "Krishna River",
+   "title": "Krishna River",
+   "url": "https://en.wikipedia.org/wiki/Krishna_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-810": {
+   "answer": "Kaveri",
+   "title": "Kaveri",
+   "url": "https://en.wikipedia.org/wiki/Kaveri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-811": {
+   "answer": "Sundarbans",
+   "title": "Sundarbans",
+   "url": "https://en.wikipedia.org/wiki/Sundarbans",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-812": {
+   "answer": "Sutlej",
+   "title": "Sutlej",
+   "url": "https://en.wikipedia.org/wiki/Sutlej",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-813": {
+   "answer": "Mahanadi",
+   "title": "Mahanadi",
+   "url": "https://en.wikipedia.org/wiki/Mahanadi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-814": {
+   "answer": "Chambal",
+   "title": "Chambal River",
+   "url": "https://en.wikipedia.org/wiki/Chambal_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Chambal"
+  },
+  "gin-815": {
+   "answer": "Tapti",
+   "title": "Tapti River",
+   "url": "https://en.wikipedia.org/wiki/Tapti_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-816": {
+   "answer": "Dal Lake",
+   "title": "Dal Lake",
+   "url": "https://en.wikipedia.org/wiki/Dal_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-818": {
+   "answer": "Hooghly River",
+   "title": "Hooghly River",
+   "url": "https://en.wikipedia.org/wiki/Hooghly_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-819": {
+   "answer": "Palk Strait",
+   "title": "Palk Strait",
+   "url": "https://en.wikipedia.org/wiki/Palk_Strait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-822": {
+   "answer": "Chenab",
+   "title": "Chenab River",
+   "url": "https://en.wikipedia.org/wiki/Chenab_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Chenab"
+  },
+  "gin-823": {
+   "answer": "Beas",
+   "title": "Beas River",
+   "url": "https://en.wikipedia.org/wiki/Beas_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Beas"
+  },
+  "gin-824": {
+   "answer": "Ravi",
+   "title": "Ravi River",
+   "url": "https://en.wikipedia.org/wiki/Ravi_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Ravi"
+  },
+  "gin-825": {
+   "answer": "Kosi",
+   "title": "Kosi River",
+   "url": "https://en.wikipedia.org/wiki/Kosi_River",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Kosi"
+  },
+  "gin-817": {
+   "answer": "Chilika Lake",
+   "title": "Chilika Lake",
+   "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-820": {
+   "answer": "Gulf of Mannar",
+   "title": "Gulf of Mannar",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Mannar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-821": {
+   "answer": "Jhelum",
+   "title": "Jhelum River",
+   "url": "https://en.wikipedia.org/wiki/Jhelum_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-826": {
+   "answer": "Son River",
+   "title": "Sone River",
+   "url": "https://en.wikipedia.org/wiki/Sone_River",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-827": {
+   "answer": "Ghaghara",
+   "title": "Ghaghara",
+   "url": "https://en.wikipedia.org/wiki/Ghaghara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-828": {
+   "answer": "Gandak",
+   "title": "Gandaki River",
+   "url": "https://en.wikipedia.org/wiki/Gandaki_River",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gandak"
+  },
+  "gin-829": {
+   "answer": "Teesta",
+   "title": "Teesta River",
+   "url": "https://en.wikipedia.org/wiki/Teesta_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Teesta"
+  },
+  "gin-830": {
+   "answer": "Tungabhadra",
+   "title": "Tungabhadra River",
+   "url": "https://en.wikipedia.org/wiki/Tungabhadra_River",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tungabhadra"
+  },
+  "gin-831": {
+   "answer": "Loktak Lake",
+   "title": "Loktak Lake",
+   "url": "https://en.wikipedia.org/wiki/Loktak_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-832": {
+   "answer": "Vembanad",
+   "title": "Vembanad",
+   "url": "https://en.wikipedia.org/wiki/Vembanad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-833": {
+   "answer": "Gulf of Khambhat",
+   "title": "Gulf of Khambhāt",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Khambh%C4%81t",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Gulf of Khambhat"
+  },
+  "gin-834": {
+   "answer": "Gulf of Kutch",
+   "title": "Gulf of Kutch",
+   "url": "https://en.wikipedia.org/wiki/Gulf_of_Kutch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-835": {
+   "answer": "Andaman Sea",
+   "title": "Andaman Sea",
+   "url": "https://en.wikipedia.org/wiki/Andaman_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-836": {
+   "answer": "Wular Lake",
+   "title": "Wular Lake",
+   "url": "https://en.wikipedia.org/wiki/Wular_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-837": {
+   "answer": "Pulicat Lake",
+   "title": "Pulicat Lake",
+   "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-838": {
+   "answer": "Sambhar Salt Lake",
+   "title": "Sambhar Salt Lake",
+   "url": "https://en.wikipedia.org/wiki/Sambhar_Salt_Lake",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-839": {
+   "answer": "Gobind Sagar",
+   "title": "Gobind Sagar",
+   "url": "https://en.wikipedia.org/wiki/Gobind_Sagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-840": {
+   "answer": "Jog Falls",
+   "title": "Jog Falls",
+   "url": "https://en.wikipedia.org/wiki/Jog_Falls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-901": {
+   "answer": "Himalayas",
+   "title": "Himalayas",
+   "url": "https://en.wikipedia.org/wiki/Himalayas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-902": {
+   "answer": "Thar Desert",
+   "title": "Thar Desert",
+   "url": "https://en.wikipedia.org/wiki/Thar_Desert",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-903": {
+   "answer": "Western Ghats",
+   "title": "Western Ghats",
+   "url": "https://en.wikipedia.org/wiki/Western_Ghats",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-904": {
+   "answer": "Deccan Plateau",
+   "title": "Deccan Plateau",
+   "url": "https://en.wikipedia.org/wiki/Deccan_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-905": {
+   "answer": "Kangchenjunga",
+   "title": "Kangchenjunga",
+   "url": "https://en.wikipedia.org/wiki/Kangchenjunga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-906": {
+   "answer": "Eastern Ghats",
+   "title": "Eastern Ghats",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Ghats",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-907": {
+   "answer": "Indo-Gangetic Plain",
+   "title": "Indo-Gangetic Plain",
+   "url": "https://en.wikipedia.org/wiki/Indo-Gangetic_Plain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-908": {
+   "answer": "Nilgiri Mountains",
+   "title": "Nilgiri Mountains",
+   "url": "https://en.wikipedia.org/wiki/Nilgiri_Mountains",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-909": {
+   "answer": "Aravalli Range",
+   "title": "Aravalli Range",
+   "url": "https://en.wikipedia.org/wiki/Aravalli_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-910": {
+   "answer": "Nanda Devi",
+   "title": "Nanda Devi",
+   "url": "https://en.wikipedia.org/wiki/Nanda_Devi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-911": {
+   "answer": "Vindhya Range",
+   "title": "Vindhya Range",
+   "url": "https://en.wikipedia.org/wiki/Vindhya_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-912": {
+   "answer": "Satpura Range",
+   "title": "Satpura Range",
+   "url": "https://en.wikipedia.org/wiki/Satpura_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-913": {
+   "answer": "Rann of Kutch",
+   "title": "Rann of Kutch",
+   "url": "https://en.wikipedia.org/wiki/Rann_of_Kutch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-914": {
+   "answer": "Chota Nagpur Plateau",
+   "title": "Chota Nagpur Plateau",
+   "url": "https://en.wikipedia.org/wiki/Chota_Nagpur_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-915": {
+   "answer": "Shillong Plateau",
+   "title": "Shillong Plateau",
+   "url": "https://en.wikipedia.org/wiki/Shillong_Plateau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-916": {
+   "answer": "Anamudi",
+   "title": "Anamudi",
+   "url": "https://en.wikipedia.org/wiki/Anamudi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-917": {
+   "answer": "Sivalik Hills",
+   "title": "Sivalik Hills",
+   "url": "https://en.wikipedia.org/wiki/Sivalik_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-918": {
+   "answer": "Pir Panjal Range",
+   "title": "Pir Panjal Range",
+   "url": "https://en.wikipedia.org/wiki/Pir_Panjal_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-919": {
+   "answer": "Zanskar Range",
+   "title": "Zanskar Range",
+   "url": "https://en.wikipedia.org/wiki/Zanskar_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-920": {
+   "answer": "Malwa Plateau",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Malwa Plateau",
+   "target": "Malwa#Geography"
+  },
+  "gin-921": {
+   "answer": "Valley of Flowers",
+   "title": "Valley of Flowers National Park",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Valley of Flowers"
+  },
+  "gin-922": {
+   "answer": "Barren Island",
+   "title": "Barren Island (Andaman Islands)",
+   "url": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-924": {
+   "answer": "Ladakh Range",
+   "title": "Ladakh Range",
+   "url": "https://en.wikipedia.org/wiki/Ladakh_Range",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-923": {
+   "answer": "Kamet",
+   "title": "Kamet",
+   "url": "https://en.wikipedia.org/wiki/Kamet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-925": {
+   "answer": "Dhauladhar",
+   "title": "Dhauladhar",
+   "url": "https://en.wikipedia.org/wiki/Dhauladhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-926": {
+   "answer": "Cardamom Hills",
+   "title": "Cardamom Hills",
+   "url": "https://en.wikipedia.org/wiki/Cardamom_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-927": {
+   "answer": "Doddabetta",
+   "title": "Doddabetta",
+   "url": "https://en.wikipedia.org/wiki/Doddabetta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-928": {
+   "answer": "Guru Shikhar",
+   "title": "Guru Shikhar",
+   "url": "https://en.wikipedia.org/wiki/Guru_Shikhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-929": {
+   "answer": "Lonar crater",
+   "title": "Lonar Lake",
+   "url": "https://en.wikipedia.org/wiki/Lonar_Lake",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Lonar crater"
+  },
+  "gin-930": {
+   "answer": "Belum Caves",
+   "title": "Belum Caves",
+   "url": "https://en.wikipedia.org/wiki/Belum_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-931": {
+   "answer": "Borra Caves",
+   "title": "Borra Caves",
+   "url": "https://en.wikipedia.org/wiki/Borra_Caves",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-932": {
+   "answer": "Bhimbetka rock shelters",
+   "title": "Bhimbetka rock shelters",
+   "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-933": {
+   "answer": "Krem Liat Prah",
+   "title": "Krem Liat Prah",
+   "url": "https://en.wikipedia.org/wiki/Krem_Liat_Prah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-934": {
+   "answer": "Patkai",
+   "title": "Patkai",
+   "url": "https://en.wikipedia.org/wiki/Patkai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-936": {
+   "answer": "Kudremukh",
+   "title": "Kudremukha",
+   "url": "https://en.wikipedia.org/wiki/Kudremukha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kudremukh"
+  },
+  "gin-935": {
+   "answer": "Saramati",
+   "title": "Saramati",
+   "url": "https://en.wikipedia.org/wiki/Saramati",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gin-938": {
+   "answer": "Narcondam",
+   "title": "Narcondam Island",
+   "url": "https://en.wikipedia.org/wiki/Narcondam_Island",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Narcondam"
+  },
+  "gin-939": {
+   "answer": "Spiti Valley",
+   "title": "Spiti",
+   "url": "https://en.wikipedia.org/wiki/Spiti",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Spiti Valley"
+  },
+  "gin-940": {
+   "answer": "Khasi Hills",
+   "title": "Khasi Hills",
+   "url": "https://en.wikipedia.org/wiki/Khasi_Hills",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-937": {
+   "answer": "Saddle Peak",
+   "title": "Saddle Peak (Andaman Islands)",
+   "url": "https://en.wikipedia.org/wiki/Saddle_Peak_(Andaman_Islands)",
    "via": "glossary",
    "status": "ok"
   }

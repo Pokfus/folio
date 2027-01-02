@@ -1,6 +1,16 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2492 · ongoing.** 19,554 terms, 449 complete, 579 in research, 189 blocked, 27 stale, 18,310 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2493 · ongoing.** 19,688 terms, 450 complete, 579 in research, 189 blocked, 26 stale, 18,444 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+India geography cards `gin-901`–`gin-940` add 34 entries to screening. The Himalayas, Thar Desert, Deccan Plateau, Indo-Gangetic Plain, Aravalli Range and Bhimbetka rock shelters reuse existing entries.
+
+India geography cards `gin-801`–`gin-840` add 32 entries to screening. The Ganges, Brahmaputra, Indus, Yamuna, Bay of Bengal, Arabian Sea, Hooghly River and Beas reuse existing entries. The Beas appears under its ancient name, *Hyphasis*. The Krishna and Son rivers have dedicated entries at `Krishna_River` and `Sone_River`.
+
+India geography cards `gin-702`–`gin-740` add 34 city entries to screening. Surat, Pune, Agra, Varanasi and Madurai reuse existing entries. The entry for Salem in Tamil Nadu uses `Salem,_Tamil_Nadu` to keep it separate from Oregon’s capital. The card links to the Tamil Nadu article.
+
+India capital cards `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536` add 18 city entries to screening. The name *Puducherry* still identifies the union territory in the glossary. *Pondicherry* and *Puducherry city* identify the capital. The city card links to its own article.
+
+India geography cards `gin-020`–`gin-036` add 16 terms to screening. Each of the 17 answers has a single glossary match. The union territory card for Chandigarh shares the entry used by the capital cards for Punjab and Haryana. The entries for Jammu and Kashmir and Puducherry identify the union territories.
 
 Astronomy cards `astro-801`–`astro-900` each match one glossary entry. The 99 new definitions join screening. The existing *James Webb Space Telescope* entry retains its review after a comparison with `astro-888`. The two dates, mirror segments and sunshield layers agree. Its object tag describes the telescope and the card’s technology tag groups it with other instruments. The Harvard Plate Stacks home page is the collection cited for *Photographic plate*.
 
