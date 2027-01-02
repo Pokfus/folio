@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12347 | the title is the article |
-| `redirect-variant` | 655 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12485 | the title is the article |
+| `redirect-variant` | 666 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 122 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1177 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1191 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 12 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 335 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 343 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1946 | nothing matched; no link |
+| `none` | 1975 | nothing matched; no link |
 
-**14322 of 16741 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14485 of 16941 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1177)
+## Redirected to a differently named article — check each (1191)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -95,6 +95,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-662` **two-point correlation function** → [Correlation function (astronomy)](https://en.wikipedia.org/wiki/Correlation_function_(astronomy)) (from `Two-point correlation function`)
 - `astro-666` **galaxy formation** → [Galaxy formation and evolution](https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution) (from `Galaxy formation`)
 - `astro-694` **comoving distance** → [Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances) (from `Comoving distance`)
+- `astro-838` **frame dragging** → [Frame-dragging](https://en.wikipedia.org/wiki/Frame-dragging) (from `Frame dragging`)
+- `astro-861` **very long baseline interferometry** → [Very-long-baseline interferometry](https://en.wikipedia.org/wiki/Very-long-baseline_interferometry) (from `Very long baseline interferometry`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -180,6 +182,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-763` **thyroid gland** → [Thyroid](https://en.wikipedia.org/wiki/Thyroid) (from `Thyroid gland`)
 - `bio-768` **disease transmission** → [Pathogen transmission](https://en.wikipedia.org/wiki/Pathogen_transmission) (from `Disease transmission`)
 - `bio-796` **contraception** → [Birth control](https://en.wikipedia.org/wiki/Birth_control) (from `Contraception`)
+- `bio-811` **logistic growth** → [Logistic function](https://en.wikipedia.org/wiki/Logistic_function) (from `Logistic growth`)
+- `bio-817` **age structure** → [Population pyramid](https://en.wikipedia.org/wiki/Population_pyramid) (from `Age structure`)
+- `bio-819` **mark-release-recapture** → [Mark and recapture](https://en.wikipedia.org/wiki/Mark_and_recapture) (from `Mark-release-recapture`)
+- `bio-823` **human population growth** → [Population growth](https://en.wikipedia.org/wiki/Population_growth) (from `Human population growth`)
+- `bio-826` **ecological community** → [Community (ecology)](https://en.wikipedia.org/wiki/Community_(ecology)) (from `Ecological community`)
+- `bio-850` **island biogeography** → [Insular biogeography](https://en.wikipedia.org/wiki/Insular_biogeography) (from `Island biogeography`)
+- `bio-856` **pyramid of numbers** → [Ecological pyramid](https://en.wikipedia.org/wiki/Ecological_pyramid) (from `Pyramid of numbers`)
+- `bio-858` **pyramid of energy** → [Ecological pyramid](https://en.wikipedia.org/wiki/Ecological_pyramid) (from `Pyramid of energy`)
+- `bio-872` **ecological disturbance** → [Disturbance (ecology)](https://en.wikipedia.org/wiki/Disturbance_(ecology)) (from `Ecological disturbance`)
+- `bio-873` **restoration ecology** → [Ecological restoration](https://en.wikipedia.org/wiki/Ecological_restoration) (from `Restoration ecology`)
+- `bio-883` **boreal forest** → [Taiga](https://en.wikipedia.org/wiki/Taiga) (from `Boreal forest`)
+- `bio-886` **mountain ecosystem** → [Montane ecosystem](https://en.wikipedia.org/wiki/Montane_ecosystem) (from `Mountain ecosystem`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1511,7 +1525,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (335)
+## Section redirects — no dedicated page (343)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1580,6 +1594,11 @@ Wikipedia treats these as part of another article. No link.
 - `astro-765` **stelliferous era** — `Stelliferous era` only redirects into `Future of an expanding universe#The Stelliferous Era`
 - `astro-773` **monopole problem** — `Monopole problem` only redirects into `Cosmic inflation#Magnetic-monopole problem`
 - `astro-786` **S8 tension** — `S8 tension` only redirects into `Lambda-CDM model#S8 tension`
+- `astro-805` **spectral line broadening** — `Spectral line broadening` only redirects into `Spectral line#Line broadening and shift`
+- `astro-820` **Kepler’s third law** — `Kepler’s third law` only redirects into `Kepler's laws of planetary motion#Third law`
+- `astro-835` **perihelion precession of Mercury** — `Perihelion precession of Mercury` only redirects into `Tests of general relativity#Perihelion precession of Mercury`
+- `astro-845` **angular magnification** — `Angular magnification` only redirects into `Magnification#Angular magnification`
+- `astro-857` **image stacking** — `Image stacking` only redirects into `Speckle imaging#Shift-and-add method`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1618,6 +1637,9 @@ Wikipedia treats these as part of another article. No link.
 - `bio-737` **cross-bridge cycle** — `Cross-bridge cycle` only redirects into `Muscle contraction#Cross-bridge cycle`
 - `bio-739` **antagonistic muscles** — `Antagonistic muscle` only redirects into `Anatomical terms of muscle#Agonist`
 - `bio-752` **sense organs** — `Sense organs` only redirects into `Sense#Sensory organs`
+- `bio-830` **resource partitioning** — `Resource partitioning` only redirects into `Ecological niche#Resource partitioning`
+- `bio-854` **net primary production** — `Net primary production` only redirects into `Primary production#GPP and NPP`
+- `bio-857` **pyramid of biomass** — `Pyramid of biomass` only redirects into `Ecological pyramid#Pyramid of biomass`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1851,7 +1873,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1946)
+## No article found (1975)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2058,6 +2080,28 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-787` **growth rate of structure** — search suggests `Void (astronomy)`, `Meter-size barrier`, `Outline of astrophysics`, `Sun`, `List of unsolved problems in astronomy`
 - `astro-789` **historical inference in cosmology** — search suggests `Inhomogeneous cosmology`, `Universe`, `Copernican principle`, `Dark matter`, `Kalam cosmological argument`
 - `astro-790` **multi-probe cosmology** — search suggests `Outline of astronomy`, `Wilkinson Microwave Anisotropy Probe`, `Lambda-CDM model`, `Astronomy`, `Physical cosmology`
+- `astro-801` **Kirchhoff’s laws of spectroscopy** — search suggests `Astronomical spectroscopy`, `Spectroscopy`, `Astrophysics`, `History of spectroscopy`, `Anders Jonas Ångström`
+- `astro-803` **excitation and ionisation** — search suggests `Rydberg atom`, `Collisional excitation`, `Interstellar medium`, `Gamma ray`, `Wolf–Rayet star`
+- `astro-809` **thermal and non-thermal emission** — search suggests `Black-body radiation`, `Thermography`, `Asymptotic giant branch`, `Solar radio emission`, `Doppler broadening`
+- `astro-811` **scattering of light** — search suggests `Compton scattering`, `Sunset`, `Starlight`, `Backscatter`, `Light`
+- `astro-815` **spectral line identification** — search suggests `OSIRIS-REx`, `Spectral imaging`, `V1309 Scorpii`, `List of astronomy acronyms`, `Hyperspectral imaging`
+- `astro-818` **Kepler’s first law** — search suggests `Kepler's laws of planetary motion`, `Newton's laws of motion`, `Johannes Kepler`, `Astronomy`, `Mysterium Cosmographicum`
+- `astro-819` **Kepler’s second law** — search suggests `Kepler's laws of planetary motion`, `Newton's laws of motion`, `Mysterium Cosmographicum`, `Astronomy`, `Johannes Kepler`
+- `astro-831` **orbital chaos** — search suggests `Mercury (planet)`, `19521 Chaos`, `Earth's orbit`, `Orbital mechanics`, `History of astronomy`
+- `astro-844` **telescope aperture** — search suggests `Five-hundred-meter Aperture Spherical Telescope`, `Mullard Radio Astronomy Observatory`, `Aperture synthesis`, `Extremely large telescope`, `Radio astronomy`
+- `astro-862` **observatory site** — search suggests `Haleakalā Observatory`, `Arecibo Observatory`, `Space telescope`, `Maragheh observatory`, `Paris Observatory`
+- `astro-865` **telescope selection** — search suggests `Hubble Space Telescope`, `James Webb Space Telescope`, `Nancy Grace Roman`, `Vera C. Rubin Observatory`, `Thirty Meter Telescope`
+- `astro-866` **multiwavelength astronomy** — search suggests `List of astronomy acronyms`, `Milky Way`, `Multiwavelength Atlas of Galaxies`, `Jeyhan Kartaltepe`, `Stellar classification`
+- `astro-869` **radio telescope array** — search suggests `Radio telescope`, `Radio astronomy`, `National Radio Astronomy Observatory`, `Very Large Array`, `Low-Frequency Array`
+- `astro-870` **microwave astronomy**
+- `astro-872` **infrared atmospheric windows** — search suggests `L band (infrared)`, `Infrared window`, `Atmospheric window`, `Infrared astronomy`, `H band (infrared)`
+- `astro-875` **grazing-incidence optics** — search suggests `Angle of incidence (optics)`, `Wolter telescope`, `X-ray optics`, `Air mass (astronomy)`, `X-ray telescope`
+- `astro-880` **multiwavelength composite** — search suggests `List of astronomy acronyms`, `Multiwavelength Atlas of Galaxies`, `Pillars of Creation`, `Andromeda Galaxy`, `List of nearest stars by spectral type`
+- `astro-882` **astronomical image calibration** — search suggests `History of astronomy`, `Astronomy`, `Astrophotography`, `Observatory`, `Glossary of astronomy`
+- `astro-883` **astronomical image processing**
+- `astro-884` **astronomical colour key** — search suggests `History of astronomy`, `Astronomy`, `Indian Astronomical Observatory`, `Star`, `Archaeoastronomy`
+- `astro-894` **planetary orbiter** — search suggests `Orbit`, `BepiColombo`, `Kepler's laws of planetary motion`, `Glossary of astronomy`, `Mercury (planet)`
+- `astro-899` **Apollo lunar landings**
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
@@ -2146,6 +2190,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-777` **primary and secondary immune responses** — search suggests `Immune response`, `Lymphatic system`, `Immunity (medicine)`, `Immunopathology`, `Immunodeficiency`
 - `bio-781` **active and passive immunity** — search suggests `Immunity (medicine)`, `Adaptive immune system`, `Milk immunity`, `Immune system`, `Innate immune system`
 - `bio-787` **asexual reproduction in animals** — search suggests `Asexual reproduction`, `Reproduction`, `Sexual reproduction`, `Asexual reproduction in starfish`, `Echinoderm`
+- `bio-813` **environmental resistance** — search suggests `Antimicrobial resistance`, `Environmental economics`, `Conservation biology`, `Herbicide`, `Synthetic biology`
+- `bio-815` **life history strategy** — search suggests `Life history theory`, `Life`, `History of RNA biology`, `Synthetic biology`, `R/K selection theory`
+- `bio-821` **predator–prey cycle** — search suggests `Lotka–Volterra equations`, `Predation`, `Apex predator`, `Ambush predator`, `Predator–prey reversal`
+- `bio-845` **primary and secondary succession** — search suggests `Secondary succession`, `Ecological succession`, `Secondary forest`, `Connell–Slatyer model of ecological succession`, `Pioneer species`
+- `bio-875` **ecosystem concept** — search suggests `Ecosystem engineer`, `Biology`, `Aquatic ecosystem`, `Species`, `Conservation biology`
+- `bio-877` **climate envelope** — search suggests `Species distribution modelling`, `Outline of biology`, `Human climate niche`, `Climate change and invasive species`, `Species distribution`
+- `bio-885` **Mediterranean scrub** — search suggests `Mediterranean forests, woodlands, and scrub`, `Coastal sage scrub`, `Mediterranean Sea`, `California chaparral and woodlands`, `Chaparral`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`

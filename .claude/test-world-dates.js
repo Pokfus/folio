@@ -218,8 +218,8 @@ const probe = `
         }
       }
       // A fact and its date can produce two prompts from the same source row.
-      for (let n = 701; n <= 800; n++) {
-        const id = "astro-" + n;
+      for (const [prefix, first] of [["astro-", 701], ["astro-", 801], ["bio-", 801]]) for (let n = first; n < first + 100; n++) {
+        const id = prefix + n;
         const covered = new Set(rows(id).map(r => r.citeIndex));
         for (let i = 0; i < 4; i++) {
           if (!covered.has(i)) throw Error(id + " missing a derivative for data row " + (i + 1));

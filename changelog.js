@@ -40,8 +40,9 @@ window.FOLIO_VERSION = { v: "1.2493", released: "2027-01-02T02:34Z" };
 window.CHANGELOG = [
   {
     d: "2027-01-02",
-    t: "Fuller follow-up questions, and historical borders return",
+    t: "Astronomy and ecology cards, fuller questions and historical borders",
     items: [
+      "<b>Astronomy</b> and <b>Biology</b> each gain 100 cards, with 400 follow-up questions in <b>Observing the Universe</b>, 186 new glossary entries and 13 revised definitions.",
       "Follow-up questions about a card’s details are now full sentences, most with a clue, instead of a name and a label.",
       "Historical borders no longer vanish from <b>Find it</b>, card maps and the Atlas after a phone resets its graphics.",
       "<b>Common Thread</b> no longer uses the category Institutions, which was too broad.",
