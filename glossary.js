@@ -21561,7 +21561,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kokubunji": "ordered 741 CE",
 "Nihon_Shoki": "720 CE",
 "Shōsōin": "finished by 759 CE",
-"Shōsōin_medicines": "deposited 756 CE",
+"Shōsōin_medicines": "21st day of the sixth lunar month, 756 CE",
 "Peiligang_culture": "c. 7000 – 5000 BCE",
 "Shang_royal_women": "c. 1250 – 1046 BCE",
 "Di_Xin": "reigned to c. 1046 BCE",
@@ -30170,7 +30170,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Siege_of_Orléans": "12 October 1428 – 8 May 1429",
 "Coronation_of_Charles_VII": "17 July 1429",
 "Shendyt": "By the 4th Dynasty, c. 2500 BCE",
-"Shu_brocade": "By the 2nd century BCE"
+"Shu_brocade": "By the 2nd century BCE",
+"Shuriken": "On stage by 1778",
+"Sibylline_Books": "Consulted by 496 BCE in Roman tradition"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31085,7 +31087,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Servian_Wall": ["Murus Servii Tullii"],
 "Tarquinius_Superbus": ["Lucius Tarquinius Superbus","Tarquin the Proud"],
 "Temple_of_Jupiter_Optimus_Maximus": ["Capitoline temple","temple of Jupiter Capitolinus"],
-"Sibylline_Books": ["Sibylline oracles","Libri Sibyllini"],
+"Sibylline_Books": ["Libri Sibyllini"],
 "Lucretia": ["Lucrece"],
 "Expulsion_of_the_kings": ["overthrow of the Roman monarchy"],
 "Lucius_Junius_Brutus": ["L. Junius Brutus","Lucius Brutus"],
@@ -46036,7 +46038,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Roman_census": ["institution","history","italy","iron age","practice"],
 "Tarquinius_Superbus": ["ruler","history","italy","iron age","warfare"],
 "Temple_of_Jupiter_Optimus_Maximus": ["building","history","religion","italy","iron age"],
-"Sibylline_Books": ["object","history","religion","italy","iron age"],
+"Sibylline_Books": ["object","history","religion","italy","ancient rome"],
 "Lucretia": ["person","history","italy","iron age","event"],
 "Expulsion_of_the_kings": ["event","history","italy","iron age","institution"],
 "Lucius_Junius_Brutus": ["person","history","italy","iron age","institution"],

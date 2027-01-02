@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2545 · ongoing.** 20,265 terms, 723 complete, 328 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2546 · ongoing.** 20,265 terms, 726 complete, 325 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
@@ -209,7 +209,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Shuriken, Shōsōin medicines and Sibylline Books. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Silk, Silver coffin of Psusennes I and Sinan (compass). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1851,3 +1851,9 @@ The Chengdu area was a centre for patterned silk by the 2nd century BCE. The loo
 Checked 13 open glossary references, the paired cards, all four dated and factual rows through both citation paths, Chengdu framing, keyboard navigation, images, links and scrolling on desktop and phone.
 
 The 20,265 terms in 532 batches include 723 complete, 328 in research, 194 blocked and 19,020 screened only. Objects have 609 complete, 208 in research and 249 screened only. The 455 outstanding reassessments include 127 blocked. In object-014, 33 are complete, 6 in research and 2 screened only. Resume object-014 at Shuriken, Shōsōin medicines and Sibylline Books.
+
+**2 January 2027 · 1.2546 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Shuriken, Shōsōin medicines and Sibylline Books.** The shuriken date is for its depiction on stage by 1778. The historical evidence concerns samurai schools. The National Diet Library connects the public image of ninja carrying these weapons with entertainment. In Nara the separate list of 60 medicines is dated to the 21st day of the sixth lunar month of 756 CE. The modern identification of the surviving liquorice as <i>Glycyrrhiza uralensis</i> revises the earlier assignment.
+
+The Sibylline Books were distinct from the later Sibylline Oracles. The heading records the traditional consultation of 496 BCE. The fire fell on 6 July 83 BCE by Roman reckoning. The card gives the transfer date of 12 BCE according to Suetonius and leaves earlier proposals open. The illustration shows a legend. Checked 13 open references in the glossary, four card rows under both citation systems, five questions, the Rome locator, images, links and both readers.
+
+The 20,265 terms in 532 batches include 726 complete, 325 in research, 194 blocked and 19,020 screened only. Objects have 612 complete, 205 in research and 249 screened only. The 452 outstanding reassessments include 127 blocked. In object-014, 36 are complete, 3 in research and 2 screened only. Resume object-014 at Silk, Silver coffin of Psusennes I and Sinan (compass).

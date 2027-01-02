@@ -30243,43 +30243,62 @@
     ]
   },
   "Shuriken": {
-    "reviewedOn": "2026-12-26",
-    "digest": "fb3c8de9e0016e056391",
+    "reviewedOn": "2027-01-02",
+    "digest": "57f820b969bf8499ce08",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the Diet Library’s distinction between training and performance against Yamada and the Ninja entry. The photographed examples show flat blades. Left the straight form explicit. Suppressed the province on the school name.",
+    "notes": "Read the National Diet Library’s discussion and its 1942 illustration, Yamada’s interview, the kabuki production history and Japan Guide’s examples. A thrown blade figures in a play first performed in the fourth lunar month of 1778. The stage date does not establish invention or ninja use. Kept straight and flat forms distinct. Checked Chatsam’s public domain release for the photograph, all five examples, the Wikipedia article, aliases and both readers. No fixed site or paired card.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fb3c8de9e0016e056391",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the Diet Library’s distinction between training and performance against Yamada and the Ninja entry. The photographed examples show flat blades. Left the straight form explicit. Suppressed the province on the school name.",
+        "issues": []
+      }
+    ]
   },
   "Shōsōin_medicines": {
-    "reviewedOn": "2026-12-26",
-    "digest": "507d9973e7ad0407ab86",
+    "reviewedOn": "2027-01-02",
+    "digest": "d3a3fe5e769704973e12",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -30292,20 +30311,13 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read Ito’s full HTML and the original Shibata study linked there. Kept the deposit distinct from the later tests and jp-097. Rejected photographs of the storehouse and an unrelated inventory. No article specifically on the medicines. Restored the separate entry and moved the unaccented medicines alias here from the wider treasure collection on 2 January 2027.",
+    "notes": "Read the original Japanese catalogue discussion on printed p. 167 of 北啓太, the Imperial Household Agency account, Ito’s full article and Shibata et al. pp. 176 and 180. The medicines list gives the 21st day of the sixth lunar month of Tenpyō-shōhō 8. Distinguished the 60 kinds donated at Tōdaiji from the remaining stock, the 1948–49 investigation and the revised liquorice identification in 2003. The quantities agree with the original study. Checked both readers, the absent dedicated article, the existing treasury links and no paired card. No picture of a different list or the building.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -30338,41 +30350,85 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "507d9973e7ad0407ab86",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read Ito’s full HTML and the original Shibata study linked there. Kept the deposit distinct from the later tests and jp-097. Rejected photographs of the storehouse and an unrelated inventory. No article specifically on the medicines. Restored the separate entry and moved the unaccented medicines alias here from the wider treasure collection on 2 January 2027.",
+        "issues": []
       }
     ]
   },
   "Sibylline_Books": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3a1115dcb6949c513137",
-    "cardDigest": "392b663041f201ee2cb6",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "9e7a8da2441ce25fd9cd",
+    "cardDigest": "cb44338000bef57d93d6",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
-    "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "date": "improved",
+    "tags": "improved",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Marton’s discussion of Greek hexameters against Livy 5.13 and rm-076. The painting illustrates the purchase legend. Three Chicago routes returned 503. Distinguished Roman ritual use from later prophetic texts.",
+    "notes": "Read Gellius 1.19 via ToposText, Livy 5.13 and the local book extract, Marton, O’Brien and Vervaet, the Attalus chronology, Dio 54.17, Suetonius 31 and Maras. Distinguished the purchase story, traditional 496 BCE consultation, 399 BCE feast, law of 367 BCE and Capitol fire on 6 July 83 BCE by Roman reckoning. Competing dates for the transfer include 28, 19–17 and 12 BCE. Removed the misleading Sibylline oracles alias. Checked Abildgaard’s 1809 oil painting and the separate CC0 image credit, article, Capitoline locator, all four paired rows and both readers.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3a1115dcb6949c513137",
+        "cardDigest": "392b663041f201ee2cb6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Marton’s discussion of Greek hexameters against Livy 5.13 and rm-076. The painting illustrates the purchase legend. Three Chicago routes returned 503. Distinguished Roman ritual use from later prophetic texts.",
+        "issues": []
+      }
+    ]
   },
   "Silk": {
     "reviewedOn": "2026-12-26",
