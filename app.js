@@ -3524,6 +3524,8 @@
     "SS_Exodus": ["State_of_Palestine", "Great_Britain"],
     "ww2-987": ["State_of_Palestine", "Great_Britain", "Water"], // Mandate Palestine, the administering power and territorial waters.
     "in-880": ["Bengali_language"], // The origin of a textile.
+    "in-979": ["Water", "Ravi_River"], // A water pipe and the musician Ravi Shankar.
+    "eg-848": ["Water"], // One of Plutarch’s four elements.
     "bio-058": ["Skeleton"], // Carbon atoms in a fatty acid.
     "Sanshin": ["Water"],
     "eg-208": ["Sobek"], // Part of the soldier’s name.

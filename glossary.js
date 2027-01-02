@@ -30173,7 +30173,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shu_brocade": "By the 2nd century BCE",
 "Shuriken": "On stage by 1778",
 "Sibylline_Books": "Consulted by 496 BCE in Roman tradition",
-"Sinan_(compass)": "Described in the 1st century CE"
+"Sinan_(compass)": "Described in the 1st century CE",
+"Sistrum": "In Egypt by the 4th Dynasty, c. 2613–2494 BCE",
+"Sitar": "Depicted by c. 1740"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

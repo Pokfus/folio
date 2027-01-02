@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2547 · ongoing.** 20,265 terms, 729 complete, 322 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2548 · ongoing.** 20,265 terms, 732 complete, 319 in research, 194 blocked, 19,020 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 France cards `fr-101`–`fr-200` each match one glossary entry. The Medieval Kingdom adds 94 entries and revises *Romanesque architecture* and the *Hundred Years’ War*. The cards on Gothic architecture, serfdom, guilds and Joan of Arc use existing definitions. All 100 terms remain at screening. Of the 94 new headings, 74 give numerical dates and 16 use broad periods. The veneration of relics, master masons, stained glass and the king’s two bodies have no single defining date.
@@ -209,7 +209,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-015 at Sirius, Sistrum and Sitar. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-015 at Slab stela, Sod and Sodium–potassium pump. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1863,3 +1863,11 @@ The 20,265 terms in 532 batches include 726 complete, 325 in research, 194 block
 The three reviews use twelve open works across the three entries. All eight date and detail rows on wh-254 and eg-449 have explicit and inferred support. Checked the two readers, citations, images, licences, related terms and links. Kept both non-matches in the Wikipedia register and added no Atlas windows.
 
 The 20,265 terms in 532 batches include 729 complete, 322 in research, 194 blocked and 19,020 screened only. Objects have 615 complete, 202 in research and 249 screened only. The 449 outstanding reassessments include 127 blocked. In object-015, 9 are complete, 30 in research and 1 screened only. Resume object-015 at Sirius, Sistrum and Sitar.
+
+**2 January 2027 · 1.2548 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Sirius, Sistrum and Sitar.** A stellar model puts Sirius A’s age around 240 million years. The heading stays undated. The card distinguishes a measurement on 7 February 1862 from the adoption of the star’s name on 30 June 2016. A 4th Dynasty Giza relief predates the sistrum inscribed with Teti’s five names. The Egyptian king list and the Metropolitan Museum use different chronologies. Both are given, with the much later Cleveland bronze dated separately. A Mughal painting places the sitar by about 1740. Its origin is disputed, the number of strings varies and the illustration now shared by the entry and card shows a late 19th-century instrument.
+
+Checked every source work, three pictures, links, citations, keyboard controls and both reader widths. All four eg-848 rows have explicit and inferred support. No new geographical windows. Kept the link on the name Ravi Shankar from pointing to the Ravi River. The twelve approvals from Shendyt through Sitar use 51 open references across the entries. The 1,245 reviews retain their histories and assignments. Keep the archaeological holds and finish reassessment before new animal assignments.
+
+Rebuilt the portrait index after #1360. The only change is the effigy of Eleanor of Aquitaine on fr-114. Checked the book in the figure’s hands and ElanorGamgee’s CC BY-SA 4.0 photograph. The builder now confirms 559 cards. The current reader leaves 1,643 date or detail rows uncited against a ceiling of 1,553, down from 1,644 before this pass and 1,680 on unchanged main 43e32be0d. The 51 false difficulty flags match main by ID. The measurement failures still involve Zakros, bio-808, bio-886 and four imperial brackets in eg-748, eg-947 and eg-962. The no-browser job in run 53324744750 failed on date citations, difficulty, discovery, portrait index and eager load size. Those checks also failed on main in run 53321627468. The other nine jobs on 53324744750 were cancelled. Retain the earlier independent Alps and Manitoulin Island reproductions.
+
+The 20,265 terms in 532 batches include 732 complete, 319 in research, 194 blocked and 19,020 screened only. Objects have 618 complete, 199 in research and 249 screened only. The 446 outstanding reassessments include 127 blocked. In object-015, 12 are complete, 27 in research and 1 screened only. Resume object-015 at Slab stela, Sod and Sodium–potassium pump.
