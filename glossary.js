@@ -29977,7 +29977,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Russian_cruiser_Aurora": "Launched 24 May 1900",
 "SS_Exodus": "Entered service in 1928",
 "Salaminia": "Recorded in 427 and 415 BCE",
-"Sanshin": "In use by the 15th century"
+"Sanshin": "In use by the 15th century",
+"Saturn's_hexagon": "Recorded since 1980",
+"Saturn_(planet)": "Formed about 4.5 billion years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

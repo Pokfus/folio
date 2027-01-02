@@ -29323,10 +29323,10 @@
     ]
   },
   "Saturn's_hexagon": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b0368e4fc09bc7b1d78a",
-    "cardDigest": "7981c30536b1ca9552d5",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "71bb1ec6b69ac42a69c0",
+    "cardDigest": "4c94bd111e9177506478",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -29335,30 +29335,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Matched OpenStax figure 11.14 and the 2007 Cassini release to astro-153. The later colour image is distinct from the infrared observation. The wave paper returned a challenge, so omitted its period.",
+    "notes": "Read the NASA encounter histories, 2007 infrared report, PIA17652, Saturn Facts, OpenStax and Fletcher et al., especially figure 2 and the discussion. Dated the observational record to 1980. Separated the flyby instants in Universal Time from image dates and the storm from the jet. The higher outline need not be the same wave. Matched the near-infrared, green and blue Cassini composite of 24 July 2013 to Gill’s CC BY 2.0 processing. Checked the article, terms, links, paired card and both readers. No Earth locator.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b0368e4fc09bc7b1d78a",
+        "cardDigest": "7981c30536b1ca9552d5",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Matched OpenStax figure 11.14 and the 2007 Cassini release to astro-153. The later colour image is distinct from the infrared observation. The wave paper returned a challenge, so omitted its period.",
+        "issues": []
+      }
+    ]
   },
   "Saturn_(planet)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0cd3016acf3d4c63eebc",
-    "cardDigest": "eab4f4346a15640fa3a3",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "6c5ebe0ec222ee073a9b",
+    "cardDigest": "8b0d5c42f81c93c19503",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -29367,24 +29387,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the OpenStax mass and density table and NASA’s rotation and tilt. Selected the Cassini mosaic on astro-148. The first literal match rm-912 and its image concern the god. Avoided a changing moon total.",
+    "notes": "Read NASA’s formation account and fact sheet, the mission history and both ring studies including the rotation posterior. Kept the interior estimate distinct from cloud and radio periods and the formation estimate separate from Cassini’s timeline. Replaced the disputed composite with the 6 October 2004 mosaic PIA06193. Checked NASA, JPL and Commons rights, credit and pixels. Checked the planetary article, both readers and links. The register also matches the god in rm-912 by answer. Inspected that separate card, fresco, article and Rome locator and left them intact. No planetary Atlas pin.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -29417,6 +29430,31 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0cd3016acf3d4c63eebc",
+        "cardDigest": "eab4f4346a15640fa3a3",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the OpenStax mass and density table and NASA’s rotation and tilt. Selected the Cassini mosaic on astro-148. The first literal match rm-912 and its image concern the god. Avoided a changing moon total.",
+        "issues": []
       }
     ]
   },
@@ -29446,10 +29484,10 @@
     "issues": []
   },
   "Scorpion_Macehead": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a862c2e7545f508e5424",
-    "cardDigest": "00924c15d575afee22ae",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "aa096118ba593c2cb515",
+    "cardDigest": "aa347914c7cd574a4dc7",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -29458,24 +29496,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the accepted manuscript for E.3632 and Heagy’s abstract on the proposed ruler against eg-048. Kept the channel interpretation tentative. The photograph shows a detail of the carving.",
+    "notes": "Read McNamara’s account of the Oxford fragments and plaster restoration, Quibell’s plate XXVIc, Stevenson, Friedman, Dreyer and UCL. Dated the carving to about 3100 BCE, distinct from the 1897–98 find. Kept the water ceremony, royal name and proposed Abydos owner uncertain. Checked Hierakonpolis, article, tags, names, linked text, both readers and the matching detail by Heidi Kontkanen under CC BY-SA 2.0.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a862c2e7545f508e5424",
+        "cardDigest": "00924c15d575afee22ae",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the accepted manuscript for E.3632 and Heagy’s abstract on the proposed ruler against eg-048. Kept the channel interpretation tentative. The photograph shows a detail of the carving.",
+        "issues": []
+      }
+    ]
   },
   "Sealed_train": {
     "reviewedOn": "2026-12-26",

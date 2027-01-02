@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**2 January 2027 · Folio 1.2539 · ongoing.** 20,171 terms, 708 complete, 343 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**2 January 2027 · Folio 1.2540 · ongoing.** 20,171 terms, 711 complete, 340 in research, 194 blocked, 18,926 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Philosophy cards `phi-201`–`phi-300` each match one glossary entry. The batch adds 49 terms and reuses 51, including 27 revised definitions and two further updates to references. All 100 terms remain at screening. Of the 49 new headings, 23 give dates. The others cover ideas, debates or traditions without a single agreed starting point. Case-sensitive aliases pair *Politics* and *Poetics* with Aristotle’s works. The two older LacusCurtius links for *Seneca the Younger* opened over HTTP. The HTTPS versions returned 503.
@@ -205,7 +205,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-014 at Saturn's hexagon, Saturn (planet) and Scorpion Macehead. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-014 at Sealed train, Seated Statue of Hatshepsut and Seated statues of Rahotep and Nofret. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1801,3 +1801,11 @@ Run 53306922846 at 3a9ff73fc passed both offline audits and the portrait index. 
 At 1.2539 the audits accept 24,733 stored date prompts and 43,650 stored fact prompts. All twelve popups and cards passed on desktop and phone, with 114 glossary citation markers per width. The book check passed 18/18 on an unchanged rerun after a navigation timeout. Examples passed 49/49. Independent checks found zero drift and verified all twelve previous reviews in history and the other 1,233 records unchanged. All 14,897 card links remain in place. The 1,646 uncited rows include no revised rows here. Inference alone leaves 2,741.
 
 The 20,171 terms in 527 batches include 708 complete, 343 in research, 194 blocked and 18,926 screened only. Objects have 594 complete, 223 in research and 247 screened only. The 470 outstanding reassessments include 127 blocked. In object-014, 18 are complete, 21 in research and 2 screened only. Resume object-014 at Saturn's hexagon, Saturn (planet) and Scorpion Macehead.
+
+**2 January 2027 · 1.2540 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Saturn’s hexagon, Saturn and the Scorpion Macehead.** The two Voyager encounters were on 12 November 1980 and 26 August 1981 in Universal Time. NASA’s Voyager 2 summary gives the US date of 25 August, while its encounter history records 01:21 UT on the 26th. The hexagon was visible by 1980. Avoid a fixed span across the pattern given different estimates. The December 2012 sequence is distinct from Gill’s July 2013 composite. Used a formation estimate of 4.5 billion years ago for Saturn. Ring waves suggest about ten hours and 34 minutes for the interior. Do not equate that with the radio period. The source of the old Saturn composite specifies CC BY-NC-ND despite Commons’ originality assessment. Switched both readers to NASA/JPL/Space Science Institute’s 126-exposure mosaic PIA06193. The similarly named Roman god has its own card.
+
+The Ashmolean’s object E.3632 dates to about 3100 BCE and stands 31.5 cm with plaster restoration. About a third of the surface survives. The figure with a hoe may be taking part in a water ceremony. The scorpion’s significance and the proposed occupant of tomb U-j remain open. Avoid accounts confusing the macehead in Oxford with the Narmer Palette in Cairo.
+
+Checked 16 open glossary references, both reader sizes, the paired cards, both citation paths for eight rows and the new questions. PR run 53308302579 on 07da95a25 had 31 failing checks also present on unchanged main run 53300380716. The branch passed the offline question and portrait index checks that failed there. At 1.2539 the reader left 1,646 rows uncited and inference alone left 2,741. Keep the existing relief and WebGL investigations separate.
+
+The 20,171 terms in 527 batches include 711 complete, 340 in research, 194 blocked and 18,926 screened only. Objects have 597 complete, 220 in research and 247 screened only. The 467 outstanding reassessments include 127 blocked. In object-014, 21 are complete, 18 in research and 2 screened only. Resume object-014 at Sealed train, Seated Statue of Hatshepsut and Seated statues of Rahotep and Nofret.
