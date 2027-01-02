@@ -2972,7 +2972,7 @@
     "jp-306": ["Firm_(economics)", "Pilgrims_(Plymouth_Colony)", "Thought"], "jp-307": ["Sangmin"], "jp-308": ["Sound", "Akashi,_Hyōgo"],
     "jp-313": ["Sense"], "jp-320": ["Suzuki_Harunobu", "Noda,_Chiba"], "jp-321": ["Starets"], "jp-323": ["Tell_(archaeology)", "Thought"],
     "jp-324": ["Tell_(archaeology)"], "jp-328": ["Historiē", "Starets"], "jp-329": ["Heart", "Historiē"], "jp-332": ["Equites"],
-    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
+    "jp-338": ["Tell_(archaeology)"], "jp-340": ["Tell_(archaeology)"], "jp-342": ["Pain", "Japanese_silk"], "jp-344": ["Gautama_Buddha"], "jp-347": ["Impressment"],
     "jp-349": ["Equites", "Thought"], "jp-350": ["Sound", "Thought"], "jp-351": ["Gautama_Buddha", "Classical_Japanese"],
     "jp-354": ["Suzuki_Harunobu", "Classical_Japanese"], "jp-355": ["Tell_(archaeology)", "Classical_Japanese"],
     "jp-356": ["Suzuki_Harunobu", "Metacom"], "jp-358": ["Starets"], "jp-360": ["Thought"], "jp-361": ["Spoke"], "jp-363": ["Indirect_rule"],
@@ -3695,6 +3695,8 @@
     Mask_of_Tutankhamun: ["White_movement"],
     Mask_of_Sargon: ["Akkadian_language"],
     "art-052": ["Akkadian_language"], // The king.
+    "art-044": ["Leaf", "Thought"], // Gold leaf and a tentative identification.
+    Red_seal_ships: ["Japanese_silk"], // Silk imported into Japan.
     "art-036": ["White_movement"], // Inlaid eyes.
     "eg-964": ["Bes"], // This Bes was a priest of Horus at Edfu.
     "eg-763": ["Australia"], // Australian is part of the museum’s name.

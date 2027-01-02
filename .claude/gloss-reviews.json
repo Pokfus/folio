@@ -28065,70 +28065,81 @@
     "issues": []
   },
   "Ram_in_a_Thicket": {
-    "reviewedOn": "2026-12-26",
-    "digest": "cd5cedc5cbccd7a300dc",
-    "cardDigest": "0931969a9e477543a5ac",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "ac1c5d3a87e9e599e394",
+    "cardDigest": "4088ac073a275a8611c4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the distinct museum figures and Hansen catalogue 71 against art-044. Replaced the ambiguous trailing punctuation with the opened Archive text. The photograph shows the London goat. No Ur pin.",
+    "notes": "Read the British Museum object record and its Arts and Culture essay, Hansen’s catalogue 71, Reade’s plan of PG 1237, Woolley’s excavation report pp. 121–22 and 264–66, his account at pp. 67–68 and Genesis 22:13. The heading covers both figures. The catalogue gives the Philadelphia goat as 42.6 cm and dates it and the plan to c. 2550–2400 BCE. The artwork card is specifically the 45.7 cm London goat dated by the museum to c. 2600 BCE, hence the intentional cardDate and cardKind differences. The tabletop is conjectural. Checked the gold, horns, shell, base and rosette against Szilas’s museum photograph, CC BY-SA 4.0, separate from the public domain figure. No pin for a pair in separate museums. Verified links, artwork facts and popup on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "cd5cedc5cbccd7a300dc",
+        "cardDigest": "0931969a9e477543a5ac",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the distinct museum figures and Hansen catalogue 71 against art-044. Replaced the ambiguous trailing punctuation with the opened Archive text. The photograph shows the London goat. No Ur pin.",
+        "issues": []
+      }
+    ]
   },
   "Red_seal_ships": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f38bda929767fe6eec52",
-    "cardDigest": "ce747c634bf1a860a963",
-    "status": "research",
+    "reviewedOn": "2027-01-02",
+    "digest": "3096e76548c9845f686f",
+    "cardDigest": "7a572f686ac6d908bb79",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Boxer’s scan gave no usable passage and Oka failed. Compared Murdoch’s nine permits with Shimada and the Tourism Agency on jp-342’s traders. Removed the unlabelled citation. The image is a scale model, not an original hull.",
-    "issues": [
-      "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
-    ],
-    "reassessment": {
-      "opened": "2027-01-01",
-      "previousStatus": "complete",
-      "needs": [
-        "popup check"
-      ]
-    },
+    "notes": "Read the full Oka chapter, the Shuin-sen entry, the National Archives of Japan on Vietnam and Araki, the National Diet Library on Ieyasu’s letter and Sūden’s copy, Murdoch on the special permits and clauses 1–4 of the 1635 order. Retained Hideyoshi’s earlier practice without asserting the first surviving licence was in 1592. Distinguished Ieyasu’s 1601 licences from regular issue from 1604, the 1633 restriction, the 1635 ban and the separate 1639 restriction. Counted licences, not round trips. Scoped the Macao claim to a reported interpretation. Checked the Sueyoshi tablet of 1633 and its public domain reproduction separately from Hoku-sou-san’s CC BY-SA 3.0 photograph of the museum model. Suppressed the domestic silk industry on imports and retained the article redirect, name variants and no single trading point. Checked both readers and the paired card.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -28154,14 +28165,48 @@
         "related": "ok",
         "notes": "Boxer’s scan gave no usable passage and Oka failed. Compared Murdoch’s nine permits with Shimada and the Tourism Agency on jp-342’s traders. Removed the unlabelled citation. The image is a scale model, not an original hull.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f38bda929767fe6eec52",
+        "cardDigest": "ce747c634bf1a860a963",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Boxer’s scan gave no usable passage and Oka failed. Compared Murdoch’s nine permits with Shimada and the Tourism Agency on jp-342’s traders. Removed the unlabelled citation. The image is a scale model, not an original hull.",
+        "issues": [
+          "2027-01-01: the definition and paired card were rewritten in the combined audit of jp-301 to jp-400 and read a second time. The popup, picture and links still need a fresh check."
+        ],
+        "reassessment": {
+          "opened": "2027-01-01",
+          "previousStatus": "complete",
+          "needs": [
+            "popup check"
+          ]
+        }
       }
     ]
   },
   "Resin": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4f0f749aac0720022369",
+    "reviewedOn": "2027-01-02",
+    "digest": "e006c26a152336cbb1c3",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -28170,7 +28215,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -28179,15 +28224,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Peter on oleoresin and wound defence with Jones and colleagues on the analysed wrappings. Limited the definition to plant resin. Karwath shows a trapped insect without a species determination.",
+    "notes": "Read Peter’s account of stem defences and pine terpene extraction, Britannica on natural and synthetic resins and the results and chemical identification in Jones et al., including the pimaric acid ratio. Specified plant resin. Egyptian textile samples are examples and supply no date for the material. Distinct from tree sap and fossil amber. Checked the photographed drop, insect, André Karwath’s CC BY-SA 2.5 credit and alt. The photographer was unsure whether the insect was an ant. No taxon or locality asserted. Retained the broad article and no date or window. Both readers checked.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4f0f749aac0720022369",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Peter on oleoresin and wound defence with Jones and colleagues on the analysed wrappings. Limited the definition to plant resin. Karwath shows a trapped insect without a species determination.",
+        "issues": []
+      }
+    ]
   },
   "Restoration_Stela": {
     "reviewedOn": "2026-12-26",
